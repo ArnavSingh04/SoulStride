@@ -85,8 +85,8 @@ test('progress sync splits batches, pulls on empty and only sends explicit guest
   const calls:RequestInit[]=[];
   const client=makeClient(endpoint,async(_url,init)=>{calls.push(init!);return ok({events:[]})});
   const event:ProgressEvent={eventId:'japji.28.complete',objectiveId:'japji.28',at:'2026-12-13T00:00:00.000Z',kind:'complete',score:50};
-  await client.sync(session,Array.from({length:101},()=>event));
-  assert.deepEqual(calls.map(c=>JSON.parse(String(c.body)).events.length),[100,1]);
+  await client.sync(session,Array.from({length:13},()=>event));
+  assert.deepEqual(calls.map(c=>JSON.parse(String(c.body)).events.length),[12,1]);
   assert.equal(new Headers(calls[0].headers).get('x-guest-claim'),null);
   await client.sync(session,[],id);
   assert.equal(new Headers(calls[2].headers).get('x-guest-claim'),id);

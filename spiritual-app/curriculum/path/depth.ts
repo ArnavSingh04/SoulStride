@@ -105,7 +105,7 @@ export const depth:Objective = {
           option('pool','ਸਰਾ','इससे सरोवरों का पता चलता है।')),
         ask('application','धीरज का नया पहलू कैसे समझ सकते हो?','try',
           option('define','पोस्टर के लिए लंबी परिभाषा ढूँढ़ूँ।','इससे शब्द समझेंगे। नाच से क्या सीख सकते हो?'),
-          option('try','पूछूँ कहाँ मुश्किल है और धीरे से साथ करूँ।','शायद सिखाने का नया तरीक़ा मिले।'))
+          option('try','पूछूँ कि मुश्किल कहाँ है, फिर साथ मिलकर वह क़दम धीरे-धीरे दोहराएँ।','शायद सिखाने का नया तरीक़ा मिले।'))
       ],
       recall:ask('recall','आगे कौन सा चित्र सरोवरों की याद दिलाता है?','deep',
         option('deep','जिसकी गहराई न माप सकें।','ਅਸਗਾਹੁ से गहराई फिर सामने आती है।'),
@@ -124,7 +124,7 @@ export const depth:Objective = {
           option('pool','ਸਰਾ','ਇਸ ਤੋਂ ਸਰੋਵਰਾਂ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।'),
           option('qualities','ਗੁਣਾ','ਇਹ ਚੰਗੇ ਗੁਣ ਹਨ।')),
         ask('application','ਧੀਰਜ ਦਾ ਨਵਾਂ ਪੱਖ ਕਿਵੇਂ ਸਮਝ ਸਕਦਾ ਹੈਂ?','try',
-          option('try','ਪੁੱਛਾਂ ਕਿੱਥੇ ਔਖ ਹੈ ਤੇ ਹੌਲੀ ਜਿਹੀ ਨਾਲ ਕਰਾਂ।','ਸ਼ਾਇਦ ਸਿਖਾਉਣ ਦਾ ਨਵਾਂ ਢੰਗ ਲੱਭੇ।'),
+          option('try','ਪੁੱਛਾਂ ਕਿ ਔਖ ਕਿੱਥੇ ਆਉਂਦੀ ਹੈ, ਫਿਰ ਰਲ ਕੇ ਉਹੀ ਕਦਮ ਹੌਲੀ-ਹੌਲੀ ਦੁਹਰਾਈਏ।','ਸ਼ਾਇਦ ਸਿਖਾਉਣ ਦਾ ਨਵਾਂ ਢੰਗ ਲੱਭੇ।'),
           option('define','ਪੋਸਟਰ ਲਈ ਲੰਮੀ ਪਰਿਭਾਸ਼ਾ ਲੱਭਾਂ।','ਇਸ ਨਾਲ ਸ਼ਬਦ ਸਮਝਾਂਗੇ। ਨਾਚ ਤੋਂ ਕੀ ਸਿੱਖ ਸਕਦਾ ਹੈਂ?'))
       ],
       recall:ask('recall','ਅੱਗੇ ਕਿਹੜਾ ਚਿੱਤਰ ਸਰੋਵਰ ਚੇਤੇ ਕਰਾਉਂਦਾ ਹੈ?','deep',
@@ -158,7 +158,7 @@ export const depth:Objective = {
       goal:'एक पंक्ति से अगली में आते चेहरों पर ग़ौर करें।',
       misconception:'उपाधियों की सूची बताती है कि सुनने के योग्य कौन है।',
       scene:'मंच पर हर नाम के नीचे एक पद है। आपके बैज पर सिर्फ़ “सेवादार” है। सोचते हैं कि यहाँ किसके सवाल की जगह होगी।',
-      explanation:'शेख़, पीर और बादशाह एक पंक्ति में हैं। अगली में उसे राह मिलती है जिसे राह दिखती नहीं थी। दोनों की शुरुआत नाम सुनने से है। आठवीं पउड़ी के सिद्ध और पीर याद करें।',
+      explanation:'शेख़, पीर और बादशाह एक पंक्ति में हैं। अगली में उसे राह मिलती है जिसे राह दिखती नहीं थी। दोनों की शुरुआत नाम सुनने से है। आठवीं पौड़ी के सिद्ध और पीर याद करें।',
       exercises:[
         ask('words','कौन सा शब्द सूची में बादशाह को लाता है?','king',
           option('guide','ਪੀਰ','यह आध्यात्मिक मार्गदर्शक है।'),
@@ -207,7 +207,7 @@ export const depth:Objective = {
           option('return','New images keep returning to listening and the same closing pair.','Each return follows a different journey.'),
           option('one','Each opens with the same group of spiritual figures.','Compare the start of ten, with contentment and knowledge.'))
       ],
-      recall:ask('recall','Which image would place a loose page in eleven?','pools',
+      recall:ask('recall','Which image helps you recognise pauri eleven?','pools',
         option('sky','Earth and sky','That is the opening stretch of eight.'),
         option('pools','Pools of virtues','They anticipate the depth just before the refrain.')),
       reflection:'Which of the four lead-ins changed how you heard the ending?'
@@ -227,7 +227,7 @@ export const depth:Objective = {
           option('one','सब उन्हीं आध्यात्मिक हस्तियों से शुरू होती हैं।','दसवीं की शुरुआत में संतोष और ज्ञान देखें।'),
           option('return','नए चित्र सुनने और उन्हीं दो अंतिम पंक्तियों पर लौटते हैं।','हर बार लौटने से पहले एक अलग यात्रा है।'))
       ],
-      recall:ask('recall','किस चित्र से पहचानेंगे कि पन्ना ग्यारहवीं का है?','pools',
+      recall:ask('recall','किस चित्र से ग्यारहवीं पौड़ी पहचानेंगे?','pools',
         option('pools','गुणों के सरोवर','इनसे टेक से ठीक पहले की गहराई का संकेत मिलता है।'),
         option('sky','धरती और आकाश','यह आठवीं के शुरू में है।')),
       reflection:'चारों में से किस पंक्ति के बाद टेक आपको अलग लगी?'
@@ -247,7 +247,7 @@ export const depth:Objective = {
           option('return','ਨਵੇਂ ਚਿੱਤਰ ਸੁਣਨ ਤੇ ਉਨ੍ਹਾਂ ਹੀ ਦੋ ਅਖ਼ੀਰਲੀਆਂ ਪੰਕਤੀਆਂ ਵੱਲ ਮੁੜਦੇ ਹਨ।','ਹਰ ਵਾਰ ਪਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਵੱਖਰਾ ਸਫ਼ਰ ਹੈ।'),
           option('one','ਸਾਰੀਆਂ ਉਨ੍ਹਾਂ ਹੀ ਆਤਮਕ ਹਸਤੀਆਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।','ਦਸਵੀਂ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਸੰਤੋਖ ਤੇ ਗਿਆਨ ਵੇਖੋ।'))
       ],
-      recall:ask('recall','ਕਿਹੜੇ ਚਿੱਤਰ ਤੋਂ ਪਛਾਣੋਗੇ ਕਿ ਵਰਕਾ ਗਿਆਰ੍ਹਵੀਂ ਦਾ ਹੈ?','pools',
+      recall:ask('recall','ਕਿਹੜੇ ਚਿੱਤਰ ਤੋਂ ਗਿਆਰ੍ਹਵੀਂ ਪਉੜੀ ਪਛਾਣੋਗੇ?','pools',
         option('sky','ਧਰਤੀ ਤੇ ਅਸਮਾਨ','ਇਹ ਅੱਠਵੀਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹੈ।'),
         option('pools','ਗੁਣਾਂ ਦੇ ਸਰੋਵਰ','ਇਨ੍ਹਾਂ ਤੋਂ ਟੇਕ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਦੀ ਡੂੰਘਾਈ ਦਾ ਸੰਕੇਤ ਮਿਲਦਾ ਹੈ।')),
       reflection:'ਚਾਰਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਪੰਕਤੀ ਮਗਰੋਂ ਟੇਕ ਤੁਹਾਨੂੰ ਵੱਖਰੀ ਲੱਗੀ?'

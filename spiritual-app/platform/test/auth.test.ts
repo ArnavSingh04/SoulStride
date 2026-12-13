@@ -9,7 +9,7 @@ import {digest} from '../db';
 
 test('bearer scope, expiry, reinstalls, guest transfer and conflicting upload',async t=>{
   const db=await fresh();t.after(()=>db.close());
-  const a=await member(db),b=await member(db);
+  const a=await member(db),b=await member(db),restricted=await member(db,false,false),child=await member(db,true,true);
   const req={invite:a.invite};
   await assert.rejects(signIn(db,{invite:'a'.repeat(43)},'test',date),{code:401});
   const first=await signIn(db,req,'test',date);
@@ -23,6 +23,8 @@ test('bearer scope, expiry, reinstalls, guest transfer and conflicting upload',a
   const event={eventId:'o.complete',objectiveId:'o',kind:'complete',at:date.toISOString(),score:50};
   const upload={events:[event]};
   await db.exec('SET ROLE soul_api');
+  await assert.rejects(sync(db,restricted.subject,upload),{code:403});
+  await assert.rejects(sync(db,child.subject,upload,claim),{code:403});
   assert.deepEqual(await sync(db,user.subject,upload,claim),upload);
   assert.deepEqual(await sync(db,user.subject,upload,claim),upload);
   assert.deepEqual(await sync(db,user.subject,{events:[{...event,eventId:'new',score:100}]}),upload);
@@ -55,4 +57,6 @@ test('manifest refuses corrupt, incompatible, out-of-order and overwritten relea
   await rollback(db,'2');
   assert.equal((await manifest(db)).version,release.version);
   await assert.rejects(rollback(db,'2'),{code:409});
+  await put({...release,version:'2',previous:release.version});
+  assert.equal((await manifest(db)).version,'2');
 });

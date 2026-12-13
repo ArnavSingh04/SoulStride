@@ -7,6 +7,11 @@ $env:NODE_ENV='production'
 $env:CI='1'
 $env:SS_BUILD="$Build"
 $private=Join-Path $env:LOCALAPPDATA 'SoulStride'
+if($Build -ge 104 -and (Test-Path "$private\rail\origin")){
+  $origin=Get-Content -Raw "$private\rail\origin"
+  if($origin -notmatch '^https://[a-z0-9]+\.execute-api\.ap-southeast-2\.amazonaws\.com$'){throw 'Unexpected staging origin'}
+  $env:EXPO_PUBLIC_API_URL=$origin
+}
 New-Item -ItemType Directory -Force $private | Out-Null
 $env:SS_STORE=Join-Path $private 'preview.p12'
 $secret=Join-Path $private 'preview.dpapi'

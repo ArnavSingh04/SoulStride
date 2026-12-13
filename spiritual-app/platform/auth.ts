@@ -38,6 +38,8 @@ export async function authenticate(db:DB,bearer:string|undefined,now:Date):Promi
 export async function sync(db:DB,subject:string,body:unknown,guest?:string):Promise<ProgressReply>{
   const {events}=progress.parse(body);
   return db.transaction(async tx=>{
+    const {rows:[owner]}=await tx.query('SELECT cloud,managed FROM soul.members WHERE subject=$1 AND active',[subject]);
+    if(!owner?.cloud||(owner.managed&&guest!==undefined))throw new Denied(403);
     if(guest!==undefined){
       const hash=digest(z.uuid().parse(guest));
       await tx.query('INSERT INTO soul.claims VALUES ($1,$2) ON CONFLICT DO NOTHING',[hash,subject]);

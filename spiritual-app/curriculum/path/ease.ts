@@ -98,7 +98,7 @@ export const ease:Objective = {
       goal:'बार-बार पढ़ने और ध्यान टिकने का फ़र्क़ देखो।',
       misconception:'ज़्यादा पन्ने पढ़े तो ध्यान ज़्यादा लगा।',
       scene:'दो बार पूरा पन्ना पढ़ा। पहले वाक्य में क्या था, याद ही नहीं। फ़ोन की स्क्रीन बार-बार चमक रही है।',
-      explanation:'पउड़ी में खूब पढ़ने के मान के साथ नाम सुनने से सहज ही ध्यान लगने की बात है। पहले ਪੜਿ ਪੜਿ और फिर ਸਹਜਿ देखो।',
+      explanation:'पौड़ी में खूब पढ़ने के मान के साथ नाम सुनने से सहज ही ध्यान लगने की बात है। पहले ਪੜਿ ਪੜਿ और फिर ਸਹਜਿ देखो।',
       exercises:[
         ask('words','किन शब्दों में पढ़ना दोहराया गया?','read',
           option('focus','ਸਹਜਿ ਧਿਆਨੁ','यहाँ सहज ही ध्यान टिकने का भाव है।'),
@@ -147,7 +147,7 @@ export const ease:Objective = {
           option('route','A required route for listeners.','The line names no route.'),
           option('image','The scale of the image used for listening.','A great journey comes to mind in a single line.'))
       ],
-      recall:ask('recall','Which word introduces the bath in ten?','first',
+      recall:ask('recall','Which word opens the line about bathing in pauri ten?','first',
         option('first','ਸੁਣਿਐ','It also opens the lines before and after it.'),
         option('read','ਪੜਿ','Find this in the next line.')),
       reflection:'What do you hope will stay with you after a special journey?'
@@ -157,8 +157,8 @@ export const ease:Objective = {
       title:'नक़्शे पर अड़सठ निशान',
       goal:'स्नान के चित्र को सुनने के साथ पढ़ें।',
       misconception:'नाम सुनने से पहले तीर्थों का चक्कर पूरा करना है।',
-      scene:'घर में तीर्थयात्रा की तैयारी है। पउड़ी की गिनती देखकर ख़याल आया कि क्या दर्जनों जगह जाना होगा।',
-      explanation:'यहाँ अड़सठ तीर्थों पर स्नान का चित्र है। छठी पउड़ी की तरह देखें कि स्नान के आस-पास क्या है। यहाँ ਸੁਣਿਐ इतनी बड़ी यात्रा के आध्यात्मिक फल को नाम सुनने से जोड़ता है।',
+      scene:'घर में तीर्थयात्रा की तैयारी है। पौड़ी की गिनती देखकर ख़याल आया कि क्या दर्जनों जगह जाना होगा।',
+      explanation:'यहाँ अड़सठ तीर्थों पर स्नान का चित्र है। छठी पौड़ी की तरह देखें कि स्नान के आस-पास क्या है। यहाँ ਸੁਣਿਐ इतनी बड़ी यात्रा के आध्यात्मिक फल को नाम सुनने से जोड़ता है।',
       exercises:[
         ask('words','कौन से शब्द तीर्थयात्रा याद दिलाते हैं?','bath',
           option('honour','ਪਾਵਹਿ ਮਾਨੁ','मान पढ़ाई वाली पंक्ति में है।'),
@@ -218,7 +218,7 @@ export const ease:Objective = {
       goal:'ਸਹਜਿ ਧਿਆਨੁ में सहजता का भाव समझें।',
       misconception:'एक बार ध्यान भटका तो पूरी बैठक बेकार गई।',
       scene:'पाठ करने बैठे ही थे कि दरवाज़े की घंटी बजी। वापस बैठे मगर मन उसी पार्सल में अटका है।',
-      explanation:'संतोष और ज्ञान के साथ पउड़ी में नाम सुनने से सहज ही ध्यान लगने की बात है। एक अभ्यास यह है कि मन भटकने का पता चले तो आराम से फिर बोलों की ओर लौट आएँ।',
+      explanation:'संतोष और ज्ञान के साथ पौड़ी में नाम सुनने से सहज ही ध्यान लगने की बात है। एक अभ्यास यह है कि मन भटकने का पता चले तो आराम से फिर बोलों की ओर लौट आएँ।',
       exercises:[
         ask('words','सहजता और ध्यान कहाँ मिलते हैं?','ease',
           option('ease','ਸਹਜਿ ਧਿਆਨੁ','यहाँ ध्यान कैसा है, यह भी ज़रूरी है।'),

@@ -111,8 +111,8 @@ export function makeClient(base:string,transport:typeof fetch) {
     async budget(s:Session){return budget(await call('/v1/budget','GET',s))},
     async sync(s:Session,events:ProgressEvent[],guestClaim?:string){
       let all:ProgressEvent[]=[];
-      for(let i=0;i<Math.max(1,events.length);i+=100){
-        const v=await call('/v1/progress','POST',s,{events:events.slice(i,i+100).map(progress)},guestClaim);
+      for(let i=0;i<Math.max(1,events.length);i+=12){
+        const v=await call('/v1/progress','POST',s,{events:events.slice(i,i+12).map(progress)},guestClaim);
         check(object(v)&&Array.isArray(v.events));
         all=v.events.map(progress);
       }

@@ -21,7 +21,11 @@ export async function publish(db:DB,pack:Pack,url:string,remote:Buffer,sha:strin
     const {rows:[current]}=await tx.query("SELECT version FROM soul.channel WHERE channel='preview'");
     const {rows:[prior]}=await tx.query('SELECT digest,url FROM soul.packs WHERE version=$1',[pack.version]);
     if(prior){
-      if(prior.digest!==sha||prior.url!==url||current?.version!==pack.version)throw new Denied(409);
+      if(prior.digest!==sha||prior.url!==url)throw new Denied(409);
+      if(current?.version===pack.version)return;
+      if(current?.version!==pack.previous)throw new Denied(409);
+      // Explicitly re-promote the verified immediate child after an operator rollback.
+      await tx.query("UPDATE soul.channel SET version=$1 WHERE channel='preview' AND version=$2",[pack.version,pack.previous]);
       return;
     }
     if((current?.version??null)!==pack.previous)throw new Denied(409);

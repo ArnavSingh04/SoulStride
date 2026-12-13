@@ -6,8 +6,9 @@ const active='@soulstride:lessons:v1';
 const previousHashes=new Map([
   ['1.0.0','15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d'],
   ['1.1.0','daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a'],
+  ['1.2.0','384045add588686a8e5de9822c05add79b29bad7ca2ae5243f2c34ed693275bf'],
 ]);
-type Pointer={current:string;previous?:string};
+type Pointer={current:string;previous?:string;installedOn?:string};
 async function pointer(store:KV):Promise<Pointer|undefined>{
   const raw=await store.getItem(active);
   if(!raw)return;
@@ -29,6 +30,9 @@ export async function readPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpus):
       const raw=await store.getItem(active+':'+digest);
       if(!raw||await hash(raw)!==digest)continue;
       const pack=JSON.parse(raw);
+      // A new binary supersedes an older downloaded cache. Only an explicit
+      // rollback made on this binary should select its predecessor.
+      if(pack.version===builtIn.previous&&ptr?.installedOn!==builtIn.version)continue;
       if(previousHashes.has(pack.version)&&digest!==previousHashes.get(pack.version))continue;
       if(compatible(pack,builtIn,corpus))return pack;
     }catch{continue}
@@ -60,6 +64,6 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
   await store.setItem(manifestKey,manifest.sha256);
   await store.setItem(key,raw);
   if(await store.getItem(key)!==raw)throw Error('write');
-  await store.setItem(active,JSON.stringify({current:manifest.sha256,previous:old?.current}));
+  await store.setItem(active,JSON.stringify({current:manifest.sha256,previous:old?.current,installedOn:builtIn.version}));
   return pack;
 }

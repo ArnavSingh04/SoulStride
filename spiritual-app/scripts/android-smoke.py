@@ -245,17 +245,32 @@ def editions():
             shell('cmd','connectivity','airplane-mode','disable')
             shell('svc','wifi','enable')
             shell('svc','data','enable')
+            for _ in range(12):
+                if 'Active default network: none' not in shell('dumpsys','connectivity'):
+                    break
+                time.sleep(1)
             tap('tab-settings')
             tap('edition')
             tap('edition-url')
             # Strictly matched characters above. No URL in shell history, subprocess arguments or stdout.
-            subprocess.run(['adb','-s',serial,'shell','sh'],input=("input text '"+link+"'\n").encode(),
-                           stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=65,check=True)
+            # Pace keyboard events so Android doesn't drop input under emulator load.
+            script=''.join("input text '"+link[i:i+22]+"'\nsleep 0.22\n" for i in range(0,len(link),22))
+            subprocess.run(['adb','-s',serial,'shell','sh'],input=script.encode(),
+                           stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=120,check=True)
             time.sleep(1)
             if 'mInputShown=true' in shell('dumpsys','input_method'):
                 shell('input','keyevent','KEYCODE_BACK')
+            field=find('edition-url')[0]
+            print('Private input length',len(field.get('text','')),'expected',len(link),flush=True)
+            assert len(field.get('text',''))==len(link),'Keyboard dropped input'
             tap('install-lessons')
-            time.sleep(4)
+            for _ in range(8):
+                time.sleep(1)
+                texts=[n.get('text','') for n in screen()]
+                result=next((label for label in ('Lessons updated','Update unavailable','These lessons are already installed') if any(t.startswith(label) for t in texts)),None)
+                if result:
+                    print('Device:',result,flush=True)
+                    break
         finally:
             shell('cmd','connectivity','airplane-mode','enable')
             shell('svc','wifi','disable')
