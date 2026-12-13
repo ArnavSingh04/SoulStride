@@ -81,4 +81,8 @@ const passages:Passage[]=ends.map((end,i)=>{
     en:'Japji Sahib · Pauri '+i,hi:'जपुजी साहिब · पौड़ी '+i,pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ '+i}};
 });
 
-export const corpus: Corpus = { editions, lines, passages, prayers };
+// This exact So Dar group is already in the trusted Rehras projection.
+// Keep its own anchors distinct from the similar words in Japji pauri 27.
+const door:Passage={id:'group.4CW',lineIds:RHRS.slice(12,36),
+  title:{en:'So Dar · Raag Aasaa',hi:'सो दर · राग आसा',pa:'ਸੋ ਦਰੁ · ਰਾਗੁ ਆਸਾ'}};
+export const corpus: Corpus = { editions, lines, passages:[...passages,door], prayers };

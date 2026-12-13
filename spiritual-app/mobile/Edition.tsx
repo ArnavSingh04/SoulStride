@@ -21,7 +21,7 @@ export function Edition({version,apply}:{version:string;apply:(link:string)=>Pro
   };
   const label=t('Private lesson link','पाठ का निजी लिंक','ਪਾਠ ਦਾ ਨਿੱਜੀ ਲਿੰਕ');
   return <>
-    <Row id="edition" icon="download-outline" label={t('Lesson updates','पाठ अपडेट करें','ਪਾਠ ਅੱਪਡੇਟ ਕਰੋ')} detail={'Japji Sahib · '+version}
+    <Row id="edition" icon="download-outline" label={t('Lesson updates','पाठ अपडेट करें','ਪਾਠ ਅੱਪਡੇਟ ਕਰੋ')} detail={t('Course','कोर्स','ਕੋਰਸ')+' · '+version}
       action={()=>{if(!busy){expand(!expanded);edit('');show('')}}}/>
     {expanded&&<Panel>
       <T>{t('Paste a family update link. Lessons change for everyone on this device. Progress stays saved.','परिवार के लिए मिला लिंक चिपकाएँ। इस डिवाइस पर सभी के पाठ बदलेंगे। प्रगति सुरक्षित रहेगी।','ਪਰਿਵਾਰ ਲਈ ਮਿਲਿਆ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਸਾਰਿਆਂ ਦੇ ਪਾਠ ਬਦਲਣਗੇ। ਤਰੱਕੀ ਸੁਰੱਖਿਅਤ ਰਹੇਗੀ।')}</T>

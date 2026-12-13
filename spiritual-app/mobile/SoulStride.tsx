@@ -66,7 +66,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   useEffect(()=>listenReminders((owner,id)=>{if(owner===scope)reminder.current(id)}),[scope]);
   const [result,showResult]=useState('');
   const scroll=useRef<ScrollView>(null);
-  const {height}=useWindowDimensions();
+  const {height,fontScale,width}=useWindowDimensions();
+  const compact=height/fontScale<595;
   const go=(to:Page)=>navigate(prev=>[...prev,to]);
   const replace=(to:Page)=>navigate([to]);
   const pop=useCallback(()=>{
@@ -116,6 +117,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const stageTitle=t('Life stage','जीवन का पड़ाव','ਜ਼ਿੰਦਗੀ ਦਾ ਪੜਾਅ');
   const course=t('Sri Guru Granth Sahib Ji','श्री गुरु ग्रंथ साहिब जी','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ');
   const japji=t('Japji Sahib','जपुजी साहिब','ਜਪੁਜੀ ਸਾਹਿਬ');
+  const soDar=t('So Dar','सो दर','ਸੋ ਦਰੁ');
+  const pathTitle=list.some(o=>o.passageId==='group.4CW')?japji+' · '+soDar:japji;
   const resume=t('Resume lesson','आगे सीखें','ਅੱਗੇ ਸਿੱਖੋ');
   const review=t('Review','दोहराएँ','ਦੁਹਰਾਓ');
   const startLabel=t('Start lesson','पाठ शुरू करें','ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ');
@@ -124,7 +127,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const label=(o:Objective)=>s.step?.id===o.id?resume:due?.id===o.id?review:s.done[o.id]?replay:startLabel;
   const brand=<View style={{flexDirection:'row',alignItems:'center',gap:10}}>
     <Image accessible={false} source={require('../assets/dawn.png')} style={{width:36,height:36,borderRadius:12}}/>
-    <T size={23} heading>SoulStride</T>
+    <T size={width/fontScale<265?18:23} heading>SoulStride</T>
   </View>;
   const row=(o:Objective,shortcut=false)=>{
     const v=variantFor(o,current)!;
@@ -143,8 +146,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const content=()=>{
     switch(page){
       case 'language':return <>
-        {!s.ready&&<Dawn height={Math.min(196,height*.22)}/>}
-        <T heading size={30}>{s.ready?ui.language:'Choose your language'}</T>
+        {!s.ready&&!compact&&<Dawn height={Math.min(196,height*.22)}/>}
+        <T heading size={compact?26:30}>{s.ready?ui.language:'Choose your language'}</T>
         {!s.ready&&<T color={p.soft} size={16}>भाषा चुनें   ·   ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</T>}
         {locales.map(l=><Row id={'lang-'+l} key={l} badge={{en:'A',hi:'अ',pa:'ਅ'}[l]} chosen={s.locale===l} label={languages[l]} action={()=>pick({locale:l},'stage')}/>)}
       </>;
@@ -158,18 +161,18 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         <T heading size={30}>{t('Your first course','आपका पहला कोर्स','ਤੁਹਾਡਾ ਪਹਿਲਾ ਕੋਰਸ')}</T>
         <Panel>
           <Dawn height={125}/>
-          <Label>{course}</Label><T size={26} heading>{japji}</T>
+          <Label>{course}</Label><T size={26} heading>{pathTitle}</T>
           <T color={p.soft}>{t('Short lessons, ready offline. Start with a story from Pauri 28.','छोटे पाठ ऑफ़लाइन भी पढ़ें। शुरुआत पौड़ी २८ की एक कहानी से करें।','ਛੋਟੇ ਪਾਠ ਔਫਲਾਈਨ ਵੀ ਪੜ੍ਹੋ। ਪਉੜੀ ੨੮ ਦੀ ਕਹਾਣੀ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।')}</T>
         </Panel>{goal}
         <Button label={t('Choose this course','यह कोर्स चुनें','ਇਹ ਕੋਰਸ ਚੁਣੋ')} id="course" action={async()=>{if(await save({...s,ready:true}))replace('home')}}/>
       </>;
       case 'home':return <>
-        <Dawn height={Math.min(142,height*.17)}/>
+        {!compact&&<Dawn height={Math.min(142,height*.17)}/>}
         <Label>{passage(featured.passageId)?.title[lang]}   ·   {ui.ang} {featured.ang}{endAng&&endAng!==featured.ang?'–'+endAng:''}</Label>
-        <T heading size={29}>{lead.title}</T>
+        <T heading size={compact?26:29}>{lead.title}</T>
         <T color={p.soft} size={16}>{lead.goal}</T>
         <Button id="start" label={label(featured)} action={()=>launch(featured,s.step?.review??due?.id===featured.id)}/>
-        <Row icon="checkmark-circle-outline" id="progress" label={done+' / '+list.length+' '+t('lessons complete','पाठ पूरे','ਪਾਠ ਪੂਰੇ')} detail={japji+'   ·   '+(done*25)+' XP'} action={()=>replace('learn')}/>
+        <Row icon="checkmark-circle-outline" id="progress" label={done+' / '+list.length+' '+t('lessons complete','पाठ पूरे','ਪਾਠ ਪੂਰੇ')} detail={pathTitle+'   ·   '+(done*25)+' XP'} action={()=>replace('learn')}/>
         {next&&<Row icon="calendar-outline" label={corpus.prayers.find(x=>x.id===next.slot.prayer)?.title[lang]??next.slot.prayer} detail={next.date.toLocaleDateString(lang)+' · '+clock(next.slot)} action={()=>reminder.current(next.slot.id)}/>}
         {s.lastLine&&<Row icon="bookmark-outline" label={t('Continue reading','पढ़ना जारी रखें','ਅੱਗੇ ਪੜ੍ਹੋ')} detail={s.lastLine} action={()=>openTarget(s.lastSequence?resumeReading(s,s.lastSequence,false,s.lastOccurrence):locate(s.lastLine!))}/>}
         <Row id="guide" icon="chatbubbles-outline" label={t('Spiritual Guide','आध्यात्मिक मार्गदर्शन','ਆਤਮਕ ਮਾਰਗਦਰਸ਼ਨ')} action={()=>go('guide')}/>
@@ -180,19 +183,20 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         const parts=[
           [0,7,t('Opening – 7','आरंभ – ७','ਆਰੰਭ – ੭')],
           [8,15,'8 – 15'],[16,23,'16 – 23'],[24,31,'24 – 31'],
-          [32,39,t('32 – Salok','३२ – सलोक','੩੨ – ਸਲੋਕ')]
+          [32,39,t('32 – Salok','३२ – सलोक','੩੨ – ਸਲੋਕ')],
+          [40,40,soDar]
         ] as const;
         const sections=parts.map(([first,last,title])=>({first,title,items:list.filter(o=>{
-          const number=o.passageId==='japji.salok'?39:Number(o.passageId.split('.')[1])||0;
+          const number=o.passageId==='group.4CW'?40:o.passageId==='japji.salok'?39:Number(o.passageId.split('.')[1])||0;
           return number>=first&&number<=last;
         })})).filter(x=>x.items.length);
         const selected=sections.find(x=>x.first===section)??sections.find(x=>x.items.includes(featured))??sections[0];
         return <>
         <Label>{course}</Label>
-        <T heading size={32}>{japji}</T>
+        <T heading size={32}>{pathTitle}</T>
         <T color={p.soft}>{done} / {list.length} {doneText}</T>
         {recent&&<><Label>{t('Last completed','पिछला पूरा पाठ','ਪਿਛਲਾ ਪੂਰਾ ਕੀਤਾ ਪਾਠ')}</Label>{row(recent,true)}</>}
-        <Label>{t('Browse pauris','पौड़ियाँ देखें','ਪਉੜੀਆਂ ਵੇਖੋ')}</Label>
+        <Label>{t('Browse sections','भाग देखें','ਭਾਗ ਵੇਖੋ')}</Label>
         <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>
           {sections.map(x=><Chip key={x.first} id={'section-'+x.first} label={x.title} chosen={x===selected} action={()=>pickSection(x.first)}/>)}
         </View>

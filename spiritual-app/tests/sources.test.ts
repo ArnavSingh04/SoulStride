@@ -95,8 +95,13 @@ test('four complete paaths resolve by ID and retain mixed-source provenance',()=
     assert.equal(new Set(p.lineIds).size,p.lineIds.length);
   }
   const [japji,jaap,sukhmani,rehraas]=corpus.prayers;
-  assert.deepEqual(corpus.passages.flatMap(p=>p.lineIds),japji.lineIds);
-  assert.equal(corpus.passages.length,40);
+  const japjiPassages=corpus.passages.filter(p=>p.id.startsWith('japji.'));
+  assert.deepEqual(japjiPassages.flatMap(p=>p.lineIds),japji.lineIds);
+  assert.equal(japjiPassages.length,40);
+  const door=corpus.passages.find(p=>p.id==='group.4CW')!;
+  assert.deepEqual(door.lineIds,getPassage('sg.8.9ANB')!.lineIds);
+  assert.equal(door.lineIds.at(-1),'sg.9.K69L');
+  assert.ok(door.lineIds.every(id=>lineById(id)?.edition==='ss-sggs-1'));
   assert.ok(jaap.lineIds.every(id=>lineById(id)?.ang===undefined && id.startsWith('dg.')));
   const endings=jaap.lineIds.map(id=>lineById(id)?.original.match(/॥([੦-੯]+)॥$/)?.[1])
     .filter(Boolean).map(str=>Number(str!.replace(/[੦-੯]/g,d=>String(d.charCodeAt(0)-0x0a66))));
