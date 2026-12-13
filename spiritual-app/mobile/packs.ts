@@ -7,6 +7,7 @@ const previousHashes=new Map([
   ['1.0.0','15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d'],
   ['1.1.0','daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a'],
   ['1.2.0','384045add588686a8e5de9822c05add79b29bad7ca2ae5243f2c34ed693275bf'],
+  ['1.3.0','f57dfdacd2bdbd6dad96fe11d21bf953f90e9171506fa2835baf54a5dc58a86e'],
 ]);
 type Pointer={current:string;previous?:string;installedOn?:string};
 async function pointer(store:KV):Promise<Pointer|undefined>{

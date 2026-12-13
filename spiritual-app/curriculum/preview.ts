@@ -4,12 +4,10 @@ import { resolve } from 'node:path';
 import { locales, stages } from '../shared/v1';
 import type { Exercise, Objective, Variant } from '../shared/v1';
 import { corpus } from '../sources';
-import { opening } from './opening';
+import { pack } from '../mobile/content';
 import { validateObjectives } from './validate';
-import { win } from './win';
-import { path } from './path';
 
-const all = [...opening,...path,win];
+const all = pack.objectives;
 const issues=validateObjectives(all,corpus.lines,corpus.passages);
 const labels = {child:'Independent reader', teen:'Teen', young:'Young adult', adult:'Work and care'};
 const languages = {en:'English', hi:'हिन्दी', pa:'ਪੰਜਾਬੀ'};

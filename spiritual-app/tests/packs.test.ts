@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
 import {strict as a} from 'node:assert';
 import {installPack,readPack} from '../mobile/packs';
 import {downloadEdition,releaseHash} from '../mobile/updates';
@@ -32,21 +33,33 @@ test('bound pack rejects corrupted and incompatible updates, falls back or rolls
   a.equal(await load(),pack);
   const prior={...pack,version:'1.0.0',previous:null,objectives:pack.objectives.filter(o=>['japji.mool','japji.time','japji.28'].includes(o.id))};
   a.equal(await hash(JSON.stringify(prior)),'15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d');
-  const family={...pack,version:'1.1.0',previous:prior.version,objectives:pack.objectives.filter(o=>['japji.opening','japji.1','japji.2','japji.3','japji.28'].includes(o.passageId))};
+  const family={...pack,version:'1.1.0',previous:prior.version,objectives:pack.objectives.filter(o=>['japji.opening','japji.1','japji.2','japji.3'].includes(o.passageId)||o.id==='japji.28')};
   a.equal(await hash(JSON.stringify(family)),'daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a');
   await a.rejects(apply(prior));
   await a.rejects(apply({...family,objectives:prior.objectives}),/unknown rollback/);
-  const seven={...pack,version:'1.2.0',previous:family.version,objectives:pack.objectives.filter(o=>/^japji\.(opening|[1-7]|28)$/.test(o.passageId))};
-  a.equal(await hash(JSON.stringify(seven)),'384045add588686a8e5de9822c05add79b29bad7ca2ae5243f2c34ed693275bf');
-  await apply(seven);
-  a.deepEqual(await load(),seven);
+  // Every historical objective must preserve its identity and the exact released content.
+  const ledger=JSON.parse(readFileSync('curriculum/ledger.json','utf8')) as {
+    objectives:{id:string;firstPublished:string}[];published:{version:string;sha256:string}[]};
+  const ids=new Set<string>();
+  let previous:string|null=null;
+  for(const {version,sha256} of ledger.published){
+    ledger.objectives.filter(x=>x.firstPublished===version).forEach(x=>ids.add(x.id));
+    const old:typeof pack={...pack,version,previous,objectives:pack.objectives.filter(o=>ids.has(o.id))};
+    a.equal(await hash(JSON.stringify(old)),sha256,version);
+    if(version===pack.previous){
+      await apply(old);
+      a.deepEqual(await load(),old);
+    }
+    previous=version;
+  }
+  a.equal((await load()).version,pack.previous);
   const pointer=JSON.parse(files.get('@soulstride:lessons:v1')!);
   files.set('@soulstride:lessons:v1',JSON.stringify({current:pointer.current}));
   a.equal((await load()).version,pack.version);
   files.set('@soulstride:lessons:v1',JSON.stringify(pointer));
   await apply(pack);
   a.deepEqual(await load(),pack);
-  const snapshot={...pack,version:'1.8.0',previous:'1.7.0'};
+  const snapshot={...pack,version:'1.98.0',previous:'1.97.0'};
   const raw=JSON.stringify(snapshot),sum=await hash(raw);
   const link='https://d6w0lpuwq0qbh.cloudfront.net/preview/v1/'+sum+'.json?Expires=1999999999&Signature='+'a'.repeat(344)+'&Key-Pair-Id=EXAMPLE1';
   a.throws(()=>releaseHash(link.replace('.net/','.net.invalid/')));
