@@ -41,3 +41,19 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 80 · group.K2W · 1844–1858
 
 `siree.80` spans `sg.45.4EZ1` to `sg.45.475N`. Heading 1844. The opening distinction of those oriented to the Guru returns as an inner dwelling at 1856. Between them sit remembrance at the pause (1848–1849), the sounds bhau and bhaau in one line (1850), holy company, and the Giver of all at 1854. Keep fear of birth and death and loving devotion to Gopal precise. The sound exercise is specific to this line. Applying it to everyday motivation need never deny ordinary fears.
+
+## 81 · group.UUS · 1859–1877
+
+`siree.81` spans `sg.46.LZ8L` to `sg.46.CNNC`. Heading 1859. Inner light precedes the first bright face (1861–1862). The pause anchors peace in the Guru’s Word and service (1864–1865). The image returns beside grace (1868), then anger, greed and pride fall away (1869). The plural form near the end at 1875 appears with remembering virtues here and hereafter. Read honour and transformation, never complexion or a demand to smile. The treasure is Naam at 1866 and 1870. Other practices in 1868 deserve separate study.
+
+## 82 · group.YYN · 1878–1892
+
+`siree.82` spans `sg.46.Q570` to `sg.46.27G6`. Heading 1878. The opening treasure of the Word leads to the pause’s refuge and one Naam (1882–1883). The ocean of qualities and the sovereign above rulers (1884–1886) are followed by a direct address to the One as the honour of those without honour (1888–1889). Follow the change of scale and voice. The final stanza praises protection and forgiveness. No station, wealth or protection can be promised by these exercises.
+
+## 83 · group.4FH · 1893–1911
+
+`siree.83` spans `sg.46.7XX8` to `sg.47.V2YQ`. Heading 1893. The first stanza speaks of union with the One present in all. The pause invites friendship with Prabh against attachment to Maya (1898–1899). Sakhaa returns in 1901 and 1908. Attend to seeing and hearing (1910) and the startling care even of the ungrateful at 1911. Read asking and receiving amid these qualities. Neither getting every wish nor accepting mistreatment follows. Human friendship is a limited analogy.
+
+## 84 · group.XNX · 1912–1926
+
+`siree.84` spans `sg.47.FB19` to `sg.47.G68H`. Heading 1912. The gifts and boundless light within (1913–1914) lead to remembrance in the heart and refuge at the pause (1916–1917). Read jewels, wealth and kin as unreliable ultimate shelter in the light of that pause. The One within and without is perceived as distant (1921), with craving and ego close by (1922). End on the prayer to remember Naam (1926). The strong polemic is neither a label for others nor cause to abandon family.
