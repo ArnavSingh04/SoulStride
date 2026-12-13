@@ -73,7 +73,7 @@ export const taste:Chapter={
   stories:{
     child:{
       title:['The orange slice','संतरे की फाँक','ਸੰਤਰੇ ਦੀ ਫਾੜੀ'],
-      scene:['Your cousin says the orange is sour. You are drawing its taste for a class book. A slice is still on your plate.',
+      scene:['Your sister says the orange is sour. You are drawing its taste for a class book. A slice is still on your plate.',
         'बहन कहती है संतरा खट्टा है। कक्षा की किताब के लिए तुम्हें उसका स्वाद चित्र में दिखाना है। थाली में एक फाँक बची है।',
         'ਭੈਣ ਆਖਦੀ ਹੈ ਸੰਤਰਾ ਖੱਟਾ ਹੈ। ਜਮਾਤ ਦੀ ਕਿਤਾਬ ਲਈ ਤੁਸੀਂ ਉਹਦਾ ਸੁਆਦ ਤਸਵੀਰ ਵਿਚ ਦਿਖਾਉਣਾ ਹੈ। ਥਾਲੀ ਵਿਚ ਇਕ ਫਾੜੀ ਪਈ ਹੈ।'],
       explanation:['Guru Amar Das Ji asks what we miss when we do things without understanding. Think of a taste. Someone can help you name it. Finding it yourself is another step. The shabad uses this picture for Naam, remembering the One.',
@@ -81,7 +81,7 @@ export const taste:Chapter={
         'ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਪੁੱਛਦੇ ਹਨ, ਬਿਨਾਂ ਸਮਝੇ ਕੰਮ ਕਰੀਏ ਤਾਂ ਕੀ ਰਹਿ ਜਾਂਦਾ ਹੈ? ਕੋਈ ਸੁਆਦ ਦਾ ਨਾਂ ਦੱਸ ਸਕਦਾ ਹੈ। ਆਪ ਜਾਣਨਾ ਇਕ ਹੋਰ ਕਦਮ ਹੈ। ਇੱਥੇ ਨਾਮ ਯਾਨੀ ਉਸ ਇਕ ਦੀ ਯਾਦ ਲਈ ਇਹ ਤਸਵੀਰ ਹੈ।'],
       decision:[['Which drawing can you call your own taste test?',
         'किस चित्र को अपने स्वाद की जाँच कह सकते हो?','ਕਿਹੜੀ ਤਸਵੀਰ ਨੂੰ ਆਪਣੇ ਸੁਆਦ ਦੀ ਪਰਖ ਆਖ ਸਕਦੇ ਹੋ?'],'face',
-        ['cousin',['Draw your cousin’s sour face.','बहन का खट्टा मुँह बनाऊँ।','ਭੈਣ ਦਾ ਖੱਟਾ ਮੂੰਹ ਬਣਾਵਾਂ।'],
+        ['cousin',['Draw my sister’s sour face.','बहन का खट्टा मुँह बनाऊँ।','ਭੈਣ ਦਾ ਖੱਟਾ ਮੂੰਹ ਬਣਾਵਾਂ।'],
           ['That shows what she tasted. What about your slice?',
             'उसका स्वाद दिख गया। तुम्हारी फाँक का क्या?','ਉਹਦਾ ਸੁਆਦ ਦਿਸ ਗਿਆ। ਤੁਹਾਡੀ ਫਾੜੀ ਦਾ ਕੀ?']],
         ['face',['Draw my face as I try the slice.','चखते वक़्त अपना चेहरा बनाऊँ।','ਚੱਖਦੇ ਵੇਲੇ ਆਪਣਾ ਮੂੰਹ ਬਣਾਵਾਂ।'],
@@ -151,8 +151,8 @@ export const taste:Chapter={
       explanation:['Guru Amar Das Ji links understanding with tasting and calls Naam a gift. You can describe your own mornings and offer company. You cannot determine what that company will feel like for him.',
         'गुरु अमर दास जी समझ को चखने से जोड़ते हैं और नाम को दात कहते हैं। अपनी सुबह की बात करके साथ दे सकते हैं। उन्हें कैसा लगेगा, यह तय नहीं कर सकते।',
         'ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਸਮਝ ਨੂੰ ਚੱਖਣ ਨਾਲ ਜੋੜਦੇ ਹਨ ਤੇ ਨਾਮ ਨੂੰ ਦਾਤ ਆਖਦੇ ਹਨ। ਆਪਣੀ ਸਵੇਰ ਦੀ ਗੱਲ ਕਰ ਕੇ ਸਾਥ ਦੇ ਸਕਦੇ ਹੋ। ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਲੱਗੇਗਾ ਇਹ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦੇ।'],
-      decision:[['Which invitation leaves his experience open?',
-        'किस न्योते में उनका अनुभव खुला रहता है?','ਕਿਹੜੇ ਸੱਦੇ ਵਿਚ ਉਨ੍ਹਾਂ ਦਾ ਤਜਰਬਾ ਖੁੱਲ੍ਹਾ ਰਹਿੰਦਾ ਹੈ?'],'ask',
+      decision:[['Which invitation lets him try the practice without predicting how he will feel?',
+        'उन्हें कैसा लगेगा यह तय किए बिना साथ अभ्यास का न्योता कैसे दें?','ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਲੱਗੇਗਾ ਇਹ ਤੈਅ ਕੀਤੇ ਬਿਨਾਂ ਰਲ ਕੇ ਅਭਿਆਸ ਦਾ ਸੱਦਾ ਕਿਵੇਂ ਦਈਏ?'],'ask',
         ['same',['“Sit with me and you’ll feel my peace.”','“साथ बैठिए, मेरा सुकून आपको भी मिलेगा।”','“ਨਾਲ ਬੈਠੋ, ਮੇਰਾ ਸਕੂਨ ਤੁਹਾਨੂੰ ਵੀ ਮਿਲੇਗਾ।”'],
           ['Sharing peace is a kind wish. Here you promise a particular result.',
             'सुकून बाँटना अच्छी इच्छा है। यहाँ एक ख़ास नतीजे का वादा है।',
