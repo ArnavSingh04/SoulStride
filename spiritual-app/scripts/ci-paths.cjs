@@ -3,14 +3,14 @@ const {appendFileSync}=require('node:fs');
 function checks(files,all=false){
   const app=files.filter(f=>f.startsWith('spiritual-app/')).map(f=>f.slice('spiritual-app/'.length));
   const changed=re=>all||app.some(f=>re.test(f));
-  const native=changed(/^(?:package(-lock)?\.json|app\.config\.js|app\.json|eas\.json|android\/|plugins\/|patches\/)/);
-  const mobile=native||changed(/^(app|mobile|shared|assets)\/|^(metro|babel)\.config|^scripts\/android-smoke\.py$/);
+  const native=changed(/^(?:package(-lock)?\.json|app\.config\.js|app\.json|eas\.json|android\/|modules\/|plugins\/|patches\/)/);
+  const mobile=native||changed(/^(app|mobile|shared|assets|curriculum|sources)\/|^(metro|babel)\.config|^scripts\/(?:android-smoke\.py|course\.ts|content\.ts|fixture[-_]\w+\.(?:py|cjs)|local-preview\.ps1)$/);
   return {
     native,
     mobile,
     sources:changed(/^sources\//),
-    platform:changed(/^(platform|sources|shared)\//),
-    bench:changed(/^(bench|sources)\//)
+    platform:changed(/^(platform|sources|shared|curriculum)\//),
+    bench:changed(/^(bench|sources|modules|mobile\/live)\//)
   };
 }
 module.exports={checks};

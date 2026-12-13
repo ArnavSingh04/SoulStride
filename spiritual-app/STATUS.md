@@ -2,12 +2,12 @@
 
 Updated 13 December 2026 in Sydney. Baseline `ca99d9e24202e006ec8f976ebdcbf1a6a33d11bc`. The integration lead owns shared/v1.ts, manifests, curriculum/ledger.json and releases. Keep the local prompt pack untracked. No store release or legacy writes. [Operator guide and hashes](OPERATIONS.md) · [emulator evidence](evidence/README.md) · [curriculum ledger](curriculum/ledger.json).
 
-## Overnight checkpoint · 14 December, 00:16 AEDT
+## Overnight checkpoint · 14 December, 00:53 AEDT
 
 - Run from 23:08 AEDT to a target near 04:09 AEDT. Preview engineering branch `codex/soulstride-overnight-20261213-a` began at `1922578`. Lead owns shared contracts, builds, integration and staging. Separate reader, curriculum and retrieval worktrees. Original checkout, private 108, its signing pair and the old channel are intact.
-- 109 is an internal audio-fixture exercise, **never distribute**. Headless 360 × 640 Android passed setup, a wrong answer, return from a passage, force-stop, correction and 25 XP. Pauri 12 retained after resize. Closing jump exposed a measured-list bug. Integrate `6392690` and retest. Native local decoder ran a 90 s licensed clip with 87 windows. First candidate at 5 s. No live microphone, payment or real-world validation. A separate 108 upgrade device retains 50 XP and two routine slots.
-- 70 lessons through `sg.12.9B0E`, 840 variants, next `sg.12.EJU3`. 2.0.0 has 265 verified staged objects including its manifest. v1.8.0 is unchanged. Railway now has additive tables and a complete staged 60,555-occurrence Guide index. Original retrieval top three 28/32, unannotated 4/12. Both releases await activation. Alias v3 and pilot remain live, rollback package and encrypted database archive verified.
-- Next inspect the permissions change set, test a separate version before moving the alias, integrate Sohila and reader corrections and capture a second pass. Check `C:/ss1312/RUN.md`, operator logs, git and actual stack status before resuming. Reuse the existing embedding cache.
+- 109 and 110 are internal fixture exercises. **Never distribute.** Headless 360 × 640 Android passed setup, wrong choice and correction, passage return, force-stop and 25 XP. 110 fixed the closing jump. All four prayers opened, the Ang boundary worked both ways and the 500-node trial rendered. An actual reminder delivered and opened Jaap after app restart. Separate offline 108 upgrade device retains 50 XP, two slots, a bookmark and position.
+- Staging holds 77 lessons through `sg.13.VTX4` with 924 variants. See the ledger for the precise boundary. 2.1.0 has 277 verified objects including its manifest. 1.8.0 is unchanged. Additive tables and a complete 60,555-occurrence Guide index are active in Railway. Original retrieval top three 28/32, unannotated 4/12. Staging API alias v3 still serves old clients. Direct v5 passed compatibility but hosted answer quality needs work. Prior version and encrypted database archive checked.
+- Soak in progress on the dedicated 110 lab device, 60 minutes of repeated licensed audio, no microphone access. Next verify new hosted generation, visual fixes, progress migration and staging access on the signed build. Check operator notes, Git and actual stack before resuming. Reuse the existing embedding cache.
 
 ## Verified baseline
 

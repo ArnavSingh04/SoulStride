@@ -27,12 +27,10 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
   const reference=ang+' '+entry.ang+(last&&last!==entry.ang?'–'+last:'');
   return <View style={{gap:8}}>
     <T size={14} color={p.action} heavy>{entry.chapter[lang]} · {reference}</T>
-    <View style={{paddingLeft:14,borderLeftWidth:3,borderColor:p.action,gap:12}}>
+    <View style={{paddingLeft:14,borderLeftWidth:3,borderColor:p.action,gap:8}}>
       {lines.slice(0,lastShown).map(line=>line&&<Layers key={line.id} line={line} s={s}/>)}
-      <T size={13} color={p.soft}>{authorName(entry.author,lang)}</T>
-      {s.meaning&&lines.some(l=>l?.meanings?.[s.language])&&<T size={12} color={p.soft}>
-        {t('SoulStride · provisional reading notes','SoulStride · आरंभिक भाव','SoulStride · ਮੁੱਢਲੇ ਭਾਵ')}
-      </T>}
+      <T size={13} color={p.soft}>{authorName(entry.author,lang)}{s.meaning&&lines.some(l=>l?.meanings?.[s.language])?
+        t(' · Provisional notes',' · आरंभिक भाव',' · ਮੁੱਢਲੇ ਭਾਵ'):''}</T>
     </View>
     {long&&!expanded&&!all&&<Link id="show-lines" icon="chevron-down" label={t('Show all ','सभी पंक्तियाँ दिखाएँ · ','ਸਾਰੀਆਂ ਪੰਕਤੀਆਂ ਵੇਖੋ · ')+lines.length+t(' lines','','')} action={()=>expand(true)}/>}
     {all&&<View style={{alignItems:'flex-start'}}>
@@ -124,7 +122,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       <Aa onPress={openAa}/>
     </View>
     <Divider inset={0}/>
-    <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{padding:18,gap:14,paddingBottom:22}}>
+    <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{padding:18,gap:explain?11:14,paddingBottom:22}}>
       {scene&&<>
         <T color={p.action} size={14} heavy>{entry.chapter[lang]}</T>
         {first&&fontScale<=1.3&&height>520&&<StoryMark stage={v.stage}/>}

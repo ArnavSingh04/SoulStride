@@ -208,7 +208,7 @@ class TestPhone:
         o=next(x for x in course['objectives'] if x['id']==ident)
         return next(v for v in o['variants'] if v['locale']==lang and v['stage']==stage)
 
-    def starter(self):
+    def starter(self,ed=None):
         v=self.lesson('japji.28')
         self.tap('tab-learn')
         self.capture('path-new')
@@ -231,6 +231,7 @@ class TestPhone:
         self.capture('from-lesson')
         self.tap('reader-back')
         self.visible(v['exercises'][0]['prompt'])
+        if ed:ed.mode='outage'
         self.launch('continue')
         self.tap('continue')
         self.visible(v['exercises'][0]['prompt'])
@@ -246,6 +247,87 @@ class TestPhone:
         self.capture('path-next')
         self.tap('tab-home')
         self.check_progress(25)
+        if ed:ed.mode='ok'
+
+    def set_clock(self,hour,minute):
+        self.tap('routine-time')
+        self.tap('toggle_mode')
+        for ident,value in [('input_hour',hour),('input_minute',minute)]:
+            self.tap(ident)
+            self.key('MOVE_END')
+            self.key('DEL')
+            self.key('DEL')
+            self.text(f'{value:02d}')
+        if self.match(self.screen(),'button1') is None:self.key('BACK')
+        self.tap('button1')
+        self.visible(f'{hour:02d}:{minute:02d}')
+
+    def routine(self):
+        self.tap('tab-routine')
+        self.capture('routine-empty')
+        for i,paath in enumerate(PRAYERS):
+            self.tap('add-slot')
+            self.tap('choose-paath')
+            if i==0:self.capture('routine-picker')
+            self.tap('use-'+paath,True)
+            self.tap('save-slot',True)
+            self.find('slot-'+str(i),True)
+            if i==0:
+                self.tap('done-0')
+                assert 'Undo' in label(self.find('done-0'))
+                self.capture('routine-check')
+                self.tap('done-0')
+                assert 'Mark complete' in label(self.find('done-0'))
+                self.tap('edit-0')
+                self.set_clock(6,30)
+                self.tap('save-slot',True)
+                assert '06:30' in label(self.find('slot-0'))
+        self.tap('add-slot')
+        self.set_clock(19,15)
+        self.tap('save-slot',True)
+        extra=label(self.find('slot-4',True))
+        assert 'Japji Sahib' in extra and '19:15' in extra
+        self.capture('routine-two')
+        self.tap('edit-4',True)
+        self.tap('remove-slot',True)
+        self.tap('confirm-remove')
+        self.find('slot-3',True)
+        self.swipe(scale=.25)
+        assert self.match(self.screen(),'slot-4') is None
+        self.capture('routine-deleted')
+        self.tap('tab-home')
+
+    def connectivity(self,ed):
+        assert ('corrupt-manifest','objects') in ed.events
+        self.tap('settings')
+        item=self.find('check-course',True)
+        assert 'Offline' in label(item)
+        self.capture('bad-edition')
+        ed.mode='ok'
+        self.tap('check-course')
+        self.visible('Current')
+        self.tap('back')
+        self.starter(ed)
+        self.tap('tab-reader')
+        ed.mode='missing'
+        self.jump(889)
+        self.find('Try again')
+        self.capture('missing-chunk')
+        ed.mode='damaged'
+        self.tap('Try again')
+        self.find('Try again')
+        self.capture('bad-chunk')
+        ed.mode='slow'
+        self.tap('Try again')
+        self.capture('waiting',False)
+        self.find('reader-line-889-1',tries=10)
+        self.capture('recovered')
+        self.tap('reader-back')
+        self.tap('tab-home')
+        self.check_progress(25)
+        ed.mode='expired'
+        self.staging()
+        ed.report()
 
     def upgrade(self):
         self.launch('continue')
@@ -330,17 +412,28 @@ def main():
     parser.add_argument('--serial',required=True)
     parser.add_argument('--out',type=Path,default=HERE.parent/'dist/android-smoke')
     parser.add_argument('--upgrade',action='store_true')
-    parser.add_argument('--family',choices=('all','setup','lesson','reader','staging'),default='all')
+    parser.add_argument('--family',choices=('all','setup','lesson','reader','routine','staging'),default='all')
     parser.add_argument('--avd')
+    parser.add_argument('--fixture',action='store_true',help='CI only, loopback build and clean AVD')
     args=parser.parse_args()
     p=TestPhone(args.serial,args.out,args.avd)
     if args.upgrade:
         p.upgrade()
+    elif args.fixture:
+        if not args.avd or args.avd not in ['smoke','SS1312Smoke']:raise ValueError('Specify the disposable CI AVD')
+        from fixture_server import fixture
+        with fixture(p) as ed:
+            p.online()
+            p.onboard()
+            p.connectivity(ed)
+            p.reader()
+            p.routine()
     else:
         p.online()
         if args.family in ('all','setup'):p.onboard()
         if args.family in ('all','lesson'):p.starter()
         if args.family in ('all','reader'):p.reader()
+        if args.family in ('all','routine'):p.routine()
         if args.family in ('all','staging'):p.staging()
     print('PASS',args.serial,'upgrade' if args.upgrade else args.family,flush=True)
 

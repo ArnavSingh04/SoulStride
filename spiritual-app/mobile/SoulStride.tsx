@@ -1,4 +1,4 @@
-import React,{useCallback,useEffect,useRef,useState,type ReactNode} from 'react';
+import React,{useCallback,useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
 import {ActivityIndicator,AppState,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,ScrollView,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useLocalSearchParams} from 'expo-router';
@@ -40,9 +40,11 @@ export default function SoulStride(){
   const {s,failure,restore}=device;
   const system=useColorScheme();
   const dark=s?.theme==='dark'||(s?.theme!=='light'&&system==='dark');
-  const p=palette(dark,s?.contrast);
+  const high=s?.contrast,locale=s?.locale??'en';
+  const theme=useMemo(()=>({p:palette(dark,high),lang:locale}),[dark,high,locale]);
+  const {p}=theme;
   const current=useRef<Tab>('home');
-  return <UI.Provider value={{p,lang:s?.locale??'en'}}>
+  return <UI.Provider value={theme}>
     <SafeAreaView style={{backgroundColor:p.paper,flex:1}}>
       <StatusBar style={dark?'light':'dark'}/>
       {s&&(loaded||fontError)?s.ready?<Shell key={device.scope} device={{...device,s}} tab={current}/>:<Welcome s={s} save={device.save}/>:

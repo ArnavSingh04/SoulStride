@@ -30,8 +30,10 @@ jobs:
           cache-dependency-path: spiritual-app/package-lock.json
       - run: npm ci
       - run: node --test scripts/ci-paths.test.cjs scripts/review-choices.test.cjs
-      - run: npm run verify
       - run: npm run pack:build
+      - run: npm run verify
+      - run: node scripts/review-choices-v2.cjs
+      - run: node scripts/ledger.cjs --v2 --candidate
       - run: node scripts/review-choices.cjs
       - if: steps.plan.outputs.sources == 'true'
         run: |
@@ -71,14 +73,18 @@ jobs:
           java-version: '17'
       - run: npm ci
       # Expo's generated debug certificate is disposable. CI never has a release key.
-      - name: Build an offline release bundle for a disposable x86_64 emulator
+      - run: npm run pack:build
+      - name: Build the isolated reader and lesson smoke client
         env:
           NODE_ENV: production
+          CI: '1'
+          EXPO_PUBLIC_API_URL: http://127.0.0.1:18948
+          EXPO_PUBLIC_SS_FIXTURE: loopback
         run: |
           ./node_modules/.bin/expo prebuild --platform android --no-install
           cd android
           ./gradlew :app:assembleRelease -PreactNativeArchitectures=x86_64 --max-workers=2 -x lint -x test
-      - name: Run the guest journey with airplane mode enabled
+      - name: Check guest progress, corruption, interrupted downloads and cached reading
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
@@ -86,10 +92,11 @@ jobs:
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
           sdkmanager 'system-images;android-33;google_apis;x86_64'
           echo no | avdmanager create avd --name smoke --package 'system-images;android-33;google_apis;x86_64' --device pixel_6
-          emulator -avd smoke -port 5582 -no-audio -no-window -no-snapshot -gpu swiftshader_indirect >/tmp/preview-emulator.log 2>&1 &
+          printf '\nhw.audioInput=no\nhw.audioOutput=no\nhw.camera.front=none\nhw.camera.back=none\n' >> "$HOME/.android/avd/smoke.avd/config.ini"
+          emulator -avd smoke -port 5582 -no-audio -no-window -no-snapshot -camera-front none -camera-back none -gpu swiftshader_indirect >/tmp/preview-emulator.log 2>&1 &
           export ANDROID_SERIAL=emulator-5582
-          trap 'adb emu kill || true' EXIT
-          timeout 300 bash -c 'until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done'
-          adb shell input keyevent 82
-          adb install android/app/build/outputs/apk/release/app-release.apk
-          python3 scripts/android-smoke.py --serial "$ANDROID_SERIAL" --prerequisites --short
+          trap 'adb -s "$ANDROID_SERIAL" emu kill || true' EXIT
+          timeout 300 bash -c 'until adb -s "$ANDROID_SERIAL" shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done'
+          adb -s "$ANDROID_SERIAL" shell input keyevent 82
+          adb -s "$ANDROID_SERIAL" install android/app/build/outputs/apk/release/app-release.apk
+          python3 scripts/android-smoke.py --serial "$ANDROID_SERIAL" --avd smoke --fixture
