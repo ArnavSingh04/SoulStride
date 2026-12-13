@@ -40,6 +40,7 @@ class TestPhone:
         self.private = False
         self.audit = False
         self.metrics = []
+        self.measure_ready = False
         avd = self.adb('emu','avd','name').decode().splitlines()[0].strip()
         if not avd or expected and avd != expected:
             raise RuntimeError('Wrong disposable emulator')
@@ -121,11 +122,34 @@ class TestPhone:
         self.shell('input','tap',(x+x1)//2,(y+y1)//2)
         time.sleep(delay)
 
+    def timed_tap(self,key,target,n):
+        # Clock matched to Android elapsedRealtime, not the host. Launch the
+        # observer before touching the app to avoid timing uiautomator's idle wait.
+        assert (key,target) in [('begin','continue'),('japji-sahib','reader-line-1')]
+        x,y,x1,y1=bounds(n)
+        with subprocess.Popen(['adb','-s',self.serial,'shell','am','instrument','-w',
+                               '-e','waitFor',target,'app.soulstride.metrics/.Sample'],
+                              stdout=subprocess.PIPE,stderr=subprocess.PIPE) as task:
+            time.sleep(.9)
+            start=self.shell(f'cat /proc/uptime; input tap {(x+x1)//2} {(y+y1)//2}')
+            raw,err=task.communicate(timeout=22)
+            assert task.returncode==0 and not err, 'Android timing unavailable'
+            sample=re.search(rb'INSTRUMENTATION_RESULT: sample=(\d+)',raw)
+            assert sample, 'Install scripts/android-metrics before requesting --timings'
+            delta=int(sample[1])-round(float(start.split()[0])*1000)
+            assert 0<=delta<18000
+            self.metrics.append({'target':target,'tap_to_visible_ms':delta})
+            (self.out/'launches.json').write_text(json.dumps(self.metrics),encoding='utf8')
+            print('Android tap to visible',target,delta,'ms',flush=True)
+        time.sleep(.35)
+
     def tap(self,key,scroll=False,delay=.35):
         n=self.find(key,scroll)
         if n.get('enabled')=='false':raise AssertionError(('Disabled',key))
         print('Tap',key,flush=True)
-        self.tapnode(n,delay)
+        if self.measure_ready and key in ('begin','japji-sahib'):
+            self.timed_tap(key,'continue' if key=='begin' else 'reader-line-1',n)
+        else:self.tapnode(n,delay)
 
     def swipe(self,up=True,steps=1,scale=.47):
         a,b=(.47+scale/2,.47-scale/2) if up else (.47-scale/2,.47+scale/2)
@@ -415,11 +439,13 @@ def main():
     parser.add_argument('--serial',required=True)
     parser.add_argument('--out',type=Path,default=HERE.parent/'dist/android-smoke')
     parser.add_argument('--upgrade',action='store_true')
+    parser.add_argument('--timings',action='store_true',help='Requires the separate disposable Android metrics package')
     parser.add_argument('--family',choices=('all','setup','lesson','reader','routine','staging'),default='all')
     parser.add_argument('--avd')
     parser.add_argument('--fixture',action='store_true',help='CI only, loopback build and clean AVD')
     args=parser.parse_args()
     p=TestPhone(args.serial,args.out,args.avd)
+    p.measure_ready=args.timings
     if args.upgrade:
         p.upgrade()
     elif args.fixture:

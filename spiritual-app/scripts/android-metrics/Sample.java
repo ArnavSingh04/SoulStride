@@ -5,6 +5,7 @@ import android.app.UiAutomation;
 import android.graphics.Rect;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.view.accessibility.AccessibilityNodeInfo;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -30,15 +31,40 @@ public final class Sample extends Instrumentation {
     }
     for(int i=0;i<n.getChildCount();i++)collect(n.getChild(i),values);
   }
-  @Override public void onCreate(Bundle args){start();}
+  // Pin the exact two non-private controls in the release acceptance run.
+  // No text or screenshots are read in this mode.
+  private String target;
+  private boolean visible(AccessibilityNodeInfo node){
+    if(node==null || !APP.contentEquals(String.valueOf(node.getPackageName())) || node.isPassword())return false;
+    String id=String.valueOf(node.getViewIdResourceName());
+    if(node.isVisibleToUser() && (target.equals(id)||id.endsWith("/"+target)))return true;
+    for(int i=0;i<node.getChildCount();i++)if(visible(node.getChild(i)))return true;
+    return false;
+  }
+  @Override public void onCreate(Bundle args){
+    if(args!=null)target=args.getString("waitFor");
+    start();
+  }
   @Override public void onStart(){
     Bundle b=new Bundle();
     try{
       if(!"ranchu".equals(Build.HARDWARE)&&!"goldfish".equals(Build.HARDWARE))throw new IllegalStateException();
       UiAutomation ui=getUiAutomation(UiAutomation.FLAG_DONT_SUPPRESS_ACCESSIBILITY_SERVICES);
-      JSONObject result=new JSONObject();
-      collect(ui.getRootInActiveWindow(),result);
-      if(result.has("lab-summary"))b.putString("sample",result.toString());
+      if("continue".equals(target)||"reader-line-1".equals(target)){
+        long deadline=SystemClock.elapsedRealtime()+15000;
+        while(SystemClock.elapsedRealtime()<deadline){
+          AccessibilityNodeInfo root=ui.getRootInActiveWindow();
+          if(root!=null && root.refresh() && visible(root)){
+            b.putString("sample",Long.toString(SystemClock.elapsedRealtime()));
+            break;
+          }
+          SystemClock.sleep(50);
+        }
+      }else if(target==null){
+        JSONObject result=new JSONObject();
+        collect(ui.getRootInActiveWindow(),result);
+        if(result.has("lab-summary"))b.putString("sample",result.toString());
+      }
     }catch(Exception ignored){}
     finish(b.containsKey("sample")?0:1,b);
   }
