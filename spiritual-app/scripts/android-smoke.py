@@ -8,7 +8,7 @@ parser.add_argument('--serial', required=True)
 parser.add_argument('--out', type=Path, default=Path('dist/android-smoke'))
 parser.add_argument('--upgrade', action='store_true')
 parser.add_argument('--short', action='store_true')
-parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions','hosted'))
+parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions','hosted','path'))
 parser.add_argument('--packs', nargs='+')
 args = parser.parse_args()
 if not re.fullmatch(r'emulator-\d+',args.serial):
@@ -66,7 +66,8 @@ def replay(locale,stage,words,apply):
     change('stage','stage-'+stage)
     intact()
     tap('tab-learn')
-    tap('lesson-japji.28')
+    # Older binaries list the whole course. Newer builds expose a recent shortcut.
+    tap('recent-japji.28' if any(n.get('resource-id','').endswith('recent-japji.28') for n in screen()) else 'lesson-japji.28')
     snap(locale+'-'+stage)
     tap('advance')
     tap('choice-'+words)
@@ -354,6 +355,20 @@ if args.family:
         editions()
     if args.family=='hosted':
         hosted()
+    if args.family=='path':
+        tap('tab-learn')
+        find('recent-japji.28')
+        snap('sections')
+        tap('section-24')
+        find('lesson-japji.28',True)
+        snap('original')
+        tap('tab-home')
+        tap('tab-learn')
+        tap('section-32')
+        find('lesson-japji.salok',True)
+        snap('salok')
+        tap('tab-home')
+        intact()
     for check in (reader,routine,alarms,live,guide):
         if args.family in ('all',check.__name__):
             check()

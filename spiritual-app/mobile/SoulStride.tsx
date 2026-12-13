@@ -52,6 +52,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const [stack,navigate]=useState<Page[]>([s.ready?'home':'language']);
   const page=stack[stack.length-1];
   const [focus,setFocus]=useState<Target>();
+  const [section,pickSection]=useState<number>();
   const [denied,setDenied]=useState(false);
   const reminder=useRef<(id:string)=>void>(()=>{});
   const {ready,routine,locale}=s;
@@ -125,12 +126,12 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
     <Image accessible={false} source={require('../assets/dawn.png')} style={{width:36,height:36,borderRadius:12}}/>
     <T size={23} heading>SoulStride</T>
   </View>;
-  const row=(o:Objective)=>{
+  const row=(o:Objective,shortcut=false)=>{
     const v=variantFor(o,current)!;
     const active=s.step?.id===o.id;
     const locked=o.prerequisites.some(k=>!s.done[k]);
-    return <Row key={o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],active?resume:due?.id===o.id?review:s.done[o.id]?doneText:''].filter(Boolean).join(' · ')}
-      disabled={locked} id={'lesson-'+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
+    return <Row key={(shortcut?'shortcut-':'')+o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],active?resume:due?.id===o.id?review:s.done[o.id]?doneText:''].filter(Boolean).join(' · ')}
+      disabled={locked} chosen={active||(!shortcut&&o===featured)} id={(shortcut?'recent-':'lesson-')+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
       action={()=>launch(o,active?s.step!.review:due?.id===o.id)}/>;
   };
   const goal=<>
@@ -174,13 +175,31 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         <Row id="guide" icon="chatbubbles-outline" label={t('Spiritual Guide','आध्यात्मिक मार्गदर्शन','ਆਤਮਕ ਮਾਰਗਦਰਸ਼ਨ')} action={()=>go('guide')}/>
         <Row id="live" icon="musical-notes-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} detail={t('Manual · no microphone','मैनुअल · माइक बंद','ਹੱਥੀਂ · ਮਾਈਕ ਬੰਦ')} action={()=>go('live')}/>
       </>;
-      case 'learn':return <>
+      case 'learn':{
+        const recent=Object.entries(s.done).sort(([,a],[,b])=>b.at.localeCompare(a.at)).map(([id])=>objective(id)).find(Boolean);
+        const parts=[
+          [0,7,t('Opening – 7','आरंभ – ७','ਆਰੰਭ – ੭')],
+          [8,15,'8 – 15'],[16,23,'16 – 23'],[24,31,'24 – 31'],
+          [32,39,t('32 – Salok','३२ – सलोक','੩੨ – ਸਲੋਕ')]
+        ] as const;
+        const sections=parts.map(([first,last,title])=>({first,title,items:list.filter(o=>{
+          const number=o.passageId==='japji.salok'?39:Number(o.passageId.split('.')[1])||0;
+          return number>=first&&number<=last;
+        })})).filter(x=>x.items.length);
+        const selected=sections.find(x=>x.first===section)??sections.find(x=>x.items.includes(featured))??sections[0];
+        return <>
         <Label>{course}</Label>
         <T heading size={32}>{japji}</T>
-        <T color={p.soft}>{t('Your path','आपका सफ़र','ਤੁਹਾਡਾ ਸਫ਼ਰ')} · {done} / {list.length}</T>
-        {list.map(row)}
+        <T color={p.soft}>{done} / {list.length} {doneText}</T>
+        {recent&&<><Label>{t('Last completed','पिछला पूरा पाठ','ਪਿਛਲਾ ਪੂਰਾ ਕੀਤਾ ਪਾਠ')}</Label>{row(recent,true)}</>}
+        <Label>{t('Browse pauris','पौड़ियाँ देखें','ਪਉੜੀਆਂ ਵੇਖੋ')}</Label>
+        <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>
+          {sections.map(x=><Chip key={x.first} id={'section-'+x.first} label={x.title} chosen={x===selected} action={()=>pickSection(x.first)}/>)}
+        </View>
+        {selected.items.map(o=>row(o))}
         {s.legacyXp!==undefined&&<T>{t('Previous activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
       </>;
+      }
       case 'lesson':return lesson?<Lesson s={s} lesson={lesson} save={save} read={open}
         scroll={()=>setTimeout(()=>scroll.current?.scrollToEnd({animated:false}),120)}
         complete={()=>{showResult(lesson.id);replace('finished')}}/>:null;
