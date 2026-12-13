@@ -47,3 +47,21 @@ test('pauri 25 distinguishes receiving, the direct address and release',()=>{
   const v=wonder.find(o=>o.id==='japji.25')!;
   assert.deepEqual(v.lineIds.slice(7,9),['jp.232','jp.233']);
 });
+
+test('pauri 26 moves from the priceless to the many voices across Angs 5 and 6',()=>{
+  checkIntent('japji.26.trade',{
+    child:['priceless','love','qualities'],
+    teen:['traders','move','love'],
+    young:['court','measure','scale'],
+    adult:['say','devoted','blessing']
+  });
+  checkIntent('japji.26',{
+    child:['say','voices','turn'],
+    teen:['both','share','texts'],
+    young:['leave','test','many'],
+    adult:['true','both','limit']
+  });
+  const v=wonder.find(o=>o.id==='japji.26')!;
+  assert.deepEqual(v.lineIds.slice(2,4).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[5,6]);
+  assert.equal(v.quote.split('\n').filter(s=>s.startsWith('ਆਖਹਿ ')).length,8);
+});

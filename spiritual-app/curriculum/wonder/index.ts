@@ -1,5 +1,7 @@
 import type { Objective } from '../../shared/v1';
 import { beyond } from './beyond';
 import { receive } from './receive';
+import { speaking } from './speaking';
+import { trade } from './trade';
 
-export const wonder:Objective[] = [beyond, receive];
+export const wonder:Objective[] = [beyond, receive, trade, speaking];
