@@ -42,14 +42,18 @@ function journal(){
 }
 
 async function main(){
-  const [action,which='pro',suite='sample']=process.argv.slice(2);
+  const [action,which='pro',suite='sample',selected,...other]=process.argv.slice(2);
   if(!['plan','run'].includes(action)||!Object.hasOwn(options,which))throw Error('Invalid test model');
+  if(other.length||!!selected!==(suite==='single'))throw Error('Unexpected test selection');
   const rate=options[which as keyof typeof options];
   const c=await catalogue();
   const plan=scenarios(c);
   const focused=[0,6,9,12,17,21,32,34,36].map<Probe>(i=>({name:'held-'+(i+1),locale:holdout[i].locale,
     question:holdout[i].question,expect:'ok'}));
-  const suites={food:plan.food,variants:plan.variants,sample:[...plan.food,...plan.variants],focused};
+  const single=plan.all.filter((t,i)=>t.name===selected&&t.expect==='ok'&&!t.exact&&
+    (!t.thread||!plan.all.slice(0,i).some(x=>x.thread===t.thread)));
+  if(suite==='single'&&single.length!==1)throw Error('Choose a fixed standalone case');
+  const suites={food:plan.food,variants:plan.variants,sample:[...plan.food,...plan.variants],focused,single};
   if(!Object.hasOwn(suites,suite))throw Error('Invalid suite');
   const tests=suites[suite as keyof typeof suites];
   if(tests.length>9)throw Error('Size');
@@ -60,7 +64,8 @@ async function main(){
       (10000+CARD.fxBasisPoints)/(1000*CARD.usdPer10000Aud));
   }
   const reserve=price(maximum.guide.input,maximum.guide.output,MAX_EMBED);
-  const spec={mode:'operator-only',provider:rate.modelId,turns:tests.length,suite,ceilingMicroAUD:ceiling,
+  const diagnostics=env.SS_GUIDE_REJECTED==='synthetic-only';
+  const spec={mode:'operator-only',provider:rate.modelId,turns:tests.length,suite,diagnostics,ceilingMicroAUD:ceiling,
     reservePerTurnMicroAUD:reserve,maxAttempts:1};
   console.log(JSON.stringify(spec));
   if(action==='plan')return;
@@ -111,7 +116,11 @@ async function main(){
         const meta={kind:'result',name,locale,status:reply?.status??'unavailable',
           reason:'reason' in checked?checked.reason:undefined,ids:reply?.citations.map(v=>v.lineId)??[],
           ms:Date.now()-start,modelMs,exceedsRuntimeDeadline:modelMs>13500,chargeMicroAUD:charge,spentMicroAUD:spent};
-        output.record({...meta,units:{input:result.input,output:result.output,embedding},answer:reply?.message});
+        // Private archive only. No raw provider response or metadata. Input
+        // questions are compile-time synthetic fixtures, never member text.
+        const rejected=diagnostics&&!reply&&result.complete?
+          {answer:result.text,suggestedWords:result.suggestedWords}:undefined;
+        output.record({...meta,units:{input:result.input,output:result.output,embedding},answer:reply?.message,rejected});
         console.log(JSON.stringify(meta));
         if(thread&&reply?.status==='ok'){
           threads.set(thread,{anchor:reply.citations[0].lineId,
