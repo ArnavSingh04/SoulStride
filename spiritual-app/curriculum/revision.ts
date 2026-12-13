@@ -1,0 +1,31 @@
+import type {Objective, Variant} from '../shared/v1';
+import {task, vocabulary, type LessonVariant, type Study} from './v2/author';
+import {readable} from './v2/cues';
+import {fellowship} from './v2/fellowship';
+import {opening} from './v2/opening';
+import {paper} from './v2/paper';
+
+// Authoring boundary. Build the new course from immutable 1.8.0 learning
+// identities. Neither archived pack bytes nor downloaded lessons are mutated.
+const studies:Record<string,Study>={...opening,'japji.12':paper};
+
+function edition(o:Objective,old:Variant):LessonVariant {
+  if(o.id==='japji.28')return fellowship(o,old);
+  const v=readable(o.id,old);
+  const resource=studies[o.id];
+  if(!resource)return {...v,glossary:[]};
+  const {locale}=v;
+  const remaining=v.exercises.filter(q=>q.id!=='words');
+  const focus=task(o.id,locale,'words','reading',resource.notice);
+  const connect=task(o.id,locale,'connect','reading',resource.connect);
+  const transfer=task(o.id,locale,'transfer','application',resource.transfer);
+  const archived=o.variants.find(x=>x.stage===v.stage&&x.locale==='en')!.recall;
+  const needsContext=archived.options.some(x=>/^[\u0a00-\u0a7f ।॥]+$/u.test(x.text));
+  const recall=resource.recall&&needsContext?task(o.id,locale,'recall','recall',resource.recall):v.recall;
+  return {...v,glossary:vocabulary(o.id,locale,resource.vocabulary),
+    exercises:[focus,...remaining,connect,transfer],recall};
+}
+
+export function revise(objectives:Objective[]):Objective[]{
+  return objectives.map(o=>({...o,variants:o.variants.map(v=>edition(o,v))}));
+}
