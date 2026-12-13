@@ -1,4 +1,6 @@
 import {chapter} from '../v2/author';
+import {third} from '../siree3';
+import {laterThird} from '../siree3b';
 import {pearls} from './pearls';
 import {power} from './power';
 import {ink} from './ink';
@@ -46,4 +48,10 @@ import {gift} from './gift';
 import {fruit} from './fruit';
 import {lamp} from './lamp';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer,ground,bee,green,hope,voice,belong,deeds,river,prayer,gift,fruit,lamp].map(chapter);
+const opening=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer,ground,bee,green,hope,voice,belong,deeds,river,prayer,gift,fruit,lamp];
+
+// Assign consecutive sort keys here so each author's sequence remains intact
+// when a single shabad needs two readings. Prerequisites still use stable IDs.
+const continuation=[...third,...laterThird];
+const offset=opening.at(-1)!.order;
+export const siree=[...opening,...continuation.map((c,i)=>({...c,order:offset+i+1}))].map(chapter);

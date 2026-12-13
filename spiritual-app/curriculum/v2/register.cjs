@@ -35,7 +35,10 @@ function register(book,data,index){
     const group=info.get(o.passageId);
     const archive=book.objectives[i];
     const structural=group?o.lineIds.filter(id=>group.structural.includes(id)):archive?.structural;
-    const strand=o.id.split('.')[0];
+    const [bookName,part]=o.id.split('.');
+    const n=Number(part);
+    const strand=bookName!=='siree'?bookName:
+      n<34?'siree':n<50?'siree3':n<65?'siree3b':n<71?'siree4':'siree5';
     const scope=archive?.scope??'curriculum/'+strand+'/NOTES.md';
     if(scope.startsWith('curriculum/')&&!fs.existsSync(scope))throw Error('Missing teaching scope '+scope);
     const assessed=o.variants.flatMap(v=>v.exercises);
