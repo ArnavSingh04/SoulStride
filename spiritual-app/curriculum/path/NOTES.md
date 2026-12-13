@@ -80,3 +80,13 @@ The second lesson emphasises the content of the insight without requiring a part
 * jp.054–056 · Children distinguish fame from growing in goodness. Teens compare reach and spiritual worth. The immense time and place images are read as poetic scale, without a numerical cosmology test.
 * jp.057–058 · Teens find ਨਦਰਿ. Young adults trace the sharp reversal from reputation to the image of a worm. Keep that image in context without applying it as an insult or a grade for a learner.
 * jp.059–060 · Young adults and adults distinguish recognition of qualities from the One who bestows them. The final question matters to the interpretation of the earlier lines.
+
+## Pauris 8–11 · Listening · Angs 2–3
+
+Read these four six-line pauris together. The repeated ਸੁਣਿਐ opens the first four lines and returns in the last. The intervening line about the devotees is shared verbatim. Preserve each occurrence and its closing numeral. The teaching takes this as attentive listening to Naam. No exercise depends on being able to hear or speak aloud. The original lines can be checked on [Ang 2](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2) and [Ang 3](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=3).
+
+### Pauri 8
+
+* `japji.8` jp.061–063 · Children locate the repeated word with earth and sky. Teens trace the movement from spiritual figures to the breadth of creation. The lesson does not test a cosmology or require a particular reading of ਧਵਲ.
+* jp.064 · Young adults bring the question of lifespan from pauri seven to the image of death losing its hold, explicitly presented as a reading.
+* jp.065–066 · Adults read the two lines together and consider the limits of what can be inferred about someone grieving. Keep suffering and wrongdoing distinct.

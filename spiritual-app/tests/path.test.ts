@@ -130,3 +130,12 @@ test('pauri seven separates reputation and grace and retains the gift of qualiti
     adult:['direction','thanks','both']
   });
 });
+
+test('pauri eight introduces attentive listening and the two closing lines',()=>{
+  checkIntent('japji.8',{
+    child:['listen','sky','pause'],
+    teen:['people','beat','before'],
+    young:['death','hold','joy'],
+    adult:['pair','sit','joy']
+  });
+});
