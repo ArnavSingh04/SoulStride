@@ -113,3 +113,27 @@ test('Jaap binds every heading, salutation and closing verse to its own Dasam oc
     }
   }
 });
+
+test('Sukhmani notes follow the ordered prayer across 35 Angs and distinct section headings',async()=>{
+  const {catalog}=await import('../sources/aids/catalog');
+  const ids=corpus.prayers.find(p=>p.id==='sukhmani-sahib')!.lineIds;
+  a.equal(ids.length,2027);
+  const lines=ids.map(id=>enrich(lineById(id)!));
+  a.equal(new Set(lines.map(line=>line.ang)).size,35);
+  const sections=lines.map((v,i)=>v.original==='ਸਲੋਕੁ ॥'?i:-1).filter(i=>i>=0);
+  a.equal(sections.length,24);
+  const segmentEnds=[342];
+  let start=0;
+  for(const [i,end] of segmentEnds.entries()){
+    const part=catalog['sukhmani'+(i+1)];
+    a.equal(end,sections[(i+1)*4]??2027);
+    a.deepEqual(Object.keys(part),ids.slice(start,end));
+    for(const lang of locales){
+      a.equal(lines.slice(start,end).filter(line=>line.meanings?.[lang]?.text).length,end-start);
+    }
+    start=end;
+  }
+  a.match(lines[18].original,/ਸੁਖਮਨੀ/);
+  a.match(lines[19].original,/ਰਹਾਉ/);
+  a.match(lines[2026].original,/॥੮॥੨੪॥$/);
+});
