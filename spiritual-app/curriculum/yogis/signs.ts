@@ -29,7 +29,7 @@ export const signs:Objective = {
     ...study({
       stage:'teen',
       title:['A label for the ashes','भस्म के पास क्या लिखें?','ਸੁਆਹ ਕੋਲ ਕੀ ਲਿਖੀਏ?'],
-      goal:['Find the practice paired with ashes.','भस्म के साथ किस अभ्यास का ज़िक्र है?','ਸੁਆਹ ਨਾਲ ਕਿਹੜੇ ਅਭਿਆਸ ਦੀ ਗੱਲ ਹੈ?'],
+      goal:['Find the practice paired with ashes.','भस्म के साथ आए अभ्यास को पहचानो।','ਸੁਆਹ ਨਾਲ ਆਏ ਅਭਿਆਸ ਨੂੰ ਪਛਾਣੋ।'],
       misconception:['A photograph can show how deeply someone meditates.','तस्वीर से ध्यान की गहराई पता चलती है।','ਤਸਵੀਰ ਤੋਂ ਧਿਆਨ ਦੀ ਡੂੰਘਾਈ ਪਤਾ ਲੱਗਦੀ ਹੈ।'],
       scene:['Your history display shows a yogi with ashes on his skin. You have room for one sentence about how the pauri uses that image.','इतिहास की प्रदर्शनी में एक योगी की तस्वीर है। शरीर पर भस्म लगी है। पौड़ी की इस मिसाल पर एक वाक्य लिखना है।','ਇਤਿਹਾਸ ਦੀ ਪ੍ਰਦਰਸ਼ਨੀ ਵਿਚ ਇਕ ਜੋਗੀ ਦੀ ਤਸਵੀਰ ਹੈ। ਪਿੰਡੇ ਉੱਤੇ ਸੁਆਹ ਮਲੀ ਹੈ। ਪਉੜੀ ਦੀ ਇਸ ਮਿਸਾਲ ਬਾਰੇ ਇਕ ਵਾਕ ਲਿਖਣਾ ਹੈ।'],
       explanation:['Guru Nanak Dev Ji names objects a yogi might carry or wear. Alongside a bowl, bag and ashes come inner practices. Look at the last part of the first line.','गुरु नानक देव जी योगी के साथ रहने वाली चीज़ें गिनाते हैं। पात्र, झोली और भस्म के साथ मन की साधना भी आती है। पहली पंक्ति का अंत देखो।','ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀ ਕੋਲ ਹੋਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਗਿਣਾਉਂਦੇ ਹਨ। ਖੱਪਰ, ਝੋਲੀ ਤੇ ਸੁਆਹ ਨਾਲ ਮਨ ਦੀ ਸਾਧਨਾ ਵੀ ਆਉਂਦੀ ਹੈ। ਪਹਿਲੀ ਤੁਕ ਦਾ ਅੰਤ ਵੇਖੋ।'],
