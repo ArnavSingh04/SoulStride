@@ -115,3 +115,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 23 · group.VYY
 
 `siree.26` covers 970–978, `sg.23.PBSQ` to `sg.23.7MM8`. Heading 970, Ghar 3. The body as earth, deeds as seed and mind as farmer distinguish this opening from the True Farmer of 781–783. The pause 973–974 checks pride and names a limit on dependence, without discouraging family support. Habits, discipline, the lotus and nectar follow the field. Read the concluding numerical phrases in full. Their several interpretations and the precise reference of the water image in the first line are deferred.
+
+## Guru Nanak Dev Ji · Ang 24 · group.MHK
+
+* `siree.27` covers 979–983, `sg.24.07U9` to `sg.24.APFB`. Heading 979, Ghar 3. The field now begins with *amal*, conduct. Shabad, truth and faith move from seed to watering to growth. The pause 982–983 questions mere talk, pride in possessions and the appeal of appearances. The comparison with the roles of body and actions in the previous shabad is deliberate. The precise sense of heaven and hell in 981 is reserved for further study.
+* `siree.27.bee` covers 984–989, `sg.24.4D0D` to `sg.24.ZSTQ`. The frog is read with “this mind” and the bee with the teacher. The two lines on speech, listening, grace and attention to the One give room for repetition without promising automatic understanding. The conclusion asks what one accumulates on a finite journey. The numerical and religious imagery of 988 is kept in context without grading observance or caricaturing a community. Compare [Ang 24](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24).
+
+## Guru Nanak Dev Ji · Ang 24 · group.QD9
+
+`siree.28` covers 990–1000, `sg.24.2VHH` to `sg.24.M1WN`. Heading 990, Ghar 4. The echo of *maulaa* and *mauliaa* in the opening, the mortality refrain addressed to the mullah in 993–994, the support of Naam and the enduring Creator frame a question about knowledge and office. The Quran and times of prayer in the close belong to that context. Mullah and qazi are roles addressed by the poem. The course neither grades the practice of another faith nor infers a person’s character from it. Reverence is the reading used here for the second line of the pause.

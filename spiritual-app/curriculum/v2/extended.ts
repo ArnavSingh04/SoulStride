@@ -5,7 +5,7 @@ import type {Corpus, Passage} from '../../shared/v1';
 
 // Only the authoring, QA and packaging processes load this file. Keep the v1
 // corpus immutable, even where the new course and the prayer list overlap.
-const lastAng=40;
+const lastAng=48;
 const editions=new Map<number,Corpus>();
 export function courseCorpus(through=lastAng):Corpus {
   if(!Number.isInteger(through)||through<13||through>1430)throw Error('Invalid course extent');

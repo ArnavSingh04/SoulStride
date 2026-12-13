@@ -33,5 +33,8 @@ import {goods} from './goods';
 import {guests} from './guests';
 import {swan} from './swan';
 import {farmer} from './farmer';
+import {ground} from './ground';
+import {bee} from './bee';
+import {green} from './green';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer,ground,bee,green].map(chapter);
