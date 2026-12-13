@@ -35,9 +35,9 @@ test('companion repairs match the exact occurrence and never affect originals',(
 
 test('notes are bound to the source projection, aligned across languages, and separate from translations',()=>{
   const ids=Object.keys(japji);
-  a.deepEqual(ids,corpus.prayers[0].lineIds.slice(0,30));
+  a.deepEqual(ids,corpus.prayers[0].lineIds);
   const rows=ids.map(id=>[id,lineById(id)!.original]);
-  a.equal(createHash('sha256').update(JSON.stringify(rows)).digest('hex'),'bf448fcbb9a7a41bd9ca8f49c450c81701cf058013411083f8a50acf3bdedc26');
+  a.equal(createHash('sha256').update(JSON.stringify(rows)).digest('hex'),'0632b145bf09acdf358ae3d8f29a3a266ceed94c9f26eadf9983d2a518a6243a');
   for(const id of ids){
     const line=lineById(id)!;
     const next=enrich(line);
@@ -51,5 +51,19 @@ test('notes are bound to the source projection, aligned across languages, and se
       a.match(layer.text,l==='en'?/[A-Za-z]/:l==='hi'?/[\u0900-\u0963]/:/[\u0a00-\u0a7f]/,id);
       if(l!=='pa')a.doesNotMatch(layer.text,/[\u0a00-\u0a7f]/,id);
     }
+  }
+});
+
+test('each Japji refrain is aligned independently, including repetitions at Ang boundaries',()=>{
+  const sections=[
+    [47,52],[48,53],[65,71,77,83],[66,72,78,84],[86,351],[89,95,101,107],[90,96,102,108],
+    [129,141,168],[130,142,154,169],[131,143,155,170],[132,144,156,171],
+    [293,298,304,310],[294,299,305,311]
+  ];
+  for(const section of sections){
+    const lines=section.map(n=>enrich(lineById('jp.'+String(n).padStart(3,'0'))!));
+    a.equal(new Set(lines.map(line=>line.id)).size,section.length);
+    a.equal(new Set(lines.map(line=>line.original.replace(/[੦-੯]+॥$/,''))).size,1);
+    a.equal(new Set(lines.map(line=>JSON.stringify(line.meanings))).size,1);
   }
 });
