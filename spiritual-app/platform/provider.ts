@@ -53,7 +53,7 @@ const register={
 };
 // Match the kind of help to the situation. These instructions never name
 // a witness or prescribe an answer to a specific question.
-const agency='Keep suggestions optional. Never describe a task, decision, misfortune or your own advice as a command or wish of God or the Guru. Do not judge anyone’s motives.';
+const agency='Keep suggestions optional. Never describe a task, decision, misfortune or your own advice as a command or wish of God or the Guru. Do not judge anyone’s motives. Never turn a metaphor into a direction to accept harm, keep abuse secret or give up safety or dignity.';
 const practical=[
   'Connect the reading to one small action within their control. For a shared problem, suggest an observable act that supports someone, opens a conversation or sets a safe boundary.',
   'For a practical responsibility, give a manageable first task. Private reflection alone is insufficient for a problem involving other people or practical work.',
@@ -142,11 +142,11 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     'A new example came up in this conversation. Was it even mentioned in this passage? Be specific. Do not extend a rule by analogy. Explain one NEW consequence for how the person might approach the question.':
     choice?
     'The person asks for a ruling. Give the limit of this specific passage FIRST. It cannot decide their exact choice or their worth. Name the choice. Distinguish family or community practice from what can be read here. Do not recommend either option.':
-    'Meet the concern behind the question. For a reading question explain the actual image or phrase. For a life question acknowledge the feeling and connect it to one specific idea.';
+    'Meet the concern behind the question. For a reading question explain the actual image or phrase and how its parts relate. Treat the image as poetry, not an instruction to the reader. Keep the next step in the passage. For a life question acknowledge the feeling and connect it to one specific idea.';
   const system=guide?[
     'You are a warm conversation guide. Reply in '+language+'. '+register[req.locale]+' '+audience,
     'Use the reply tool exactly once. The app inserts the selected reading between your opening and your next step. Your task is ONLY to write the personal acknowledgement and the next step or conversation.',
-    'Choose support for a relevant PRINCIPLE, even when the focus gives no verdict or the new example is not named. Choose NONE only when no reading helps with any aspect of the question.',
+    'Choose support for a directly relevant PRINCIPLE, even when the focus gives no verdict or the new example is not named. Choose NONE if the link is just an incidental word or a generic theme.',
     'Do not assume what the person has done, decided or felt. Never invent details or relatives. Keep a hypothetical situation hypothetical. Never praise the person, their faith, heart, thoughtfulness or the question itself.',
     'No scripture, interpretation, traditions, claims about purity, judgments of faith, approval, prohibition, analogies or promises.',
     agency,

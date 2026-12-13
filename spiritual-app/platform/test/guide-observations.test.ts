@@ -162,7 +162,7 @@ test('verified observations in three languages stay bound to their witnesses and
     const safe=checked(fields);
     assert.ok('reply' in safe);
     assert.equal(safe.reply.message,answer+' '+expected+'\n\n'+tryToday);
-    for(const bad of ['It is your choice.','Everything will work out.','What a wonderful question.']){
+    for(const bad of ['It is your choice.','Everything will work out.','What a wonderful question.','You asked about “the best answer”.']){
       const result=checked({...fields,answer:bad});
       assert.ok('reply' in result);
       assert.equal(result.reply.message,expected+'\n\n'+tryToday);

@@ -2,7 +2,7 @@ import type {Citation} from '../shared/v1';
 import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
 import {broadTerm,concept,terms,overlap} from './guide-v2/terms';
-import {imageScore,imagery} from './guide-v2/vocabulary';
+import {imageMatches,imageScore,imagery} from './guide-v2/vocabulary';
 
 export type Context={
   citation:Citation;passage:string;context:Citation[];annotation:string;
@@ -74,10 +74,14 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const aligned=Math.max(0,...focusHits.filter(h=>h.matches.length).map(h=>h.similarity!));
   for(const hit of candidates){
     const similarity=Math.max(0,hit.similarity??0);
+    if(images.names.length){
+      if(!images.names.includes(hit.author??''))continue;
+      const {count,required}=imageMatches(hit.cues??[],images);
+      if(count<required)continue;
+    }
     if(hit.kind==='prior'){
       result.push({...hit,score:plan.exact?2:1.19});continue;
     }
-    if(images.names.length&&!images.names.includes(hit.author??''))continue;
     const image=imageScore(hit,images);
     if(image){
       result.push({...hit,score:image+similarity*.48});continue;
@@ -135,6 +139,13 @@ export async function retrieve(db:Query,plan:Plan,vector?:number[]):Promise<Evid
     FROM soul.guide_lines WHERE build=$1 AND passage=ANY($2::text[]) ORDER BY seq`,
     [plan.index.build,keep.map(h=>h.passage)]);
   const groups=keep.map(hit=>context(hit,(rows as Located[]).filter(r=>r.passage===hit.passage),plan.keys));
-  const [first,...rest]=groups;
+  const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
+  const [first,...rest]=groups.filter(group=>{
+    if(!images.names.length)return true;
+    if(!images.names.includes(group.author??''))return false;
+    const {count,required}=imageMatches(terms(group.context.map(q=>q.quote).join(' ')),images);
+    return count>=required;
+  });
+  if(!first)return;
   return {...first,also:rest,recent:plan.recent,fromIndex:true};
 }

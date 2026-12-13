@@ -90,6 +90,8 @@ for(const family of [
   'comparison तुलना ਤੁਲਨਾ', 'humility humble modesty', 'dignity हीन हीनता ਹੀਣ ਹੀਣਤਾ',
   'pride arrogant अहंकारी ਹੰਕਾਰੀ', 'compassion compassionate merciful',
   'alone अकेले अकेली अकेला ਤਨਹਾਈ ਇਕੱਲੇ ਇਕੱਲੀ', 'respect respectful सम्मान इज़्ज़त ਇੱਜ਼ਤ',
+  'gossip rumour rumor hearsay slander चुगली अफवाह अफ़वाह ਨਿੰਦਾ ਚੁਗਲੀ ਅਫ਼ਵਾਹ',
+  'exclusion excluded excluding inaccessible accessibility disability disabled वंचित अपंग दिव्यांग ਅਪਾਹਜ ਅਸਮਰੱਥ',
   'speech बोलने बोलता बोलती ਬੋਲਣ ਬੋਲਦਾ ਬੋਲਦੀ', 'judging आलोचना बुराई ਖੋਟ',
   'hurt चोट ਸੱਟ', 'old बुढ़ापा बुढ़ापे ਬੁਢਾਪੇ', 'fear डरता डरती डरते डरा डरी ਡਰਦਾ ਡਰਦੀ ਡਰਦੇ',
   'attention ਧਿਆਨ ਧਿਆਨੁ ਇਕਾਗਰਤਾ concentration', 'listen listening सुनने सुनती ਸੁਣਨ',

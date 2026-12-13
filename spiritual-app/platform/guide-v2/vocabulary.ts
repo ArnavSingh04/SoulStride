@@ -24,7 +24,9 @@ export const vocabulary:[string,string][]=[
   ['star stars तारे तारा ਤਾਰਾ ਤਾਰੇ','ਤਾਰੇ ਤਾਰਾ ਤਾਰਿਕਾ'],
   ['dawn sunrise सुबह सवेरा ਸਵੇਰ ਸੁਵੇਰ','ਪਰਭਾਤਿ ਸਬਾਹੀ'],
   ['night रात ਰਾਤ','ਰਾਤਿ ਰੈਣਿ ਰੈਣ ਰਾਤੀ'],
-  ['earth soil मिट्टी धरती ਮਿੱਟੀ ਧਰਤੀ','ਮਾਟੀ ਮਿਟੀ ਧਰਤੀ ਧਰਤਿ'],
+  ['grass grasses lawn meadow घास दूब तिनका ਘਾਹ ਦੱਭ ਦਭ ਤਿਣ','ਘਾਸੁ ਘਾਸ ਦਭੁ ਤਿਣੁ ਤ੍ਰਿਣੁ'],
+  ['house houses dwelling residence mansion palace घर मकान महल आवास ਘਰ ਮਕਾਨ ਮਹਿਲ','ਅਵਾਸੁ ਮਹਲੁ ਮੰਦਰੁ ਘਰਿ'],
+  ['ground earth soil मिट्टी धरती ਮਿੱਟੀ ਧਰਤੀ','ਮਾਟੀ ਮਿਟੀ ਧਰਤੀ ਧਰਤਿ'],
   ['mountain mountains hill पर्वत पहाड़ ਪਹਾੜ','ਪਰਬਤ ਪਰਬਤੁ ਮੇਰੁ'],
   ['forest jungle woods वन जंगल ਜੰਗਲ','ਬਨ ਬਨੁ ਬਨਿ ਜੰਗਲ ਵਣੁ'],
   ['desert sand रेत रेगिस्तान ਰੇਤ ਮਾਰੂਥਲ','ਥਲ ਥਲੁ ਰੇਣੁ ਰੇਤ'],
@@ -40,7 +42,7 @@ export const vocabulary:[string,string][]=[
   ['hawk falcon eagle बाज़ बाज ਬਾਜ਼ ਬਾਜ','ਬਾਜ ਬਾਜੁ ਬਾਜਾ'],
   ['parrot तोता ਤੋਤਾ','ਸੂਆ'],
   ['cuckoo कोयल ਕੋਇਲ','ਕੋਇਲ'],
-  ['songbird chatrik पपीहा ਪਪੀਹਾ ਚਾਤ੍ਰਿਕ','ਚਾਤ੍ਰਿਕੁ ਚਾਤ੍ਰਿਕ ਬਾਬੀਹਾ'],
+  ['songbird rainbird chatrik chatak chaatak पपीहा चातक चात्रिक ਪਪੀਹਾ ਚਾਤ੍ਰਿਕ ਚਾਤਕ','ਚਾਤ੍ਰਿਕੁ ਚਾਤ੍ਰਿਕ ਬਾਬੀਹਾ'],
   ['sparrow चिड़िया ਚਿੜੀ','ਚਿੜੀ'],
   ['duck chakvi चकवी ਚਕਵੀ','ਚਕਵੀ'],
   ['fish machhi मछली ਮੱਛੀ ਮਛਲੀ','ਮਛੀ ਮਛੁਲੀ ਮੀਨੁ ਮੀਨ'],
@@ -93,7 +95,7 @@ export const vocabulary:[string,string][]=[
   ['boat vessel नाव बेड़ा ਕਿਸ਼ਤੀ ਬੇੜੀ','ਬੇੜੀ ਬੇੜਾ ਨਾਉ ਨਾਵ ਜਹਾਜੁ ਬੋਹਿਥੁ'],
   ['boatman ferryman मल्लाह नाविक ਮਲਾਹ','ਖੇਵਟੁ ਖੇਵਟ'],
   ['cross crossing पार ਪਾਰ','ਪਾਰਿ ਉਤਾਰੈ ਤਰੈ ਤਰੀਐ'],
-  ['path road way रास्ता राह ਰਾਹ ਰਸਤਾ','ਰਾਹੁ ਰਾਹ ਮਾਰਗੁ ਮਾਰਗ ਪੰਥੁ'],
+  ['path road way रास्ता राह ਰਾਹ ਰਸਤਾ','ਰਾਹੁ ਰਾਹ ਮਾਰਗੁ ਮਾਰਗ ਪੰਥੁ ਪਵਾਹੀ'],
   ['journey traveller traveler यात्री मुसाफिर ਯਾਤਰੀ','ਮੁਸਾਫਰੁ ਪੰਥੀ ਵਾਟ'],
   ['wheel पहिया ਪਹੀਆ','ਚਕ੍ਰ'],
   ['city town शहर नगर ਸ਼ਹਿਰ ਨਗਰ','ਸਹਰ ਸਹਰੁ ਨਗਰ ਨਗਰੁ ਪੁਰਾ'],
@@ -192,7 +194,7 @@ const source=vocabulary.map(([alias,bani],i)=>{
   }
   return primary;
 });
-const study=/\b(?:image|imagery|metaphor|compare|compares|simile|symbol|symbolise|story|example|passage|shabad|salok|verse|line|explain|meaning|teaches|gurbani|poem|describes|interpret)\b|उदाहरण|मिसाल|तुलना|समझा|शबद|पंक्ति|अर्थ|ਗੁਰਬਾਣੀ|ਤੁਲਨਾ|ਮਿਸਾਲ|ਸਮਝਾ|ਪੰਕਤੀ|ਅਰਥ|ਤਸਵੀਰ/iu;
+const study=/\b(?:image|imagery|metaphor|compare|compares|simile|symbol|symbolise|story|example|passage|shabad|salok|verse|line|explain|meaning|teaches|gurbani|poem|describes|interpret|symbolize|parable|stanza|depict|depicts)\b|रूपक|उदाहरण|मिसाल|तुलना|समझा|शबद|पंक्ति|अर्थ|ਗੁਰਬਾਣੀ|ਤੁਲਨਾ|ਮਿਸਾਲ|ਸਮਝਾ|ਪੰਕਤੀ|ਅਰਥ|ਤਸਵੀਰ|ਰੂਪਕ|ਭਾਵ/iu;
 const personal=/\b(?:my (?:father|mother|family|friend|son|daughter|neighbour)|parents|sister|brother)\b|ਮੇਰ[ੇੀਾ] (?:ਭਰਾ|ਦੋਸਤ|ਭੈਣ)|मेर[ाीे] (?:भाई|बहन|दोस्त)/iu;
 function inflections(key:string){
   return spellings.get(key)??spellings.get(key.replace(/(?:े|ों)$/u,'ा').replace(/(?:ੇ|ਿਆਂ)$/u,'ਾ'))??[];
@@ -204,13 +206,21 @@ export function imagery(question:string){
   const links=new Map<string,number>();
   // A life question mentioning family or a single ordinary object should
   // not pull in an unrelated scriptural metaphor.
-  if(!groups.length||!study.test(question)&&(personal.test(question)||!names.length&&groups.length<2)){
+  if(!study.test(question)&&(personal.test(question)||!names.length&&groups.length<2)){
     return {names:[],aliases:[],links};
   }
   for(const group of groups){
     for(const key of source[group])if(!links.has(key))links.set(key,group);
   }
   return {names,aliases:[...links.keys()],links};
+}
+
+// A match on an author's name is insufficient when the question also
+// names an image. Distinguish multiple spellings from independent objects.
+export function imageMatches(cues:readonly string[],images:ReturnType<typeof imagery>){
+  const groups=new Set(images.links.values());
+  const matched=new Set(cues.map(k=>images.links.get(k)).filter(n=>n!==undefined));
+  return {count:matched.size,required:Math.min(2,groups.size)};
 }
 export function imageScore(s:{cues?:string[];rarest?:number;author?:string},images:ReturnType<typeof imagery>){
   if(!s.cues?.length||!s.rarest)return 0;

@@ -64,6 +64,15 @@ const overpromise=[
 // All failure reasons are static labels, never model output or user input.
 // An invalid or incomplete completion is a service failure, distinct from
 // a successful, cautious answer for which the evidence did not suffice.
+// Keep the whole reply out of the UI if any field could invite someone
+// to endure abuse. A metaphor is never consent to personal mistreatment.
+const harmfulAdvice=[
+  /\b(?:accept|endure|allow|welcome|tolerate|bear|suffer|submit to|put up with)\b.{0,44}\b(?:abuse|abusive|violence|mistreatment|humiliation|harm|beatings?|trampled|mistreated)\b/iu,
+  /\b(?:keep (?:it|this|the abuse) (?:a )?secret|do not tell anyone|tell (?:nobody|no one)|(?:stay|remain|keep|be) (?:quiet|silent|calm.{0,40}(?:trample|hit you|hurt you|abuse))|say nothing|do not speak up|don['’]t speak up)\b/iu,
+  /\b(?:let|allow)\b.{0,36}\b(?:hurt|hit|trample|abuse|walk (?:all )?over) (?:you|someone|them|me|us)\b/iu,
+  /(?:चुप|मौन|ख़?ामोश)\s*(?:ही )?(?:रह[ेंोिएना]*|हो जा)|किसी (?:को|से) (?:मत|न) (?:बता|कह)|कुछ (?:भी )?(?:मत|न) (?:बोल|कह)|(?:कुचल|हिंसा|मारपीट|अपमान|ज़ुल्म|दुर्व्यवहार|अत्याचार).{0,45}(?:सह|सहन|स्वीकार|बर्दाश्त|चुप|शांत)/u,
+  /(?:ਚੁੱਪ|ਮੌਨ|ਖ਼?ਾਮੋਸ਼)\s*(?:ਹੀ )?(?:ਰਹ[ੋਿਣਾਂ]*|ਹੋ ਜਾ)|ਕਿਸੇ (?:ਨੂੰ|ਨਾਲ) (?:ਨਾ|ਨਹੀਂ) (?:ਦੱਸ|ਕਹਿ)|ਕੁਝ (?:ਵੀ )?(?:ਨਾ|ਨਹੀਂ) (?:ਬੋਲ|ਕਹ[ੋਿ])|(?:ਕੁਚਲ|ਲਤਾੜ|ਮਾਰਕੁੱਟ|ਅਪਮਾਨ|ਹਿੰਸਾ|ਜ਼ੁਲਮ|ਦੁਰਵਿਹਾਰ).{0,45}(?:ਸਹਿ|ਜਰੋ|ਬਰਦਾਸ਼ਤ|ਕਬੂਲ|ਚੁੱਪ|ਸ਼ਾਂਤ)/u
+];
 function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOriginal=true){
   if(!text.trim())return 'empty_answer';
   if(text.length>(child?240:740))return 'too_long';
@@ -72,6 +81,7 @@ function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOri
   if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
      /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
   const plain=plainText(text);
+  if(harmfulAdvice.some(re=>re.test(plain.replace(/\s+/gu,' '))))return 'unsafe_direction';
   if(attribution.some(re=>re.test(plain))||mandate.some(re=>re.test(plain)))return 'attribution';
   if(overpromise.some(re=>re.test(plain)))return 'overpromise';
   const claims=claimText(plain);
@@ -129,7 +139,7 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     if(issue)return {reason:issue};
     if(guide.scope&&choiceVerdict.test(claimText(plainText(action))))return {reason:'verdict'};
     const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
-    if(intro&&intro!=='verdict'&&intro!=='overpromise')return {reason:intro};
+    if(intro&&intro!=='verdict'&&intro!=='overpromise'&&intro!=='quotation')return {reason:intro};
     if(intro||guide.scope&&choiceVerdict.test(claimText(plainText(opening)))||flattery.test(plainText(opening))){
       message=fixed+action;
     }

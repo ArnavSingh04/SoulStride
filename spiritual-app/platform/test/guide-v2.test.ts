@@ -59,6 +59,10 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   }
   for(const [q,want] of [
     ['Should I eat non-veg food?','sg.1289.7F9X'],
+    ['Why does Kabir pair a tall house with grass growing over the ground?','sg.1366.DZ5Q'],
+    ['ਫ਼ਰੀਦ ਜੀ ਰਾਹ ਵਿਚ ਉੱਗੇ ਘਾਹ ਵਰਗੇ ਬਣਨ ਦੀ ਗੱਲ ਕਿਉਂ ਕਰਦੇ ਹਨ? ਇਸ ਰੂਪਕ ਦਾ ਕੀ ਭਾਵ ਹੈ?','sg.1378.D7V0'],
+    ['Why does Kabir compare a whale with a golden needle and a musk deer?','uncertain'],
+    ['I heard a rumour and passed it on.','sg.15.PY18'],
     ['मांस खाना चाहिए?','sg.1289.7F9X'],['ਕੀ ਮੈਂ ਮਾਸ ਖਾਵਾਂ?','sg.1289.7F9X'],
     ['ki main maas khavaan?','sg.1289.7F9X'],
     ['I feel jealous','jp.292'],['ਮੈਨੂੰ ਭਵਿੱਖ ਦਾ ਫ਼ਿਕਰ ਹੈ','sg.10.5PF1'],

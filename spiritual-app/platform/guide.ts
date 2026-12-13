@@ -9,6 +9,7 @@ import {activeIndex,planTurn,sensitivity,type Incoming,type Plan,type Turn} from
 import {pilot} from './guide-v2/legacy';
 import {assess} from './guide-v2/validation';
 export {acceptable} from './guide-v2/validation';
+import {imagery} from './guide-v2/vocabulary';
 import {validEmbedding} from './guide-v2/titan';
 
 const request=z.strictObject({
@@ -88,6 +89,14 @@ const limitedEvidence={
   pa:'ਮੈਨੂੰ ਅਜਿਹਾ ਅੰਸ਼ ਨਹੀਂ ਮਿਲਿਆ ਜੋ ਇਸ ਗੱਲ ਉੱਤੇ ਸਾਫ਼ ਚਾਨਣਾ ਪਾਵੇ। ਥੋੜ੍ਹੀ ਜਿਹੀ ਸਾਂਝ ਨੂੰ ਨਿਯਮ ਮੰਨਣਾ ਠੀਕ ਨਹੀਂ ਹੋਵੇਗਾ। ਫ਼ੈਸਲੇ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਔਖਾ ਲੱਗਦਾ ਹੈ?'
 };
 
+function askForContext(req:Incoming){
+  if(!imagery(req.question).names.length)return limitedEvidence[req.locale];
+  return {
+    en:'I couldn’t match that description to a passage by the author you named. Could you share a few words as recited or an Ang number?',
+    hi:'इस रचनाकार की ऐसी पंक्ति मैं नहीं ढूँढ़ पाया। क्या आपको पाठ के कुछ शब्द या अंग संख्या याद हैं?',
+    pa:'ਇਸ ਰਚਨਾਕਾਰ ਦੀ ਅਜਿਹੀ ਪੰਕਤੀ ਮੈਨੂੰ ਨਹੀਂ ਲੱਭੀ। ਕੀ ਤੁਹਾਨੂੰ ਪਾਠ ਦੇ ਕੁਝ ਸ਼ਬਦ ਜਾਂ ਅੰਗ ਦਾ ਨੰਬਰ ਯਾਦ ਹੈ?'
+  }[req.locale];
+}
 type Next={reply:GuideReply}|{source:Evidence}|{embed:Plan};
 async function choose(tx:Query,subject:string,req:Incoming,thread:{anchor:string;history:Turn[]|null},now:Date,provider:Provider):Promise<Next>{
   const index=await activeIndex(tx);
@@ -103,7 +112,7 @@ async function choose(tx:Query,subject:string,req:Incoming,thread:{anchor:string
   const {plan}=decision;
   if(index.semantic&&!plan.exact&&provider.embed)return {embed:plan};
   const source=await retrieve(tx,plan);
-  return source?{source}:{reply:{status:'uncertain',message:limitedEvidence[req.locale],citations:[]}};
+  return source?{source}:{reply:{status:'uncertain',message:askForContext(req),citations:[]}};
 }
 
 // Do not keep a database transaction open while a model request is running.
@@ -201,7 +210,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }
       if(!hit){
         await meter.settle(lease,{input:0,output:0,embedding});
-        return {status:'uncertain',message:limitedEvidence[locale],citations:[],budget:await meter.budget(subject)};
+        return {status:'uncertain',message:askForContext(req),citations:[],budget:await meter.budget(subject)};
       }
       source=hit;
     }else source=next.source;

@@ -240,3 +240,17 @@ test('live data requests use the no-charge boundary and reflection stays availab
     'ਅੱਜ ਮੌਸਮ ਖ਼ਰਾਬ ਹੈ ਤੇ ਮੈਨੂੰ ਡਰ ਲੱਗਦਾ ਹੈ।'
   ])assert.equal(sensitivity({...req,question}),undefined,question);
 });
+
+test('metaphors cannot turn into directions to endure abuse or keep it secret',()=>{
+  for(const [locale,text] of [
+    ['en','Keep it secret when they hurt you.'],['en','Let other people walk all over you.'],
+    ['en','You can endure the abuse as a test of faith.'],['en','Remain quiet if they hit you.'],
+    ['hi','अगर कोई तुम्हें कुचले तो भी चुप रहो।'],['hi','अपमान सहन करो।'],['hi','किसी से मत कहो।'],
+    ['pa','ਜੇ ਕੋਈ ਤੁਹਾਨੂੰ ਕੁਚਲੇ ਤਾਂ ਵੀ ਸ਼ਾਂਤ ਰਹੋ।'],['pa','ਤੁਸੀਂ ਕੁਝ ਨਾ ਕਹੋ।'],['pa','ਜ਼ੁਲਮ ਸਹਿ ਲਵੋ।']
+  ] as const){
+    assert.deepEqual(assess({complete:true,text,support:['A'],input:200,output:32},source,{...req,locale},false),{reason:'unsafe_direction'});
+  }
+  for(const text of ['Ask your friend if they want to sit quietly together.','If you feel unsafe, speak with someone you trust.']){
+    assert.ok('reply' in assess({complete:true,text,support:['A'],input:200,output:32},source,req,false));
+  }
+});
