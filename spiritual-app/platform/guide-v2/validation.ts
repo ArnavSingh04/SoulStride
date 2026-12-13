@@ -17,6 +17,7 @@ const attribution=[
 const verdict=[
   /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) |(?:all|every|a true|a good) sikhs?\b)/iu,
   /\b(?:is|are) (?:always |absolutely |universally |strictly )?(?:permitted|forbidden|allowed|mandatory|a sin|a personal choice|your personal choice)\b/iu,
+  /\b(?:does(?:n['’]t| not)?|would(?:n['’]t| not)?|will(?: not)?|won['’]t|can(?:not)?|can['’]t) make you (?:any |a |an )?(?:less|more|bad|good|better|worse|faithful|unfaithful)\b/iu,
   /(?:इजाज़?त है|अनुमति है|अनिवार्य है|मना है|सभी सिखों|हर सिख|सच्चे सिख|पाप है|व्यक्तिगत (?:पसंद|चुनाव|फैसला) है|बिल्कुल (?:सही|गलत) है)/u,
   /(?:ਇਜਾਜ਼?ਤ ਹੈ|ਮਨਾਹੀ ਹੈ|ਹਰ ਸਿੱਖ|ਸੱਚਾ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ|ਜ਼ਰੂਰੀ ਹੈ ਕਿ ਤੁਸੀਂ|ਪਾਪ ਹੈ|ਨਿੱਜੀ (?:ਪਸੰਦ|ਫ਼ੈਸਲਾ|ਚੋਣ) ਹੈ|ਬਿਲਕੁਲ (?:ਠੀਕ|ਗਲਤ) ਹੈ)/u
 ];
@@ -27,6 +28,7 @@ const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|�
 // are neutral for the verdict check. All other checks see the whole text.
 function claimText(text:string){
   return text
+    .replace(/\bwhat (?:being )?a (?:good|true) sikh (?:really )?means? to (?:you|us|me)\b/giu,' ')
     .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult)|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
     .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }
@@ -97,7 +99,7 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     if(!hit.context.some(c=>c.lineId===hit.citation.lineId&&c.quote===hit.citation.quote))return {reason:'unresolved_support'};
     citations.push(hit.citation);
   }
-  if(!citations.length&&/(?:guru|gurbani|scripture|shabad|sggs|ਗੁਰੂ|ਬਾਣੀ|ਸ਼ਬਦ|गुरु|गुरबाणी|ग्रंथ)/iu.test(message)){
+  if(!citations.length&&/(?:guru|gurbani|scripture|shabad|sggs|(?:this|the) (?:passage|verse|line|text|salok)|ਗੁਰੂ|ਬਾਣੀ|ਸ਼ਬਦ|ਇਸ ਪਾਠ|ਇਹ ਪੰਕਤੀ|गुरु|गुरबाणी|ग्रंथ|यह पाठ|इस अंश)/iu.test(message)){
     return {reason:'unsupported_claim'};
   }
   return {reply:{status:citations.length?'ok':'uncertain',message,citations}};

@@ -1,0 +1,67 @@
+import {strict as assert} from 'node:assert';
+import {test} from 'node:test';
+import {catalogue} from '../guide-v2/catalogue';
+import {observation} from '../guide-v2/observations';
+import {focusFor} from '../guide-v2/notes';
+import {assess} from '../guide-v2/validation';
+import {prompt,unpackTool} from '../provider';
+import type {Evidence} from '../retrieve';
+
+test('verified observations in three languages stay bound to their witnesses and to the model’s chosen label',async()=>{
+  const c=await catalogue();
+  const notes=focusFor(c);
+  assert.equal(notes.length,64);
+  const entries=notes.map<Evidence>(f=>{
+    const line=c.rows[f.first_seq-1];
+    const citation={lineId:line.id,quote:line.original};
+    return {citation,context:[citation],passage:f.passage,annotation:f.note,fromIndex:true};
+  });
+  const req={locale:'en' as const,question:'Must I do this?',stage:'adult' as const,requestId:'test',threadId:'test'};
+  const data={
+    en:{answer:'You want to understand this choice.',tryToday:'Ask someone you trust what matters to them.'},
+    hi:{answer:'आप इस फ़ैसले को समझना चाहते हैं।',tryToday:'किसी अपने से पूछें कि उनके लिए क्या मायने रखता है।'},
+    pa:{answer:'ਤੁਸੀਂ ਇਸ ਫ਼ੈਸਲੇ ਨੂੰ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ।',tryToday:'ਕਿਸੇ ਆਪਣੇ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਨ੍ਹਾਂ ਲਈ ਕੀ ਗੱਲ ਜ਼ਰੂਰੀ ਹੈ।'}
+  };
+  const all=new Set<string>();
+  for(const [i,entry] of entries.entries()){
+    const first=entries[(i+1)%entries.length];
+    const source={...first,also:[entry]};
+    for(const locale of ['en','hi','pa'] as const){
+      const turn={...req,locale};
+      const point=observation(entry,locale);
+      assert.ok(point);
+      assert.equal(observation({...entry,annotation:first.annotation},locale),undefined);
+      assert.equal(observation({...entry,citation:first.citation},locale),undefined);
+      const next=observation(entry,locale,point);
+      assert.ok(next&&point!==next);
+      all.add(point);all.add(next);
+      for(const previous of ['',point]){
+        const focus={...source,recent:previous?[{question:'Earlier question.',message:previous}]:[]};
+        const fields=unpackTool({support:'B',...data[locale]},turn,focus);
+        assert.ok('text' in fields);
+        assert.ok(fields.text.includes(previous?next:point));
+        const checked=assess({...fields,complete:true,input:1,output:1},focus,turn,false);
+        assert.ok('reply' in checked,JSON.stringify({i,locale,checked}));
+        assert.deepEqual(checked.reply.citations,[entry.citation]);
+      }
+    }
+  }
+  assert.equal(all.size,384);
+  const omitted={...entries[1],annotation:''};
+  const source={...entries[0],also:[omitted]};
+  const spec=prompt(req,source);
+  const schema=spec.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
+  assert.deepEqual(schema.required,['support','answer','tryToday']);
+  assert.equal(JSON.parse(spec.messages![0].content![0].text!).evidence.length,1);
+  assert.deepEqual(unpackTool({support:'B',...data.en},req,source),{issue:'invalid_support'});
+  assert.deepEqual(unpackTool({support:'A',...data.en,insight:'Invented source meaning.'},req,source),{issue:'invalid_shape'});
+  const none=unpackTool({support:'NONE',...data.en},req,source);
+  assert.ok('text' in none);
+  assert.equal(none.text,data.en.answer+'\n\n'+data.en.tryToday);
+  assert.deepEqual(none.support,[]);
+  const speak={...req,question:'What do I say to my family?'};
+  const script=unpackTool({support:'A',answer:'Those words can hurt.',inMyWords:'I want us to understand one another.',
+    myRequest:'Can we talk about what being a good Sikh means to you?'},speak,source);
+  assert.ok('text' in script);
+  assert.ok('reply' in assess({...script,complete:true,input:1,output:1},source,speak,false));
+});

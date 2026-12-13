@@ -122,7 +122,7 @@ async function main(){
         const generated=await aws.send(new ConverseCommand(request),
           {abortSignal:AbortSignal.timeout(26000)});
         const modelMs=Date.now()-modelStart;
-        const result=completion(generated,req);
+        const result=completion(generated,req,evidence);
         // Converse may also supply private reasoning blocks. Ignore them and
         // reject extra prose. Never return or persist those blocks, even if
         // the operator enables rejected-answer diagnostics for other models.
