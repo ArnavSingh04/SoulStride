@@ -206,7 +206,7 @@ export const rivers:Objective = {
           option('praise','ਸਾਲਾਹੀ ਸਾਲਾਹਿ','Praise opens the verse. The rulers come later.')),
         ask('application','What introduction could you give?','thanks',
           option('reverse','“Those who gave least must remember the One most.”','Reversing the list still treats money as the measure.'),
-          option('thanks','“Thanks to this gift, the kitchen served meals all winter.”','You name the real help without claiming to know what is in anyone’s heart.'),
+          option('thanks','“Thanks to this gift, the kitchen served meals.”','You name the real help without claiming to know what is in anyone’s heart.'),
           option('rank','“The size of the gift shows the depth of their devotion.”','The amount tells you what the kitchen received. The ending asks about remembrance.'))
       ],
       recall:ask('recall','A modestly paid worker and a wealthy owner attend paath. What can income tell you about remembrance?','unknown',
@@ -228,7 +228,7 @@ export const rivers:Objective = {
         ask('application','क्या परिचय दे सकते हैं?','thanks',
           option('rank','“इतनी बड़ी भेंट से इनकी भक्ति की गहराई दिखती है।”','रकम से रसोई को मिली मदद दिखती है। अंत में सवाल याद का है।'),
           option('reverse','“सबसे कम देने वालों को सबसे ज़्यादा करतार याद होगा।”','उलटी सूची में भी पैमाना पैसा ही रहा।'),
-          option('thanks','“इस भेंट से पूरी सर्दी रसोई में खाना बन सका।”','आपने असली मदद बताई। किसी के मन को जानने का दावा भी नहीं किया।'))
+          option('thanks','“इस भेंट से रसोई में खाना बन सका।”','आपने असली मदद बताई। किसी के मन को जानने का दावा भी नहीं किया।'))
       ],
       recall:ask('recall','कम वेतन वाला कर्मचारी और धनी मालिक पाठ में आए। आमदनी से किसकी याद का पता चलता है?','unknown',
         option('lower','कम आमदनी से गहरी याद साबित होती है।','चींटी छोटी है। आगे पढ़ें कि वह क्यों ख़ास है।'),
@@ -247,7 +247,7 @@ export const rivers:Objective = {
           option('riches','ਮਾਲੁ ਧਨੁ','ਕੀੜੀ ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਧਨ ਤੇ ਜਾਇਦਾਦ ਦਿਸਦੇ ਹਨ।'),
           option('praise','ਸਾਲਾਹੀ ਸਾਲਾਹਿ','ਸਿਫ਼ਤ ਨਾਲ ਪਉੜੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਰਾਜੇ ਅੱਗੇ ਆਉਂਦੇ ਹਨ।')),
         ask('application','ਕੀ ਜਾਣ-ਪਛਾਣ ਦੇ ਸਕਦੇ ਹੋ?','thanks',
-          option('thanks','“ਇਸ ਭੇਟਾ ਨਾਲ ਸਾਰਾ ਸਿਆਲ ਰਸੋਈ ਵਿਚ ਰੋਟੀ ਪੱਕ ਸਕੀ।”','ਤੁਸੀਂ ਅਸਲੀ ਮਦਦ ਦੱਸੀ। ਕਿਸੇ ਦਾ ਮਨ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਵੀ ਨਹੀਂ ਕੀਤਾ।'),
+          option('thanks','“ਇਸ ਭੇਟਾ ਨਾਲ ਰਸੋਈ ਵਿਚ ਰੋਟੀ ਪੱਕ ਸਕੀ।”','ਤੁਸੀਂ ਅਸਲੀ ਮਦਦ ਦੱਸੀ। ਕਿਸੇ ਦਾ ਮਨ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਵੀ ਨਹੀਂ ਕੀਤਾ।'),
           option('rank','“ਏਨੀ ਵੱਡੀ ਭੇਟਾ ਤੋਂ ਇਹਨਾਂ ਦੀ ਭਗਤੀ ਦੀ ਡੂੰਘਾਈ ਦਿਸਦੀ ਹੈ।”','ਰਕਮ ਤੋਂ ਰਸੋਈ ਨੂੰ ਮਿਲੀ ਮਦਦ ਦਿਸਦੀ ਹੈ। ਅੰਤ ਵਿਚ ਸਵਾਲ ਯਾਦ ਦਾ ਹੈ।'),
           option('reverse','“ਸਭ ਤੋਂ ਘੱਟ ਦੇਣ ਵਾਲਿਆਂ ਨੂੰ ਕਰਤਾਰ ਸਭ ਤੋਂ ਵੱਧ ਯਾਦ ਹੋਵੇਗਾ।”','ਉਲਟੀ ਸੂਚੀ ਵਿਚ ਵੀ ਪੈਮਾਨਾ ਪੈਸਾ ਹੀ ਰਿਹਾ।'))
       ],

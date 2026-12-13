@@ -118,14 +118,14 @@ export const counting:Objective = {
       title:'ਸਵਾਲ ਜਵਾਬ ਵਿਚ ਅਖ਼ੀਰਲੀ ਗਿਣਤੀ',
       goal:'ਪਉੜੀ ਵਿਚ ਆਈ ਗਿਣਤੀ ਤੇ ਉਹਦੇ ਸਿੱਟੇ ਦਾ ਫ਼ਰਕ ਵੇਖੋ।',
       misconception:'ਜਿਹੜੀ ਗਿਣਤੀ ਸਭ ਤੋਂ ਸਾਫ਼ ਲਿਖੀ ਹੋਵੇ ਉਹੀ ਅਖ਼ੀਰਲਾ ਜਵਾਬ ਹੈ।',
-      scene:'ਸਵਾਲ ਹੈ, “ਬਾਈਵੀਂ ਪਉੜੀ ਮੁਤਾਬਕ ਕੁੱਲ ਕਿੰਨੇ ਲੋਕ ਹਨ?” ਜਵਾਬ ਲਿਖਿਆ ਹੈ ਅਠਾਰਾਂ ਹਜ਼ਾਰ। ਛਪਣ ਤੋਂ ਪਹਿਲਾਂ ਤੂੰ ਸਵਾਲ ਬਦਲ ਸਕਦਾ ਹੈਂ।',
+      scene:'ਸਵਾਲ ਹੈ, “ਬਾਈਵੀਂ ਪਉੜੀ ਮੁਤਾਬਕ ਕੁੱਲ ਕਿੰਨੇ ਜਹਾਨ ਹਨ?” ਜਵਾਬ ਲਿਖਿਆ ਹੈ ਅਠਾਰਾਂ ਹਜ਼ਾਰ। ਛਪਣ ਤੋਂ ਪਹਿਲਾਂ ਤੂੰ ਸਵਾਲ ਬਦਲ ਸਕਦਾ ਹੈਂ।',
       explanation:'ਕਹਨਿ ਭਾਵ “ਆਖਦੇ ਹਨ” ਵੱਲ ਧਿਆਨ ਦੇ। ਵੇਦਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ, ਫੇਰ ਹੋਰ ਧਰਮ ਗ੍ਰੰਥਾਂ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ। ਅਠਾਰਾਂ ਹਜ਼ਾਰ ਉਸੇ ਵਿਚ ਆਉਂਦਾ ਹੈ। ਅੱਗੇ ਵੇਖ ਗਿਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਦਾ ਕੀ ਬਣਦਾ ਹੈ।',
       exercises:[
         ask('words','ਕਿਹੜੇ ਸ਼ਬਦ ਦੱਸਦੇ ਹਨ ਕਿ ਗਿਣਤੀ ਕਿਹਦੇ ਹਵਾਲੇ ਨਾਲ ਆਈ?','books',
           option('number','ਸਹਸ ਅਠਾਰਹ','ਇਹ ਗਿਣਤੀ ਹੈ। ਐਨ ਅੱਗੇ ਵੇਖ।'),
           option('books','ਕਹਨਿ ਕਤੇਬਾ','ਇੱਥੇ ਗ੍ਰੰਥਾਂ ਦੇ ਆਖਣ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਸਵਾਲ ਬਣਾਉਂਦਿਆਂ ਇਹਦਾ ਖ਼ਿਆਲ ਰੱਖ।')),
         ask('application','ਕਿਹੜੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਅਠਾਰਾਂ ਹਜ਼ਾਰ ਰੱਖ ਸਕਦਾ ਹੈਂ?','mentioned',
-          option('max','“ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਲੋਕ ਹੋ ਸਕਦੇ ਹਨ?”','ਇਕ ਥਾਂ ਦੱਸੀ ਗਿਣਤੀ ਨਾਲ ਹੱਦ ਨਹੀਂ ਮਿਥੀ ਜਾਂਦੀ।'),
+          option('max','“ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਜਹਾਨ ਹੋ ਸਕਦੇ ਹਨ?”','ਇਕ ਥਾਂ ਦੱਸੀ ਗਿਣਤੀ ਨਾਲ ਹੱਦ ਨਹੀਂ ਮਿਥੀ ਜਾਂਦੀ।'),
           option('sum','“ਸਾਰੇ ਖੋਜੀ ਕਿਹੜੀ ਗਿਣਤੀ ਉੱਤੇ ਸਹਿਮਤ ਹੋਏ?”','ਦੂਜੀ ਤੁਕ ਵਿਚ ਭਾਲ ਕਰਦਿਆਂ ਥੱਕਣ ਦੀ ਗੱਲ ਹੈ। ਸਾਂਝੀ ਗਿਣਤੀ ਨਹੀਂ ਦਿੱਤੀ।'),
           option('mentioned','“ਕਤੇਬਾ ਨਾਲ ਕਿਹੜੀ ਗਿਣਤੀ ਆਈ ਹੈ?”','ਤੂੰ ਗ੍ਰੰਥਾਂ ਦੇ ਹਵਾਲੇ ਨਾਲ ਆਈ ਗਿਣਤੀ ਪੁੱਛੀ। ਕੁੱਲ ਗਿਣਤੀ ਖੁੱਲ੍ਹੀ ਰਹੀ।'))
       ],
@@ -136,19 +136,19 @@ export const counting:Objective = {
     },
     {
       stage:'young', locale:'en',
-      title:'The last row of the survey',
+      title:'When the gates open',
       goal:'Read the condition that comes before writing a complete account.',
       misconception:'A finished record means the search is finished too.',
-      scene:'Your fieldwork team recorded 86 kinds of plants along a creek. You typed “All plant species” above the list. A partner points to the bend where you turned back.',
+      scene:'You have directions to 86 stalls on the main lane of the fair. Families start arriving. The organisers ask if your map covers the whole fair. A second gate has just opened behind the stage.',
       explanation:'Pauri twenty-two moves from seekers growing weary to the possibility of writing everything down. Listen to ਲੇਖਾ ਹੋਇ ਤ, “if there can be an account, then…”. The closing line leaves full self-knowledge with the One.',
       exercises:[
         ask('reading','Which comes first in the fourth line?','condition',
           option('condition','The possibility of a complete reckoning.','Only then comes ਲਿਖੀਐ, the act of writing.'),
           option('writing','The instruction to write it all down.','Read the words before ਲਿਖੀਐ. What would have to be possible?')),
-        ask('application','Which heading respects the limit of your survey?','recorded',
-          option('none','“Nothing can be known about this creek.”','You did observe 86 kinds. Limited knowledge still has value.'),
-          option('recorded','“Plants recorded on the stretch we surveyed.”','That says what the record covers. The bend remains beyond it.'),
-          option('all','“All plants, now that every row is filled.”','A full sheet tells us about space on the page.'))
+        ask('application','What can you tell the organisers?','recorded',
+          option('none','“I can’t give anyone directions yet.”','You know where 86 stalls are. Those directions can already help.'),
+          option('recorded','“I can guide people along the main lane. Who can check the new gate?”','That tells them where the map works and what you still need to check.'),
+          option('all','“All 86 are on here. That must be the whole fair.”','You counted the stalls on one lane. What lies behind the stage?'))
       ],
       recall:ask('recall','A library finishes its catalogue. What echoes ਭਾਲਿ ਥਕੇ most closely?','search',
         option('search','Seekers reach the limits of their search.','The effort can run out before creation does.'),
@@ -157,19 +157,19 @@ export const counting:Objective = {
     },
     {
       stage:'young', locale:'hi',
-      title:'सर्वे की आख़िरी पंक्ति',
+      title:'दूसरा फाटक खुला',
       goal:'पूरा ब्योरा लिखने से पहले की शर्त पहचानें।',
       misconception:'सूची पूरी होने से खोज भी पूरी हो जाती है।',
-      scene:'आपकी टोली ने नाले के किनारे 86 तरह के पौधे दर्ज किए। ऊपर लिखा “सभी पौधे”। साथी ने उस मोड़ की ओर इशारा किया जहाँ से आप लौटे थे।',
+      scene:'आपके नक्शे पर मेले की मुख्य गली की 86 दुकानें हैं। परिवार आने लगे हैं। आयोजक पूछते हैं कि क्या नक्शे में पूरा मेला है। अभी मंच के पीछे दूसरा फाटक खुला है।',
       explanation:'बाईसवीं पौड़ी खोजते हुए थकने से पूरा ब्योरा लिख पाने तक जाती है। ਲੇਖਾ ਹੋਇ ਤ में शर्त सुनें, अगर हिसाब लग सके तब…। अंत में अपने आप को पूरी तरह जानना करतार के पास है।',
       exercises:[
         ask('reading','चौथी पंक्ति में पहले क्या आता है?','condition',
           option('writing','सब कुछ लिखने का निर्देश।','ਲਿਖੀਐ से पहले पढ़ें। क्या संभव होना चाहिए?'),
           option('condition','पूरा हिसाब लग सकने की बात।','इसके बाद ਲਿਖੀਐ यानी लिखने की बात आती है।')),
-        ask('application','कौन सा शीर्षक सर्वे की सीमा का ध्यान रखता है?','recorded',
-          option('recorded','“किनारे के उस हिस्से में दर्ज पौधे जहाँ हमने सर्वे किया।”','सूची का दायरा साफ़ है। मोड़ के आगे का हिस्सा बचा है।'),
-          option('all','“सारे ख़ाने भरे, अब ये सभी पौधे हैं।”','पूरा पन्ना काग़ज़ पर जगह का हाल बताता है।'),
-          option('none','“इस नाले के बारे में कुछ जान नहीं सकते।”','आपने 86 तरह के पौधे देखे। सीमित जानकारी भी काम की है।'))
+        ask('application','आयोजकों को क्या जवाब देंगे?','recorded',
+          option('recorded','“मुख्य गली का रास्ता बता सकता हूँ। नया फाटक कौन देख आएगा?”','आपने बताया कि नक्शा कहाँ काम आएगा और क्या जाँचना बाक़ी है।'),
+          option('all','“सभी 86 दुकानें हैं। पूरा मेला यही होगा।”','एक गली की दुकानें गिनी हैं। मंच के पीछे क्या है?'),
+          option('none','“अभी किसी को रास्ता नहीं बता सकते।”','86 दुकानों का पता है। इतनी जानकारी भी काम आएगी।'))
       ],
       recall:ask('recall','पुस्तकालय की सूची पूरी हुई। ਭਾਲਿ ਥਕੇ से किस बात की गूँज मिलती है?','search',
         option('end','जो भी है सब सूची में आ गया।','पूरी सूची भी उसी पुस्तकालय के संग्रह की है।'),
@@ -178,19 +178,19 @@ export const counting:Objective = {
     },
     {
       stage:'young', locale:'pa',
-      title:'ਸਰਵੇਖਣ ਦੀ ਆਖ਼ਰੀ ਸਤਰ',
+      title:'ਦੂਜਾ ਫਾਟਕ ਖੁੱਲ੍ਹਿਆ',
       goal:'ਪੂਰਾ ਵੇਰਵਾ ਲਿਖਣ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਸ਼ਰਤ ਪਛਾਣੋ।',
       misconception:'ਸੂਚੀ ਪੂਰੀ ਹੋਣ ਨਾਲ ਖੋਜ ਵੀ ਪੂਰੀ ਹੋ ਜਾਂਦੀ ਹੈ।',
-      scene:'ਤੁਹਾਡੀ ਟੋਲੀ ਨੇ ਨਾਲੇ ਦੇ ਕੰਢੇ 86 ਕਿਸਮਾਂ ਦੇ ਬੂਟੇ ਦਰਜ ਕੀਤੇ। ਉੱਤੇ ਲਿਖਿਆ “ਸਾਰੇ ਬੂਟੇ”। ਸਾਥੀ ਨੇ ਉਸ ਮੋੜ ਵੱਲ ਇਸ਼ਾਰਾ ਕੀਤਾ ਜਿੱਥੋਂ ਤੁਸੀਂ ਮੁੜੇ ਸੀ।',
+      scene:'ਤੁਹਾਡੇ ਨਕਸ਼ੇ ਉੱਤੇ ਮੇਲੇ ਦੀ ਮੁੱਖ ਗਲੀ ਦੀਆਂ 86 ਦੁਕਾਨਾਂ ਹਨ। ਪਰਿਵਾਰ ਆਉਣ ਲੱਗ ਪਏ ਹਨ। ਪ੍ਰਬੰਧਕ ਪੁੱਛਦੇ ਹਨ ਕਿ ਕੀ ਨਕਸ਼ੇ ਵਿਚ ਪੂਰਾ ਮੇਲਾ ਹੈ। ਹੁਣੇ ਮੰਚ ਪਿੱਛੇ ਦੂਜਾ ਫਾਟਕ ਖੁੱਲ੍ਹਿਆ ਹੈ।',
       explanation:'ਬਾਈਵੀਂ ਪਉੜੀ ਭਾਲ ਕਰਦਿਆਂ ਥੱਕਣ ਤੋਂ ਪੂਰਾ ਵੇਰਵਾ ਲਿਖ ਸਕਣ ਤੱਕ ਆਉਂਦੀ ਹੈ। ਲੇਖਾ ਹੋਇ ਤ ਵਿਚ ਸ਼ਰਤ ਸੁਣੋ, ਜੇ ਲੇਖਾ ਹੋ ਸਕੇ ਤਾਂ…। ਅੰਤ ਵਿਚ ਕਰਤਾਰ ਆਪ ਹੀ ਆਪਣੇ ਆਪ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜਾਣਦਾ ਹੈ।',
       exercises:[
         ask('reading','ਚੌਥੀ ਤੁਕ ਵਿਚ ਪਹਿਲਾਂ ਕੀ ਆਉਂਦਾ ਹੈ?','condition',
           option('condition','ਪੂਰਾ ਲੇਖਾ ਹੋ ਸਕਣ ਦੀ ਗੱਲ।','ਇਸ ਮਗਰੋਂ ਲਿਖੀਐ ਭਾਵ ਲਿਖਣ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ।'),
           option('writing','ਸਭ ਕੁਝ ਲਿਖਣ ਦੀ ਹਦਾਇਤ।','ਲਿਖੀਐ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੋ। ਕੀ ਸੰਭਵ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?')),
-        ask('application','ਕਿਹੜਾ ਸਿਰਲੇਖ ਸਰਵੇਖਣ ਦੀ ਹੱਦ ਦਾ ਖ਼ਿਆਲ ਰੱਖਦਾ ਹੈ?','recorded',
-          option('none','“ਇਸ ਨਾਲੇ ਬਾਰੇ ਕੁਝ ਜਾਣ ਨਹੀਂ ਸਕਦੇ।”','ਤੁਸੀਂ 86 ਕਿਸਮਾਂ ਦੇ ਬੂਟੇ ਵੇਖੇ। ਸੀਮਤ ਜਾਣਕਾਰੀ ਵੀ ਕੰਮ ਦੀ ਹੈ।'),
-          option('all','“ਸਾਰੇ ਖਾਨੇ ਭਰ ਗਏ, ਹੁਣ ਇਹੀ ਸਾਰੇ ਬੂਟੇ ਹਨ।”','ਭਰਿਆ ਵਰਕਾ ਕਾਗਜ਼ ਉੱਤੇ ਥਾਂ ਦਾ ਹਾਲ ਦੱਸਦਾ ਹੈ।'),
-          option('recorded','“ਕੰਢੇ ਦੇ ਉਸ ਹਿੱਸੇ ਵਿਚ ਦਰਜ ਬੂਟੇ ਜਿੱਥੇ ਸਰਵੇਖਣ ਕੀਤਾ।”','ਸੂਚੀ ਦਾ ਘੇਰਾ ਸਾਫ਼ ਹੈ। ਮੋੜ ਤੋਂ ਅੱਗੇ ਦਾ ਹਿੱਸਾ ਰਹਿੰਦਾ ਹੈ।'))
+        ask('application','ਪ੍ਰਬੰਧਕਾਂ ਨੂੰ ਕੀ ਜਵਾਬ ਦਿਓਗੇ?','recorded',
+          option('none','“ਅਜੇ ਕਿਸੇ ਨੂੰ ਰਾਹ ਨਹੀਂ ਦੱਸ ਸਕਦੇ।”','86 ਦੁਕਾਨਾਂ ਦਾ ਪਤਾ ਹੈ। ਏਨੀ ਜਾਣਕਾਰੀ ਵੀ ਕੰਮ ਆਵੇਗੀ।'),
+          option('all','“ਸਾਰੀਆਂ 86 ਦੁਕਾਨਾਂ ਹਨ। ਪੂਰਾ ਮੇਲਾ ਇਹੀ ਹੋਣਾ ਹੈ।”','ਇੱਕ ਗਲੀ ਦੀਆਂ ਦੁਕਾਨਾਂ ਗਿਣੀਆਂ ਹਨ। ਮੰਚ ਪਿੱਛੇ ਕੀ ਹੈ?'),
+          option('recorded','“ਮੁੱਖ ਗਲੀ ਦਾ ਰਾਹ ਦੱਸ ਸਕਦੇ ਹਾਂ। ਨਵਾਂ ਫਾਟਕ ਕੌਣ ਵੇਖ ਆਵੇਗਾ?”','ਤੁਸੀਂ ਦੱਸਿਆ ਕਿ ਨਕਸ਼ਾ ਕਿੱਥੇ ਕੰਮ ਆਵੇਗਾ ਤੇ ਕੀ ਵੇਖਣਾ ਬਾਕੀ ਹੈ।'))
       ],
       recall:ask('recall','ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਸੂਚੀ ਪੂਰੀ ਹੋਈ। ਭਾਲਿ ਥਕੇ ਤੋਂ ਕਿਹੜੀ ਗੱਲ ਚੇਤੇ ਆਉਂਦੀ ਹੈ?','search',
         option('search','ਖੋਜੀ ਆਪਣੀ ਭਾਲ ਦੀ ਹੱਦ ਤੱਕ ਪਹੁੰਚੇ।','ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਅੰਤ ਲੱਭਣ ਤੋਂ ਪਹਿਲਾਂ ਤਾਕਤ ਮੁੱਕ ਸਕਦੀ ਹੈ।'),
@@ -243,7 +243,7 @@ export const counting:Objective = {
       goal:'ਅਸੀਂ ਕੀ ਆਖੀਏ ਤੇ ਪੂਰਾ ਕੌਣ ਜਾਣੇ, ਇਹ ਦੋਵੇਂ ਗੱਲਾਂ ਵੱਖ ਪਛਾਣੋ।',
       misconception:'ਕਰਤਾਰ ਨੂੰ ਵੱਡਾ ਆਖ ਕੇ ਅਸੀਂ ਉਹਦੀ ਵਡਿਆਈ ਮਿਣ ਲਈ।',
       scene:'ਤੁਸੀਂ ਰਲ ਕੇ ਪਾਠ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹੋ। ਇਕ ਆਵਾਜ਼ ਪੜ੍ਹੇਗੀ ਕਿ ਅਸੀਂ ਕੀ ਆਖੀਏ। ਫੇਰ ਸਾਰੇ ਪੜ੍ਹਨਗੇ ਕਿ ਕੌਣ ਜਾਣਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਿਚ ਮੋੜ ਲੱਭੋ।',
-      explanation:'ਲੋਕਾਂ ਤੋਂ ਅੱਗੇ ਹੋਰ ਲੋਕ, ਫੇਰ ਲੇਖਾ ਕਰਨ ਦੀ ਹੱਦ। ਇਸ ਮਗਰੋਂ ਵੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸਿਫ਼ਤ ਨੂੰ ਥਾਂ ਦਿੰਦੇ ਹਨ। ਅਸੀਂ ਕਰਤਾਰ ਨੂੰ ਵੱਡਾ ਆਖ ਸਕਦੇ ਹਾਂ। ਉਹਦੀ ਵਡਿਆਈ ਦਾ ਪੂਰਾ ਪਤਾ ਉਹਨੂੰ ਆਪ ਹੈ।',
+      explanation:'ਜਹਾਨਾਂ ਤੋਂ ਅੱਗੇ ਹੋਰ ਜਹਾਨ, ਫੇਰ ਲੇਖਾ ਕਰਨ ਦੀ ਹੱਦ। ਇਸ ਮਗਰੋਂ ਵੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸਿਫ਼ਤ ਨੂੰ ਥਾਂ ਦਿੰਦੇ ਹਨ। ਅਸੀਂ ਕਰਤਾਰ ਨੂੰ ਵੱਡਾ ਆਖ ਸਕਦੇ ਹਾਂ। ਉਹਦੀ ਵਡਿਆਈ ਦਾ ਪੂਰਾ ਪਤਾ ਉਹਨੂੰ ਆਪ ਹੈ।',
       exercises:[
         ask('words','ਕਿਹੜੇ ਸ਼ਬਦ ਸਾਰਿਆਂ ਦੇ ਜਵਾਬ ਵਿਚ ਆਉਣਗੇ?','self',
           option('great','ਵਡਾ ਆਖੀਐ','ਇਹ ਪਹਿਲੀ ਆਵਾਜ਼ ਹੈ ਜੋ ਵਡਿਆਈ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ।'),
