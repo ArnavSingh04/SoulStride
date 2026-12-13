@@ -1,8 +1,9 @@
 import {validatePack} from '../curriculum/validate';
 import type {Corpus,Manifest,Pack} from '../shared/v1';
 import type {KV} from './model';
+import {active} from './packStorage';
 type Digest=(body:string)=>Promise<string>;
-const active='@soulstride:lessons:v1';
+export const packLimit=4*1024*1024;
 const previousHashes=new Map([
   ['1.0.0','15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d'],
   ['1.1.0','daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a'],
@@ -40,7 +41,8 @@ export async function readPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpus):
   }
   return builtIn;
 }
-export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpus,manifest:Manifest,raw:string){
+export async function installPack(store:KV&{forget?:(key:string)=>Promise<void>},hash:Digest,builtIn:Pack,corpus:Corpus,manifest:Manifest,raw:string){
+  if(raw.length>packLimit)throw Error('oversize');
   if(manifest.schema!==1 || !/^[a-f0-9]{64}$/.test(manifest.sha256)||await hash(raw)!==manifest.sha256)throw Error('integrity');
   const pack:Pack=JSON.parse(raw);
   const current=await readPack(store,hash,builtIn,corpus);
@@ -66,5 +68,8 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
   await store.setItem(key,raw);
   if(await store.getItem(key)!==raw)throw Error('write');
   await store.setItem(active,JSON.stringify({current:manifest.sha256,previous:old?.current,installedOn:builtIn.version}));
+  if(old?.previous&&old.previous!==manifest.sha256&&old.previous!==old.current){
+    await store.forget?.(active+':'+old.previous).catch(()=>{});
+  }
   return pack;
 }

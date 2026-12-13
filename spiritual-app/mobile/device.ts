@@ -1,9 +1,11 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {AppState} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as fs from 'expo-file-system/legacy';
 import {digestStringAsync,CryptoDigestAlgorithm,randomUUID} from 'expo-crypto';
 import {apiBase,loadSession,storeSession,syncProgress,type Session} from './guide';
-import {readPack,installPack} from './packs';
+import {readPack,installPack,packLimit} from './packs';
+import {editionStorage} from './packStorage';
 import {pack as bundled} from './content';
 import {prefix,readLocal,profile,type State} from './model';
 import {mergeProgress} from './merge';
@@ -12,6 +14,18 @@ import type {Manifest} from '../shared/v1';
 import {downloadEdition} from './updates';
 
 const hash=(s:string)=>digestStringAsync(CryptoDigestAlgorithm.SHA256,s);
+const file=(id:string)=>fs.documentDirectory+'lessons-'+id+'.json';
+const editions=fs.documentDirectory?editionStorage(AsyncStorage,{
+  async read(id){
+    const info=await fs.getInfoAsync(file(id));
+    return info.exists&&info.size<=packLimit?fs.readAsStringAsync(file(id)):null;
+  },
+  async write(id,raw){
+    // Install verifies the entire file before committing the pointer.
+    await fs.writeAsStringAsync(file(id),raw);
+  },
+  remove:id=>fs.deleteAsync(file(id),{idempotent:true})
+}):AsyncStorage;
 const claimKey=prefix+'guest-claim';
 const claimed=prefix+'claimed';
 async function refreshPack(session:Session){
@@ -26,10 +40,12 @@ async function refreshPack(session:Session){
   try{
     const manifest:Manifest=await (await request(apiBase+'/v1/manifest')).json();
     if(!/^[a-zA-Z0-9._-]{1,80}$/.test(manifest.version)||manifest.url!==apiBase+'/v1/packs/'+manifest.version)return;
-    const old=await readPack(AsyncStorage,hash,bundled,corpus);
+    const old=await readPack(editions,hash,bundled,corpus);
     if(manifest.version===old.version)return;
-    const body=await (await request(manifest.url)).text();
-    await installPack(AsyncStorage,hash,bundled,corpus,manifest,body);
+    const response=await request(manifest.url);
+    if(Number(response.headers.get('content-length'))>packLimit)throw Error('Oversize');
+    const body=await response.text();
+    await installPack(editions,hash,bundled,corpus,manifest,body);
     // Activate on next launch. A retry or a download never replaces a lesson in flight.
   }finally{clearTimeout(timer)}
 }
@@ -47,7 +63,7 @@ export function useDevice(){
       const auth=await loadSession();
       const key=auth?.subject??'guest';
       const state=await readLocal(AsyncStorage,key);
-      const saved=await readPack(AsyncStorage,hash,bundled,corpus).catch(()=>bundled);
+      const saved=await readPack(editions,hash,bundled,corpus).catch(()=>bundled);
       const loaded=state.step&&!saved.objectives.some(o=>o.id===state.step!.id)?{...state,step:undefined}:state;
       owner.current=key;sessionChanged(auth);setPack(saved);latest.current=loaded;set(loaded);
     })().catch(()=>fail(true));
@@ -117,7 +133,7 @@ export function useDevice(){
   },[session,synchronize,pending]);
   const apply=async(link:string)=>{
     if(!s||lock.current)throw Error('Device busy');
-    const next=await downloadEdition(link,AsyncStorage,hash,bundled,corpus);
+    const next=await downloadEdition(link,editions,hash,bundled,corpus);
     // Never interrupt an active exercise. Defer activation until the next app start
     // if navigation or the signed-in profile changed during this download.
     if(owner.current!==scope||latest.current!==s)return next.version;
