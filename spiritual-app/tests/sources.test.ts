@@ -6,6 +6,7 @@ import { pilotLines } from '../shared/pilot';
 import { eligible } from '../shared/v1';
 import { corpus } from '../sources';
 import rows from '../sources/pilot.json';
+import rights from '../sources/rights.json';
 import {compositions,getAng,getPassage,lineById,searchLines} from '../sources/reader';
 
 test('pilot reproduces original Gurmukhi from the pinned prayer ordinals',()=>{
@@ -97,13 +98,33 @@ test('four complete paaths resolve by ID and retain mixed-source provenance',()=
   assert.deepEqual(corpus.passages.flatMap(p=>p.lineIds),japji.lineIds);
   assert.equal(corpus.passages.length,40);
   assert.ok(jaap.lineIds.every(id=>lineById(id)?.ang===undefined && id.startsWith('dg.')));
-  assert.match(lineById(jaap.lineIds.at(-1)!)!.original,/॥੧੯੯॥$/);
+  const endings=jaap.lineIds.map(id=>lineById(id)?.original.match(/॥([੦-੯]+)॥$/)?.[1])
+    .filter(Boolean).map(str=>Number(str!.replace(/[੦-੯]/g,d=>String(d.charCodeAt(0)-0x0a66))));
+  assert.deepEqual(endings,Array.from({length:199},(_,i)=>i+1));
   assert.deepEqual(sukhmani.lineIds.slice(971,974),['sg.278.FF0M','sg.278.SEBD','sg.278.SC8Z']);
   assert.match(lineById(sukhmani.lineIds.at(-1)!)!.original,/੨੪॥/);
   assert.equal(rehraas.lineIds.filter(id=>id.startsWith('dg.')).length,111);
   assert.equal(compositions.length,54);
+  for(const entry of compositions){
+    assert.match(entry.title.hi,/[\u0900-\u097f]/);
+    assert.match(entry.title.pa,/[\u0a00-\u0a7f]/);
+  }
   assert.ok(compositions.find(c=>c.id==='section.C47D')?.lineIds.includes('sg.8.9ANB'));
   assert.equal(compositions.find(c=>c.id==='section.6EZX')?.lineIds.at(-1),'sg.1430.CUSP');
+});
+
+test('the public output excludes pending sources and carries the measured coverage gaps',()=>{
+  const publishable=rights.assets.filter(a=>a.review==='verified'
+    && a.status.slice(0,5).every(x=>x==='allowed'));
+  assert.deepEqual(publishable.map(a=>a.id),['SSA2','DGDG','gurmukhi-utils-3.2.2-output','macauliffe-1909-1']);
+  const report=JSON.parse(readFileSync('sources/coverage.json','utf8'));
+  assert.equal(Object.keys(report.angs).length,1430);
+  assert.deepEqual(report.totals,[60555,60515,60425,1,0,0,55141,7989]);
+  const witness=JSON.parse(readFileSync('sources/witness.json','utf8'));
+  for(const n of [1,6,10,100,262,495,1430]){
+    assert.equal(witness[n].ourCount,getAng(n).length);
+    assert.equal(witness[n].referenceCount,witness[n].agreed+witness[n].exceptions.length);
+  }
 });
 
 test('reader opens the exact occurrence across Angs, scripts and common Roman spellings',()=>{

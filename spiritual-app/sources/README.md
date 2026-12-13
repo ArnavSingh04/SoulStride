@@ -1,5 +1,7 @@
 # SoulStride offline reader • edition 1
 
+See [the audit](AUDIT.md) for scan references, gaps, rights decisions and reconciliation commands.
+
 ## Source and scope
 
 The app bundles 60,555 ordered original text occurrences across all 1,430 Angs and 912 additional occurrences from Sri Dasam Granth. These come from the `primary` assets of [Shabad OS Database 5.0.0-next.0](https://www.npmjs.com/package/@shabados/database/v/5.0.0-next.0). Its own metadata identifies SSA2 as SGPC Shabadaarth, Amritsar, 2009–2012, and DGDG as SGPC Das Granthi, July 2014. This is a checked digital edition, without any claim of SGPC endorsement or line-by-line human proofreading.

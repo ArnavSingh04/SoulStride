@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "checked": "2026-12-13",
+  "use": "Free private SoulStride preview and the separate public code repository. No paid release presumed.",
+  "columns": [
+    "comparison",
+    "editorial",
+    "bundle",
+    "offline",
+    "publicRepo",
+    "paid"
+  ],
+  "assets": [
+    {
+      "id": "SSA2",
+      "credit": "Historical Gurmukhi and factual locations, SGPC Shabadaarth via Shabad OS 5.0.0-next.0",
+      "evidence": "https://github.com/shabados/database#gurbani-and-panthic-compositions",
+      "status": [
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "unknown"
+      ],
+      "review": "verified"
+    },
+    {
+      "id": "DGDG",
+      "credit": "Historical Gurmukhi and factual locations, Sri Dasam Granth via Shabad OS, source label Das Granthi",
+      "evidence": "https://github.com/shabados/database#sri-dasam-granth",
+      "status": [
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "unknown"
+      ],
+      "review": "verified"
+    },
+    {
+      "id": "gurmukhi-utils-3.2.2-output",
+      "credit": "Machine transliteration of primary rows only. The conversion library is a separate build-time tool.",
+      "evidence": "https://www.npmjs.com/package/gurmukhi-utils/v/3.2.2",
+      "status": [
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "unknown"
+      ],
+      "review": "verified"
+    },
+    {
+      "id": "macauliffe-1909-1",
+      "credit": "Max Arthur Macauliffe, The Sikh Religion, volume I, Japji XXVIII, p. 212. Single historical English rendering at jp.292.",
+      "evidence": "https://commons.wikimedia.org/wiki/File:The_Sikh_Religion,_its_gurus,_sacred_writings_and_authors_Vol_1.djvu#Licensing",
+      "status": [
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "unknown"
+      ],
+      "review": "verified"
+    },
+    {
+      "id": "sgpc-scans",
+      "credit": "Comparison copies of Shabadaarth, Das Granthi and Nitnem. No scans or commentary shipped.",
+      "evidence": "https://archive.org/details/ShabdaarthSriGuruGranthSahibJi-Part1",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "srigranth",
+      "credit": "SriGranth digital comparison only. No site content, modern translations or annotations published.",
+      "evidence": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "DSSK",
+      "credit": "Dr Sant Singh Khalsa English translation. Need written permission for the digital files from Drs Thind and Khalsa.",
+      "evidence": "https://www.punjabonline.com/",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "quarantined"
+    },
+    {
+      "id": "PSST",
+      "credit": "Prof Sahib Singh, Darpan commentary, digitization credited to the Thind and Dhami team. Internet and commercial reuse require permission.",
+      "evidence": "https://www.punjabonline.com/gurmukhi/GuruGranth%20Darpan%20by%20Prof%20Sahib%20Singh.pdf#page=1",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "quarantined"
+    },
+    {
+      "id": "hindi",
+      "credit": "Bhupinder Singh Bhaikhel Hindi Darpan selection. A Devanagari transliteration is not a Hindi translation. Permission and complete coverage unresolved.",
+      "evidence": "https://punjabonline.com/devanagari/index.htm",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "quarantined"
+    },
+    {
+      "id": "banidb",
+      "credit": "BaniDB, SikhiToTheMax and affiliate data. Conditions incompatible with partial exports and no written onward redistribution permission.",
+      "evidence": "https://www.banidb.com/tos/",
+      "status": [
+        "unknown",
+        "unknown",
+        "denied",
+        "denied",
+        "denied",
+        "denied"
+      ],
+      "review": "quarantined"
+    },
+    {
+      "id": "audio",
+      "credit": "No recitation, broadcast or voice recording has a grant recorded for these packs.",
+      "evidence": null,
+      "status": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "quarantined"
+    },
+    {
+      "id": "legacy",
+      "credit": "Legacy SGGS, prayer exports and generated lessons. Existing source for comparison only. Exclude purported translations and ambiguous layers from all new assets.",
+      "evidence": "ca99d9e:spiritual-app/data",
+      "status": [
+        "allowed",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "review": "quarantined"
+    }
+  ]
+}

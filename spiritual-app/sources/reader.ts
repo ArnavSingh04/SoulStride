@@ -1,6 +1,7 @@
 import type { Line, Passage } from '../shared/v1';
 import { corpus, prayerLines, sourceSections, unpack, type SourceLine } from './index';
 import { pageText } from './pages';
+import { sectionTitle } from './titles';
 
 // Hold a few expanded pages around the active reading position. The rest remain
 // compact UTF-8 source assets until first accessed.
@@ -30,7 +31,7 @@ export const compositions:Passage[]=[
     let ids:string[]|undefined;
     return {
       id:'section.'+id,
-      title:{en:title,hi:title,pa:title},
+      title:sectionTitle(id,title),
       get lineIds():string[] {
         if(!ids){
           ids=[];
