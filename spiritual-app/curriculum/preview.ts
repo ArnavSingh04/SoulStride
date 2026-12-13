@@ -1,13 +1,20 @@
-import { writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { locales, stages } from '../shared/v1';
 import type { Exercise, Objective, Variant } from '../shared/v1';
-import { corpus } from '../sources';
+import { randomInt } from 'node:crypto';
+import { corpus as archiveSource } from '../sources';
+import { courseCorpus } from './v2/extended';
+import { revise } from './revision';
+import type { LessonVariant } from './v2/author';
 import { pack } from '../mobile/content';
 import { validateObjectives } from './validate';
 
-const all = pack.objectives;
+const archive=process.argv.includes('--archive');
+const blind=process.argv.includes('--blind');
+const corpus=archive?archiveSource:courseCorpus();
+const all=archive?pack.objectives:revise(pack.objectives);
 const issues=validateObjectives(all,corpus.lines,corpus.passages);
 const labels = {child:'Independent reader', teen:'Teen', young:'Young adult', adult:'Work and care'};
 const languages = {en:'English', hi:'हिन्दी', pa:'ਪੰਜਾਬੀ'};
@@ -16,6 +23,15 @@ const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;')
 const group=(title:string,body:string)=>'<h4 lang="en">'+title+'</h4><p>'+esc(body)+'</p>';
 
 function exercise(q:Exercise){
+  if(blind){
+    const choices=q.options.map(o=>esc(o.text));
+    for(let i=choices.length-1;i>0;i--){
+      const j=randomInt(i+1);
+      [choices[i],choices[j]]=[choices[j],choices[i]];
+    }
+    return '<h4>'+esc(q.kind)+'</h4><p><strong>'+esc(q.prompt)+'</strong></p><ol type="A">'+
+      choices.map(choice=>'<li>'+choice+'</li>').join('')+'</ol>';
+  }
   return `<h4 lang="en">${esc(q.kind)} · ${esc(q.id)}</h4><p><strong>${esc(q.prompt)}</strong></p>
     <ul>${q.options.map(o=>`<li class="${q.correctId===o.id?'key':''}">
       <small lang="en">${q.correctId===o.id?'✓ Answer · ':''}${esc(o.id)}</small>
@@ -24,11 +40,14 @@ function exercise(q:Exercise){
 }
 
 function variant(v:Variant){
+  const notes=(v as LessonVariant).glossary??[];
+  const glossary=notes.length?'<h4 lang="en">Terms in context</h4><dl>'+notes.map(note=>
+    '<dt>'+esc(note.term)+'</dt><dd>'+esc(note.meaning)+'</dd>').join('')+'</dl>':'';
   return `<article data-language="${v.locale}" data-stage="${v.stage}" lang="${v.locale}">
     <small lang="en">${labels[v.stage]} · ${languages[v.locale]}</small>
     <h3>${esc(v.title)}</h3>
-    ${group('Goal',v.goal)}${group('Potential misunderstanding',v.misconception)}
-    ${group('Scene',v.scene)}${group('Editorial explanation',v.explanation)}
+    ${blind?'':group('Goal',v.goal)+group('Potential misunderstanding',v.misconception)}
+    ${group('Scene',v.scene)}${group('Editorial explanation',v.explanation)}${glossary}
     ${v.exercises.map(exercise).join('')}${exercise(v.recall)}
     ${group('Optional reflection · ungraded',v.reflection)}
   </article>`;
@@ -46,6 +65,7 @@ function objective(o:Objective){
         <small>${esc(line.id)} · Ang ${line.ang} · ${esc(line.review)}</small>
         <p lang="pa">${esc(line.original)}</p>
         ${line.roman?`<p>Roman aid · ${esc(line.roman)}</p>`:''}
+        ${line.devanagari?`<p>Devanagari aid · ${esc(line.devanagari)}</p>`:''}
         ${Object.values(line.translations??{}).map(t=>`<p>Translation · ${esc(t.attribution)} · ${esc(t.text)}</p>`).join('')}
       </div>`:'<p>Missing line</p>').join('')}
       ${lines.some(l=>Object.keys(l?.translations??{}).length)?'':'<p>No attributed translation bundled. The explanations below are editorial.</p>'}
@@ -85,7 +105,8 @@ li p { font-size:.97rem; border-top:1px solid #a9b9bd; padding-top:.3rem }
 @media(min-width:60rem) { nav { position:sticky; top:0 } }
 @media print { nav { display:none } .cards { display:block } article { break-before:page } li { break-inside:avoid } }
 </style></head><body>
-<header><h1>SoulStride · Lesson review</h1>
+<header><h1>SoulStride · ${archive?'Archive':'Revised course'} · ${blind?'Blind review':'Answer review'}</h1>
+${blind?'<p>Choose an answer, state the point and explain what makes each other choice tempting. Flag any two defensible answers, unclear feedback, unsupported claims or wording clues before consulting a keyed copy.</p>':''}
 ${issues.length?'<ul class="issues">'+issues.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>'
   :'<p>Source and exercise checks passed. Editorial judgment and publication are separate steps.</p>'}</header>
 <nav aria-label="Filter lessons">
@@ -113,7 +134,8 @@ document.querySelector('nav').addEventListener('change', apply)
 apply()
 </script></body></html>`;
 
-const outputPath=resolve('curriculum/preview.local.html');
+if(blind)mkdirSync('dist',{recursive:true});
+const outputPath=resolve(blind?'dist/preview-blind.local.html':'curriculum/preview.local.html');
 writeFileSync(outputPath,html);
 console.log(outputPath);
 if (issues.length) {

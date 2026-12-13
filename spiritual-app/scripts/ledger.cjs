@@ -1,5 +1,10 @@
 // Single-writer release journal. Run after staging verification. The pack gate runs separately.
 const fs=require('node:fs'),crypto=require('node:crypto'),{execFileSync}=require('node:child_process');
+if(process.argv[2]==='--v2'){
+  require('../curriculum/v2/register.cjs').run(process.argv.slice(3));
+}else writeV1();
+
+function writeV1(){
 const ledger='curriculum/ledger.json';
 const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 const input=fs.readFileSync(ledger);
@@ -62,3 +67,4 @@ if(sha(input)!==sha(fs.readFileSync(ledger)))throw Error('concurrent edit');
 fs.writeFileSync(ledger+'.new',json,{flag:'wx'});
 fs.renameSync(ledger+'.new',ledger);
 console.log(release);
+}

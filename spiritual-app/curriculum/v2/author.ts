@@ -1,5 +1,5 @@
 import {locales, stages, type Exercise, type Locale, type Objective, type Stage, type Variant} from '../../shared/v1';
-import {corpus} from '../../sources';
+import {courseCorpus} from './extended';
 
 // Authoring only. The release projects this parallel text into one language and
 // stage at a time. All prompts, responses and rationales are written here.
@@ -50,6 +50,7 @@ export function vocabulary(id:string,locale:Locale,entries:Entry[]):ReadingNote[
 }
 
 export function chapter(c:Chapter):Objective {
+  const corpus=courseCorpus();
   const passage=corpus.passages.find(p=>p.id===c.passage);
   const start=passage?.lineIds.indexOf(c.first)??-1,end=passage?.lineIds.indexOf(c.last)??-1;
   if(!passage||start<0||end<start)throw Error('Unknown passage or reversed span '+c.id);

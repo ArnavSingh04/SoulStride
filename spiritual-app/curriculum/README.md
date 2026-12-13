@@ -7,9 +7,26 @@ npm run verify
 npx --no-install tsx curriculum/preview.ts
 ```
 
+The default preview uses the revised course compiled by `revision.ts`. Pass `--archive` to inspect the immutable 1.8.0 source. For independent review, generate the blind copy first. Run `npx --no-install tsx curriculum/preview.ts --blind` to write `dist/preview-blind.local.html` with randomized alternatives. The blind file omits option IDs, keys, rationale, learning goals and the anticipated misconception. A reviewer should record their choices, the point, the appeal of each distractor and any second defensible answer before opening the keyed copy. Match the option text across the copies since order varies.
+
 Open [the local review page](./preview.local.html) after running the second command. It is a standalone HTML file. Select a stage to compare the three languages, a language to compare four contexts, or both to follow one learner. Expand the passage to see each occurrence, editorial status and reuse decision. Every keyed option appears beside its own feedback and stable ID. Rebuild after changing the source files. The output is ignored by Git.
 
-The page renders the exact pack consumed by the app. [The release ledger](ledger.json) records first publication by objective and lists work still in review. The notes linked from the ledger distinguish taught themes, context, repeated lines and disputed interpretations. Detailed source and progress checks run in the same verification command.
+The preview renders the authored variants. Verify that they match the distributed blocks with the wire checks below. [The release ledger](ledger.json) records first publication by objective and lists work still in review. The notes linked from the ledger distinguish taught themes, context, repeated lines and disputed interpretations. Detailed source and progress checks run in the same verification command.
+
+## Revised course review
+
+```sh
+npx --no-install tsx scripts/course.ts
+node --test scripts/review-choices.test.cjs
+node scripts/review-choices-v2.cjs
+node scripts/ledger.cjs --v2 --candidate
+```
+
+The two v2 checks require the compiled catalogue, every content-addressed block and the offline review projection. These commands verify the block and projection agree for every title, profile, activity, answer and quotation. They also check lesson order, contiguous occurrences and complete source groups. The candidate ledger goes to `dist/ledger-v2-candidate.json` and leaves the published journal unchanged. After confirming deployment use `node scripts/ledger.cjs --v2 CONTENT_COMMIT ANDROID_BUILD NEXT_OCCURRENCE` with the 40-character commit and the exact next occurrence from the candidate. This appends a distinct journal under `courseV2` in `ledger.json`. The original ledger fields describe v1. New entries give the complete span including context, any heading, invocation and surrounding rahao, a teaching aim, the scope note and counts of activities. A highlighted span does not imply every word in it has been assessed.
+
+`dist/choice-review-v2.json` reports results by language, stage, task type and option count. Chance is the mean of one divided by the number of options on each item. Choosing the longest or shortest receives proportional credit for tied options. Position counts describe editorial order before shuffling. Character counts use Unicode code points. Word counts use whitespace. The review list marks at least 60 questions with a gap exceeding ten percentage points. The near-duplicate list compares sets of normalized words within each profile, flagging 85% overlap for prompts and 80% for options. Deliberate reordering tasks may match. Inspect the actual words, meaning and timing of the explanation before editing.
+
+Independent blind review on the first three sets covered 35 items across English, Hindi and Punjabi. The submitted answers matched all 35 keys. Review led to tighter shift-coverage constraints, a distinction between feelings and participation, photo consent without exclusion, a more precise timing question, river-image ordering without a first-word clue and a clearer distinction between a prayer and a guaranteed result. These were editorial checks by a second Codex agent. They do not establish scholarly approval, community endorsement or comprehension by learners.
 
 ## Original pilot
 

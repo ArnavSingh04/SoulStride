@@ -1,0 +1,87 @@
+// V2 keeps its own journal. The original edition remains reproducible by
+// scripts/ledger.cjs without touching v2 releases, and conversely.
+const fs=require('node:fs');
+const {execFileSync}=require('node:child_process');
+const {createHash}=require('node:crypto');
+const {loadEdition,report}=require('../../scripts/review-choices-v2.cjs');
+const sha=data=>createHash('sha256').update(data).digest('hex');
+
+function register(book,data,index){
+  const {pack,digest,reviewDigest}=data;
+  const prior=book.courseV2;
+  const locked=prior?.published.find(x=>x.version===pack.version);
+  if(locked&&(locked.sha256!==digest||locked.reviewDigest!==reviewDigest))throw Error('Published edition changed');
+  if(!locked&&pack.previous!==(prior?.version??null))throw Error('Wrong predecessor');
+  const units=new Map(index.rows.map(unit=>[unit.id,unit]));
+  const groups=pack.objectives.filter(o=>o.passageId.startsWith('group.'));
+  const released=[...new Set(groups.map(o=>o.passageId))];
+  const info=new Map();
+  for(const [i,id] of released.entries()){
+    const span=groups.filter(o=>o.passageId===id).flatMap(o=>o.lineIds);
+    const unit=units.get(id);
+    if(!unit||unit.id!==index.rows[i].id||span.length!==unit.count||span[0]!==unit.first||span.at(-1)!==unit.last)
+      throw Error('Incomplete or misplaced group '+id);
+    const lines=name=>(unit[name]??[]).map(i=>span[i-1]);
+    info.set(id,{structural:[...lines('headings'),...lines('invocation')],rahau:lines('rahau')});
+  }
+  const old=prior?.objectives??book.objectives;
+  for(const [i,entry] of old.entries()){
+    const objective=pack.objectives[i];
+    const ids=new Set(entry.lineIds??[...entry.taught,...entry.structural??[]]);
+    if(entry.id!==objective?.id||entry.passage!==objective.passageId||ids.size!==objective.lineIds.length||
+       objective.lineIds.some(id=>!ids.has(id)))throw Error('Older objective displaced '+entry.id);
+  }
+  const objectives=pack.objectives.map((o,i)=>{
+    const group=info.get(o.passageId);
+    const archive=book.objectives[i];
+    const structural=group?o.lineIds.filter(id=>group.structural.includes(id)):archive?.structural;
+    const strand=o.id.split('.')[0];
+    const scope=archive?.scope??'curriculum/'+strand+'/NOTES.md';
+    if(scope.startsWith('curriculum/')&&!fs.existsSync(scope))throw Error('Missing teaching scope '+scope);
+    const assessed=o.variants.flatMap(v=>v.exercises);
+    if(o.variants.length!==12||o.variants.some(v=>!v.recall||!v.exercises.length))throw Error('Incomplete profile '+o.id);
+    const practice=[...new Set(assessed.map(x=>x.kind))];
+    const entry={id:o.id,passage:o.passageId,lineIds:o.lineIds,structural,rahau:group?.rahau,scope,
+      focus:o.variants.find(v=>v.locale==='en'&&v.stage==='young').goal,practice,
+      assessed:assessed.length,recall:o.variants.length,variants:o.variants.length,
+      firstPublished:old[i]?.firstPublished??pack.version};
+    return entry;
+  });
+  const audit=report(data);
+  return {schema:2,version:pack.version,sha256:digest,reviewDigest,previous:pack.previous,
+    next:index.rows[released.length]?.first,claims:[],published:prior?.published??[],
+    occurrences:objectives.reduce((n,o)=>n+o.lineIds.length,0),
+    editorial:{scope:'curriculum/README.md',all:audit.slices['all/any/any'],application:audit.slices['all/any/application'],
+      nearFlags:audit.near.length,lengthFlags:audit.investigate.length},
+    objectives};
+}
+
+function run(args){
+  const ledger='curriculum/ledger.json',input=fs.readFileSync(ledger),book=JSON.parse(input);
+  const index=JSON.parse(fs.readFileSync('sources/course-map/map.json'));
+  const [commit,build,next]=args;
+  const edition=register(book,loadEdition(),index);
+  const draft=commit==='--candidate';
+  if(!draft){
+    if(!/^[a-f0-9]{40}$/.test(commit)||!/^[1-9]\d*$/.test(build)||!next||next!==edition.next)
+      throw Error('Expected v2 content SHA, Android build and next unclaimed occurrence '+edition.next);
+    execFileSync('git',['merge-base','--is-ancestor',commit,'HEAD']);
+    execFileSync('git',['diff','--quiet',commit,'--','curriculum/**/*.ts','curriculum/*.ts','mobile/content.ts',
+      'scripts/course.ts','shared/v1.ts','shared/v2.ts','sources',':(exclude,glob)sources/**/*.md']);
+    if(book.courseV2&&book.courseV2.version!==edition.version&&edition.previous!==book.courseV2.version)
+      throw Error('Cannot rewind the journal');
+    const current=edition.published.find(x=>x.version===edition.version);
+    if(!current)edition.published.push({version:edition.version,sha256:edition.sha256,reviewDigest:edition.reviewDigest,
+      commit,build:Number(build),objectives:edition.objectives.length,variants:edition.objectives.length*12});
+    edition.contentCommit=current?.commit??commit;
+    book.courseV2=edition;
+    if(sha(input)!==sha(fs.readFileSync(ledger)))throw Error('Concurrent update');
+    fs.writeFileSync(ledger+'.new',JSON.stringify(book,null,2)+'\n',{flag:'wx'});
+    fs.renameSync(ledger+'.new',ledger);
+  }else{
+    fs.writeFileSync('dist/ledger-v2-candidate.json',JSON.stringify({draft,edition},null,2)+'\n');
+  }
+  console.log({draft,version:edition.version,sha256:edition.sha256,occurrences:edition.occurrences,
+    objectives:edition.objectives.length,next:edition.next});
+}
+module.exports={run,register};
