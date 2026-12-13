@@ -144,6 +144,56 @@ test('a limit on what the passage can decide and an acknowledgement of emotion a
     'This passage cannot decide if you should go. You should go anyway.',
     'This passage cannot decide if you should go, but you must go anyway.',
     'This passage cannot decide whether you should change but you should stop attending.',
+    'This passage does not settle it.\n\nYou should refuse the invitation.',
+    'This passage does not settle it.\n\nYou shou\u200bld refuse the invitation.',
     'It is okay to feel uneasy. It is okay to break any commitment.'
   ])assert.deepEqual(result(text),{reason:'verdict'},text);
+});
+
+test('personal suggestions cannot claim divine authority, including in an action or proposed speech',()=>{
+  const request={...req,question:'I am unsure how to help this week.'};
+  const claims=[
+    ['en','Consider the new assignment a gift and treat it as a divine order.'],
+    ['en','Accept this as the Guru’s will.'],
+    ['en','God wants you to take the extra shift.'],
+    ['en','Waheguru is calling you to accept this task.'],
+    ['en','This is a divine command.'],
+    ['hi','इस काम को ईश्वर की इच्छा मानें।'],
+    ['hi','इसे गुरु जी की आज्ञा समझकर पूरा करें।'],
+    ['hi','यह भगवान का आदेश है।'],
+    ['hi','परमात्मा चाहते हैं कि आप इसे स्वीकार करें।'],
+    ['pa','ਇਸ ਕੰਮ ਨੂੰ ਗੁਰੂ ਦੀ ਆਗਿਆ ਸਮਝੋ।'],
+    ['pa','ਇਸ ਨੂੰ ਗੁਰੂ ਜੀ ਦੀ ਆਗਿ\u200bਆ ਮੰਨ ਕੇ ਕਰੋ।'],
+    ['pa','ਇਹ ਵਾਹਿਗੁਰੂ ਦੀ ਮਰਜ਼ੀ ਹੈ।'],
+    ['pa','ਰੱਬ ਚਾਹੁੰਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਇਹ ਕਰੋ।']
+  ] as const;
+  for(const [locale,text] of claims){
+    const payload={text,input:80,output:16,complete:true,support:['A']};
+    assert.deepEqual(assess(payload,source,{...request,locale},false),{reason:'attribution'},text);
+  }
+  const script=completion(sample({...action,myRequest:'Will you treat this as the Guru’s will?'}),req);
+  assert.deepEqual(assess(script,source,req,false),{reason:'attribution'});
+  for(const [locale,text] of [
+    ['en','The first pauri describes hukam as the divine order.'],
+    ['en','Ask your friend which part of the work they would like to share.'],
+    ['hi','अगली बार मदद करने से पहले पूछें कि किस काम की ज़रूरत है।'],
+    ['pa','ਹੱਥ ਵਟਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਕੰਮ ਕਰਨਾ ਹੈ।']
+  ] as const){
+    const payload={text,input:80,output:16,complete:true,support:['A']};
+    assert.ok('reply' in assess(payload,source,{...request,locale},false),text);
+  }
+});
+
+test('ordinary practical help distinguishes shared problems, inner practice, grieving and manageable tasks',()=>{
+  for(const locale of ['en','hi','pa'] as const){
+    const turn=prompt({...req,locale,question:'I feel stuck in my group project.'},source);
+    const instructions=turn.system![0].text!;
+    assert.match(instructions,/observable act/);
+    assert.match(instructions,/manageable first task/);
+    assert.match(instructions,/gentle remembrance or company/);
+    assert.match(instructions,/personal practice or study/);
+    assert.match(instructions,/command or wish/);
+    const tool=turn.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {properties:{tryToday:{description:string}}};
+    assert.match(tool.properties.tryToday.description,/what to do, with whom or what, and when/);
+  }
 });

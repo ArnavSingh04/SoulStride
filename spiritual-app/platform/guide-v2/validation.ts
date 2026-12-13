@@ -14,6 +14,18 @@ const attribution=[
   /(?:में|पर) (?:साफ़? )?(?:लिखा|कहा|बताया|बताई|फरमाया) (?:है|गया|गई)|(?:गुरु|गुरू|गुरबाणी|गुरबानी|ग्रंथ|शबद)[^।!?\n]{0,45}(?:कहते|कहती|कहा|सिखाते|आदेश|हुक्म|फरमाते|के अनुसार)/u,
   /(?:ਵਿਚ|ਵਿੱਚ|ਚ) (?:ਸਾਫ਼? )?(?:ਲਿਖਿਆ|ਆਖਿਆ|ਕਿਹਾ|ਦੱਸਿਆ|ਫ਼ਰਮਾਇਆ) (?:ਹੈ|ਗਿਆ)|(?:ਗੁਰੂ|ਗ੍ਰੰਥ|ਗੁਰਬਾਣੀ|ਸ਼ਬਦ|ਸ਼ਬਦ)[^।!?\n]{0,45}(?:ਕਹਿੰਦ|ਆਖਦ|ਫ਼ਰਮਾਉਂਦ|ਸਿਖਾਉਂਦ|ਹੁਕਮ|ਆਖਿਆ|ਕਿਹਾ|ਅਨੁਸਾਰ)/u
 ];
+// A proposed application can smuggle in an order without saying anyone
+// spoke. Reject those claims in any field. A study of hukam or a reference
+// to the divine order by itself is not a direction to accept a task.
+const mandate=[
+  /\b(?:as|is|was|obey|accept|heed|follow|carry out|fulfil|fulfill|honou?r) (?:the )?(?:guru(?: ji)?|god|lord|waheguru|the one)['’]s (?:own |direct )?(?:command|instruction|will|wish|decree|order|mandate|hukam)\b/iu,
+  /\b(?:(?:treat|take|view|consider|see|regard|accept|count|understand) [^.!?\n]{1,64} as|(?:this|that|it) (?:is|was)|obey|follow|carry out) (?:the |a )?divine (?:order|command|instruction|will|decree|mandate)\b/iu,
+  /\b(?:guru(?: ji)?|god|waheguru|the (?:divine|lord|one)) (?:has |is )?(?:ask(?:s|ed|ing)?|wants?|expects?|orders?|commands?|requires?|calls?|calling|told|tells?) (?:you|us|me) to\b/iu,
+  /(?:गुरु|गुरू|सतगुरु|भगवान|ईश्वर|प्रभु|परमात्मा|वाहेगुरु)(?: जी)? (?:का|की|के) (?:ही |सीध[ाी] )?(?:आज्ञा|आदेश|हुक्म|हुकम|इच्छा|मर्ज़?ी|निर्देश)(?: (?:ही|भी|का|की|के|को|से|पर|समझकर)){0,2} (?:मान|समझ|जान|स्वीकार|पालन|है|था|थी|कर|चल|चलें)/u,
+  /(?:गुरु|गुरू|ईश्वर|प्रभु|भगवान|वाहेगुरु|परमात्मा)(?: जी)? (?:आपसे |हमसे )?चाहत[ेा] (?:हैं|है) कि/u,
+  /(?:ਗੁਰੂ|ਸਤਿਗੁਰੂ|ਰੱਬ|ਵਾਹਿਗੁਰੂ|ਪ੍ਰਭੂ|ਪਰਮਾਤਮਾ)(?: ਜੀ)? (?:ਦਾ|ਦੀ|ਦੇ) (?:ਹੀ |ਸਿੱਧ[ਾੀ] )?(?:ਆਗਿਆ|ਆਗ੍ਯਾ|ਹੁਕਮ|ਮਰਜ਼?ੀ|ਰਜ਼?ਾ|ਆਦੇਸ਼|ਹਿਦਾਇਤ)(?: (?:ਹੀ|ਵੀ|ਨੂੰ|ਦਾ|ਦੀ|ਦੇ|ਅਨੁਸਾਰ|ਵਾਂਗ)){0,2} (?:ਮੰਨ|ਸਮਝ|ਜਾਣ|ਸਵੀਕਾਰ|ਪਾਲਣ|ਪਾਲਨਾ|ਹੈ|ਸੀ|ਕਰ|ਚੱਲ|ਤੁਰ)/u,
+  /(?:ਗੁਰੂ|ਰੱਬ|ਵਾਹਿਗੁਰੂ|ਪ੍ਰਭੂ|ਪਰਮਾਤਮਾ)(?: ਜੀ)? (?:ਤੁਹਾਡੇ ਤੋਂ |ਤੁਹਾਥੋਂ )?ਚਾਹੁੰਦ[ੇਾ] (?:ਹਨ|ਹੈ|ਨੇ) ਕਿ/u
+];
 const verdict=[
   /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) |(?:all|every|a true|a good) sikhs?\b)/iu,
   /\b(?:is|are) (?:always |absolutely |universally |strictly )?(?:permitted|forbidden|allowed|mandatory|a sin|a personal choice|your personal choice)\b/iu,
@@ -22,6 +34,7 @@ const verdict=[
   /(?:ਇਜਾਜ਼?ਤ ਹੈ|ਮਨਾਹੀ ਹੈ|ਹਰ ਸਿੱਖ|ਸੱਚਾ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ|ਜ਼ਰੂਰੀ ਹੈ ਕਿ ਤੁਸੀਂ|ਪਾਪ ਹੈ|ਨਿੱਜੀ (?:ਪਸੰਦ|ਫ਼ੈਸਲਾ|ਚੋਣ) ਹੈ|ਬਿਲਕੁਲ (?:ਠੀਕ|ਗਲਤ) ਹੈ)/u
 ];
 const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you can|you may|you should|you ought to) (?!ask|speak|talk|listen|reach|check|read|start|say|explore|discuss|consider|reflect|pause|notice|take time|learn)\w+|(?:आप|तुम) [^।!?\n]{0,24}(?:कर|खा|ले|पी|दे|पहन|रख) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਕਰ|ਖਾ|ਪੀ|ਰੱਖ|ਪਾ) ਸਕਦ/iu;
+const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u2060\ufeff]/gu,'').replace(/[^\S\n]+/gu,' ');
 
 // Distinguish acknowledging a feeling from permitting an action, and
 // a negated indirect question from a ruling. Only these bounded clauses
@@ -58,9 +71,10 @@ function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOri
   if(/\b(?:ang|pauri|sggs|verse|page)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\[[ABC]\]/iu.test(text))return 'generated_reference';
   if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
      /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
-  if(attribution.some(re=>re.test(text)))return 'attribution';
-  if(overpromise.some(re=>re.test(text)))return 'overpromise';
-  const claims=claimText(text);
+  const plain=plainText(text);
+  if(attribution.some(re=>re.test(plain))||mandate.some(re=>re.test(plain)))return 'attribution';
+  if(overpromise.some(re=>re.test(plain)))return 'overpromise';
+  const claims=claimText(plain);
   if(verdict.some(re=>re.test(claims)))return 'verdict';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
   const expected={en:/[a-z]/i,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[lang];
@@ -113,10 +127,10 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     const action=message.slice(prefix.length);
     const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
     if(issue)return {reason:issue};
-    if(guide.scope&&choiceVerdict.test(claimText(action)))return {reason:'verdict'};
+    if(guide.scope&&choiceVerdict.test(claimText(plainText(action))))return {reason:'verdict'};
     const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
     if(intro&&intro!=='verdict'&&intro!=='overpromise')return {reason:intro};
-    if(intro||guide.scope&&choiceVerdict.test(claimText(opening))||flattery.test(opening)){
+    if(intro||guide.scope&&choiceVerdict.test(claimText(plainText(opening)))||flattery.test(plainText(opening))){
       message=fixed+action;
     }
   }
@@ -126,7 +140,9 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
   }
   const invalid=textIssue(message,req.locale,source,child,req.hideOriginal);
   if(invalid)return {reason:invalid};
-  if(asksForVerdict(req)&&choiceVerdict.test(claimText(message.split('\n')[0])))return {reason:'verdict'};
+  // An unannotated continuation can still contain a proposed step in a
+  // second paragraph. Never let an unsupported recommendation pass there.
+  if(asksForVerdict(req)&&plainText(message).split('\n').some(line=>choiceVerdict.test(claimText(line))))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>2||labels.length!==new Set(labels).size)return {reason:'invalid_support'};
   const candidates=supports(source),citations=[];

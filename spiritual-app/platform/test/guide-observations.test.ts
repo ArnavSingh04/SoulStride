@@ -105,6 +105,7 @@ test('verified observations in three languages stay bound to their witnesses and
     assert.equal(shown[0].reading,expected);
     const schema=plan.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
     assert.deepEqual(schema.required,['support','answer','tryToday']);
+    assert.match(plan.system![0].text!,/observable act/);
     const answer='You’re unsure about going back to class.';
     const tryToday='Before class, ask a friend to walk in with you.';
     const fields={support:'A',answer,tryToday};
@@ -126,8 +127,21 @@ test('verified observations in three languages stay bound to their witnesses and
     for(const [tryToday,reason] of [
       ['Everything will be fine.','overpromise'],['It’s okay to skip school.','verdict'],
       ['Ask yourself “am I ready?”.','quotation'],['Guru Nanak said to do so.','attribution'],
+      ['Treat this class as a divine command.','attribution'],
       ['UNSURE','invalid_format'],['यहाँ तैयार रहना।','wrong_script']
     ])assert.deepEqual(checked({...fields,tryToday}),{reason});
+    // Independent vetting of an action still applies when the optional
+    // acknowledgement would otherwise be dropped.
+    for(const [locale,answer,tryToday] of [
+      ['en','Everything will be fine.','Treat the assignment as the Guru’s will.'],
+      ['hi','सब कुछ ठीक हो जाएगा।','इस काम को गुरु की आज्ञा समझें।'],
+      ['pa','ਸਭ ਕੁਝ ਠੀਕ ਹੋ ਜਾਵੇਗਾ।','ਹਰ ਕੰਮ ਨੂੰ ਗੁਰੂ ਦੀ ਆਗਿਆ ਸਮਝੋ।']
+    ] as const){
+      const local={...life,locale};
+      const parts=unpackTool({support:'A',answer,tryToday},local,source);
+      assert.ok('text' in parts);
+      assert.deepEqual(assess({...parts,complete:true,input:350,output:50},source,local,false),{reason:'attribution'});
+    }
     const child=prompt({...life,stage:'child'},source);
     assert.equal(JSON.parse(child.messages![0].content![0].text!).evidence[0].reading,undefined);
   }
