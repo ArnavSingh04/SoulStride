@@ -42,3 +42,12 @@ app-example
 # generated native folders
 /ios
 /android
+*.apk
+*.aab
+*.dpapi
+*.keystore
+*.pfx
+*.dump
+*.db
+coverage/
+SoulStride_Codex_Prompt_Pack.md

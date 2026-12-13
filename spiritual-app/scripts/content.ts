@@ -1,0 +1,16 @@
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {validatePack} from '../curriculum/validate';
+import {pack} from '../mobile/content';
+import {corpus} from '../sources';
+import type {Manifest} from '../shared/v1';
+const issues=validatePack(pack,corpus);
+if(issues.length)throw Error(issues.join('\n'));
+const body=JSON.stringify(pack);
+const sha256=createHash('sha256').update(body).digest('hex');
+const filename=sha256+'.json';
+const manifest:Manifest={schema:1,sha256,version:pack.version,previous:pack.previous,url:filename};
+mkdirSync('dist/packs',{recursive:true});
+writeFileSync('dist/packs/'+filename,body);
+writeFileSync('dist/packs/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+console.log(manifest,pack.objectives.map(o=>[o.id,o.variants.length]));
