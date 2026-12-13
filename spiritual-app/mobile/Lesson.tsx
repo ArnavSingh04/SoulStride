@@ -1,14 +1,56 @@
 import React,{useState} from 'react';
 import {Pressable,View} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import {variantFor,type Objective} from '../shared/v1';
+import {variantFor,type Objective,type Variant} from '../shared/v1';
 import {Button,Label,Panel,T,useUI} from './ui';
 import {finish,miss,profile,shuffled,type State} from './model';
 import {authorName} from '../sources/titles';
 import {byId,passage} from './content';
 
-export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Objective;save:(s:State)=>Promise<boolean>;read:(id:string)=>void;complete:()=>void;scroll:()=>void}){
-  const {p,t,lang,ang,next}=useUI();
+type ReadingProps={s:State;lesson:Objective;read:(id:string)=>void};
+
+function Source({s,lesson,read}:ReadingProps){
+  const {p,t,lang,ang}=useUI();
+  const source=passage(lesson.passageId)?.title[lang]??lesson.author;
+  const parts=lesson.lineIds.map(id=>byId.get(id)!);
+  const lastAng=parts[parts.length-1]?.ang;
+  const open=t('Open in Reader','पाठ में खोलें','ਪਾਠ ਵਿੱਚ ਖੋਲ੍ਹੋ');
+  return <Panel warm>
+    <T size={14} heavy color={p.deep}>{source} · {ang} {lesson.ang}{lastAng&&lastAng!==lesson.ang?'–'+lastAng:''}</T>
+    <T size={23} color={p.deep} linespace={1.7}>{lesson.quote}</T>
+    {s.roman&&parts.every(l=>l.roman)&&<T color={p.deep}>{parts.map(l=>l.roman).join(' ')}</T>}
+    <T color={p.deep} size={14}>{authorName(lesson.author,lang)}</T>
+    <Pressable accessibilityRole="button" testID="open-source" onPress={()=>read(lesson.lineIds[0])} style={{minHeight:48,justifyContent:'center'}}>
+      <T color={p.deep} heavy>{open} ↗</T>
+    </Pressable>
+  </Panel>;
+}
+
+function Story({v,...props}:ReadingProps&{v:Variant}){
+  const {t}=useUI();
+  return <>
+    <T heading size={30}>{v.title}</T>
+    <T size={18}>{v.scene}</T>
+    <Source {...props}/>
+    <Label>{t('Lesson explanation','पाठ की व्याख्या','ਪਾਠ ਦੀ ਵਿਆਖਿਆ')}</Label>
+    <T size={17}>{v.explanation}</T>
+  </>;
+}
+
+// Reading ahead neither replaces a saved question nor awards completion.
+export function ReadAhead({previous,back,...props}:ReadingProps&{previous:string;back:()=>void}){
+  const {t,p}=useUI();
+  const v=variantFor(props.lesson,profile(props.s))!;
+  return <>
+    <Label>{t('Read ahead','आगे के पाठ की झलक','ਅਗਲੇ ਪਾਠ ਦੀ ਝਲਕ')}</Label>
+    <T size={15} color={p.soft}>{t('Practice opens after “'+previous+'”.','“'+previous+'” के बाद अभ्यास खुलेगा।','“'+previous+'” ਮਗਰੋਂ ਅਭਿਆਸ ਖੁੱਲ੍ਹੇਗਾ।')}</T>
+    <Story {...props} v={v}/>
+    <Button id="back-to-path" secondary icon="arrow-back" action={back} label={t('Back to lessons','पाठों पर लौटें','ਪਾਠਾਂ ਵੱਲ ਮੁੜੋ')}/>
+  </>;
+}
+
+export function Lesson({s,lesson,save,read,complete,scroll}:ReadingProps&{save:(s:State)=>Promise<boolean>;complete:()=>void;scroll:()=>void}){
+  const {p,t,lang,next}=useUI();
   const [selected,choose]=useState('');
   const step=s.step!;
   const v=variantFor(lesson,profile(s))!;
@@ -26,29 +68,11 @@ export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Obje
       if(await save(finish(review?moved:s,exercises.length)))complete();
     }else if(await save(moved))choose('');
   };
-  const parts=lesson.lineIds.map(id=>byId.get(id)!);
-  const lastAng=parts[parts.length-1]?.ang;
-  const open=t('Open in Reader','पाठ में खोलें','ਪਾਠ ਵਿੱਚ ਖੋਲ੍ਹੋ');
-  const text=<Panel warm>
-    <T size={14} heavy color={p.deep}>{source} · {ang} {lesson.ang}{lastAng&&lastAng!==lesson.ang?'–'+lastAng:''}</T>
-    <T size={23} color={p.deep} linespace={1.7}>{lesson.quote}</T>
-    {s.roman&&parts.every(l=>l.roman)&&<T color={p.deep}>{parts.map(l=>l.roman).join(' ')}</T>}
-    <T color={p.deep} size={14}>{authorName(lesson.author,lang)}</T>
-    <Pressable accessibilityRole="button" testID="open-source" onPress={()=>read(lesson.lineIds[0])} style={{minHeight:48,justifyContent:'center'}}>
-      <T color={p.deep} heavy>{open} ↗</T>
-    </Pressable>
-  </Panel>;
   const count=review?1:exercises.length+2;
   return <>
     <View style={{flexDirection:'row',gap:6}}>{Array.from({length:count},(_,i)=><View key={i} style={{flex:1,height:6,borderRadius:6,backgroundColor:i<=index?p.action:p.edge}}/>)}</View>
     <Label>{review?t('A little later','फिर से सोचें','ਮੁੜ ਵਿਚਾਰੋ'):source}   ·   {index+1} / {count}</Label>
-    {index===0&&!review&&<>
-      <T heading size={30}>{v.title}</T>
-      <T size={18}>{v.scene}</T>
-      {text}
-      <Label>{t('Lesson explanation','पाठ की व्याख्या','ਪਾਠ ਦੀ ਵਿਆਖਿਆ')}</Label>
-      <T size={17}>{v.explanation}</T>
-    </>}
+    {index===0&&!review&&<Story s={s} lesson={lesson} read={read} v={v}/>}
     {q&&<>
       {(q.kind==='words'||q.kind==='reading')&&<View style={{backgroundColor:p.warm,padding:17,borderRadius:20}}>
         <T color={p.deep} size={22} linespace={1.7}>{lesson.quote}</T></View>}
@@ -73,7 +97,7 @@ export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Obje
     {last&&<>
       <T heading size={28}>{t('Take it into your week','इस हफ़्ते आज़माएँ','ਇਸ ਹਫ਼ਤੇ ਅਜ਼ਮਾਓ')}</T>
       <Panel><T size={19}>{v.reflection}</T><T color={p.soft} size={14}>{t('For you to think about. No answer needed.','यह आपके अपने विचार के लिए है। जवाब देना ज़रूरी नहीं।','ਇਹ ਤੁਹਾਡੇ ਆਪਣੇ ਵਿਚਾਰ ਲਈ ਹੈ। ਜਵਾਬ ਦੇਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।')}</T></Panel>
-      {text}
+      <Source s={s} lesson={lesson} read={read}/>
     </>}
     {answer&&!ok?<Button id="retry" icon="refresh" action={()=>choose('')} label={t('Try again','फिर कोशिश करें','ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ')}/>:(!q||ok)&&
     <Button id="advance" label={last||review?t('Finish','पूरा करें','ਪੂਰਾ ਕਰੋ'):next} icon={last||review?'checkmark':'arrow-forward'} action={advance}/>}

@@ -10,7 +10,7 @@ import {Button,Chip,Dawn,Label,Panel,Row,T,UI,day,night,languages,useUI,type Ico
 import {sample,passage,byId} from './content';
 import {useDevice} from './device';
 import {Guide} from './guide';
-import {Lesson} from './Lesson';
+import {Lesson,ReadAhead} from './Lesson';
 import {Edition} from './Edition';
 import {Library,Reading} from './Library';
 import {locate,remember,resume as resumeReading,type Target} from './reading';
@@ -21,7 +21,7 @@ import {corpus} from '../sources';
 import {courseGroups} from './sections';
 import notices from './font-notices.json';
 
-type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'finished'|'line'|'notices'|'routine'|'live'|'guide';
+type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'ahead'|'finished'|'line'|'notices'|'routine'|'live'|'guide';
 const fonts={
   Body:require('@expo-google-fonts/manrope/500Medium/Manrope_500Medium.ttf'),
   Strong:require('@expo-google-fonts/manrope/700Bold/Manrope_700Bold.ttf'),
@@ -54,6 +54,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const page=stack[stack.length-1];
   const [focus,setFocus]=useState<Target>();
   const [section,pickSection]=useState<number>();
+  const [ahead,preview]=useState<{id:string;previous:string}>();
   const [denied,setDenied]=useState(false);
   const reminder=useRef<(id:string)=>void>(()=>{});
   const {ready,routine,locale}=s;
@@ -133,11 +134,16 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const row=(o:Objective,shortcut=false)=>{
     const v=variantFor(o,current)!;
     const active=s.step?.id===o.id;
-    const locked=o.prerequisites.some(k=>!s.done[k]);
-    return <Row key={(shortcut?'shortcut-':'')+o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],active?resume:due?.id===o.id?review:s.done[o.id]?doneText:''].filter(Boolean).join(' · ')}
-      disabled={locked} chosen={active||(!shortcut&&o===featured)} right={locked?'lock-closed-outline':'chevron-forward'}
+    const before=objective(o.prerequisites.find(k=>!s.done[k]));
+    const locked=before&&!s.done[o.id]&&!active;
+    const status=locked?t('Read ahead','झलक देखें','ਝਲਕ ਵੇਖੋ'):active?resume:due?.id===o.id?review:s.done[o.id]?doneText:'';
+    return <Row key={(shortcut?'shortcut-':'')+o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],status].filter(Boolean).join(' · ')}
+      chosen={active||(!shortcut&&o===featured)} right={locked?'eye-outline':'chevron-forward'}
       id={(shortcut?'recent-':'lesson-')+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
-      action={()=>launch(o,active?s.step!.review:due?.id===o.id)}/>;
+      action={()=>{
+        if(locked&&before){preview({id:o.id,previous:variantFor(before,current)!.title});go('ahead')}
+        else launch(o,active?s.step!.review:due?.id===o.id);
+      }}/>;
   };
   const goal=<>
     <Label>{t('Daily goal · optional','रोज़ का लक्ष्य · वैकल्पिक','ਰੋਜ਼ ਦਾ ਟੀਚਾ · ਤੁਹਾਡੀ ਮਰਜ਼ੀ')}</Label>
@@ -206,6 +212,10 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         {selected.items.map(o=>row(o))}
         {s.legacyXp!==undefined&&<T>{t('Previous activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
       </>;
+      }
+      case 'ahead':{
+        const view=objective(ahead?.id);
+        return view&&ahead?<ReadAhead s={s} lesson={view} previous={ahead.previous} read={open} back={pop}/>:null;
       }
       case 'lesson':return lesson?<Lesson s={s} lesson={lesson} save={save} read={open}
         scroll={()=>setTimeout(()=>scroll.current?.scrollToEnd({animated:false}),120)}
