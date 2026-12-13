@@ -27,9 +27,9 @@ export const power:Objective = {
       reading:[['When you give Jas a pencil, who becomes higher?','जस को पेंसिल देने से कौन ऊँचा हुआ?','ਜਸ ਨੂੰ ਪੈਨਸਿਲ ਦੇਣ ਨਾਲ ਕੌਣ ਉੱਚਾ ਹੋਇਆ?'],'neither',
         ['me',['I do, until I need tape.','मैं, जब तक टेप न माँगूँ।','ਮੈਂ, ਜਦ ਤੱਕ ਟੇਪ ਨਾ ਮੰਗਾਂ।'],['Your turn changes. Does your worth change?','बारी बदली। क्या तुम्हारी क़ीमत बदली?','ਵਾਰੀ ਬਦਲੀ। ਕੀ ਤੇਰੀ ਕਦਰ ਬਦਲੀ?']],
         ['neither',['Neither of us.','हम दोनों में से कोई नहीं।','ਸਾਡੇ ਦੋਵਾਂ ਵਿਚੋਂ ਕੋਈ ਨਹੀਂ।'],['You can help each other as equals.','बराबर रहकर एक-दूसरे की मदद कर सकते हो।','ਬਰਾਬਰ ਰਹਿ ਕੇ ਇਕ ਦੂਜੇ ਦੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ।']]],
-      recall:[['One friend speaks. One stays quiet. Which pair fits?','एक दोस्त बोलता है। दूसरा चुप है। कौन सी जोड़ी है?','ਇਕ ਦੋਸਤ ਬੋਲਦਾ ਹੈ। ਦੂਜਾ ਚੁੱਪ ਹੈ। ਕਿਹੜੀ ਜੋੜੀ ਹੈ?'],'voice',
+      recall:[['One friend speaks. One stays quiet. Which line mentions both?','एक दोस्त बोलता है। दूसरा चुप है। किस पंक्ति में दोनों का ज़िक्र है?','ਇਕ ਦੋਸਤ ਬੋਲਦਾ ਹੈ। ਦੂਜਾ ਚੁੱਪ ਹੈ। ਕਿਹੜੀ ਤੁਕ ਵਿਚ ਦੋਵਾਂ ਦੀ ਗੱਲ ਹੈ?'],'voice',
         ['rank','ਉਤਮੁ ਨੀਚੁ',['These refer to high and low.','ये ऊँच-नीच के शब्द हैं।','ਇਹ ਉੱਚੇ ਨੀਵੇਂ ਦੇ ਸ਼ਬਦ ਹਨ।']],
-        ['voice','ਆਖਣਿ ਜੋਰੁ ਚੁਪੈ',['The first line holds both friends’ actions.','दोनों की बात पहली पंक्ति में है।','ਦੋਵਾਂ ਦੀ ਗੱਲ ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਹੈ।']]],
+        ['voice','ਆਖਣਿ ਜੋਰੁ ਚੁਪੈ ਨਹ ਜੋਰੁ',['The first line holds both friends’ actions.','दोनों की बात पहली पंक्ति में है।','ਦੋਵਾਂ ਦੀ ਗੱਲ ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਹੈ।']]],
       reflection:['What have you asked a friend for lately?','हाल में दोस्त से क्या माँगा था?','ਹੁਣੇ ਜਿਹੇ ਦੋਸਤ ਤੋਂ ਕੀ ਮੰਗਿਆ ਸੀ?']
     }),
     ...study({
@@ -56,7 +56,7 @@ export const power:Objective = {
       goal:['Follow ਜੋਰੁ from knowledge to the source of power.','ज्ञान से शक्ति के स्रोत तक ਜੋਰੁ को खोजें।','ਗਿਆਨ ਤੋਂ ਤਾਕਤ ਦੇ ਸੋਮੇ ਤੱਕ ਜੋਰੁ ਨੂੰ ਲੱਭੋ।'],
       misconception:['If understanding cannot be forced, study is pointless.','समझ पर ज़ोर नहीं चलता तो पढ़ना बेकार है।','ਸਮਝ ਉੱਤੇ ਜ਼ੋਰ ਨਹੀਂ ਚੱਲਦਾ ਤਾਂ ਪੜ੍ਹਨਾ ਬੇਕਾਰ ਹੈ।'],
       scene:['You give yourself an hour to understand a difficult passage. At minute fifty-nine you have a better question, but no clear answer.','कठिन अंश समझने के लिए एक घंटा रखा। उनसठ मिनट बाद सवाल बेहतर है पर जवाब साफ़ नहीं।','ਔਖਾ ਬੰਦ ਸਮਝਣ ਲਈ ਇਕ ਘੰਟਾ ਰੱਖਿਆ। ਉਣਾਹਠ ਮਿੰਟਾਂ ਮਗਰੋਂ ਸਵਾਲ ਬਿਹਤਰ ਹੈ ਪਰ ਜਵਾਬ ਸਾਫ਼ ਨਹੀਂ।'],
-      explanation:['Even awareness, knowledge, reflection and the way to liberation come within the repeated limits on human power. Then the pattern changes. Guru Nanak Dev Ji speaks of the One who holds power.','सुरति, ज्ञान, विचार और मुक्ति का मार्ग भी अपने ज़ोर की सीमा में आते हैं। फिर क्रम बदलता है। गुरु नानक देव जी उस एक की बात करते हैं जिसके हाथ में शक्ति है।','ਸੁਰਤ, ਗਿਆਨ, ਵਿਚਾਰ ਤੇ ਮੁਕਤੀ ਦਾ ਰਾਹ ਵੀ ਆਪਣੇ ਜ਼ੋਰ ਦੀ ਹੱਦ ਵਿਚ ਆਉਂਦੇ ਹਨ। ਫਿਰ ਤਰਤੀਬ ਬਦਲਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਇਕ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ ਜਿਸ ਦੇ ਹੱਥ ਵਿਚ ਤਾਕਤ ਹੈ।'],
+      explanation:['Even awareness, knowledge, reflection and the way to liberation come within the repeated limits on human power. Then the pattern changes. Guru Nanak Dev Ji speaks of the One who holds power.','सुरति, ज्ञान, विचार और मुक्ति के मार्ग पर भी हमारा अपना ज़ोर नहीं चलता। फिर क्रम बदलता है। गुरु नानक देव जी उस एक की बात करते हैं जिसके हाथ में शक्ति है।','ਸੁਰਤ, ਗਿਆਨ, ਵਿਚਾਰ ਤੇ ਮੁਕਤੀ ਦੇ ਰਾਹ ਉੱਤੇ ਵੀ ਸਾਡਾ ਆਪਣਾ ਜ਼ੋਰ ਨਹੀਂ ਚੱਲਦਾ। ਫਿਰ ਤਰਤੀਬ ਬਦਲਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਇਕ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ ਜਿਸ ਦੇ ਹੱਥ ਵਿਚ ਤਾਕਤ ਹੈ।'],
       words:[['Where does the pattern turn towards the one who holds power?','शक्ति किसके पास है, इस ओर बात कहाँ मुड़ती है?','ਤਾਕਤ ਕਿਸ ਕੋਲ ਹੈ, ਇਸ ਵੱਲ ਗੱਲ ਕਿੱਥੇ ਮੁੜਦੀ ਹੈ?'],'hand',
         ['hand','ਜਿਸੁ ਹਥਿ ਜੋਰੁ',['The image of a hand marks the change.','हाथ की छवि से मोड़ दिखता है।','ਹੱਥ ਦੀ ਮਿਸਾਲ ਤੋਂ ਮੋੜ ਦਿਸਦਾ ਹੈ।']],
         ['method','ਜੋਰੁ ਨ ਜੁਗਤੀ',['The earlier pattern continues here.','यहाँ पुराना क्रम जारी है।','ਇੱਥੇ ਪਹਿਲੀ ਤਰਤੀਬ ਜਾਰੀ ਹੈ।']]],

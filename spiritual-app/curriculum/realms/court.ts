@@ -14,21 +14,21 @@ export const court:Objective = {
   variants:[
     ...study({
       stage:'child',
-      title:['The badge and the job','बिल्ला और काम','ਬਿੱਲਾ ਤੇ ਕੰਮ'],
+      title:['The badge and the job','बैज और काम','ਬੈਜ ਤੇ ਕੰਮ'],
       goal:['Tell a title apart from an action.','नाम और काम का फ़र्क़ समझो।','ਨਾਂ ਤੇ ਕੰਮ ਦਾ ਫ਼ਰਕ ਸਮਝੋ।'],
-      misconception:['A helper badge tells us everything a helper did.','मददगार का बिल्ला उसके सारे काम बताता है।','ਮਦਦਗਾਰ ਦਾ ਬਿੱਲਾ ਉਹਦੇ ਸਾਰੇ ਕੰਮ ਦੱਸਦਾ ਹੈ।'],
-      scene:['Your badge says “plant helper”. Today you noticed a dry pot and gave it water. Which part of that story is something you did?','बिल्ले पर लिखा है “पौधों का साथी”। आज एक गमला सूखा देखा तो पानी दिया। इसमें तुम्हारा किया काम क्या है?','ਬਿੱਲੇ ਉੱਤੇ ਲਿਖਿਆ ਹੈ “ਬੂਟਿਆਂ ਦਾ ਸਾਥੀ”। ਅੱਜ ਇਕ ਗਮਲਾ ਸੁੱਕਾ ਵੇਖਿਆ ਤਾਂ ਪਾਣੀ ਦਿੱਤਾ। ਇਸ ਵਿਚ ਤੇਰਾ ਕੀਤਾ ਕੰਮ ਕੀ ਹੈ?'],
+      misconception:['A helper badge tells us everything a helper did.','मददगार का बैज उसके सारे काम बताता है।','ਮਦਦਗਾਰ ਦਾ ਬੈਜ ਉਹਦੇ ਸਾਰੇ ਕੰਮ ਦੱਸਦਾ ਹੈ।'],
+      scene:['Your badge says “plant helper”. Today you noticed a dry pot and gave it water. Which part of that story is something you did?','बैज पर लिखा है “पौधों का साथी”। आज एक गमला सूखा देखा तो पानी दिया। इसमें तुम्हारा किया काम क्या है?','ਬੈਜ ਉੱਤੇ ਲਿਖਿਆ ਹੈ “ਬੂਟਿਆਂ ਦਾ ਸਾਥੀ”। ਅੱਜ ਇਕ ਗਮਲਾ ਸੁੱਕਾ ਵੇਖਿਆ ਤਾਂ ਪਾਣੀ ਦਿੱਤਾ। ਇਸ ਵਿਚ ਤੇਰਾ ਕੀਤਾ ਕੰਮ ਕੀ ਹੈ?'],
       explanation:['After telling us about so many living beings, Guru Nanak Dev Ji turns to what they do. Our actions matter in the true court of the One. Listen for a word that comes twice.','इतने जीवों की बात के बाद गुरु नानक देव जी उनके कामों पर आते हैं। करतार के सच्चे दरबार में हमारे काम देखे जाते हैं। जो शब्द दो बार आता है उसे सुनो।','ਏਨੇ ਜੀਆਂ ਦੀ ਗੱਲ ਪਿੱਛੋਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਵੱਲ ਆਉਂਦੇ ਹਨ। ਕਰਤਾਰ ਦੇ ਸੱਚੇ ਦਰਬਾਰ ਵਿਚ ਸਾਡੇ ਕੰਮ ਵੇਖੇ ਜਾਂਦੇ ਹਨ। ਜਿਹੜਾ ਸ਼ਬਦ ਦੋ ਵਾਰ ਆਉਂਦਾ ਹੈ ਉਹਨੂੰ ਸੁਣ।'],
       words:[['Which repeated word points to actions?','दो बार आया कौन सा शब्द कामों की ओर इशारा करता है?','ਦੋ ਵਾਰ ਆਇਆ ਕਿਹੜਾ ਸ਼ਬਦ ਕੰਮਾਂ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ?'],'actions',
         ['true','ਸਚਾ',['That word describes the One and the court.','यह करतार और दरबार की बात है।','ਇਹ ਕਰਤਾਰ ਤੇ ਦਰਬਾਰ ਦੀ ਗੱਲ ਹੈ।']],
         ['actions','ਕਰਮੀ ਕਰਮੀ',['Here we hear about deeds.','यहाँ किए हुए कामों की बात है।','ਇੱਥੇ ਕੀਤੇ ਹੋਏ ਕੰਮਾਂ ਦੀ ਗੱਲ ਹੈ।']]],
       application:[['What would you write under “What I did”?','“मैंने क्या किया” के नीचे क्या लिखोगे?','“ਮੈਂ ਕੀ ਕੀਤਾ” ਹੇਠ ਕੀ ਲਿਖੇਂਗਾ?'],'water',
         ['water',['I watered a dry pot.','सूखे गमले में पानी डाला।','ਸੁੱਕੇ ਗਮਲੇ ਵਿਚ ਪਾਣੀ ਪਾਇਆ।'],['That tells us your action.','इससे काम पता चला।','ਇਸ ਤੋਂ ਕੰਮ ਦਾ ਪਤਾ ਲੱਗਾ।']],
-        ['title',['I am the plant helper.','मैं पौधों का साथी हूँ।','ਮੈਂ ਬੂਟਿਆਂ ਦਾ ਸਾਥੀ ਹਾਂ।'],['That tells us what the badge says.','यह बिल्ले पर लिखा है।','ਇਹ ਬਿੱਲੇ ਉੱਤੇ ਲਿਖਿਆ ਹੈ।']]],
+        ['title',['I am the plant helper.','मैं पौधों का साथी हूँ।','ਮੈਂ ਬੂਟਿਆਂ ਦਾ ਸਾਥੀ ਹਾਂ।'],['That tells us what the badge says.','यह बैज पर लिखा है।','ਇਹ ਬੈਜ ਉੱਤੇ ਲਿਖਿਆ ਹੈ।']]],
       recall:[['A sign says “quiet corner”. What tells you what happened there?','तख़्ती पर लिखा है “शांत कोना”। वहाँ क्या हुआ, किससे पता चलेगा?','ਤਖ਼ਤੀ ਉੱਤੇ ਲਿਖਿਆ ਹੈ “ਸ਼ਾਂਤ ਖੂੰਜਾ”। ਉੱਥੇ ਕੀ ਹੋਇਆ, ਕਾਹਤੋਂ ਪਤਾ ਲੱਗੇਗਾ?'],'did',
         ['sign',['The name of the corner','कोने का नाम','ਖੂੰਜੇ ਦਾ ਨਾਂ'],['A sign tells us what to expect.','नाम से अंदाज़ा लगता है।','ਨਾਂ ਤੋਂ ਅੰਦਾਜ਼ਾ ਲੱਗਦਾ ਹੈ।']],
         ['did',['Someone read softly to a friend.','किसी ने दोस्त को धीमे से पढ़कर सुनाया।','ਕਿਸੇ ਨੇ ਦੋਸਤ ਨੂੰ ਹੌਲੀ ਜਿਹੀ ਪੜ੍ਹ ਕੇ ਸੁਣਾਇਆ।'],['Now we know a deed.','अब एक काम पता चला।','ਹੁਣ ਇਕ ਕੰਮ ਦਾ ਪਤਾ ਲੱਗਾ।']]],
-      reflection:['What did you do today that a badge could never show?','आज ऐसा क्या किया जो बिल्ले पर नहीं दिखेगा?','ਅੱਜ ਅਜਿਹਾ ਕੀ ਕੀਤਾ ਜੋ ਬਿੱਲੇ ਉੱਤੇ ਨਹੀਂ ਦਿਸੇਗਾ?']
+      reflection:['What did you do today that a badge could never show?','आज ऐसा क्या किया जो बैज पर नहीं दिखेगा?','ਅੱਜ ਅਜਿਹਾ ਕੀ ਕੀਤਾ ਜੋ ਬੈਜ ਉੱਤੇ ਨਹੀਂ ਦਿਸੇਗਾ?']
     }),
     ...study({
       stage:'teen',
@@ -42,7 +42,7 @@ export const court:Objective = {
         ['mark','ਨੀਸਾਣੁ',['This names a mark.','यह निशान की बात है।','ਇਹ ਨਿਸ਼ਾਨ ਦੀ ਗੱਲ ਹੈ।']]],
       application:[['You saw her return. Which reply adds the missing fact?','तुमने उसे लौटते देखा। कौन सा जवाब छूटी बात जोड़ता है?','ਤੂੰ ਉਹਨੂੰ ਮੁੜਦਿਆਂ ਵੇਖਿਆ। ਕਿਹੜਾ ਜਵਾਬ ਖੁੰਝੀ ਗੱਲ ਜੋੜਦਾ ਹੈ?'],'return',
         ['praise',['“She’s the kindest person in school.”','“वह स्कूल में सबसे दयालु है।”','“ਉਹ ਸਕੂਲ ਵਿਚ ਸਭ ਤੋਂ ਦਿਆਲੂ ਹੈ।”'],['It defends her but makes another sweeping judgement.','बचाव तो किया पर फिर पूरे इंसान पर फ़ैसला दे दिया।','ਬਚਾਅ ਕੀਤਾ ਪਰ ਫਿਰ ਪੂਰੇ ਬੰਦੇ ਬਾਰੇ ਫ਼ੈਸਲਾ ਦੇ ਦਿੱਤਾ।']],
-        ['return',['“She came straight back with a cloth. The clip stops early.”','“वह तुरंत कपड़ा लेकर लौटी। वीडियो पहले ख़त्म हो गया।”','“ਉਹ ਝੱਟ ਕੱਪੜਾ ਲੈ ਕੇ ਮੁੜੀ। ਵੀਡੀਓ ਪਹਿਲਾਂ ਮੁੱਕ ਗਈ।”'],['You can correct the record without ranking anyone.','बिना दर्जा दिए सही बात बताई।','ਦਰਜਾ ਦਿੱਤੇ ਬਿਨਾਂ ਸਹੀ ਗੱਲ ਦੱਸੀ।']]],
+        ['return',['“She came back with a cloth. The clip stops early.”','“वह कपड़ा लेकर लौटी। वीडियो पहले ख़त्म हो गया।”','“ਉਹ ਕੱਪੜਾ ਲੈ ਕੇ ਮੁੜੀ। ਵੀਡੀਓ ਪਹਿਲਾਂ ਮੁੱਕ ਗਈ।”'],['You can correct the record without ranking anyone.','बिना दर्जा दिए सही बात बताई।','ਦਰਜਾ ਦਿੱਤੇ ਬਿਨਾਂ ਸਹੀ ਗੱਲ ਦੱਸੀ।']]],
       recall:[['A teammate made a costly mistake. What can a replay establish?','साथी की एक ग़लती भारी पड़ी। दोबारा वीडियो से क्या पता चलेगा?','ਸਾਥੀ ਦੀ ਇਕ ਗ਼ਲਤੀ ਮਹਿੰਗੀ ਪਈ। ਮੁੜ ਵੀਡੀਓ ਤੋਂ ਕੀ ਪਤਾ ਲੱਗੇਗਾ?'],'move',
         ['move',['The move that was missed','कौन सी चाल छूटी','ਕਿਹੜੀ ਚਾਲ ਖੁੰਝੀ'],['We can examine a specific action.','एक काम की जाँच हो सकती है।','ਇਕ ਕੰਮ ਪਰਖ ਸਕਦੇ ਹਾਂ।']],
         ['worth',['Their whole worth as a person','इंसान के तौर पर उनकी पूरी क़ीमत','ਬੰਦੇ ਵਜੋਂ ਉਹਦੀ ਪੂਰੀ ਕਦਰ'],['Remember where the pauri locates the true court.','याद करो, सच्चा दरबार किसका है।','ਚੇਤੇ ਕਰੋ, ਸੱਚਾ ਦਰਬਾਰ ਕਿਹਦਾ ਹੈ।']]],
