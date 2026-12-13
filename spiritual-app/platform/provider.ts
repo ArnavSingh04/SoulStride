@@ -160,7 +160,7 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
   const purpose=textualImage?
     'The reader is studying a poetic image. Explain what changes between beginning and end. Stick to the text and related ideas. Never assume or advise the reader to live out a metaphor.':
     speech?
-    'First acknowledge what hurts in their specific situation. Then change perspective. The person asking the question is now the speaker. Their listener is the person they want to speak to, right in front of them.':
+    'Acknowledge the pressure without repeating a label or judging anyone. Then speak in the questioner’s voice about the concrete situation, to the person they want to reach.':
     comparison?
     'A new example came up in this conversation. Was it even mentioned in this passage? Be specific. Do not extend a rule by analogy. Explain one NEW consequence for how the person might approach the question.':
     choice?
@@ -174,7 +174,7 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     'No scripture, interpretation, traditions, claims about purity, judgments of faith, approval, prohibition, analogies or promises.',
     agency,
     'Avoid medical, legal or financial advice. No blame, shame or pressure. No quotes, quotation marks, headings, source labels or numbers in prose. One short sentence per field, under 20 words. Use respectful forms of address throughout.',
-    speech?'Change perspective after the acknowledgement. In the next two fields speak as the person asking the question, directly to the person they are trying to reach.':
+    speech?'Acknowledge the strain of disagreement. Neither repeat nor negate labels about someone’s identity or worth, even in the role play. In the next two fields, address the listener as the questioner. Use the specific practice or event from the conversation.':
       guide.study?'They are asking how the passage works. The app presents the reading. Help them notice the connection between the ideas, without assuming a personal problem or adding a new interpretation.':
       !choice?practical:
       guide.follow?'Help the person learn what a household or community actually practises. Never presume a rule applies by analogy.':
@@ -212,7 +212,7 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
   const properties:Record<string,{type:string;description:string}>={
     support:{type:'string',description:'One single evidence letter only. Choose '+evidence.map(x=>x.label).concat('NONE').join(' or ')+'.'},
     answer:{type:'string',description:language+'. '+(guide?
-      (speech?'Acknowledge the hurt or concern in this situation directly. Never judge anyone.':
+      (speech?'Name the pressure of disagreement in ordinary words. No reassurance about right or wrong and no labels.':
         guide.study?'In plain words, identify the contrast, image or question that prompted this reader’s interest. Leave the explanation to the displayed reading.':
         !choice?'Name a detail from their question and acknowledge what is hard or meaningful about it, as a friend would. Use plain words without praise or platitudes. For study, name the image or idea of interest. Avoid restating the attached reading.':
         guide.follow?'Acknowledge that the user wonders if the same idea applies to their new example. Name the example. Do not add any facts, claims or opinions.':
@@ -234,8 +234,8 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     'Which distinction could help this person understand a family or community custom?':
     'A short reminder that household or community practices vary and are distinct from the passage.')+' Do not say what is permitted.'};
   if(speech){
-    properties.inMyWords={type:'string',description:language+'. Role-play as the person asking the question now. Start in the first person with I. Tell the other person what mattered or hurt, naming the specific issue in their question. Only words to speak aloud, about 14 words.'};
-    properties.myRequest={type:'string',description:language+'. Stay in character. Ask the other person directly for something specific about this situation using you or we. One gentle question. No introduction, quotation marks, preaching or third person.'};
+    properties.inMyWords={type:'string',description:language+'. Role-play as the person asking the question now. Name a feeling or personal hope in the first person. Name the concrete issue from this conversation, without repeating an accusation or classifying a person. About 14 words aloud.'};
+    properties.myRequest={type:'string',description:language+'. In one gentle question using you or we, invite the listener to explain what a practice means to them or to take one small step together. Keep it specific. No judgments of identity, introductions, quotation marks or preaching.'};
   }
   else properties.tryToday={type:'string',description:language+'. '+(guide?.study||textualImage?
     'Suggest one specific detail to notice on rereading, using only the images or ideas in this reading. Avoid quotes and references.':
@@ -292,7 +292,7 @@ export function unpackTool(value:unknown,req:Incoming,source?:Evidence):Fields|{
     if(!request)return {issue:'missing_action'};
     const spoken=(v:string)=>v.replace(/^["“‘'](.+)["”’']$/u,'$1').trim();
     const suggestedWords=[...new Set([spoken(next),spoken(request)])].join(' ');
-    return {text:body,support,suggestedWords};
+    return {text:body,support,suggestedWords,...(guide&&support.length===1&&point?{acknowledgement:answer}:{})};
   }
   return {text:body+'\n\n'+next,support,...(guide&&support.length===1&&point?{acknowledgement:answer}:{})};
 }

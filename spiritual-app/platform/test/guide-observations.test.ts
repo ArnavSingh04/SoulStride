@@ -108,6 +108,22 @@ test('verified observations in three languages stay bound to their witnesses and
     myRequest:'Can we talk about what being a good Sikh means to you?'},speak,source);
   assert.ok('text' in script);
   assert.ok('reply' in assess({...script,complete:true,input:1,output:1},source,speak,false));
+  const words={support:'A',answer:'You are allowed to choose.',inMyWords:'I feel hurt by our argument.',
+    myRequest:'Could we talk about why this matters to you?'};
+  const dialog=unpackTool(words,speak,source);
+  assert.ok('text' in dialog);
+  const speechResult=assess({...dialog,complete:true,input:1,output:1},source,speak,false);
+  assert.ok('reply' in speechResult);
+  assert.equal(speechResult.reply.message,opener+'\n\nYou could try these words.\n'+words.inMyWords+' '+words.myRequest);
+  assert.deepEqual(speechResult.reply.citations,[source.citation]);
+  for(const [change,reason] of [
+    [{text:dialog.text+' Also do this.'},'invalid_shape'],
+    [{suggestedWords:'I know that all Sikhs agree with us.'},'verdict'],
+    [{suggestedWords:'Please tell them to be patient.'},'invalid_speech'],
+    [{suggestedWords:undefined},'invalid_shape']
+  ] as const){
+    assert.deepEqual(assess({...dialog,...change,complete:true,input:1,output:1},source,speak,false),{reason});
+  }
   const limited=unpackTool({...data.en,support:'A',answer:data.en.answer+' It is your choice.'},req,source);
   assert.ok('text' in limited&&limited.text.startsWith(data.en.answer)&&!limited.text.includes('your choice.'));
   assert.ok('reply' in assess({...limited,complete:true,input:1,output:1},source,req,false));

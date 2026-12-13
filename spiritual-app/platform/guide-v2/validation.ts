@@ -133,13 +133,16 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     // reconstructed boundary, full original witness and selected support.
     // No model-authored replacement, second inference, or extra charge.
     const guide=editorial(req,source),label=output.support?.[0];
-    if(child||words!==undefined||!guide||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
+    if(child||(words!==undefined)!==wantsWords(req)||!guide||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
       return {reason:'invalid_shape'};
     const point=guide.points[label.charCodeAt(0)-65];
-    const fixed=point+(guide.scope?' '+guide.scope:'')+'\n\n';
+    const fixed=point+(guide.scope?' '+guide.scope:'')+(words===undefined?'\n\n':'');
     const prefix=opening+' '+fixed;
-    if(!point||!message.startsWith(prefix))return {reason:'invalid_shape'};
-    const action=message.slice(prefix.length);
+    // A spoken suggestion is a separate field. In that case require an
+    // exact witness boundary and validate the entire suggestion, even if
+    // an optional acknowledgement will later be left out.
+    if(!point||(words===undefined?!message.startsWith(prefix):message!==prefix))return {reason:'invalid_shape'};
+    const action=words??message.slice(prefix.length);
     const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
     if(issue)return {reason:issue};
     if(guide.scope&&choiceVerdict.test(claimText(plainText(action))))return {reason:'verdict'};
@@ -152,7 +155,7 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
     if(intro&&intro!=='verdict'&&intro!=='overpromise'&&intro!=='quotation')return {reason:intro};
     if(intro||guide.scope&&choiceVerdict.test(claimText(plainText(opening)))||flattery.test(plainText(opening))){
-      message=fixed+action;
+      message=words===undefined?fixed+action:fixed;
     }
   }
   if(words!==undefined){
