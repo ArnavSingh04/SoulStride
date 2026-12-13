@@ -21,6 +21,7 @@ import {paper} from './v2/paper';
 import {turning} from './v2/turning';
 import {sopurakh} from './sopurakh';
 import {sohila} from './sohila';
+import {siree} from './siree';
 
 // Authoring boundary. Build the new course from immutable 1.8.0 learning
 // identities. Neither archived pack bytes nor downloaded lessons are mutated.
@@ -50,5 +51,5 @@ function edition(o:Objective,old:Variant):LessonVariant {
 }
 
 export function revise(objectives:Objective[]):Objective[]{
-  return [...objectives.map(o=>({...o,variants:o.variants.map(v=>edition(o,v))})),...sopurakh,...sohila];
+  return [...objectives.map(o=>({...o,variants:o.variants.map(v=>edition(o,v))})),...sopurakh,...sohila,...siree];
 }
