@@ -3,6 +3,7 @@ import {CARD,MAX_TOKENS,MAX_CHILD_TOKENS,QWEN,type GuideModel} from './pricing';
 import type {Incoming} from './guide-v2/intent';
 import {titan,type Embed} from './guide-v2/titan';
 import {supports,type Context,type Evidence} from './retrieve';
+import {imagery} from './guide-v2/vocabulary';
 import {observation} from './guide-v2/observations';
 import {overlap,terms} from './guide-v2/terms';
 
@@ -54,6 +55,11 @@ const register={
 // Match the kind of help to the situation. These instructions never name
 // a witness or prescribe an answer to a specific question.
 const agency='Keep suggestions optional. Never describe a task, decision, misfortune or your own advice as a command or wish of God or the Guru. Do not judge anyone’s motives. Never turn a metaphor into a direction to accept harm, keep abuse secret or give up safety or dignity.';
+const plainAction={
+  en:'Write an action, not a line of dialogue, a slogan or a mantra. Avoid every kind of quotation mark, even around a single word.',
+  hi:'कोई काम सुझाएँ। बोलने के लिए वाक्य, मंत्र या नारा न लिखें। किसी शब्द के आसपास भी उद्धरण चिह्न न लगाएँ।',
+  pa:'ਕਰਨ ਲਈ ਕੋਈ ਕੰਮ ਸੁਝਾਓ। ਬੋਲਣ ਲਈ ਕੋਈ ਵਾਕ, ਮੰਤਰ ਜਾਂ ਨਾਅਰਾ ਨਾ ਲਿਖੋ। ਕਿਸੇ ਇੱਕ ਲਫ਼ਜ਼ ਦੁਆਲੇ ਵੀ ਪੁੱਠੇ ਕੌਮੇ ਨਾ ਪਾਓ।'
+};
 const practical=[
   'Connect the reading to one small action within their control. For a shared problem, suggest an observable act that supports someone, opens a conversation or sets a safe boundary.',
   'For a practical responsibility, give a manageable first task. Private reflection alone is insufficient for a problem involving other people or practical work.',
@@ -133,10 +139,14 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
   const child=req.stage==='child',speech=wantsWords(req),choice=asksForVerdict(req);
   const comparison=choice&&!!source.recent?.length&&another.test(req.question.trim());
   const guide=editorial(req,source);
-  const audience=child?'A child is reading. Two very short, kind sentences, under 175 characters in total. Ask no questions.':
+  const textualImage=!guide&&!speech&&!choice&&!child&&explaining.test(req.question)&&
+    !personal.test(req.question)&&imagery(req.question).aliases.length>0;
+  const audience=child?'A child is reading. Two very short, kind sentences, under 175 characters in total. Explain the focus idea in words a child uses. Ask no questions.':
     req.stage==='teen'?'A teenager is reading. Keep it kind and specific. No personal questions.':
     'Speak to one person as a thoughtful friend. Be warm, candid and practical.';
-  const purpose=speech?
+  const purpose=textualImage?
+    'The reader is studying a poetic image. Explain what changes between beginning and end. Stick to the text and related ideas. Never assume or advise the reader to live out a metaphor.':
+    speech?
     'First acknowledge what hurts in their specific situation. Then change perspective. The person asking the question is now the speaker. Their listener is the person they want to speak to, right in front of them.':
     comparison?
     'A new example came up in this conversation. Was it even mentioned in this passage? Be specific. Do not extend a rule by analogy. Explain one NEW consequence for how the person might approach the question.':
@@ -198,11 +208,13 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
       'Does this passage directly address the NEW example? Name that example and acknowledge any gap. Do not invent a link.':
       choice?
       'One sentence naming the specific decision and what this passage alone cannot settle. No opinion, permission, judgment or yes/no.':
-      'Speak directly to the person about their specific situation in one sentence. '+(child?'Use the focus idea here.':'Aim for 15 words.'))}
+      textualImage?'Trace the image in its own setting. One short sentence. Avoid claims about the reader.':
+    'Speak directly to the person about their specific situation in one sentence. '+(child?'Use one idea from the reading note or focus line here.':'Aim for 15 words.'))}
   };
   if(!child&&!guide)properties.insight={type:'string',description:language+'. '+(comparison?
     'Use one different angle on the passage. Which attitude could we reconsider in facing this new situation?':
     speech?'Apply one insight from the focus to this conversation. Name the habit that could stand in the way of listening.':
+    textualImage?'What does the contrast in this stanza suggest? Ground your answer in this same poem.':
     'Put one specific idea from the focus into fresh words, using a concrete verb. What concern does the passage raise about how we act?')+
     ' One sentence, about 18 words. No names or attribution. Leave empty if NONE.'};
   if(choice&&!guide)properties.practice={type:'string',description:language+'. '+(comparison?
@@ -212,14 +224,14 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     properties.inMyWords={type:'string',description:language+'. Role-play as the person asking the question now. Start in the first person with I. Tell the other person what mattered or hurt, naming the specific issue in their question. Only words to speak aloud, about 14 words.'};
     properties.myRequest={type:'string',description:language+'. Stay in character. Ask the other person directly for something specific about this situation using you or we. One gentle question. No introduction, quotation marks, preaching or third person.'};
   }
-  else properties.tryToday={type:'string',description:language+'. '+(guide?.study?
+  else properties.tryToday={type:'string',description:language+'. '+(guide?.study||textualImage?
     'Suggest one specific detail to notice on rereading, using only the images or ideas in this reading. Avoid quotes and references.':
     guide&&choice&&!guide.follow?
     'One practical way to clarify a commitment or find out about a practice. Identify whom to ask or what to check next. Do not recommend either option.':
     choice?
     'Suggest a small conversation the person can start today. Name who to ask and the specific thing to listen for. Avoid questions to the user. Do not recommend either option. One short sentence.':
-    child?'A small kind action the child could try in a familiar setting. Use 8 words.':
-    'One concrete step in this person’s situation. Specify what to do, with whom or what, and when. For a shared or practical difficulty, go beyond noticing, thinking or pausing. No quoted examples, no spiritual orders. Aim for 18 words.')};
+    child?'Carry that same focus into one small, kind action in this child’s situation. Use 8 words.':
+    'One concrete step in this person’s situation. Specify what to do, with whom or what, and when. For a shared or practical difficulty, go beyond noticing, thinking or pausing. No quoted examples, no spiritual orders. Aim for 18 words.')+' '+plainAction[req.locale]};
   const auto=model===QWEN;
   const instruction=auto?system+'\nRespond only with one call of reply. Use the exact requested fields. No extra text, explanation, reasoning or code.':system;
   return {

@@ -200,16 +200,16 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
       {distant?<Button id="return-current" secondary icon="locate-outline" action={()=>go(current)} label={home}/>:
         <Button id="learn-continue" label={status} action={()=>study(plan)}/>}
     </View>
-    {picker&&<Picker s={s} entries={entries} choose={v=>void choose(v)} linear={!!s.linear}
+    {active&&picker&&<Picker s={s} entries={entries} choose={v=>void choose(v)} linear={!!s.linear}
       change={()=>{void save({...s,linear:!s.linear});toggle(false)}} focus={e=>{toggle(false);peek(e)}} close={()=>toggle(false)}/>}
-    {preview&&<Sheet title={preview.chapter[lang]} close={()=>peek(undefined)}>
+    {active&&preview&&<Sheet title={preview.chapter[lang]} close={()=>peek(undefined)}>
       <ScrollView contentContainerStyle={{paddingHorizontal:18,paddingBottom:20,gap:12}}>
         <T heading size={20}>{titleForLesson(preview,s)}</T>
         {!testPath&&<Preview key={preview.id} s={s} entry={preview} course={course} recap={done===true}/>}
         {testPath&&<Button id="probe-jump" label="Jump to row" action={()=>{peek(undefined);go(path.indexOf(preview))}}/>}
         {!accessible&&!done&&<><T color={p.soft}>{t('First, finish','पहले ये पूरे करें','ਪਹਿਲਾਂ ਇਹ ਪੂਰੇ ਕਰੋ')}</T>
           {required.map(e=><Item key={e.id} label={titleForLesson(e,s)} icon="lock-open-outline" onPress={()=>{peek(undefined);view(e)}}/>)}</>}
-        <Link id="preview-source" icon="book-outline" action={()=>{peek(undefined);read(preview)}} label={t('Read the passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ')}/>
+        <Link id="preview-source" icon="book-outline" action={()=>read(preview)} label={t('Read the passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ')}/>
         {(accessible||done)&&<Button id="preview-start" action={()=>{peek(undefined);study({entry:preview,review:false,again:!!done,resume:false})}}
           label={done?t('Revisit this story','कहानी फिर देखें','ਕਹਾਣੀ ਫੇਰ ਵੇਖੋ'):t('Start lesson','पाठ शुरू करें','ਸਬਕ ਸ਼ੁਰੂ ਕਰੋ')}/>}
         <Button id="view-strand" secondary label={strandTitle(preview,lang)} action={()=>{void choose(preview.strand);peek(undefined)}}/>

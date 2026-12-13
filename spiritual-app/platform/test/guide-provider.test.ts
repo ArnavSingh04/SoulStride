@@ -254,3 +254,15 @@ test('metaphors cannot turn into directions to endure abuse or keep it secret',(
     assert.ok('reply' in assess({complete:true,text,support:['A'],input:200,output:32},source,req,false));
   }
 });
+
+test('image study stays inside the passage, while a personal question keeps the practical step',()=>{
+  const fields=(question:string,locale:'en'|'hi'|'pa')=>{
+    const item=prompt({...req,locale,question},source).toolConfig!.tools![0].toolSpec!.inputSchema!.json;
+    return (item as {properties:Record<string,{description:string}>}).properties;
+  };
+  assert.match(fields('Why compare a bird to a river?','en').tryToday.description,/rereading/);
+  assert.match(fields('What does this image of the moon mean?','en').answer.description,/own setting/);
+  assert.match(fields('I am worried about my home. How can I help?','en').tryToday.description,/concrete step/);
+  assert.match(fields('ਮੈਂ ਕੀ ਕਰਾਂ?','pa').tryToday.description,/ਪੁੱਠੇ ਕੌਮੇ/);
+  assert.match(fields('मुझे क्या करना है?','hi').tryToday.description,/उद्धरण/);
+});

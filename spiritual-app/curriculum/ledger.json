@@ -1587,11 +1587,11 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.3.0",
-    "sha256": "abde20c386567798b5c60853622f1ab682826f03c6ca868a2d350dc9ec464785",
-    "reviewDigest": "15f74ae4888fa689bf24fd4286eddbccbe43b10999232384b0fb332b68a96603",
-    "previous": "2.2.0",
-    "next": "sg.15.6L29",
+    "version": "2.4.0",
+    "sha256": "bc9a85e85d05e9c7949e9fa7b88aa2144d847f4c6a94b8c64bbc23b760b24ebc",
+    "reviewDigest": "0b82a07853591592029caa8a9b231b99a0070d5e1af38e477c605353d85b595c",
+    "previous": "2.3.0",
+    "next": "sg.19.EDTC",
     "claims": [],
     "published": [
       {
@@ -1631,51 +1631,60 @@
         "build": 111,
         "objectives": 83,
         "variants": 996
+      },
+      {
+        "version": "2.4.0",
+        "sha256": "bc9a85e85d05e9c7949e9fa7b88aa2144d847f4c6a94b8c64bbc23b760b24ebc",
+        "reviewDigest": "0b82a07853591592029caa8a9b231b99a0070d5e1af38e477c605353d85b595c",
+        "commit": "350aafe642ea57ba6af9eb37a90edd51dc40c07b",
+        "build": 111,
+        "objectives": 95,
+        "variants": 1140
       }
     ],
-    "occurrences": 648,
+    "occurrences": 792,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 5025,
-        "chance": 37.4,
+        "questions": 5745,
+        "chance": 36.89,
         "positions": {
-          "1": 1785,
-          "2": 2118,
-          "3": 1122
+          "1": 2034,
+          "2": 2397,
+          "3": 1314
         },
         "chars": {
-          "longest": 34.21,
-          "shortest": 38.03,
-          "uniqueLongest": 1539
+          "longest": 33.83,
+          "shortest": 38.25,
+          "uniqueLongest": 1726
         },
         "words": {
-          "longest": 36.07,
-          "shortest": 36.76,
-          "uniqueLongest": 1181
+          "longest": 35.92,
+          "shortest": 36.39,
+          "uniqueLongest": 1312
         }
       },
       "application": {
-        "questions": 1614,
-        "chance": 36.03,
+        "questions": 1902,
+        "chance": 35.62,
         "positions": {
-          "1": 573,
-          "2": 619,
-          "3": 422
+          "1": 678,
+          "2": 706,
+          "3": 518
         },
         "chars": {
-          "longest": 31.89,
-          "shortest": 36.01,
-          "uniqueLongest": 464
+          "longest": 31.34,
+          "shortest": 36.62,
+          "uniqueLongest": 540
         },
         "words": {
-          "longest": 35.51,
-          "shortest": 34.77,
-          "uniqueLongest": 410
+          "longest": 35.64,
+          "shortest": 34.61,
+          "uniqueLongest": 467
         }
       },
-      "nearFlags": 184,
-      "lengthFlags": 5
+      "nearFlags": 234,
+      "lengthFlags": 0
     },
     "objectives": [
       {
@@ -3805,8 +3814,416 @@
         "recall": 12,
         "variants": 12,
         "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.5",
+        "passage": "group.KPT",
+        "lineIds": [
+          "sg.15.6L29",
+          "sg.15.KR2R",
+          "sg.15.GJ0W",
+          "sg.15.9PHL",
+          "sg.15.GK8P",
+          "sg.15.71N1",
+          "sg.15.ZVZE",
+          "sg.16.BDUG",
+          "sg.16.0K0T",
+          "sg.16.LV2F",
+          "sg.16.77N7",
+          "sg.16.WWCP",
+          "sg.16.HL02",
+          "sg.16.RQE4",
+          "sg.16.X0FU"
+        ],
+        "structural": [
+          "sg.15.6L29"
+        ],
+        "rahau": [
+          "sg.15.71N1"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Trace a change from the short pleasure of a lie to truth as a fragrance.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.6",
+        "passage": "group.UN2",
+        "lineIds": [
+          "sg.16.9HPC",
+          "sg.16.5QNH",
+          "sg.16.770T",
+          "sg.16.B32B",
+          "sg.16.RH1Q",
+          "sg.16.9DYG",
+          "sg.16.A9G8",
+          "sg.16.3RV0",
+          "sg.16.GMFY",
+          "sg.16.GASJ",
+          "sg.16.EQNL",
+          "sg.16.R543",
+          "sg.16.PWH0",
+          "sg.16.0FR6",
+          "sg.16.1JE5"
+        ],
+        "structural": [
+          "sg.16.9HPC"
+        ],
+        "rahau": [
+          "sg.16.9DYG"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Read the pen, writer and paper as parts of an inward account.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.7",
+        "passage": "group.MDE",
+        "lineIds": [
+          "sg.16.U4CF",
+          "sg.16.ZPJQ",
+          "sg.16.9DUG",
+          "sg.16.US9V",
+          "sg.16.U1P5",
+          "sg.16.C8MH",
+          "sg.16.GAKX",
+          "sg.16.YS6G",
+          "sg.16.8U97",
+          "sg.16.JUPS",
+          "sg.16.SMQ6"
+        ],
+        "structural": [
+          "sg.16.U4CF"
+        ],
+        "rahau": [
+          "sg.16.C8MH",
+          "sg.16.SMQ6",
+          "sg.16.68S6",
+          "sg.17.1M4Y"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Read tastes and colours as images of how we listen and live.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.7.home",
+        "passage": "group.MDE",
+        "lineIds": [
+          "sg.16.FNNF",
+          "sg.16.R6CH",
+          "sg.16.PR73",
+          "sg.16.NZGX",
+          "sg.16.68S6",
+          "sg.16.RB70",
+          "sg.17.TEUS",
+          "sg.17.XFMC",
+          "sg.17.68RC",
+          "sg.17.1M4Y"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.16.C8MH",
+          "sg.16.SMQ6",
+          "sg.16.68S6",
+          "sg.17.1M4Y"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Notice how the speaker finds a home in the joy of Naam.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.8",
+        "passage": "group.412",
+        "lineIds": [
+          "sg.17.28QX",
+          "sg.17.L30U",
+          "sg.17.TXG1",
+          "sg.17.BKJN",
+          "sg.17.9008",
+          "sg.17.QZ91",
+          "sg.17.U0CW",
+          "sg.17.ZXPS",
+          "sg.17.0ZLQ",
+          "sg.17.CARQ",
+          "sg.17.DAXD",
+          "sg.17.5J3W",
+          "sg.17.XF96",
+          "sg.17.SAS5",
+          "sg.17.GFUS"
+        ],
+        "structural": [
+          "sg.17.28QX"
+        ],
+        "rahau": [
+          "sg.17.QZ91"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear the difference between making a name for myself and holding Naam within.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.9",
+        "passage": "group.21S",
+        "lineIds": [
+          "sg.17.6QKD",
+          "sg.17.P5PA",
+          "sg.17.ZZK5",
+          "sg.17.UU89",
+          "sg.17.19EL",
+          "sg.17.CXLF",
+          "sg.17.0GH4",
+          "sg.17.MMBG",
+          "sg.17.BHMQ",
+          "sg.17.F0QZ",
+          "sg.17.WAUV",
+          "sg.17.KQNT",
+          "sg.17.GXPC",
+          "sg.17.KX0Y",
+          "sg.17.DEW4"
+        ],
+        "structural": [
+          "sg.17.6QKD"
+        ],
+        "rahau": [
+          "sg.17.CXLF"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "See how the missing boat and ladder return as pictures of the Guru.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.10",
+        "passage": "group.A5J",
+        "lineIds": [
+          "sg.17.40MF",
+          "sg.17.7ADR",
+          "sg.17.YNB5",
+          "sg.17.TM80",
+          "sg.17.WTHP",
+          "sg.17.QT7D",
+          "sg.17.ERS5",
+          "sg.17.8T7Z",
+          "sg.17.VVJN",
+          "sg.18.FG00",
+          "sg.18.RRY0",
+          "sg.18.8J2P",
+          "sg.18.P39N",
+          "sg.18.RCP5",
+          "sg.18.1PDG"
+        ],
+        "structural": [
+          "sg.17.40MF"
+        ],
+        "rahau": [
+          "sg.17.QT7D"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear how a gathering of friends becomes a place to listen to the Guru’s Shabad.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.11",
+        "passage": "group.CWQ",
+        "lineIds": [
+          "sg.18.16DH",
+          "sg.18.NRKV",
+          "sg.18.8RVK",
+          "sg.18.NEAB",
+          "sg.18.ZUAZ",
+          "sg.18.HKFM",
+          "sg.18.BHTD",
+          "sg.18.TLBT",
+          "sg.18.ES5R"
+        ],
+        "structural": [
+          "sg.18.16DH"
+        ],
+        "rahau": [
+          "sg.18.HKFM"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Distinguish the fear that leaves from the awe that can stay.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.11.trade",
+        "passage": "group.CWQ",
+        "lineIds": [
+          "sg.18.BVFN",
+          "sg.18.BFYK",
+          "sg.18.784K",
+          "sg.18.WA6A",
+          "sg.18.YBNL",
+          "sg.18.QWQF"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.18.HKFM"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Follow a fleeting game into a trade where truth is both the means and the goods.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.12",
+        "passage": "group.KWS",
+        "lineIds": [
+          "sg.18.33AV",
+          "sg.18.4TPZ",
+          "sg.18.2RSN",
+          "sg.18.YK0Y",
+          "sg.18.VHUC",
+          "sg.18.BP5D",
+          "sg.18.EDPS",
+          "sg.18.6AMN",
+          "sg.18.870D",
+          "sg.18.FBJX",
+          "sg.18.E6MR",
+          "sg.18.XKTJ",
+          "sg.18.7WXH",
+          "sg.18.Z4UQ",
+          "sg.18.YU5G"
+        ],
+        "structural": [
+          "sg.18.33AV"
+        ],
+        "rahau": [
+          "sg.18.BP5D"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Connect the image of a high palace with recognising it within.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.13",
+        "passage": "group.NHE",
+        "lineIds": [
+          "sg.18.4JVT",
+          "sg.18.YSFY",
+          "sg.18.AF2E",
+          "sg.18.AXGY",
+          "sg.18.EP5V",
+          "sg.19.KVSA",
+          "sg.19.3DS0",
+          "sg.19.K4JU",
+          "sg.19.E3J9"
+        ],
+        "structural": [
+          "sg.18.4JVT"
+        ],
+        "rahau": [
+          "sg.19.KVSA"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Follow the move from a crumbling wall to ground prepared for the seed of Naam.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
+      },
+      {
+        "id": "siree.13.adorn",
+        "passage": "group.NHE",
+        "lineIds": [
+          "sg.19.7MFC",
+          "sg.19.VVSC",
+          "sg.19.UTX1",
+          "sg.19.8MTR",
+          "sg.19.UNDV",
+          "sg.19.TXGX",
+          "sg.19.GADR",
+          "sg.19.CCZ7",
+          "sg.19.GFS2"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.19.KVSA"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear a long list of scents give way to a question about the Shabad.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.4.0"
       }
     ],
-    "contentCommit": "4f81c133250d229b195e31a46b78cdb9278b925d"
+    "contentCommit": "350aafe642ea57ba6af9eb37a90edd51dc40c07b"
   }
 }
