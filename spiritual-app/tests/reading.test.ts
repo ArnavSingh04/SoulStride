@@ -7,7 +7,7 @@ import {corpus} from '../sources';
 import {record} from '../mobile/routine';
 import {jumpTo,numericQuery,range} from '../mobile/reader/search';
 
-import {atScroll,boundary,contextRows,eagerRows,extend,growTowards,initialRows,maxRows,measuredY,rowKey} from '../mobile/reader/window';
+import {atScroll,boundary,contextRows,eagerRows,extend,footerSpace,growTowards,initialBatch,initialRows,maxRows,measuredY,minRowHeight,openingEdges,placement,rowKey} from '../mobile/reader/window';
 test('two reminders for the same prayer retain separate positions and reset independently',()=>{
   const prayer='sukhmani-sahib';
   const routine=['a','b'].map(id=>({id,prayer,hour:7,minute:0,weekdays:[1],remind:false}));
@@ -172,5 +172,54 @@ test('an Android non-user seek to a short final section cannot start a prepend l
     const grown=extend(initial,-1);
     a.ok(grown.length-initial.length<eagerRows);
     a.equal(grown.at(-1)?.key,initial.at(-1)?.key);
+  }
+});
+
+test('short Android rows wait for enough measured content to restore the top line and fraction',()=>{
+  const viewport=522;
+  // 110 compact Sukhmani case. 12 preceding rows and six remaining
+  // rows could not hold a full viewport from the requested position.
+  const frame={y:12*52,height:52},fraction=0.175;
+  a.equal(placement(frame,fraction,viewport,18*52),undefined);
+  const top=measuredY(frame,fraction);
+  a.equal(Math.round(top-(18*52-viewport)),219);
+  const batch=initialBatch(12,640);
+  a.equal(placement(frame,fraction,viewport,batch*52),top);
+  a.equal(placement(undefined,fraction,viewport,batch*52),undefined);
+  for(const height of [320,522,840,1024,1280]){
+    for(const earlier of [0,4,12])for(const offset of [0,0.2,0.9999]){
+      const count=initialBatch(earlier,height);
+      const small={y:earlier*minRowHeight,height:minRowHeight};
+      a.equal(placement(small,offset,height,count*minRowHeight),measuredY(small,offset));
+    }
+  }
+});
+
+test('a last-line seek survives keyboard dismissal and an earlier, smaller footer',()=>{
+  const last={y:891.5,height:82},keyboardOpen=259,full=522;
+  for(const offset of [0,0.41,0.9999]){
+    const small=last.y+last.height+footerSpace(keyboardOpen,last.height,offset);
+    const big=last.y+last.height+footerSpace(full,last.height,offset);
+    a.equal(placement(last,offset,keyboardOpen,small),measuredY(last,offset));
+    a.equal(placement(last,offset,full,small),undefined);
+    a.equal(placement(last,offset,full,big),measuredY(last,offset));
+    a.equal(placement(last,offset,full,big-0.5),measuredY(last,offset));
+  }
+});
+
+test('cached Ang edges warm once per side without treating a paath ending as a hole',()=>{
+  const end=occurrence('ang:13',sequence('ang:13')!.lineIds.length-1)!;
+  const rows=initialRows(end);
+  const cut=rows.slice(0,contextRows+1);
+  const edge=openingEdges(cut,end,640);
+  a.equal(edge.after,rowKey(end));a.equal(edge.before,undefined);
+  const little=openingEdges(cut.slice(-1),end,640);
+  a.equal(little.before,rowKey(end));a.equal(little.after,rowKey(end));
+  const complete=openingEdges(rows,end,640);
+  a.equal(complete.before,undefined);a.equal(complete.after,undefined);
+  for(const place of [occurrence('ang:1',0)!,occurrence('ang:1430',sequence('ang:1430')!.lineIds.length-1)!,
+    occurrence('sukhmani-sahib',2026)!,occurrence('japji-sahib',378)!]){
+    const opening=openingEdges(initialRows(place),place,640);
+    a.equal(opening.before,undefined);a.equal(opening.after,undefined);
   }
 });

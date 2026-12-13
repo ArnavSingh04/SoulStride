@@ -11,6 +11,24 @@ export const maxRows=180;
 // retain the original visible cell while the preceding rows are measured.
 export const contextRows=12;
 export const eagerRows=contextRows+6;
+export const minRowHeight=48;
+
+// Android restricts scrollToOffset to contentHeight - viewport. Twelve rows
+// before a target and just six short rows after it left a 210dp shortfall on
+// a 522dp screen. Reserve one target row plus an entire screen after it.
+export function initialBatch(index:number,height:number){
+  return Math.max(eagerRows,index+1+Math.ceil(height/minRowHeight));
+}
+export function placement(frame:ItemBounds|undefined,offset:number|undefined,viewport:number,content:number){
+  if(!frame||!viewport||!content)return;
+  const top=measuredY(frame,offset);
+  // Native measurements round to physical pixels.
+  return content+1>=top+viewport?top:undefined;
+}
+export function footerSpace(viewport:number,endHeight:number,offset=0){
+  const clipped=measuredY({y:0,height:endHeight},offset);
+  return Math.max(100,viewport-endHeight+clipped);
+}
 
 // Only pages already verified by the loader are visible. Stop at the first
 // missing page even when the next page is cached. Never hop across a hole.
@@ -48,6 +66,19 @@ export function boundary(row:ReadRow,dir:-1|1){
   if(a&&a!==1430)return false;
   return row.at.index===(sequence(row.at.seq)?.lineIds.length??0)-1;
 }
+// The native Ang loader may have returned its selected block while the
+// adjacent block is still warming. A jump at the cut must not wait for
+// that network read in order to show the selected, already cached text.
+export function openingEdges(rows:ReadRow[],at:Target,height:number){
+  const i=rows.findIndex(r=>r.key===rowKey(at));
+  if(!pageOf(at.seq)||i<0)return {};
+  const first=rows[0],last=rows[rows.length-1];
+  return {
+    before:i<contextRows&&!boundary(first,-1)?first.key:undefined,
+    after:rows.length<initialBatch(i,height)&&!boundary(last,1)?last.key:undefined
+  };
+}
+
 export function extend(rows:ReadRow[],dir:-1|1):ReadRow[]{
   const edge=dir<0?rows[0]:rows[rows.length-1];
   if(!edge||boundary(edge,dir))return rows;

@@ -1,4 +1,4 @@
-import React,{useCallback,useEffect,useRef,useState} from 'react';
+import React,{useCallback,useEffect,useReducer,useRef,useState} from 'react';
 import {AccessibilityInfo,ActivityIndicator,AppState,View,useWindowDimensions} from 'react-native';
 import {corpus,sourceSections} from '../../sources';
 import {getAng,lineById} from '../../sources/reader';
@@ -29,7 +29,7 @@ function useAnchor(s:State,save:Props['save'],start:Target){
   const current=useRef(start);
   const latest=useRef({s,save});
   latest.current={s,save};
-  const [visible,update]=useState(start);
+  const [,refreshHeader]=useReducer((v:number)=>v+1,0);
   const pending=useRef<Target|undefined>(undefined);
   const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
   const mounted=useRef(true);
@@ -55,8 +55,13 @@ function useAnchor(s:State,save:Props['save'],start:Target){
   },[cancel]);
   const move=useCallback((next:Target)=>{
     const old=current.current;
-    if(rowKey(old)!==rowKey(next))update(next);
-    else if(Math.abs((old.offset??0)-(next.offset??0))<0.001)return;
+    if(rowKey(old)!==rowKey(next)){
+      // Each row has a measured anchor. The header changes less often.
+      const {bookmarks,locale='en'}=latest.current.s;
+      if(old.seq!==next.seq||positionLabel(old,locale)!==positionLabel(next,locale)||
+        bookmarks.includes(old.id)!==bookmarks.includes(next.id)||
+        (pageOf(old.seq)&&lineById(old.id)?.sectionId!==lineById(next.id)?.sectionId))refreshHeader();
+    }else if(Math.abs((old.offset??0)-(next.offset??0))<0.001)return;
     current.current=next;
     if(completed.current)return;
     pending.current=next;
@@ -67,7 +72,7 @@ function useAnchor(s:State,save:Props['save'],start:Target){
     const sub=AppState.addEventListener('change',state=>{if(state!=='active')flush()});
     return ()=>{mounted.current=false;sub.remove();flush()};
   },[flush]);
-  return {current,visible,move,flush,cancel,completed};
+  return {current,visible:current.current,move,flush,cancel,completed};
 }
 function Loaded({s,save,at,correct,openAa,select,highlight}:Props&{select:(target:Target)=>void;highlight:boolean}){
   const {t,p,lang,back}=useUI();

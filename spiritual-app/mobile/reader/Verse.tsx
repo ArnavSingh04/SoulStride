@@ -8,7 +8,7 @@ import type {State} from '../model';
 import {lineLabel,marker,pageOf,positionLabel,ref,titleFor} from '../reading';
 import {Button,font,T,useUI} from '../ui';
 import {Sheet} from './controls';
-import type {ReadRow} from './window';
+import {minRowHeight,type ReadRow} from './window';
 
 type Props={row:ReadRow;s:State};
 export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void}&Props){
@@ -48,11 +48,10 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
   </Sheet>;
 }
 
-export function Verse({s,row,highlight,show}:{highlight:boolean;show:(row:ReadRow)=>void}&Props){
+export const Verse=React.memo(function Verse({s,row,saved,highlight,show}:{saved:boolean;highlight:boolean;show:(row:ReadRow)=>void}&Props){
   const {lang,p,t}=useUI();
   const {at,line}=row;
   const layers=resolveLayers(line,s);
-  const saved=s.bookmarks.includes(at.id);
   const location=marker(at,lang);
   const details=t('Source and bookmark','स्रोत और बुकमार्क','ਸਰੋਤ ਤੇ ਨਿਸ਼ਾਨ');
   const status=saved?t('Bookmarked','सहेजी गई','ਸੰਭਾਲੀ ਹੋਈ'):'';
@@ -61,7 +60,7 @@ export function Verse({s,row,highlight,show}:{highlight:boolean;show:(row:ReadRo
   const page=pageOf(at.seq);
   const testID='reader-line-'+(page?page+'-':'')+(at.index+1);
   return <Pressable testID={testID} accessible accessibilityRole="button" accessibilityLabel={spoken} accessibilityHint={details} onPress={()=>show(row)}
-    style={({pressed})=>({minHeight:48,backgroundColor:pressed||highlight?p.mint:'transparent',
+    style={({pressed})=>({minHeight:minRowHeight,backgroundColor:pressed||highlight?p.mint:'transparent',
       paddingTop:location?16:10,paddingBottom:12,paddingHorizontal:18,gap:6})}>
     {highlight&&<View style={{position:'absolute',left:0,top:2,bottom:2,width:3,backgroundColor:p.action}}/>}
     {location&&<View style={{flexDirection:'row',gap:12,alignItems:'center',marginBottom:4}}>
@@ -80,4 +79,4 @@ export function Verse({s,row,highlight,show}:{highlight:boolean;show:(row:ReadRo
     })}
     {saved&&<View style={{position:'absolute',right:2,top:11}}><Ionicons name="bookmark" size={14} color={p.action}/></View>}
   </Pressable>;
-}
+});

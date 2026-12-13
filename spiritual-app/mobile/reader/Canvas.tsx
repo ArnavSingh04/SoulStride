@@ -1,11 +1,11 @@
 import React,{createContext,useCallback,useContext,useEffect,useLayoutEffect,useMemo,useRef,useState,type ComponentProps} from 'react';
-import {AccessibilityInfo,ActivityIndicator,FlatList,View,type FlatListProps,type NativeScrollEvent,type NativeSyntheticEvent} from 'react-native';
+import {AccessibilityInfo,ActivityIndicator,Dimensions,FlatList,View,type FlatListProps,type NativeScrollEvent,type NativeSyntheticEvent} from 'react-native';
 import {ensureAng} from '../../sources/pages';
 import type {State} from '../model';
 import {pageOf,type Target} from '../reading';
 import {Button,Chip,T,useUI} from '../ui';
 import {Verse} from './Verse';
-import {atScroll,boundary,eagerRows,extend,growTowards,initialRows,measuredY,rowKey,type ItemBounds,type ReadRow} from './window';
+import {atScroll,boundary,extend,footerSpace,growTowards,initialBatch,initialRows,openingEdges,placement,rowKey,type ItemBounds,type ReadRow} from './window';
 
 type Move=NativeSyntheticEvent<NativeScrollEvent>;
 type Dir=-1|1;
@@ -49,12 +49,25 @@ const keyExtractor=(r:ReadRow)=>r.key;
 
 export function Canvas({s,at,highlight,details,move,settled,done,complete}:CanvasProps){
   const {t,p}=useUI();
+  // The keyboard can temporarily shrink the app window during a jump.
+  const height=Dimensions.get('screen').height;
   const start=useRef(at).current;
+  const startKey=rowKey(start);
   const [rows,setRows]=useState(()=>initialRows(start));
+  const [batch]=useState(()=>initialBatch(rows.findIndex(r=>r.key===startKey),height));
+  const [edges]=useState(()=>openingEdges(rows,start,height));
+  const warming=useRef(new Set<Dir>());
+  // Reading gives Canvas a fresh key for each layer, size and language
+  // change. Scrolling and saves leave the content of existing rows intact.
+  const rendering=useRef(s).current;
+  const bookmarks=s.bookmarks;
+  const verse=useCallback(({item}:{item:ReadRow})=><Verse row={item} s={rendering} show={details}
+    saved={bookmarks.includes(item.at.id)} highlight={highlight===item.key}/>,[rendering,bookmarks,details,highlight]);
   const [ready,show]=useState(false);
   const [busy,setBusy]=useState<Dir>();
   const [failure,fail]=useState<Dir>();
   const [viewport,size]=useState(0);
+  const visibleHeight=useRef(0),contentHeight=useRef(0),placedAtHeight=useRef(0);
   const [endingHeight,ending]=useState(0);
   const list=useRef<FlatList<ReadRow>>(null);
   const frames=useRef(new Map<string,ItemBounds>());
@@ -66,7 +79,8 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   const pendingFrame=useRef<number|undefined>(undefined);
   const last=rows[rows.length-1];
   const final=last&&boundary(last,1);
-  const endingKey=final?last.key:undefined;
+  const endsAtCache=!!last&&last.key===edges.after;
+  const endingKey=final||endsAtCache?last.key:undefined;
   const measured=useCallback<Measure>((key,frame)=>{
     const bounds=frames.current;
     if(!frame){bounds.delete(key);return}
@@ -86,27 +100,33 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   },[]);
 
   const align=useCallback(()=>{
-    if(aligned.current||pendingFrame.current!==undefined||!viewport)return;
-    // Wait until both the native viewport and target have measured. The last
-    // line can be placed at the top even at large font sizes.
+    if(gesture.current||pendingFrame.current!==undefined)return;
+    // The first native content size can exclude rows or the end spacer.
+    // Wait until it can actually fit the requested position. A numeric
+    // jump can also close the keyboard and enlarge the viewport mid-seek.
     pendingFrame.current=requestAnimationFrame(()=>{
       pendingFrame.current=undefined;
-      if(!active.current||aligned.current)return;
-      const bounds=frames.current.get(rowKey(start));
-      if(!bounds)return;
-      const offset=measuredY(bounds,start.offset);
+      if(!active.current||gesture.current||!list.current)return;
+      const visible=visibleHeight.current;
+      const offset=placement(frames.current.get(startKey),start.offset,visible,contentHeight.current);
+      if(offset===undefined)return;
+      if(aligned.current&&placedAtHeight.current===visible&&Math.abs(lastOffset.current-offset)<=1)return;
       lastOffset.current=offset;
-      list.current?.scrollToOffset({offset,animated:false});
+      placedAtHeight.current=visible;
+      list.current.scrollToOffset({offset,animated:false});
       aligned.current=true;
       show(true);
       requestAnimationFrame(()=>{if(active.current)moving.current=true});
     });
-  },[start,viewport]);
+  },[start,startKey]);
   const measure=useCallback<Measure>((key,frame)=>{
     measured(key,frame);
-    if(frame&&key===rowKey(start))align();
-  },[align,measured,start]);
-  useLayoutEffect(align,[align]);
+    if(frame&&key===startKey)align();
+  },[align,measured,startKey]);
+  const measureContent=useCallback((_width:number,next:number)=>{
+    contentHeight.current=next;
+    align();
+  },[align]);
 
   const grow=useCallback(async(dir:Dir,force=false)=>{
     if(resident.current!==rows||loading.current||!aligned.current||!rows.length||(!force&&failure===dir))return;
@@ -134,16 +154,33 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
     }
   },[rows,failure]);
 
+  useEffect(()=>{
+    if(!ready||busy||loading.current)return;
+    // At most one warm-up per side of the initial SGGS cache boundary.
+    // No automatic prepend on a paath, or on later viewport changes.
+    for(const dir of [1,-1] as const){
+      if((dir>0?edges.after:edges.before)&&!warming.current.has(dir)){
+        warming.current.add(dir);
+        void grow(dir);
+        break;
+      }
+    }
+  },[ready,busy,grow,edges]);
+
   const onScroll=(event:Move,finish=false)=>{
     if(!active.current||!aligned.current||resident.current!==rows)return;
     const {contentOffset,contentSize,layoutMeasurement}=event.nativeEvent;
     const y=Math.max(0,contentOffset.y);
     const previous=lastOffset.current;
     lastOffset.current=y;
-    const userScrolled=moving.current&&(gesture.current||assistive.current);
+    const userScrolled=moving.current&&(gesture.current||assistive.current&&Math.abs(y-previous)>1);
     // A seek is already persisted by the caller. Never overwrite its bookmark
     // or request earlier pages because of layout/scrollToOffset callbacks.
-    if(!userScrolled)return;
+    if(!userScrolled){
+      if(Math.abs(y-previous)>1)align();
+      return;
+    }
+    gesture.current=true;
     const target=atScroll(rows,frames.current,y);
     if(target)move(target);
     if(finish)settled();
@@ -151,24 +188,31 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
     if(dir)void grow(dir);
   };
   const header=useMemo(()=><Edge busy={busy===-1} failed={failure===-1} retry={()=>void grow(-1,true)}/>,[busy,failure,grow]);
-  const footer=final?<View style={{paddingHorizontal:16,paddingTop:14,gap:12,paddingBottom:28,minHeight:Math.max(100,viewport-endingHeight)}}>
+  const tail=footerSpace(viewport,endingHeight,endingKey===startKey?start.offset:0);
+  const footer=final?<View style={{paddingHorizontal:16,paddingTop:14,gap:12,paddingBottom:28,minHeight:tail}}>
     <View style={{height:1,backgroundColor:p.edge}}/>
     <T size={15} color={p.soft} center>{t('End of this reading','पाठ समाप्त','ਪਾਠ ਸਮਾਪਤ')}</T>
     {complete&&<Button id="complete-paath" icon={done?'arrow-undo':'checkmark'} secondary={done} action={complete}
       label={done?t('Done today · Undo','आज पूरा हुआ · वापस लें','ਅੱਜ ਪੂਰਾ ਹੋਇਆ · ਵਾਪਸ ਲਓ'):
         t('Mark paath complete','पाठ पूरा दर्ज करें','ਪਾਠ ਪੂਰਾ ਦਰਜ ਕਰੋ')}/>}
-  </View>:<Edge busy={busy===1} failed={failure===1} retry={()=>void grow(1,true)}/>;
-  return <View style={{flex:1}} onLayout={event=>size(event.nativeEvent.layout.height)}>
+  </View>:<View style={endsAtCache?{minHeight:tail}:undefined}>
+    <Edge busy={busy===1} failed={failure===1} retry={()=>void grow(1,true)}/>
+  </View>;
+  return <View style={{flex:1}} pointerEvents={ready?'auto':'none'} onLayout={event=>{
+    visibleHeight.current=event.nativeEvent.layout.height;
+    size(visibleHeight.current);
+    align();
+  }}>
     <Frames.Provider value={measure}>
       <FlatList ref={list} testID="continuous-text" data={rows} style={{opacity:ready?1:0}}
         keyExtractor={keyExtractor} CellRendererComponent={Cell} removeClippedSubviews={false}
         maintainVisibleContentPosition={maintain} ListHeaderComponent={header} ListFooterComponent={footer}
-        initialNumToRender={eagerRows} maxToRenderPerBatch={10} windowSize={9} updateCellsBatchingPeriod={24}
-        scrollEventThrottle={16} onContentSizeChange={align}
+        initialNumToRender={batch} maxToRenderPerBatch={10} windowSize={7} updateCellsBatchingPeriod={24}
+        scrollEventThrottle={16} onContentSizeChange={measureContent}
         onScrollBeginDrag={()=>{gesture.current=true;moving.current=true}}
         onScroll={event=>onScroll(event)} onScrollEndDrag={event=>onScroll(event,true)}
         onMomentumScrollEnd={event=>onScroll(event,true)}
-        renderItem={({item})=><Verse row={item} s={s} show={details} highlight={highlight===item.key}/>}/>
+        renderItem={verse}/>
     </Frames.Provider>
     {!ready&&<View style={{position:'absolute',left:0,right:0,top:32}}><ActivityIndicator color={p.action}/></View>}
   </View>;
