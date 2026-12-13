@@ -7,7 +7,7 @@ export type State={
   schema:1; locale?:Locale; stage?:Stage; ready:boolean; dailyMinutes?:number;
   theme:'system'|'light'|'dark'; size:number; gap:number; roman:boolean; script:boolean; language:Locale;
   step?:Step; done:Record<string,Completion>; pending:ProgressEvent[];
-  bookmarks:string[]; positions:Record<string,string>; lastLine?:string;
+  bookmarks:string[]; positions:Record<string,string>; lastLine?:string; lastSequence?:string;
   routine:Occurrence[]; log:Record<string,string>; legacyXp?:number;
 };
 export const empty:State={
@@ -62,7 +62,8 @@ export function finish(s:State,count:number,now=new Date()):State{
     pending:[...s.pending,{eventId:id+'.'+kind,objectiveId:id,at,kind,score}]};
 }
 export function changeProfile(s:State,changes:Partial<Profile>):State{
-  return {...s,...changes,step:s.step&&{...s.step,index:0,missed:[]}};
+  const changed=(changes.locale&&changes.locale!==s.locale)||(changes.stage&&changes.stage!==s.stage);
+  return {...s,...changes,step:s.step&&changed?{...s.step,index:0}:s.step};
 }
 export interface KV {getItem:(key:string)=>Promise<string|null>;setItem:(key:string,value:string)=>Promise<void>}
 export const prefix='@soulstride:preview:v1:';

@@ -32,6 +32,10 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
   if(manifest.schema!==1 || !/^[a-f0-9]{64}$/.test(manifest.sha256)||await hash(raw)!==manifest.sha256)throw Error('integrity');
   const pack:Pack=JSON.parse(raw);
   const current=await readPack(store,hash,builtIn,corpus);
+  const manifestKey=active+':version:'+manifest.version;
+  const bound=await store.getItem(manifestKey);
+  if((bound&&bound!==manifest.sha256) || (manifest.version===builtIn.version&&
+      await hash(JSON.stringify(builtIn))!==manifest.sha256))throw Error('immutable version');
   if(pack.version!==manifest.version||manifest.previous!==pack.previous||!compatible(pack,builtIn,corpus))throw Error('compatibility');
   if(pack.version===current.version){
     if(await hash(JSON.stringify(current))!==await hash(JSON.stringify(pack)))throw Error('immutable version');
@@ -40,6 +44,7 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
   if(pack.previous!==current.version&&current.previous!==pack.version)throw Error('lineage');
   const old=await pointer(store);
   const key=active+':'+manifest.sha256;
+  await store.setItem(manifestKey,manifest.sha256);
   await store.setItem(key,raw);
   if(await store.getItem(key)!==raw)throw Error('write');
   await store.setItem(active,JSON.stringify({current:manifest.sha256,previous:old?.current}));

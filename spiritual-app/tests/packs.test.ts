@@ -20,6 +20,9 @@ test('bound pack rejects corrupted and incompatible updates, falls back or rolls
   await a.rejects(apply(b,true));await a.rejects(apply({...b,schema:2} as unknown as typeof pack));
   await apply(b);await apply(b);await apply(c);
   a.equal((await load()).version,c.version);
+  const altered=structuredClone(b);
+  altered.objectives[0].variants[0].title+='!';
+  await a.rejects(apply(altered),/immutable version/);
   await apply(b);
   a.equal((await load()).version,b.version);
   files.set('@soulstride:lessons:v1:'+await hash(JSON.stringify(b)),'corrupt');

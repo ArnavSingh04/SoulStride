@@ -1,0 +1,28 @@
+import {test} from 'node:test';
+import {strict as a} from 'node:assert';
+import {empty,localDay} from '../mobile/model';
+import {diffReminders,record,nextSlot,updateSlot} from '../mobile/routine';
+const x={id:'a',prayer:'japji-sahib',weekdays:[1,2,3,4,5,6,7],hour:6,minute:45,remind:true};
+const y={...x,id:'b',hour:9};
+test('editing one instance keeps repeated paath, reminders and daily checks separate',()=>{
+  let s={...empty,routine:[x,y]};
+  const today=new Date(2026,9,4,7);
+  const first=diffReminders(s.routine,'guest',[],'Sydney +10');
+  a.equal(first.schedule.length,14);
+  s=record(s,x.id,today);
+  a.equal(record(s,x.id,today),s);
+  a.equal(nextSlot(s,today)?.slot.id,y.id);
+  a.equal(Object.keys(record(s,y.id,today).log).length,2);
+  const next=updateSlot(s.routine,{...y,hour:10,weekdays:[1]});
+  const changes=diffReminders(next,'guest',first.schedule,'Sydney +10');
+  a.equal(changes.cancel.length,6);
+  a.equal(changes.schedule.length,1);
+  a.equal(changes.schedule[0].hour,10);
+  a.ok(changes.cancel.every(k=>k.includes('.b.')));
+  a.equal(diffReminders(s.routine,'guest',first.schedule,'Sydney +10').schedule.length,0);
+  a.equal(diffReminders([], 'guest',first.schedule,'Sydney +10').cancel.length,14);
+  a.equal(diffReminders(s.routine,'guest',first.schedule,'Sydney +11').schedule.length,14);
+  const nextDay=nextSlot(record(s,y.id,today),today)!;
+  a.equal(localDay(nextDay.date),'2026-10-05');
+  a.equal(nextDay.slot.id,'a');
+});

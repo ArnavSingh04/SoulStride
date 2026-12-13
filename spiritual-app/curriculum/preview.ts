@@ -7,8 +7,9 @@ import { corpus } from '../sources';
 import { opening } from './opening';
 import { validateObjectives } from './validate';
 import { win } from './win';
+import { path } from './path';
 
-const all = [...opening,win];
+const all = [...opening,...path,win];
 const issues=validateObjectives(all,corpus.lines,corpus.passages);
 const labels = {child:'Independent reader', teen:'Teen', young:'Young adult', adult:'Work and care'};
 const languages = {en:'English', hi:'हिन्दी', pa:'ਪੰਜਾਬੀ'};

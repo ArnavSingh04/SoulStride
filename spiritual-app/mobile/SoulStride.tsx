@@ -1,5 +1,5 @@
 import React,{useCallback,useEffect,useRef,useState} from 'react';
-import {ActivityIndicator,BackHandler,Image,Pressable,ScrollView,View,useColorScheme,useWindowDimensions} from 'react-native';
+import {ActivityIndicator,AppState,BackHandler,Image,Pressable,ScrollView,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {StatusBar} from 'expo-status-bar';
 import Ionicons from '@expo/vector-icons/Ionicons';
@@ -10,10 +10,15 @@ import {changeProfile,prefix,profile,readLocal,reviewQueue,start,type State} fro
 import {Button,Chip,Dawn,Label,Panel,Row,T,UI,day,night,languages,useUI,type Icon} from './ui';
 import {sample,pack,passage} from './content';
 import {Lesson} from './Lesson';
-import {Reader} from './Reader';
+import {Library,Reading} from './Library';
+import {locate,remember,resume as resumeReading,type Target} from './reading';
+import {Routine} from './Planner';
+import {reconcile,listenReminders} from './reminders';
+import {clock,nextSlot} from './routine';
+import {corpus} from '../sources';
 import notices from './font-notices.json';
 
-type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'finished'|'line'|'notices';
+type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'finished'|'line'|'notices'|'routine'|'live'|'guide';
 const fonts={
   Body:require('@expo-google-fonts/manrope/500Medium/Manrope_500Medium.ttf'),
   Strong:require('@expo-google-fonts/manrope/700Bold/Manrope_700Bold.ttf'),
@@ -55,7 +60,19 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
   const ui=useUI(),{p,t,lang,back,stages:stageLabels,learn,settings,read,home}=ui;
   const [stack,navigate]=useState<Page[]>([s.ready?'home':'language']);
   const page=stack[stack.length-1];
-  const [focus,setFocus]=useState('');
+  const [focus,setFocus]=useState<Target>();
+  const [denied,setDenied]=useState(false);
+  const scope='guest';
+  const reminder=useRef<(id:string)=>void>(()=>{});
+  const {ready,routine,locale}=s;
+  useEffect(()=>{
+    if(!ready)return;
+    const refresh=()=>reconcile({routine,locale},scope).then(()=>setDenied(false),()=>setDenied(true));
+    refresh();
+    const sub=AppState.addEventListener('change',state=>{if(state==='active')refresh()});
+    return ()=>sub.remove();
+  },[ready,routine,locale,scope]);
+  useEffect(()=>listenReminders((owner,id)=>{if(owner===scope)reminder.current(id)}),[scope]);
   const [result,showResult]=useState('');
   const scroll=useRef<ScrollView>(null);
   const {height}=useWindowDimensions();
@@ -71,7 +88,8 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
     const sub=BackHandler.addEventListener('hardwareBackPress',pop);
     return ()=>sub.remove();
   },[pop]);
-  const tabs:[Page,Icon,string][]=[['home','home-outline',home],['learn','school-outline',learn],['reader','book-outline',read],['settings','settings-outline',settings]];
+  const routineLabel=t('Routine','दिनचर्या','ਨੇਮ');
+  const tabs:[Page,Icon,string][]=[['home','home-outline',home],['learn','school-outline',learn],['reader','book-outline',read],['routine','calendar-outline',routineLabel],['settings','settings-outline',settings]];
   const tab=tabs.some(([id])=>page===id);
   const current=profile(s);
   const list=pack.objectives;
@@ -82,8 +100,19 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
   const launch=async(o:Objective,review=false)=>{
     if(await save(start(s,o,review)))go('lesson');
   };
-  const open=async(id:string)=>{
-    if(await save({...s,lastLine:id})){setFocus(id);go('line')}
+  const openTarget=async(target?:Target)=>{
+    if(!target)return;
+    if(await save(remember(s,target))){
+      setFocus(target);
+      if(page!=='line')go('line');
+      else scroll.current?.scrollTo({y:0,animated:false});
+    }
+  };
+  const open=(id:string)=>openTarget(locate(id));
+  const next=nextSlot(s,new Date());
+  reminder.current=(id)=>{
+    const slot=s.routine.find(x=>x.id===id);
+    if(slot&&s.ready)openTarget(resumeReading(s,slot.prayer,false,id));
   };
   const pick=async(patch:Partial<State>,next:Page)=>{
     if(await save(changeProfile(s,patch))){
@@ -149,7 +178,9 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
         <T color={p.soft} size={16}>{lead.goal}</T>
         <Button id="start" label={label(featured)} action={()=>launch(featured,s.step?.review??due?.id===featured.id)}/>
         <Row icon="checkmark-circle-outline" id="progress" label={done+' / '+list.length+' '+t('lessons complete','पाठ पूरे','ਪਾਠ ਪੂਰੇ')} detail={japji+'   ·   '+(done*25)+' XP'} action={()=>replace('learn')}/>
-        {s.lastLine&&<Row icon="bookmark-outline" label={t('Continue reading','पढ़ना जारी रखें','ਅੱਗੇ ਪੜ੍ਹੋ')} detail={s.lastLine} action={()=>open(s.lastLine!)}/>}
+        {next&&<Row icon="calendar-outline" label={corpus.prayers.find(x=>x.id===next.slot.prayer)?.title[lang]??next.slot.prayer} detail={next.date.toLocaleDateString(lang)+' · '+clock(next.slot)} action={()=>reminder.current(next.slot.id)}/>}
+        {s.lastLine&&<Row icon="bookmark-outline" label={t('Continue reading','पढ़ना जारी रखें','ਅੱਗੇ ਪੜ੍ਹੋ')} detail={s.lastLine} action={()=>openTarget(s.lastSequence?resumeReading(s,s.lastSequence):locate(s.lastLine!))}/>}
+        <Row id="live" icon="musical-notes-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} detail={t('Manual · no microphone','मैनुअल · माइक बंद','ਹੱਥੀਂ · ਮਾਈਕ ਬੰਦ')} action={()=>go('live')}/>
       </>;
       case 'learn':return <>
         <Label>{course}</Label>
@@ -185,7 +216,9 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
         <Row label={t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ')} icon="document-text-outline" action={()=>go('notices')}/>
       </>;
       case 'notices':return notices.map((text,i)=><T size={13} key={i}>{text}</T>);
-      case 'reader':case 'line':return <Reader s={s} save={save} focus={page==='line'?focus:undefined} open={open}/>;
+      case 'routine':return <Routine s={s} save={save} open={openTarget} denied={denied}/>;
+      case 'reader':case 'live':return <Library s={s} open={openTarget} live={page==='live'} routine={()=>replace('routine')}/>;
+      case 'line':return focus&&<Reading key={focus.seq+focus.index} s={s} save={save} open={openTarget} at={focus} correct={pop}/>;
     }
   };
   return <View style={{flex:1,width:'100%',maxWidth:680,alignSelf:'center'}}>
