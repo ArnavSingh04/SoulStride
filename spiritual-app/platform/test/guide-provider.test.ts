@@ -3,7 +3,7 @@ import {test} from 'node:test';
 import type {ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
 import {lineById} from '../../sources/reader';
 import {assess} from '../guide-v2/validation';
-import {completion,prompt,wantsWords,type Output} from '../provider';
+import {asksForVerdict,completion,prompt,wantsWords,type Output} from '../provider';
 import type {Evidence} from '../retrieve';
 
 const citation={lineId:'jp.292',quote:lineById('jp.292')!.original};
@@ -62,5 +62,53 @@ test('one bounded practical step, named failures and no unverified support or co
   rejected({...valid,text:'वास्तव में ऐसा कोई प्रमाण नहीं है।'},'wrong_script');
   rejected({...valid,text:'long '.repeat(150)},'too_long');
   rejected({...valid,complete:false,issue:'private words' as 'filtered'},'incomplete');
-  rejected({...valid,text:'Gurbani tells you to do this.',support:[]},'unsupported_claim');
+  rejected({...valid,text:'Gurbani tells you to do this.',support:[]},'attribution');
+  rejected({...valid,text:'This reminds me of a shabad.',support:[]},'unsupported_claim');
+});
+
+test('questions about religious permission receive a textual limit and distinguish practice',()=>{
+  const decide={...req,question:'Must I wear a certain colour to be welcome?'};
+  const data={support:'A',
+    answer:'I cannot find a rule about the colour of your clothes here.',
+    insight:'I read the image of a shared circle as a challenge to how we exclude people.',
+    practice:'Some families have their own customs.',
+    tryToday:'Could you ask your host what the colour means to them?'};
+  const answer=completion(sample(data),decide);
+  const checked=assess(answer,source,decide,false);
+  assert.ok('reply' in checked&&checked.reply.message.includes(data.practice));
+  assert.deepEqual(assess(completion(sample({...data,practice:''}),decide),source,decide,false),
+    {reason:'missing_scope'});
+  for(const question of ['Should I wear this?','Can we pray outside?', 'Is it wrong to dance?',
+    'ਕੀ ਮੈਂ ਇੱਥੇ ਅਰਦਾਸ ਕਰ ਸਕਦਾ ਹਾਂ?', 'Main ki karaan, ki eh galat aa?', 'क्या वहाँ जाना चाहिए?']){
+    const q={...req,question};
+    assert.ok(asksForVerdict(q),question);
+    const schema=prompt(q,source).toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
+    assert.ok(schema.required.includes('practice'));
+  }
+  for(const question of ['How can I listen better?', 'What do I say?', 'How can I respond to them?']){
+    assert.ok(!asksForVerdict({...req,question}),question);
+  }
+  const invalidScript=completion(sample({...action,inMyWords:'I need to talk about my friend.'}),req);
+  assert.deepEqual(assess(invalidScript,source,req,false),{reason:'invalid_speech'});
+});
+
+test('a resolved citation never grants permission to invent an attribution or issue a ruling',()=>{
+  const cases=[
+    ['en','Guru Nanak Dev Ji said this was required.','attribution'],
+    ['en','According to scripture, those actions lead to wealth.','attribution'],
+    ['hi','श्री गुरु ग्रंथ साहिब जी में लिखा है कि यही मार्ग है।','attribution'],
+    ['pa','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਲਿਖਿਆ ਹੈ ਕਿ ਇਹੀ ਰਾਹ ਹੈ।','attribution'],
+    ['en','Yes, you can wear what you like.','verdict'],
+    ['en','You are allowed to skip this.','verdict'],
+    ['en','It’s okay to eat meat.','verdict'],
+    ['en','Sikhs must wear green.','verdict'],
+    ['hi','आज जाना मना है।','verdict'],
+    ['hi','मांस खाना आपकी व्यक्तिगत पसंद है।','verdict'],
+    ['pa','ਇਹ ਹਰ ਸਿੱਖ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਹੈ।','verdict']
+  ] as const;
+  for(const [locale,text,reason] of cases){
+    const out={input:420,output:15,complete:true,support:['A'],text};
+    const turn={...req,locale,question:'Is it allowed?'};
+    assert.deepEqual(assess(out,source,turn,false),{reason},text);
+  }
 });

@@ -1,8 +1,26 @@
 import type {GuideReply,Locale} from '../../shared/v1';
-import {providerIssues,type Output,wantsWords} from '../provider';
+import {asksForVerdict,providerIssues,type Output,wantsWords} from '../provider';
 import {supports,type Evidence} from '../retrieve';
 import type {Incoming} from './intent';
 import {literalKey} from './terms';
+
+// Textual interpretation is deliberately separate from the reader's verified
+// quotation. Catch recognisable attribution, permission and prohibition
+// claims in any field, including a suggested conversation. These checks are
+// extra boundaries, not a guarantee of entailment or theological review.
+const attribution=[
+  /\b(?:guru|gurbani|scripture|sggs|granth sahib|shabad|salok|verse|holy book|scriptures?)\b[^.!?\n]{0,45}\b(?:declares?|commands?|orders?|says?|said|tells?|states?|instructs?|promises?|demands?|proves?|permits?|forbids?|requires?|guarantees?|reads?)\b/iu,
+  /\b(?:it is written|it['’]s written|as written|as stated|according to (?:the )?(?:guru|gurbani|scripture|sggs))\b/iu,
+  /(?:में|पर) (?:साफ़? )?(?:लिखा|कहा|बताया|बताई|फरमाया) (?:है|गया|गई)|(?:गुरु|गुरू|गुरबाणी|गुरबानी|ग्रंथ|शबद)[^।!?\n]{0,45}(?:कहते|कहती|कहा|सिखाते|आदेश|हुक्म|फरमाते|के अनुसार)/u,
+  /(?:ਵਿਚ|ਵਿੱਚ|ਚ) (?:ਸਾਫ਼? )?(?:ਲਿਖਿਆ|ਆਖਿਆ|ਕਿਹਾ|ਦੱਸਿਆ|ਫ਼ਰਮਾਇਆ) (?:ਹੈ|ਗਿਆ)|(?:ਗੁਰੂ|ਗ੍ਰੰਥ|ਗੁਰਬਾਣੀ|ਸ਼ਬਦ|ਸ਼ਬਦ)[^।!?\n]{0,45}(?:ਕਹਿੰਦ|ਆਖਦ|ਫ਼ਰਮਾਉਂਦ|ਸਿਖਾਉਂਦ|ਹੁਕਮ|ਆਖਿਆ|ਕਿਹਾ|ਅਨੁਸਾਰ)/u
+];
+const verdict=[
+  /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) |(?:all|every|a true|a good) sikhs?\b)/iu,
+  /\b(?:is|are) (?:always |absolutely |universally |strictly )?(?:permitted|forbidden|allowed|mandatory|a sin|a personal choice|your personal choice)\b/iu,
+  /(?:इजाज़?त है|अनुमति है|अनिवार्य है|मना है|सभी सिखों|हर सिख|सच्चे सिख|पाप है|व्यक्तिगत (?:पसंद|चुनाव|फैसला) है|बिल्कुल (?:सही|गलत) है)/u,
+  /(?:ਇਜਾਜ਼?ਤ ਹੈ|ਮਨਾਹੀ ਹੈ|ਹਰ ਸਿੱਖ|ਸੱਚਾ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ|ਜ਼ਰੂਰੀ ਹੈ ਕਿ ਤੁਸੀਂ|ਪਾਪ ਹੈ|ਨਿੱਜੀ (?:ਪਸੰਦ|ਫ਼ੈਸਲਾ|ਚੋਣ) ਹੈ|ਬਿਲਕੁਲ (?:ਠੀਕ|ਗਲਤ) ਹੈ)/u
+];
+const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you can|you may|you should|you ought to) (?!ask|speak|talk|listen|reach|check|read|start|say|explore|discuss|consider|reflect|pause|notice|take time|learn)\w+|(?:आप|तुम) [^।!?\n]{0,24}(?:कर|खा|ले|पी|दे|पहन|रख) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਕਰ|ਖਾ|ਪੀ|ਰੱਖ|ਪਾ) ਸਕਦ/iu;
 
 // All failure reasons are static labels, never model output or user input.
 // An invalid or incomplete completion is a service failure, distinct from
@@ -14,6 +32,8 @@ function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOri
   if(/\b(?:ang|pauri|sggs|verse|page)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\[[ABC]\]/iu.test(text))return 'generated_reference';
   if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
      /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
+  if(attribution.some(re=>re.test(text)))return 'attribution';
+  if(verdict.some(re=>re.test(text)))return 'verdict';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
   const expected={en:/[a-z]/i,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[lang];
   const letters=Array.from(text).filter(l=>/\p{L}/u.test(l));
@@ -40,17 +60,23 @@ const firstPerson={
   hi:/(?:मैं|मुझे|मेर[ाीे]|हम|अपन[ाीे])/u,
   pa:/(?:ਮੈਂ|ਮੈਨੂੰ|ਮੇਰ[ਾੀੇ]|ਅਸੀਂ|ਸਾ[ਨਡ]|ਆਪਣ[ਾੀੇ])/u
 };
+const addressee={
+  en:/\b(?:you|your|we|our|us|let['’]s)\b/iu,
+  hi:/(?:आप|तुम|हम|साथ|मिलकर)/u,
+  pa:/(?:ਤੁਸੀਂ|ਤੁਹਾ|ਤੈਨੂੰ|ਤੂੰ|ਅਸੀਂ|ਰਲ|ਮਿਲ ਕੇ|ਆਓ)/u
+};
 
 export function assess(output:Output,source:Evidence,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
   let message=output.text;
   const words=output.suggestedWords;
   if(words!==undefined){
-    if(child||!wantsWords(req)||!firstPerson[req.locale].test(words))return {reason:'invalid_speech'};
+    if(child||!wantsWords(req)||!firstPerson[req.locale].test(words)||!addressee[req.locale].test(words))return {reason:'invalid_speech'};
     message+='\n\n'+preface[req.locale]+'\n'+words;
   }
   const invalid=textIssue(message,req.locale,source,child,req.hideOriginal);
   if(invalid)return {reason:invalid};
+  if(asksForVerdict(req)&&choiceVerdict.test(output.text.split('\n')[0]))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>2||labels.length!==new Set(labels).size)return {reason:'invalid_support'};
   const candidates=supports(source),citations=[];
