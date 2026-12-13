@@ -2,7 +2,7 @@ import * as N from 'expo-notifications';
 import {Platform} from 'react-native';
 import type {State} from './model';
 import {corpus} from '../sources';
-import {diffReminders} from './routine';
+import {diffReminders,reminderRouter} from './routine';
 import {prayerTitle} from './reading';
 const channelId='paath-quiet-v1';
 N.setNotificationHandler({handleNotification:async()=>({shouldShowBanner:true,shouldShowList:true,shouldPlaySound:false,shouldSetBadge:false})});
@@ -46,19 +46,17 @@ export function reconcile(s:Pick<State,'routine'|'locale'>,scope:string){
   };
   const call=chain.then(run,run);chain=call;return call;
 }
+const routed=new Set<string>();
 export function listenReminders(onOpen:(scope:string,id:string)=>void){
-  let latest='',active=true;
-  const handle=(r:N.NotificationResponse|null)=>{
-    const data=r?.notification.request.content.data;
-    if(active&&r&&typeof data?.occurrence==='string'&&typeof data?.scope==='string'){
-      const tag=r.notification.request.identifier+'-'+r.notification.date;
-      if(latest===tag)return;
-      latest=tag;
-      onOpen(data.scope,data.occurrence);
-      N.clearLastNotificationResponseAsync().catch(()=>{});
-    }
+  let active=true;
+  const route=reminderRouter(N.getLastNotificationResponse,N.clearLastNotificationResponse,onOpen,routed);
+  const handle=(response:N.NotificationResponse|null)=>{
+    if(active)route(response);
   };
+  // Subscribe before checking for a tap that launched the process.
   const sub=N.addNotificationResponseReceivedListener(handle);
-  N.getLastNotificationResponseAsync().then(handle).catch(()=>{});
+  try{handle(N.getLastNotificationResponse())}catch{
+    // Still receive future taps if the native startup response is unavailable.
+  }
   return ()=>{active=false;sub.remove()};
 }

@@ -70,3 +70,38 @@ export function diffReminders(list:Occurrence[],scope:string,previous:{identifie
     schedule:wanted.filter(w=>!previous.some(p=>p.identifier===w.identifier&&p.stamp===w.stamp))
   };
 }
+
+// Android can expose the same tap both through the startup response and the
+// active listener. Remember only a bounded set of opaque delivery identifiers
+// for this process, and never clear a newer tap or another notification type.
+type Tap={
+  notification:{
+    date:number;
+    request:{identifier:string;content:{data?:{[key:string]:unknown}|null}}
+  };
+};
+export function reminderRouter(
+  read:()=>Tap|null,clear:()=>void,onOpen:(scope:string,id:string)=>void,seen=new Set<string>()
+){
+  const parse=(r:Tap|null)=>{
+    const request=r?.notification?.request,data=request?.content?.data;
+    if(!r||!request||typeof data?.scope!=='string'||typeof data?.occurrence!=='string')return;
+    const {scope,occurrence}=data;
+    if(!scope||!occurrence||typeof request.identifier!=='string')return;
+    const tag=JSON.stringify([request.identifier,r.notification.date,scope,occurrence]);
+    return {tag,scope,occurrence};
+  };
+  return (r:Tap|null)=>{
+    const tap=parse(r);
+    if(!tap)return;
+    const {tag,scope,occurrence}=tap;
+    if(!seen.has(tag)){
+      seen.add(tag);
+      if(seen.size>12)seen.delete(seen.values().next().value!);
+      onOpen(scope,occurrence);
+    }
+    try{if(parse(read())?.tag===tag)clear()}catch{
+      // A remount can retry a failed native clear without opening twice.
+    }
+  };
+}

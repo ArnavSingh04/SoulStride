@@ -35,7 +35,7 @@ function useLabels(){
   const everyday=t('Every day','हर दिन','ਹਰ ਰੋਜ਼');
   const days=(slot:Slot)=>slot.weekdays.length===7?everyday:slot.weekdays.map(d=>weekdays[lang][d-1]).join(' · ');
   const offset=(n:number)=>n?t(n+' min before',n+' मिनट पहले',n+' ਮਿੰਟ ਪਹਿਲਾਂ'):t('At start','तय समय पर','ਉਸੇ ਵੇਲੇ');
-  const bell=t('Quiet reminder','बिना आवाज़ याद दिलाएँ','ਬਿਨਾਂ ਆਵਾਜ਼ ਯਾਦ ਕਰਾਓ');
+  const bell=t('Reminder','याद दिलाएँ','ਯਾਦ ਕਰਾਓ');
   const cancel=t('Cancel','रद्द करें','ਰੱਦ ਕਰੋ');
   const saveLabel=t('Save','सहेजें','ਸੰਭਾਲੋ');
   const add=t('Add a paath','पाठ जोड़ें','ਪਾਠ ਜੋੜੋ');
@@ -150,8 +150,9 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
         {t('Choose at least one day.','कम से कम एक दिन चुनें।','ਘੱਟੋ ਘੱਟ ਇੱਕ ਦਿਨ ਚੁਣੋ।')}
       </T></View>}
       <Divider/>
-      <Item id="remind" icon={slot.remind?'notifications-outline':'notifications-off-outline'} label={bell} selected={slot.remind}
-        right={slot.remind?'checkmark-circle':'ellipse-outline'} onPress={()=>set({...slot,remind:!slot.remind})}/>
+      <Item id="remind" icon={slot.remind?'notifications-outline':'notifications-off-outline'} label={t('Send a reminder','याद दिलाएँ','ਯਾਦ ਕਰਾਓ')}
+        detail={t('Silent · Android may deliver it late','बिना आवाज़ · Android पर देर हो सकती है','ਬਿਨਾਂ ਆਵਾਜ਼ · Android ਉੱਤੇ ਦੇਰੀ ਹੋ ਸਕਦੀ ਹੈ')}
+        selected={slot.remind} right={slot.remind?'checkmark-circle':'ellipse-outline'} onPress={()=>set({...slot,remind:!slot.remind})}/>
       {slot.remind&&<Item id="reminder-offset" icon="alarm-outline" label={offset(minutesBefore(slot))} onPress={()=>show('offset')}/>}
       {editing&&<View style={{paddingHorizontal:16,alignItems:'flex-start'}}>
         <Pressable testID="remove-slot" onPress={()=>show('remove')} accessibilityRole="button"

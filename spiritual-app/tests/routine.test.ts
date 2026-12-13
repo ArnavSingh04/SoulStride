@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {empty,localDay} from '../mobile/model';
-import {active,diffReminders,groupOf,ordered,record,requests,nextSlot,updateSlot,undo} from '../mobile/routine';
+import {active,diffReminders,groupOf,ordered,record,reminderRouter,requests,nextSlot,updateSlot,undo} from '../mobile/routine';
 const x={id:'a',prayer:'japji-sahib',weekdays:[1,2,3,4,5,6,7],hour:6,minute:45,remind:true};
 const y={...x,id:'b',hour:9};
 test('editing one instance keeps repeated paath, reminders and daily checks separate',()=>{
@@ -68,4 +68,38 @@ test('local weekday, ordered groups, missed times, midnight and DST respect loca
   a.deepEqual(ordered([y,x]).map(slot=>slot.id),['a','b']);
   const fall=new Date(2026,3,5);
   a.equal(localDay(nextSlot({...empty,routine:[monday]},fall)!.date),'2026-04-06');
+});
+
+test('cold and live responses route only once and never clear a newer tap',()=>{
+  const tap=(id:string,date=1,scope='guest')=>({notification:{date,request:{
+    identifier:['ss',scope,id,'2'].join('.'),content:{data:{scope,occurrence:id}}
+  }}});
+  const first=tap('a'),next=tap('b');
+  let latest:typeof first|null=first;
+  const seen=new Set<string>(),opened:string[]=[];
+  const receive=()=>reminderRouter(()=>latest,()=>{latest=null},(owner,id)=>opened.push(owner+'.'+id),seen);
+  const cold=receive();
+  cold(latest);
+  a.equal(latest,null);
+  cold(first);
+  a.deepEqual(opened,['guest.a']);
+  latest=next;
+  cold(first);
+  a.equal(latest,next);
+  receive()(next);
+  a.equal(latest,null);
+  receive()({notification:{date:1,request:{identifier:'other',content:{data:null}}}});
+  receive()(tap('a',2));
+  receive()(tap('b',1,'another'));
+  a.deepEqual(opened,['guest.a','guest.b','guest.a','another.b']);
+  for(let i=3;i<50;i++)receive()(tap('a',i));
+  a.equal(seen.size,12);
+});
+test('a failed notification clear can retry without navigating a second time',()=>{
+  const latest={notification:{date:1,request:{identifier:'ss.guest.a.2',content:{data:{scope:'guest',occurrence:'a'}}}}};
+  const seen=new Set<string>();
+  let opened=0,cleared=0;
+  reminderRouter(()=>latest,()=>{throw Error('unavailable')},()=>opened++,seen)(latest);
+  reminderRouter(()=>latest,()=>cleared++,()=>opened++,seen)(latest);
+  a.deepEqual([opened,cleared],[1,1]);
 });
