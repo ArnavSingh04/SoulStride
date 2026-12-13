@@ -1587,11 +1587,11 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.5.0",
-    "sha256": "0e53b4e3bba630620dd5f2dcb867aeaec7133c18b53ff344262bc2a6d29313da",
-    "reviewDigest": "a51b6f269fd25cb7597aec72c200d3edfe6e496ff5b36c87dd24331f682d715d",
-    "previous": "2.4.0",
-    "next": "sg.24.07U9",
+    "version": "2.6.0",
+    "sha256": "5e43910ab31732032aa41327c7c0b858cf4f46bd0666e5c6c94040d632011379",
+    "reviewDigest": "469663b86133dfabae5b81bfb073efe1428d2c6d4fb53068fe89250176f485a8",
+    "previous": "2.5.0",
+    "next": "sg.38.JGMR",
     "claims": [],
     "published": [
       {
@@ -1649,50 +1649,59 @@
         "build": 113,
         "objectives": 111,
         "variants": 1332
+      },
+      {
+        "version": "2.6.0",
+        "sha256": "5e43910ab31732032aa41327c7c0b858cf4f46bd0666e5c6c94040d632011379",
+        "reviewDigest": "469663b86133dfabae5b81bfb073efe1428d2c6d4fb53068fe89250176f485a8",
+        "commit": "6dbf8b23454ba9fbdcb4d6533ecdce7879a98a4e",
+        "build": 114,
+        "objectives": 151,
+        "variants": 1812
       }
     ],
-    "occurrences": 978,
+    "occurrences": 1561,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 6705,
-        "chance": 36.38,
+        "questions": 9105,
+        "chance": 35.58,
         "positions": {
-          "1": 2298,
-          "2": 2820,
-          "3": 1587
+          "1": 3054,
+          "2": 3753,
+          "3": 2298
         },
         "chars": {
-          "longest": 33.78,
-          "shortest": 37.43,
-          "uniqueLongest": 1976
+          "longest": 33.53,
+          "shortest": 36.46,
+          "uniqueLongest": 2631
         },
         "words": {
-          "longest": 36.01,
-          "shortest": 35.48,
-          "uniqueLongest": 1446
+          "longest": 36.14,
+          "shortest": 34.51,
+          "uniqueLongest": 1880
         }
       },
       "application": {
-        "questions": 2286,
-        "chance": 35.24,
+        "questions": 3246,
+        "chance": 34.67,
         "positions": {
-          "1": 774,
-          "2": 853,
-          "3": 659
+          "1": 1062,
+          "2": 1198,
+          "3": 986
         },
         "chars": {
-          "longest": 33.17,
-          "shortest": 35.08,
-          "uniqueLongest": 690
+          "longest": 33.31,
+          "shortest": 35.7,
+          "uniqueLongest": 973
         },
         "words": {
-          "longest": 36.18,
-          "shortest": 33.11,
-          "uniqueLongest": 541
+          "longest": 36.07,
+          "shortest": 32.67,
+          "uniqueLongest": 735
         }
       },
-      "nearFlags": 419,
+      "nearFlags": 579,
       "lengthFlags": 0
     },
     "objectives": [
@@ -4763,8 +4772,1463 @@
         "recall": 12,
         "variants": 12,
         "firstPublished": "2.5.0"
+      },
+      {
+        "id": "siree.27",
+        "passage": "group.MHK",
+        "lineIds": [
+          "sg.24.07U9",
+          "sg.24.SGZF",
+          "sg.24.CTTA",
+          "sg.24.V8G6",
+          "sg.24.APFB"
+        ],
+        "structural": [
+          "sg.24.07U9"
+        ],
+        "rahau": [
+          "sg.24.APFB"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Read a familiar field again. Notice which work is now the ground, what is planted and what grows.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.27.bee",
+        "passage": "group.MHK",
+        "lineIds": [
+          "sg.24.4D0D",
+          "sg.24.H434",
+          "sg.24.6EK5",
+          "sg.24.Y6PF",
+          "sg.24.GAW0",
+          "sg.24.ZSTQ"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.24.APFB"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Use the frog and the bee to ask why being close to a teaching can still leave us unaware.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.28",
+        "passage": "group.QD9",
+        "lineIds": [
+          "sg.24.2VHH",
+          "sg.24.1WWA",
+          "sg.24.7L15",
+          "sg.24.UFD7",
+          "sg.24.ZLDS",
+          "sg.24.WTKU",
+          "sg.24.5GE7",
+          "sg.24.9C6X",
+          "sg.24.93T1",
+          "sg.24.MHXK",
+          "sg.24.M1WN"
+        ],
+        "structural": [
+          "sg.24.2VHH"
+        ],
+        "rahau": [
+          "sg.24.ZLDS"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear the Maker named in the green world and ask what lies behind a title of learning.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.29",
+        "passage": "group.FKC",
+        "lineIds": [
+          "sg.24.BHM8",
+          "sg.24.3818",
+          "sg.24.P9H4",
+          "sg.24.8YDA",
+          "sg.24.MZL8",
+          "sg.24.ZSFU",
+          "sg.24.HGP5",
+          "sg.24.C2DT",
+          "sg.24.EV3Y"
+        ],
+        "structural": [
+          "sg.24.BHM8"
+        ],
+        "rahau": [
+          "sg.24.EV3Y"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Follow a severe account of one’s own conduct into the words of hope at the pause.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.29.voice",
+        "passage": "group.FKC",
+        "lineIds": [
+          "sg.24.EDLH",
+          "sg.24.GH4M",
+          "sg.24.3RQQ",
+          "sg.24.4GE8",
+          "sg.24.JCTH",
+          "sg.24.6EJQ",
+          "sg.24.D6XS",
+          "sg.24.4N0E",
+          "sg.24.5HU4",
+          "sg.24.HYV8",
+          "sg.24.GUZ5",
+          "sg.24.JHLB"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.24.EV3Y"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Notice what changes between three stanzas and what stays the same in their address to the Creator.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.30",
+        "passage": "group.AD1",
+        "lineIds": [
+          "sg.24.X87P",
+          "sg.24.Q68D",
+          "sg.24.4C98",
+          "sg.25.RAW6",
+          "sg.25.YQLE",
+          "sg.25.ESBH",
+          "sg.25.8TS7",
+          "sg.25.NP5N",
+          "sg.25.2HNV",
+          "sg.25.V2KG",
+          "sg.25.YP6L"
+        ],
+        "structural": [
+          "sg.24.X87P"
+        ],
+        "rahau": [
+          "sg.25.8TS7"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear a shared gift of awareness and follow “Yours” as the line turns in both directions.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.30.deeds",
+        "passage": "group.AD1",
+        "lineIds": [
+          "sg.25.7PFK",
+          "sg.25.5S6M",
+          "sg.25.VF3M",
+          "sg.25.2YXZ",
+          "sg.25.1VVP",
+          "sg.25.EZKJ",
+          "sg.25.44WA",
+          "sg.25.35WZ"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.25.8TS7"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Bring the question “Who is wise?” alongside the words about conduct and self-recognition.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.31",
+        "passage": "group.A4F",
+        "lineIds": [
+          "sg.25.LGVM",
+          "sg.25.C0AV",
+          "sg.25.SD60",
+          "sg.25.72LS",
+          "sg.25.GP5G",
+          "sg.25.X5PY",
+          "sg.25.R8V0",
+          "sg.25.MQK4",
+          "sg.25.NBHR"
+        ],
+        "structural": [
+          "sg.25.LGVM"
+        ],
+        "rahau": [
+          "sg.25.GP5G"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Read the river from the fish’s point of view. Ask what the fish cannot know and what it begins to notice.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.31.prayer",
+        "passage": "group.A4F",
+        "lineIds": [
+          "sg.25.W3N2",
+          "sg.25.1G1F",
+          "sg.25.T34Y",
+          "sg.25.NT10",
+          "sg.25.NZMV",
+          "sg.25.J72N",
+          "sg.25.HJ4E"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.25.GP5G"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Trace a question about a door into a prayer, then follow the same word across three distances.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.32",
+        "passage": "group.GKL",
+        "lineIds": [
+          "sg.25.28KL",
+          "sg.25.XRC2",
+          "sg.25.PU87",
+          "sg.25.2G5L",
+          "sg.25.LLVZ",
+          "sg.25.UCLA",
+          "sg.25.1CC3"
+        ],
+        "structural": [
+          "sg.25.28KL"
+        ],
+        "rahau": [
+          "sg.25.1CC3"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear how two questions about the created being surround a statement about the Giver.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.32.fruit",
+        "passage": "group.GKL",
+        "lineIds": [
+          "sg.25.72AM",
+          "sg.25.SDN5",
+          "sg.25.F3LG",
+          "sg.25.16ZT",
+          "sg.25.KQBY",
+          "sg.25.0Q9T",
+          "sg.25.UADG",
+          "sg.25.4M8U"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.25.1CC3"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Walk from trees to a fragile wall and a taste. Listen for what the speaker wants us to examine.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.33",
+        "passage": "group.63C",
+        "lineIds": [
+          "sg.25.0CU0",
+          "sg.25.UWCV",
+          "sg.25.CPDM",
+          "sg.25.SQ83",
+          "sg.25.2D6R",
+          "sg.25.1HXR",
+          "sg.25.3RM5",
+          "sg.25.RDJQ",
+          "sg.25.6PXV",
+          "sg.25.65N9",
+          "sg.25.REPF",
+          "sg.26.BC5Q",
+          "sg.26.XR83",
+          "sg.26.TVAN",
+          "sg.26.E27J"
+        ],
+        "structural": [
+          "sg.25.0CU0"
+        ],
+        "rahau": [
+          "sg.25.SQ83",
+          "sg.25.6PXV"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Find the two pauses. Hear a question about a lamp become an answer, then follow the light into service.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.34",
+        "passage": "group.TUL",
+        "lineIds": [
+          "sg.26.W0LV",
+          "sg.26.7KK6",
+          "sg.26.HHSF",
+          "sg.26.8NXN",
+          "sg.26.H8FG",
+          "sg.26.ZU14",
+          "sg.26.LGGX",
+          "sg.26.FUVZ",
+          "sg.26.KY6N",
+          "sg.26.5QLT",
+          "sg.26.1HR3",
+          "sg.26.9BA2",
+          "sg.26.E0N6",
+          "sg.26.905P",
+          "sg.26.8K7R",
+          "sg.26.9QSV",
+          "sg.26.ZQ9F",
+          "sg.26.FLS5",
+          "sg.26.KMSN",
+          "sg.26.ABDX"
+        ],
+        "structural": [
+          "sg.26.W0LV",
+          "sg.26.7KK6"
+        ],
+        "rahau": [
+          "sg.26.FUVZ"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Follow a wish until the speaker names the gift.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.35",
+        "passage": "group.2Z3",
+        "lineIds": [
+          "sg.26.NWRX",
+          "sg.26.BR18",
+          "sg.26.YFA9",
+          "sg.26.G7BQ",
+          "sg.26.GTZ4",
+          "sg.26.7HLL",
+          "sg.26.NL69",
+          "sg.26.N7AA",
+          "sg.26.5BD6",
+          "sg.26.FC62",
+          "sg.26.7AJA",
+          "sg.26.LLKD",
+          "sg.26.SG83"
+        ],
+        "structural": [
+          "sg.26.NWRX"
+        ],
+        "rahau": [
+          "sg.26.GTZ4"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "See how a person can loosen a hold while staying involved at home.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.36",
+        "passage": "group.NFW",
+        "lineIds": [
+          "sg.27.0PUJ",
+          "sg.27.A5P9",
+          "sg.27.7CCQ",
+          "sg.27.0EQ7",
+          "sg.27.W8L9",
+          "sg.27.NPPG",
+          "sg.27.SRP3",
+          "sg.27.64JM",
+          "sg.27.WALK",
+          "sg.27.PRS9",
+          "sg.27.CZYF",
+          "sg.27.H1XH",
+          "sg.27.Z8UF",
+          "sg.27.57QV",
+          "sg.27.1UPK",
+          "sg.27.GG1K",
+          "sg.27.ZEW4",
+          "sg.27.DJTX",
+          "sg.27.F5R3",
+          "sg.27.6RHZ",
+          "sg.27.2T1S",
+          "sg.27.90GR",
+          "sg.27.VVVZ"
+        ],
+        "structural": [
+          "sg.27.0PUJ"
+        ],
+        "rahau": [
+          "sg.27.SRP3"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Trace the change from knowing words to being changed by them.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.37",
+        "passage": "group.3HE",
+        "lineIds": [
+          "sg.27.18XF",
+          "sg.27.CBFX",
+          "sg.27.44S9",
+          "sg.27.XSAU",
+          "sg.27.HH3B",
+          "sg.27.J9VE",
+          "sg.27.R9WH",
+          "sg.27.DF47",
+          "sg.27.EX7K",
+          "sg.27.LC49",
+          "sg.27.D698",
+          "sg.27.42BJ",
+          "sg.27.AQB8",
+          "sg.27.0C6W",
+          "sg.27.2RMP",
+          "sg.28.5Y9G",
+          "sg.28.KBBG",
+          "sg.28.QT07",
+          "sg.28.Z68G",
+          "sg.28.XB6V",
+          "sg.28.P5EM",
+          "sg.28.BQ50",
+          "sg.28.0DBB"
+        ],
+        "structural": [
+          "sg.27.18XF"
+        ],
+        "rahau": [
+          "sg.27.R9WH"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Compare a colour that fades with the light said to last.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.38",
+        "passage": "group.LEC",
+        "lineIds": [
+          "sg.28.EVNL",
+          "sg.28.5SR7",
+          "sg.28.1EAB",
+          "sg.28.6ZFW",
+          "sg.28.AJ9H",
+          "sg.28.H254",
+          "sg.28.0GNG",
+          "sg.28.WB0K",
+          "sg.28.V935",
+          "sg.28.UJVP",
+          "sg.28.BQRU",
+          "sg.28.CSP3",
+          "sg.28.UVN0",
+          "sg.28.Q9GT",
+          "sg.28.SJT9"
+        ],
+        "structural": [
+          "sg.28.EVNL"
+        ],
+        "rahau": [
+          "sg.28.H254"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Find what gets washed away in a song about honour.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.39",
+        "passage": "group.32L",
+        "lineIds": [
+          "sg.28.YSLY",
+          "sg.28.8SET",
+          "sg.28.9PY9",
+          "sg.28.9HZU",
+          "sg.28.6ZZ0",
+          "sg.28.V62H",
+          "sg.28.C3CE",
+          "sg.28.H3Q9",
+          "sg.28.5APL",
+          "sg.28.9J7K",
+          "sg.28.P2TS",
+          "sg.28.KTCK",
+          "sg.28.S2R1",
+          "sg.29.5EKW",
+          "sg.29.YAGD"
+        ],
+        "structural": [
+          "sg.28.YSLY"
+        ],
+        "rahau": [
+          "sg.28.V62H"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "See why a full store is followed by a question to the mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.40",
+        "passage": "group.1V7",
+        "lineIds": [
+          "sg.29.SLH7",
+          "sg.29.U8YM",
+          "sg.29.1R1J",
+          "sg.29.JVAS",
+          "sg.29.3CF3",
+          "sg.29.2AD5",
+          "sg.29.WF19",
+          "sg.29.212Y",
+          "sg.29.GHGE",
+          "sg.29.UV05",
+          "sg.29.D5UK",
+          "sg.29.FHJ7",
+          "sg.29.K0YQ",
+          "sg.29.7KFS",
+          "sg.29.3T8W"
+        ],
+        "structural": [
+          "sg.29.SLH7"
+        ],
+        "rahau": [
+          "sg.29.2AD5"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Follow the ocean of peace into a world that still knows pain.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.41",
+        "passage": "group.RHL",
+        "lineIds": [
+          "sg.29.GG60",
+          "sg.29.LT35",
+          "sg.29.CVKS",
+          "sg.29.UB76",
+          "sg.29.2YJ3",
+          "sg.29.G20N",
+          "sg.29.LY9K",
+          "sg.29.HTKR",
+          "sg.29.CUCY",
+          "sg.29.9F7E",
+          "sg.29.PKT0",
+          "sg.29.ANVA",
+          "sg.29.W30W",
+          "sg.29.YQKD",
+          "sg.29.CKJS"
+        ],
+        "structural": [
+          "sg.29.GG60"
+        ],
+        "rahau": [
+          "sg.29.G20N"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Read the word for letting go beside the words for joy.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.42",
+        "passage": "group.ZVY",
+        "lineIds": [
+          "sg.29.8QG6",
+          "sg.29.GDTQ",
+          "sg.29.W5TZ",
+          "sg.29.5AB5",
+          "sg.29.5KW2",
+          "sg.30.9PYC",
+          "sg.30.VSR4",
+          "sg.30.1E8L",
+          "sg.30.XHE7",
+          "sg.30.XQJN",
+          "sg.30.9JNG",
+          "sg.30.7YJP",
+          "sg.30.NJN2",
+          "sg.30.RFMZ",
+          "sg.30.GB8K"
+        ],
+        "structural": [
+          "sg.29.8QG6"
+        ],
+        "rahau": [
+          "sg.30.9PYC"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Hear both halves of the pause about speaking ill of someone.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.43",
+        "passage": "group.WBF",
+        "lineIds": [
+          "sg.30.PDXH",
+          "sg.30.36ND",
+          "sg.30.CQLB",
+          "sg.30.HEMA",
+          "sg.30.ECXA",
+          "sg.30.4EDV",
+          "sg.30.JHK8",
+          "sg.30.VEC2",
+          "sg.30.33FW",
+          "sg.30.YV75",
+          "sg.30.UD3Q",
+          "sg.30.UYPT",
+          "sg.30.0BRX",
+          "sg.30.XCJF",
+          "sg.30.0RJF"
+        ],
+        "structural": [
+          "sg.30.PDXH"
+        ],
+        "rahau": [
+          "sg.30.4EDV"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Follow a restless mind from a treasure to a crow in an empty house.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.44",
+        "passage": "group.1E8",
+        "lineIds": [
+          "sg.30.ECV4",
+          "sg.30.R027",
+          "sg.30.GZ2D",
+          "sg.30.6YHP",
+          "sg.30.XWFY",
+          "sg.30.4SJ6",
+          "sg.30.7UC8",
+          "sg.30.F2UB",
+          "sg.30.J323",
+          "sg.30.MVWW",
+          "sg.30.KTS9",
+          "sg.30.NUHW",
+          "sg.30.BHD6",
+          "sg.30.C9EG",
+          "sg.30.5YWK"
+        ],
+        "structural": [
+          "sg.30.ECV4"
+        ],
+        "rahau": [
+          "sg.30.4SJ6"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Spot two uses of rahaau in neighbouring lines.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.45",
+        "passage": "group.5LB",
+        "lineIds": [
+          "sg.31.TBVF",
+          "sg.31.1ZMF",
+          "sg.31.1Q6L",
+          "sg.31.DM4K",
+          "sg.31.RQGC",
+          "sg.31.NVN8",
+          "sg.31.194V",
+          "sg.31.RHQ2",
+          "sg.31.1DF8",
+          "sg.31.WAB8",
+          "sg.31.RJKQ",
+          "sg.31.GYAH",
+          "sg.31.5AKS",
+          "sg.31.KQSV",
+          "sg.31.RRAP"
+        ],
+        "structural": [
+          "sg.31.TBVF"
+        ],
+        "rahau": [
+          "sg.31.NVN8"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Use the puzzle of drowning without water to explore forgetting.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.46",
+        "passage": "group.GXW",
+        "lineIds": [
+          "sg.31.LLKB",
+          "sg.31.9EPL",
+          "sg.31.8S1X",
+          "sg.31.VAT1",
+          "sg.31.VDYD",
+          "sg.31.7CL8",
+          "sg.31.1NBY",
+          "sg.31.M73G",
+          "sg.31.P6ZE",
+          "sg.31.SGQ3",
+          "sg.31.1LDU",
+          "sg.31.373D",
+          "sg.31.RE7H",
+          "sg.31.0ZEY",
+          "sg.31.3KVL"
+        ],
+        "structural": [
+          "sg.31.LLKB"
+        ],
+        "rahau": [
+          "sg.31.7CL8"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Listen for speech and humility in the picture of a bride.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.47",
+        "passage": "group.7YR",
+        "lineIds": [
+          "sg.31.KF4G",
+          "sg.31.74CH",
+          "sg.31.SWV7",
+          "sg.31.3D1E",
+          "sg.31.YG7S",
+          "sg.31.ZYWA",
+          "sg.31.YBUP",
+          "sg.31.F3LM",
+          "sg.31.2QG0",
+          "sg.32.F96R",
+          "sg.32.VMGG",
+          "sg.32.3T8V",
+          "sg.32.3ZLU",
+          "sg.32.3WCJ",
+          "sg.32.YY4A"
+        ],
+        "structural": [
+          "sg.31.KF4G"
+        ],
+        "rahau": [
+          "sg.31.ZYWA"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Hear what the second line adds to a repeated thought about devotion.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.48",
+        "passage": "group.DDU",
+        "lineIds": [
+          "sg.32.7XAT",
+          "sg.32.895P",
+          "sg.32.3MW5",
+          "sg.32.2YZ3",
+          "sg.32.11NX",
+          "sg.32.M8YD",
+          "sg.32.FP4B",
+          "sg.32.Y6ZT",
+          "sg.32.1NBW",
+          "sg.32.E862",
+          "sg.32.6VG1",
+          "sg.32.47F8",
+          "sg.32.5UMG",
+          "sg.32.S36Z",
+          "sg.32.8TS8"
+        ],
+        "structural": [
+          "sg.32.7XAT"
+        ],
+        "rahau": [
+          "sg.32.M8YD"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Notice how service can be both a calling and a gift.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.49",
+        "passage": "group.08G",
+        "lineIds": [
+          "sg.32.LU33",
+          "sg.32.QDYH",
+          "sg.32.V606",
+          "sg.32.UFZQ",
+          "sg.32.ZAYL",
+          "sg.32.LNKE",
+          "sg.32.3DRA",
+          "sg.32.3RP6",
+          "sg.32.GP6G",
+          "sg.32.JUZF",
+          "sg.32.7CQQ",
+          "sg.32.CZAV",
+          "sg.32.44AJ",
+          "sg.32.LHRS",
+          "sg.32.NDZ8"
+        ],
+        "structural": [
+          "sg.32.LU33"
+        ],
+        "rahau": [
+          "sg.32.LNKE"
+        ],
+        "scope": "curriculum/siree3/NOTES.md",
+        "focus": "Trace a homecoming from the mind to the closing line.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.50",
+        "passage": "group.CQG",
+        "lineIds": [
+          "sg.32.5V64",
+          "sg.32.RQY7",
+          "sg.32.VQB5",
+          "sg.33.4GQR",
+          "sg.33.1AAK",
+          "sg.33.DG93",
+          "sg.33.WLTT",
+          "sg.33.WW11",
+          "sg.33.FZS7",
+          "sg.33.N91H",
+          "sg.33.EXLQ",
+          "sg.33.ADK4",
+          "sg.33.FULQ",
+          "sg.33.ER8J",
+          "sg.33.4VSS"
+        ],
+        "structural": [
+          "sg.32.5V64"
+        ],
+        "rahau": [
+          "sg.33.DG93"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Use the image of tasting to tell talking about Naam from knowing it.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.51",
+        "passage": "group.4NY",
+        "lineIds": [
+          "sg.33.9K4L",
+          "sg.33.4CW5",
+          "sg.33.WFZ8",
+          "sg.33.5NSP",
+          "sg.33.W1Q3",
+          "sg.33.QSBB",
+          "sg.33.KNEB",
+          "sg.33.BKV8",
+          "sg.33.0BJU",
+          "sg.33.49KN",
+          "sg.33.BRRV",
+          "sg.33.3R2S",
+          "sg.33.XLW0",
+          "sg.33.7S6P",
+          "sg.33.X68F"
+        ],
+        "structural": [
+          "sg.33.9K4L"
+        ],
+        "rahau": [
+          "sg.33.QSBB"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Trace what happens to pride from the first line to the last.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.52",
+        "passage": "group.L0F",
+        "lineIds": [
+          "sg.33.9U54",
+          "sg.33.6QHD",
+          "sg.33.F48D",
+          "sg.33.6A1G",
+          "sg.33.NR2F",
+          "sg.33.0ZYL",
+          "sg.33.FB1A",
+          "sg.33.V1A5",
+          "sg.33.W5NP",
+          "sg.33.3N97",
+          "sg.33.GWLR",
+          "sg.33.SWX1",
+          "sg.34.GX99",
+          "sg.34.BNLE",
+          "sg.34.1AX0"
+        ],
+        "structural": [
+          "sg.33.9U54"
+        ],
+        "rahau": [
+          "sg.33.0ZYL"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Read “within you” alongside the call to serve the Guru.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.53",
+        "passage": "group.BQ8",
+        "lineIds": [
+          "sg.34.UHHF",
+          "sg.34.VQHA",
+          "sg.34.3NGN",
+          "sg.34.JXXR",
+          "sg.34.80J1",
+          "sg.34.CARK",
+          "sg.34.HHMM",
+          "sg.34.WXPC",
+          "sg.34.F6ZA",
+          "sg.34.55LF",
+          "sg.34.UT8C",
+          "sg.34.UGSJ",
+          "sg.34.UXC3",
+          "sg.34.AEVG",
+          "sg.34.4XLV",
+          "sg.34.9C0R",
+          "sg.34.5VJE",
+          "sg.34.SYPF",
+          "sg.34.D40Z",
+          "sg.34.L0JE",
+          "sg.34.YB5F",
+          "sg.34.GL54",
+          "sg.34.124H"
+        ],
+        "structural": [
+          "sg.34.UHHF"
+        ],
+        "rahau": [
+          "sg.34.HHMM"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Follow the thought from seeing Hari near to making truth part of a task.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.54",
+        "passage": "group.ES9",
+        "lineIds": [
+          "sg.34.55BM",
+          "sg.34.ZBB6",
+          "sg.34.HCY0",
+          "sg.34.H8VN",
+          "sg.34.F8MB",
+          "sg.34.P5MP",
+          "sg.34.2A6C",
+          "sg.34.GXZQ",
+          "sg.34.PYCT",
+          "sg.34.HA3M",
+          "sg.34.0DNM",
+          "sg.34.T7R4",
+          "sg.34.76VD",
+          "sg.34.L0PA",
+          "sg.35.VJYE",
+          "sg.35.MG2R",
+          "sg.35.P75L",
+          "sg.35.SZ9Y",
+          "sg.35.5RQN"
+        ],
+        "structural": [
+          "sg.34.55BM"
+        ],
+        "rahau": [
+          "sg.34.2A6C"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Read the crane and the field as a call to care for our attention while there is time.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.55",
+        "passage": "group.YW5",
+        "lineIds": [
+          "sg.35.3NXE",
+          "sg.35.SAKY",
+          "sg.35.BQ73",
+          "sg.35.5CUS",
+          "sg.35.DHHG",
+          "sg.35.1LH3",
+          "sg.35.4R75",
+          "sg.35.2BJ7",
+          "sg.35.EWF2",
+          "sg.35.U0YX",
+          "sg.35.ZYWS",
+          "sg.35.VC0M",
+          "sg.35.SKPR",
+          "sg.35.8Z12",
+          "sg.35.49NB",
+          "sg.35.V8HB",
+          "sg.35.TXDL",
+          "sg.35.TRB3",
+          "sg.35.65KM"
+        ],
+        "structural": [
+          "sg.35.3NXE"
+        ],
+        "rahau": [
+          "sg.35.4R75"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Distinguish a helpful time for practice from waiting for the only right moment.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.56",
+        "passage": "group.P3F",
+        "lineIds": [
+          "sg.35.6Y77",
+          "sg.35.BCB3",
+          "sg.35.XSEG",
+          "sg.35.BR80",
+          "sg.35.1NSE",
+          "sg.35.8HF7",
+          "sg.35.R148",
+          "sg.35.U7U4",
+          "sg.35.SH8J",
+          "sg.35.WUJ7",
+          "sg.35.AAF1",
+          "sg.35.PXV9",
+          "sg.35.7JXH",
+          "sg.35.R8PA",
+          "sg.35.SQ8C",
+          "sg.36.3P4D",
+          "sg.36.2WQU",
+          "sg.36.2N2P",
+          "sg.36.JPCK"
+        ],
+        "structural": [
+          "sg.35.6Y77"
+        ],
+        "rahau": [
+          "sg.35.R148"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Follow the shift from the mind’s stain to the question about denial.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.57",
+        "passage": "group.JVY",
+        "lineIds": [
+          "sg.36.G9H3",
+          "sg.36.4RPZ",
+          "sg.36.9XHK",
+          "sg.36.QZYK",
+          "sg.36.TZS6",
+          "sg.36.P2P6",
+          "sg.36.TC4W",
+          "sg.36.GT32",
+          "sg.36.NSGP",
+          "sg.36.NX3Q",
+          "sg.36.M7BK",
+          "sg.36.REPM",
+          "sg.36.BYUP",
+          "sg.36.KR8T",
+          "sg.36.367R"
+        ],
+        "structural": [
+          "sg.36.G9H3"
+        ],
+        "rahau": [
+          "sg.36.P2P6"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Hear two uses of “peace” and ask what kind of counting troubles the mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.58",
+        "passage": "group.67N",
+        "lineIds": [
+          "sg.36.VQ91",
+          "sg.36.4K05",
+          "sg.36.1X2K",
+          "sg.36.AJ9T",
+          "sg.36.U9TA",
+          "sg.36.U5ZX",
+          "sg.36.6FHF",
+          "sg.36.KFZ2",
+          "sg.36.VWHW",
+          "sg.36.Z24R",
+          "sg.36.QCZ1",
+          "sg.36.DL7Y",
+          "sg.36.M3X7",
+          "sg.36.SP2J",
+          "sg.36.GV37",
+          "sg.36.9AXN",
+          "sg.36.DF2L",
+          "sg.36.7Z92",
+          "sg.36.04Z7"
+        ],
+        "structural": [
+          "sg.36.VQ91"
+        ],
+        "rahau": [
+          "sg.36.6FHF"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Travel from singing to colour and taste in a stanza about devotion.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.59",
+        "passage": "group.DQW",
+        "lineIds": [
+          "sg.36.5AQX",
+          "sg.36.Z6K3",
+          "sg.36.5XVR",
+          "sg.37.L8MM",
+          "sg.37.URBV",
+          "sg.37.SGBR",
+          "sg.37.7VT8",
+          "sg.37.XEDN",
+          "sg.37.V4M4",
+          "sg.37.UFB4",
+          "sg.37.R63N",
+          "sg.37.WD55",
+          "sg.37.WUAG",
+          "sg.37.0RY1",
+          "sg.37.EVNN",
+          "sg.37.41YL",
+          "sg.37.G1VG",
+          "sg.37.YQU8",
+          "sg.37.TGB2"
+        ],
+        "structural": [
+          "sg.36.5AQX"
+        ],
+        "rahau": [
+          "sg.37.7VT8"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Listen for weariness twice and see what changes when the speaker says “my pain”.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.60",
+        "passage": "group.A04",
+        "lineIds": [
+          "sg.37.HK9S",
+          "sg.37.V5VL",
+          "sg.37.1XXG",
+          "sg.37.YUYY",
+          "sg.37.U2ST",
+          "sg.37.B4H1",
+          "sg.37.FWTA",
+          "sg.37.5G5U",
+          "sg.37.0YU6",
+          "sg.37.F7PG",
+          "sg.37.A3G8",
+          "sg.37.MK86",
+          "sg.37.H7LP",
+          "sg.37.TYVT",
+          "sg.37.N6DF",
+          "sg.37.CJF4",
+          "sg.37.2ZLS",
+          "sg.37.F2J9",
+          "sg.37.XLVE"
+        ],
+        "structural": [
+          "sg.37.HK9S"
+        ],
+        "rahau": [
+          "sg.37.FWTA"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Read the opening beside the line after the pause to see what “watching” can mean.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.61",
+        "passage": "group.MWJ",
+        "lineIds": [
+          "sg.37.K9CY",
+          "sg.37.0KT5",
+          "sg.37.516G",
+          "sg.37.R25M",
+          "sg.37.R5NK",
+          "sg.38.YZMJ",
+          "sg.38.9ZUE",
+          "sg.38.DB0R",
+          "sg.38.PLWQ",
+          "sg.38.GRRN",
+          "sg.38.6TUL",
+          "sg.38.N3VW",
+          "sg.38.6RGR",
+          "sg.38.BBQX",
+          "sg.38.BD26",
+          "sg.38.VWCZ",
+          "sg.38.YHH3",
+          "sg.38.16XJ",
+          "sg.38.3FY5"
+        ],
+        "structural": [
+          "sg.37.K9CY"
+        ],
+        "rahau": [
+          "sg.38.9ZUE"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Follow the change of voice from “listen” to “come, friends” in the image of a soul as a bride.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.6.0"
       }
     ],
-    "contentCommit": "27d1d65221e67c43806c92da43d0939b47a656b0"
+    "contentCommit": "6dbf8b23454ba9fbdcb4d6533ecdce7879a98a4e"
   }
 }
