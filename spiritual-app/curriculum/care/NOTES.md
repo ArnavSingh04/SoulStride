@@ -1,6 +1,6 @@
 # So Dar · fifth shabad, Raag Gujri, Mahalla 5
 
-Guru Arjan Ji, Ang 10, `group.38V`, source orders 459–469. The exact heading distinguishes this shabad from the preceding one in the same raag. Check the [pinned reader](../../sources/README.md), [SriGranth on Ang 10](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=10) and [Professor Sahib Singh’s Darpan](https://www.gurugranthdarpan.net/0010.html) for the distinction between worrying over provision and making an effort. The four applications are new teaching examples.
+Guru Arjan Ji, Ang 10, `group.38V`, source orders 459–469. The exact heading distinguishes this shabad from the preceding one in the same raag. Check the [pinned reader](../../sources/README.md), [SriGranth on Ang 10](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=10) and [Professor Sahib Singh’s Darpan](https://www.gurugranthdarpan.net/0010.html) for the distinction between worrying over provision and making an effort. The four scenes are new teaching examples.
 
 Keep all eleven lines together for one objective. The question to the mind returns after the two-line refrain. Isolating the line about relatives from the preceding prayer and following question could make it sound like a reason to abandon care.
 
