@@ -1,4 +1,4 @@
-# Reviewing the Japji Sahib pilot
+# Reviewing the Japji Sahib course
 
 Run from `spiritual-app` with the lockfile dependencies installed.
 
@@ -9,15 +9,17 @@ npx --no-install tsx curriculum/preview.ts
 
 Open [the local review page](./preview.local.html) after running the second command. It is a standalone HTML file. Select a stage to compare the three languages, a language to compare four contexts, or both to follow one learner. Expand the passage to see each occurrence, editorial status and reuse decision. Every keyed option appears beside its own feedback and stable ID. Rebuild after changing the source files. The output is ignored by Git.
 
-## What this pilot teaches
+The page renders the exact pack consumed by the app. [The release ledger](ledger.json) records first publication by objective and lists work still in review. The notes linked from the ledger distinguish taught themes, context, repeated lines and disputed interpretations. Detailed source and progress checks run in the same verification command.
+
+## Original pilot
 
 | Objective | Source | Reading and practice | Limits |
 |---|---|---|---|
 | `japji.mool` | `jp.001` | Read ੴ with ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Identify whose qualities are described and distinguish this from advice to a reader. | The whole opening line is shown. Additional terms still need individual study. |
 | `japji.time` | `jp.002–004` | Identify the title, then follow the recurring ਸਚੁ across time. Examine a change in a learner's life or the structure of the verse. | The title is structural. The two lines of the salok belong together. |
-| `japji.28` | `jp.292` | Read fellowship and mastery of one's mind together. Respond to a friend's win or a colleague's practical needs. | A focused preview in the context of `jp.290–294`. Other images in this pauri still need study. |
+| `japji.28` | `jp.292` | Read fellowship and mastery of one's mind together. Respond to a friend's win or a colleague's practical needs. | [The complementary lessons](yogis/NOTES.md) cover the surrounding lines without changing the identity of this one. |
 
-Each objective has 12 authored variants. Every learner gets two questions and one later recall in another setting. Reflections are optional and ungraded. The explanations and pronunciation aids are separate from the original wording. No translator's words have been supplied for these pilot lessons. See [source evidence](../sources/README.md). The lead maintains the release and coverage ledger separately.
+Each objective has 12 authored variants, at least two questions and one later recall. Reflections are optional and ungraded. The explanations and pronunciation aids are separate from the original wording. The Reader includes a separately attributed historical English translation on jp.292. See [source evidence](../sources/README.md).
 
 ## Review and regressions
 

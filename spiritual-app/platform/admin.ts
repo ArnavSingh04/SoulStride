@@ -9,6 +9,7 @@ import {rollback,manifest} from './publication';
 import {contentStore,stage} from './packs';
 import {z} from 'zod';
 import {link} from './link';
+import {CAP,CARD,current} from './pricing';
 
 const [cmd,arg,extra]=process.argv.slice(2);
 const repo=resolve(fileURLToPath(new URL('../../',import.meta.url)));
@@ -26,6 +27,32 @@ try{
     (SELECT ssl FROM pg_stat_ssl WHERE pid=pg_backend_pid()) AS tls`);
   if(status.db!=='soulstride_staging'||!status.tls)throw Error('Wrong database or TLS status');
   if(cmd==='check')console.log(status);
+  else if(cmd==='report'){
+    const {rows:[overview]}=await db.query(`SELECT
+      (SELECT count(*)::int FROM soul.evidence) AS indexed,
+      (SELECT version FROM soul.channel WHERE channel='preview') AS edition,
+      (SELECT count(*)::int FROM pg_stat_activity WHERE usename='soulstride_runtime') AS connections,
+      (SELECT count(*)::int FROM soul.threads WHERE expires<=now()) AS expired_threads,
+      pg_database_size(current_database())::text AS db_bytes`);
+    const {rows:[usage]}=await db.query(`SELECT
+      count(*)::int AS members_with_usage, coalesce(sum(spent),0)::text AS spent_micros,
+      coalesce(sum(reserved),0)::text AS held_micros, coalesce(sum(uncertain),0)::int AS reconcile,
+      coalesce(max(spent+reserved),0)::text AS peak_micros
+      FROM (SELECT subject, coalesce(sum(actual),0) spent,
+        coalesce(sum(hold) FILTER(WHERE status IN ('held','sent','unknown')),0) reserved,
+        count(*) FILTER(WHERE status='unknown' OR (status IN ('held','sent') AND deadline<=now())) uncertain
+        FROM soul.usage WHERE month=$1 GROUP BY subject) totals`,[new Date().toISOString().slice(0,7)]);
+    const warnings=[
+      Number(usage.reconcile)>0&&'Reconcile stale or uncertain reservations',
+      Number(usage.peak_micros)>=CAP*0.8&&'Member above 80 percent of monthly ceiling',
+      Number(overview.connections)>=8&&'Runtime connection headroom below three',
+      Number(overview.expired_threads)>0&&'Prune expired conversations',
+      (!overview.indexed||!overview.edition)&&'Check release and index',
+      (!current(new Date())||Date.parse(CARD.expires)<Date.now()+7*86400000)&&'Recheck provider rates and FX'
+    ].filter(Boolean);
+    console.log(JSON.stringify({...overview,...usage,warnings}));
+    if(warnings.length)process.exitCode=2;
+  }
   else if(cmd==='migrate'){
     await db.query(readFileSync(new URL('./001.sql',import.meta.url),'utf8'));
     console.log((await db.query("SELECT extversion FROM pg_extension WHERE extname='vector'")).rows);

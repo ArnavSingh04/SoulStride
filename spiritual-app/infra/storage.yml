@@ -101,8 +101,8 @@ Resources:
               - !Join ['', [!GetAtt Releases.Arn, '/*']]
             Condition:
               Bool:
-                aws:SecureTransport: 'false'
-                aws:PrincipalIsAWSService: 'false'
+                aws:SecureTransport: false
+                aws:PrincipalIsAWSService: false
 Outputs:
   Bucket:
     Value: !Ref Releases
