@@ -1,5 +1,5 @@
 import type {GuideReply,Locale} from '../../shared/v1';
-import {asksForVerdict,editorial,providerIssues,type Output,wantsWords} from '../provider';
+import {asksForVerdict,editorial,providerIssues,reflectionStarts,type Output,wantsWords} from '../provider';
 import {supports,type Evidence} from '../retrieve';
 import type {Incoming} from './intent';
 import {literalKey} from './terms';
@@ -143,6 +143,12 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
     if(issue)return {reason:issue};
     if(guide.scope&&choiceVerdict.test(claimText(plainText(action))))return {reason:'verdict'};
+    if(guide.scope&&req.locale!=='en'){
+      const sentence=action.normalize('NFC');
+      const stem=reflectionStarts[req.locale].find(s=>sentence.startsWith(s.normalize('NFC')+' '));
+      if(!stem||sentence.slice(stem.normalize('NFC').length).trim().split(/\s+/u).length<3)
+        return {reason:'invalid_speech'};
+    }
     const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
     if(intro&&intro!=='verdict'&&intro!=='overpromise'&&intro!=='quotation')return {reason:intro};
     if(intro||guide.scope&&choiceVerdict.test(claimText(plainText(opening)))||flattery.test(plainText(opening))){

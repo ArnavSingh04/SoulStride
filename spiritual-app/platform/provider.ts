@@ -60,6 +60,18 @@ const plainAction={
   hi:'कोई काम सुझाएँ। बोलने के लिए वाक्य, मंत्र या नारा न लिखें। किसी शब्द के आसपास भी उद्धरण चिह्न न लगाएँ।',
   pa:'ਕਰਨ ਲਈ ਕੋਈ ਕੰਮ ਸੁਝਾਓ। ਬੋਲਣ ਲਈ ਕੋਈ ਵਾਕ, ਮੰਤਰ ਜਾਂ ਨਾਅਰਾ ਨਾ ਲਿਖੋ। ਕਿਸੇ ਇੱਕ ਲਫ਼ਜ਼ ਦੁਆਲੇ ਵੀ ਪੁੱਠੇ ਕੌਮੇ ਨਾ ਪਾਓ।'
 };
+// For requests for a ruling, name the listener explicitly. The model supplies
+// a question about this person's circumstances instead of inventing an adviser.
+// This applies to any topic. It never supplies a verdict or a source.
+export const reflectionStarts={
+  hi:['किसी अपने से पूछें कि','खुद से पूछें कि','ख़ुद से पूछें कि'],
+  pa:['ਕਿਸੇ ਆਪਣੇ ਤੋਂ ਪੁੱਛੋ ਕਿ','ਆਪਣੇ ਆਪ ਨੂੰ ਪੁੱਛੋ ਕਿ']
+} as const;
+const reflectionTask={
+  hi:'एक छोटा सवाल सुझाएँ। शुरुआत किसी अपने से पूछें कि या खुद से पूछें कि से करें। इस व्यक्ति के सामने जो फ़ैसला है, उसके पीछे की वजह या घर की किसी रीत की समझ खुलने दें। जवाब या फ़ैसला न दें।',
+  pa:'ਇਕ ਛੋਟਾ ਸਵਾਲ ਸੁਝਾਓ। ਸ਼ੁਰੂ ਵਿਚ ਕਿਸੇ ਆਪਣੇ ਤੋਂ ਪੁੱਛੋ ਕਿ ਜਾਂ ਆਪਣੇ ਆਪ ਨੂੰ ਪੁੱਛੋ ਕਿ ਲਿਖੋ। ਇਸ ਫ਼ੈਸਲੇ ਪਿੱਛੇ ਕੋਈ ਕਾਰਨ ਜਾਂ ਘਰ ਦੀ ਰੀਤ ਦਾ ਕੋਈ ਪਹਿਲੂ ਸਮਝਣ ਦਾ ਮੌਕਾ ਦਿਓ। ਫ਼ੈਸਲਾ ਨਾ ਸੁਣਾਓ।'
+} as const;
+
 const practical=[
   'Connect the reading to one small action within their control. For a shared problem, suggest an observable act that supports someone, opens a conversation or sets a safe boundary.',
   'When repairing gossip or a privacy breach, retract without restating or identifying the rumour, protect the person’s privacy and avoid new recipients. Never tell someone to repeat, name or forward gossip.',
@@ -227,6 +239,8 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
   }
   else properties.tryToday={type:'string',description:language+'. '+(guide?.study||textualImage?
     'Suggest one specific detail to notice on rereading, using only the images or ideas in this reading. Avoid quotes and references.':
+    guide&&choice&&req.locale!=='en'?
+    reflectionTask[req.locale]+' Start verbatim with one of '+JSON.stringify(reflectionStarts[req.locale].slice(0,2))+'. Complete the sentence with a specific open question in indirect speech. No invented characters.':
     guide&&choice&&!guide.follow?
     'One practical way to clarify a commitment or find out about a practice. Identify whom to ask or what to check next. Do not recommend either option.':
     choice?

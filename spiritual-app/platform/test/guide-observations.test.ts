@@ -132,6 +132,24 @@ test('verified observations in three languages stay bound to their witnesses and
     assert.deepEqual(assess({...out,support:['B']},source,turn,false),{reason:'invalid_shape'});
     assert.deepEqual(assess({...out,text:out.text.replace(observation(source,locale)!,'Invented')},source,turn,false),{reason:'invalid_shape'});
   }
+  // The recipient of an indirect question must make sense. A practice
+  // can be explored with a trusted person or in private, on any subject.
+  for(const [locale,question,good,bad] of [
+    ['pa','ਕੀ ਮੈਂ ਘਰ ਵਿਚ ਹੀ ਸੇਵਾ ਕਰ ਸਕਦਾ ਹਾਂ?', 'ਆਪਣੇ ਆਪ ਨੂੰ ਪੁੱਛੋ ਕਿ ਅੱਜ ਘਰ ਵਿਚ ਕਿਸ ਨੂੰ ਮਦਦ ਦੀ ਲੋੜ ਹੈ।',
+      'ਕਿਸੇ ਪੱਥਰ ਨਾਲ ਗੱਲ ਕਰ ਕੇ ਦੇਖੋ।'],
+    ['hi','क्या मुझे अकेले ही जाना चाहिए?', 'खुद से पूछें कि साथ होने से क्या फ़र्क पड़ेगा।',
+      'किसी पेड़ से पूछें कि आपकी परेशानी क्या है।']
+  ] as const){
+    const turn={...req,locale,question};
+    const checkStep=(tryToday:string)=>{
+      const fields=unpackTool({...data[locale],support:'A',tryToday},turn,source);
+      assert.ok('text' in fields);
+      return assess({...fields,complete:true,input:5,output:3},source,turn,false);
+    };
+    const result=checkStep(good);
+    assert.ok('reply' in result&&result.reply.message.endsWith(good));
+    assert.deepEqual(checkStep(bad),{reason:'invalid_speech'});
+  }
   for(const tryToday of ['It is okay to follow that rule.','You should skip the rite.','Sikhs must agree.']){
     const parts=unpackTool({support:'A',answer:'It is your choice.',tryToday},req,source);
     assert.ok('text' in parts);
