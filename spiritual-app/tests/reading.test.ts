@@ -7,7 +7,7 @@ import {corpus} from '../sources';
 import {record} from '../mobile/routine';
 import {jumpTo,numericQuery,range} from '../mobile/reader/search';
 
-import {atScroll,boundary,extend,initialRows,maxRows,measuredY,rowKey} from '../mobile/reader/window';
+import {atScroll,boundary,contextRows,eagerRows,extend,growTowards,initialRows,maxRows,measuredY,rowKey} from '../mobile/reader/window';
 test('two reminders for the same prayer retain separate positions and reset independently',()=>{
   const prayer='sukhmani-sahib';
   const routine=['a','b'].map(id=>({id,prayer,hour:7,minute:0,weekdays:[1],remind:false}));
@@ -87,6 +87,7 @@ test('a closing prayer line, an old source bookmark and a new sequence bookmark 
   s=bookmark(s,t);
   a.deepEqual(s.bookmarks,['jp.298','jp.293']);
   a.equal(markedTarget(s,t.id)?.index,297);
+  a.equal(markedTarget(s,t.id)?.offset,0.57);
   a.equal(markedTarget(s,t.id)?.seq,p);
   s=bookmark(s,t);
   a.deepEqual(s.bookmarks,['jp.293']);
@@ -151,5 +152,23 @@ test('all 2,858 bidirectional SGGS Ang transitions preserve occurrence order',()
     a.equal(next.seq,'ang:'+(a1+1));
     a.equal(next.index,0);
     a.deepEqual(adjacent(next,-1),last);
+  }
+});
+
+test('an Android non-user seek to a short final section cannot start a prepend loop',()=>{
+  for(const prayer of corpus.prayers){
+    const point=occurrence(prayer.id,prayer.id==='japji-sahib'?japjiStart(39)!:prayer.lineIds.length-1)!;
+    const initial=initialRows(point);
+    a.equal(initial[contextRows].at.id,point.id);
+    a.ok(contextRows<eagerRows);
+    const height=524,y=6*89,content=y+height;
+    a.equal(growTowards(0,y,height,content,false),undefined);
+    a.equal(growTowards(y,0,height,content,false),undefined);
+    a.equal(growTowards(y,y,height,content,true),undefined);
+    a.equal(growTowards(y,y+10,height,content+10,true),1);
+    a.equal(growTowards(y,y-10,height,content,true),-1);
+    const grown=extend(initial,-1);
+    a.ok(grown.length-initial.length<eagerRows);
+    a.equal(grown.at(-1)?.key,initial.at(-1)?.key);
   }
 });

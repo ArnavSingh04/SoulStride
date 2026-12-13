@@ -7,6 +7,10 @@ export type ReadRow={key:string;at:Target;line:SourceLine};
 export const rowKey=(t:Target)=>[t.seq,t.index,t.id].join('/');
 export type ItemBounds={y:number;height:number};
 export const maxRows=180;
+// Keep inserts within the first mounted render batch so that Android can
+// retain the original visible cell while the preceding rows are measured.
+export const contextRows=12;
+export const eagerRows=contextRows+6;
 
 // Only pages already verified by the loader are visible. Stop at the first
 // missing page even when the next page is cached. Never hop across a hole.
@@ -36,7 +40,7 @@ export function initialRows(at:Target){
   // late in a paath never has to measure hundreds of preceding lines.
   const start=collect(at,1,48,true);
   if(start[0]?.key!==rowKey(at))return [];
-  return [...collect(at,-1,6),...start];
+  return [...collect(at,-1,contextRows),...start];
 }
 export function boundary(row:ReadRow,dir:-1|1){
   const a=pageOf(row.at.seq);
@@ -47,7 +51,7 @@ export function boundary(row:ReadRow,dir:-1|1){
 export function extend(rows:ReadRow[],dir:-1|1):ReadRow[]{
   const edge=dir<0?rows[0]:rows[rows.length-1];
   if(!edge||boundary(edge,dir))return rows;
-  const addition=collect(edge.at,dir,48);
+  const addition=collect(edge.at,dir,dir===1?36:contextRows);
   if(!addition.length)return rows;
   return dir<0?[...addition,...rows].slice(0,maxRows):[...rows,...addition].slice(-maxRows);
 }
@@ -64,3 +68,14 @@ export function atScroll(rows:ReadRow[],bounds:Map<string,ItemBounds>,y:number){
   }
 }
 
+
+/** Respond only to travel towards an edge. A non-animated seek can sit within
+ * either threshold. Native edge callbacks also fire on initial layout and
+ * changing the font, before a user has scrolled at all. */
+export function growTowards(previous:number,y:number,height:number,content:number,userScrolled:boolean){
+  if(!userScrolled||!height||!content)return;
+  const delta=y-previous;
+  const threshold=height*1.5;
+  if(delta< -0.5&&y<threshold)return -1;
+  if(delta>0.5&&content-y-height<threshold)return 1;
+}

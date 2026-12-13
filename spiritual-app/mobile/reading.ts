@@ -130,15 +130,15 @@ export function bookmark(s:State,target:Target):State{
     delete positions[key];
     return {...s,bookmarks:s.bookmarks.filter(b=>b!==target.id),positions};
   }
-  positions[key]=[target.seq,target.index].join('|');
+  positions[key]=[target.seq,target.index,...(target.offset?[target.offset]:[])].join('|');
   return {...s,bookmarks:[target.id,...s.bookmarks],positions};
 }
 export function markedTarget(s:State,id:string):Target|undefined{
-  const [seq,index]=(s.positions[bookmarkKey(id)]??'').split('|');
+  const [seq,index,offset]=(s.positions[bookmarkKey(id)]??'').split('|');
   if(seq&&/^\d+$/.test(index)){
     const saved=occurrence(seq,Number(index));
-    if(saved?.id===id)return saved;
-    if(pageOf(seq)===angOf(id)&&angOf(id))return {seq,index:Number(index),id};
+    if(saved?.id===id)return {...saved,...offsetOf(offset)};
+    if(pageOf(seq)===angOf(id)&&angOf(id))return {seq,index:Number(index),id,...offsetOf(offset)};
   }
   return locate(id);
 }

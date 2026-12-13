@@ -1,11 +1,11 @@
 import React,{createContext,useCallback,useContext,useEffect,useLayoutEffect,useMemo,useRef,useState,type ComponentProps} from 'react';
-import {ActivityIndicator,FlatList,View,type FlatListProps,type NativeScrollEvent,type NativeSyntheticEvent} from 'react-native';
+import {AccessibilityInfo,ActivityIndicator,FlatList,View,type FlatListProps,type NativeScrollEvent,type NativeSyntheticEvent} from 'react-native';
 import {ensureAng} from '../../sources/pages';
 import type {State} from '../model';
 import {pageOf,type Target} from '../reading';
 import {Button,Chip,T,useUI} from '../ui';
 import {Verse} from './Verse';
-import {atScroll,boundary,extend,initialRows,measuredY,rowKey,type ItemBounds,type ReadRow} from './window';
+import {atScroll,boundary,eagerRows,extend,growTowards,initialRows,measuredY,rowKey,type ItemBounds,type ReadRow} from './window';
 
 type Move=NativeSyntheticEvent<NativeScrollEvent>;
 type Dir=-1|1;
@@ -23,7 +23,7 @@ function Cell({item,children,onLayout,onFocusCapture,style}:CellProps){
   useLayoutEffect(()=>()=>latest.current(key),[key]);
   // View's public types omit RN's bubbling focus capture prop.
   const focusEvents={onFocusCapture};
-  return <View style={style} {...focusEvents} onLayout={event=>{
+  return <View collapsable={false} style={style} {...focusEvents} onLayout={event=>{
     onLayout?.(event);
     const {y,height}=event.nativeEvent.layout;
     measure(key,{y,height});
@@ -60,6 +60,9 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   const frames=useRef(new Map<string,ItemBounds>());
   const aligned=useRef(false),active=useRef(true),moving=useRef(false);
   const loading=useRef(false);
+  const gesture=useRef(false),assistive=useRef(false),lastOffset=useRef(0);
+  const resident=useRef(rows);
+  resident.current=rows;
   const pendingFrame=useRef<number|undefined>(undefined);
   const last=rows[rows.length-1];
   const final=last&&boundary(last,1);
@@ -73,7 +76,10 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
 
   useEffect(()=>{
     active.current=true;
+    void AccessibilityInfo.isScreenReaderEnabled().then(enabled=>{assistive.current=enabled});
+    const mode=AccessibilityInfo.addEventListener('screenReaderChanged',enabled=>{assistive.current=enabled});
     return ()=>{
+      mode.remove();
       active.current=false;
       if(pendingFrame.current!==undefined)cancelAnimationFrame(pendingFrame.current);
     };
@@ -88,10 +94,12 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
       if(!active.current||aligned.current)return;
       const bounds=frames.current.get(rowKey(start));
       if(!bounds)return;
-      list.current?.scrollToOffset({offset:measuredY(bounds,start.offset),animated:false});
+      const offset=measuredY(bounds,start.offset);
+      lastOffset.current=offset;
+      list.current?.scrollToOffset({offset,animated:false});
       aligned.current=true;
       show(true);
-      requestAnimationFrame(()=>{moving.current=true});
+      requestAnimationFrame(()=>{if(active.current)moving.current=true});
     });
   },[start,viewport]);
   const measure=useCallback<Measure>((key,frame)=>{
@@ -101,11 +109,11 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   useLayoutEffect(align,[align]);
 
   const grow=useCallback(async(dir:Dir,force=false)=>{
-    if(loading.current||!aligned.current||!rows.length||(!force&&failure===dir))return;
+    if(resident.current!==rows||loading.current||!aligned.current||!rows.length||(!force&&failure===dir))return;
     const edge=dir===1?rows[rows.length-1]:rows[0];
     if(boundary(edge,dir))return;
     const added=extend(rows,dir);
-    if(added!==rows){setRows(added);return}
+    if(added!==rows){resident.current=added;setRows(added);return}
     const a=pageOf(edge.at.seq);
     if(!a)return;
     const next=Math.min(1430,Math.max(1,a+dir));
@@ -114,9 +122,10 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
     if(failure===dir)fail(undefined);
     try{
       await ensureAng(next);
-      if(!active.current)return;
+      if(!active.current||resident.current!==rows)return;
       const expanded=extend(rows,dir);
       if(expanded===rows)throw Error('Missing adjoining content');
+      resident.current=expanded;
       setRows(expanded);
     }catch{if(active.current)fail(dir)}
     finally{
@@ -126,15 +135,20 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   },[rows,failure]);
 
   const onScroll=(event:Move,finish=false)=>{
-    if(!aligned.current)return;
+    if(!active.current||!aligned.current||resident.current!==rows)return;
     const {contentOffset,contentSize,layoutMeasurement}=event.nativeEvent;
     const y=Math.max(0,contentOffset.y);
+    const previous=lastOffset.current;
+    lastOffset.current=y;
+    const userScrolled=moving.current&&(gesture.current||assistive.current);
+    // A seek is already persisted by the caller. Never overwrite its bookmark
+    // or request earlier pages because of layout/scrollToOffset callbacks.
+    if(!userScrolled)return;
     const target=atScroll(rows,frames.current,y);
-    if(moving.current&&target)move(target);
+    if(target)move(target);
     if(finish)settled();
-    const distance=layoutMeasurement.height*1.6;
-    if(y<distance&&!boundary(rows[0],-1))void grow(-1);
-    else if(y+layoutMeasurement.height+distance>contentSize.height)void grow(1);
+    const dir=growTowards(previous,y,layoutMeasurement.height,contentSize.height,userScrolled);
+    if(dir)void grow(dir);
   };
   const header=useMemo(()=><Edge busy={busy===-1} failed={failure===-1} retry={()=>void grow(-1,true)}/>,[busy,failure,grow]);
   const footer=final?<View style={{paddingHorizontal:16,paddingTop:14,gap:12,paddingBottom:28,minHeight:Math.max(100,viewport-endingHeight)}}>
@@ -149,13 +163,11 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
       <FlatList ref={list} testID="continuous-text" data={rows} style={{opacity:ready?1:0}}
         keyExtractor={keyExtractor} CellRendererComponent={Cell} removeClippedSubviews={false}
         maintainVisibleContentPosition={maintain} ListHeaderComponent={header} ListFooterComponent={footer}
-        initialNumToRender={16} maxToRenderPerBatch={10} windowSize={9} updateCellsBatchingPeriod={24}
-        scrollEventThrottle={32} onContentSizeChange={align}
-        onScrollBeginDrag={()=>{moving.current=true}}
+        initialNumToRender={eagerRows} maxToRenderPerBatch={10} windowSize={9} updateCellsBatchingPeriod={24}
+        scrollEventThrottle={16} onContentSizeChange={align}
+        onScrollBeginDrag={()=>{gesture.current=true;moving.current=true}}
         onScroll={event=>onScroll(event)} onScrollEndDrag={event=>onScroll(event,true)}
         onMomentumScrollEnd={event=>onScroll(event,true)}
-        onStartReachedThreshold={1.7} onStartReached={()=>void grow(-1)}
-        onEndReachedThreshold={1.7} onEndReached={()=>void grow(1)}
         renderItem={({item})=><Verse row={item} s={s} show={details} highlight={highlight===item.key}/>}/>
     </Frames.Provider>
     {!ready&&<View style={{position:'absolute',left:0,right:0,top:32}}><ActivityIndicator color={p.action}/></View>}
