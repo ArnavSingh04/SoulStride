@@ -12,5 +12,7 @@ import {home} from './home';
 import {name} from './name';
 import {ladder} from './ladder';
 import {friends} from './friends';
+import {awe} from './awe';
+import {trade} from './trade';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade].map(chapter);

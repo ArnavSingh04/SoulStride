@@ -46,3 +46,8 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Angs 17–18 · group.A5J
 
 `siree.10` covers 730–744, `sg.17.40MF` to `sg.18.1PDG`. Heading 730. The initial invitation to meet and speak, the pause on the Creator and one Shabad at 734–735, and the reply about ease, contentment, sweet words and listening at 736–738 belong together. On [Ang 18](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18) the voices multiply and the closing lines return union to the One. The bridal address and embrace are poetic images. No real-life gender role or physical contact is expected. The difficult reading of *bhau* at 743 remains open.
+
+## Guru Nanak Dev Ji · Ang 18 · group.CWQ
+
+* `siree.11` covers 745–753, `sg.18.16DH` to `sg.18.ES5R`. Heading 745. The opening on ego and trust, the paradox of fear in 749–750 and the many who ask of the one Giver in 751–753 are kept together. The distinction between departing fear and reverent awe is one reading of the pause. No exercise checks an emotional state, recommends fear as a parenting method or treats anxiety as a spiritual failing.
+* `siree.11.trade` covers 754–759, `sg.18.BVFN` to `sg.18.QWQF`. The brief game, meeting, parting and will of the One lead to a sustained image of spiritual trade. The lesson follows *sach* with both goods and capital. Modern exchanges illustrate the difference between means and ends. The larger teaching about the Guru and recognising what is genuine remains in the closing lines.
