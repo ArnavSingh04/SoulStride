@@ -1587,11 +1587,11 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.0.0",
-    "sha256": "563c9fb9360eac428d9a9a680d47501445ac6086e73163f2de5e12dde3757c2b",
-    "reviewDigest": "3098255173d0daa7fd13eb2704b510db5dc3ca6ad096aaf89030996c5e77bf6f",
-    "previous": null,
-    "next": "sg.12.EJU3",
+    "version": "2.1.0",
+    "sha256": "b2d90af888be4a2fa192aec22324dc605b45c0a3b8ce4f226f4c11b1357308b3",
+    "reviewDigest": "75a7cd9157d8f23cec74a1734c06613bbee6966272155ffebaad3c2a0d35213b",
+    "previous": "2.0.0",
+    "next": "sg.14.6QG7",
     "claims": [],
     "published": [
       {
@@ -1603,51 +1603,61 @@
         "objectives": 70,
         "variants": 840,
         "distribution": "staging only, engineering fixture 109"
+      },
+      {
+        "version": "2.1.0",
+        "sha256": "b2d90af888be4a2fa192aec22324dc605b45c0a3b8ce4f226f4c11b1357308b3",
+        "reviewDigest": "75a7cd9157d8f23cec74a1734c06613bbee6966272155ffebaad3c2a0d35213b",
+        "commit": "158fe5fbbb98059faa3055385af9e22cd4bde2b8",
+        "build": 110,
+        "objectives": 77,
+        "variants": 924,
+        "distribution": "staging only, engineering fixture 110"
       }
     ],
-    "occurrences": 533,
+    "occurrences": 587,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 2955,
-        "chance": 44.82,
+        "questions": 3726,
+        "chance": 41.56,
         "positions": {
-          "1": 1305,
-          "2": 1374,
-          "3": 276
+          "1": 1500,
+          "2": 1656,
+          "3": 570
         },
         "chars": {
-          "longest": 53.12,
-          "shortest": 36.19,
-          "uniqueLongest": 1461
+          "longest": 45.15,
+          "shortest": 35.69,
+          "uniqueLongest": 1553
         },
         "words": {
-          "longest": 52.97,
-          "shortest": 35.92,
-          "uniqueLongest": 1087
+          "longest": 46.14,
+          "shortest": 35.29,
+          "uniqueLongest": 1180
         }
       },
       "application": {
-        "questions": 666,
-        "chance": 39.94,
+        "questions": 1002,
+        "chance": 37.72,
         "positions": {
-          "1": 261,
-          "2": 256,
-          "3": 149
+          "1": 372,
+          "2": 373,
+          "3": 257
         },
         "chars": {
-          "longest": 50.38,
-          "shortest": 28,
-          "uniqueLongest": 325
+          "longest": 43.2,
+          "shortest": 29.03,
+          "uniqueLongest": 408
         },
         "words": {
-          "longest": 52,
-          "shortest": 27.45,
-          "uniqueLongest": 294
+          "longest": 45.11,
+          "shortest": 28.14,
+          "uniqueLongest": 367
         }
       },
-      "nearFlags": 11,
-      "lengthFlags": 94
+      "nearFlags": 91,
+      "lengthFlags": 51
     },
     "objectives": [
       {
@@ -1768,7 +1778,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.1.0"
@@ -1790,7 +1800,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.1.0"
@@ -1813,7 +1823,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.2.0"
@@ -1835,7 +1845,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.2.0"
@@ -1856,7 +1866,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.2.0"
@@ -1877,7 +1887,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.2.0"
@@ -1900,7 +1910,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.2.0"
@@ -1922,7 +1932,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.3.0"
@@ -1944,7 +1954,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.3.0"
@@ -1966,7 +1976,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.3.0"
@@ -1988,7 +1998,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.3.0"
@@ -2032,7 +2042,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2054,7 +2064,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2076,7 +2086,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -3379,8 +3389,213 @@
         "recall": 12,
         "variants": 12,
         "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sohila.1",
+        "passage": "group.GPZ",
+        "lineIds": [
+          "sg.12.EJU3",
+          "sg.12.3S3R",
+          "sg.12.ZGW1",
+          "sg.12.C4LK",
+          "sg.12.Q8LX",
+          "sg.12.CAY7",
+          "sg.12.QUH2",
+          "sg.12.1051"
+        ],
+        "structural": [
+          "sg.12.EJU3",
+          "sg.12.3S3R"
+        ],
+        "rahau": [
+          "sg.12.CAY7"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Hear what makes a place a home for this song.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.1.call",
+        "passage": "group.GPZ",
+        "lineIds": [
+          "sg.12.SW9M",
+          "sg.12.N9S9",
+          "sg.12.CE8B",
+          "sg.12.37AH"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.12.CAY7"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Follow the wedding image from one gathering to a call that comes to every home.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.2",
+        "passage": "group.FVA",
+        "lineIds": [
+          "sg.12.51N3",
+          "sg.12.H9XK",
+          "sg.12.ATCX",
+          "sg.12.JHL9",
+          "sg.12.BG3B",
+          "sg.12.7JT8",
+          "sg.12.8GAV"
+        ],
+        "structural": [
+          "sg.12.51N3"
+        ],
+        "rahau": [
+          "sg.12.BG3B"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Connect the many teachings and the one Guru with one sun and many seasons.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.3",
+        "passage": "group.AQF",
+        "lineIds": [
+          "sg.13.46PB",
+          "sg.13.DMKL",
+          "sg.13.CWTS",
+          "sg.13.5L8J",
+          "sg.13.83N9"
+        ],
+        "structural": [
+          "sg.13.46PB"
+        ],
+        "rahau": [
+          "sg.13.83N9"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "See how an offering of light grows to the scale of the sky.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.3.light",
+        "passage": "group.AQF",
+        "lineIds": [
+          "sg.13.77XK",
+          "sg.13.472J",
+          "sg.13.215J",
+          "sg.13.K7Z2",
+          "sg.13.Y7QW",
+          "sg.13.P7TK",
+          "sg.13.7CLJ",
+          "sg.13.GA86"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.13.83N9"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Hold together the many eyes and no eyes, then hear the prayer that follows the light.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.4",
+        "passage": "group.G43",
+        "lineIds": [
+          "sg.13.1W54",
+          "sg.13.WWAF",
+          "sg.13.5T2R",
+          "sg.13.LEKU",
+          "sg.13.3WRN",
+          "sg.13.TCHB",
+          "sg.13.170S",
+          "sg.13.SN7R",
+          "sg.13.DYDF",
+          "sg.13.6SJW",
+          "sg.13.BV7S"
+        ],
+        "structural": [
+          "sg.13.1W54"
+        ],
+        "rahau": [
+          "sg.13.3WRN"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Follow the thorn of self-importance to the closing request for support.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
+      },
+      {
+        "id": "sohila.5",
+        "passage": "group.J0L",
+        "lineIds": [
+          "sg.13.BRV1",
+          "sg.13.2KKC",
+          "sg.13.4DQT",
+          "sg.13.XH0Q",
+          "sg.13.CN6N",
+          "sg.13.NNL6",
+          "sg.13.UHQW",
+          "sg.13.V3JU",
+          "sg.13.7NQ6",
+          "sg.13.D1VS",
+          "sg.13.VTX4"
+        ],
+        "structural": [
+          "sg.13.BRV1"
+        ],
+        "rahau": [
+          "sg.13.CN6N"
+        ],
+        "scope": "curriculum/sohila/NOTES.md",
+        "focus": "Read the call to use our time beside the closing prayer to be the dust at the feet of the saints.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.1.0"
       }
     ],
-    "contentCommit": "17f6720075a433983a84d3f2f501cf73c035631c"
+    "contentCommit": "158fe5fbbb98059faa3055385af9e22cd4bde2b8"
   }
 }
