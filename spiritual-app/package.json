@@ -28,7 +28,8 @@
     "build:ios": "eas build --platform ios --profile preview",
     "build:all": "eas build --platform all --profile preview",
     "build:android:prod": "eas build --platform android --profile production",
-    "build:ios:prod": "eas build --platform ios --profile production"
+    "build:ios:prod": "eas build --platform ios --profile production",
+    "verify": "tsc -p tsconfig.preview.json --noEmit && eslint shared tests && tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
