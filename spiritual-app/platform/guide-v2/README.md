@@ -2,6 +2,27 @@
 
 Run these commands in `spiritual-app/platform` after `npm.cmd ci`. This guide covers the dedicated staging index, retrieval evaluation and operator-only tests. Keep the database secret, private reports, credentials, invitations, vector cache and all request logs outside the repository and the APK. The mobile app calls the authenticated API for conversations and the public Reader route for search.
 
+## Preview 115 deployment · 14 December 2026
+
+Gateway alias **18** serves code from `ae6e996713c60c3f91ea8784f00ede639e35b6e2`. The previous version, 16, is retained. Index revision `64d2c71517df8302798d15eab3342dc68286b2eb6566e5afa0aa287594173ccd` passed full database verification, including both pronunciation columns and all 5,731 vectors. The semantic inputs include all primary passages but only 64 provisional interpretation notes. The separate Reader notes are not a full translated semantic index.
+
+| Real hosted exercise | Observation | Median / p95 | Internal variable charge |
+| --- | --- | --- | ---: |
+| v14, wider regression, 37 responses received | 29 cited, 26 matching the evidence rubric, six controls, one abstention, one unavailable | 4,674 / 6,246 ms | A$0.039382 |
+| v16, food and topic changes | 9/9 appropriate, resolvable references in the requested language | 9,913 / 11,350 ms | A$0.012360 |
+| v17 candidate, complete conversation | 3/3 resolved at Ang 1289 | 5,031 / 6,526 ms | A$0.004179 |
+| v18 gateway, food and topic changes | 9/9 appropriate, resolvable references in the requested language | 5,610 / 8,787 ms | A$0.012399 |
+| v18 gateway, exact-location requests | 12/12 at Angs 2, 694, 1419 and 1430 across English, Hindi and Punjabi | 4,636 / 6,448 ms | A$0 |
+| v18 gateway, wider regression | 18/38 attempted. 14 cited, 12 strict evidence matches, one uncited abstention, three unavailable | 6,737 / 10,048 ms | A$0.024244 |
+
+These are overlapping synthetic regression samples. Timing differences include service and network variability. They cannot establish how often a new user will receive a helpful answer. No private transcripts are in this repository. The Android evidence uses only test scenarios. A workstation interruption during v14 left one reserved question without a returned assessment. The operator reconciled billing independently and did not replay unknown dispatches.
+
+A separate 114 phone check on v16 exposed two verdict rejections on the final question in a three-turn conversation. The app preserved the draft and acknowledged the service problem. The later provider instructions ask for concrete, first-person wording without classifying another person. If an optional opening sentence contains a verdict, the service can omit it only after verifying the distinct anchored reading and validating the full proposed words, including who is speaking to whom. Any problem with the words themselves still blocks the answer. This rule is independent of subject. No second inference is used. [The 115 phone](../../evidence/115/README.md) and both later server runs completed all three turns.
+
+In v18, seven of the nine food and variation probes used the same salok. Its question about meat and understanding, and the next question about meat and greens, supported discussion of everyday conduct. The replies distinguished a family custom from a textual prescription. Neither the primary question nor its follow-up established an egg rule. The family turn proposed a way to speak, the anger topic switched to Ang 1381 and a fresh thread about listening reached Japji. Independent Codex review judged four actions concrete and five mainly reflective. Four English responses repeated an evidence sentence. A Hindi opening assumed a gender and some phrasing was awkward. No invented scripture quotation appeared in these samples.
+
+**Incomplete rerun.** The wider v18 harness stops after three operational failures. The masked service reasons were two unsafe-direction checks and one quotation check. The affected prompts concerned wandering attention in prayer, wanting recognition during seva and frustration about washing dishes. The service returned no unverified answer for these prompts. One grief prompt received an uncited, uncertain answer. The first 18 cases yielded five citations in six English questions, five in six Hindi questions and four in six Punjabi questions. Independent review rated ten of 18 useful on both relevance and a next step. Two defensible references were outside the predeclared rubric. Some other answers on anxiety and care were too general. No fabricated quotation was observed. The final 20 cases, including quotation controls, were not scored on v18. Do not extrapolate the earlier v14 controls. Before widening use, review these failure classes with new independent examples and a fresh usage plan. Avoid weakening the validator or automatically replaying blocked responses.
+
 ## What the index contains
 
 | Layer | Scope | Integrity and limitations |

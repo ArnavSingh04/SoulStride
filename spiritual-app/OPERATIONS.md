@@ -1,22 +1,16 @@
 # SoulStride private Android preview
 
-## Install on Android
+## Install or update
 
-On the release PC, open `View-SoulStride.html` in the project root. It includes eleven captured screens, a link to `Install-SoulStride.html` for the private QR, and a **Save APK** button. The single local root APK has the same filename as the archived copy in public Git. Keep the private replacement unstaged. The original is backed up at `%LOCALAPPDATA%\SoulStride\archive\SoulStride-original-1.0.0.apk`. Before sharing with family, verify the three copies and QR from `spiritual-app`.
+On the release PC use `%LOCALAPPDATA%\SoulStride\Install-SoulStride-115.html`. Scan its QR on the Android phone or transfer `SoulStride-115.apk` from that same folder. The owner’s older root files and the previous release are preserved. Use the versioned file above. A link is usable by anyone who receives it until **21 December 2026 at 10:10:57 am AEDT**. The expiry only affects the download. Never paste the URL, the QR, the HTML or an invitation into public issues, Git or CI.
 
-```powershell
-node scripts/check-install.cjs 108 c3994033d0a0aa99cd32256b4febd88b2c12a561 --root
-```
+Android 7 or later, arm64 or x86_64. If Android requires it, temporarily allow this file manager to install apps and restore the setting afterwards. The button for an existing **SoulStride Preview** must offer an update. Stop if it asks to uninstall. Guest data belongs to the installed app. The original SoulStride uses a separate Android sandbox. Start online for the latest lessons and full Granth access. The four selected complete paaths, Angs 1–13 and the two starting lessons have a local path.
 
-On the Windows release PC, open `%LOCALAPPDATA%\SoulStride\Install-SoulStride-108.html`. Scan the QR with the phone's camera. Alternatively copy `SoulStride-108.apk` from that folder to Downloads on the phone. Open it and follow Android's installer. If necessary, temporarily allow that file manager to install this APK, then restore the setting. Keep the original SoulStride installed. An existing **SoulStride Preview** installation should offer **Update**. Stop if Android wants an uninstall. Removing the preview deletes its guest data.
-
-Build 108 needs Android 7 or later on arm64 or x86_64. Make the first run in airplane mode. Choose a language, stage and course. Open **When your friend gets the win you wanted**. Try one wrong answer, retry it, then close the app midway. Resume, finish, force-close and reopen. Home should show 25 XP and one completed objective. Replay in another language and check XP stays at 25. Test large type, TalkBack, quiet reminders under the phone's battery settings and actual local-day rollover. Read through the family's own Rehras edition before assuming the sequence matches.
+[Screen comparisons](evidence/115/README.md) · [verification and recovery](STATUS.md) · [content ledger](curriculum/ledger.json) · [staging](platform/README.md) · [Live evidence](bench/README.md)
 
 ## Release records
 
-The 13 December root install ran on an Android 13 emulator. A fresh guest resumed the interrupted question after a forced stop, earned 25 XP and reopened offline. All four paaths, manual Follow Live, bookmarking and quiet reminders passed. Opening an actual reminder resumed Jaap Sahib at lines 7–12. A disposable account imported the guest record by choice. A second account stayed at 0 XP across a restart and opened the hosted Guide citation in the Reader. Signing out returned to the 25 XP guest. Both invitations were revoked. Physical phone checks remain open.
-
-The signed Android package is `com.soulstride.spiritualapp.preview`, app version 1.1.0. These are standalone local release builds with bundled Hermes JS and no OTA. The optional API is v1 with migration 001. No cloud account is needed. The [screenshots](evidence/) contain only disposable emulator data.
+The Android package is `com.soulstride.spiritualapp.preview`. Preview 115 is app version 2.0.0 with bundled Hermes code. OTA is disabled. The signing certificate fingerprint is `d559166e86694c8224e5f557aee32206aa98211cb4226d08186cb0f542d9f3da`. QA versions 109–111 have a separate audio input. Build 112 measured arm64 only and 113–114 tested earlier editorial passes. Only 115 is for distribution.
 
 | Build | Git commit | Pack | APK SHA-256 |
 |---|---|---|---|
@@ -28,92 +22,130 @@ The signed Android package is `com.soulstride.spiritualapp.preview`, app version
 | 106 | `5a0aad96f7b77ebc61ac38d1d693d1106d146f02` | 1.7.0 | `b785edc9f0fee5e8e03dbde6c2289783edac4ef36ca8be805ba7709bebc18ee7` |
 | 107 · review | `88472ddb9d5a5cd58457ace4005abced450f94b7` | 1.8.0 | `d7a28026502b01e8de9f87ed86a05b9628a3c14529454b6e4c16a1929d90bb99` |
 | 108 | `c3994033d0a0aa99cd32256b4febd88b2c12a561` | 1.8.0 | `968f2698572f9fb9e261a50172113b2a1b36481d877ab94edf90f62f6da99f39` |
+| **115** | `83e4533daef56aa81d99fdbcebe2e67ee48ec0fd` | 2.7.0 | `7a5058835980bab24b18e43a87b021eb644a8f8acbc3056fbfd3499df47a9d31` |
 
-The current QR expires on 20 December 2026 at 17:13 Sydney time. The local 102,314,581-byte APK stays usable. The signed download matched it byte for byte. Build 108 includes all 62 lessons and fixes the display of the two requirements for the Pauri 28 salutation. Use **Learn → So Dar** to read later stories and open the exact passage without changing a saved exercise. Practice opens in course order. The 1.8.0 pack is the same 2,182,475 bytes as build 107, SHA-256 `e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40`. No new migration or API deployment was needed.
-
-The 106 QR expires on 20 December 2026 at 16:44 Sydney time. The 102,081,717-byte APK stays usable. The QR was independently decoded and a full HTTPS download matched the local digest. Build 105 verified full Japji on device and stayed internal for QA. Use 106 for the revised Reader labels, recovery after repeated corruption and the first So Dar shabad. The subsequent API manifest and previous pointer are 1.8.0 and 1.7.0.
-
-Build 104 added the hosted Guide and optional sync. On that build, 1.4.0 and 1.5.0 installed from private links and survived a cold launch in airplane mode. These releases add pauris 12–19 and 20–31. On 103 the previous 1.1.0 pack was recovered and 1.2.0 restored. The staging database channel was also rolled back from 1.2.0 to 1.1.0, verified and advanced again. See [device checks](evidence/README.md).
-
-The exact content digests are in [the ledger](curriculum/ledger.json). S3 stores encrypted versioned objects in Sydney. CloudFront accepts signed requests for APKs and compiled JSON only. Keep each seven-day link, install page, DPAPI file, key, invite and backup out of Git, tickets and CI. A link can be forwarded by its holder. The expiry affects downloads only.
+Preview 115 is 61,893,768 bytes. Its seed manifest has SHA-256 `5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef`. The v2 channel updates compatible lessons independently of Android. V1 1.8.0 stays at `e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40`, with 1.7.0 retained. Keep those old objects, the encrypted staging recovery point, previous binaries, the protected signing files and the current manifests. The public repository never carries a new release binary.
 
 ## Reproduce and test
 
-Run from `spiritual-app` in a fresh worktree at the intended commit. The SDK, JDK, signer and encrypted files on the release PC are outside Git. Use Node 22.15 or newer, JDK 17, SDK 36, NDK 27.1.12297006 and CMake 3.22.1. This PC required long-path support and Ninja 1.13.2 in that CMake installation.
+Use a short clean worktree at the exact binary source, under the same Windows user. Use Node 22.15 or newer, JDK 17, SDK 36, NDK 27.1.12297006 and CMake 3.22.1. This PC uses long paths and Ninja 1.13.2. Leave the old APK and all signing material in place. Run from `spiritual-app`. In PowerShell stop on any failed native exit.
 
 ```powershell
-$d=Join-Path $env:LOCALAPPDATA SoulStride
+function Confirm-SoulStrideExit { if ($LASTEXITCODE -ne 0) { throw "Command failed ($LASTEXITCODE)" } }
+$d = Join-Path $env:LOCALAPPDATA SoulStride
 $env:JAVA_HOME=(Get-Item "$d/jdk-*/bin/java.exe").Directory.Parent.FullName
 $env:ANDROID_HOME="$d/sdk"
 $env:ANDROID_SDK_ROOT=$env:ANDROID_HOME
 $env:Path="$env:JAVA_HOME/bin;$d/sdk/platform-tools;$d/sdk/emulator;$d/sdk/build-tools/36.0.0;$env:Path"
+$env:CI='1'
 npm.cmd ci
-npm.cmd run verify
-node --test scripts/ci-paths.test.cjs scripts/review-choices.test.cjs
+Confirm-SoulStrideExit
+node --test scripts/ci-paths.test.cjs scripts/review-choices.test.cjs scripts/review-choices-delta.test.cjs
+Confirm-SoulStrideExit
 npm.cmd run pack:build
+Confirm-SoulStrideExit
+npm.cmd run verify
+Confirm-SoulStrideExit
 node scripts/review-choices.cjs
-py -3.12 -B sources/import_reader.py --fetch
+Confirm-SoulStrideExit
+node scripts/review-choices-v2.cjs
+Confirm-SoulStrideExit
+node scripts/review-choices-delta.cjs
+Confirm-SoulStrideExit
+node --import tsx scripts/audit-reader.cjs
+Confirm-SoulStrideExit
+node scripts/ledger.cjs --v2 --candidate
+Confirm-SoulStrideExit
+py -3.12 -X utf8 -B sources/import_reader.py --fetch
+Confirm-SoulStrideExit
 py -3.12 -B sources/test_import.py
+Confirm-SoulStrideExit
+node sources/aids/repair.cjs
+Confirm-SoulStrideExit
 py -3.12 -B -m unittest discover -s bench
+Confirm-SoulStrideExit
+py -3.12 -B bench/family.py
+Confirm-SoulStrideExit
 Push-Location platform
-npm.cmd ci
-npm.cmd test
-npm.cmd run build
-Pop-Location
+try {
+  npm.cmd ci
+  Confirm-SoulStrideExit
+  npm.cmd test
+  Confirm-SoulStrideExit
+  npm.cmd run build
+  Confirm-SoulStrideExit
+  $env:SS_GUIDE_MODEL='qwen.qwen3-235b-a22b-2507-v1:0'
+  npm.cmd test
+  Confirm-SoulStrideExit
+  npm.cmd run build
+  Confirm-SoulStrideExit
+} finally { Pop-Location }
 ```
 
-The importer should report zero differences. Its pinned archive and source comparisons remain local. No model calls belong in this workflow. Use a fresh Android prebuild after changing dependencies or app config. Keep the generated android folder out of Git. Avoid modifying signing or production config to fix a staging issue.
+Expect zero importer differences. No paid model calls belong in CI. Test the disposable fixture build using the Android job in [preview.yml](../.github/workflows/preview.yml) and isolate it from the signing tree. The command `--fixture` depends on the test-only loopback build and a dedicated AVD called `smoke`. Use an isolated Metro cache by assigning a new temporary directory to `TMPDIR` and also `TEMP` and `TMP` on Windows for this build process only. Use a clean native tree. Run `python -B scripts/fixture_apk.py android/app/build/outputs/apk/release/app-release.apk` from a worktree that includes the CI gate before installing any disposable test client. A cached staging transform can otherwise survive an environment change. Production traffic, the release keystore and personal devices have no role there.
+
+For a future build, choose an unused integer greater than every recorded local, lab and hosted build. Use a new clean worktree when native inputs change. Check that the protected files `preview.p12`, `preview.dpapi` and `rail/origin` already exist. The helper verifies the certificate before building and refuses to replace a file. Never generate a replacement key. Set `$build`, `$serial` and `$avd` for this test. Use dedicated emulators launched with host audio and cameras disabled, `-no-window -no-audio -no-snapshot`. Verify each AVD name before installing.
 
 ```powershell
-$sha=git rev-parse HEAD
-$build=109   # replace with the next unused versionCode
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/local-preview.ps1 -Build $build
-adb.exe -s emulator-5582 install -r "$d/SoulStride-$build.apk"
-py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --upgrade
+$sha=(git rev-parse HEAD).Trim()
+Confirm-SoulStrideExit
+if (git status --porcelain) { throw 'Use the clean binary worktree' }
+powershell.exe -NoProfile -NonInteractive -File scripts/local-preview.ps1 -Build $build
+Confirm-SoulStrideExit
+py -3.12 -B scripts/inspect-preview.py $build
+Confirm-SoulStrideExit
+if ($serial -notmatch '^emulator-[0-9]{4,5}$' -or !(adb.exe -s $serial emu avd name | Where-Object { $_ -eq $avd })) { throw 'Wrong emulator' }
+adb.exe -s $serial install -r "$d/SoulStride-$build.apk"
+Confirm-SoulStrideExit
+py -3.12 -B -X utf8 scripts/android-smoke.py --serial $serial --avd $avd --family all
+Confirm-SoulStrideExit
 ```
 
-On a fresh disposable emulator with 108, replace `--upgrade` with `--prerequisites`. It checks both outstanding titles and completes the pilot in three locales. Use `--short` for English only. Follow with `--family all` on the fresh test state. This creates two Jaap sittings and tests denial before granting permission on that emulator. Then `--family notify` schedules an upcoming reminder and opens it. The checks force airplane mode and intentionally refuse physical serials. Use the [Android evidence](evidence/) to compare renders.
+Repeat the guarded replacement install on a **different** AVD seeded on 108 with two completions, 50 XP, Japji line 292 and a bookmark, plus two Jaap sittings including line 7. Use `--upgrade` instead of `--family all` on that instance. Never clear data or uninstall for this check. Capture reminder state before and after. Use separate output folders with `--out`. The optional `--timings` mode requires the separate observer from `scripts/android-metrics`. Neither the fixture nor that observer ships in the family APK.
 
-For the course on 108, run the following from the tested 25 XP state in English. Use currently valid private links on the operator PC. The script types them to a local emulator without sending them to logs.
-
-```powershell
-py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --family path
-py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --family ahead
-py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --family editions --packs 1.7.0 1.8.0
-```
-
-Use `--family locales` to replay the sample from Learn on the 25 XP device. Use `--family opening` last to complete the next lesson and verify 50 XP. The `--onboarded` flag is only for a guest still at zero completions. It assumes the featured lesson is the Pauri 28 story.
 
 ## Private accounts and guest data
 
-On the release PC the owner invitation is in `%LOCALAPPDATA%\SoulStride\staging-secrets\SoulStride-Invite.txt`. Treat it as an account password. Use **Home → Spiritual Guide → Use an invitation** and paste it on an adult device. On first use choose whether to send a question. Chats are temporary by default. The guest profile stays local. **Settings → Import guest lessons once** transfers eligible guest lesson events only with explicit confirmation. Sign out to return to the guest. The bearer expires after a day and the invite after 90 days. Repeat sign-in with the same valid invitation for the same account. Do not give the owner invitation to family members. Issue each a separate invite, using managed accounts and parental consent for children. See [account commands and data handling](platform/README.md).
+The owner invitation remains in protected local storage. Each person needs their own invitation. Use the Guide tab, enter the invitation in the protected field and choose whether to allow questions. Never submit a real invitation to a test account. Invited progress is separate. Importing the eligible guest events takes an explicit confirmation. Signing out returns to that device’s guest. The invitation represents an account and can outlive the one-day session. Keep recovery materials private.
 
-The staging database is in Singapore and the API, private downloads origin and inference are in Sydney. The app sends Guide questions to the service only for connected use. Follow Live uses manual search and does not collect audio. Local builds 104 and up read the nonsecret HTTPS API origin from `%LOCALAPPDATA%\SoulStride\rail\origin` at build time.
+The staging API, downloads origin and inference run in Sydney. The dedicated database is in Singapore. [Account operations](platform/README.md) and [the phone privacy notes](mobile/guide/README.md) detail the boundaries for guest data, revocation, recent replies, optional sync and managed profiles. Public reading and lesson access uses a short-lived guest grant. No database or model key is embedded.
+
+The experimental Live option downloads a checked model on demand. It uses the Android foreground microphone permission only on intentional Listen, keeps audio on the device and ends on exit. Manual search can send the phrase typed to the staging search endpoint. Keep incidental or identifying material out of search. The family build has no recorded test source. No cloud speech is enabled.
 
 ## Private publishing and recovery
 
-After verifying the signing certificate SHA-256 `d559166e86694c8224e5f557aee32206aa98211cb4226d08186cb0f542d9f3da` and smoke result, publish using the operator's `soulstride` AWS login in Sydney. A repeat must reproduce the same APK and pack hashes. To renew an expired QR, use the existing APK, its exact source SHA and that commit's rebuilt pack with the current release helper. The release script verifies object checksums, blocked public access and a signed download. No release keys go into Actions.
+1. Use only the dedicated [staging service](platform/README.md) and profile `soulstride` in `ap-southeast-2`. Confirm the account, stack IDs, release store, Railway service and recovery snapshot. Keep the v1 channel immutable. For v2 use `course-admin.ts` in the platform directory with the environment below. Verify the caller and review the current write target before any changes. Stage and verify every immutable object before changing a pointer. Activation takes the expected prior version under a transaction lock.
+2. From the clean signed source worktree, with the same SDK environment, run `node scripts/private-release.cjs $build $sha --check`. It inspects package identity and bytecode, protected origins, SQL registration, encrypted storage and the active manifest. Run `node scripts/private-release.cjs $build $sha` only for a tested binary matching the active edition. Then run `node scripts/check-install.cjs $build $sha`. The second helper rasterises the actual inline SVG, decodes it, checks the button, certificate, version and expiry, tests anonymous denial and hashes the entire signed response. Do not run the publish helper simply to inspect an existing page. It issues a new expiring link and replaces the local page.
+3. After a compatible content-only release, recheck the existing installer with `check-install.cjs` at the original binary commit, and recheck content separately from the new course tree. The publication helper intentionally requires the current active manifest to match the binary. It never mutates an edition. Restore an expired link via a fresh validated release against the then-current content. Do not downgrade the family’s content simply to pass an installer check.
+4. Preserve each encrypted APK and compiled pack in its own location. Rebuild the prior known-good application code under a higher, unused versionCode if a binary needs to be replaced. Preserve the signing key and recheck migration with real data on a dedicated synthetic device. Avoid downgrades, clearing data or using an unrelated signing identity.
+
+### Inspect the active edition
 
 ```powershell
-node scripts/private-release.cjs $build $sha
-node scripts/check-install.cjs $build $sha
-Invoke-Item "$d/Install-SoulStride-$build.html"
+$env:AWS_PROFILE='soulstride'
+$env:AWS_REGION='ap-southeast-2'
+$env:AWS_PAGER=''
+$env:SS_TARGET='soulstride-staging'
+$env:SS_STAGE_CONFIG=Join-Path $d 'staging-secrets/migration.json'
+$env:SS_PACK_BUCKET=aws cloudformation describe-stacks --stack-name soulstride-staging-api --query "Stacks[0].Outputs[?OutputKey=='PackBucket'].OutputValue" --output text
+Confirm-SoulStrideExit
+Push-Location platform
+try {
+  node --import tsx course-admin.ts status
+  Confirm-SoulStrideExit
+  node --import tsx guide-v2/release.ts verify 64d2c71517df8302798d15eab3342dc68286b2eb6566e5afa0aa287594173ccd
+  Confirm-SoulStrideExit
+  node --import tsx course-admin.ts plan
+  Confirm-SoulStrideExit
+} finally { Pop-Location }
 ```
 
-The second command decodes the generated QR, checks the button, verifies that unsigned access is refused and compares the complete signed download with the local APK. The local tool dependency is already installed on the release machine. To set it up elsewhere run `npm.cmd install --prefix "$d/qr-verify" --ignore-scripts --save-exact jsqr@1.4.0`. The verifier is for the current private CloudFront distribution.
+In the matching app worktree after `npm.cmd run pack:build`, obtain `$digest` from the reviewed [ledger](curriculum/ledger.json) independently of the local manifest. In `platform`, `node --import tsx course-admin.ts verify $digest` compares every active registration and file. Keep the same checked variables. For future changes set `$env:SS_COURSE='verified'` only after confirming the service and clean tested source, then use `stage $digest` followed by `activate $digest $targetVersion $expectedVersion` on that same CLI. To roll back to a retained predecessor, use its verified digest and version with the current version as the expected value. Confirm the channel, restart the test phone, verify the exact unfinished step, progress and cached prayers, then rerun the gateway checks. Course rollback affects neither user progress nor the Guide pointer. Record new publications using `node scripts/ledger.cjs --v2 $sha $testedBuild $nextId` from the app directory.
 
-- **Lessons** · Review each batch across four stages and three locales. Publish only after the independent editorial pass. Bump the content version and previous pointer in `mobile/content.ts`, run the pack checks and commit. For a content-only release run `node scripts/private-release.cjs pack $sha`. For packs through 1.5.0, preview 103 or later can use Settings → Lesson updates, paste the private link from `Lessons-<version>.txt` and select Verify and install. Preview 106 does not have the passage metadata for 1.8.0. Install 108 over it first. Build 108 also recognises the source groups through Sohila. The older guest link installer stops at 1,800,000 bytes. The larger editions use app-private files with a verified prior copy and a 4 MiB ceiling. A parent or adult handles updates. All local profiles use the same pack. A content update cannot add a new scripture source or native capability. Use the immediately preceding verified version to roll back. Compatible forward snapshots can skip intervening versions. A later shell must pin the preceding digest in `mobile/packs.ts`. Test offline restore before recording publication with `node scripts/ledger.cjs $sha $build sg.10.5Z1H` where the final ID is the next unclaimed heading after 1.8.0 and the optional final argument is a JSON claims array. For a content-only release record the minimum tested build, not a new binary.
-- **Android** · Preserve the preview signing certificate and protected password under the same Windows identity. Do not regenerate a missing key. Rebuild the prior good source with a higher unused versionCode, matching package and signing certificate. Check an upgrade over the failed build before distributing. An APK signed by another key cannot replace it in place. The legacy `com.soulstride.spiritualapp` sandbox needs its own matching signing identity.
-- **Expo** · After project access is restored, check `npx.cmd eas-cli whoami` and `npx.cmd eas-cli project:info`. Verify project ID `96c8fbe3-55a5-420b-a894-04d1c67cc56a` and preview signing continuity before inviting testers. Use `npx.cmd eas-cli build --platform android --profile development` with `npx.cmd expo start --dev-client` for development. Use the preview profile for [internal APKs](https://docs.expo.dev/build/internal-distribution/). Local APKs above cannot receive EAS updates. In a matching EAS preview build, set `$env:EAS_BUILD_PROFILE='preview'` and run `npx.cmd eas-cli update --channel preview --platform android --message "Reviewed preview change"` only for [compatible runtimes](https://docs.expo.dev/eas-update/runtime-versions/). Verify a cold restart on a test install. For a [rollback](https://docs.expo.dev/eas-update/rollbacks/), use `npx.cmd eas-cli update:rollback`, select preview and the same runtime, then recheck a cold launch. Native or fingerprint changes require a new binary. Clear the environment variable before local builds. Production AAB configuration is reserved for later. No store submission.
-- **Service** · Follow [the API guide](platform/README.md) only on the selected dedicated Railway database. Apply migration 001, re-seed the reviewed passages, test ownership isolation, roll the API forward, check health, then use synthetic invites to test. Roll back with the previous retained deployment artifact and known good index. Keep the additive schema. Keep chat disabled if credentials, logging, quotas, consent or regional pricing are unverified. Signed APK downloads and guest flows remain independent.
-- **Preservation** · `node scripts/preserve.cjs 1797134145004.dpapi` rehearses an isolated restore on the original Windows account. The original project remains read-only. Retain old routine keys, unsupported prayers and user mappings. A preview cannot migrate a different Android sandbox. Never overwrite progress or credit legacy lessons by ordinal.
+For the API, preserve the additive schema and encrypted recovery export. Inspect the retained previous version and known working index before a change. Use the [Guide release procedure](platform/guide-v2/README.md) for a pointer change and a reviewed stack change set for API code. Keep the preview alias scoped to staging. Do not seed the old four-passage data over the live index. Do not touch the legacy Supabase project. The older isolated restore rehearsal remains available via `node scripts/preserve.cjs 1797134145004.dpapi` on the original Windows account.
 
 ## Cost and observability
 
-Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/staging-report.ps1`. The first baseline had 35 Lambda calls with a mean of 1,616 ms, maximum of 5,040 ms and zero errors or throttles. Check any HTTP 5xx, Lambda error or throttle, duration ≥ 9 s, runtime connections ≥ 8 of 10, uncertain reservations, expired threads, member cost ≥ 80%, missing index or edition, or a price card due within a week. The report exits nonzero on these conditions. Run `npm.cmd run admin -- prune` daily with the staging operator configuration to remove expired sessions, rate limits and conversations. Disabled or expired chats are inaccessible. No background cleanup schedule was installed.
+Run `powershell.exe -NoProfile -NonInteractive -File scripts/staging-report.ps1` with the current card selected by setting `$env:SS_GUIDE_MODEL` to `qwen.qwen3-235b-a22b-2507-v1:0`. Inspect every Lambda error, throttle, HTTP 5xx, duration of at least 9 seconds, open hold, unknown dispatch, expired thread, high connection count, 80% budget warning, missing index or near-expiry price card. The script reads the last hour. Its legacy index count is for v1. Use the separate Guide verification command above for full-corpus coverage. Review the [recorded timing warning](evidence/115/README.md) before any wider rollout. Use the staging operator’s `npm.cmd run admin -- prune` for expired records after review. No new automation, persistent service or alert subscription was installed.
 
-For a non-disruptive API rollback check use `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/rehearse-api.ps1 -Prior 1`. The commands check the AWS account before running. In a release shell with cfn-lint 1.63.0 on PATH, run `scripts/check-templates.ps1`. It expects the [Guard 3.4.0 Windows x64 binary](https://github.com/aws-cloudformation/cloudformation-guard/releases/tag/3.4.0) under `%LOCALAPPDATA%\SoulStride\cfn-guard-3.4.0`. The downloaded archive SHA-256 was `e57fdf88bf6c3b151c35a5b3e2463bc8660dbf1011d0e639c1096f920f87fdd0`. Nine pinned AWS registry rules passed 14 applicable checks across the two templates. The original deployment wrote the IAM transport condition as a string. Its live deny policy was confirmed separately. The local template now uses the equivalent YAML boolean for Guard. AWS service template validation also passed. Review change sets before deployment. These selected rules cover bucket protection and download HTTPS only.
-
-The staging release store holds approximately 685 MB of APKs plus small packs. Meter storage, requests and data transfer separately using [S3](https://aws.amazon.com/s3/pricing/) and [CloudFront](https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/). Railway runs a dedicated Postgres service. A ten-minute sample near idle averaged 92 MB RAM and 0.001046 vCPU with about 87 MB stored. Applying [Railway usage rates](https://docs.railway.com/pricing/plans) gives roughly US$0.95 per month if sustained, before subscription, included credits, egress, backups or growth. This is an extrapolation. Include the runtime [secret](https://aws.amazon.com/secrets-manager/pricing/), API Gateway, Lambda, logs and transfer charges. Check the bills after the first week.
-
-The [price card](platform/pricing.ts) blocks paid requests when stale. Modelled transcription for four and five hours is A$4.07 and A$5.08 before retries, relay, hosting and tax. Automatic audio is disabled. See [assumptions and denominators](bench/README.md). The A$10 monthly ceiling applies to variable Guide and Live usage combined. Watch denied reservations, failed reconciliations, rejected content digests and elevated API errors. Disable paid routes on unexplained usage. Do not record questions, audio, signed links or tokens. The local report checks the most recent hour. There is no outbound alert subscription.
+The shared A$10 per member per UTC month applies to variable Guide and Live usage. Refresh and verify the [price card](platform/pricing.ts) before 10 January 2027 UTC. Paid calls fail closed on expiry. The on-device experimental listener adds no inference charge to the meter. Account separately for the model download, Railway, private object storage, logs, requests, distribution and other hosting. See [observed Guide usage](platform/guide-v2/README.md) and [Live assumptions](bench/README.md). Never retry an uncertain billed request automatically.

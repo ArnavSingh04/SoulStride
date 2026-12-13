@@ -1,4 +1,10 @@
-# Android acceptance record · 13 December 2026
+# Android acceptance record · 14 December 2026
+
+**[Preview 115 evidence and screen comparisons](115/README.md)** · [Local gallery](115/index.html) · [Private installation and recovery](../OPERATIONS.md)
+
+The 115 release was signed with the original certificate. We tested it on a clean 360 × 640 dp Android emulator and replaced the existing, seeded 108 install on a separate 412 × 914 dp emulator. The gallery identifies earlier builds used for additional checks. Its current screenshots are full-size image files from the devices. Download the directory to view the HTML gallery locally, or use the individual links in the evidence report.
+
+## Archived builds 101–108 · 13 December 2026
 
 All captures are reduced screenshots of synthetic data from local Android 13 x86_64 emulators. None show private invitations or download URLs. [Release hashes and commands](../OPERATIONS.md) pair each device result with its source. The same app package and signing certificate were used for each update.
 
