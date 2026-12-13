@@ -1,0 +1,188 @@
+import type {Objective, Stage, Variant} from '../../shared/v1';
+import {locales} from '../../shared/v1';
+import {task, vocabulary, type Activity, type Entry, type LessonVariant, type Scene, type T} from './author';
+
+// Japji 28. Keep the original learning and source identity. The spoken phrases
+// below are aligned with jp.292. Their brief explanations are editorial.
+const terms:Entry[]=[
+  ['circle',['sagal jamaatee','सगल जमाती','ਸਗਲ ਜਮਾਤੀ'],
+    ['Everyone belongs in the circle.','सब अपने हैं।','ਸਾਰੇ ਆਪਣੇ ਹਨ।']],
+  ['mind',['man jeetai','मनि जीतै','ਮਨਿ ਜੀਤੈ'],
+    ['The victory to seek is over one’s own mind.','जीत अपने मन पर पानी है।','ਜਿੱਤ ਆਪਣੇ ਮਨ ਉੱਤੇ ਪਾਉਣੀ ਹੈ।']],
+  ['world',['jag jeet','जगु जीतु','ਜਗੁ ਜੀਤੁ'],
+    ['Winning the world. The line connects this to the inner victory.','जगत को जीतना। इसे मन की जीत से जोड़ा गया है।','ਜਗਤ ਜਿੱਤਣਾ। ਇਸ ਨੂੰ ਮਨ ਦੀ ਜਿੱਤ ਨਾਲ ਜੋੜਿਆ ਹੈ।']]
+];
+
+const notice:Activity=[
+  ['Someone draws a circle around the words “sagal jamaatee”. What question belongs inside?',
+    '“सगल जमाती” के चारों तरफ़ एक गोला है। उसमें कौन सा सवाल रखें?',
+    '“ਸਗਲ ਜਮਾਤੀ” ਦੁਆਲੇ ਗੋਲਾ ਵਾਹਿਆ ਹੈ। ਵਿਚ ਕਿਹੜਾ ਸਵਾਲ ਲਿਖੀਏ?'],'who',
+  ['win',['What would a win look like?','जीत कैसी होगी?','ਜਿੱਤ ਕਿਹੋ ਜਿਹੀ ਹੋਵੇਗੀ?'],
+    ['Winning comes later in the line. Start with who is here.','जीत का ज़िक्र आगे है। पहले देखें, यहाँ कौन है।','ਜਿੱਤ ਦੀ ਗੱਲ ਅੱਗੇ ਹੈ। ਪਹਿਲਾਂ ਵੇਖੋ ਇੱਥੇ ਕੌਣ ਹੈ।']],
+  ['who',['Who belongs with me?','मेरे अपने कौन हैं?','ਮੇਰੇ ਆਪਣੇ ਕੌਣ ਹਨ?'],
+    ['Sagal widens the circle to everyone. Even a rival fits inside.','सगल में सब आ जाते हैं। वह भी जिससे होड़ है।','ਸਗਲ ਵਿਚ ਸਾਰੇ ਆ ਗਏ। ਉਹ ਵੀ ਜਿਸ ਨਾਲ ਮੁਕਾਬਲਾ ਹੈ।']],
+  ['work',['What can I work on in myself?','मैं अपने भीतर क्या सँभालूँ?','ਮੈਂ ਆਪਣੇ ਅੰਦਰ ਕੀ ਸੰਭਾਲਾਂ?'],
+    ['That is the question the next phrase, man jeetai, brings up.','यह सवाल आगे “मनि जीतै” से उठता है।','ਇਹ ਸਵਾਲ ਅੱਗੋਂ “ਮਨਿ ਜੀਤੈ” ਨਾਲ ਉੱਠਦਾ ਹੈ।']]
+];
+const connect:Activity=[
+  ['The line moves from “sagal jamaatee” to “man jeetai”. What changes?',
+    '“सगल जमाती” से “मनि जीतै” तक आते हुए क्या बदलता है?',
+    '“ਸਗਲ ਜਮਾਤੀ” ਤੋਂ “ਮਨਿ ਜੀਤੈ” ਤਕ ਆਉਂਦਿਆਂ ਕੀ ਬਦਲਦਾ ਹੈ?'],'direction',
+  ['permission',['We decide who has earned a place.','तय होता है कि कौन जगह पाने लायक़ है।','ਫ਼ੈਸਲਾ ਹੁੰਦਾ ਹੈ ਕਿ ਕੌਣ ਥਾਂ ਲੈਣ ਦੇ ਲਾਇਕ ਹੈ।'],
+    ['Sagal already includes everyone. Nobody has to win a place.','सगल में सब पहले से शामिल हैं। जगह जीतनी नहीं पड़ती।','ਸਗਲ ਵਿਚ ਸਾਰੇ ਪਹਿਲਾਂ ਹੀ ਸ਼ਾਮਲ ਹਨ। ਥਾਂ ਜਿੱਤਣੀ ਨਹੀਂ ਪੈਂਦੀ।']],
+  ['contest',['We learn to keep up with the winners.','हम जीतने वालों की बराबरी करना सीखते हैं।','ਅਸੀਂ ਜਿੱਤਣ ਵਾਲਿਆਂ ਦੀ ਬਰਾਬਰੀ ਕਰਨੀ ਸਿੱਖਦੇ ਹਾਂ।'],
+    ['It sounds like a contest. Look at where the line locates the work.','जीत सुनकर होड़ याद आती है। यहाँ मेहनत कहाँ करनी है?','ਜਿੱਤ ਸੁਣ ਕੇ ਮੁਕਾਬਲਾ ਚੇਤੇ ਆਉਂਦਾ ਹੈ। ਮਿਹਨਤ ਕਿੱਥੇ ਕਰਨੀ ਹੈ?']],
+  ['direction',['We turn to our own minds.','ध्यान अपने मन पर आता है।','ਧਿਆਨ ਆਪਣੇ ਮਨ ਵੱਲ ਜਾਂਦਾ ਹੈ।'],
+    ['The circle stays wide. The part we can work on is how we respond.','दायरा बड़ा ही रहता है। हम अपने जवाब को सँभाल सकते हैं।','ਘੇਰਾ ਵੱਡਾ ਹੀ ਰਹਿੰਦਾ ਹੈ। ਅਸੀਂ ਆਪਣੇ ਜਵਾਬ ਨੂੰ ਸੰਭਾਲ ਸਕਦੇ ਹਾਂ।']]
+];
+
+type Pair = Omit<Scene,'reflection'> & {transfer:Activity; recall:Activity; goal:T};
+const stories:Record<Stage,Pair>={
+  young:{
+    title:['The first person he called','पहला फ़ोन आपको आया','ਪਹਿਲਾ ਫ਼ੋਨ ਤੁਹਾਨੂੰ ਆਇਆ'],
+    scene:['You helped a friend practise for the internship you both wanted. He rings you first. “I got it!” You’re proud of him. Your stomach drops.',
+      'आप दोनों को वही इंटर्नशिप चाहिए थी। आपने दोस्त को इंटरव्यू का अभ्यास करवाया था। पहला फ़ोन आपको आया। “मेरा हो गया!” गर्व भी हुआ, दिल भी बैठ गया।',
+      'ਤੁਹਾਨੂੰ ਦੋਹਾਂ ਨੂੰ ਉਹੀ ਇੰਟਰਨਸ਼ਿਪ ਚਾਹੀਦੀ ਸੀ। ਤੁਸੀਂ ਦੋਸਤ ਨੂੰ ਇੰਟਰਵਿਊ ਦਾ ਅਭਿਆਸ ਕਰਵਾਇਆ ਸੀ। ਪਹਿਲਾ ਫ਼ੋਨ ਤੁਹਾਨੂੰ ਆਇਆ। “ਮੇਰੀ ਚੋਣ ਹੋ ਗਈ!” ਮਾਣ ਵੀ ਹੋਇਆ, ਦਿਲ ਵੀ ਡੁੱਬ ਗਿਆ।'],
+    goal:['Keep a friend in the circle when comparison starts.','तुलना के बीच भी दोस्त को अपना समझें।','ਤੁਲਨਾ ਵੇਲੇ ਵੀ ਦੋਸਤ ਨੂੰ ਆਪਣਾ ਜਾਣੋ।'],
+    explanation:['Guru Nanak Dev Ji speaks to yogis about signs of discipline. Here, sagal jamaatee makes everyone part of the fellowship. Man jeetai turns the idea of winning inward. What happens to the contest if the person who got the offer is still one of your people?',
+      'गुरु नानक देव जी योगियों से साधना की निशानियों की बात करते हैं। “सगल जमाती” में सब अपने हैं। “मनि जीतै” से जीत की बात अपने भीतर आ जाती है। जिसे मौका मिला वह अब भी अपना है, तो होड़ का क्या हुआ?',
+      'ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀਆਂ ਨਾਲ ਸਾਧਨਾ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। “ਸਗਲ ਜਮਾਤੀ” ਵਿਚ ਸਾਰੇ ਆਪਣੇ ਹਨ। “ਮਨਿ ਜੀਤੈ” ਨਾਲ ਜਿੱਤ ਦੀ ਗੱਲ ਆਪਣੇ ਅੰਦਰ ਆ ਜਾਂਦੀ ਹੈ। ਜਿਸ ਨੂੰ ਮੌਕਾ ਮਿਲਿਆ, ਉਹ ਅਜੇ ਵੀ ਆਪਣਾ ਹੈ। ਫਿਰ ਮੁਕਾਬਲੇ ਦਾ ਕੀ ਬਣਿਆ?'],
+    decision:[['He’s still on the phone. Which thought makes room for both parts of the line?',
+      'दोस्त अभी फ़ोन पर है। किस सोच में पंक्ति की दोनों बातें साथ आती हैं?',
+      'ਦੋਸਤ ਅਜੇ ਫ਼ੋਨ ’ਤੇ ਹੈ। ਕਿਹੜੀ ਸੋਚ ਵਿਚ ਪੰਕਤੀ ਦੀਆਂ ਦੋਵੇਂ ਗੱਲਾਂ ਇਕੱਠੀਆਂ ਆਉਂਦੀਆਂ ਹਨ?'],'listen',
+      ['strive',['I’ll ask what impressed them so I can try it next time.','पूछूँ कि उन्हें क्या पसंद आया, अगली बार मेरे काम आएगा।','ਪੁੱਛਾਂ ਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਕੀ ਚੰਗਾ ਲੱਗਿਆ ਤਾਂ ਜੋ ਅੱਗੇ ਮੇਰੇ ਕੰਮ ਆਵੇ।'],
+        ['A useful question for later. Right now it turns his news into your interview review.','बाद में यह काम आएगा। अभी उसकी ख़बर आपके इंटरव्यू की समीक्षा बन जाती है।','ਪਿੱਛੋਂ ਕੰਮ ਆਵੇਗਾ। ਹੁਣ ਉਹਦੀ ਖ਼ਬਰ ਤੁਹਾਡੀ ਇੰਟਰਵਿਊ ਦਾ ਜਾਇਜ਼ਾ ਬਣ ਜਾਂਦੀ ਹੈ।']],
+      ['listen',['That stings. I still want to hear how he found out.','कसक तो है। फिर भी सुनूँ कि उसे कैसे पता चला।','ਚੋਭ ਤਾਂ ਹੈ। ਫਿਰ ਵੀ ਸੁਣਾਂ ਕਿ ਉਹਨੂੰ ਕਿਵੇਂ ਪਤਾ ਲੱਗਿਆ।'],
+        ['You caught the comparison. His reason for calling still matters to you.','आपने तुलना होती देखी। उसने आपको क्यों फ़ोन किया, यह भी याद रहा।','ਤੁਸੀਂ ਤੁਲਨਾ ਹੁੰਦੀ ਵੇਖੀ। ਉਹਨੇ ਤੁਹਾਨੂੰ ਕਿਉਂ ਫ਼ੋਨ ਕੀਤਾ, ਇਹ ਵੀ ਚੇਤੇ ਰਿਹਾ।']],
+      ['wait',['I’ll say I’d already decided the role wasn’t for me.','कह दूँ कि वैसे भी यह काम करने का इरादा बदल गया था।','ਆਖ ਦਿਆਂ ਕਿ ਵੈਸੇ ਵੀ ਇਸ ਕੰਮ ਬਾਰੇ ਮੇਰਾ ਮਨ ਬਦਲ ਗਿਆ ਸੀ।'],
+        ['That might put him at ease. It also hides a real disappointment from view.','शायद उसकी झिझक दूर हो। पर अपनी असली मायूसी ढक जाती है।','ਸ਼ਾਇਦ ਉਹਦੀ ਝਿਜਕ ਲਹਿ ਜਾਵੇ। ਪਰ ਆਪਣਾ ਅਸਲ ਝੋਰਾ ਲੁਕ ਜਾਂਦਾ ਹੈ।']]],
+    transfer:[['Later the group chat says he only got in through contacts. You have no evidence. Which reply protects his dignity and stays honest?',
+      'ग्रुप में कोई लिखता है कि उसे बस जान-पहचान से जगह मिली। आपके पास कोई सबूत नहीं। किस जवाब में सच्चाई और दोस्त की इज़्ज़त दोनों रहेंगी?',
+      'ਗਰੁੱਪ ਵਿਚ ਕਿਸੇ ਨੇ ਲਿਖਿਆ ਕਿ ਉਹਦੀ ਚੋਣ ਸਿਫ਼ਾਰਸ਼ ਨਾਲ ਹੋਈ। ਤੁਹਾਡੇ ਕੋਲ ਕੋਈ ਸਬੂਤ ਨਹੀਂ। ਕਿਹੜੇ ਜਵਾਬ ਵਿਚ ਸੱਚ ਤੇ ਦੋਸਤ ਦੀ ਇੱਜ਼ਤ ਦੋਵੇਂ ਰਹਿਣਗੇ?'],'practice',
+      ['practice',['I saw him practise. I don’t know who picked him.','मैंने उसे तैयारी करते देखा। चुना किसने, पता नहीं।','ਮੈਂ ਉਹਨੂੰ ਤਿਆਰੀ ਕਰਦਿਆਂ ਵੇਖਿਆ। ਚੁਣਿਆ ਕਿਸ ਨੇ, ਪਤਾ ਨਹੀਂ।'],
+        ['You name what you know. You needn’t disclose how you feel or decide why they hired him.','आपने उतना कहा जितना पता है। अपना मन खोलना या चयन का कारण बताना ज़रूरी नहीं।','ਜਿੰਨਾ ਪਤਾ ਹੈ, ਓਨਾ ਕਿਹਾ। ਆਪਣਾ ਮਨ ਖੋਲ੍ਹਣਾ ਜਾਂ ਚੋਣ ਦਾ ਕਾਰਨ ਦੱਸਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।']],
+      ['proof',['He was the best candidate. I’m sure they saw that.','वही सबसे अच्छा उम्मीदवार था। उन्होंने यही देखा होगा।','ਉਹੀ ਸਭ ਤੋਂ ਵਧੀਆ ਉਮੀਦਵਾਰ ਸੀ। ਉਨ੍ਹਾਂ ਨੇ ਇਹੀ ਵੇਖਿਆ ਹੋਵੇਗਾ।'],
+        ['Loyalty is understandable. You still cannot speak for the panel.','दोस्त का साथ देना स्वाभाविक है। मगर आप चयन करने वालों की ओर से कैसे बोलेंगे?','ਦੋਸਤ ਦਾ ਸਾਥ ਦੇਣਾ ਸੁਭਾਵਕ ਹੈ। ਪਰ ਚੋਣ ਕਰਨ ਵਾਲਿਆਂ ਵੱਲੋਂ ਕਿਵੇਂ ਬੋਲੋਗੇ?']],
+      ['lecture',['It’s easy to say that when we’re all jealous of him.','हम सबको उससे जलन है, इसलिए ऐसी बात कहना आसान है।','ਸਾਨੂੰ ਸਾਰਿਆਂ ਨੂੰ ਉਹਦੇ ਨਾਲ ਸਾੜਾ ਹੈ, ਇਸੇ ਲਈ ਇਉਂ ਕਹਿਣਾ ਸੌਖਾ ਹੈ।'],
+        ['You can notice your own envy. You can’t know what everyone else is feeling.','अपनी जलन को पहचान सकते हैं। बाक़ी सबके मन की बात कैसे जानेंगे?','ਆਪਣਾ ਸਾੜਾ ਪਛਾਣ ਸਕਦੇ ਹੋ। ਬਾਕੀ ਸਾਰਿਆਂ ਦੇ ਮਨ ਦੀ ਕਿਵੇਂ ਜਾਣੋਗੇ?']]],
+    recall:[['Your flatmate wins a grant you missed. If you remember only “master your mind”, what might you miss?',
+      'साथ रहने वाले दोस्त को वज़ीफ़ा मिला, आपको नहीं। केवल “मन को जीतो” याद रहे तो क्या छूट सकता है?',
+      'ਨਾਲ ਰਹਿੰਦੇ ਦੋਸਤ ਨੂੰ ਵਜ਼ੀਫ਼ਾ ਮਿਲਿਆ, ਤੁਹਾਨੂੰ ਨਹੀਂ। ਜੇ ਸਿਰਫ਼ “ਮਨ ਨੂੰ ਜਿੱਤੋ” ਚੇਤੇ ਰਹੇ ਤਾਂ ਕੀ ਰਹਿ ਸਕਦਾ ਹੈ?'],'share',
+      ['plan',['A chance to improve the next application.','अगली अर्ज़ी बेहतर बनाने का मौका।','ਅਗਲੀ ਅਰਜ਼ੀ ਸੁਧਾਰਨ ਦਾ ਮੌਕਾ।'],
+        ['Useful in the long run. Which part of the line points beyond your own plans?','आगे काम आएगा। पंक्ति में अपनी योजनाओं से आगे किसकी बात है?','ਅੱਗੇ ਕੰਮ ਆਵੇਗਾ। ਪੰਕਤੀ ਵਿਚ ਆਪਣੀਆਂ ਯੋਜਨਾਵਾਂ ਤੋਂ ਅੱਗੇ ਕਿਹਦੀ ਗੱਲ ਹੈ?']],
+      ['share',['Your flatmate still belongs with you.','दोस्त अभी भी अपना है।','ਦੋਸਤ ਅਜੇ ਵੀ ਆਪਣਾ ਹੈ।'],
+        ['Sagal jamaatee includes the very person you are comparing yourself with.','सगल जमाती में वह भी है जिससे आप अपनी तुलना कर रहे हैं।','ਸਗਲ ਜਮਾਤੀ ਵਿਚ ਉਹ ਵੀ ਹੈ ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਆਪਣੀ ਤੁਲਨਾ ਕਰ ਰਹੇ ਹੋ।']],
+      ['calm',['The time it may take you to feel calm.','मन शांत होने में लगने वाला वक़्त।','ਮਨ ਸ਼ਾਂਤ ਹੋਣ ਵਿਚ ਲੱਗਣ ਵਾਲਾ ਸਮਾਂ।'],
+        ['Take the time you need. This still keeps the focus on your mind alone.','जितना समय चाहिए लें। यहाँ भी ध्यान अपने मन तक सीमित है।','ਜਿੰਨਾ ਸਮਾਂ ਚਾਹੀਦਾ ਹੈ ਲਓ। ਇੱਥੇ ਵੀ ਧਿਆਨ ਆਪਣੇ ਮਨ ਤਕ ਹੀ ਹੈ।']]]
+  },
+  child:{
+    title:['A place in the photo','फ़ोटो में एक जगह','ਫ਼ੋਟੋ ਵਿਚ ਇਕ ਥਾਂ'],
+    scene:['You came second. Your friend won the race. “Come be in my photo!” she calls. You wanted that shiny cup too.',
+      'तुम दौड़ में दूसरे नंबर पर आए। सहेली जीत गई। वह बुला रही है, “आओ, साथ फ़ोटो खिंचवाएँ!” उस चमकते कप पर तुम्हारा भी मन था।',
+      'ਦੌੜ ਵਿਚ ਤੂੰ ਦੂਜੇ ਨੰਬਰ ’ਤੇ ਆਈ। ਸਹੇਲੀ ਜਿੱਤ ਗਈ। ਉਹ ਆਵਾਜ਼ ਮਾਰਦੀ ਹੈ, “ਆ ਜਾ, ਇਕੱਠੀਆਂ ਫ਼ੋਟੋ ਖਿਚਾਈਏ!” ਤੇਰਾ ਜੀ ਵੀ ਕਰਦਾ ਸੀ ਕਿ ਚਮਕਦਾ ਕੱਪ ਤੈਨੂੰ ਮਿਲੇ।'],
+    goal:['Spot who is still your friend when you lose.','देखो, हारने पर भी कौन अपना है।','ਵੇਖ, ਹਾਰਨ ’ਤੇ ਵੀ ਕੌਣ ਆਪਣਾ ਹੈ।'],
+    explanation:['Guru Nanak Dev Ji is talking to yogis. Sagal jamaatee means everyone belongs. Man jeetai asks us to look at the win inside us. You can feel sad and still choose what to say.',
+      'गुरु नानक देव जी योगियों से बात कर रहे हैं। “सगल जमाती” यानी सब अपने हैं। “मनि जीतै” से हमें अपने मन की जीत याद आती है। उदासी हो, तब भी तुम चुन सकते हो कि क्या कहना है।',
+      'ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀਆਂ ਨਾਲ ਗੱਲ ਕਰ ਰਹੇ ਹਨ। “ਸਗਲ ਜਮਾਤੀ” ਭਾਵ ਸਾਰੇ ਆਪਣੇ ਹਨ। “ਮਨਿ ਜੀਤੈ” ਤੋਂ ਆਪਣੇ ਮਨ ਦੀ ਜਿੱਤ ਚੇਤੇ ਆਉਂਦੀ ਹੈ। ਮਨ ਉਦਾਸ ਹੋਵੇ ਤਾਂ ਵੀ ਤੂੰ ਚੁਣ ਸਕਦੀ ਹੈਂ ਕਿ ਕੀ ਕਹਿਣਾ ਹੈ।'],
+    decision:[['Which thought includes your own wish as well as your friend?','किस सोच में अपनी चाह भी है और सहेली भी?','ਕਿਹੜੀ ਸੋਚ ਵਿਚ ਆਪਣੀ ਰੀਝ ਵੀ ਹੈ ਤੇ ਸਹੇਲੀ ਵੀ?'],'photo',
+      ['later',['I’ll join her when I like coming second.','दूसरा नंबर अच्छा लगने लगे तो जाऊँ।','ਦੂਜਾ ਨੰਬਰ ਚੰਗਾ ਲੱਗਣ ਲੱਗੇ ਤਾਂ ਜਾਵਾਂਗੀ।'],
+        ['It’s okay to take a breath. Do you have to like losing first?','थोड़ा रुक सकते हो। क्या पहले हार अच्छी लगना ज़रूरी है?','ਥੋੜ੍ਹਾ ਰੁਕ ਸਕਦੀ ਹੈਂ। ਕੀ ਪਹਿਲਾਂ ਹਾਰ ਚੰਗੀ ਲੱਗਣੀ ਜ਼ਰੂਰੀ ਹੈ?']],
+      ['mask',['I’ll say I never wanted a cup so she’ll smile.','कह दूँ कि मुझे कप नहीं चाहिए था, वह हँस देगी।','ਆਖ ਦਿਆਂ ਮੈਨੂੰ ਕੱਪ ਨਹੀਂ ਚਾਹੀਦਾ ਸੀ, ਉਹ ਹੱਸ ਪਏਗੀ।'],
+        ['You want her to feel good. Can you tell the truth about the cup too?','तुम उसे हँसाना चाहते हो। कप वाली सच्ची बात भी कह सकते हो?','ਤੂੰ ਉਹਨੂੰ ਹਸਾਉਣਾ ਚਾਹੁੰਦੀ ਏਂ। ਕੱਪ ਵਾਲੀ ਸੱਚੀ ਗੱਲ ਵੀ ਦੱਸ ਸਕਦੀ ਏਂ?']],
+      ['photo',['I wanted that cup. I want our photo too.','कप भी चाहिए था। साथ फ़ोटो भी चाहिए।','ਕੱਪ ਵੀ ਚਾਹੀਦਾ ਸੀ। ਇਕੱਠਿਆਂ ਫ਼ੋਟੋ ਵੀ ਚਾਹੀਦੀ ਹੈ।'],
+        ['You heard your wish and your friend calling. There’s room for both.','तुमने मन की बात भी सुनी और सहेली की पुकार भी।','ਤੂੰ ਮਨ ਦੀ ਗੱਲ ਵੀ ਸੁਣੀ ਤੇ ਸਹੇਲੀ ਦੀ ਆਵਾਜ਼ ਵੀ।']]],
+    transfer:[['The photo is ready. A runner who came last is just outside the frame. How can he be in the picture too?',
+      'फ़ोटो लेने वाले हैं। आख़िरी आने वाला बच्चा ज़रा सा बाहर है। वह भी फ़ोटो में कैसे आएगा?',
+      'ਫ਼ੋਟੋ ਖਿੱਚਣ ਲੱਗੇ ਹਨ। ਅਖ਼ੀਰ ਵਿਚ ਆਇਆ ਬੱਚਾ ਰਤਾ ਕੁ ਬਾਹਰ ਹੈ। ਉਹ ਵੀ ਫ਼ੋਟੋ ਵਿਚ ਕਿਵੇਂ ਆਵੇਗਾ?'],'move',
+      ['winner',['I can ask him to take our photo.','मैं उसे हमारी फ़ोटो लेने को कह सकता हूँ।','ਮੈਂ ਉਹਨੂੰ ਸਾਡੀ ਫ਼ੋਟੋ ਖਿੱਚਣ ਨੂੰ ਆਖ ਸਕਦੀ ਹਾਂ।'],
+        ['That gives him a job. Will anyone see him in the photo?','उसे एक काम तो मिला। क्या वह फ़ोटो में दिखेगा?','ਉਹਨੂੰ ਕੰਮ ਤਾਂ ਮਿਲਿਆ। ਕੀ ਉਹ ਫ਼ੋਟੋ ਵਿਚ ਦਿਸੇਗਾ?']],
+      ['move',['I can move over and wave him in.','मैं उसे अपने पास बुला सकता हूँ।','ਮੈਂ ਪਾਸੇ ਹੋ ਕੇ ਉਹਨੂੰ ਕੋਲ ਬੁਲਾ ਸਕਦੀ ਹਾਂ।'],
+        ['There’s something you can choose right now. Sagal includes him too.','यह अभी तुम्हारे हाथ में है। सगल में वह भी है।','ਇਹ ਹੁਣੇ ਤੇਰੇ ਹੱਥ ਵਿਚ ਹੈ। ਸਗਲ ਵਿਚ ਉਹ ਵੀ ਹੈ।']]],
+    recall:[['Your brother gets the first turn on a swing. What can you choose now?',
+      'भाई को झूले पर पहली बारी मिली। अब तुम क्या चुन सकते हो?',
+      'ਵੀਰ ਨੂੰ ਝੂਲੇ ਉੱਤੇ ਪਹਿਲੀ ਵਾਰੀ ਮਿਲੀ। ਹੁਣ ਤੂੰ ਕੀ ਚੁਣ ਸਕਦੀ ਹੈਂ?'],'ask',
+      ['ask',['How I ask for a turn.','अपनी बारी कैसे माँगूँ।','ਆਪਣੀ ਵਾਰੀ ਕਿਵੇਂ ਮੰਗਾਂ।'],
+        ['You can want a turn and still ask kindly.','तुम्हारा भी मन है। यह प्यार से कह सकते हो।','ਤੇਰਾ ਵੀ ਜੀ ਕਰਦਾ ਹੈ। ਇਹ ਪਿਆਰ ਨਾਲ ਕਹਿ ਸਕਦੀ ਹੈਂ।']],
+      ['turn',['Who got the first turn.','पहली बारी किसे मिली।','ਪਹਿਲੀ ਵਾਰੀ ਕਿਹਨੂੰ ਮਿਲੀ।'],
+        ['That part has happened. What can you do next?','वह तो हो गया। अब क्या कर सकते हो?','ਉਹ ਤਾਂ ਹੋ ਗਿਆ। ਹੁਣ ਕੀ ਕਰ ਸਕਦੀ ਹੈਂ?']]]
+  },
+  teen:{
+    title:['A face in the front row','पहली कतार में कोई अपना','ਮੂਹਰਲੀ ਕਤਾਰ ਵਿਚ ਕੋਈ ਆਪਣਾ'],
+    scene:['You and Noor rehearsed the same solo after school. She gets it. “Will you sit up front? I need a face I know.” You can still hear yourself singing those first four bars.',
+      'स्कूल के बाद तुम और नूर एक ही गीत का रियाज़ करते थे। मंच पर अकेले गाने के लिए नूर चुनी गई। “आगे बैठोगे? कोई अपना दिखे तो हिम्मत रहेगी।” धुन अब भी तुम्हारे होंठों पर है।',
+      'ਸਕੂਲੋਂ ਆ ਕੇ ਤੂੰ ਤੇ ਨੂਰ ਇੱਕੋ ਗੀਤ ਦਾ ਰਿਆਜ਼ ਕਰਦੇ ਸੀ। ਸਟੇਜ ’ਤੇ ਇਕੱਲਿਆਂ ਗਾਉਣ ਲਈ ਨੂਰ ਚੁਣੀ ਗਈ। “ਮੂਹਰੇ ਬਹੇਂਗੀ? ਤੈਨੂੰ ਵੇਖ ਕੇ ਹੌਸਲਾ ਰਹੂ।” ਤੇਰੇ ਬੁੱਲ੍ਹਾਂ ’ਤੇ ਅਜੇ ਵੀ ਉਹੀ ਧੁਨ ਹੈ।'],
+    goal:['See what can change when a friend starts to feel like a rival.','देखो, जब दोस्त में प्रतिद्वंद्वी दिखे तो क्या बदल सकता है।','ਵੇਖ, ਜਦੋਂ ਸਹੇਲੀ ਵਿਚ ਸ਼ਰੀਕ ਦਿਸੇ ਤਾਂ ਕੀ ਬਦਲ ਸਕਦਾ ਹੈ।'],
+    explanation:['Speaking to yogis, Guru Nanak Dev Ji joins sagal jamaatee, a circle that includes everyone, to man jeetai, winning over your own mind. The cast list is fixed. What kind of place could Noor still have in your life?',
+      'योगियों से बात करते हुए गुरु नानक देव जी “सगल जमाती” यानी सबको अपना जानने को “मनि जीतै” यानी अपने मन पर जीत से जोड़ते हैं। नाम तय हो गया। तुम्हारी ज़िंदगी में नूर की जगह क्या होगी?',
+      'ਜੋਗੀਆਂ ਨਾਲ ਗੱਲ ਕਰਦਿਆਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ “ਸਗਲ ਜਮਾਤੀ” ਭਾਵ ਸਭ ਨੂੰ ਆਪਣਾ ਜਾਣਨ ਨੂੰ “ਮਨਿ ਜੀਤੈ” ਭਾਵ ਆਪਣੇ ਮਨ ਨੂੰ ਜਿੱਤਣ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਨਾਂ ਤੈਅ ਹੋ ਗਿਆ। ਤੇਰੀ ਜ਼ਿੰਦਗੀ ਵਿਚ ਨੂਰ ਦੀ ਕੀ ਥਾਂ ਹੋਵੇਗੀ?'],
+    decision:[['You need a moment. Which reply lets Noor know that and keeps the friendship open?',
+      'तुम्हें थोड़ा वक़्त चाहिए। किस जवाब से नूर को यह भी पता चले और दोस्ती भी झलके?',
+      'ਤੈਨੂੰ ਥੋੜ੍ਹਾ ਸਮਾਂ ਚਾਹੀਦਾ ਹੈ। ਕਿਹੜੇ ਜਵਾਬ ਤੋਂ ਨੂਰ ਨੂੰ ਇਹ ਵੀ ਪਤਾ ਲੱਗੇ ਤੇ ਦੋਸਤੀ ਵੀ ਦਿਸੇ?'],'honest',
+      ['honest',['I wanted that part too. Give me a minute? Then tell me everything.','मेरा भी बड़ा मन था। ज़रा सँभल लूँ? फिर पूरी बात सुनाना।','ਮੇਰਾ ਵੀ ਬੜਾ ਚਾਅ ਸੀ। ਰਤਾ ਸੰਭਲ ਲਵਾਂ? ਫੇਰ ਸਾਰੀ ਗੱਲ ਸੁਣਾਈਂ।'],
+        ['A little time and a real interest in Noor can go together.','थोड़ा वक़्त माँगना और नूर की ख़ुशी में साथ देना दोनों हो सकते हैं।','ਸਮਾਂ ਮੰਗਦਿਆਂ ਵੀ ਤੂੰ ਨੂਰ ਦੀ ਖ਼ੁਸ਼ੀ ਵਿਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੀ ਹੈਂ।']],
+      ['pretend',['Front row for sure. I was hoping for the chorus anyway.','हाँ, पक्का। वैसे भी मेरा मन तो सबके साथ गाने का था।','ਪੱਕੀ ਗੱਲ। ਉਂਜ ਵੀ ਮੇਰਾ ਤਾਂ ਸਾਰਿਆਂ ਨਾਲ ਗਾਉਣ ਨੂੰ ਜੀ ਸੀ।'],
+        ['Noor hears reassurance. What happened to the moment you needed?','नूर को तसल्ली मिली। तुम्हें जो वक़्त चाहिए था उसका क्या हुआ?','ਨੂਰ ਨੂੰ ਹੌਸਲਾ ਮਿਲਿਆ। ਤੈਨੂੰ ਜਿਹੜਾ ਸਮਾਂ ਚਾਹੀਦਾ ਸੀ, ਉਹਦਾ ਕੀ ਬਣਿਆ?']],
+      ['compare',['Give me a minute. I’m trying to work out what the judges preferred.','ज़रा रुकना। सोच रहा हूँ जजों को तुममें क्या ख़ास लगा होगा।','ਰਤਾ ਰੁਕੀਂ। ਸੋਚ ਰਹੀ ਹਾਂ ਜੱਜਾਂ ਨੂੰ ਤੇਰੇ ਵਿਚ ਕੀ ਖ਼ਾਸ ਲੱਗਿਆ ਹੋਵੇਗਾ।'],
+        ['You ask for time. You also put Noor right back in the audition.','वक़्त तो माँगा। साथ ही नूर को फिर से उसी मुक़ाबले में खड़ा कर दिया।','ਸਮਾਂ ਤਾਂ ਮੰਗਿਆ। ਨਾਲ ਹੀ ਨੂਰ ਨੂੰ ਫੇਰ ਮੁਕਾਬਲੇ ਵਿਚ ਖੜ੍ਹਾ ਕਰ ਦਿੱਤਾ।']]],
+    transfer:[['At rehearsal Noor misses a note and looks at you. Which thought brings you back to why she asked you to come?',
+      'अभ्यास में नूर का सुर चूकता है। वह तुम्हारी ओर देखती है। किस ख़याल से याद आएगा कि उसने क्यों बुलाया था?',
+      'ਅਭਿਆਸ ਵਿਚ ਨੂਰ ਦਾ ਸੁਰ ਖੁੰਝ ਗਿਆ। ਤੇਰੇ ਵੱਲ ਵੇਖਦੀ ਹੈ। ਕਿਹੜਾ ਖ਼ਿਆਲ ਚੇਤੇ ਕਰਾਏਗਾ ਕਿ ਉਹਨੇ ਕਿਉਂ ਬੁਲਾਇਆ ਸੀ?'],'face',
+      ['note',['I’ll note that bit to help her fix it later.','यहाँ निशान लगा दूँ, बाद में साथ सुधारेंगे।','ਇੱਥੇ ਨਿਸ਼ਾਨ ਲਾ ਦਿਆਂ, ਪਿੱਛੋਂ ਰਲ ਕੇ ਸੁਧਾਰਾਂਗੇ।'],
+        ['Feedback might help if she asks for it. What did she ask to see?','सलाह माँगे तो मदद होगी। अभी उसने क्या देखना चाहा था?','ਸਲਾਹ ਮੰਗੇ ਤਾਂ ਮਦਦ ਹੋਵੇਗੀ। ਹੁਣ ਉਹਨੇ ਕੀ ਵੇਖਣਾ ਚਾਹਿਆ ਸੀ?']],
+      ['face',['She knows me. I can catch her eye.','उसे अपना कोई चाहिए था। नज़र मिलाऊँ।','ਉਹਨੂੰ ਕੋਈ ਆਪਣਾ ਚਾਹੀਦਾ ਸੀ। ਨਜ਼ਰ ਮਿਲਾਵਾਂ।'],
+        ['A familiar face is what she asked for. You can offer that even today.','उसे कोई जाना-पहचाना चेहरा चाहिए था। आज भी तुम वह हो।','ਉਹਨੂੰ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਚਿਹਰਾ ਚਾਹੀਦਾ ਸੀ। ਅੱਜ ਵੀ ਤੂੰ ਉਹੀ ਹੈਂ।']],
+      ['solo',['I’ll quietly sing the right note from here.','यहीं से धीरे से सही सुर गा दूँ।','ਇੱਥੋਂ ਹੀ ਹੌਲੀ ਜਿਹੀ ਠੀਕ ਸੁਰ ਗਾ ਦਿਆਂ।'],
+        ['Your practice kicks in. She wanted to see a friend.','तुम्हें सुर याद है। नूर ने तो बस साथ चाहा था।','ਤੈਨੂੰ ਸੁਰ ਚੇਤੇ ਹੈ। ਨੂਰ ਨੇ ਤਾਂ ਸਿਰਫ਼ ਸਾਥ ਮੰਗਿਆ ਸੀ।']]],
+    recall:[['Someone else is captain. What might practising man jeetai look like at training?',
+      'कप्तान कोई और है। अभ्यास में “मनि जीतै” कैसे याद रखोगे?',
+      'ਕਪਤਾਨ ਕੋਈ ਹੋਰ ਹੈ। ਅਭਿਆਸ ਵੇਲੇ “ਮਨਿ ਜੀਤੈ” ਕਿਵੇਂ ਚੇਤੇ ਰੱਖੇਂਗੀ?'],'pass',
+      ['extra',['Set myself a target of beating the captain in every drill.','हर अभ्यास में कप्तान से ज़्यादा अंक लाने का लक्ष्य रखूँ।','ਹਰ ਅਭਿਆਸ ਵਿਚ ਕਪਤਾਨ ਨਾਲੋਂ ਵੱਧ ਅੰਕ ਲੈਣ ਦਾ ਟੀਚਾ ਰੱਖਾਂ।'],
+        ['A goal can help. Whose score is still in charge of your mood?','लक्ष्य काम आ सकता है। मन अभी भी किसके अंकों पर टिका है?','ਟੀਚਾ ਕੰਮ ਆ ਸਕਦਾ ਹੈ। ਮਨ ਅਜੇ ਵੀ ਕਿਹਦੇ ਅੰਕਾਂ ’ਤੇ ਟਿਕਿਆ ਹੈ?']],
+      ['pass',['Catch the comparison and call for a pass.','तुलना पहचानूँ और पास माँगूँ।','ਤੁਲਨਾ ਪਛਾਣਾਂ ਤੇ ਪਾਸ ਮੰਗਾਂ।'],
+        ['You spotted what your mind was doing and played as a teammate.','मन की हलचल देखी और साथी की तरह खेले।','ਮਨ ਦੀ ਖਿੱਚ ਵੇਖੀ ਤੇ ਸਾਥਣ ਵਾਂਗ ਖੇਡੀ।']]]
+  },
+  adult:{
+    title:['The shift you both needed','काम का वही समय दोनों को चाहिए था','ਇੱਕੋ ਸ਼ਿਫ਼ਟ ਦੋਹਾਂ ਨੂੰ ਚਾਹੀਦੀ ਸੀ'],
+    scene:['A colleague gets the flexible shift you both requested. She can now take her dad to physio. Just then the school asks who will collect your child on Thursday.',
+      'आप दोनों ने काम से जल्दी निकलने की अर्ज़ी दी। सहकर्मी की मंज़ूर हो गई। अब वे पिताजी को फ़िज़ियोथेरेपी के लिए ले जा सकेंगी। तभी स्कूल से सवाल आया, “गुरुवार को बच्चे को कौन लेने आएगा?”',
+      'ਤੁਸੀਂ ਦੋਹਾਂ ਨੇ ਕੰਮ ਤੋਂ ਛੇਤੀ ਜਾਣ ਦੀ ਸ਼ਿਫ਼ਟ ਮੰਗੀ। ਸਹਿਕਰਮੀ ਨੂੰ ਮਿਲ ਗਈ। ਹੁਣ ਉਹ ਪਿਤਾ ਜੀ ਨੂੰ ਫ਼ਿਜ਼ੀਓਥੈਰੇਪੀ ਲਈ ਲਿਜਾ ਸਕੇਗੀ। ਏਨੇ ਨੂੰ ਸਕੂਲੋਂ ਸੁਨੇਹਾ ਆਇਆ, “ਵੀਰਵਾਰ ਨੂੰ ਬੱਚੇ ਨੂੰ ਕੌਣ ਲੈਣ ਆਵੇਗਾ?”'],
+    goal:['Keep a colleague in the circle while speaking up for your family.','परिवार के लिए आवाज़ उठाते हुए सहकर्मी को भी अपना मानें।','ਪਰਿਵਾਰ ਲਈ ਗੱਲ ਕਰਦਿਆਂ ਸਹਿਕਰਮੀ ਨੂੰ ਵੀ ਆਪਣਾ ਜਾਣੋ।'],
+    explanation:['Guru Nanak Dev Ji speaks to yogis about discipline. Sagal jamaatee draws everyone into the fellowship. Man jeetai brings the work home to our minds. If your colleague stays in that circle, is there still room for your own child?',
+      'गुरु नानक देव जी योगियों से साधना की बात करते हैं। “सगल जमाती” में सब अपने हैं। “मनि जीतै” ध्यान अपने मन पर ले आता है। सहकर्मी को अपना मानते हुए अपने बच्चे की जगह कहाँ है?',
+      'ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀਆਂ ਨਾਲ ਸਾਧਨਾ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। “ਸਗਲ ਜਮਾਤੀ” ਵਿਚ ਸਾਰੇ ਆਪਣੇ ਹਨ। “ਮਨਿ ਜੀਤੈ” ਧਿਆਨ ਆਪਣੇ ਮਨ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਸਹਿਕਰਮੀ ਨੂੰ ਆਪਣਾ ਮੰਨਦਿਆਂ ਆਪਣੇ ਬੱਚੇ ਦੀ ਥਾਂ ਕਿੱਥੇ ਹੈ?'],
+    decision:[['Which thought makes space for both care needs?','किस सोच में दोनों की देखभाल के लिए जगह है?','ਕਿਹੜੀ ਸੋਚ ਵਿਚ ਦੋਹਾਂ ਦੀ ਦੇਖਭਾਲ ਲਈ ਥਾਂ ਹੈ?'],'arrange',
+      ['rank',['First I’ll explain why a school pickup should have taken priority.','पहले समझाऊँ कि बच्चे को लाना ज़्यादा ज़रूरी क्यों था।','ਪਹਿਲਾਂ ਸਮਝਾਵਾਂ ਕਿ ਬੱਚੇ ਨੂੰ ਲਿਆਉਣਾ ਵੱਧ ਜ਼ਰੂਰੀ ਕਿਉਂ ਸੀ।'],
+        ['Asking about the process is fair. Ranking the families puts her back in the role of rival.','फ़ैसले का आधार पूछना उचित है। परिवारों की तुलना से सहकर्मी फिर प्रतिद्वंद्वी लगने लगती हैं।','ਫ਼ੈਸਲੇ ਦਾ ਆਧਾਰ ਪੁੱਛਣਾ ਠੀਕ ਹੈ। ਪਰਿਵਾਰਾਂ ਦੀ ਤੁਲਨਾ ਨਾਲ ਸਹਿਕਰਮੀ ਫੇਰ ਸ਼ਰੀਕ ਦਿਸਣ ਲੱਗਦੀ ਹੈ।']],
+      ['arrange',['That helps her dad. Can we split Thursday’s shift?','उनके पिताजी को राहत मिली। गुरुवार की ड्यूटी बाँट लें?','ਉਹਦੇ ਪਿਤਾ ਜੀ ਨੂੰ ਰਾਹਤ ਮਿਲੀ। ਵੀਰਵਾਰ ਦੀ ਸ਼ਿਫ਼ਟ ਵੰਡ ਲਈਏ?'],
+        ['You can keep her relief in view while looking for a way to be at school.','उनकी राहत का ख़याल रखते हुए आप स्कूल पहुँचने का रास्ता खोज सकते हैं।','ਉਹਦੀ ਰਾਹਤ ਦਾ ਖ਼ਿਆਲ ਰੱਖਦਿਆਂ ਤੁਸੀਂ ਸਕੂਲ ਪਹੁੰਚਣ ਦਾ ਰਾਹ ਲੱਭ ਸਕਦੇ ਹੋ।']],
+      ['yield',['I’m glad her dad is sorted. I’ll leave the roster alone now.','अच्छा हुआ उनके पिताजी का इंतज़ाम हो गया। अब अपनी बात नहीं उठाऊँगा।','ਚੰਗਾ ਹੋਇਆ ਉਹਦੇ ਪਿਤਾ ਜੀ ਦਾ ਪ੍ਰਬੰਧ ਹੋ ਗਿਆ। ਹੁਣ ਆਪਣੀ ਗੱਲ ਨਹੀਂ ਚੁੱਕਦਾ।'],
+        ['You are looking out for her dad. Your child is in that circle too.','आपने उनके पिताजी का ख़याल रखा। अपना बच्चा भी उसी दायरे में है।','ਤੁਸੀਂ ਉਹਦੇ ਪਿਤਾ ਜੀ ਦਾ ਖ਼ਿਆਲ ਰੱਖਿਆ। ਆਪਣਾ ਬੱਚਾ ਵੀ ਉਸੇ ਘੇਰੇ ਵਿਚ ਹੈ।']]],
+    transfer:[['The manager asks for a written request. Which opening proposes cover for Thursday without comparing private commitments?',
+      'प्रबंधक ने लिखित अर्ज़ी माँगी है। किस शुरुआत में घरेलू ज़रूरतें तोले बिना गुरुवार का ठोस हल सुझाया गया है?',
+      'ਮੈਨੇਜਰ ਨੇ ਲਿਖਤੀ ਅਰਜ਼ੀ ਮੰਗੀ ਹੈ। ਕਿਹੜੀ ਸ਼ੁਰੂਆਤ ਵਿਚ ਦੋਹਾਂ ਪਰਿਵਾਰਾਂ ਦੀਆਂ ਲੋੜਾਂ ਤੋਲੇ ਬਿਨਾਂ ਵੀਰਵਾਰ ਲਈ ਕੋਈ ਠੋਸ ਹੱਲ ਹੈ?'],'cover',
+      ['both',['Could we compare both families’ appointment times before deciding?','तय करने से पहले दोनों परिवारों की ज़रूरतों का समय मिलाकर देखें?','ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਦੋਹਾਂ ਪਰਿਵਾਰਾਂ ਦੇ ਕੰਮਾਂ ਦੇ ਸਮੇਂ ਮਿਲਾ ਕੇ ਵੇਖੀਏ?'],
+        ['Comparing times sounds practical. It asks her to share private details first.','समय मिलाना काम का लगता है। पहले उन्हें निजी जानकारी देनी पड़ेगी।','ਸਮੇਂ ਮਿਲਾਉਣੇ ਕੰਮ ਦੇ ਲੱਗਦੇ ਹਨ। ਪਹਿਲਾਂ ਉਹਨੂੰ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਦੇਣੀ ਪਵੇਗੀ।']],
+      ['delay',['I’ll see how the new roster goes before I bring up Thursday again.','पहले नया समय आज़मा लें, फिर गुरुवार की बात उठाऊँगा।','ਪਹਿਲਾਂ ਨਵਾਂ ਸਮਾਂ ਅਜ਼ਮਾ ਲਈਏ, ਫੇਰ ਵੀਰਵਾਰ ਦੀ ਗੱਲ ਛੇੜਾਂਗਾ।'],
+        ['That gives the roster a chance. The school needs an answer now.','इससे नया समय आज़मा लेंगे। स्कूल को अभी जवाब चाहिए।','ਨਵਾਂ ਸਮਾਂ ਅਜ਼ਮਾ ਲਓਗੇ। ਸਕੂਲ ਨੂੰ ਹੁਣ ਜਵਾਬ ਚਾਹੀਦਾ ਹੈ।']],
+      ['cover',['Can we review cover for Thursday between three and four?','गुरुवार को तीन से चार के बीच किसी और की ड्यूटी लग सकती है?','ਕੀ ਵੀਰਵਾਰ ਤਿੰਨ ਤੋਂ ਚਾਰ ਵਿਚਾਲੇ ਕਿਸੇ ਹੋਰ ਦੀ ਡਿਊਟੀ ਲੱਗ ਸਕਦੀ ਹੈ?'],
+        ['Naming the gap invites a solution. Your colleague can keep her privacy.','ठीक समय बताने से हल खोज सकते हैं। सहकर्मी की निजता भी बनी रहती है।','ਸਮਾਂ ਦੱਸਣ ਨਾਲ ਹੱਲ ਲੱਭ ਸਕਦੇ ਹੋ। ਸਹਿਕਰਮੀ ਦੀ ਨਿੱਜਤਾ ਵੀ ਬਣੀ ਰਹਿੰਦੀ ਹੈ।']]],
+    recall:[['A neighbour gets respite care. Your request was refused. What does remembering the whole line allow?',
+      'पड़ोसी को घर पर देखभाल की सुविधा मिली। आपकी अर्ज़ी नामंज़ूर हुई। पूरी पंक्ति याद हो तो क्या कर सकते हैं?',
+      'ਗੁਆਂਢੀਆਂ ਨੂੰ ਘਰ ਵਿਚ ਦੇਖਭਾਲ ਲਈ ਮਦਦ ਮਿਲ ਗਈ। ਤੁਹਾਡੀ ਅਰਜ਼ੀ ਰੱਦ ਹੋਈ। ਪੂਰੀ ਪੰਕਤੀ ਚੇਤੇ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰ ਸਕਦੇ ਹੋ?'],'both',
+      ['both',['Share their relief and ask for a review.','उनकी ख़ुशी बाँटें और फिर विचार की अर्ज़ी दें।','ਉਨ੍ਹਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਵੰਡੋ ਤੇ ਮੁੜ ਵਿਚਾਰ ਦੀ ਅਰਜ਼ੀ ਦਿਓ।'],
+        ['You are both still in the circle. Seeking support is compatible with fellowship.','आप दोनों उसी दायरे में हैं। मदद माँगते हुए भी उनका साथ दे सकते हैं।','ਤੁਸੀਂ ਦੋਵੇਂ ਉਸੇ ਘੇਰੇ ਵਿਚ ਹੋ। ਮਦਦ ਮੰਗਦਿਆਂ ਵੀ ਉਨ੍ਹਾਂ ਦਾ ਸਾਥ ਦੇ ਸਕਦੇ ਹੋ।']],
+      ['silence',['Drop the appeal as a sign I’ve overcome envy.','ईर्ष्या पर जीत दिखाने के लिए अपील छोड़ दें।','ਸਾੜੇ ਉੱਤੇ ਜਿੱਤ ਦਿਖਾਉਣ ਲਈ ਅਪੀਲ ਛੱਡ ਦਿਓ।'],
+        ['You can choose to let go of resentment and still ask for the support you need.','मन की कड़वाहट छोड़कर भी ज़रूरी मदद माँग सकते हैं।','ਮਨ ਦੀ ਕੁੜੱਤਣ ਛੱਡ ਕੇ ਵੀ ਲੋੜੀਂਦੀ ਮਦਦ ਮੰਗ ਸਕਦੇ ਹੋ।']]]
+  }
+};
+
+export function fellowship(objective:Objective,old:Variant):LessonVariant {
+  const {locale,stage}=old;
+  const story=stories[stage];
+  const i=locales.indexOf(locale);
+  return {...old,title:story.title[i],scene:story.scene[i],explanation:story.explanation[i],goal:story.goal[i],
+    glossary:vocabulary(objective.id,locale,terms),
+    exercises:[task(objective.id,locale,'words','reading',notice),task(objective.id,locale,'application','application',story.decision),
+      task(objective.id,locale,'connect','reading',connect),task(objective.id,locale,'transfer','application',story.transfer)],
+    recall:task(objective.id,locale,'recall','recall',story.recall)};
+}
