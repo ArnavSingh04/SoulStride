@@ -21,8 +21,8 @@ export const will:Objective = {
       misconception:['A new colour means a new maker.','नया रंग यानी नया बनाने वाला।','ਨਵਾਂ ਰੰਗ ਭਾਵ ਨਵਾਂ ਬਣਾਉਣ ਵਾਲਾ।'],
       scene:['You mix yellow and blue. Green appears! Your cousin asks, “Who made the yellow picture? And the green one?” Both were yours.','तुमने पीला और नीला मिलाया। हरा बन गया! भाई पूछता है, “पीली तस्वीर किसने बनाई? और हरी?” दोनों तुमने बनाईं।','ਤੂੰ ਪੀਲਾ ਤੇ ਨੀਲਾ ਰਲਾਇਆ। ਹਰਾ ਬਣ ਗਿਆ! ਵੀਰ ਪੁੱਛਦਾ ਹੈ, “ਪੀਲੀ ਤਸਵੀਰ ਕਿਹਨੇ ਬਣਾਈ? ਤੇ ਹਰੀ?” ਦੋਵੇਂ ਤੂੰ ਬਣਾਈਆਂ।'],
       explanation:['After so many voices, Guru Nanak Dev Ji speaks of the One who is always true. Think of the colours and kinds of things in creation. The One who makes them also looks at what has been made.','इतनी आवाज़ों के बाद गुरु नानक देव जी सदा सच्चे एक करतार की बात करते हैं। रचना के रंग और तरह-तरह के रूप सोचो। बनाने वाला अपनी रचना को देखता भी है।','ਏਨੀਆਂ ਆਵਾਜ਼ਾਂ ਮਗਰੋਂ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸਦਾ ਸੱਚੇ ਇਕ ਕਰਤਾਰ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਰਚਨਾ ਦੇ ਰੰਗ ਤੇ ਭਾਂਤ ਭਾਂਤ ਦੇ ਰੂਪ ਸੋਚ। ਬਣਾਉਣ ਵਾਲਾ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ ਵੀ ਹੈ।'],
-      words:[['Which pair would you put beside your paints?','अपने रंगों के पास कौन सी जोड़ी रखोगे?','ਆਪਣੇ ਰੰਗਾਂ ਕੋਲ ਕਿਹੜੀ ਜੋੜੀ ਰੱਖੇਂਗਾ?'],'colours',
-        ['colours','ਰੰਗੀ ਰੰਗੀ',['Many colours come to mind.','कितने ही रंग याद आते हैं।','ਕਿੰਨੇ ਹੀ ਰੰਗ ਚੇਤੇ ਆਉਂਦੇ ਹਨ।']],
+      words:[['The pictures have one painter. Which pair points to the same One behind all the colours?','दोनों तस्वीरें तुमने बनाईं। कौन सी जोड़ी सारे रंगों के पीछे उसी एक की ओर इशारा करती है?','ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਤੂੰ ਬਣਾਈਆਂ। ਕਿਹੜੀ ਜੋੜੀ ਸਾਰੇ ਰੰਗਾਂ ਪਿੱਛੇ ਉਸੇ ਇਕ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੀ ਹੈ?'],'same',
+        ['colours','ਰੰਗੀ ਰੰਗੀ',['These words point to the many colours. Who made them?','यहाँ तरह-तरह के रंग हैं। इन्हें किसने बनाया?','ਇਹ ਬੋਲ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਰੰਗਾਂ ਲਈ ਹਨ। ਇਹ ਰੰਗ ਕਿਹਨੇ ਬਣਾਏ?']],
         ['same','ਸੋਈ ਸੋਈ',['This pair points to the same One.','यह जोड़ी उसी एक की ओर इशारा करती है।','ਇਹ ਜੋੜੀ ਉਸੇ ਇਕ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੀ ਹੈ।']]],
       reading:[['What else does the Maker do here?','यहाँ रचने वाला और क्या करता है?','ਇੱਥੇ ਬਣਾਉਣ ਵਾਲਾ ਹੋਰ ਕੀ ਕਰਦਾ ਹੈ?'],'looks',
         ['change',['Becomes a different maker for every colour','हर रंग के लिए अलग रचयिता बनता है','ਹਰ ਰੰਗ ਲਈ ਵੱਖਰਾ ਬਣਾਉਣ ਵਾਲਾ ਬਣਦਾ ਹੈ'],['Remember who made both your pictures.','याद करो, दोनों तस्वीरें किसने बनाईं?','ਚੇਤੇ ਕਰ, ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਕਿਹਨੇ ਬਣਾਈਆਂ?']],
@@ -45,7 +45,7 @@ export const will:Objective = {
       application:[['Which message leaves room for the singer you missed?','किस संदेश से छूटे गायक की जगह बनी रहेगी?','ਕਿਹੜੇ ਸੁਨੇਹੇ ਨਾਲ ਰਹਿ ਗਏ ਗਾਇਕ ਦੀ ਥਾਂ ਬਣੀ ਰਹੇਗੀ?'],'ask',
         ['ask',['“I hear another voice. Can anyone help me add the name?”','“एक और आवाज़ सुनाई देती है। नाम जोड़ने में कोई मदद करेगा?”','“ਇਕ ਹੋਰ ਆਵਾਜ਼ ਸੁਣਦੀ ਹੈ। ਨਾਂ ਜੋੜਨ ਵਿਚ ਕੋਈ ਮਦਦ ਕਰੇਗਾ?”'],['You distinguish what you heard from what you remember.','जो सुना और जो याद है, दोनों अलग रखे।','ਜੋ ਸੁਣਿਆ ਤੇ ਜੋ ਚੇਤੇ ਹੈ, ਦੋਵੇਂ ਵੱਖ ਰੱਖੇ।']],
         ['complete',['“Here is everyone who sang. I checked every face.”','“ये सभी गायक हैं। मैंने हर चेहरा देखा है।”','“ਇਹ ਸਾਰੇ ਗਾਇਕ ਹਨ। ਮੈਂ ਹਰ ਚਿਹਰਾ ਵੇਖਿਆ ਹੈ।”'],['Checking every visible face can still miss that voice.','हर चेहरा देखकर भी वह आवाज़ छूट सकती है।','ਹਰ ਚਿਹਰਾ ਵੇਖ ਕੇ ਵੀ ਉਹ ਆਵਾਜ਼ ਰਹਿ ਸਕਦੀ ਹੈ।']]],
-      recall:[['A friend says the last named devotee finishes the list. Which phrase reopens it?','दोस्त ने कहा कि भक्तों पर सूची पूरी हो गई। कौन से शब्द इसे फिर खोलते हैं?','ਦੋਸਤ ਨੇ ਆਖਿਆ ਕਿ ਭਗਤਾਂ ਤੱਕ ਲੜੀ ਪੂਰੀ ਹੋ ਗਈ। ਕਿਹੜੇ ਸ਼ਬਦ ਇਹਨੂੰ ਮੁੜ ਖੋਲ੍ਹਦੇ ਹਨ?'],'more',
+      recall:[['A friend says the list ends with the devotees. Which phrase reopens it?','दोस्त ने कहा कि भक्तों पर सूची पूरी हो गई। कौन से शब्द इसे फिर खोलते हैं?','ਦੋਸਤ ਨੇ ਆਖਿਆ ਕਿ ਭਗਤਾਂ ਤੱਕ ਲੜੀ ਪੂਰੀ ਹੋ ਗਈ। ਕਿਹੜੇ ਸ਼ਬਦ ਇਹਨੂੰ ਮੁੜ ਖੋਲ੍ਹਦੇ ਹਨ?'],'more',
         ['true','ਸੋਈ ਸੋਈ',['This shifts attention to the One.','यहाँ ध्यान उस एक की ओर मुड़ता है।','ਇੱਥੇ ਧਿਆਨ ਉਸ ਇਕ ਵੱਲ ਮੁੜਦਾ ਹੈ।']],
         ['more','ਹੋਰਿ ਕੇਤੇ',['So many others are still singing.','और कितने ही गा रहे हैं।','ਹੋਰ ਕਿੰਨੇ ਹੀ ਗਾ ਰਹੇ ਹਨ।']]],
       reflection:['Whose part in a shared project is easiest to miss?','मिलकर किए काम में किसका हिस्सा आसानी से छूट जाता है?','ਰਲ ਕੇ ਕੀਤੇ ਕੰਮ ਵਿਚ ਕਿਹਦਾ ਹਿੱਸਾ ਸੌਖਿਆਂ ਰਹਿ ਜਾਂਦਾ ਹੈ?']
@@ -70,7 +70,7 @@ export const will:Objective = {
     }),
     ...study({
       stage:'adult',
-      title:['A request and a condition','बिनती और शर्त','ਬੇਨਤੀ ਤੇ ਸ਼ਰਤ'],
+      title:['While we wait for the transfer','तबादले का इंतज़ार','ਬਦਲੀ ਦੀ ਉਡੀਕ'],
       goal:['Connect the uncommanded Sovereign with living in divine will.','जिसे हुक्म नहीं दे सकते उसकी रज़ा में रहना समझें।','ਜਿਸ ਨੂੰ ਹੁਕਮ ਨਹੀਂ ਦੇ ਸਕਦੇ ਉਹਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹਿਣਾ ਸਮਝੋ।'],
       misconception:['Living in divine will forbids making a request.','रज़ा में रहने का मतलब है कुछ माँग ही नहीं सकते।','ਰਜ਼ਾ ਵਿਚ ਰਹਿਣ ਦਾ ਮਤਲਬ ਹੈ ਕੁਝ ਮੰਗ ਹੀ ਨਹੀਂ ਸਕਦੇ।'],
       scene:['You have applied to move closer to your parents. Over dinner your father asks whether you still pray for the transfer. You do. You are also considering how to help if it falls through.','माता-पिता के पास तबादले की अर्ज़ी दी है। खाने पर पिताजी पूछते हैं, “अभी भी तबादले की अरदास करते हो?” हाँ। साथ ही सोच रहे हैं कि न हुआ तो मदद कैसे करेंगे।','ਮਾਪਿਆਂ ਨੇੜੇ ਬਦਲੀ ਲਈ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੈ। ਰੋਟੀ ਵੇਲੇ ਪਿਤਾ ਜੀ ਪੁੱਛਦੇ ਹਨ, “ਅਜੇ ਵੀ ਬਦਲੀ ਦੀ ਅਰਦਾਸ ਕਰਦੇ ਹੋ?” ਹਾਂ। ਨਾਲੇ ਸੋਚ ਰਹੇ ਹੋ ਕਿ ਨਾ ਹੋਈ ਤਾਂ ਮਦਦ ਕਿਵੇਂ ਕਰੋਗੇ।'],
