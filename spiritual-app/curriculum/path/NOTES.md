@@ -90,3 +90,9 @@ Read these four six-line pauris together. The repeated ਸੁਣਿਐ opens the
 * `japji.8` jp.061–063 · Children locate the repeated word with earth and sky. Teens trace the movement from spiritual figures to the breadth of creation. The lesson does not test a cosmology or require a particular reading of ਧਵਲ.
 * jp.064 · Young adults bring the question of lifespan from pauri seven to the image of death losing its hold, explicitly presented as a reading.
 * jp.065–066 · Adults read the two lines together and consider the limits of what can be inferred about someone grieving. Keep suffering and wrongdoing distinct.
+
+### Pauri 9
+
+* `japji.9` jp.067–068 · Children locate praise in a changed voice. Teens follow the surprising transition from names of deities to a person who has done wrong, then distinguish the everyday example of apologising from the explicit mention of praise.
+* jp.069–070 · Young adults place listening alongside bodily practice and textual study. These lines need neither a yoga instruction nor a hierarchy of religious traditions.
+* jp.071–072 · Adults join the refrain across the Ang boundary using the closing numeral.

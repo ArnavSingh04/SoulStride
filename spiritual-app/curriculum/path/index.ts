@@ -8,7 +8,8 @@ import { offer } from './offer';
 import { praise } from './praise';
 import { sing } from './sing';
 import { sky } from './sky';
+import { speech } from './speech';
 import { voices } from './voices';
 import { walk } from './walk';
 
-export const path:Objective[] = [limits, walk, hukam, voices, giving, offer, sing, giver, jewels, praise, sky];
+export const path:Objective[] = [limits, walk, hukam, voices, giving, offer, sing, giver, jewels, praise, sky, speech];

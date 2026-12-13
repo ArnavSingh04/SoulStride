@@ -139,3 +139,14 @@ test('pauri eight introduces attentive listening and the two closing lines',()=>
     adult:['pair','sit','joy']
   });
 });
+
+test('pauri nine keeps changed speech and the cross-Ang refrain in context',()=>{
+  checkIntent('japji.9',{
+    child:['praise','same','listen'],
+    teen:['turn','draft','praise'],
+    young:['body','both','texts'],
+    adult:['number','pair','pain']
+  });
+  const p9=path.find(o=>o.id==='japji.9')!;
+  assert.deepEqual(p9.lineIds.slice(-2).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[2,3]);
+});
