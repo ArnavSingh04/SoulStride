@@ -69,6 +69,10 @@ if (!$Warm) {
     $reader=[IO.StreamReader]::new($zip.GetEntry('assets/index.android.bundle').Open(),[Text.Encoding]::ASCII)
     try{if(!$reader.ReadToEnd().Contains($origin)){throw 'Staging origin missing from the compiled bundle.'}}finally{$reader.Dispose()}
   }finally{$zip.Dispose()}
+  $options=@()
+  if($AudioFixture){$options+='--lab'}
+  py.exe -3.12 -B "$root\scripts\inspect-preview.py" "$Build" --apk "$candidate" @options
+  if($LASTEXITCODE){throw 'Release content, manifest or decoder gate failed.'}
   [IO.File]::Copy((Resolve-Path $candidate).Path,$out,$false)
   Get-FileHash "$out"
 }

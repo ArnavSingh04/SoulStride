@@ -4,11 +4,12 @@ import {digestPattern} from '../shared/v2';
 import {withStaging} from './guide-v2/operator';
 import {activateCourse,files,stageCourse,status} from './course';
 import {contentStore} from './packs';
+import {pathFor} from './content';
 
 const [command,sha,target,expected]=process.argv.slice(2);
 async function main(){
   const dir=fileURLToPath(new URL('../dist/v2/',import.meta.url));
-  if(!['plan','stage','activate','status','migrate'].includes(command))throw Error('Choose command');
+  if(!['plan','stage','activate','status','migrate','verify'].includes(command))throw Error('Choose command');
   if(command==='plan'){
     const c=files(dir);
     console.log({version:c.catalog.version,previous:c.catalog.previous,sha:c.sha,objects:c.data.size,
@@ -25,6 +26,22 @@ async function main(){
         has_table_privilege('soulstride_runtime','soul.repeats','UPDATE') AS rewrite`);
       if(!caps?.guest||!caps.reader||caps.publisher||caps.rewrite)throw Error('Grant check');
       console.log(caps);
+    }
+    if(command==='verify'){
+      const c=files(dir),bucket=process.env.SS_PACK_BUCKET,active=await status(db);
+      if(c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
+         process.env.AWS_REGION!=='ap-southeast-2'||active.digest!==sha||active.version!==c.catalog.version||
+         active.objects!==c.data.size||active.previous!==c.catalog.previous)throw Error('Unexpected active course');
+      const store=contentStore(bucket),jobs=[...c.data];
+      const {rows}=await db.query('SELECT digest,bytes FROM soul.course_objects WHERE version=$1',[active.version]);
+      if(rows.length!==c.data.size||rows.some(r=>c.data.get(String(r.digest))?.length!==r.bytes))throw Error('Registration mismatch');
+      await Promise.all(Array.from({length:5},async()=>{
+        for(let pair=jobs.pop();pair;pair=jobs.pop()){
+          if(!pair[1].equals(await store.get(pathFor(pair[0]))))throw Error('Unexpected private object');
+        }
+      }));
+      if((await status(db)).digest!==sha)throw Error('Channel changed');
+      console.log('Verified all private course objects and registrations',c.data.size);
     }
     if(command==='stage'||command==='activate'){
       if(!digestPattern.test(sha)||process.env.SS_COURSE!=='verified')throw Error('Pin digest and opt in');
