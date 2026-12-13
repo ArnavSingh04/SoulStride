@@ -69,3 +69,20 @@ test('pauri 38 preserves the two different vowel forms and the close on grace',(
     assert.equal(q.options.find(o=>o.id==='awe')?.text,'ਭਉ');
   }
 });
+
+test('the salok heading and final numeral stay with the six lines of the closing verse',()=>{
+  checkIntent('japji.salok',{
+    child:['water','world','earth'],
+    teen:['deeds','truth','play'],
+    young:['own','repair','near'],
+    adult:['effort','shared','influence','with']
+  });
+  const last=closing.at(-1)!;
+  assert.equal(last.id,'japji.salok');
+  assert.equal(last.lineIds[0],'jp.379');
+  assert.equal(last.lineIds.at(-1),'jp.385');
+  assert.equal(last.quote.split('\n').length,7);
+  assert.ok(last.quote.startsWith('ਸਲੋਕੁ ॥\n'));
+  assert.ok(last.quote.endsWith('ਨਾਲਿ ॥੧॥'));
+  assert.equal(new Set(closing.flatMap(o=>o.lineIds)).size,40);
+});

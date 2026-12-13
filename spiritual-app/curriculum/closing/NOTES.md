@@ -18,3 +18,10 @@ All 40 original Gurmukhi lines checked against [Ang 7](https://www.srigranth.org
 * jp.372–373 · Children give patience the active role of goldsmith. Young adults read self-restraint, understanding and knowledge as parts of the same image.
 * jp.374–375 · Teens distinguish the exact spellings ਭਉ and ਭਾਉ in context. The first carries reverent awe, the second love. Retain the imagery of heat, effort, vessel and nectar.
 * jp.376 · Young adults return to ਘੜੀਐ from pauri 36 in the image of a true mint and Shabad. jp.377–378 · Adults follow the work into the language of grace. The closing lines are essential to avoid reducing the image to a formula for earning grace.
+
+## Closing salok · japji.salok · Ang 8
+
+* jp.379 is structural. Its exact heading ਸਲੋਕੁ ॥ is included with the six lines it introduces. The child explanation identifies the heading. This marks the change in form after pauri 38 without creating an isolated heading exercise. Order 39 is a sorting value, not a pauri number.
+* jp.380–381 · Children use the family and caregiver images for air, water, earth, day and night. Teens follow play into the consideration of deeds in jp.382.
+* jp.383 · Young adults read their own actions alongside spiritual nearness and distance. The scenario gives no authority to rank others.
+* jp.384–385 · Adults connect remembrance of Naam, sustained effort and radiant faces with many being freed in company. The final ਨਾਲਿ brings the scope back beyond oneself. Preserve the salok’s own closing numeral in full.
