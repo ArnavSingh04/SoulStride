@@ -23,14 +23,15 @@ const profiles=book.stages.flatMap(stage=>book.locales.map(locale=>locale+'.'+st
 book.objectives=pack.objectives.map(o=>{
   if(o.variants.map(v=>v.locale+'.'+v.stage).sort().join('|')!==profiles)throw Error('profile gap');
   const existing=book.objectives.find(v=>v.id===o.id);
-  const structural=existing?.structural??(o.id==='japji.salok'?['jp.379']:undefined);
+  const headings=['jp.002','jp.379','sg.8.9ANB'].filter(id=>o.lineIds.includes(id));
+  const structural=existing?.structural??(headings.length?headings:undefined);
   const taught=existing?.taught??o.lineIds.filter(id=>!structural?.includes(id));
   const refs=[...taught,...(structural??[])].sort();
   if(refs.join('|')!==o.lineIds.join('|'))throw Error('source drift '+o.id);
   const exercises=o.variants.flatMap(v=>v.exercises);
   const kinds=[...new Set(exercises.map(x=>x.kind))];
   const unit=Number(o.passageId.split('.')[1]);
-  const group=unit>=36||o.passageId==='japji.salok'?'closing':unit>=32?'realms':unit>=28?'yogis':unit>=24?'wonder':unit>=20?'bathing':unit>=16?'creation':unit>=12?'assent':'path';
+  const group=o.passageId==='group.4CW'?'door':unit>=36||o.passageId==='japji.salok'?'closing':unit>=32?'realms':unit>=28?'yogis':unit>=24?'wonder':unit>=20?'bathing':unit>=16?'creation':unit>=12?'assent':'path';
   const scope=o.id==='japji.28'&&pack.objectives.some(x=>x.lineIds.includes('jp.291'))?
     'curriculum/yogis/NOTES.md':existing?.scope??'curriculum/'+group+'/NOTES.md';
   if(scope.startsWith('curriculum/')&&!fs.existsSync(scope))throw Error('Missing rationale '+scope);

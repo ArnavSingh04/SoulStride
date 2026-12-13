@@ -5,13 +5,20 @@ import {win} from '../curriculum/win';
 import {corpus} from '../sources';
 import {validatePack} from '../curriculum/validate';
 
-test('the ordered course covers a continuous prefix of Japji, retains the approved example and has no broken edges',()=>{
+test('the whole Japji path is reachable from a fresh guest or with the sample already completed',()=>{
   assert.deepEqual(validatePack(pack,corpus),[]);
   assert.equal(pack.objectives.find(o=>o.id==='japji.28'),win);
   const path=pack.objectives;
-  const ids=path.flatMap(o=>o.lineIds);
-  assert.ok(ids.length>=311);
-  assert.deepEqual(ids,Array.from({length:ids.length},(_,i)=>'jp.'+String(i+1).padStart(3,'0')));
+  const japji=path.filter(o=>o.passageId.startsWith('japji.'));
+  assert.deepEqual(japji.flatMap(o=>o.lineIds),corpus.prayers.find(p=>p.id==='japji-sahib')!.lineIds);
+  assert.equal(japji.at(-1)?.id,'japji.salok');
+  for(const done of [new Set<string>(),new Set([win.id])]){
+    for(const o of path){
+      assert.ok(o.prerequisites.every(k=>done.has(k)),o.id);
+      done.add(o.id);
+    }
+    assert.equal(done.size,path.length);
+  }
   for(const o of path){
     const passage=corpus.passages.find(p=>p.id===o.passageId)!;
     assert.deepEqual(path.filter(x=>x.passageId===o.passageId).flatMap(x=>x.lineIds),passage.lineIds);
