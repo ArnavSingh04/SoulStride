@@ -157,7 +157,7 @@ export const receive:Objective = {
           option('pain','ਦੂਖ ਭੂਖ','These name suffering and hunger just before the turn.')),
         ask('application','What stays within what you actually know?','meal',
           option('lesson','“I know why this happened. There’s a lesson you’re meant to learn.”','The line never supplies that explanation for your flatmate.'),
-          option('meal','“I don’t know why this has happened. Can we sort out dinner together?”','You can sit with the line and respond to a real need.'))
+          option('meal','“I can’t say what this means for you. Can we sort out dinner together?”','You can sit with the line and respond to a real need.'))
       ],
       recall:ask('recall','Who is addressed by the line about even these being a gift?','giver',
         option('giver','The Giver','ਦਾਤਾਰ is the direct address.'),
@@ -176,7 +176,7 @@ export const receive:Objective = {
           option('pain','ਦੂਖ ਭੂਖ','मोड़ से पहले दुख और भूख का नाम आया।'),
           option('you','ਤੇਰੀ ਦਾਤਾਰ','“तेरी” और “दाता” से बात की दिशा साफ़ है।')),
         ask('application','कौन सी बात उतनी ही है जितना आप जानते हैं?','meal',
-          option('meal','“वजह मुझे नहीं पता। आज खाने का इंतज़ाम साथ करें?”','पंक्ति पर विचार करते हुए भी ज़रूरत का ध्यान रख सकते हैं।'),
+          option('meal','“तुम्हारे लिए इसका क्या मतलब है, यह मैं तय नहीं कर सकता। आज साथ मिलकर खाने का इंतज़ाम करें?”','पंक्ति पर विचार करते हुए भी ज़रूरत का ध्यान रख सकते हैं।'),
           option('lesson','“मुझे पता है ऐसा क्यों हुआ। तुम्हें कुछ सीखना है।”','पंक्ति दोस्त के लिए ऐसी वजह नहीं बताती।'))
       ],
       recall:ask('recall','ये भी दात हैं, यह बात किससे कही गई है?','giver',
@@ -189,7 +189,7 @@ export const receive:Objective = {
       title:'ਗੱਲ ਕਿਹਦੇ ਨਾਲ ਹੋ ਰਹੀ ਹੈ?',
       goal:'ਭੁੱਖ ਤੋਂ ਦਾਤ ਤੱਕ ਦੇ ਔਖੇ ਮੋੜ ਵਿੱਚ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਵਾਜ਼ ਸੁਣੋ।',
       misconception:'ਮੈਂ ਕਿਸੇ ਨੂੰ ਦੱਸ ਸਕਦਾ ਹਾਂ ਕਿ ਆਪਣੇ ਦੁੱਖ ਵਿੱਚ ਉਹ ਕੀ ਮਹਿਸੂਸ ਕਰੇ।',
-      scene:'ਨਾਲ ਰਹਿੰਦਾ ਮਿੱਤਰ ਕਿਰਾਇਆ ਜੋੜਨ ਲਈ ਡੰਗ ਟਪਾ ਰਿਹਾ ਹੈ। ਸ਼ਾਮ ਨੂੰ ਪਾਠ ਵਿੱਚ ਦੁੱਖ, ਭੁੱਖ ਤੇ ਦਾਤ ਦੀਆਂ ਪੰਕਤੀਆਂ ਆਉਂਦੀਆਂ ਹਨ। ਕੁਝ ਸਮਝਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਠਹਿਰਦੇ ਹੋ।',
+      scene:'ਨਾਲ ਰਹਿੰਦਾ ਮਿੱਤਰ ਕਿਰਾਇਆ ਭਰਨ ਲਈ ਕਈ ਡੰਗ ਭੁੱਖਾ ਰਹਿੰਦਾ ਹੈ। ਸ਼ਾਮ ਨੂੰ ਪਾਠ ਵਿੱਚ ਦੁੱਖ, ਭੁੱਖ ਤੇ ਦਾਤ ਦੀਆਂ ਪੰਕਤੀਆਂ ਆਉਂਦੀਆਂ ਹਨ। ਕੁਝ ਸਮਝਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਠਹਿਰਦੇ ਹੋ।',
       explanation:'ਪਉੜੀ ਸੱਚਮੁੱਚ ਦੇ ਦੁੱਖ ਦਾ ਨਾਂ ਲੈਂਦੀ ਹੈ। ਫੇਰ ਸਿੱਧਾ ਦਾਤੇ ਨੂੰ ਆਖਦੀ ਹੈ ਕਿ ਇਹ ਵੀ ਤੇਰੀ ਦਾਤ ਹਨ। ਭਰੋਸੇ ਦੀ ਇਹ ਗੱਲ ਸੌਖੀ ਨਹੀਂ। “ਤੇਰੀ” ਵੱਲ ਧਿਆਨ ਦਿਓ। ਗੱਲ ਦਾਤੇ ਨਾਲ ਹੋ ਰਹੀ ਹੈ। ਇਸ ਤੋਂ ਸਾਨੂੰ ਕਿਸੇ ਹੋਰ ਦੀ ਭੁੱਖ ਦਾ ਕਾਰਨ ਦੱਸਣ ਦਾ ਹੱਕ ਨਹੀਂ ਮਿਲਦਾ।',
       exercises:[
         ask('words','ਕਿਹੜੇ ਸ਼ਬਦ ਦੱਸਦੇ ਹਨ ਕਿ ਗੱਲ ਕਿਹਦੇ ਨਾਲ ਹੋ ਰਹੀ ਹੈ?','you',
@@ -197,7 +197,7 @@ export const receive:Objective = {
           option('pain','ਦੂਖ ਭੂਖ','ਮੋੜ ਤੋਂ ਪਹਿਲਾਂ ਦੁੱਖ ਤੇ ਭੁੱਖ ਦਾ ਨਾਂ ਆਇਆ।')),
         ask('application','ਕਿਹੜੀ ਗੱਲ ਓਨੀ ਹੀ ਹੈ ਜਿੰਨਾ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ?','meal',
           option('lesson','“ਮੈਨੂੰ ਪਤਾ ਹੈ ਇੰਜ ਕਿਉਂ ਹੋਇਆ। ਤੂੰ ਕੁਝ ਸਿੱਖਣਾ ਹੈ।”','ਪੰਕਤੀ ਮਿੱਤਰ ਲਈ ਅਜਿਹਾ ਕਾਰਨ ਨਹੀਂ ਦੱਸਦੀ।'),
-          option('meal','“ਕਾਰਨ ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ। ਅੱਜ ਰੋਟੀ ਦਾ ਇੰਤਜ਼ਾਮ ਇਕੱਠੇ ਕਰੀਏ?”','ਪੰਕਤੀ ਉੱਤੇ ਵਿਚਾਰ ਕਰਦਿਆਂ ਵੀ ਲੋੜ ਦਾ ਧਿਆਨ ਰੱਖ ਸਕਦੇ ਹਾਂ।'))
+          option('meal','“ਤੇਰੇ ਲਈ ਇਹਦਾ ਕੀ ਮਤਲਬ ਹੈ, ਇਹ ਮੈਂ ਨਹੀਂ ਕਹਿ ਸਕਦਾ। ਅੱਜ ਰੋਟੀ ਦਾ ਇੰਤਜ਼ਾਮ ਰਲ ਕੇ ਕਰੀਏ?”','ਪੰਕਤੀ ਉੱਤੇ ਵਿਚਾਰ ਕਰਦਿਆਂ ਵੀ ਲੋੜ ਦਾ ਧਿਆਨ ਰੱਖ ਸਕਦੇ ਹਾਂ।'))
       ],
       recall:ask('recall','ਇਹ ਵੀ ਦਾਤ ਹਨ, ਇਹ ਗੱਲ ਕਿਹਨੂੰ ਆਖੀ ਹੈ?','giver',
         option('giver','ਦਾਤੇ ਨੂੰ।','ਦਾਤਾਰ ਆਖ ਕੇ ਸਿੱਧਾ ਪੁਕਾਰਿਆ ਹੈ।'),
