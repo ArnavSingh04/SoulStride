@@ -79,7 +79,9 @@ test('app layers agree with the pinned per-prayer and full-source coverage',asyn
   a.deepEqual(report.SGGS.translations,{en:1,hi:0,pa:0});
   a.equal(report.selectedDasam.roman,912);
   a.equal(report.selectedDasam.devanagari,912);
-  a.equal(report.firstHundred.unmapped[0]?.start??4041,report.firstHundred.meanings.en+1);
+  a.deepEqual(report.firstHundred.unmapped,[]);
+  a.deepEqual(report.firstHundred.meanings,{en:4040,hi:4040,pa:4040});
+  a.deepEqual(report.selectedDasam.meanings,{en:912,hi:912,pa:912});
 });
 
 test('Rehras keeps its exact selected sources including Anand 1–5 and 40',()=>{
@@ -136,4 +138,49 @@ test('Sukhmani notes follow the ordered prayer across 35 Angs and distinct secti
   a.match(lines[18].original,/ਸੁਖਮਨੀ/);
   a.match(lines[19].original,/ਰਹਾਉ/);
   a.match(lines[2026].original,/॥੮॥੨੪॥$/);
+});
+
+test('opening SGGS notes follow the original order, authors, pauses and final cross-Ang group',async()=>{
+  const {catalog,notes}=await import('../sources/aids/catalog');
+  const {readFileSync}=await import('node:fs');
+  const pages=[1,51,101].map(n=>JSON.parse(readFileSync('sources/data/ang-'+n+'.json','utf8')) as Record<string,string>);
+  const first=pages.slice(0,2).flatMap(p=>Object.values(p).flatMap(s=>s.split('\n')));
+  const next=pages[2]['101'].split('\n');
+  const group=first.at(-1)!.split('\t')[2];
+  const boundary=next.findIndex(row=>row.split('\t')[2]!==group);
+  a.deepEqual([first.length,group,boundary],[4031,'8Q6',9]);
+  const rows=[...first,...next.slice(0,boundary)].map(row=>row.split('\t'));
+  const segments=['japji','soDar','soPurakh','sohila',...Array.from({length:11},(_,i)=>'siri'+(i+1))];
+  a.deepEqual(segments.flatMap(k=>Object.keys(catalog[k])),rows.map(row=>row[0]));
+  const names:Record<string,string[]>={
+    '੧':['Nanak','नानक','ਨਾਨਕ'],'੨':['Angad','अंगद','ਅੰਗਦ'],'੩':['Amar','अमर','ਅਮਰ'],
+    '੪':['Ram','राम','ਰਾਮ'],'੫':['Arjan','अर्जन','ਅਰਜਨ']
+  };
+  // The same spelling is a verb in these two lines, with the marked
+  // refrain on a different line. Do not label them as standalone pauses.
+  const verbs=new Set(['sg.30.XWFY','sg.46.MA41']);
+  let headers=0,pauses=0;
+  for(const [i,[id,,,,,ord,,,original]] of rows.entries()){
+    a.equal(Number(ord),i+1,id);
+    const [en,hi,pa]=notes[id];
+    const author=original.match(/(?:ਮਃ|ਮਹਲਾ) ([੧-੫])/u)?.[1];
+    if(author){
+      headers++;
+      for(const [col,name] of names[author].entries())a.ok(notes[id][col].includes(name),id);
+    }
+    const pause=original.includes('ਰਹਾਉ')&&!verbs.has(id);
+    a.equal(/pause/i.test(en),pause,id);
+    if(pause){
+      pauses++;
+      a.match(hi,/ठहर/u,id);
+      a.match(pa,/ਠਹਿ/u,id);
+    }
+  }
+  a.deepEqual([headers,pauses],[213,161]);
+  for(const [one,two] of [[1320,2615],[1321,2616]]){
+    const x=rows[one-1],y=rows[two-1];
+    a.notEqual(x[0],y[0]);
+    a.equal(x[8],y[8]);
+    a.deepEqual(notes[x[0]],notes[y[0]]);
+  }
 });

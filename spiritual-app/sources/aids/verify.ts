@@ -73,8 +73,9 @@ export function coverage(){
         a.ok(layer?.attribution&&layer.text.length&&layer.text===layer.text.trim(),id);
         a.doesNotMatch(layer.text,/[\u0000-\u001F\uFFFD]/u,id);
         if(lang==='en')a.doesNotMatch(layer.text,/[\u0900-\u097F\u0A00-\u0A7F]/u,id);
-        if(lang==='hi')a.doesNotMatch(layer.text,/[\u0A00-\u0A7F]/u,id);
-        if(lang==='pa')a.doesNotMatch(layer.text,/[\u0900-\u0963]/u,id);
+        if(lang==='hi')a.doesNotMatch(layer.text,/[A-Za-z\u0A00-\u0A7F]/u,id);
+        a.match(layer.text,lang==='en'?/[A-Za-z]/:lang==='hi'?/[\u0904-\u0939]/u:/[\u0A05-\u0A39]/u,id);
+        if(lang==='pa')a.doesNotMatch(layer.text,/[A-Za-z\u0900-\u0963]/u,id);
       }
       return [id,line.original];
     });
