@@ -56,7 +56,7 @@ export const bird:Chapter={
       title:['Just one reply','बस एक जवाब','ਬਸ ਇਕ ਜਵਾਬ'],
       scene:['You send a clever reply in a group chat. Everyone laughs. Now you keep checking for more reactions even as practice begins.','टोली में मज़ेदार जवाब भेजा। सब हँसे। अभ्यास शुरू होने पर भी तुम बार बार देखते हो और किसने जवाब दिया।','ਟੋਲੀ ਵਿਚ ਮਜ਼ੇਦਾਰ ਜਵਾਬ ਭੇਜਿਆ। ਸਭ ਹੱਸੇ। ਅਭਿਆਸ ਸ਼ੁਰੂ ਹੋਣ ਤੇ ਵੀ ਤੁਸੀਂ ਮੁੜ ਮੁੜ ਵੇਖਦੇ ਹੋ ਹੋਰ ਕਿਸ ਨੇ ਜਵਾਬ ਦਿੱਤਾ।'],
       explanation:['The laugh can be lovely. Watch what happens next. In the shabad a bird of craving loses its way out.','हँसी प्यारी हो सकती है। आगे देखो क्या हुआ। शबद में तृष्णा का पक्षी निकलने का रास्ता खो देता है।','ਹਾਸਾ ਪਿਆਰਾ ਹੋ ਸਕਦਾ ਹੈ। ਅੱਗੇ ਵੇਖੋ ਕੀ ਹੋਇਆ। ਸ਼ਬਦ ਵਿਚ ਤ੍ਰਿਸ਼ਨਾ ਦਾ ਪੰਛੀ ਨਿਕਲਣ ਦਾ ਰਾਹ ਗੁਆ ਲੈਂਦਾ ਹੈ।'],
-      decision:[['Which detail comes closest to being caught?','फँसने के सबसे पास कौन सी बात है?','ਫਸਣ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਕਿਹੜੀ ਗੱਲ ਹੈ?'],'stuck',
+      decision:[['When does the wish for another reply start to pull you away?','एक और जवाब की चाह कब तुम्हारा ध्यान खींचने लगी?','ਇਕ ਹੋਰ ਜਵਾਬ ਦੀ ਚਾਹ ਕਦੋਂ ਤੁਹਾਡਾ ਧਿਆਨ ਖਿੱਚਣ ਲੱਗੀ?'],'stuck',
         ['stuck',['Checking during practice','अभ्यास में भी देखना','ਅਭਿਆਸ ਵਿਚ ਵੀ ਵੇਖਣਾ'],
           ['Your attention followed the replies past the time you meant to stop.','रुकने के समय के बाद भी ध्यान जवाबों में था।','ਰੁਕਣ ਦੇ ਵੇਲੇ ਮਗਰੋਂ ਵੀ ਧਿਆਨ ਜਵਾਬਾਂ ਵਿਚ ਸੀ।']],
         ['wit',['Thinking up a witty remark','मज़ेदार बात सोचना','ਮਜ਼ੇਦਾਰ ਗੱਲ ਸੋਚਣੀ'],
