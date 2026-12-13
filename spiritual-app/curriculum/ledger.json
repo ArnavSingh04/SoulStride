@@ -1,1 +1,19 @@
-{"schema":1,"version":null,"published":[],"claims":[],"next":"japji.opening","blocked":[]}
+{
+  "schema":1,
+  "version":"1.0.0",
+  "sha256":"15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d",
+  "contentCommit":"f76f706",
+  "locales":["en","hi","pa"],
+  "stages":["child","teen","young","adult"],
+  "editorial":{"style":"owner approved","review":"Independent Codex sampling on 73a8ab0, 29 checks passed. No native or scholarly sign-off."},
+  "published":[],
+  "readable":["jp.001–004","jp.290–299"],
+  "objectives":[
+    {"id":"japji.mool","taught":["jp.001"],"practice":"word and application","assessed":true,"recall":true,"variants":12,"scope":"ੴ, ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Other terms need study."},
+    {"id":"japji.time","taught":["jp.003","jp.004"],"structural":["jp.002"],"practice":"title, recurring ਸਚੁ and time","assessed":true,"recall":true,"variants":12},
+    {"id":"japji.28","taught":["jp.292"],"practice":"fellowship and mastery of mind","assessed":true,"recall":true,"variants":12,"scope":"Revisit the surrounding pauri when the path reaches 28."}
+  ],
+  "claims":[{"branch":"task/lessons","range":"japji.1","lines":["jp.005","jp.010"]}],
+  "next":"japji.2",
+  "blocked":["Modern translations and commentary pending reuse clearance"]
+}
