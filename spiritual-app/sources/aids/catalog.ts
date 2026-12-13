@@ -10,6 +10,7 @@ import siri5 from './siri-5.json';
 import siri6 from './siri-6.json';
 import siri7 from './siri-7.json';
 import siri8 from './siri-8.json';
+import siri9 from './siri-9.json';
 import rehras from './rehras.json';
 import jaap from './jaap.json';
 import sukhmani1 from './sukhmani-1.json';
@@ -22,6 +23,6 @@ import sukhmani6 from './sukhmani-6.json';
 // Keep by-occurrence dictionaries small and independently auditable. Their
 // source and editorial hashes are pinned by verify.ts, outside the app graph.
 export const catalog:Record<string,Record<string,string[]>>={
-  japji,soDar,soPurakh,sohila,siri1,rehras,jaap,sukhmani1,sukhmani2,sukhmani3,sukhmani4,sukhmani5,sukhmani6,siri2,siri3,siri4,siri5,siri6,siri7,siri8
+  japji,soDar,soPurakh,sohila,siri1,rehras,jaap,sukhmani1,sukhmani2,sukhmani3,sukhmani4,sukhmani5,sukhmani6,siri2,siri3,siri4,siri5,siri6,siri7,siri8,siri9
 };
 export const notes:Record<string,string[]>=Object.assign(Object.create(null),...Object.values(catalog));
