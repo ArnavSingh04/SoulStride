@@ -3,12 +3,14 @@ import {task, vocabulary, type LessonVariant, type Study} from './v2/author';
 import {readable} from './v2/cues';
 import {fellowship} from './v2/fellowship';
 import {opening} from './v2/opening';
+import {walk} from './v2/walk';
 import {paper} from './v2/paper';
+import {turning} from './v2/turning';
 import {sopurakh} from './sopurakh';
 
 // Authoring boundary. Build the new course from immutable 1.8.0 learning
 // identities. Neither archived pack bytes nor downloaded lessons are mutated.
-const studies:Record<string,Study>={...opening,'japji.12':paper};
+const studies:Record<string,Study>={...opening,...walk,...turning,'japji.12':paper};
 
 function edition(o:Objective,old:Variant):LessonVariant {
   if(o.id==='japji.28')return fellowship(o,old);
