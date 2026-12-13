@@ -31,7 +31,7 @@ export const countless:Objective = {
       reading:[['What stayed the same through your taps?','थापों के साथ क्या एक जैसा रहा?','ਥਾਪਾਂ ਨਾਲ ਕੀ ਇਕੋ ਜਿਹਾ ਰਿਹਾ?'],'many',
         ['many',['The word for countless','अनगिनत का शब्द','ਅਣਗਿਣਤ ਲਈ ਸ਼ਬਦ'],['It holds many different things together.','यह अलग बातें जोड़ता है।','ਇਹ ਵੱਖ ਵੱਖ ਗੱਲਾਂ ਜੋੜਦਾ ਹੈ।']],
         ['action',['Everyone was reading aloud.','सब ऊँची आवाज़ में पढ़ रहे थे।','ਸਾਰੇ ਉੱਚੀ ਪੜ੍ਹ ਰਹੇ ਸਨ।'],['Listen for the quiet ones near ਮੋਨਿ.','ਮੋਨਿ के पास चुप रहने वालों को याद करो।','ਮੋਨਿ ਕੋਲ ਚੁੱਪ ਰਹਿਣ ਵਾਲਿਆਂ ਨੂੰ ਚੇਤੇ ਕਰ।']]],
-      recall:[['You count eight taps. What have you counted?','आठ थापें गिनीं। क्या गिना?','ਅੱਠ ਥਾਪਾਂ ਗਿਣੀਆਂ। ਕੀ ਗਿਣਿਆ?'],'sounds',
+      recall:[['You tap once for each ਅਸੰਖ. What can you count?','हर ਅਸੰਖ पर थाप दी। क्या गिन सकते हो?','ਹਰ ਅਸੰਖ ਉੱਤੇ ਥਾਪ ਦਿੱਤੀ। ਕੀ ਗਿਣ ਸਕਦਾ ਹੈਂ?'],'sounds',
         ['people',['All the people praying','प्रार्थना करने वाले सब लोग','ਅਰਦਾਸ ਕਰਨ ਵਾਲੇ ਸਾਰੇ ਜੀਅ'],['One tap can stand for countless people.','एक थाप में अनगिनत लोग आ सकते हैं।','ਇਕ ਥਾਪ ਵਿਚ ਅਣਗਿਣਤ ਜੀਅ ਆ ਸਕਦੇ ਹਨ।']],
         ['sounds',['Times you tapped','उँगली की थापें','ਉਂਗਲ ਦੀਆਂ ਥਾਪਾਂ'],['We can count the sounds we make.','अपनी आवाज़ें गिन सकते हैं।','ਆਪਣੀਆਂ ਥਾਪਾਂ ਗਿਣ ਸਕਦੇ ਹਾਂ।']]],
       reflection:['Which word did you hear between two taps?','दो थापों के बीच कौन सा शब्द सुना?','ਦੋ ਥਾਪਾਂ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸ਼ਬਦ ਸੁਣਿਆ?']
