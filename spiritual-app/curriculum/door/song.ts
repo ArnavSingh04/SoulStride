@@ -19,21 +19,21 @@ export const song:Objective = {
   variants:[
     ...study({
       stage:'child',
-      title:['Who sings without a mouth?','बिना मुँह के कौन गाता है?','ਬਿਨਾਂ ਮੂੰਹ ਤੋਂ ਕੌਣ ਗਾਉਂਦਾ ਹੈ?'],
-      goal:['Notice who joins the song after the musicians.','बाजे वालों के बाद गीत में कौन जुड़ता है?','ਸਾਜ਼ ਵਾਲਿਆਂ ਮਗਰੋਂ ਗੀਤ ਵਿਚ ਕੌਣ ਰਲਦਾ ਹੈ?'],
+      title:['Two words to listen for','दो शब्दों पर कान लगाओ','ਦੋ ਬੋਲ ਧਿਆਨ ਨਾਲ ਸੁਣ'],
+      goal:['Listen for the same two words as the singers change.','गाने वाले बदलते हैं। दो शब्द सुनो जो बार-बार आते हैं।','ਗਾਉਣ ਵਾਲੇ ਬਦਲਦੇ ਹਨ। ਉਹ ਦੋ ਬੋਲ ਸੁਣ ਜੋ ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਹਨ।'],
       misconception:['Only people with singing voices can appear in this song.','इस गीत में सिर्फ़ गाने वाले लोग आ सकते हैं।','ਇਸ ਗੀਤ ਵਿਚ ਸਿਰਫ਼ ਗਾਉਣ ਵਾਲੇ ਲੋਕ ਆ ਸਕਦੇ ਹਨ।'],
-      scene:['Rain fills a bucket. The wind rattles the leaves. Your cousin says, “I hear a song!” Where is the singer?','बारिश से बाल्टी भर रही है। हवा से पत्ते खड़खड़ा रहे हैं। बहन बोली, “मुझे गाना सुनाई दे रहा है!” गायक कहाँ है?','ਮੀਂਹ ਨਾਲ ਬਾਲਟੀ ਭਰ ਰਹੀ ਹੈ। ਹਵਾ ਨਾਲ ਪੱਤੇ ਖੜਕਦੇ ਹਨ। ਭੈਣ ਆਖਦੀ, “ਮੈਨੂੰ ਗੀਤ ਸੁਣਦਾ ਹੈ!” ਗਾਉਣ ਵਾਲਾ ਕਿੱਥੇ ਹੈ?'],
+      scene:['You and a friend play a listening game. She reads each line slowly. You hold up two fingers each time you hear the same two words at the start. How soon will you lift them again?','तुम दोनों एक खेल खेलते हो। सहेली धीरे-धीरे हर पंक्ति पढ़ती है। शुरुआत में वही दो शब्द सुनकर तुम दो उँगलियाँ उठाते हो। अगली बार कब उठाओगे?','ਤੁਸੀਂ ਦੋਵੇਂ ਇਕ ਖੇਡ ਖੇਡਦੇ ਹੋ। ਸਹੇਲੀ ਹਰ ਤੁਕ ਹੌਲੀ ਹੌਲੀ ਪੜ੍ਹਦੀ ਹੈ। ਮੁੱਢ ਵਿਚ ਉਹੀ ਦੋ ਬੋਲ ਸੁਣ ਕੇ ਤੂੰ ਦੋ ਉਂਗਲਾਂ ਚੁੱਕਦਾ ਹੈਂ। ਅਗਲੀ ਵਾਰੀ ਕਦੋਂ ਚੁੱਕੇਂਗਾ?'],
       explanation:['So Dar has just named singers. Now Guru Nanak Dev Ji pictures wind, water and fire singing to the One. Even the great worlds join in. Try hearing the first two words over and over.','सो दर में अभी गायकों की बात आई थी। अब गुरु नानक देव जी हवा, पानी और आग को करतार की सिफ़त गाते दिखाते हैं। बड़े-बड़े लोक भी साथ हैं। पहले दो शब्द बार-बार सुनो।','ਸੋ ਦਰ ਵਿਚ ਹੁਣੇ ਗਾਉਣ ਵਾਲਿਆਂ ਦੀ ਗੱਲ ਸੀ। ਹੁਣ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਹਵਾ, ਪਾਣੀ ਤੇ ਅੱਗ ਨੂੰ ਕਰਤਾਰ ਦੀ ਸਿਫ਼ਤ ਗਾਉਂਦੇ ਵਿਖਾਉਂਦੇ ਹਨ। ਵੱਡੇ ਵੱਡੇ ਜਹਾਨ ਵੀ ਨਾਲ ਹਨ। ਪਹਿਲੇ ਦੋ ਸ਼ਬਦ ਮੁੜ ਮੁੜ ਸੁਣ।'],
-      words:[['Which words fit the leaves and the rain?','पत्तों की सरसराहट और बारिश से कौन से शब्द मिलते हैं?','ਪੱਤਿਆਂ ਦੀ ਖੜਖੜ ਤੇ ਮੀਂਹ ਨਾਲ ਕਿਹੜੇ ਸ਼ਬਦ ਮਿਲਦੇ ਹਨ?'],'elements',
-        ['elements','ਪਵਣੁ ਪਾਣੀ',['Wind moves the leaves. Rain gives us water.','हवा पत्ते हिलाती है। बारिश पानी लाती है।','ਹਵਾ ਪੱਤੇ ਹਿਲਾਉਂਦੀ ਹੈ। ਮੀਂਹ ਪਾਣੀ ਲਿਆਉਂਦਾ ਹੈ।']],
+      words:[['Which two words keep coming back at the start?','शुरू में कौन से दो शब्द बार-बार आते हैं?','ਮੁੱਢ ਵਿਚ ਕਿਹੜੇ ਦੋ ਬੋਲ ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਹਨ?'],'elements',
+        ['elements','ਗਾਵਨਿ ਤੁਧਨੋ',['They sing to You. Each new line here begins with these words.','वे तुम्हारी सिफ़त गाते हैं। यहाँ हर पंक्ति इन्हीं शब्दों से शुरू होती है।','ਉਹ ਤੇਰੀ ਸਿਫ਼ਤ ਗਾਉਂਦੇ ਹਨ। ਇੱਥੇ ਹਰ ਤੁਕ ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।']],
         ['strong','ਵੀਰ ਕਰਾਰੇ',['These words point to brave people.','ये शब्द बहादुर लोगों के हैं।','ਇਹ ਸ਼ਬਦ ਬਹਾਦਰ ਜਣਿਆਂ ਲਈ ਹਨ।']]],
-      reading:[['Who else sings in that very first group?','उसी पहली टोली में और कौन गाता है?','ਉਸੇ ਪਹਿਲੀ ਟੋਲੀ ਵਿਚ ਹੋਰ ਕੌਣ ਗਾਉਂਦਾ ਹੈ?'],'fire',
+      reading:[['Who joins wind and water in the first line?','पहली पंक्ति में हवा और पानी के साथ कौन गाता है?','ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਹਵਾ ਤੇ ਪਾਣੀ ਨਾਲ ਕੌਣ ਗਾਉਂਦਾ ਹੈ?'],'fire',
         ['jewel',['Jewels','रत्न','ਰਤਨ'],['They join later. Look right after ਪਾਣੀ.','वे आगे आएँगे। ਪਾਣੀ के ठीक बाद देखो।','ਉਹ ਮਗਰੋਂ ਆਉਣਗੇ। ਪਾਣੀ ਤੋਂ ਐਨ ਪਿੱਛੇ ਵੇਖ।']],
         ['fire',['Fire','आग','ਅੱਗ'],['ਬੈਸੰਤਰੁ gives fire a place in the song.','ਬੈਸੰਤਰੁ में आग गीत में शामिल हुई।','ਬੈਸੰਤਰੁ ਨਾਲ ਅੱਗ ਗੀਤ ਵਿਚ ਰਲੀ।']]],
       recall:[['A friend draws a world with no mouth. Could it join this song?','दोस्त ने बिना मुँह वाली दुनिया बनाई। क्या वह गीत में आ सकती है?','ਦੋਸਤ ਨੇ ਬਿਨਾਂ ਮੂੰਹ ਤੋਂ ਜਹਾਨ ਬਣਾਇਆ। ਕੀ ਉਹ ਗੀਤ ਵਿਚ ਆ ਸਕਦਾ ਹੈ?'],'world',
         ['world',['Yes, even worlds sing in this picture.','हाँ, इस तस्वीर में लोक भी गाते हैं।','ਹਾਂ, ਇਸ ਤਸਵੀਰ ਵਿਚ ਜਹਾਨ ਵੀ ਗਾਉਂਦੇ ਹਨ।'],['Look for ਬ੍ਰਹਮੰਡਾ in the last line here.','यहाँ आख़िरी पंक्ति में ਬ੍ਰਹਮੰਡਾ देखो।','ਇੱਥੇ ਅਖ਼ੀਰਲੀ ਤੁਕ ਵਿਚ ਬ੍ਰਹਮੰਡਾ ਵੇਖ।']],
         ['mouth',['It needs a mouth first.','पहले मुँह बनाना होगा।','ਪਹਿਲਾਂ ਮੂੰਹ ਬਣਾਉਣਾ ਪਵੇਗਾ।'],['How did wind and water join in?','फिर हवा और पानी कैसे आए?','ਫਿਰ ਹਵਾ ਤੇ ਪਾਣੀ ਕਿਵੇਂ ਰਲੇ?']]],
-      reflection:['Which sound outdoors reminds you of a song?','बाहर की कौन सी आवाज़ तुम्हें गीत याद दिलाती है?','ਬਾਹਰਲੀ ਕਿਹੜੀ ਆਵਾਜ਼ ਤੈਨੂੰ ਗੀਤ ਚੇਤੇ ਕਰਾਉਂਦੀ ਹੈ?']
+      reflection:['Switch places. Which singer would you like your friend to listen for?','अब तुम पढ़ो। सहेली से किसका नाम सुनने को कहोगे?','ਹੁਣ ਤੂੰ ਪੜ੍ਹ। ਸਹੇਲੀ ਨੂੰ ਕਿਸ ਦਾ ਨਾਂ ਸੁਣਨ ਲਈ ਆਖੇਂਗਾ?']
     }),
     ...study({
       stage:'teen',
@@ -55,7 +55,7 @@ export const song:Objective = {
     }),
     ...study({
       stage:'young',
-      title:['The phrase a transcript lost','लिखते समय छूटे दो शब्द','ਲਿਖਦਿਆਂ ਖੁੰਝੇ ਦੋ ਸ਼ਬਦ'],
+      title:['Check how the line begins','पंक्ति की शुरुआत जाँचें','ਤੁਕ ਦਾ ਮੁੱਢ ਪਰਖੋ'],
       goal:['Use the local wording to distinguish this list from Japji pauri 27.','इसी शबद के बोलों से इसे जपुजी की पौड़ी २७ से अलग पहचानें।','ਇਸੇ ਸ਼ਬਦ ਦੇ ਬੋਲਾਂ ਤੋਂ ਇਸ ਨੂੰ ਜਪੁਜੀ ਦੀ ਪਉੜੀ ੨੭ ਨਾਲੋਂ ਵੱਖ ਪਛਾਣੋ।'],
       misconception:['A familiar line from Japji can fill the same position here unchanged.','जपुजी की जानी पंक्ति यहाँ ज्यों की त्यों रख सकते हैं।','ਜਪੁਜੀ ਦੀ ਜਾਣੀ ਤੁਕ ਇੱਥੇ ਜਿਉਂ ਦੀ ਤਿਉਂ ਰੱਖ ਸਕਦੇ ਹਾਂ।'],
       scene:['A friend made a practice transcript from memory. The line about the keepers of the record sounds like Japji. You check the words immediately before ਚਿਤੁ ਗੁਪਤੁ.','दोस्त ने अभ्यास के लिए याद से लिख लिया। लेखा रखने वालों की पंक्ति जपुजी जैसी लगती है। आप ਚਿਤੁ ਗੁਪਤੁ के ठीक पहले के शब्द जाँचते हैं।','ਦੋਸਤ ਨੇ ਅਭਿਆਸ ਲਈ ਯਾਦ ਤੋਂ ਲਿਖ ਲਿਆ। ਲੇਖਾ ਰੱਖਣ ਵਾਲਿਆਂ ਦੀ ਤੁਕ ਜਪੁਜੀ ਵਰਗੀ ਲੱਗਦੀ ਹੈ। ਤੁਸੀਂ ਚਿਤੁ ਗੁਪਤੁ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਦੇ ਸ਼ਬਦ ਪਰਖਦੇ ਹੋ।'],
