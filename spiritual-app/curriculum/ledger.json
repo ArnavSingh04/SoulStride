@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.5.0",
-  "sha256": "1308dec14387f7af1f3c08e2883ee5e68c01dface263cae379e638f0b17f8bbe",
-  "contentCommit": "6f6707df1d7f44f3edb61b67d92ac2e9f18e67ba",
+  "version": "1.6.0",
+  "sha256": "f2411088afdfb4b9edc8b0c56b8cea1d50f7def56ff4f730a7ca83c67d3c8c81",
+  "contentCommit": "7b787d7888f07c305689fec4ab6792e2d03dfb62",
   "locales": [
     "en",
     "hi",
@@ -16,7 +16,7 @@
   ],
   "editorial": {
     "style": "owner approved sample",
-    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once."
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once. Pauris 32–38 and salok at 3848cef and ecd856f. Changes checked at ff10000, 780f558 and cc2228e, then complete unit rechecked at 7b787d7. All 1,914 questions passed 20 shuffles each."
   },
   "published": [
     {
@@ -66,6 +66,14 @@
       "build": 104,
       "objectives": 43,
       "variants": 516
+    },
+    {
+      "version": "1.6.0",
+      "sha256": "f2411088afdfb4b9edc8b0c56b8cea1d50f7def56ff4f730a7ca83c67d3c8c81",
+      "commit": "7b787d7888f07c305689fec4ab6792e2d03dfb62",
+      "build": 105,
+      "objectives": 53,
+      "variants": 636
     }
   ],
   "readable": [
@@ -1072,23 +1080,252 @@
       "variants": 12,
       "firstPublished": "1.5.0",
       "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
+      "id": "japji.32",
+      "passage": "japji.32",
+      "taught": [
+        "jp.312",
+        "jp.313",
+        "jp.314",
+        "jp.315",
+        "jp.316"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/realms/NOTES.md"
+    },
+    {
+      "id": "japji.33",
+      "passage": "japji.33",
+      "taught": [
+        "jp.317",
+        "jp.318",
+        "jp.319",
+        "jp.320",
+        "jp.321",
+        "jp.322",
+        "jp.323",
+        "jp.324"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/realms/NOTES.md"
+    },
+    {
+      "id": "japji.34.earth",
+      "passage": "japji.34",
+      "taught": [
+        "jp.325",
+        "jp.326",
+        "jp.327",
+        "jp.328",
+        "jp.329"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/realms/NOTES.md"
+    },
+    {
+      "id": "japji.34",
+      "passage": "japji.34",
+      "taught": [
+        "jp.330",
+        "jp.331",
+        "jp.332",
+        "jp.333",
+        "jp.334",
+        "jp.335"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/realms/NOTES.md"
+    },
+    {
+      "id": "japji.35",
+      "passage": "japji.35",
+      "taught": [
+        "jp.336",
+        "jp.337",
+        "jp.338",
+        "jp.339",
+        "jp.340",
+        "jp.341",
+        "jp.342",
+        "jp.343",
+        "jp.344",
+        "jp.345"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/realms/NOTES.md"
+    },
+    {
+      "id": "japji.36",
+      "passage": "japji.36",
+      "taught": [
+        "jp.346",
+        "jp.347",
+        "jp.348",
+        "jp.349",
+        "jp.350",
+        "jp.351",
+        "jp.352",
+        "jp.353"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/closing/NOTES.md"
+    },
+    {
+      "id": "japji.37.grace",
+      "passage": "japji.37",
+      "taught": [
+        "jp.354",
+        "jp.355",
+        "jp.356",
+        "jp.357",
+        "jp.358",
+        "jp.359",
+        "jp.360",
+        "jp.361",
+        "jp.362",
+        "jp.363"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/closing/NOTES.md"
+    },
+    {
+      "id": "japji.37",
+      "passage": "japji.37",
+      "taught": [
+        "jp.364",
+        "jp.365",
+        "jp.366",
+        "jp.367",
+        "jp.368",
+        "jp.369",
+        "jp.370",
+        "jp.371"
+      ],
+      "practice": [
+        "words",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/closing/NOTES.md"
+    },
+    {
+      "id": "japji.38",
+      "passage": "japji.38",
+      "taught": [
+        "jp.372",
+        "jp.373",
+        "jp.374",
+        "jp.375",
+        "jp.376",
+        "jp.377",
+        "jp.378"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/closing/NOTES.md"
+    },
+    {
+      "id": "japji.salok",
+      "passage": "japji.salok",
+      "taught": [
+        "jp.380",
+        "jp.381",
+        "jp.382",
+        "jp.383",
+        "jp.384",
+        "jp.385"
+      ],
+      "structural": [
+        "jp.379"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 27,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.6.0",
+      "scope": "curriculum/closing/NOTES.md"
     }
   ],
   "claims": [
     {
       "branch": "task/creation",
-      "base": "d156443",
-      "range": "japji.32–35",
-      "state": "authoring"
-    },
-    {
-      "branch": "task/pauri1",
-      "base": "144674c",
-      "range": "japji.36–salok",
+      "base": "3848cef",
+      "range": "group.4CW",
       "state": "authoring"
     }
   ],
-  "next": "sg.8.9ANB",
+  "next": "sg.9.G9XC",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
     "Sikh World edition and Rehras sequence unconfirmed"
