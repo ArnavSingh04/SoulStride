@@ -33,10 +33,23 @@ Each objective has 12 authored variants, at least two questions and one later re
 | 1.5.0 | [Pauris 20–23](bathing/NOTES.md), [24–27](wonder/NOTES.md), [28–31](yogis/NOTES.md), reusing the sample once | 15 | 180 |
 | 1.6.0 | [Pauris 32–35](realms/NOTES.md), [36–38 and closing salok](closing/NOTES.md) | 10 | 120 |
 | 1.7.0 | [So Dar, first shabad, Angs 8–9](door/NOTES.md) | 3 | 36 |
+| 1.8.0 | So Dar, [second](measure/NOTES.md), [third](hunger/NOTES.md), [fourth](companion/NOTES.md) and [fifth](care/NOTES.md) shabads, Angs 9–10 | 6 | 72 |
 
-This covers 409 consecutive source occurrences including headings, with distinct occurrences retained for the parallels between Japji pauri 27 and So Dar. Each profile studies selected themes in context. Line coverage does not imply a test of every word. The next assignment begins at `sg.9.G9XC`, the heading of `group.9UG`. Follow the [course source inventory](../sources/course-map/README.md) when planning compositions through the end of the group crossing Ang 100.
+This covers 469 consecutive source occurrences including headings, with distinct occurrences retained for the parallels between Japji pauri 27 and So Dar. Each profile studies selected themes in context. Line coverage does not imply a test of every word. All five So Dar shabads are now in the course. The next assignment begins at `sg.10.5Z1H`, the heading of `group.823` in So Purakh. Follow the [course source inventory](../sources/course-map/README.md) when planning compositions through the end of the group crossing Ang 100.
 
 ## Review and regressions
+
+Run `npm run pack:build` followed by `node scripts/review-choices.cjs` for a check on the signed-off edition or a candidate. This reads the manifest, checks the digest and writes a local `dist/choice-review.json` indexed by objective, stage, language and exercise. A learner sometimes has a visual clue even when answer positions are random. The tool flags cases in which the correct option is strictly the longest by Unicode code points or by whitespace-delimited word count. Ties do not count. These measures do not predict the exact rendered width or a learner's decision.
+
+| 1.8.0 application questions | Total | Key longest by characters | Key longest by words |
+|---|---:|---:|---:|
+| English | 122 | 83 | 77 |
+| Hindi | 122 | 94 | 87 |
+| Punjabi | 122 | 91 | 86 |
+| All | 366 | 268 | 250 |
+| Of those, new in 1.8.0 | 51 | 35 | 36 |
+
+For the next editorial revision, first examine the distractors in the pricing and singing scenes in `sodar.2.opening` and `sodar.2`. Give each option a believable reason. Shorten answers where they carry their own explanation, moving that explanation to feedback. Recheck each answer independently after editing. Keep previous editions reproducible and preserve the approved sample. This diagnostic does not rewrite a lesson or decide how to score a learner.
 
 The owner's approval concerns the example and editorial approach. The validator checks the structure of a batch against the host corpus. Independent review should still check the meaning, register, reading level, distractors and whether a second option could plausibly be just as sound.
 

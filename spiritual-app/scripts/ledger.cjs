@@ -7,7 +7,7 @@ const book=JSON.parse(input);
 const [commit,build,next,claims]=process.argv.slice(2);
 if(!/^[0-9a-f]{40}$/.test(commit)||!/^\d+$/.test(build)||!/^(japji\.(\d+|salok)|sg\.\d{1,4}\.[A-Za-z0-9]+)$/.test(next))throw Error('Expected content SHA, build, next unclaimed passage or line, optional claims as JSON');
 execFileSync('git',['merge-base','--is-ancestor',commit,'HEAD']);
-execFileSync('git',['diff','--quiet',commit,'--','curriculum/**/*.ts','curriculum/*.ts','mobile/content.ts','sources']);
+execFileSync('git',['diff','--quiet',commit,'--','curriculum/**/*.ts','curriculum/*.ts','mobile/content.ts','sources',':(exclude,glob)sources/**/*.md']);
 const manifest=JSON.parse(fs.readFileSync('dist/packs/manifest.json'));
 if(!/^[0-9a-f]{64}$/.test(manifest.sha256)||manifest.url!==manifest.sha256+'.json')throw Error('invalid manifest');
 const bytes=fs.readFileSync('dist/packs/'+manifest.url);

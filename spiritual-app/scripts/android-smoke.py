@@ -11,7 +11,7 @@ parser.add_argument('--short', action='store_true')
 parser.add_argument('--prerequisites', action='store_true', help='Check both prerequisites on a new guest before the first lesson')
 parser.add_argument('--onboarded', action='store_true', help='English young adult guest without a completed lesson')
 parser.add_argument('--retry-checkpoint', action='store_true', help='Resume after the first retry on the approved lesson')
-parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions','hosted','path','ahead'))
+parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions','hosted','path','ahead','locales','opening'))
 parser.add_argument('--packs', nargs='+')
 args = parser.parse_args()
 if not re.fullmatch(r'emulator-\d+',args.serial):
@@ -79,6 +79,17 @@ def replay(locale,stage,words,apply):
     tap('advance')
     tap('advance')
     tap('return-home')
+    intact()
+
+def locales():
+    replay('hi','teen','mind','honest')
+    replay('pa','adult','all','arrange')
+    change('stage','stage-child')
+    intact()
+    snap('pa-child')
+    change('language','lang-en')
+    change('stage','stage-young')
+    launch()
     intact()
 
 def visible(text):
@@ -358,6 +369,27 @@ if args.family:
         editions()
     if args.family=='hosted':
         hosted()
+    if args.family=='locales':
+        locales()
+    if args.family=='opening':
+        # One completed lesson, English young-adult, no pending step.
+        visible('A line on the wall')
+        tap('start')
+        snap('opening')
+        tap('advance')
+        tap('choice-one')
+        tap('advance')
+        tap('choice-hate')
+        tap('advance')
+        tap('advance')
+        find('return-home',True)
+        snap('opening-finished')
+        launch()
+        n,_=find('progress',True)
+        assert '50 XP' in n.get('content-desc','') and '2 / ' in n.get('content-desc',''),n.attrib
+        snap('two-lessons')
+        print('PASS',serial,'two lessons, 50 XP offline',flush=True)
+        raise SystemExit(0)
     if args.family=='ahead':
         # English young-adult guest with the original lesson completed.
         tap('tab-learn')
@@ -427,6 +459,10 @@ elif args.upgrade:
     intact()
     snap('upgrade')
 else:
+    if args.onboarded:
+        progress,_=find('progress',True)
+        if not re.search(r'\b0 XP',progress.get('content-desc','')):
+            raise SystemExit('Use --family locales for a completed sample, or --family opening to continue.')
     if not args.onboarded and not args.retry_checkpoint:
         find('lang-en')
         snap('language')
@@ -479,13 +515,5 @@ else:
     intact()
     snap('offline-reopen')
     if not args.short:
-        replay('hi','teen','mind','honest')
-        replay('pa','adult','all','arrange')
-        change('stage','stage-child')
-        intact()
-        snap('pa-child')
-        change('language','lang-en')
-        change('stage','stage-young')
-        launch()
-        intact()
+        locales()
 print('PASS',serial,'offline',shell('settings','get','global','airplane_mode_on'),flush=True)

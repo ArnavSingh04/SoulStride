@@ -12,13 +12,13 @@
 
 Start immediately after `jp.385`. Finish the group that straddles Ang 100, `group.8Q6` from `sg.100.9UR4` through `sg.101.HQW4`. The next unindexed occurrence is `sg.101.V15C`, group AF5. The Maajh section continues beyond this inventory.
 
-## First passage for the curriculum
+## Trusted lesson passages
 
-Use [getPassage](../reader.ts) only at `sg.8.9ANB`. Check for `group.4CW` and add that passage to the course lookup without changing the Japji sequence. The 24 IDs resolve directly in `corpus.lines`, also at Rehras positions 13–36 inclusive. [The test](map.test.ts) pins the exact sequence and the SHA-256 digest of its original text across all three lookups. No extra source copy is required.
+Build 107 and later take the fourteen source groups in So Dar, So Purakh and Sohila from the local reader projection. [Checks](../../tests/sections.test.ts) match each to [getPassage](../reader.ts) and compare the first nine with Rehras. The active pack decides which lessons appear. The first group is `group.4CW` at `sg.8.9ANB`. The 24 IDs resolve directly in `corpus.lines`, also at Rehras positions 13–36 inclusive. [The test](map.test.ts) pins the exact sequence and the SHA-256 digest of its original text across all three lookups. No extra source copy is required.
 
 * The So Dar heading at order 386 names Raag Aasaa and Mahalla 1. Keep this attribution and the invocation at `sg.8.GFAU` in view. The first sung line follows at `sg.8.LH7J`.
 * Read the question and the ensuing enumeration through the conclusion at `sg.9.K69L`, order 409. Ten occurrences fall on Ang 8 and fourteen on Ang 9. Keep this distinct from Japji pauri 27 even where the words echo each other. The learner can revisit the idea without losing either source occurrence.
-* The next group starts at `sg.9.G9XC`. Four further groups follow the first within the So Dar section. Finishing 4CW alone leaves those open.
+* The other four So Dar groups start at `sg.9.G9XC`, `sg.9.5ZH5`, `sg.10.LMBS` and `sg.10.9P2F`. Preserve the distinct occurrences of identical headings and the two-line refrains. The fifth concludes at `sg.10.URFH`. For the next unit, keep the So Purakh heading and invocation together with the five stanzas from `sg.10.5Z1H` through `sg.11.GMYB`.
 
 ## Boundaries and editorial checks
 

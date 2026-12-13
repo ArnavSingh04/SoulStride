@@ -29,9 +29,10 @@ jobs:
           cache: npm
           cache-dependency-path: spiritual-app/package-lock.json
       - run: npm ci
-      - run: node --test scripts/ci-paths.test.cjs
+      - run: node --test scripts/ci-paths.test.cjs scripts/review-choices.test.cjs
       - run: npm run verify
       - run: npm run pack:build
+      - run: node scripts/review-choices.cjs
       - if: steps.plan.outputs.sources == 'true'
         run: |
           python3 -B sources/import_reader.py --fetch --write
@@ -91,4 +92,4 @@ jobs:
           timeout 300 bash -c 'until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done'
           adb shell input keyevent 82
           adb install android/app/build/outputs/apk/release/app-release.apk
-          python3 scripts/android-smoke.py --serial "$ANDROID_SERIAL" --short
+          python3 scripts/android-smoke.py --serial "$ANDROID_SERIAL" --prerequisites --short

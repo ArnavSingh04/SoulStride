@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.7.0",
-  "sha256": "8528a0dea88d733993a380c14bf236ba0cbe2b77e7bc4fec001c832c2e6082e8",
-  "contentCommit": "5a0aad96f7b77ebc61ac38d1d693d1106d146f02",
+  "version": "1.8.0",
+  "sha256": "e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40",
+  "contentCommit": "88472ddb9d5a5cd58457ace4005abced450f94b7",
   "locales": [
     "en",
     "hi",
@@ -16,7 +16,7 @@
   ],
   "editorial": {
     "style": "owner approved sample",
-    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once. Pauris 32–38 and salok at 3848cef and ecd856f. Changes checked at ff10000, 780f558 and cc2228e, then complete unit rechecked at 7b787d7. All 1,914 Japji questions passed 20 shuffles each. First So Dar group reviewed at 20ef8ba and b06889b and revised at 7ae3636 and 6d05ac3. All 108 additional questions checked. Independent offline simulation of the full course at 5a0aad9."
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once. Pauris 32–38 and salok at 3848cef and ecd856f. Changes checked at ff10000, 780f558 and cc2228e, then complete unit rechecked at 7b787d7. All 1,914 Japji questions passed 20 shuffles each. First So Dar group reviewed at 20ef8ba and b06889b and revised at 7ae3636 and 6d05ac3. All 108 additional questions checked. Independent offline simulation of the released course at 5a0aad9. So Dar groups 9UG and SPX reviewed at 267e98b, with revisions rechecked at 710b775. DYZ and 38V reviewed at d3ab1f5 with revisions at 3e93920 and 79a839e. All 469 source occurrences and 744 learner variants checked at 88472dd. Prerequisite-only UI update c399403 preserves the same 1.8.0 bytes."
   },
   "published": [
     {
@@ -82,6 +82,14 @@
       "build": 106,
       "objectives": 56,
       "variants": 672
+    },
+    {
+      "version": "1.8.0",
+      "sha256": "e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40",
+      "commit": "88472ddb9d5a5cd58457ace4005abced450f94b7",
+      "build": 107,
+      "objectives": 62,
+      "variants": 744
     }
   ],
   "readable": [
@@ -1398,46 +1406,174 @@
       "variants": 12,
       "firstPublished": "1.7.0",
       "scope": "curriculum/door/NOTES.md"
-    }
-  ],
-  "claims": [
+    },
     {
-      "owner": "measure",
+      "id": "sodar.2.opening",
       "passage": "group.9UG",
-      "orders": [
-        410,
-        428
+      "taught": [
+        "sg.9.6K1B",
+        "sg.9.JP9V",
+        "sg.9.H5HB",
+        "sg.9.SVR1",
+        "sg.9.WL9H",
+        "sg.9.AX53",
+        "sg.9.WC54",
+        "sg.9.TXLX",
+        "sg.9.YVTH",
+        "sg.9.M65L"
       ],
-      "base": "f3acd6b"
+      "structural": [
+        "sg.9.G9XC"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/measure/NOTES.md"
     },
     {
-      "owner": "hunger",
+      "id": "sodar.2",
+      "passage": "group.9UG",
+      "taught": [
+        "sg.9.F7WM",
+        "sg.9.M6TF",
+        "sg.9.T68Y",
+        "sg.9.0UHE",
+        "sg.9.36YB",
+        "sg.9.Q5BK",
+        "sg.9.3N6N",
+        "sg.9.R8CU"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/measure/NOTES.md"
+    },
+    {
+      "id": "sodar.3.opening",
       "passage": "group.SPX",
-      "orders": [
-        429,
-        447
+      "taught": [
+        "sg.9.W829",
+        "sg.9.J2BJ",
+        "sg.9.15PS",
+        "sg.9.S8J4",
+        "sg.9.2SET",
+        "sg.9.9T2G"
       ],
-      "base": "f3acd6b"
+      "structural": [
+        "sg.9.5ZH5"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/hunger/NOTES.md"
     },
     {
-      "owner": "companion",
+      "id": "sodar.3",
+      "passage": "group.SPX",
+      "taught": [
+        "sg.9.ZMHE",
+        "sg.9.3PAD",
+        "sg.9.TM30",
+        "sg.9.6VZM",
+        "sg.9.D3SF",
+        "sg.9.JCB0",
+        "sg.9.KSKR",
+        "sg.9.DEKT",
+        "sg.9.KAQZ",
+        "sg.10.CSBR",
+        "sg.10.PH3Z",
+        "sg.10.ZTUC"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/hunger/NOTES.md"
+    },
+    {
+      "id": "sodar.4",
       "passage": "group.DYZ",
-      "orders": [
-        448,
-        458
+      "taught": [
+        "sg.10.2TNR",
+        "sg.10.NRC0",
+        "sg.10.6C6N",
+        "sg.10.V7G9",
+        "sg.10.QEHF",
+        "sg.10.TZFJ",
+        "sg.10.J5YR",
+        "sg.10.3B06",
+        "sg.10.4174",
+        "sg.10.H5GP"
       ],
-      "base": "f3acd6b"
+      "structural": [
+        "sg.10.LMBS"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 36,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/companion/NOTES.md",
+      "assessedHeading": "sg.10.LMBS"
     },
     {
-      "owner": "lead",
+      "id": "sodar.5",
       "passage": "group.38V",
-      "orders": [
-        459,
-        469
+      "taught": [
+        "sg.10.5PF1",
+        "sg.10.ZH72",
+        "sg.10.C143",
+        "sg.10.WQNK",
+        "sg.10.7L0M",
+        "sg.10.HJQL",
+        "sg.10.TYVV",
+        "sg.10.59FL",
+        "sg.10.F2Z9",
+        "sg.10.URFH"
       ],
-      "base": "f3acd6b"
+      "structural": [
+        "sg.10.9P2F"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.8.0",
+      "scope": "curriculum/care/NOTES.md"
     }
   ],
+  "claims": [],
   "next": "sg.10.5Z1H",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
