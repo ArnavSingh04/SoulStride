@@ -54,3 +54,18 @@ test('pauri 37 distinguishes the realms of grace and truth while keeping one sou
   assert.deepEqual(pair.map(o=>o.lineIds[0]),['jp.354','jp.364']);
   assert.equal(pair[1].quote.split('ਵੇਖੈ').length-1,2);
 });
+
+test('pauri 38 preserves the two different vowel forms and the close on grace',()=>{
+  checkIntent('japji.38',{
+    child:['patience','loop','gold'],
+    teen:['love','roles','nectar'],
+    young:['word','inner','shape'],
+    adult:['work','grace','glance']
+  });
+  const mint=closing.find(o=>o.id==='japji.38')!;
+  for(const locale of locales){
+    const q=variantFor(mint,{locale,stage:'teen'})!.exercises[0];
+    assert.equal(q.options.find(o=>o.id===q.correctId)?.text,'ਭਾਉ');
+    assert.equal(q.options.find(o=>o.id==='awe')?.text,'ਭਉ');
+  }
+});

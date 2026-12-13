@@ -12,3 +12,9 @@ All 40 original Gurmukhi lines checked against [Ang 7](https://www.srigranth.org
 
 * `japji.37.grace` jp.354–357 · Children and teens read the great strength of Karam Khand alongside the fullness of divine presence in the very next line. jp.358–361 · Young adults notice the limits of picturing glory and the inward emphasis. Keep ਸੀਤੋ ਸੀਤਾ in context without testing a single gloss. Freedom from death and deceit is read spiritually. It confers no guarantee of physical safety. jp.362–363 · Adults connect the devotees’ joy with the earlier strength.
 * `japji.37` begins at jp.364 where the pauri explicitly turns to Sach Khand. Children contrast the Formless One with many forms. jp.365–368 · Teens follow the repeated words for end and worlds. jp.369 · Young adults practise the answering rhythm of Hukam and action. jp.370–371 · Adults connect two occurrences of ਵੇਖੈ and acknowledge the limit of the analogy.
+
+## Pauri 38 · japji.38 · Ang 8
+
+* jp.372–373 · Children give patience the active role of goldsmith. Young adults read self-restraint, understanding and knowledge as parts of the same image.
+* jp.374–375 · Teens distinguish the exact spellings ਭਉ and ਭਾਉ in context. The first carries reverent awe, the second love. Retain the imagery of heat, effort, vessel and nectar.
+* jp.376 · Young adults return to ਘੜੀਐ from pauri 36 in the image of a true mint and Shabad. jp.377–378 · Adults follow the work into the language of grace. The closing lines are essential to avoid reducing the image to a formula for earning grace.
