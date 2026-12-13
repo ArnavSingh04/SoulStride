@@ -92,3 +92,12 @@ test('pauri four connects asking and offering to remembrance and grace',()=>{
     adult:['practice','return','grace']
   });
 });
+
+test('pauri five holds singing with listening and love, then traces one Giver for all',()=>{
+  checkIntent('japji.5',{
+    child:['hear','together','love','all','one','remember'],
+    teen:['love','both','virtues','guru','one','giver'],
+    young:['make','serve','love','limit','insight','guru'],
+    adult:['home','hear','listen','wish','welcome','pair']
+  });
+});

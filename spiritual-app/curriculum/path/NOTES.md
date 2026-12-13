@@ -51,3 +51,16 @@ Each profile sees every cited line. The assessment covers the shared movement wi
 | jp.036–037 | ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ connects liberation and grace. The True One closes the reading. The final words are contextual, without a separate assessment. |
 
 [Ang 2 on SriGranth](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2) and [Professor Sahib Singh’s Darpan](https://www.gurugranthdarpan.net/0002.html) differ on some terms, including the garment image. This lesson avoids testing a single interpretation of ਕਰਮੀ ਆਵੈ ਕਪੜਾ or ਸਾਚੁ ਨਾਇ. The application checks neither prohibit offerings nor turn them into a transaction.
+
+## Pauri 5 · Ang 2
+
+The [Ang 2 text](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2) invites attention to both the sequence of actions and a repeated reference to the Guru. This unit keeps the closing pair as its own occurrence. The same prayer returns in pauri 6.
+
+| Lines | Objective | Focus |
+|---|---|---|
+| jp.038–040 | japji.5.sing | Young adults mark the shift from what cannot be made to service. Honour is contextual. |
+| jp.041–043 | japji.5.sing | Children and teens join singing, listening and love. Adults consider the image of peace at home without turning it into a promise that sadness must end on schedule. |
+| jp.044–045 | japji.5.giver | Young adults trace ਗੁਰਮੁਖਿ across images of sound and wisdom. Teens find the repeated ਗੁਰੁ alongside religious names. Their individual associations and differing interpretive traditions are left for deeper study. |
+| jp.046–048 | japji.5.giver | Acknowledging a limit to description leads into an insight and a wish. Children follow all living beings and one Giver. Adults notice the change of scale to a personal prayer. |
+
+The second lesson emphasises the content of the insight without requiring a particular tense for ਦੇਹਿ. Keep the closing pair intact when linking readings.
