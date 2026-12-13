@@ -44,7 +44,9 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
     if(!pending)return;
     current.current=undefined;
     pending.controller.abort();
-    if(alive.current)wait(false);
+    // A managed profile has suggestions instead of a composer. Aborting
+    // its very first question must leave a way to ask another one.
+    if(alive.current){wait(false);retry(undefined)}
     if(session)void client.cancel(session,pending.thread,pending.request).catch(()=>{});
   },[session]);
   useEffect(()=>{
@@ -123,7 +125,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       onContentSizeChange={()=>{if(!focusReply.current&&(busy||issue))scroll.current?.scrollToEnd({animated:false})}}
       onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
-      {!turns.length&&!busy&&!failed&&<View style={{gap:compact?6:14,paddingVertical:compact?2:8}}>
+      {!turns.length&&!busy&&(!failed||managed)&&<View style={{gap:compact?6:14,paddingVertical:compact?2:8}}>
         {!compact&&<View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
           <Ionicons name="sunny-outline" size={30} color={p.deep}/>
         </View>}

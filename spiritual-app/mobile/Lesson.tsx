@@ -151,6 +151,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       </>}
       {!!q&&<>
         <T color={p.action} size={14} heavy>{heading}</T>
+        {review&&(q.id==='decision'||q.id==='application')&&<T size={16} linespace={1.5}>{v.scene}</T>}
         <T size={20} heading>{q.prompt}</T>
         <View style={{gap:9}}>
           {shuffled(q.options,step.seed+index*7919+(step.repeat??0)*139).map((option,i)=>{
@@ -204,7 +205,13 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       <ScrollView contentContainerStyle={{paddingHorizontal:16,paddingBottom:20,gap:14}}>
         {sheet==='glossary'?v.glossary?.map(g=><View key={g.conceptId} style={{gap:4}}>
           <T color={p.action} size={17} heavy>{g.term}</T><T size={16}>{g.meaning}</T>
-        </View>):<><Context s={s} entry={entry} read={where} all/><T>{v.explanation}</T></>}
+        </View>):<>
+          <Context s={s} entry={entry} read={where} all/>
+          <T>{v.explanation}</T>
+          <Divider inset={0}/>
+          <T heavy size={17} color={p.action}>{v.title}</T>
+          <T size={16} linespace={1.5}>{v.scene}</T>
+        </>}
       </ScrollView>
     </Sheet>}
   </View>;
