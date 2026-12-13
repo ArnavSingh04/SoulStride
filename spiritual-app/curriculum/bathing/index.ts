@@ -1,5 +1,6 @@
 import type { Objective } from '../../shared/v1';
+import { counting } from './counting';
 import { inward } from './inward';
 import { washing } from './washing';
 
-export const bathing:Objective[] = [washing, inward];
+export const bathing:Objective[] = [washing, inward, counting];
