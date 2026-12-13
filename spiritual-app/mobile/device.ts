@@ -3,7 +3,7 @@ import {AppState} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {randomUUID} from 'expo-crypto';
 import {apiBase,client,expired,syncProgress,type Session} from './guide/client';
-import {loadSession,storeSession} from './guide/session';
+import {loadSession,storeSession,writeDraft} from './guide/session';
 import {prefix,readLocal,profile,type State} from './model';
 import {mergeProgress} from './merge';
 import {prefs} from './layers';
@@ -69,6 +69,7 @@ export function useDevice(){
         const k=key as keyof State;
         return next[k]!==base[k];
       }).map(k=>[k,next[k as keyof State]]));
+      if('pendingReviews' in patch)patch.pendingReviews=[...(current.pendingReviews??[]),...(next.pendingReviews??[]).filter(e=>!(base.pendingReviews??[]).includes(e)&&!current.pendingReviews?.some(x=>x.objectiveId===e.objectiveId&&x.round===e.round))];
       if('done' in patch)patch.done={...current.done,...Object.fromEntries(Object.entries(next.done).filter(([id,d])=>base.done[id]!==d))};
       if('pending' in patch)patch.pending=[...current.pending,...next.pending.filter(e=>!base.pending.includes(e)&&!current.pending.some(x=>x.eventId===e.eventId))];
       return {...current,...patch};
@@ -86,12 +87,58 @@ export function useDevice(){
           stage:auth.managed?'child':profile(s).stage,managed:auth.managed,ready:true};
         await AsyncStorage.setItem(prefix+key,JSON.stringify(state));
       }
-      if(auth?.managed)state={...state,stage:'child',managed:true,privateAudio:false};
+      if(auth){
+        // A managed approval is bound to exactly one token. A fresh sign-in
+        // never inherits that visit's approval or a grant from another device.
+        if(auth.managed)state={...state,stage:'child',managed:true,privateAudio:false,consent:0};
+        if(state.consent===2&&(!auth.cloud||state.revocationPending||!await client.consent(auth).catch(()=>false))){
+          state={...state,consent:0};
+        }
+        await AsyncStorage.setItem(prefix+key,JSON.stringify(state));
+      }
       await storeSession(auth);
       owner.current=key;sessionChanged(auth);latest.current=state;set(state);
       fail(false);status('idle');
     }finally{switching.current=false}
   };
+  const withdrawing=useRef<{subject:string;result:Promise<boolean>}|null>(null);
+  const finishRevoke=useCallback(()=>{
+    if(!session||owner.current!==scope||expired(session))return Promise.resolve(false);
+    if(withdrawing.current?.subject===scope)return withdrawing.current.result;
+    const result=(async()=>{
+      try{
+        // If offline the durable pending flag blocks all new turns. The
+        // request will be retried on foreground and on the next sign-in.
+        await writeDraft(session,'').catch(()=>{});
+        const granted=await client.consent(session,false,session.managed);
+        if(granted||owner.current!==scope)return false;
+        return await commit(v=>({...v,consent:0,revocationPending:false}));
+      }catch{return false}
+      finally{if(withdrawing.current?.subject===scope)withdrawing.current=null}
+    })();
+    withdrawing.current={subject:scope,result};
+    return result;
+  },[commit,scope,session]);
+  const revoking=s?.revocationPending;
+  const granted=s?.consent===2;
+  useEffect(()=>{
+    if(!session||expired(session)||!session.cloud||!granted&&!revoking)return;
+    let active=true;
+    const verify=async()=>{
+      if(!active||owner.current!==scope||AppState.currentState!=='active')return;
+      if(revoking){await finishRevoke();return}
+      try{
+        if(!await client.consent(session)&&active&&owner.current===scope){
+          await commit(v=>({...v,consent:0}));
+          await writeDraft(session,'');
+        }
+      }catch{/* A disconnected session cannot send a question. The server also checks every turn. */}
+    };
+    void verify();
+    const listener=AppState.addEventListener('change',x=>{if(x==='active')void verify()});
+    const retry=revoking?setInterval(()=>void verify(),60000):undefined;
+    return ()=>{active=false;listener.remove();clearInterval(retry)};
+  },[commit,finishRevoke,scope,session,revoking,granted]);
   const synchronize=useCallback(async(transfer=false)=>{
     if(!session?.cloud||!apiBase||inflight.current||owner.current!==scope||!latest.current)return;
     if(expired(session)||latest.current.stage==='child'&&!session.managed){status('blocked');return}
@@ -150,6 +197,6 @@ export function useDevice(){
     const task=setTimeout(()=>{void refresh()},750);
     return ()=>clearTimeout(task);
   },[ready,refresh]);
-  return {s,save,scope,session,setSession,course,refresh,channelState,restore,failure,synchronize,syncStatus,canClaim};
+  return {s,save,scope,session,setSession,finishRevoke,course,refresh,channelState,restore,failure,synchronize,syncStatus,canClaim};
 }
 export type Device=ReturnType<typeof useDevice>&{s:State};

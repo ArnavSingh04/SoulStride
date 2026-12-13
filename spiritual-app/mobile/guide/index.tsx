@@ -33,7 +33,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
   const alive=useRef(true);
   const managed=!!session?.managed||s.stage==='child';
   const signed=!!session&&!expired(session);
-  const allowed=signed&&session.cloud&&(!managed||session.managed)&&s.consent===2;
+  const allowed=signed&&session.cloud&&(!managed||session.managed)&&s.consent===2&&!s.revocationPending;
   const {fontScale,height}=useWindowDimensions();
   const compact=height/fontScale<480;
   const clearLabel=t('Clear conversation','बातचीत हटाएँ','ਗੱਲਬਾਤ ਹਟਾਓ');
@@ -59,7 +59,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
   },[session,managed,allowed]);
   useEffect(()=>{if(!visible)Keyboard.dismiss()},[visible]);
   useEffect(()=>{
-    if(!allowed){stop();add([]);write('');retry(undefined);warn(undefined)}
+    if(!allowed){stop();thread.current=randomUUID();usingDraft.current=false;add([]);write('');retry(undefined);warn(undefined)}
   },[allowed,stop]);
   function update(text:string){
     usingDraft.current=true;
@@ -161,10 +161,11 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
       {!allowed&&<View style={{gap:12}}>
         {!signed?<><T color={p.soft}>{t('Use your private invitation to ask. Reading and lessons are open to guests.','निजी निमंत्रण से सवाल पूछें। अतिथि पढ़ और सीख सकते हैं।','ਨਿੱਜੀ ਸੱਦੇ ਨਾਲ ਪੁੱਛੋ। ਮਹਿਮਾਨ ਪੜ੍ਹ ਤੇ ਸਿੱਖ ਸਕਦੇ ਹਨ।')}</T>
           <Button id="join" icon="key-outline" label={t('Use invitation','निमंत्रण से जुड़ें','ਸੱਦੇ ਨਾਲ ਜੁੜੋ')} action={()=>set('invitation')}/></>:
-          session.cloud&&(!managed||session.managed)?<Button id="allow-cloud" icon="cloud-outline" label={t('Set up online questions','ऑनलाइन सवाल शुरू करें','ਆਨਲਾਈਨ ਸਵਾਲ ਸ਼ੁਰੂ ਕਰੋ')} action={()=>set('cloud')}/>:<Notice code="blocked"/>}
+          session.cloud&&(!managed||session.managed)?<Button id="allow-cloud" icon="cloud-outline" label={s.revocationPending?t('Finish turning off questions','ऑनलाइन सवाल बंद करना पूरा करें','ਆਨਲਾਈਨ ਸਵਾਲ ਬੰਦ ਕਰਨਾ ਪੂਰਾ ਕਰੋ'):t('Set up online questions','ऑनलाइन सवाल शुरू करें','ਆਨਲਾਈਨ ਸਵਾਲ ਸ਼ੁਰੂ ਕਰੋ')} action={()=>set('cloud')}/>:<Notice code="blocked"/>}
         <Link id="guide-read" icon="book-outline" label={t('Read a passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ')} action={toRead}/>
       </View>}
     </ScrollView>
+    <Divider inset={0}/>
     {allowed&&(!managed||busy)&&<View style={{paddingHorizontal:12,paddingVertical:8,gap:6}}>
       {!managed&&<View style={{flexDirection:'row',alignItems:'flex-end',gap:8,padding:5,borderRadius:24,backgroundColor:p.card,borderColor:p.edge,borderWidth:1.5}}>
         <TextInput testID="question" accessibilityLabel={composer} value={busy?'':draft} editable={!busy} multiline maxLength={750}

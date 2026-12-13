@@ -1,6 +1,7 @@
 import { eligible, type Budget, type GuideRequest, type Line, type ProgressEvent } from '../../shared/v1';
 import type {Repeat} from '../model';
 import {ensureAng} from '../../sources/pages';
+import {apiBase,baseAddress} from '../endpoint';
 import { corpus } from '../../sources';
 import { lineById, searchKey, searchLines } from '../../sources/reader';
 
@@ -24,7 +25,6 @@ const credential=(v:unknown):v is string=>text(v,43)&&/^[a-zA-Z0-9_-]{43}$/.test
 const timestamp=(v:unknown):v is string=>text(v,40)&&Number.isFinite(Date.parse(v));
 const amount=(v:unknown):v is number=>typeof v==='number'&&Number.isSafeInteger(v)&&v>=0;
 
-import {apiBase,baseAddress} from '../endpoint';
 export {apiBase,baseAddress};
 
 export function parseSession(v:unknown):Session {
@@ -96,7 +96,7 @@ export function makeClient(base:string,transport:typeof fetch) {
         throw new GuideError(status===401?(session?'expired':'invalid'):status===403?'blocked':
           status===409?'conflict':status===429?'rate':status===402?'limit':status===400?'invalid':'unavailable');
       }
-      check(!response.redirected&&response.headers.get('content-type')?.includes('application/json'),'unavailable');
+      check(!response.redirected&&(!response.url||response.url===endpoint+path)&&response.headers.get('content-type')?.includes('application/json'),'unavailable');
       return await response.json() as unknown;
     }catch(error){
       if(error instanceof GuideError)throw error;

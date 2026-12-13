@@ -1,5 +1,5 @@
 import React,{useState} from 'react';
-import {ScrollView,View} from 'react-native';
+import {ScrollView} from 'react-native';
 import type {Device} from '../device';
 import {Button,T,useUI} from '../ui';
 import {Link} from '../Controls';
@@ -24,7 +24,7 @@ export function Notice({code}:{code:Fault}){
   return <T color={p.error} size={14} live>{messages[code]}</T>;
 }
 export const fault=(e:unknown)=>e instanceof GuideError?e.code:'unavailable' as const;
-type Part=Pick<Device,'s'|'save'|'session'|'setSession'>;
+type Part=Pick<Device,'s'|'save'|'session'|'setSession'|'finishRevoke'>;
 export function Invitation({device,close}:{device:Part;close:()=>void}){
   const {s,setSession}=device;
   const {p,t}=useUI();
@@ -64,33 +64,36 @@ export function Invitation({device,close}:{device:Part;close:()=>void}){
   </Sheet>;
 }
 export function CloudChoice({device,close}:{device:Part;close:()=>void}){
-  const {s,session,save}=device;
+  const {s,session,save,finishRevoke}=device;
   const {p,t}=useUI();
   const [busy,wait]=useState(false);
   const [code,edit]=useState('');
   const [problem,warn]=useState<Fault>();
-  const revoke=s.consent===2;
+  const revoke=s.consent===2||!!s.revocationPending;
   const parent=session?.managed===true;
   const confirm=async()=>{
     if(!session||busy)return;
     wait(true);
     try{
       if(revoke){
-        if(!await save({...s,consent:0}))throw new GuideError('storage');
-        await client.consent(session,false,parent);
+        if(!s.revocationPending&&!await save({...s,consent:0,revocationPending:true}))throw new GuideError('storage');
+        if(!await finishRevoke())throw new GuideError('offline');
       }else{
         if(!await client.consent(session,true,parent,parent?code.trim():undefined))throw new GuideError('blocked');
-        if(!await save({...s,consent:2}))throw new GuideError('storage');
+        if(!await save({...s,consent:2,revocationPending:false})){
+          await client.consent(session,false,parent).catch(()=>{});
+          throw new GuideError('storage');
+        }
       }
       edit('');close();
     }catch(e){warn(fault(e));wait(false)}
   };
   const id=t('Parent invitation','अभिभावक का निमंत्रण','ਮਾਪਿਆਂ ਦਾ ਸੱਦਾ');
-  return <Sheet title={t('Online Guide','ऑनलाइन मार्गदर्शन','ਆਨਲਾਈਨ ਸੇਧ')} close={close}>
+  return <Sheet title={t('Online Guide','ऑनलाइन मार्गदर्शन','ਆਨਲਾਈਨ ਸੇਧ')} close={busy?()=>{}:close}>
     <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{gap:14,padding:18,paddingTop:4}}>
-      <T heading size={19}>{revoke?t('Turn off questions?','सवाल बंद करें?','ਸਵਾਲ ਬੰਦ ਕਰਨੇ ਹਨ?'):parent?
+      <T heading size={19}>{s.revocationPending?t('Off on this phone','इस फ़ोन पर बंद','ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਬੰਦ'):revoke?t('Turn off questions?','सवाल बंद करें?','ਸਵਾਲ ਬੰਦ ਕਰਨੇ ਹਨ?'):parent?
         t('A parent decides','अभिभावक तय करें','ਮਾਪੇ ਚੋਣ ਕਰਨ'):t('Allow online questions?','ऑनलाइन सवालों की अनुमति दें?','ਆਨਲਾਈਨ ਸਵਾਲਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ?')}</T>
-      <T color={p.soft}>{revoke?t('This stops replies and clears conversation context online. Your lessons stay here.','ऑनलाइन बातचीत हट जाएगी और जवाब बंद हो जाएँगे। पाठ सुरक्षित रहेंगे।','ਆਨਲਾਈਨ ਗੱਲਬਾਤ ਹਟ ਜਾਵੇਗੀ ਤੇ ਜਵਾਬ ਬੰਦ ਹੋ ਜਾਣਗੇ। ਸਬਕ ਸੰਭਾਲੇ ਰਹਿਣਗੇ।'):
+      <T color={p.soft}>{s.revocationPending?t('Reconnect to clear online context. We’ll try again automatically.','ऑनलाइन संदर्भ हटाने के लिए इंटरनेट से जुड़ें। हम फिर कोशिश करेंगे।','ਆਨਲਾਈਨ ਪ੍ਰਸੰਗ ਮਿਟਾਉਣ ਲਈ ਇੰਟਰਨੈੱਟ ਨਾਲ ਜੁੜੋ। ਅਸੀਂ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗੇ।'):revoke?t('This stops replies and clears conversation context online. Your lessons stay here.','ऑनलाइन बातचीत हट जाएगी और जवाब बंद हो जाएँगे। पाठ सुरक्षित रहेंगे।','ਆਨਲਾਈਨ ਗੱਲਬਾਤ ਹਟ ਜਾਵੇਗੀ ਤੇ ਜਵਾਬ ਬੰਦ ਹੋ ਜਾਣਗੇ। ਸਬਕ ਸੰਭਾਲੇ ਰਹਿਣਗੇ।'):
         parent?t('Only prepared questions can be sent to AWS in Sydney. No free typing or saved chat history. A parent can turn this off in Settings. Confirm with the managed invitation.',
           'सिर्फ़ तय सवाल सिडनी में AWS को भेजे जाएँगे। बच्चे अपने शब्द नहीं लिख सकते। बातचीत का इतिहास नहीं रखा जाता। सेटिंग्स से बंद करें। अभिभावक बच्चे का कोड दोबारा डालें।',
           'ਸਿਰਫ਼ ਤੈਅ ਸਵਾਲ ਸਿਡਨੀ ਵਿੱਚ AWS ਨੂੰ ਭੇਜੇ ਜਾਣਗੇ। ਬੱਚਾ ਆਪ ਟਾਈਪ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਗੱਲਬਾਤ ਦਾ ਇਤਿਹਾਸ ਨਹੀਂ ਰੱਖਿਆ ਜਾਂਦਾ। ਸੈਟਿੰਗਾਂ ਤੋਂ ਬੰਦ ਕਰੋ। ਮਾਪੇ ਬੱਚੇ ਦਾ ਕੋਡ ਫੇਰ ਪਾਉਣ।'):
@@ -100,8 +103,8 @@ export function CloudChoice({device,close}:{device:Part;close:()=>void}){
       {parent&&!revoke&&<Field testID="parent-approval" accessibilityLabel={id} placeholder={id} secureTextEntry importantForAutofill="no" autoComplete="off" value={code} maxLength={50} onChangeText={edit}/>}
       {problem&&<Notice code={problem}/>}
       <Button id="confirm-cloud" action={()=>void confirm()} disabled={busy||!session||expired(session)||parent&&!revoke&&!code.trim()}
-        label={revoke?t('Turn off','बंद करें','ਬੰਦ ਕਰੋ'):t('Allow','अनुमति दें','ਇਜਾਜ਼ਤ ਦਿਓ')} icon={revoke?'cloud-offline-outline':'checkmark'}/>
-      <Link label={t('Cancel','रद्द करें','ਰੱਦ ਕਰੋ')} action={close}/>
+        label={s.revocationPending?t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ'):revoke?t('Turn off','बंद करें','ਬੰਦ ਕਰੋ'):t('Allow','अनुमति दें','ਇਜਾਜ਼ਤ ਦਿਓ')} icon={revoke?'cloud-offline-outline':'checkmark'}/>
+      <Link label={t('Cancel','रद्द करें','ਰੱਦ ਕਰੋ')} action={()=>{if(!busy)close()}}/>
     </ScrollView>
   </Sheet>;
 }

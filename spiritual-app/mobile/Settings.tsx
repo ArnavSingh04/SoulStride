@@ -25,6 +25,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const logout=async()=>{
     if(!session)return;
     try{
+      if(s.revocationPending)await device.finishRevoke();
       if(!expired(session))await client.signOut(session).catch(()=>problem(true));
       await writeDraft(session,'').catch(()=>{});
       audio?.stop();
@@ -84,7 +85,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
           {online&&session.cloud&&<>
             <Item id="sync" label={syncText} icon="sync-outline" onPress={()=>void synchronize()}/>
             {canClaim&&<Item id="transfer" label={transfer} icon="cloud-upload-outline" onPress={()=>show('transfer')}/>}
-            {(!s.managed||session.managed)&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={s.consent===2?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
+            {(!s.managed||session.managed)&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={s.revocationPending?t('Off · Waiting to clear online','बंद · ऑनलाइन हटाना बाकी','ਬੰਦ · ਆਨਲਾਈਨ ਹਟਾਉਣਾ ਬਾਕੀ'):s.consent===2?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
           </>}
           <Item id="sign-out" label={signOut} icon="log-out-outline" onPress={()=>show('logout')}/>
         </>}
