@@ -1,0 +1,11 @@
+[
+  {"state":"searching","elapsedMs":0,"lineIds":[],"confidence":0},
+  {"state":"candidates","elapsedMs":1000,"lineIds":["jp.293","jp.298"],"confidence":0.5},
+  {"state":"confirmed","elapsedMs":2000,"lineIds":["jp.298"],"confidence":1},
+  {"state":"confirmed","elapsedMs":3000,"lineIds":["jp.299"],"confidence":1},
+  {"state":"confirmed","elapsedMs":4000,"lineIds":["jp.298"],"confidence":1},
+  {"state":"lost","elapsedMs":5000,"lineIds":[],"confidence":0},
+  {"state":"candidates","elapsedMs":6000,"lineIds":["jp.292"],"confidence":0.5},
+  {"state":"confirmed","elapsedMs":7000,"lineIds":["jp.292"],"confidence":1},
+  {"state":"stopped","elapsedMs":8000,"lineIds":[],"confidence":0}
+]

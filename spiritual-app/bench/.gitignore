@@ -1,0 +1,14 @@
+__pycache__/
+*.wav
+*.ogg
+*.mp3
+*.onnx
+*.webm
+*.flac
+*.pcm
+*.m4a
+*.pkl
+*.pt
+*.safetensors
+private/
+.venv/
