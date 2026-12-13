@@ -1,6 +1,7 @@
-import type {Objective, Variant} from '../shared/v1';
+import {locales,type Objective, type Variant} from '../shared/v1';
 import {task, vocabulary, type LessonVariant, type Study} from './v2/author';
 import {readable} from './v2/cues';
+import {panch,panchScene,refrains} from './v2/refrains';
 import {fellowship} from './v2/fellowship';
 import {opening} from './v2/opening';
 import {walk} from './v2/walk';
@@ -14,6 +15,7 @@ import {limits} from './v2/limits';
 import {symbols} from './v2/symbols';
 import {scales} from './v2/scales';
 import {craft} from './v2/craft';
+import {doorways} from './v2/doorways';
 import {paper} from './v2/paper';
 import {turning} from './v2/turning';
 import {sopurakh} from './sopurakh';
@@ -21,15 +23,21 @@ import {sohila} from './sohila';
 
 // Authoring boundary. Build the new course from immutable 1.8.0 learning
 // identities. Neither archived pack bytes nor downloaded lessons are mutated.
-const studies:Record<string,Study>={...opening,...walk,...turning,...singing,...listening,...trust,...widening,...countless,...measure,...limits,...symbols,...scales,...craft,'japji.12':paper};
+const studies:Record<string,Study>={...opening,...walk,...turning,...singing,...listening,...trust,...widening,...countless,...measure,...limits,...symbols,...scales,...craft,...doorways,'japji.12':paper};
 
 function edition(o:Objective,old:Variant):LessonVariant {
   if(o.id==='japji.28')return fellowship(o,old);
   const v=readable(o.id,old);
   const resource=studies[o.id];
-  if(!resource)return {...v,glossary:[]};
+  if(!resource)throw Error('Missing revised study '+o.id);
   const {locale}=v;
-  const remaining=v.exercises.filter(q=>q.id!=='words');
+  if(o.id==='japji.34'&&v.stage==='adult'){
+    v.scene=panchScene[locales.indexOf(locale)];
+    v.exercises=v.exercises.map(q=>q.id==='application'?task(o.id,locale,q.id,'application',panch):q);
+  }
+  const replacement=refrains[o.id+'.'+v.stage];
+  const remaining=v.exercises.filter(q=>q.id!=='words').map(q=>
+    replacement&&q.id==='reading'?task(o.id,locale,q.id,'reading',replacement):q);
   const focus=task(o.id,locale,'words','reading',resource.notice);
   const connect=task(o.id,locale,'connect','reading',resource.connect);
   const transfer=task(o.id,locale,'transfer','application',resource.transfer);

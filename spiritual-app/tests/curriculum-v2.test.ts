@@ -43,7 +43,7 @@ test('the course covers an unbroken prefix of reader occurrences in prerequisite
       a.equal(getAng(line.ang!).find(l=>l.id===id)?.original,line.original,id);
     }
   }
-  a.ok(ordinal>=534);
+  a.ok(ordinal>=588);
   const groups=new Set(edition.map(o=>o.passageId));
   for(const p of source.passages.filter(p=>groups.has(p.id))){
     a.deepEqual(edition.filter(o=>o.passageId===p.id).flatMap(o=>o.lineIds),p.lineIds,p.id);
@@ -65,13 +65,13 @@ test('each learner sees unique readable alternatives aligned to the same concept
     a.equal(o.variants.length,profiles);
     const deep=o.variants.every(v=>v.exercises.length>=4);
     if(deep)redesigned++;
-    if(!pack.objectives.some(old=>old.id===o.id))a.ok(deep,o.id);
+    a.ok(deep,o.id);
     for(const stage of stages){
       const variants=o.variants.filter(v=>v.stage===stage) as LessonVariant[];
       const signatures=variants.map(v=>{
         const name=o.id+' '+v.locale+' '+v.stage;
         if(v.locale!=='pa')a.doesNotMatch(JSON.stringify(v),/[\u0a00-\u0a7f]/u,name);
-        if(deep)a.ok(v.glossary.length>=2&&v.exercises.length<=7,name);
+        a.ok(v.glossary.length>=2&&v.exercises.length<=7,name);
         for(const note of v.glossary){
           a.ok(note.meaning.trim()&&note.term.trim(),name);
           if(v.locale==='pa')a.ok(o.quote.includes(note.term),name+' '+note.term);
@@ -89,5 +89,5 @@ test('each learner sees unique readable alternatives aligned to the same concept
       for(const signature of signatures)a.deepEqual(signature,signatures[0],o.id+' '+stage);
     }
   }
-  a.ok(redesigned>=17);
+  a.equal(redesigned,edition.length);
 });
