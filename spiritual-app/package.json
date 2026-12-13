@@ -83,5 +83,12 @@
     "tsx": "^4.21.0",
     "typescript": "~5.9.2"
   },
+  "expo": {
+    "autolinking": {
+      "android": {
+        "exclude": ["expo-dev-client", "expo-dev-launcher", "expo-dev-menu", "expo-dev-menu-interface", "expo-image"]
+      }
+    }
+  },
   "private": true
 }

@@ -1,0 +1,22 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+group = 'app.soulstride.live'
+version = '1.0.0'
+
+android {
+  namespace 'app.soulstride.live'
+  // Test fixtures can never be injected into a distributed build.
+  def capture = System.getenv('SS_AUDIO_FIXTURE') == 'true' ? 'lab' : 'device'
+  sourceSets.main.java.srcDir "src/${capture}/java"
+  if (capture == 'lab') {
+    if (!System.getenv('SS_AUDIO_LAB_DIR')) throw new GradleException('Missing private fixture directory')
+    sourceSets.main.assets.srcDir System.getenv('SS_AUDIO_LAB_DIR')
+  }
+  defaultConfig { consumerProguardFiles 'consumer-rules.pro' }
+}
+
+dependencies {
+  implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.32.0'
+}

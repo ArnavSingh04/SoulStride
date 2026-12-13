@@ -7,7 +7,7 @@ module.exports = ({config}) => {
     ...config,
     name: production ? 'SoulStride' : 'SoulStride Preview',
     scheme: production ? config.scheme : 'soulstride-preview',
-    version: '1.1.0',
+    version: production ? '1.1.0' : '2.0.0',
     runtimeVersion: {policy:'fingerprint'},
     updates:{enabled:ota, url:'https://u.expo.dev/'+config.extra.eas.projectId, fallbackToCacheTimeout:0},
     icon,
@@ -15,7 +15,8 @@ module.exports = ({config}) => {
       ...config.android, allowBackup:false, versionCode:Number(process.env.SS_BUILD || 101),
       package: production ? config.android.package : 'com.soulstride.spiritualapp.preview',
       adaptiveIcon:{backgroundColor:'#083F3B',foregroundImage:'./assets/sun.png'},
-      blockedPermissions:['android.permission.RECORD_AUDIO','android.permission.READ_EXTERNAL_STORAGE','android.permission.WRITE_EXTERNAL_STORAGE','android.permission.SYSTEM_ALERT_WINDOW']
+      permissions:production?config.android.permissions:['android.permission.RECORD_AUDIO'],
+      blockedPermissions:[...(production?['android.permission.RECORD_AUDIO']:[]),'android.permission.READ_EXTERNAL_STORAGE','android.permission.WRITE_EXTERNAL_STORAGE','android.permission.SYSTEM_ALERT_WINDOW']
     },
     plugins:['expo-router',['expo-splash-screen',{image:'./assets/sun.png',imageWidth:154,backgroundColor:'#083F3B'}],
       ['expo-notifications',{color:'#08574E'}], 'expo-secure-store', 'expo-font'],
