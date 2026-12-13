@@ -122,7 +122,7 @@ test('Sukhmani notes follow the ordered prayer across 35 Angs and distinct secti
   a.equal(new Set(lines.map(line=>line.ang)).size,35);
   const sections=lines.map((v,i)=>v.original==='ਸਲੋਕੁ ॥'?i:-1).filter(i=>i>=0);
   a.equal(sections.length,24);
-  const segmentEnds=[342,681,1019];
+  const segmentEnds=[342,681,1019,1355];
   let start=0;
   for(const [i,end] of segmentEnds.entries()){
     const part=catalog['sukhmani'+(i+1)];
