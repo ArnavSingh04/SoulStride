@@ -1418,9 +1418,27 @@
         447
       ],
       "base": "f3acd6b"
+    },
+    {
+      "owner": "companion",
+      "passage": "group.DYZ",
+      "orders": [
+        448,
+        458
+      ],
+      "base": "f3acd6b"
+    },
+    {
+      "owner": "lead",
+      "passage": "group.38V",
+      "orders": [
+        459,
+        469
+      ],
+      "base": "f3acd6b"
     }
   ],
-  "next": "sg.10.LMBS",
+  "next": "sg.10.5Z1H",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
     "Sikh World edition and Rehras sequence unconfirmed"
