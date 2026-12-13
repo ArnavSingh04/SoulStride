@@ -4,8 +4,8 @@
 import {BedrockRuntimeClient,ConverseCommand} from '@aws-sdk/client-bedrock-runtime';
 import {openSync,closeSync,fsyncSync,writeSync,realpathSync,existsSync} from 'node:fs';
 import {dirname,join,isAbsolute} from 'node:path';
-import {CARD,current,maximum,MAX_EMBED} from '../pricing';
-import {completion,prompt} from '../provider';
+import {CARD,current,maximum,MAX_EMBED,LITE,QWEN,guideRate} from '../pricing';
+import {completion,modelPrompt} from '../provider';
 import {retrieve} from '../retrieve';
 import {cachePath,readCache} from './cache';
 import {catalogue} from './catalogue';
@@ -23,9 +23,9 @@ import {assess} from './validation';
 // the same for bedrock-runtime and bedrock-mantle. Round both rates up.
 // GPT OSS 120B standard HV93RAEBVP3WAUFS + VCVKQBFBZWXEDMTW.
 const options={
-  lite:{modelId:'amazon.nova-lite-v1:0',input:63,output:252},
+  lite:{modelId:LITE,input:guideRate(LITE)!.input,output:guideRate(LITE)!.output},
   pro:{modelId:'amazon.nova-pro-v1:0',input:840,output:3360},
-  qwen:{modelId:'qwen.qwen3-235b-a22b-2507-v1:0',input:227,output:907},
+  qwen:{modelId:QWEN,input:guideRate(QWEN)!.input,output:guideRate(QWEN)!.output},
   oss:{modelId:'openai.gpt-oss-120b-1:0',input:155,output:618}
 };
 const ceiling=550000;
@@ -109,26 +109,13 @@ async function main(){
           output.record(row);console.log(JSON.stringify(row));continue;
         }
         const modelStart=Date.now();
-        const request={...prompt(req,evidence),modelId:rate.modelId};
         const auto=which==='qwen'||which==='oss';
-        if(auto){
-          // Client tools are supported. Forced tool selection varies by
-          // model. Require a single call in the response, without retries.
-          request.toolConfig={tools:request.toolConfig!.tools,toolChoice:{auto:{}}};
-          request.system=[{text:request.system![0].text!+
-            '\nRespond only with one call of reply. Use the exact requested fields. No extra text, explanation, reasoning or code.'}];
-          if(which==='oss')request.additionalModelRequestFields={reasoning_effort:'low'};
-        }
+        const request={...modelPrompt(req,evidence,auto?QWEN:LITE),modelId:rate.modelId};
+        if(which==='oss')request.additionalModelRequestFields={reasoning_effort:'low'};
         const generated=await aws.send(new ConverseCommand(request),
           {abortSignal:AbortSignal.timeout(26000)});
         const modelMs=Date.now()-modelStart;
         const result=completion(generated,req,evidence);
-        // Converse may also supply private reasoning blocks. Ignore them and
-        // reject extra prose. Never return or persist those blocks, even if
-        // the operator enables rejected-answer diagnostics for other models.
-        if(auto&&result.complete&&generated.output?.message?.content?.some(b=>!b.toolUse&&!b.reasoningContent&&b.text?.trim()!=='')){
-          result.complete=false;result.issue='invalid_shape';
-        }
         const charge=price(result.input,result.output,embedding);
         spent+=charge;
         const checked=assess(result,evidence,req,false);

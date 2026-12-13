@@ -67,4 +67,30 @@ test('verified observations in three languages stay bound to their witnesses and
   const limited=unpackTool({...data.en,support:'A',answer:data.en.answer+' It is your choice.'},req,source);
   assert.ok('text' in limited&&limited.text.startsWith(data.en.answer)&&!limited.text.includes('your choice.'));
   assert.ok('reply' in assess({...limited,complete:true,input:1,output:1},source,req,false));
+  // A dispensable introductory claim must not erase a verified reading or
+  // let an invalid step through. Only the independently bound parts remain.
+  for(const [locale,answer] of [
+    ['en','Having chicken sometimes does not make you less faithful.'],
+    ['en','It is your choice.'],
+    ['hi','यह सवाल आपके दिल की गहराई दिखाता है।'],
+    ['pa','ਇਹ ਸਵਾਲ ਤੁਹਾਡੇ ਦਿਲ ਦੀ ਗਹਿਰਾਈ ਦਿਖਾਉਂਦਾ ਹੈ।']
+  ] as const){
+    const turn={...req,locale};
+    const parts=unpackTool({...data[locale],support:'A',answer},turn,source);
+    assert.ok('text' in parts);
+    const out={...parts,complete:true,input:2000,output:100};
+    const result=assess(out,source,turn,false);
+    assert.ok('reply' in result);
+    assert.ok(result.reply.message.startsWith(observation(source,locale)!));
+    assert.ok(!result.reply.message.includes(answer));
+    assert.ok(result.reply.message.includes(data[locale].tryToday));
+    assert.deepEqual(result.reply.citations,[source.citation]);
+    assert.deepEqual(assess({...out,support:['B']},source,turn,false),{reason:'invalid_shape'});
+    assert.deepEqual(assess({...out,text:out.text.replace(observation(source,locale)!,'Invented')},source,turn,false),{reason:'invalid_shape'});
+  }
+  for(const tryToday of ['It is okay to follow that rule.','You should skip the rite.','Sikhs must agree.']){
+    const parts=unpackTool({support:'A',answer:'It is your choice.',tryToday},req,source);
+    assert.ok('text' in parts);
+    assert.deepEqual(assess({...parts,complete:true,input:99,output:20},source,req,false),{reason:'verdict'});
+  }
 });

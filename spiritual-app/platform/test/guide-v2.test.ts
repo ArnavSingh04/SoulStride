@@ -11,7 +11,7 @@ import {activeIndex,planTurn} from '../guide-v2/intent';
 import {retrieve} from '../retrieve';
 import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
-import {cost,maximum} from '../pricing';
+import {CARD,cost,maximum,QWEN} from '../pricing';
 import {prompt,type Provider} from '../provider';
 import {vocabulary,imagery} from '../guide-v2/vocabulary';
 import {terms} from '../guide-v2/terms';
@@ -119,7 +119,8 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.equal(source?.context[0].lineId,'sg.1289.22WJ');
   assert.equal(source?.context.at(-1)?.lineId,'sg.1290.TVXC');
   const script=prompt({...req,question:'Should I eat non-veg food?'},source!);
-  assert.equal(script.toolConfig?.toolChoice?.tool?.name,'reply');
+  if(CARD.model===QWEN)assert.deepEqual(script.toolConfig?.toolChoice?.auto,{});
+  else assert.equal(script.toolConfig?.toolChoice?.tool?.name,'reply');
   assert.ok(script.inferenceConfig!.maxTokens!>192);
   assert.equal(JSON.parse(script.messages![0].content![0].text!).evidence[0].lines.length,27);
   let now=date,requests=0,queries=0;

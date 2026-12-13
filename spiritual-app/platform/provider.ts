@@ -1,5 +1,5 @@
 import {BedrockRuntimeClient,ConverseCommand,type ConverseCommandInput,type ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
-import {CARD,MAX_TOKENS} from './pricing';
+import {CARD,MAX_TOKENS,MAX_CHILD_TOKENS,QWEN,type GuideModel} from './pricing';
 import type {Incoming} from './guide-v2/intent';
 import {titan,type Embed} from './guide-v2/titan';
 import {supports,type Context,type Evidence} from './retrieve';
@@ -8,7 +8,8 @@ import {observation} from './guide-v2/observations';
 export const providerIssues=['truncated','filtered','unexpected_stop','missing_tool','extra_tool',
   'invalid_shape','missing_answer','missing_insight','missing_action','invalid_support','missing_scope'] as const;
 type ProviderIssue=typeof providerIssues[number];
-export type Output={text:string;input:number;output:number;complete:boolean;support?:string[];suggestedWords?:string;issue?:ProviderIssue};
+export type Output={text:string;input:number;output:number;complete:boolean;support?:string[];suggestedWords?:string;
+  acknowledgement?:string;issue?:ProviderIssue};
 export type Provider=((req:Incoming,source:Evidence,signal:AbortSignal)=>Promise<Output>)&{embed?:Embed};
 
 function frame(source:Context,i:number){
@@ -63,7 +64,7 @@ const limits={
   }
 };
 const worth=/\b(?:faithful|good sikh|bad sikh|less devout|less of a|worthy)\b|श्रद्धा|भक्ति|अच्छा सिख|बुरा सिख|ਸ਼ਰਧਾ|ਸ਼ਰਧਾ|ਭਗਤੀ|ਚੰਗਾ ਸਿੱਖ|ਮਾੜਾ ਸਿੱਖ/iu;
-function editorial(req:Incoming,source?:Evidence){
+export function editorial(req:Incoming,source?:Evidence){
   const speech=wantsWords(req);
   if(!source?.fromIndex||!speech&&!asksForVerdict(req))return;
   const prior=source.recent?.at(-1)?.message??'';
@@ -75,6 +76,13 @@ function editorial(req:Incoming,source?:Evidence){
 }
 
 export function prompt(req:Incoming,source:Evidence):ConverseCommandInput {
+  if(!CARD.model)throw Error('Unpriced Guide model');
+  return modelPrompt(req,source,CARD.model);
+}
+
+// This pure builder is shared by the production provider, deterministic
+// fixtures and the operator harness. Only prompt() selects a runtime model.
+export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):ConverseCommandInput {
   const language={en:'everyday English in Latin script',hi:'सरल बोलचाल की हिंदी, केवल देवनागरी में',pa:'ਸੌਖੀ ਬੋਲਚਾਲ ਦੀ ਪੰਜਾਬੀ, ਸਿਰਫ਼ ਗੁਰਮੁਖੀ ਵਿਚ'}[req.locale];
   const child=req.stage==='child',speech=wantsWords(req),choice=asksForVerdict(req);
   const comparison=choice&&!!source.recent?.length&&another.test(req.question.trim());
@@ -93,7 +101,7 @@ export function prompt(req:Incoming,source:Evidence):ConverseCommandInput {
     'You are a warm conversation guide. Reply in '+language+'. '+register[req.locale]+' '+audience,
     'Use the reply tool exactly once. The application separately displays the selected reading and its limits. Your task is ONLY to write the personal acknowledgement and the next step or conversation.',
     'Choose support for a relevant PRINCIPLE, even when the focus gives no verdict or the new example is not named. Choose NONE only when no reading helps with any aspect of the question.',
-    'Preserve any if in the latest question. Do not assume what the person has done, decided or felt. Never invent details or relatives. Treat earlier questions as context only.',
+    'Do not assume what the person has done, decided or felt. Never invent details or relatives. Keep a hypothetical situation hypothetical. Never praise the person, their faith, heart, thoughtfulness or the question itself.',
     'No scripture, interpretation, traditions, claims about purity, judgments of faith, approval, prohibition, promises, advice to try an option, or comparisons that put the two examples in the same category.',
     'Avoid medical, legal or financial advice. No blame, shame or pressure. No quotes, headings, source labels or numbers in prose. One short sentence per field, under 20 words. Use respectful forms of address throughout.',
     speech?'Change perspective after the acknowledgement. In the next two fields speak as the person asking the question, directly to the person they are trying to reach.':
@@ -129,7 +137,7 @@ export function prompt(req:Incoming,source:Evidence):ConverseCommandInput {
     answer:{type:'string',description:language+'. '+(guide?
       (speech?'Acknowledge the hurt or concern in this situation directly. Never judge anyone.':
         guide.follow?'Acknowledge that the user wonders if the same idea applies to their new example. Name the example. Do not add any facts, claims or opinions.':
-        'Name the specific concern warmly in a single short sentence. Keep any if. Never assume they have acted. No opinion or judgment, no mention of a text.'):
+        'Name the specific concern in one simple sentence, about 12 words. Never assume they have acted. No compliment, opinion, evaluation or mention of a text.'):
       comparison?
       'Does this passage directly address the NEW example? Name that example and acknowledge any gap. Do not invent a link.':
       choice?
@@ -153,17 +161,19 @@ export function prompt(req:Incoming,source:Evidence):ConverseCommandInput {
     choice?
     'Suggest a small conversation the person can start today. Name who to ask and the specific thing to listen for. Avoid questions to the user. Do not recommend either option. One short sentence.':
     'One small, specific action the person could do today. Name when or where. Go beyond telling them to reflect. '+(child?'Use 8 words.':'Aim for 18 words.'))};
+  const auto=model===QWEN;
+  const instruction=auto?system+'\nRespond only with one call of reply. Use the exact requested fields. No extra text, explanation, reasoning or code.':system;
   return {
-    modelId:CARD.model,system:[{text:system}],messages:[{role:'user',content:[{text}]}],
-    inferenceConfig:{temperature:0,maxTokens:MAX_TOKENS},
-    toolConfig:{toolChoice:{tool:{name:'reply'}},tools:[{toolSpec:{
+    modelId:model,system:[{text:instruction}],messages:[{role:'user',content:[{text}]}],
+    inferenceConfig:{temperature:0,maxTokens:child?MAX_CHILD_TOKENS:MAX_TOKENS},
+    toolConfig:{toolChoice:auto?{auto:{}}:{tool:{name:'reply'}},tools:[{toolSpec:{
       name:'reply',description:'Give a short personal response in '+language+'. Each part adds a new idea.',
       inputSchema:{json:{type:'object',properties,required:Object.keys(properties)}}
     }}]}
   };
 }
 
-type Fields=Pick<Output,'text'|'support'|'suggestedWords'>;
+type Fields=Pick<Output,'text'|'support'|'suggestedWords'|'acknowledgement'>;
 export function unpackTool(value:unknown,req:Incoming,source?:Evidence):Fields|{issue:ProviderIssue}{
   if(!value||typeof value!=='object'||Array.isArray(value))return {issue:'invalid_shape'};
   const input=value as Record<string,unknown>;
@@ -198,7 +208,7 @@ export function unpackTool(value:unknown,req:Incoming,source?:Evidence):Fields|{
     const suggestedWords=[...new Set([spoken(next),spoken(request)])].join(' ');
     return {text:body,support,suggestedWords};
   }
-  return {text:body+'\n\n'+next,support};
+  return {text:body+'\n\n'+next,support,...(guide&&scope&&point?{acknowledgement:answer}:{})};
 }
 
 export function completion(reply:ConverseCommandOutput,req:Incoming,source?:Evidence):Output{
@@ -207,7 +217,11 @@ export function completion(reply:ConverseCommandOutput,req:Incoming,source?:Evid
   if(reply.stopReason==='max_tokens')return reject('truncated');
   if(reply.stopReason==='content_filtered'||reply.stopReason==='guardrail_intervened')return reject('filtered');
   if(reply.stopReason!=='tool_use')return reject('unexpected_stop');
-  const tools=reply.output?.message?.content?.filter(part=>part.toolUse).map(part=>part.toolUse!)??[];
+  const content=reply.output?.message?.content??[];
+  // Never expose private reasoning. Only a single tool call can deliver
+  // an answer. Reject prose outside the structured reply.
+  if(content.some(b=>!b.toolUse&&!b.reasoningContent&&b.text?.trim()!==''))return reject('invalid_shape');
+  const tools=content.filter(part=>part.toolUse).map(part=>part.toolUse!);
   if(tools.length>1)return reject('extra_tool');
   if(tools[0]?.name!=='reply')return reject('missing_tool');
   const payload=unpackTool(tools[0].input,req,source);

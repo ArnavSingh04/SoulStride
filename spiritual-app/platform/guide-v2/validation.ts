@@ -1,5 +1,5 @@
 import type {GuideReply,Locale} from '../../shared/v1';
-import {asksForVerdict,providerIssues,type Output,wantsWords} from '../provider';
+import {asksForVerdict,editorial,providerIssues,type Output,wantsWords} from '../provider';
 import {supports,type Evidence} from '../retrieve';
 import type {Incoming} from './intent';
 import {literalKey} from './terms';
@@ -34,6 +34,8 @@ function claimText(text:string){
     .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult)|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
     .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }
+
+const flattery=/\b(?:your heart is|shows? (?:how |that )?you(?:['’]re| are)|(?:wonderful|beautiful|great|wise|thoughtful) question|question (?:itself |clearly )?shows)\b|सवाल.{0,25}(?:गहराई|महानता|सच्चाई)|सवाल.{0,35}अगर आपके भीतर|ਸਵਾਲ.{0,30}(?:ਗਹਿਰਾਈ|ਡੂੰਘਾਈ|ਵਡਿਆਈ)|ਦਿਲ ਦੀ (?:ਗਹਿਰਾਈ|ਸੱਚਾਈ)/iu;
 
 // All failure reasons are static labels, never model output or user input.
 // An invalid or incomplete completion is a service failure, distinct from
@@ -84,13 +86,35 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
   let message=output.text;
   const words=output.suggestedWords;
+  const opening=output.acknowledgement;
+  if(opening!==undefined){
+    // Only this optional acknowledgement can be omitted. Verify the
+    // reconstructed boundary, full original witness and selected support.
+    // No model-authored replacement, second inference, or extra charge.
+    const guide=editorial(req,source),label=output.support?.[0];
+    if(child||words!==undefined||!guide?.scope||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
+      return {reason:'invalid_shape'};
+    const point=guide.points[label.charCodeAt(0)-65];
+    const fixed=point+' '+guide.scope+'\n\n';
+    const prefix=opening+' '+fixed;
+    if(!point||!message.startsWith(prefix))return {reason:'invalid_shape'};
+    const action=message.slice(prefix.length);
+    const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
+    if(issue)return {reason:issue};
+    if(choiceVerdict.test(claimText(action)))return {reason:'verdict'};
+    const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
+    if(intro&&intro!=='verdict')return {reason:intro};
+    if(intro==='verdict'||choiceVerdict.test(claimText(opening))||flattery.test(opening)){
+      message=fixed+action;
+    }
+  }
   if(words!==undefined){
     if(child||!wantsWords(req)||!firstPerson[req.locale].test(words)||!addressee[req.locale].test(words))return {reason:'invalid_speech'};
     message+='\n\n'+preface[req.locale]+'\n'+words;
   }
   const invalid=textIssue(message,req.locale,source,child,req.hideOriginal);
   if(invalid)return {reason:invalid};
-  if(asksForVerdict(req)&&choiceVerdict.test(claimText(output.text.split('\n')[0])))return {reason:'verdict'};
+  if(asksForVerdict(req)&&choiceVerdict.test(claimText(message.split('\n')[0])))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>2||labels.length!==new Set(labels).size)return {reason:'invalid_support'};
   const candidates=supports(source),citations=[];
