@@ -1400,8 +1400,27 @@
       "scope": "curriculum/door/NOTES.md"
     }
   ],
-  "claims": [],
-  "next": "sg.9.G9XC",
+  "claims": [
+    {
+      "owner": "measure",
+      "passage": "group.9UG",
+      "orders": [
+        410,
+        428
+      ],
+      "base": "f3acd6b"
+    },
+    {
+      "owner": "hunger",
+      "passage": "group.SPX",
+      "orders": [
+        429,
+        447
+      ],
+      "base": "f3acd6b"
+    }
+  ],
+  "next": "sg.10.LMBS",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
     "Sikh World edition and Rehras sequence unconfirmed"
