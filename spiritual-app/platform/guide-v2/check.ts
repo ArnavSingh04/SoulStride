@@ -4,12 +4,13 @@ import {readFileSync} from 'node:fs';
 import {published,seed} from '../indexer';
 import {cachePath,readCache} from './cache';
 import {catalogue} from './catalogue';
-import {evaluate,evaluateDevelopment} from './evaluation';
+import {evaluate,evaluateDevelopment,evaluateUnannotated} from './evaluation';
 import {prepare,stageIndex,verifyIndex} from './publication';
 
 async function main(){
   const [mode,revision,suite]=process.argv.slice(2);
   const run=async(...params:Parameters<typeof evaluate>)=>{
+    if(suite==='unannotated'||revision==='unannotated')return evaluateUnannotated(...params);
     await evaluate(...params);
     if(suite==='development'||revision==='development')await evaluateDevelopment(...params);
   };

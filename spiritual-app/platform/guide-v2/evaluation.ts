@@ -7,6 +7,9 @@ import {retrieve,supports} from '../retrieve';
 import {type Catalogue} from './catalogue';
 import {holdout} from './holdout';
 import {development} from './development';
+import {unannotated} from './unannotated';
+import {focusFor} from './notes';
+import {cost} from '../pricing';
 import {planTurn,type Index,type Thread} from './intent';
 import {pilot} from './legacy';
 import {referenceIds} from './rubric';
@@ -120,4 +123,46 @@ export async function evaluateDevelopment(db:Query,index:Index,c:Catalogue,vecto
     }
   }
   console.log(JSON.stringify({suite:'development',questions,top1,top3,empty,negativeControls,controlsClear}));
+}
+
+export async function evaluateUnannotated(db:Query,index:Index,c:Catalogue,vectors:Map<string,Embedding>){
+  if(!index.semantic)throw Error('Semantic index required');
+  const corpus=new Map(c.rows.map(r=>[r.id,r]));
+  const annotated=new Set(focusFor(c).map(f=>f.passage));
+  const methods=['pilot','lexical','rawCosine','hybrid'] as const;
+  const counts=Object.fromEntries(methods.map(k=>[k,{top1:0,top3:0,empty:0}]));
+  let tokens=0,spentMicroAUD=0;
+  const subject=randomUUID();
+  for(const [i,t] of unannotated.entries()){
+    const witness=corpus.get(t.lineId);
+    if(!witness||witness.ang<=100||annotated.has(witness.passage))throw Error('Contaminated sample');
+    const req=request(t.locale,t.question);
+    const old=await pilot(db,subject,req,new Date());
+    const turn=await planTurn(db,index,req,{anchor:'',history:null});
+    const sample=vectors.get(inputDigest(t.question));
+    if(!sample)throw Error('Missing synthetic vector for trial '+(i+1));
+    tokens+=sample.tokens;spentMicroAUD+=cost({input:0,output:0,embedding:sample.tokens});
+    const raw=await db.query("SELECT passage FROM soul.guide_spans WHERE build=$1 AND kind='text' "+
+      'ORDER BY embedding <=> $2::vector,first_seq LIMIT 3',[index.build,JSON.stringify(sample.vector)]);
+    async function hits(input?:number[]){
+      if('direct' in turn)return turn.direct.citations.map(x=>x.lineId);
+      const answer=await retrieve(db,turn.plan,input);
+      if(!answer)return [];
+      return supports(answer).map(h=>{
+        const row=corpus.get(h.citation.lineId);
+        if(!row||row.original!==h.citation.quote||row.passage!==h.passage)throw Error('Unresolvable support');
+        return row.id;
+      });
+    }
+    const probes={pilot:old?[old.citation.lineId]:[],lexical:await hits(),
+      rawCosine:raw.rows.map(r=>String(r.passage)),hybrid:await hits(sample.vector)};
+    for(const method of methods){
+      const list=method==='rawCosine'?probes.rawCosine:probes[method].map(id=>corpus.get(id)?.passage);
+      if(list[0]===witness.passage)counts[method].top1++;
+      if(list.includes(witness.passage))counts[method].top3++;
+      if(!list.length)counts[method].empty++;
+    }
+    console.log(JSON.stringify({unannotated:i+1,lang:t.locale,expected:witness.passage,...probes}));
+  }
+  console.log(JSON.stringify({suite:'unannotated',questions:unannotated.length,tokens,spentMicroAUD,passage:counts}));
 }
