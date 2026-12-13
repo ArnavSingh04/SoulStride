@@ -21,7 +21,7 @@ Japji pauri 27 at `jp.268–289` and this shabad share a theme and some exact li
 
 - Compare `jp.268–270` with `sg.8.LH7J` through `sg.8.GBW3` for ਤੇਰਾ and ਤੇਰੇ.
 - The opening before the scholars at `jp.277` is shorter than the one at `sg.9.8JZZ`. The recall activity presents both as alternatives, with feedback identifying each.
-- `jp.284–285` match `sg.9.3MUK` and `sg.9.DG4Z` word for word. The seeing verbs differ at `jp.287` and `sg.9.F8PK`. The last lines have separate wording and closing numerals. The two shared lines alone cannot resolve a bookmark.
+- `jp.284–286` match `sg.9.3MUK`, `sg.9.DG4Z` and `sg.9.52A7` word for word. The seeing verbs differ at `jp.287` and `sg.9.F8PK`. The last lines have separate wording and closing numerals. The three shared lines alone cannot resolve a bookmark.
 
 ## Sources and limits
 

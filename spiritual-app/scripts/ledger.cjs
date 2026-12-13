@@ -26,7 +26,7 @@ book.objectives=pack.objectives.map(o=>{
   const headings=['jp.002','jp.379','sg.8.9ANB'].filter(id=>o.lineIds.includes(id));
   const structural=existing?.structural??(headings.length?headings:undefined);
   const taught=existing?.taught??o.lineIds.filter(id=>!structural?.includes(id));
-  const refs=[...taught,...(structural??[])].sort();
+  const refs=[...(structural??[]),...taught];
   if(refs.join('|')!==o.lineIds.join('|'))throw Error('source drift '+o.id);
   const exercises=o.variants.flatMap(v=>v.exercises);
   const kinds=[...new Set(exercises.map(x=>x.kind))];
@@ -36,6 +36,7 @@ book.objectives=pack.objectives.map(o=>{
     'curriculum/yogis/NOTES.md':existing?.scope??'curriculum/'+group+'/NOTES.md';
   if(scope.startsWith('curriculum/')&&!fs.existsSync(scope))throw Error('Missing rationale '+scope);
   const row={id:o.id,passage:o.passageId,taught,structural,practice:kinds,assessed:exercises.length,recall:o.variants.filter(v=>v.recall).length,variants:12,firstPublished:existing?.firstPublished??pack.version,scope};
+  if(o.id==='sodar.1.opening')row.assessedHeading='sg.8.9ANB';
   if(!row.assessed||row.recall!==12)throw Error('incomplete '+o.id);
   return row;
 });

@@ -3,6 +3,7 @@ import {strict as assert} from 'node:assert';
 import {pack} from '../mobile/content';
 import {win} from '../curriculum/win';
 import {corpus} from '../sources';
+import {lineById} from '../sources/reader';
 import {validatePack} from '../curriculum/validate';
 
 test('the whole Japji path is reachable from a fresh guest or with the sample already completed',()=>{
@@ -12,6 +13,8 @@ test('the whole Japji path is reachable from a fresh guest or with the sample al
   const japji=path.filter(o=>o.passageId.startsWith('japji.'));
   assert.deepEqual(japji.flatMap(o=>o.lineIds),corpus.prayers.find(p=>p.id==='japji-sahib')!.lineIds);
   assert.equal(japji.at(-1)?.id,'japji.salok');
+  const ordered=path.flatMap(o=>o.lineIds.map(k=>lineById(k)?.order));
+  assert.deepEqual(ordered,Array.from({length:409},(_,i)=>i+1));
   for(const done of [new Set<string>(),new Set([win.id])]){
     for(const o of path){
       assert.ok(o.prerequisites.every(k=>done.has(k)),o.id);

@@ -57,7 +57,7 @@ test('preserve the Raag Aasaa heading, invocation, direct address and exact para
   assert.match(voices[6],/^ਗਾਵਨਿ ਤੁਧਨੋ ਪੰਡਿਤ /u);
   assert.match(japji[9],/^ਗਾਵਨਿ ਪੰਡਿਤ /u);
   assert.ok(ending.slice(0,2).every(line=>line.includes('ਤੁਧਨੋ ਗਾਵਨਿ ')));
-  assert.deepEqual(ending.slice(2,4),japji.slice(16,18));
+  assert.deepEqual(ending.slice(2,5),japji.slice(16,19));
   assert.notEqual(door[2].lineIds[2],parallel.lineIds[16]);
   assert.match(ending[5],/^ਕਰਿ ਕਰਿ ਦੇਖੈ /u);
   assert.match(japji[19],/^ਕਰਿ ਕਰਿ ਵੇਖੈ /u);
@@ -67,7 +67,7 @@ test('preserve the Raag Aasaa heading, invocation, direct address and exact para
 
 test('all 36 variants preserve keyed readings, application and recall after a shuffle',()=>{
   const keys={
-    child:['your.all.instruments','elements.fire.world','colours.looks.true'],
+    child:['your.all.instruments','repeat.fire.world','same.looks.true'],
     teen:['direct.wait.eight','content.brave.continue','mind.ask.more'],
     young:['raag.invocation.first','address.direction.here','turn.either.here'],
     adult:['singers.one.players','made.shine.worlds','live.hope.one']

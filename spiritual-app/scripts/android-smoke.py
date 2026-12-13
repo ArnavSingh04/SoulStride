@@ -369,6 +369,12 @@ if args.family:
         find('lesson-japji.salok',True)
         snap('salok')
         tap('tab-home')
+        if 'So Dar' in find('progress',True)[0].get('content-desc',''):
+            tap('tab-learn')
+            tap('section-40')
+            find('lesson-sodar.1',True)
+            snap('so-dar')
+            tap('tab-home')
         intact()
     for check in (reader,routine,alarms,live,guide):
         if args.family in ('all',check.__name__):
