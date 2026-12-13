@@ -1,7 +1,7 @@
 import {randomUUID} from 'expo-crypto';
 import React,{useEffect,useRef,useState} from 'react';
 import {TextInput,View} from 'react-native';
-import type {Budget} from '../../shared/v1';
+import type {Budget,Pack} from '../../shared/v1';
 import {Button,Chip,Label,Panel,T,useUI} from '../ui';
 import {apiBase,client,expired,GuideError,type Session,type Turn,type Scope,type Fault} from './client';
 import {Companion} from './Companion';
@@ -10,7 +10,7 @@ import {readPointer,setPointer,type Saved} from './session';
 
 export {apiBase,syncProgress,type Session} from './client';
 export {loadSession,storeSession} from './session';
-type Props=Trail&{session?:Session;setSession:(session:Session|undefined)=>Promise<void>};
+type Props=Trail&{pack:Pack;session?:Session;setSession:(session:Session|undefined)=>Promise<void>};
 
 function Notice({code}:{code:Fault}){
   const {t,p}=useUI();
@@ -184,7 +184,7 @@ function Chat({s,open,session,setWorking}:{session:Session;setWorking:(busy:bool
   </>;
 }
 
-function Account({session,setSession,s,open}:Props){
+function Account({session,setSession,s,open,pack}:Props){
   const {p,t}=useUI();
   const [invite,enter]=useState('');
   const [busy,wait]=useState(false);
@@ -244,7 +244,7 @@ function Account({session,setSession,s,open}:Props){
       <Button secondary disabled={busy||working} icon="log-out-outline" action={disconnect} id="guide-signout"
         label={localOnly?t('Sign out on this device','इस डिवाइस से बाहर निकलें','ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਆਓ'):t('Sign out','साइन आउट','ਸਾਈਨ ਆਊਟ')}/>
     </>}
-    <Passages s={s} open={open}/>
+    <Passages s={s} open={open} pack={pack}/>
   </>;
 }
 

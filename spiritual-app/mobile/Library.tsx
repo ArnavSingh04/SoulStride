@@ -4,7 +4,7 @@ import {corpus} from '../sources';
 import {compositions,lineById} from '../sources/reader';
 import {eligible,type Line} from '../shared/v1';
 import {Button,Chip,Label,Panel,Row,T,languages,useUI} from './ui';
-import {locate,lookup,occurrence,pageSize,ref,remember,resume,sequence,type Target} from './reading';
+import {adjacent,locate,lookup,occurrence,pageSize,ref,remember,resume,sequence,type Target} from './reading';
 import {localDay,type State} from './model';
 import {record} from './routine';
 
@@ -78,16 +78,15 @@ export function Reading({s,save,open,at,correct}:{s:State;at:Target;correct:()=>
   const edition=corpus.editions.find(e=>e.id===(prayer?.edition??current.edition));
   const end=at.index+rows.length>=lineIds.length;
   const move=(index:number)=>open(occurrence(at.seq,index,!!at.live,at.occurrence));
-  const page=at.seq.startsWith('ang:')?Number(at.seq.slice(4)):0;
-  const next=()=>end&&page?open(occurrence('ang:'+(page+1),0)):move(at.index+count);
-  const prior=()=>at.index===0&&page>1?open(occurrence('ang:'+(page-1),0)):move(Math.max(0,at.index-count));
+  const next=adjacent(at,1),prior=adjacent(at,-1);
   const nav=<View style={{flexDirection:'row',alignItems:'center',justifyContent:'space-between',gap:6,flexWrap:'wrap'}}>
-    <Chip label={t('‹ Previous','‹ पिछला','‹ ਪਿਛਲਾ')} id="previous-line" action={prior}/>
+    {prior?<Chip label={t('‹ Previous','‹ पिछला','‹ ਪਿਛਲਾ')} id="previous-line" action={()=>open(prior)}/>:null}
     <T heavy size={14}>{at.index+1}–{at.index+rows.length} / {lineIds.length}</T>
-    {(!end||(page>0&&page<1430))&&<Chip label={t('Next ›','अगला ›','ਅਗਲਾ ›')} id="next-line" chosen action={next}/>}
+    {next&&<Chip label={t('Next ›','अगला ›','ਅਗਲਾ ›')} id="next-line" chosen action={()=>open(next)}/>}
   </View>;
   const hasLanguage=rows.some(id=>lineById(id)?.translations?.[s.language]||lineById(id)?.meanings?.[s.language]);
   const status=at.occurrence&&s.log[localDay(new Date())+'|'+at.occurrence];
+  const scheduled=s.routine.some(x=>x.id===at.occurrence&&x.weekdays.includes(new Date().getDay()+1));
   const confirmed=at.live;
   return <>
     <Label>{confirmed?t('Pinned · manual','तय · मैनुअल','ਚੁਣਿਆ · ਹੱਥੀਂ'):edition?.name}</Label>
@@ -113,7 +112,7 @@ export function Reading({s,save,open,at,correct}:{s:State;at:Target;correct:()=>
     })}
     {nav}
     {at.live&&<Button label={t('Find another passage','दूसरा अंश खोजें','ਹੋਰ ਅੰਸ਼ ਲੱਭੋ')} secondary icon="search" action={correct}/>}
-    {at.occurrence&&end&&<Button id="complete-paath" action={()=>save(record(s,at.occurrence!,new Date()))} icon="checkmark" disabled={!!status}
+    {scheduled&&end&&<Button id="complete-paath" action={()=>save(record(s,at.occurrence!,new Date()))} icon="checkmark" disabled={!!status}
       label={status?t('Recorded today','आज दर्ज हुआ','ਅੱਜ ਦਰਜ ਹੋਇਆ'):t('Mark this paath complete','पाठ पूरा दर्ज करें','ਪਾਠ ਪੂਰਾ ਦਰਜ ਕਰੋ')}/>}
     <Row id="layers" label={t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ')} icon="options-outline" action={()=>setPrefs(!prefs)}/>
     {prefs&&<Panel>

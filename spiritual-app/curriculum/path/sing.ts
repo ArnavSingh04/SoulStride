@@ -20,7 +20,7 @@ export const sing:Objective = {
       scene:'You know the tune! You sing so loudly that you miss the little voice beside you singing the next part.',
       explanation:'In pauri five Guru Nanak Dev Ji invites us to sing of the One, to listen and to keep love in mind. Try tracing three little steps in one line.',
       exercises:[
-        ask('words','Your finger is on ਗਾਵੀਐ. What comes next?','hear',
+        ask('words','Find the line that starts with ਗਾਵੀਐ. Which word comes next?','hear',
           option('love','ਭਾਉ','Love belongs in this line too. Look right after the singing.'),
           option('hear','ਸੁਣੀਐ','Listen! What can you hear beside you?')),
         ask('application','How could you practise all three together?','together',
@@ -40,7 +40,7 @@ export const sing:Objective = {
       scene:'तुम्हें धुन आती है! तुम इतने ज़ोर से गाते हो कि पास बैठी छोटी बहन ने आगे क्या गाया, सुनाई ही नहीं दिया।',
       explanation:'पाँचवीं पौड़ी में गुरु नानक देव जी करतार के गुण गाने, सुनने और मन में प्यार रखने को कहते हैं। एक पंक्ति में तीन छोटे कदम उँगली से ढूँढ़ो।',
       exercises:[
-        ask('words','उँगली ਗਾਵੀਐ पर है। अगला शब्द क्या है?','hear',
+        ask('words','जो पंक्ति ਗਾਵੀਐ से शुरू होती है, उसमें अगला शब्द क्या है?','hear',
           option('hear','ਸੁਣੀਐ','सुनो! पास से कौन सी आवाज़ आई?'),
           option('love','ਭਾਉ','प्यार भी इसी पंक्ति में है। गाने के ठीक बाद देखो।')),
         ask('application','तीनों काम साथ कैसे करोगे?','together',
@@ -60,7 +60,7 @@ export const sing:Objective = {
       scene:'ਤੈਨੂੰ ਧੁਨ ਆਉਂਦੀ ਹੈ! ਤੂੰ ਏਨੇ ਜ਼ੋਰ ਨਾਲ ਗਾਇਆ ਕਿ ਕੋਲ ਬੈਠੀ ਨਿੱਕੀ ਭੈਣ ਨੇ ਅੱਗੇ ਕੀ ਗਾਇਆ, ਸੁਣਿਆ ਹੀ ਨਹੀਂ।',
       explanation:'ਪੰਜਵੀਂ ਪਉੜੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਕਰਤਾਰ ਦੇ ਗੁਣ ਗਾਉਣ, ਸੁਣਨ ਤੇ ਮਨ ਵਿੱਚ ਪਿਆਰ ਰੱਖਣ ਲਈ ਆਖਦੇ ਹਨ। ਇੱਕ ਪੰਕਤੀ ਵਿੱਚ ਤਿੰਨ ਨਿੱਕੇ ਕਦਮ ਉਂਗਲ ਨਾਲ ਲੱਭ।',
       exercises:[
-        ask('words','ਉਂਗਲ ਗਾਵੀਐ ਉੱਤੇ ਹੈ। ਅਗਲਾ ਸ਼ਬਦ ਕੀ ਹੈ?','hear',
+        ask('words','ਜਿਹੜੀ ਪੰਕਤੀ ਗਾਵੀਐ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ, ਉਸ ਵਿੱਚ ਅਗਲਾ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?','hear',
           option('love','ਭਾਉ','ਪਿਆਰ ਵੀ ਇਸੇ ਪੰਕਤੀ ਵਿੱਚ ਹੈ। ਗਾਉਣ ਤੋਂ ਐਨ ਪਿੱਛੇ ਵੇਖ।'),
           option('hear','ਸੁਣੀਐ','ਸੁਣ! ਕੋਲੋਂ ਕਿਹੜੀ ਆਵਾਜ਼ ਆਈ?')),
         ask('application','ਤਿੰਨੇ ਕੰਮ ਇਕੱਠੇ ਕਿਵੇਂ ਕਰੇਂਗਾ?','together',

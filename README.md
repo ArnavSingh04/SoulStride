@@ -1,5 +1,9 @@
 # SoulStride
 
+> **Private Android preview** · Start with the [current status](spiritual-app/STATUS.md) and [operator guide](spiritual-app/OPERATIONS.md). The old root APK and the documentation below describe the archived application. Keep Supabase read-only. Do not run the old migration, reset, seeding, Vertex or deployment commands. The preview runs independently and authors lessons in Codex.
+
+## Archived implementation
+
 A structured spiritual growth and guided learning mobile application with AI-powered Q&A support, built with React Native (Expo), Supabase, and Google Vertex AI.
 
 ---

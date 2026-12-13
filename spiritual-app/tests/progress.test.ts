@@ -11,6 +11,7 @@ test('force-close round trip, first attempts, stage changes, idempotent replay a
   s=changeProfile({...s,step:{...s.step!,index:1}},{locale:'en'});
   a.equal(s.step?.index,1);
   a.deepEqual(s.step?.missed,['words']);
+  a.deepEqual(changeProfile(s,{stage:'teen'}).step?.missed,[]);
   s=finish({...s,step:{...s.step!,index:3}},2,now);
   for(const stage of stages)for(const locale of locales){
     s=changeProfile(parseState(JSON.stringify(s)),{stage,locale});

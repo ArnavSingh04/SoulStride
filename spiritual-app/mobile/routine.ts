@@ -5,7 +5,7 @@ export function record(s:State,id:string,date:Date){
   const k=key(id,date);
   if(s.log[k])return s;
   const slot=s.routine.find(x=>x.id===id);
-  if(!slot)return s;
+  if(!slot||!slot.weekdays.includes(date.getDay()+1))return s;
   const positions={...s.positions};
   delete positions['slot:'+id];
   return {...s,positions,log:{...s.log,[k]:slot.prayer}};

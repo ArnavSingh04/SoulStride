@@ -63,7 +63,7 @@ export function finish(s:State,count:number,now=new Date()):State{
 }
 export function changeProfile(s:State,changes:Partial<Profile>):State{
   const changed=(changes.locale&&changes.locale!==s.locale)||(changes.stage&&changes.stage!==s.stage);
-  return {...s,...changes,step:s.step&&changed?{...s.step,index:0}:s.step};
+  return {...s,...changes,step:s.step&&changed?{...s.step,index:0,missed:[]}:s.step};
 }
 export interface KV {getItem:(key:string)=>Promise<string|null>;setItem:(key:string,value:string)=>Promise<void>}
 export const prefix='@soulstride:preview:v1:';

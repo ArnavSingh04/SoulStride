@@ -5,7 +5,7 @@ const QRCode=require('qrcode-terminal/vendor/QRCode');
 const L=require('qrcode-terminal/vendor/QRCode/QRErrorCorrectLevel').L;
 const dir=path.join(process.env.LOCALAPPDATA,'SoulStride');
 const [build,sha]=process.argv.slice(2);
-if(!/^\d+$/.test(build)||!/^[a-f0-9]{40}$/.test(sha))throw Error('Provide local build number and full SHA');
+if(!/^(?:\d+|pack)$/.test(build)||!/^[a-f0-9]{40}$/.test(sha))throw Error('Provide local build number or pack and full SHA');
 const aws=(...args)=>execFileSync('aws.exe',['--profile','soulstride','--region','ap-southeast-2','--no-cli-pager',...args],{encoding:'utf8',windowsHide:true}).trim();
 const stack=JSON.parse(aws('cloudformation','describe-stacks','--stack-name','soulstride-staging-releases','--query','Stacks[0].Outputs','--output','json'));
 const outputs=Object.fromEntries(stack.map(x=>[x.OutputKey,x.OutputValue]));
@@ -27,14 +27,25 @@ function publish(src,key,type) {
   return digest;
 }
 const manifest=JSON.parse(fs.readFileSync('dist/packs/manifest.json','utf8'));
-if(manifest.url!==manifest.sha256+'.json'||!/^[a-f0-9]{64}$/.test(manifest.sha256))throw Error('Invalid manifest');
+if(!/^\d+\.\d+\.\d+$/.test(manifest.version)||manifest.url!==manifest.sha256+'.json'||!/^[a-f0-9]{64}$/.test(manifest.sha256))throw Error('Invalid manifest');
 const key='previews/'+sha+'/'+file;
 async function release(){
-  const digest=publish(target,key,'application/vnd.android.package-archive');
+  const digest=build==='pack'?undefined:publish(target,key,'application/vnd.android.package-archive');
   if(publish('dist/packs/'+manifest.url,'preview/v1/'+manifest.url,'application/json')!==manifest.sha256)throw Error('Pack digest mismatch');
   publish('dist/packs/manifest.json','packs/'+manifest.version+'/manifest.json','application/json');
   const edge=outputs.Domain&&outputs.Signer;
   const expires=Math.floor(Date.now()/1000)+7*24*3600;
+  if(edge){
+    const link=require('./edge.cjs').signed(outputs.Domain,outputs.Signer,'preview/v1/'+manifest.url,expires);
+    const plain=await fetch(link.split('?')[0],{method:'HEAD'});
+    const signed=await fetch(link);
+    if(plain.status!==403||!signed.ok||crypto.createHash('sha256').update(Buffer.from(await signed.arrayBuffer())).digest('hex')!==manifest.sha256)
+      throw Error('Private pack link failed verification');
+    const out=path.join(dir,'Lessons-'+manifest.version+'.txt');
+    fs.writeFileSync(out,link);
+    console.log('Verified private pack, unsigned 403 and signed full digest',out,new Date(expires*1000).toISOString());
+  }
+  if(build==='pack')return;
   const url=edge?require('./edge.cjs').signed(outputs.Domain,outputs.Signer,key,expires):
     aws('s3','presign','s3://'+b+'/'+key,'--expires-in','21600');
   if(!edge&&!url.startsWith('https://'+b+'.s3.'))throw Error('Unexpected region or protocol');

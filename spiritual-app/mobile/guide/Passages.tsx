@@ -1,8 +1,7 @@
 import React,{useState} from 'react';
 import {TextInput,View} from 'react-native';
-import {variantFor,type Line} from '../../shared/v1';
+import {variantFor,type Line,type Pack} from '../../shared/v1';
 import {getPassage} from '../../sources/reader';
-import {pack} from '../content';
 import {profile,type State} from '../model';
 import {Button,Chip,Label,Panel,Row,T,useUI} from '../ui';
 import {localMatches,source,type Scope} from './client';
@@ -16,9 +15,9 @@ export function ScopePicker({scope,choose}:{scope:Scope;choose:(scope:Scope)=>vo
   </View>;
 }
 
-export function Reference({s,open,line,note=false}:Trail&{line:Line;note?:boolean}){
+export function Reference({s,open,line,notes}:Trail&{line:Line;notes?:Pack}){
   const {t,p,lang,ang}=useUI();
-  const objective=note&&pack.objectives.find(o=>o.lineIds.includes(line.id));
+  const objective=notes?.objectives.find(o=>o.lineIds.includes(line.id));
   const explanation=objective&&variantFor(objective,profile(s))?.explanation;
   const translation=line.translations?.[s.language];
   const passage=line.id.startsWith('jp.')?getPassage(line.id)?.title[lang]:'';
@@ -41,7 +40,7 @@ export function Reference({s,open,line,note=false}:Trail&{line:Line;note?:boolea
   </Panel>;
 }
 
-export function Passages({s,open}:Trail){
+export function Passages({s,open,pack}:Trail&{pack:Pack}){
   const {t,p,ang}=useUI();
   const [scope,choose]=useState<Scope>('sggs');
   const [selected,setSelected]=useState('jp.292');
@@ -86,7 +85,7 @@ export function Passages({s,open}:Trail){
         {topics.filter(([id])=>scope==='sggs'||id.startsWith('jp.')).map(([id,label])=>
           <Chip key={id} id={'topic-'+id} chosen={selected===id} label={label} action={()=>setSelected(id)}/>)}
       </View>
-      <Reference s={s} open={open} line={source(selected,scope)} note/>
+      <Reference s={s} open={open} line={source(selected,scope)} notes={pack}/>
     </>}
   </>;
 }

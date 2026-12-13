@@ -3,7 +3,10 @@ import type {Corpus,Manifest,Pack} from '../shared/v1';
 import type {KV} from './model';
 type Digest=(body:string)=>Promise<string>;
 const active='@soulstride:lessons:v1';
-const pilotSHA='15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d';
+const previousHashes=new Map([
+  ['1.0.0','15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d'],
+  ['1.1.0','daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a'],
+]);
 type Pointer={current:string;previous?:string};
 async function pointer(store:KV):Promise<Pointer|undefined>{
   const raw=await store.getItem(active);
@@ -13,8 +16,8 @@ async function pointer(store:KV):Promise<Pointer|undefined>{
 // Never take a price, rights decision, source text or executable code from a manifest.
 export function compatible(candidate:Pack,builtIn:Pack,corpus:Corpus){
   if(validatePack(candidate,corpus).length)return false;
-  const rollingBack=candidate.version==='1.0.0'&&builtIn.previous===candidate.version;
-  const required=rollingBack?builtIn.objectives.filter(o=>['japji.mool','japji.time','japji.28'].includes(o.id)):builtIn.objectives;
+  const rollingBack=previousHashes.has(candidate.version)&&builtIn.previous===candidate.version;
+  const required=rollingBack?builtIn.objectives.filter(o=>candidate.objectives.some(x=>x.id===o.id)):builtIn.objectives;
   return required.every(o=>candidate.objectives.some(next=>
     next.id===o.id&&next.passageId===o.passageId&&next.lineIds.join('|')===o.lineIds.join('|')));
 }
@@ -26,7 +29,7 @@ export async function readPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpus):
       const raw=await store.getItem(active+':'+digest);
       if(!raw||await hash(raw)!==digest)continue;
       const pack=JSON.parse(raw);
-      if(pack.version==='1.0.0'&&digest!==pilotSHA)continue;
+      if(previousHashes.has(pack.version)&&digest!==previousHashes.get(pack.version))continue;
       if(compatible(pack,builtIn,corpus))return pack;
     }catch{continue}
   }
@@ -38,7 +41,7 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
   const current=await readPack(store,hash,builtIn,corpus);
   const manifestKey=active+':version:'+manifest.version;
   const bound=await store.getItem(manifestKey);
-  if(manifest.version==='1.0.0'&&manifest.sha256!==pilotSHA)throw Error('unknown pilot');
+  if(previousHashes.has(manifest.version)&&manifest.sha256!==previousHashes.get(manifest.version))throw Error('unknown rollback');
   if((bound&&bound!==manifest.sha256) || (manifest.version===builtIn.version&&
       await hash(JSON.stringify(builtIn))!==manifest.sha256))throw Error('immutable version');
   if(pack.version!==manifest.version||manifest.previous!==pack.previous||!compatible(pack,builtIn,corpus))throw Error('compatibility');
@@ -46,7 +49,12 @@ export async function installPack(store:KV,hash:Digest,builtIn:Pack,corpus:Corpu
     if(await hash(JSON.stringify(current))!==await hash(JSON.stringify(pack)))throw Error('immutable version');
     return current;
   }
-  if(pack.previous!==current.version&&current.previous!==pack.version)throw Error('lineage');
+  // Every release is a full snapshot. A returning phone may miss several releases.
+  const tuple=(v:string)=>/^\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(v)?v.split('.').map(Number):undefined;
+  const a=tuple(current.version),b=tuple(pack.version),p=pack.previous&&tuple(pack.previous);
+  const number=(v:number[])=>v[1]*1000000+v[2];
+  const forward=a&&b&&p&&a[0]===b[0]&&p[0]===a[0]&&number(b)>number(p)&&number(p)>number(a)&&compatible(pack,current,corpus);
+  if(pack.previous!==current.version&&current.previous!==pack.version&&!forward)throw Error('lineage');
   const old=await pointer(store);
   const key=active+':'+manifest.sha256;
   await store.setItem(manifestKey,manifest.sha256);

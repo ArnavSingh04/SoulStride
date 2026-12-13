@@ -108,7 +108,7 @@ export const offer:Objective = {
         ask('application','कौन सा ख़याल पौड़ी की दिशा से मेल खाता है?','reflect',
           option('silence','“मुझे मदद माँगनी ही नहीं चाहिए थी।”','पौड़ी में माँगने की बात है। फिर ध्यान वहाँ जाता है कि माँगने के बाद हम किसे याद करें।'),
           option('bargain','“भोर से पहले हर शब्द ठीक बोल दिया तो नतीजा पक्का है।”','शब्दों का ध्यान रखना अच्छा है। पौड़ी परीक्षा में पास होने की गारंटी नहीं देती।'),
-          option('reflect','“चिंता साथ हो तब भी करतार को याद करने का समय निकाल सकता हूँ। नतीजा अभी खुला है।”','पास होने की इच्छा अपनी जगह है। जवाब के इंतज़ार में भी दाता को याद करना मायने रखता है।'))
+          option('reflect','“चिंता साथ हो तब भी करतार को याद करने का समय निकाल सकता हूँ। अभी पता नहीं कि नतीजा क्या होगा।”','पास होने की इच्छा अपनी जगह है। जवाब के इंतज़ार में भी दाता को याद करना मायने रखता है।'))
       ],
       recall:ask('recall','दोस्त सुबह जल्दी उठने की चुनौती रखना चाहता है। किन शब्दों में बताया है कि उस समय क्या करें?','think',
         option('think','ਵਡਿਆਈ ਵੀਚਾਰੁ','करतार की बड़ाई पर विचार करने से उस समय को मक़सद मिलता है।'),
@@ -144,7 +144,7 @@ export const offer:Objective = {
       scene:'This is your first visit to the gurdwara since starting paid work. You put a note in an envelope, then wonder what a generous person would put in. You take it out and count again.',
       explanation:'The fourth pauri begins with love and a Giver who already gives. What could we offer? What could we say? Guru Nanak Dev Ji turns us towards the true Name and reflection at Amrit Vela, before dawn. The image of a doorway links liberation with grace.',
       exercises:[
-        ask('words','Which phrase makes the question about an offering so striking?','giver',
+        ask('words','Which words tell us who is already giving the gifts?','giver',
           option('giver','ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ','The One to whom we might bring something is already the source of gifts.'),
           option('ask','ਦੇਹਿ ਦੇਹਿ','Here we hear ourselves asking. Read on to see who gives.')),
         ask('reading','How does ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ change the way you think about the envelope?','grace',
@@ -165,7 +165,7 @@ export const offer:Objective = {
       scene:'नौकरी शुरू करने के बाद पहली बार गुरुद्वारे जा रहे हैं। लिफ़ाफ़े में एक नोट रखा। फिर सोचा कि कोई दरियादिल इंसान कितना रखता। आपने पैसे निकालकर दोबारा गिने।',
       explanation:'चौथी पौड़ी शुरू होती है प्रेम और उस दाता से जो पहले ही दे रहा है। हम क्या चढ़ाएँ? क्या कहें? गुरु नानक देव जी भोर के अमृत वेले में सच्चे नाम और विचार की ओर ले जाते हैं। द्वार की तस्वीर मुक्ति को कृपा से जोड़ती है।',
       exercises:[
-        ask('words','किन शब्दों से भेंट वाला सवाल और गहरा बनता है?','giver',
+        ask('words','किन शब्दों से पता चलता है कि हमें ये उपहार कौन दे रहा है?','giver',
           option('ask','ਦੇਹਿ ਦੇਹਿ','यहाँ हमारी माँग सुनाई देती है। आगे पढ़ें कि देता कौन है।'),
           option('giver','ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ','जिसे कुछ देने की सोच रहे हैं, वही तो सारे उपहारों का दाता है।')),
         ask('reading','ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ पढ़कर लिफ़ाफ़े के बारे में क्या सोचेंगे?','grace',
@@ -186,7 +186,7 @@ export const offer:Objective = {
       scene:'ਨੌਕਰੀ ਸ਼ੁਰੂ ਕਰਨ ਮਗਰੋਂ ਪਹਿਲੀ ਵਾਰ ਗੁਰਦੁਆਰੇ ਜਾ ਰਹੇ ਹੋ। ਲਿਫ਼ਾਫ਼ੇ ਵਿੱਚ ਇੱਕ ਨੋਟ ਰੱਖਿਆ। ਫੇਰ ਸੋਚਿਆ ਕਿ ਕੋਈ ਖੁੱਲ੍ਹੇ ਦਿਲ ਵਾਲਾ ਕਿੰਨਾ ਕੁ ਰੱਖਦਾ। ਤੁਸੀਂ ਪੈਸੇ ਕੱਢ ਕੇ ਮੁੜ ਗਿਣੇ।',
       explanation:'ਚੌਥੀ ਪਉੜੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਪਿਆਰ ਤੇ ਉਸ ਦਾਤੇ ਤੋਂ ਜੋ ਪਹਿਲਾਂ ਹੀ ਦੇ ਰਿਹਾ ਹੈ। ਆਪਾਂ ਕੀ ਭੇਟ ਕਰੀਏ? ਕੀ ਆਖੀਏ? ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੜਕੇ ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਸੱਚੇ ਨਾਮ ਤੇ ਵਿਚਾਰ ਵੱਲ ਲੈ ਜਾਂਦੇ ਹਨ। ਦਰਵਾਜ਼ੇ ਦੀ ਤਸਵੀਰ ਮੁਕਤੀ ਨੂੰ ਮਿਹਰ ਨਾਲ ਜੋੜਦੀ ਹੈ।',
       exercises:[
-        ask('words','ਕਿਹੜੇ ਸ਼ਬਦਾਂ ਨਾਲ ਭੇਟਾ ਦਾ ਸਵਾਲ ਹੋਰ ਡੂੰਘਾ ਹੁੰਦਾ ਹੈ?','giver',
+        ask('words','ਕਿਹੜੇ ਸ਼ਬਦ ਦੱਸਦੇ ਹਨ ਕਿ ਦਾਤਾਂ ਪਹਿਲਾਂ ਹੀ ਕੌਣ ਦੇ ਰਿਹਾ ਹੈ?','giver',
           option('giver','ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ','ਜਿਹਨੂੰ ਕੁਝ ਦੇਣ ਦੀ ਸੋਚ ਰਹੇ ਹਾਂ ਉਹੀ ਤਾਂ ਸਾਰੀਆਂ ਦਾਤਾਂ ਦਾ ਦਾਤਾ ਹੈ।'),
           option('ask','ਦੇਹਿ ਦੇਹਿ','ਇੱਥੇ ਸਾਡੀ ਮੰਗ ਸੁਣਦੀ ਹੈ। ਅੱਗੇ ਪੜ੍ਹੋ ਕਿ ਦਿੰਦਾ ਕੌਣ ਹੈ।')),
         ask('reading','ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ ਪੜ੍ਹ ਕੇ ਲਿਫ਼ਾਫ਼ੇ ਬਾਰੇ ਕੀ ਸੋਚੋਗੇ?','grace',

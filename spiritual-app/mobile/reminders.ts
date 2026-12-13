@@ -14,12 +14,14 @@ export async function allowReminders(){
   }catch{return false}
 }
 let chain:Promise<unknown>=Promise.resolve();
+let launched=false;
 export function reconcile(s:Pick<State,'routine'|'locale'>,scope:string){
   const run=async()=>{
     if(Platform.OS!=='android')return;
     const locale=s.locale??'en';
     const existing=await N.getAllScheduledNotificationsAsync();
-    const old=existing.map(n=>({identifier:n.identifier,stamp:n.content.data?.stamp}));
+    // Android can clear alarms on force-stop while Expo keeps its own records.
+    const old=existing.map(n=>({identifier:n.identifier,stamp:launched?n.content.data?.stamp:undefined}));
     const permission=await N.getPermissionsAsync();
     const wanted=permission.granted?s.routine.filter(x=>corpus.prayers.some(p=>p.id===x.prayer)):[];
     const zone=[Intl.DateTimeFormat().resolvedOptions().timeZone,new Date().getTimezoneOffset(),locale].join('/');
@@ -32,6 +34,7 @@ export function reconcile(s:Pick<State,'routine'|'locale'>,scope:string){
         data:{occurrence:r.occurrence,scope,stamp:r.stamp}},
         trigger:{type:N.SchedulableTriggerInputTypes.WEEKLY,channelId,weekday:r.weekday,hour:r.hour,minute:r.minute}});
     }
+    launched=true;
   };
   const call=chain.then(run,run);chain=call;return call;
 }

@@ -9,6 +9,7 @@ import {prefix,readLocal,profile,type State} from './model';
 import {mergeProgress} from './merge';
 import {corpus} from '../sources';
 import type {Manifest} from '../shared/v1';
+import {downloadEdition} from './updates';
 
 const hash=(s:string)=>digestStringAsync(CryptoDigestAlgorithm.SHA256,s);
 const claimKey=prefix+'guest-claim';
@@ -114,5 +115,17 @@ export function useDevice(){
     const sub=AppState.addEventListener('change',x=>{if(x==='active')trySync()});
     return ()=>{sub.remove();clearInterval(interval);clearTimeout(delayed)};
   },[session,synchronize,pending]);
-  return {s,save,scope,session,setSession,pack,restore,failure,synchronize,syncStatus,canClaim};
+  const apply=async(link:string)=>{
+    if(!s||lock.current)throw Error('Device busy');
+    const next=await downloadEdition(link,AsyncStorage,hash,bundled,corpus);
+    // Never interrupt an active exercise. Defer activation until the next app start
+    // if navigation or the signed-in profile changed during this download.
+    if(owner.current!==scope||latest.current!==s)return next.version;
+    if(s.step&&!next.objectives.some(o=>o.id===s.step!.id)){
+      latest.current={...s,step:undefined};set(latest.current);
+    }
+    setPack(next);
+    return next.version;
+  };
+  return {s,save,scope,session,setSession,pack,apply,restore,failure,synchronize,syncStatus,canClaim};
 }

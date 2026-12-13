@@ -207,12 +207,18 @@
   ],
   "claims": [
     {
-      "branch": "task/pauri1",
+      "branch": "integration/family-preview",
       "range": "japji.4–7",
-      "state": "4 and 5 committed. 6 and 7 in progress"
+      "state": "integrated, release checks in progress"
+    },
+    {
+      "branch": "task/pauri1",
+      "range": "japji.8–11",
+      "base": "8135500",
+      "state": "authoring"
     }
   ],
-  "next": "japji.8",
+  "next": "japji.12",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
     "Sikh World edition and Rehras sequence unconfirmed"

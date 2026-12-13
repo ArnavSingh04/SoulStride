@@ -7,10 +7,11 @@ import {useFonts} from 'expo-font';
 import {locales,stages,variantFor,type Objective} from '../shared/v1';
 import {changeProfile,profile,reviewQueue,start,type State} from './model';
 import {Button,Chip,Dawn,Label,Panel,Row,T,UI,day,night,languages,useUI,type Icon} from './ui';
-import {sample,passage} from './content';
+import {sample,passage,byId} from './content';
 import {useDevice} from './device';
 import {Guide} from './guide';
 import {Lesson} from './Lesson';
+import {Edition} from './Edition';
 import {Library,Reading} from './Library';
 import {locate,remember,resume as resumeReading,type Target} from './reading';
 import {Routine} from './Planner';
@@ -46,7 +47,7 @@ export default function SoulStride(){
     </SafeAreaView>
   </UI.Provider>;
 }
-function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClaim,syncStatus}:ReturnType<typeof useDevice>&{s:State}){
+function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,canClaim,syncStatus}:ReturnType<typeof useDevice>&{s:State}){
   const ui=useUI(),{p,t,lang,back,stages:stageLabels,learn,settings,read,home}=ui;
   const [stack,navigate]=useState<Page[]>([s.ready?'home':'language']);
   const page=stack[stack.length-1];
@@ -110,6 +111,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClai
   };
   const done=list.filter(o=>!!s.done[o.id]).length;
   const lead=variantFor(featured,current)!;
+  const endAng=byId.get(featured.lineIds[featured.lineIds.length-1])?.ang;
   const stageTitle=t('Life stage','जीवन का पड़ाव','ਜ਼ਿੰਦਗੀ ਦਾ ਪੜਾਅ');
   const course=t('Sri Guru Granth Sahib Ji','श्री गुरु ग्रंथ साहिब जी','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ');
   const japji=t('Japji Sahib','जपुजी साहिब','ਜਪੁਜੀ ਸਾਹਿਬ');
@@ -162,7 +164,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClai
       </>;
       case 'home':return <>
         <Dawn height={Math.min(142,height*.17)}/>
-        <Label>{passage(featured.passageId)?.title[lang]}   ·   {ui.ang} {featured.ang}</Label>
+        <Label>{passage(featured.passageId)?.title[lang]}   ·   {ui.ang} {featured.ang}{endAng&&endAng!==featured.ang?'–'+endAng:''}</Label>
         <T heading size={29}>{lead.title}</T>
         <T color={p.soft} size={16}>{lead.goal}</T>
         <Button id="start" label={label(featured)} action={()=>launch(featured,s.step?.review??due?.id===featured.id)}/>
@@ -206,6 +208,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClai
           {session.cloud&&<Button secondary action={()=>synchronize()} icon="sync" label={syncStatus==='saved'?t('Progress synced','प्रगति सहेजी गई','ਤਰੱਕੀ ਸੰਭਾਲੀ ਗਈ'):syncStatus==='blocked'?t('Check sign-in and consent','प्रवेश और अनुमति जाँचें','ਖਾਤਾ ਤੇ ਇਜਾਜ਼ਤ ਵੇਖੋ'):t('Sync lesson progress','पाठ की प्रगति मिलाएँ','ਪਾਠ ਦੀ ਤਰੱਕੀ ਮਿਲਾਓ')}/>}
           {canClaim&&<Button secondary action={()=>synchronize(true)} icon="download-outline" label={t('Import guest lessons once','अतिथि के पाठ एक बार जोड़ें','ਮਹਿਮਾਨ ਦੇ ਪਾਠ ਇੱਕ ਵਾਰੀ ਜੋੜੋ')}/>}
         </>}
+        {s.stage!=='child'&&!session?.managed&&<Edition version={pack.version} apply={apply}/>}
         <T color={p.soft} size={13}>SoulStride · {pack.version}</T>
         <Row label={t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ')} icon="document-text-outline" action={()=>go('notices')}/>
       </>;
@@ -224,7 +227,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClai
     </View>
     {failure&&<T live color={p.error}>{t('Couldn’t save. Free some space and retry.','सहेज नहीं पाए। जगह ख़ाली करके फिर कोशिश करें।','ਸੰਭਾਲ ਨਹੀਂ ਸਕੇ। ਥਾਂ ਖਾਲੀ ਕਰਕੇ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।')}</T>}
     {stack.includes('guide')&&<ScrollView style={{display:page==='guide'?'flex':'none'}} keyboardShouldPersistTaps="handled" contentContainerStyle={{gap:15,padding:22}}>
-      <Guide s={s} open={open} session={session} setSession={setSession}/>
+      <Guide s={s} open={open} pack={pack} session={session} setSession={setSession}/>
     </ScrollView>}
     {page!=='guide'&&<ScrollView key={page+(page==='lesson'?s.step?.index:'')} ref={scroll} keyboardShouldPersistTaps="handled"
       contentContainerStyle={{gap:15,paddingHorizontal:22,paddingTop:8,paddingBottom:36}}>

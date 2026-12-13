@@ -8,7 +8,8 @@ parser.add_argument('--serial', required=True)
 parser.add_argument('--out', type=Path, default=Path('dist/android-smoke'))
 parser.add_argument('--upgrade', action='store_true')
 parser.add_argument('--short', action='store_true')
-parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms'))
+parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions'))
+parser.add_argument('--packs', nargs='+')
 args = parser.parse_args()
 if not re.fullmatch(r'emulator-\d+',args.serial):
     raise SystemExit('Requires a disposable Android emulator')
@@ -162,6 +163,38 @@ def alarms():
     visible('Quiet reminder on')
     assert app in shell('dumpsys','alarm')
 
+def notify():
+    # Requires the granted, repeated Jaap fixture created by routine + alarms.
+    tap('tab-routine')
+    tap('edit-0')
+    tap('routine-time')
+    shell('input','keyevent','123','67','67','67','67','67')
+    h,m,s=map(int,shell('date','+%H:%M:%S').split(':'))
+    minute=(h*60+m+(1 if s<30 else 2))%1440
+    clock='%02d:%02d'%(minute//60,minute%60)
+    shell('input','text',clock)
+    if 'mInputShown=true' in shell('dumpsys','input_method'):
+        shell('input','keyevent','KEYCODE_BACK')
+    tap('save-slot')
+    visible(clock)
+    visible('Quiet reminder on')
+    shell('input','keyevent','KEYCODE_HOME')
+    for _ in range(40):
+        if any(app in n for n in shell('cmd','notification','list').splitlines()):
+            break
+        time.sleep(4)
+    else:
+        raise AssertionError('Inexact alarm not delivered during observation')
+    shell('cmd','statusbar','expand-notifications')
+    time.sleep(1)
+    nodes=screen()
+    text=next(n for n in nodes if 'Jaap Sahib' in n.get('text',''))
+    x,y,x1,y1=map(int,re.findall(r'\d+',text.get('bounds')))
+    shell('input','tap',(x+x1)//2,(y+y1)//2)
+    time.sleep(1.5)
+    visible('7–12 / 801')
+    snap('reminder-open')
+
 def live():
     tap('tab-home')
     tap('live')
@@ -180,17 +213,62 @@ def live():
     tap('back')
 
 def guide():
-    tap('tab-home')
-    tap('guide')
-    tap('topic-jp.292')
-    snap('guide')
-    tap('guide-open-jp.292')
-    visible('jp.292')
-    tap('bookmark-jp.292')
-    visible('Bookmarked')
-    snap('citation')
-    tap('back')
-    tap('back')
+    # Android's UIAutomator needs an idle hierarchy. Verify the static companion.
+    old=shell('settings','get','global','transition_animation_scale')
+    try:
+        shell('settings','put','global','transition_animation_scale','0')
+        tap('tab-home')
+        tap('guide')
+        tap('topic-jp.292')
+        snap('guide')
+        tap('guide-open-jp.292')
+        visible('jp.292')
+        if find('bookmark-jp.292',True)[0].get('content-desc')!='Bookmarked':
+            tap('bookmark-jp.292')
+        visible('Bookmarked')
+        snap('citation')
+        tap('back')
+        tap('back')
+    finally:
+        if old=='null':
+            shell('settings','delete','global','transition_animation_scale')
+        else:
+            shell('settings','put','global','transition_animation_scale',old)
+
+def editions():
+    import os
+    for version in args.packs or ['1.1.0','1.2.0']:
+        assert re.fullmatch(r'\d+\.\d+\.\d+',version)
+        link=(Path(os.environ['LOCALAPPDATA'])/'SoulStride'/('Lessons-'+version+'.txt')).read_text().strip()
+        assert re.fullmatch(r'https://d6w0lpuwq0qbh\.cloudfront\.net/preview/v1/[a-f0-9]{64}\.json\?Expires=\d+&Signature=[a-zA-Z0-9_~-]+&Key-Pair-Id=[A-Z0-9]+',link)
+        try:
+            shell('cmd','connectivity','airplane-mode','disable')
+            shell('svc','wifi','enable')
+            shell('svc','data','enable')
+            tap('tab-settings')
+            tap('edition')
+            tap('edition-url')
+            # Strictly matched characters above. No URL in shell history, subprocess arguments or stdout.
+            subprocess.run(['adb','-s',serial,'shell','sh'],input=("input text '"+link+"'\n").encode(),
+                           stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=65,check=True)
+            time.sleep(1)
+            if 'mInputShown=true' in shell('dumpsys','input_method'):
+                shell('input','keyevent','KEYCODE_BACK')
+            tap('install-lessons')
+            time.sleep(4)
+        finally:
+            shell('cmd','connectivity','airplane-mode','enable')
+            shell('svc','wifi','disable')
+            shell('svc','data','disable')
+        launch()
+        intact()
+        tap('tab-settings')
+        n,_=find('edition',True)
+        assert version in n.get('content-desc',''),('Check active pack',version,n.get('content-desc'))
+        print('Verified active edition',version,'offline',flush=True)
+        snap('edition-'+version)
+        tap('tab-home')
+        snap('home-'+version)
 
 shell('cmd','connectivity','airplane-mode','enable')
 shell('svc','wifi','disable')
@@ -199,6 +277,10 @@ assert shell('settings','get','global','airplane_mode_on')=='1'
 launch()
 if args.family:
     intact()
+    if args.family=='notify':
+        notify()
+    if args.family=='editions':
+        editions()
     for check in (reader,routine,alarms,live,guide):
         if args.family in ('all',check.__name__):
             check()

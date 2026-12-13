@@ -19,6 +19,19 @@ export function occurrence(seq:string,index:number,live=false,scheduled?:string)
   if(!id||!line||!eligible(line,corpus.editions))return;
   return {seq,index,id,live,occurrence:scheduled};
 }
+export function adjacent(at:Target,direction:-1|1){
+  const ids=sequence(at.seq)?.lineIds;
+  if(!ids)return;
+  const count=at.live?1:pageSize;
+  const start=at.index+direction*count;
+  if(direction>0?start<ids.length:at.index>0)
+    return occurrence(at.seq,Math.max(0,start),!!at.live,at.occurrence);
+  if(!at.seq.startsWith('ang:'))return;
+  const seq='ang:'+(Number(at.seq.slice(4))+direction);
+  const length=sequence(seq)?.lineIds.length;
+  if(!length)return;
+  return occurrence(seq,direction===1?0:Math.floor((length-1)/count)*count,!!at.live);
+}
 export function locate(id:string,live=false):Target|undefined{
   const line=lineById(id);
   if(!line||!eligible(line,corpus.editions))return;

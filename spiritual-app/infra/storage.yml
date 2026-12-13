@@ -87,7 +87,9 @@ Resources:
             Principal:
               Service: cloudfront.amazonaws.com
             Action: s3:GetObject
-            Resource: !Sub '${Releases.Arn}/previews/*/*.apk'
+            Resource:
+              - !Sub '${Releases.Arn}/previews/*/*.apk'
+              - !Sub '${Releases.Arn}/preview/v1/*.json'
             Condition:
               StringEquals:
                 AWS:SourceArn: !Sub 'arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Downloads}'

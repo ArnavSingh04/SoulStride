@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {locales} from '../shared/v1';
 import {empty,parseState} from '../mobile/model';
-import {initialKey,locate,occurrence,remember,resume,sequence,lookup} from '../mobile/reading';
+import {adjacent,initialKey,locate,occurrence,remember,resume,sequence,lookup} from '../mobile/reading';
 import {corpus} from '../sources';
 import {record} from '../mobile/routine';
 test('two reminders for the same prayer retain separate positions and reset independently',()=>{
@@ -11,9 +11,19 @@ test('two reminders for the same prayer retain separate positions and reset inde
   let s=remember({...empty,routine},occurrence(prayer,2023,false,'a')!);
   s=remember(s,occurrence(prayer,1100,false,'b')!);
   a.equal(resume(s,prayer,false,'a')?.index,2023);
-  s=record(s,'a',new Date());
+  a.equal(record(s,'a',new Date(2026,11,14)),s);
+  s=record(s,'a',new Date(2026,11,13));
   a.equal(resume(s,prayer,false,'a')?.index,0);
   a.equal(resume(s,prayer,false,'b')?.index,1100);
+});
+test('Ang boundaries retain manual mode and previous opens the last page',()=>{
+  const final=sequence('ang:1')!.lineIds;
+  const prev=adjacent(occurrence('ang:2',0,true)!,-1)!;
+  a.equal(prev.id,final.at(-1));a.equal(prev.live,true);
+  a.equal(adjacent(prev,1)?.seq,'ang:2');
+  const page=adjacent(occurrence('ang:2',0)!,-1)!;
+  a.ok(page.index>=final.length-6);
+  a.equal(adjacent(occurrence('ang:1',0)!,-1),undefined);
 });
 test('long reading resumes on the exact ordered occurrence, repeated lines keep unique locations',()=>{
   for(const prayer of corpus.prayers){

@@ -23,7 +23,7 @@ if(require.main===module){
   fs.writeFileSync('dist/public-parameters.json',JSON.stringify([{ParameterKey:'SigningPublicKey',ParameterValue:publicKey}]));
 }
 exports.signed=(domain,id,path,expires)=>{
-  if(!/^[a-z0-9]+\.cloudfront\.net$/.test(domain)||!/^previews\/[a-f0-9]{40}\/SoulStride-\d+\.apk$/.test(path))throw Error('Invalid preview location');
+  if(!/^[a-z0-9]+\.cloudfront\.net$/.test(domain)||!/^previews\/[a-f0-9]{40}\/SoulStride-\d+\.apk$|^preview\/v1\/[a-f0-9]{64}\.json$/.test(path))throw Error('Invalid preview location');
   const url='https://'+domain+'/'+path;
   const policy=JSON.stringify({Statement:[{Resource:url,Condition:{DateLessThan:{'AWS:EpochTime':expires}}}]});
   const signature=sign('RSA-SHA1',Buffer.from(policy),key()).toString('base64').replace(/\+/g,'-').replace(/\//g,'~').replace(/=/g,'_');

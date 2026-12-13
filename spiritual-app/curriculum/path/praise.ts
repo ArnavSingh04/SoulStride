@@ -28,7 +28,7 @@ export const praise:Objective = {
           option('later','They need a turn on the wall first.','It’s nice to be noticed. Does the line about giving good qualities ask for a picture?'),
           option('yes','Yes. The One can give good qualities to them too.','Being known by everyone is different from growing in goodness.'))
       ],
-      recall:ask('recall','A quiet helper tidies the paints. Nobody claps. What did the clapping measure?','notice',
+      recall:ask('recall','A quiet helper tidies the paints. Nobody claps. What could applause tell you?','notice',
         option('notice','Whether anyone showed they noticed.','The help still mattered. Claps tell us about the people watching.'),
         option('kind','Exactly how kind the helper was.','Think of the help that nobody saw. Could claps count that?')),
       reflection:'What good thing did you notice someone doing quietly?'
@@ -81,7 +81,7 @@ export const praise:Objective = {
       scene:'A video of your trick shot takes off overnight. A million views by lunch. A friend jokes, “You’ve made it. There’s nothing left to wish for.” You refresh the number once more.',
       explanation:'In pauri seven Guru Nanak Dev Ji imagines an immense lifespan and a name known around the world. A second ਜੇ changes the question. Can even that much admiration stand in for ਨਦਰਿ, the gracious glance of the One?',
       exercises:[
-        ask('words','Find the second “if”. What follows it?','grace',
+        ask('words','Find the second ਜੇ (“if”). What follows it?','grace',
           option('time','ਜੁਗ ਚਾਰੇ ਆਰਜਾ','That follows the first ਜੇ. Look beyond the lines about fame.'),
           option('grace','ਤਿਸੁ ਨਦਰਿ ਨ ਆਵਈ','The focus shifts from everyone looking at you to the question of grace.')),
         ask('application','What can the view count really tell you?','reach',
@@ -102,7 +102,7 @@ export const praise:Objective = {
       scene:'तुम्हारे अनोखे शॉट का वीडियो रातोंरात फैल गया। दोपहर तक दस लाख बार देखा गया। दोस्त हँसा, “बस, अब क्या चाहिए!” तुमने एक बार फिर गिनती देखी।',
       explanation:'सातवीं पौड़ी में गुरु नानक देव जी बहुत लंबी उम्र और दुनिया भर में नाम होने की कल्पना कराते हैं। दूसरा ਜੇ सवाल बदलता है। क्या इतनी तारीफ़ भी ਨਦਰਿ यानी करतार की मेहर भरी नज़र की जगह ले सकती है?',
       exercises:[
-        ask('words','दूसरा “अगर” ढूँढ़ो। उसके बाद क्या है?','grace',
+        ask('words','दूसरा ਜੇ (“अगर”) ढूँढ़ो। उसके बाद क्या है?','grace',
           option('grace','ਤਿਸੁ ਨਦਰਿ ਨ ਆਵਈ','ध्यान सबकी नज़र से हटकर कृपा के सवाल पर आ गया।'),
           option('time','ਜੁਗ ਚਾਰੇ ਆਰਜਾ','यह पहले ਜੇ के बाद है। नाम वाली पंक्तियों के आगे देखो।')),
         ask('application','वीडियो की गिनती से असल में क्या पता चलता है?','reach',
@@ -187,7 +187,7 @@ export const praise:Objective = {
         ask('words','ਦੁਨੀਆ ਭਰ ਦੀ ਮਸ਼ਹੂਰੀ ਤੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਨਿਘਾਰ ਕਿੱਥੇ ਦਿਸਦਾ ਹੈ?','low',
           option('low','ਕੀਟਾ ਅੰਦਰਿ ਕੀਟੁ','ਇਸ ਤਸਵੀਰ ਵਿੱਚ ਏਨਾ ਵੱਡਾ ਨਾਂ ਨਿੱਕਾ ਹੋ ਜਾਂਦਾ ਹੈ। ਅੱਗੇ ਪੜ੍ਹੋ ਕਿ ਗੱਲ ਹੁਣ ਕਿੱਧਰ ਮੁੜਦੀ ਹੈ।'),
           option('name','ਜਸੁ ਕੀਰਤਿ','ਇਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚ ਤਾਂ ਵਡਿਆਈ ਤੇ ਨਾਂ ਵਧ ਰਹੇ ਹਨ। ਮਿਹਰ ਦੇ ਸਵਾਲ ਤੋਂ ਅੱਗੇ ਵੇਖੋ।')),
-        ask('reading','ਇਸੇ ਨਿਘਾਰ ਉੱਤੇ ਰੁਕ ਜਾਈਏ ਤਾਂ ਕੀ ਰਹਿ ਜਾਵੇਗਾ?','gift',
+        ask('reading','ਜੇ ਇੱਥੇ ਹੀ ਰੁਕ ਜਾਈਏ ਤਾਂ ਅੱਗੇ ਦੀ ਕਿਹੜੀ ਗੱਲ ਸਾਡੇ ਧਿਆਨ ਤੋਂ ਖੁੰਝ ਜਾਵੇਗੀ?','gift',
           option('achievement','ਉਸ ਬੰਦੇ ਦੀ ਉਮਰ ਕਿੰਨੀ ਲੰਮੀ ਸੀ।','ਮੁੱਢ ਵਿੱਚ ਉਮਰ ਆਮ ਹੱਦਾਂ ਤੋਂ ਬੜੀ ਅੱਗੇ ਜਾ ਚੁੱਕੀ ਹੈ। ਅਖ਼ੀਰਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਵੇਖੋ।'),
           option('gift','ਇਹ ਸੰਭਾਵਨਾ ਕਿ ਗੁਣਾਂ ਦੀ ਘਾਟ ਹੋਵੇ ਉੱਥੇ ਵੀ ਕਰਤਾਰ ਗੁਣ ਦਿੰਦਾ ਹੈ।','ਦਾਤ ਵੱਲ ਇਹ ਮੋੜ ਅਹਿਮ ਹੈ। ਤਿੱਖੀ ਤਸਵੀਰ ਕਿਸੇ ਨੂੰ ਨੀਵਾਂ ਵਿਖਾਉਣ ਦੀ ਖੁੱਲ੍ਹ ਨਹੀਂ ਦਿੰਦੀ।'))
       ],
