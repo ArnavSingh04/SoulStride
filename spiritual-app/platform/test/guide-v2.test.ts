@@ -11,7 +11,7 @@ import {activeIndex,planTurn} from '../guide-v2/intent';
 import {retrieve} from '../retrieve';
 import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
-import {cost} from '../pricing';
+import {cost,maximum} from '../pricing';
 import {prompt,type Provider} from '../provider';
 import {vocabulary,imagery} from '../guide-v2/vocabulary';
 import {terms} from '../guide-v2/terms';
@@ -180,6 +180,32 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     assert.deepEqual(result.citations,[]);
     assert.equal(result.budget?.heldMicros,0);
   }
+  // Cancellation in the gap between query embedding and generation must
+  // settle only known embedding units. No generated answer is dispatched.
+  const previousState=await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1',[person.subject]);
+  const countBeforeCancel=requests;
+  provider.embed=async()=>{
+    await cancelGuide(db,person,req.threadId,'stop-after-embedding',clock);
+    return embedTarget;
+  };
+  await assert.rejects(ask('What about eggs?','stop-after-embedding'),{code:409});
+  assert.equal(requests,countBeforeCancel);
+  const receipt=await db.query<{actual:string;units:object;status:string}>(
+    'SELECT actual,units,status FROM soul.usage WHERE subject=$1 AND request_id=$2',[person.subject,'stop-after-embedding']);
+  const expected={input:0,output:0,embedding:embedTarget.tokens};
+  assert.deepEqual(receipt.rows[0].units,expected);
+  assert.equal(receipt.rows[0].status,'settled');
+  assert.equal(Number(receipt.rows[0].actual),cost(expected));
+  assert.deepEqual((await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1',[person.subject])).rows,previousState.rows);
+  // Losing an embedding receipt must not create a free retry or invoke Nova.
+  let missing=0;
+  provider.embed=async()=>{missing++;throw Error('Do not log the payload')};
+  const lost=await ask('Could you explain that?','missing-ack');
+  assert.equal(lost.status,'unavailable');
+  assert.equal(lost.budget?.heldMicros,cost(maximum.guide));
+  assert.deepEqual(lost.citations,[]);
+  await assert.rejects(ask('Could you explain that?','missing-ack'),{code:409});
+  assert.equal(missing,1);assert.equal(requests,countBeforeCancel);
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

@@ -1,0 +1,104 @@
+# Spiritual Guide in staging
+
+Run these commands in `spiritual-app/platform` after `npm.cmd ci`. This guide covers the dedicated staging index, retrieval evaluation and operator-only tests. Keep the database secret, private reports, credentials, invitations, vector cache and all request logs outside the repository and the APK. The mobile app calls the authenticated API for conversations and the public Reader route for search.
+
+## What the index contains
+
+| Layer | Scope | Integrity and limitations |
+| --- | ---: | --- |
+| Canonical | 60,555 occurrences, 1,430 Angs, 5,549 source groups | The eligible SGGS edition includes repeated texts, headings, counters and group boundaries. Each occurrence has its own order and ID. Other sources are excluded. |
+| Reader | 5,550 contiguous passages | The opening and first pauri resolve separately. Groups may cross an Ang boundary. Exact and initials search return up to 40 rows in source order. |
+| Lexical | 60,555 searchable occurrences | Gurmukhi, Roman Punjabi and Devanagari aliases. The manifest and `verify` report the nonempty count for each reading layer. A script repair changes the revision independently of the primary digest. |
+| Primary vectors | 5,667 spans covering all 60,555 rows | Original text grouped by passage. Longer works split after numbered stanzas where possible, always on whole lines. Later spans carry their opening and up to two earlier rahao lines. |
+| Interpretive vectors | 64 exact-witness reading notes | Original provisional readings with multilingual search hints. These are selective and require editorial review. They do not establish complete coverage of meanings or translations. |
+
+`catalogue.ts` checks the eligible edition SHA and ordered primary tuple hash. It fails on a missing occurrence, broken sequence, unknown edition or noncontiguous work. `notes.ts` requires both a local ID and exact witness. Each focus embedding combines the note with its hints. Hints stay out of the evidence sent to the answer model. No external translation corpus or historical completion is used for indexing.
+
+The embedding model is `amazon.titan-embed-text-v2:0` in `ap-southeast-2`, normalized 256-dimensional float vectors. Exact cosine search in pgvector ranks primary spans and focus notes separately. Lexical retrieval uses normalized terms, GIN overlap, aliases and groups of visual or physical terms across languages. Multiple uncommon cues and an explicitly named author can distinguish competing readings. The ranker merges these candidates with the previous in-scope anchor for continuations, keeps one hit per passage and recovers the full passage for up to three candidates. The answer prompt contains the complete passage through 36 lines. Longer works supply their opening and ending, headings, rahao and nine neighbours on either side of the focus. The actual reader reference always resolves to the stored occurrence.
+
+## Prepare and inspect
+
+1. Confirm the dedicated Railway staging database, a recovery point, its free capacity including WAL and TLS verification. Confirm the approved AWS account and region, model availability, quotas and absence of request-body logging. Recheck the rate card before spending. `operator.ts` requires `SS_TARGET=soulstride-staging` and `SS_STAGE_CONFIG` pointing to the private absolute migration configuration with `url` and `ca`. It checks the Railway proxy host, role `soulstride_migration`, database `soulstride_staging` and TLS on the live connection. The application role has read access to the index and cannot publish it.
+2. Choose an existing private directory outside Git for `SS_GUIDE_DIR`. Keep it unchanged when resuming. Local planning and tests use no inference. `npm.cmd test` uses PGlite with synthetic vectors for integrity, role and failure tests.
+3. Inspect the costs and counts. The byte estimate is a planning aid. The hard cap uses the maximum input allowance for each unresolved dispatch.
+
+```powershell
+.\node_modules\.bin\tsx.cmd guide-v2/embed.ts plan
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts plan holdout
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts plan development
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts plan unannotated
+.\node_modules\.bin\tsx.cmd guide-v2/hosted.ts plan all
+```
+
+## Build once, resume safely
+
+Paid embedding requires `SS_GUIDE_INDEX=bounded`, `SS_TARGET=soulstride-staging`, `AWS_PROFILE=soulstride`, `AWS_REGION=ap-southeast-2`, the cache path and a current rate card. Use only the reviewed synthetic suites. Each dispatch has one attempt. The cache throttles starts to at least 260 ms apart, allows four concurrent calls and keeps a 240,000 token rolling allowance. A checksum-protected journal records each dispatch and its receipt with an fsync. A single writer lock protects the file. The same A$2 cap covers the whole cache, settled receipts and unresolved holds.
+
+```powershell
+.\node_modules\.bin\tsx.cmd guide-v2/embed.ts embed
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts embed holdout
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts embed development
+.\node_modules\.bin\tsx.cmd guide-v2/eval-embed.ts embed unannotated
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts plan
+.\node_modules\.bin\tsx.cmd guide-v2/check.ts offline all
+```
+
+Rerunning skips completed text digests. A confirmed throttle can be retried after investigating quota. A missing acknowledgement keeps the full allowance reserved and is never replayed automatically. Check for a live writer before handling a stale lock. Preserve the journal and reconcile incomplete records with the operator before continuing. A partial semantic build fails closed. For an explicitly approved lexical-only build, use `release.ts plan lexical`, `check.ts offline lexical` and `release.ts stage lexical explicitly-lexical`. Report its absent semantic coverage.
+
+## Stage, verify and promote
+
+The migration adds separate tables alongside `001.sql`. Upload uses 125 atomic batches. A content hash covers the canonical fields, reading layers, lexical keys, note text, embedding inputs and PostgreSQL vector bytes. An interrupted staging write resumes on the same revision. Verification recomputes digests from the stored fields including `vector_send`.
+
+```powershell
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts migrate
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts status
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts stage
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts verify $candidate
+.\node_modules\.bin\tsx.cmd guide-v2/check.ts staging $candidate all
+```
+
+Set `$candidate` to the full SHA-256 printed by `plan` and `$prior` to the pre-flight `status` value, initially `pilot`. Confirm each exit status, compare the full manifest with the intended build, and review the retrieval results before promotion. Only these commands move the pointer. Activation holds a transaction lock, checks the prior revision and verifies the target again. Retain the old build.
+
+```powershell
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts activate $candidate $prior
+.\node_modules\.bin\tsx.cmd guide-v2/release.ts status
+```
+
+To roll back, run `release.ts activate $prior $candidate` and recheck `status`. The `pilot` pointer restores the limited legacy path. New full-corpus reader search then has no active build. A pointer change is independent of the Lambda version, content channels and stored progress.
+
+## Test real answers
+
+Use `hosted.ts` for authenticated acceptance. Set `SS_GUIDE_PROBE=bounded`, `SS_TARGET=soulstride-staging`, `SS_GUIDE_INVITE_FILE` to a disposable adult cloud tester's 43-character invitation in a private file and `SS_GUIDE_REPORT` to a new private absolute `.jsonl` path. Both files must be outside Git. The tester starts with zero usage. The script signs in, opts in to v2, sends the fixed scenarios with history off, checks the shared meter, revokes consent and closes the session. Retire the tester and remove the invitation even on failure.
+
+* `hosted.ts candidate food` calls an explicitly published numeric `SS_GUIDE_FUNCTION_VERSION` of `soulstride-staging-api` using the staging AWS profile and Sydney region.
+* `hosted.ts gateway all` exercises the deployed gateway at `SS_ORIGIN`, a Sydney execute-api HTTPS origin. Use a new tester and archive per run. The suites are `food` (4 linked turns), `variants` (5), `heldout` (38), `locations` (12) and `concepts` (9). An optional 1-based inclusive range cannot start inside a thread.
+* The command prints the tested model, price version, per-turn reserve and hard process cap on `plan`. It uses one attempt and at most eight starts per minute. Verify no unacknowledged dispatch or unsettled hold before another run. Do not replay an uncertain charge. The private archive contains synthetic answers for independent review. Console output contains status, source IDs, timing and cost only.
+
+For model evaluation before an API rollout, `compare.ts plan pro sample` and `compare.ts plan lite focused` inspect the alternatives. Replace `plan` with `run` only after checking cost and enabling `SS_GUIDE_COMPARE=bounded`, staging migration configuration and the AWS profile and region. Use a new private report file. This reads the active semantic build, optionally reuses synthetic query vectors, and calls Bedrock directly. It accesses no app account or conversation and changes no deployment or pricing. A$0.55 per process covers settled calls and a full next reservation. Up to nine cases use one attempt each. Two invalid completions stop the comparison. A 26-second diagnostic timeout permits observing latency beyond the 13.5-second runtime generation limit.
+
+To isolate a specific comparison, `compare.ts plan pro single new-thread` accepts the name of a standalone synthetic case. Follow-ups require their original thread. The optional `SS_GUIDE_REJECTED=synthetic-only` adds rejected text and proposed speech to the private comparison archive only. Keep it unset for ordinary checks. Neither the hosted harness nor Lambda logs rejected text.
+
+Always read representative responses in each language. Check the question, the actual cited passage, the scope of any interpretation, practical help, tone and conversational continuity. The harness checks exact locations, stored quotes, script, status, abstentions and meter receipts. A resolvable citation alone cannot establish relevance or entailment. A provider refusal, truncated result, broken support label or unsafe attribution must remain distinct from honest uncertainty about evidence.
+
+## Cost and retention
+
+The app reserves for at most one Titan query and one Nova response per request. It settles acknowledged usage, including invalid completions. A lost provider receipt keeps a conservative allowance. Guide and Live share a server-enforced A$10 per member per UTC month. Index construction, operator-only calls and fixed infrastructure are separate. Prices and expiry are in `../pricing.ts`. The [Sydney Bedrock price list](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261211204013/ap-southeast-2/index.json) gives the Titan, Nova Lite and Nova Pro rates. Per-token USD nanodollars are 27 for Titan rounded up from 26.004, 63 input and 252 output for Lite, and 840 input and 3,360 output for Pro. The [Reserve Bank exchange rates](https://www.rba.gov.au/statistics/frequency/exchange-rates.html) supplied USD 0.6494 per AUD for 11 December 2026. Add a 10% margin then round each ledger entry up to whole micro-AUD. Refresh provider prices and FX before 10 January 2027 UTC. Expired pricing blocks paid calls.
+
+For a continuation, the app may provide up to three prior turns. With optional history disabled a successful turn leaves an anchor for up to 20 minutes. Opted-in server history keeps up to 40 entries, expiring after 30 days since the last saved answer. Managed profiles are limited to approved prompts in the exact locale and scope and have no saved conversation. Request cancellation and newer turns invalidate stale generations. Generated text cannot select a citation by supplying its own line ID or quotation.
+
+## Measured retrieval results
+
+The 38 reserved prompts were recorded before the replacement retriever. The evidence rubric uses acceptable exact occurrence IDs and six controls. Queries stay outside production examples. The comparison uses real cached Titan vectors and the same retrieval code in PGlite. These are retrieval metrics, separate from hosted generation and Android review.
+
+| Retrieval | First evaluation top 1 / top 3, out of 32 | Later regression top 1 / top 3, out of 32 |
+| --- | ---: | ---: |
+| Legacy pilot | 1 / 1 | 1 / 1 |
+| Lexical | 21 / 26 | 24 / 29 |
+| Semantic signal without lexical terms | 17 / 20 | 16 / 16 |
+| Combined | 26 / 28 | 28 / 31 |
+
+The first combined staging check repeated 26 / 28 with all six controls clear and 12 / 12 exact locations in three scripts at Angs 2, 694, 1419 and 1430. Retrieval p50 and p95 were 579 and 727 ms excluding model calls. The later combined regression had no empty positive cases, six clear controls and 12 / 12 exact locations. Its English, Hindi and Punjabi top 1 / top 3 were 14 / 15 of 16, 8 / 8 of eight and 6 / 8 of eight. The first semantic-only run found no correct Punjabi top-three result among eight. Script and vocabulary matching remain important.
+
+The 40 development cases gave 28 / 32 of 34 with six clear controls. A separate challenge covering four passages without reading notes in three languages started at 2 / 4 of 12 combined. After adding source-verified vocabulary the same cases gave 11 / 12 combined, 12 / 12 lexical and 0 / 0 raw cosine. This is a regression after examining failures. It does not demonstrate universal recall across 1,430 Angs.
+
+The checked cache contained 5,731 distinct primary and note inputs, 3,426,273 reported input tokens and A$0.159574 in estimated charges. The 90 synthetic query embeddings used another 3,396 tokens and A$0.000196. No unresolved dispatches remained. These figures exclude the access sample, comparison calls, authenticated acceptance and fixed hosting.
