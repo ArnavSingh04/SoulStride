@@ -101,6 +101,7 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
     if(await save({...s,...draft})){close();after?.()}else{warn(true);wait(false)}
   };
   const tab=draft.roman&&draft.script?'both':draft.roman?'roman':draft.script?'deva':'off';
+  const translated=draft.translation&&draft.language==='en';
   const spacing=draft.gap>1.8?'wide':draft.gap>1.5?'regular':'close';
   const footer=<View style={{paddingHorizontal:16,paddingBottom:12,paddingTop:6,gap:4,borderTopColor:p.edge,borderTopWidth:StyleSheet.hairlineWidth}}>
     {!valid&&<T live color={p.error}>{t('Choose at least one way to read.','पढ़ने का कम से कम एक विकल्प चुनें।','ਪੜ੍ਹਨ ਦੀ ਘੱਟੋ ਘੱਟ ਇੱਕ ਚੋਣ ਕਰੋ।')}</T>}
@@ -113,8 +114,9 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
   return <Sheet title={t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ')} close={close} expanded footer={footer}>
     <ScrollView contentContainerStyle={{paddingBottom:18}}>
       <View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
-        <T color={p.action} size={13} heavy>{t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28')}</T>
-        {valid?<Layers s={{...s,...draft}} line={lineById('jp.292')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
+        <T color={p.action} size={13} heavy>{translated?t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28'):
+          t('Sample · Japji Sahib, opening','उदाहरण · जपुजी साहिब, आरंभ','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਆਰੰਭ')}</T>
+        {valid?<Layers s={{...s,...draft}} line={lineById(translated?'jp.292':'jp.003')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
       </View>
       <Toggle label={t('Original Gurmukhi','मूल गुरमुखी','ਮੂਲ ਗੁਰਮੁਖੀ')} id="original" checked={draft.original} onChange={original=>change({original})}/>
       <View style={{paddingHorizontal:16,paddingBottom:6,paddingTop:4}}><T heavy>{t('Pronunciation','उच्चारण','ਉਚਾਰਨ')}</T></View>

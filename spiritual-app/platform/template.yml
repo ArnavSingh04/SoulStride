@@ -55,6 +55,7 @@ Resources:
       Environment:
         Variables:
           SS_DB_SECRET_ARN: !Ref StagingDbSecretArn
+          SS_GUIDE_MODEL: qwen.qwen3-235b-a22b-2507-v1:0
           SS_PACK_BUCKET: !If [NeedBucket, !Ref Packs, !Ref ExistingPackBucket]
       Policies:
         - Version: '2012-10-17'
@@ -67,6 +68,7 @@ Resources:
               Resource:
                 - arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.nova-lite-v1:0
                 - arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.titan-embed-text-v2:0
+                - arn:aws:bedrock:ap-southeast-2::foundation-model/qwen.qwen3-235b-a22b-2507-v1:0
             - Effect: Allow
               Action: 's3:GetObject'
               Resource: !If

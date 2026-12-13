@@ -30,7 +30,7 @@ export function Live({s,save,open,openAa,close,active}:Props){
   const [percent,progress]=useState(0);
   const [installed,ready]=useState(()=>!!audio?.available());
   const [sheet,show]=useState<'search'|'opt'>();
-  const [possible,suggest]=useState<number>();
+  const [possible,suggest]=useState<{index:number;at:number;past:boolean}>();
   const [pinned,pin]=useState<Target>();
   const [seconds,tick]=useState(0);
   const session=useRef(-1);
@@ -69,8 +69,10 @@ export function Live({s,save,open,openAa,close,active}:Props){
           const [count,hits,total,,peak]=analysed.current;
           analysed.current=[count+1,hits+Number(m.accepted!==undefined),total+millis,value,Math.max(peak,millis)];
         }
-        if(m?.accepted!==undefined)suggest(m.accepted);
-        else suggest(undefined);
+        // Keep the last line briefly for orientation, explicitly marked as
+        // past. A weak window can never move the highlight to a different line.
+        if(m?.accepted!==undefined)suggest({index:m.accepted,at:value,past:false});
+        else suggest(last=>last&&value-last.at<=2000?{...last,past:true}:undefined);
         tick(Math.floor(value/1000));
         return;
       }
@@ -78,7 +80,7 @@ export function Live({s,save,open,openAa,close,active}:Props){
       if(status==='ready')ready(true);
       if(status==='listening')tick(0);
       if(status==='ended'||status==='interrupted'||status==='unsupported'||status==='ready'||status==='downloadFailed'){
-        session.current=-1;aligner.current=undefined;
+        session.current=-1;aligner.current=undefined;suggest(undefined);
       }
       if(status==='downloadFailed'||status==='interrupted')ready(!!audio?.available());
       set(status);
@@ -113,7 +115,8 @@ export function Live({s,save,open,openAa,close,active}:Props){
     pin({...where,live:true});suggest(undefined);
     aligner.current?.reset(where.seq===prayer.id?where.index:-1);
   };
-  const match=possible!==undefined?occurrence(prayer.id,possible,true):undefined;
+  const match=possible!==undefined?occurrence(prayer.id,possible.index,true):undefined;
+  const past=!pinned&&!!possible?.past;
   const current=pinned??match;
   const reading=current&&lineById(current.id);
   const manual=()=>{end();show('search')};
@@ -124,7 +127,7 @@ export function Live({s,save,open,openAa,close,active}:Props){
   const on=state==='listening';
   useEffect(()=>{
     if(on&&!pinned)scroll.current?.scrollTo({y:0,animated:false});
-  },[on,possible,pinned]);
+  },[on,possible?.index,pinned]);
   const pending=state==='preparing'||state==='downloading'||state==='asking';
   const icon=on?'radio':pending?'time-outline':'mic-outline';
   const messages:Partial<Record<Status,string>>={
@@ -172,13 +175,14 @@ export function Live({s,save,open,openAa,close,active}:Props){
             {on&&<Ionicons name="radio" size={20} color={p.action}/>}
             <T size={on?14:16} live heavy color={on?p.action:p.ink} style={{flex:1}}>{messages[state]}</T>
           </View>}
-          {on&&!current&&<T size={18} color={p.soft}>{finding}</T>}
+          {on&&(!current||past)&&<T size={18} color={p.soft}>{finding}</T>}
           {state==='denied'&&<Link id="manage-mic" icon="settings-outline" label={t('Android settings','एंड्रॉइड सेटिंग्स','ਐਂਡਰਾਇਡ ਸੈਟਿੰਗਾਂ')} action={()=>void Linking.openSettings().catch(()=>{})}/>}
           {!installed&&!pending&&<T size={14} color={p.soft}>{t('One download · 184 MB. Your voice stays on this phone.','एक बार 184 MB डाउनलोड। आवाज़ फ़ोन पर ही रहेगी।','ਇੱਕ ਵਾਰ 184 MB ਡਾਊਨਲੋਡ। ਆਵਾਜ਼ ਫ਼ੋਨ ਉੱਤੇ ਹੀ ਰਹੇਗੀ।')}</T>}
         </>}
       {current&&reading&&<View style={{gap:12}}>
-        <T size={14} heavy color={p.action}>{pinned?t('Pinned','चुनी पंक्ति','ਚੁਣੀ ਪੰਕਤੀ'):t('Possible match','संभावित मेल','ਸੰਭਾਵੀ ਮੇਲ')} · {titleFor(current,lang)} · {positionLabel(current,lang)}</T>
-        <View testID="matched-line" style={{padding:14,borderRadius:14,backgroundColor:p.mint}}>
+        <T size={14} heavy color={past?p.soft:p.action}>{pinned?t('Pinned','चुनी पंक्ति','ਚੁਣੀ ਪੰਕਤੀ'):
+          past?t('Last suggestion','पिछला सुझाव','ਪਿਛਲਾ ਸੁਝਾਅ'):t('Possible match','संभावित मेल','ਸੰਭਾਵੀ ਮੇਲ')} · {titleFor(current,lang)} · {positionLabel(current,lang)}</T>
+        <View testID={past?'previous-suggestion':'matched-line'} style={{padding:14,borderRadius:14,backgroundColor:past?p.card:p.mint}}>
           <Layers s={s} line={reading}/>
         </View>
         <View style={{alignItems:'center',flexDirection:'row',justifyContent:'space-between',gap:8,flexWrap:'wrap'}}>
@@ -199,8 +203,8 @@ export function Live({s,save,open,openAa,close,active}:Props){
     </ScrollView>
     {lab&&<View accessible testID="lab-timing" accessibilityLabel={JSON.stringify(stats.current)} style={{height:4}}/>}
     {audio&&!managed&&<View style={{padding:16,paddingTop:8,flexDirection:'row',alignItems:'center',gap:8}}>
-      {on&&current&&(pinned?<Tool id="rejoin" label={rejoin} icon="play-skip-forward" onPress={release}/>:
-        <Tool id="pin" label={pinLabel} icon="pin-outline" onPress={()=>choose(current)}/>)}
+      {on&&(pinned?<Tool id="rejoin" label={rejoin} icon="play-skip-forward" onPress={release}/>:
+        <Tool id="pin" label={pinLabel} icon="pin-outline" disabled={!current} onPress={()=>{if(current)choose(current)}}/>)}
       <View style={{flex:1}}>
       {(pending||on)?<Button id="stop-live" icon="stop" label={t('Stop','रोकें','ਰੋਕੋ')+(on?' · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'')} action={()=>end()}/>:
         <Button id="listen" icon={installed?'mic-outline':'download-outline'} label={installed?listenLabel:download} action={openPrivacy}/>}
