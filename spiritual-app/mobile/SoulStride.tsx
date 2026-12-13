@@ -1,6 +1,7 @@
 import React,{useCallback,useEffect,useRef,useState,type ReactNode} from 'react';
 import {ActivityIndicator,AppState,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,ScrollView,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
+import {useLocalSearchParams} from 'expo-router';
 import {StatusBar} from 'expo-status-bar';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {useFonts} from 'expo-font';
@@ -21,6 +22,8 @@ import {type Plan} from './learning';
 import {AaSheet} from './Controls';
 import {Home,type Tab} from './Home';
 import {Live} from './live/Live';
+import {audio} from './live/native';
+import {linkEntry} from './pathProbe';
 
 const fonts={
   Body:require('@expo-google-fonts/manrope/500Medium/Manrope_500Medium.ttf'),
@@ -62,7 +65,7 @@ function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
       const active=tab===key,color=active?p.action:p.soft;
       return <Pressable key={key} testID={'tab-'+key} accessibilityRole="tab" accessibilityState={{selected:active}} accessibilityLabel={label} onPress={()=>jump(key)}
         style={{flex:large?undefined:1,paddingHorizontal:large?12:0,minWidth:48,minHeight:52,alignItems:'center',justifyContent:'center',gap:2}}>
-        <View style={{width:50,height:28,borderRadius:15,alignItems:'center',justifyContent:'center',backgroundColor:active?p.mint:'transparent'}}>
+        <View collapsable={false} style={{width:50,height:28,borderRadius:15,alignItems:'center',justifyContent:'center',backgroundColor:active?p.mint:'transparent'}}>
           <Ionicons name={active?on:icon} color={color} size={21}/>
         </View>
         <T heavy={active} size={12} color={color} center>{label}</T>
@@ -80,6 +83,12 @@ function Screen({visible,children}:{visible:boolean;children:ReactNode}){
 }
 function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
   const {s,scope,save,course,failure}=device;
+  // Only accepted curriculum identifiers can open a preview. External URLs
+  // cannot alter progress, opt into services, start audio or change choices.
+  const params=useLocalSearchParams<{lesson?:string;fixture?:string}>();
+  const testPath=audio?.lab()===true&&params.fixture==='path500';
+  const linked=linkEntry(params.lesson,course.catalog)?.id;
+  const opening=useRef<string|undefined>(undefined);
   const {t,p}=useUI();
   const [tab,select]=useState(ref.current);
   const [mounted,mount]=useState<Tab[]>([ref.current]);
@@ -110,6 +119,11 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     Keyboard.dismiss();ref.current=to;select(to);setNow(new Date());error(false);sheet(false);navigate([]);
     mount(old=>old.includes(to)?old:[...old,to]);
   },[ref]);
+  useEffect(()=>{
+    const destination=testPath?'path500':linked;
+    if(destination&&opening.current!==destination)jump('learn');
+    opening.current=destination;
+  },[testPath,linked,jump]);
   const pop=useCallback(()=>{
     Keyboard.dismiss();error(false);
     if(aa)sheet(false);
@@ -148,7 +162,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
       case 'home':return <Home s={s} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
       case 'reader':return <Library s={s} open={open} openAa={openAa} onLive={live}/>;
       case 'routine':return <Routine s={s} save={save} open={open} denied={denied}/>;
-      case 'learn':return <Learn s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>open(locate(e.lineIds[0]))}/>;
+      case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>open(locate(e.lineIds[0]))}/>;
       case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={open} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible}/>;
     }
   };
@@ -161,7 +175,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
       case 'live':return <Live s={s} save={save} open={open} openAa={openAa} close={pop} active={active}/>;
     }
   };
-  return <KeyboardAvoidingView behavior="height" style={{flex:1}}>
+  return <KeyboardAvoidingView behavior="height" enabled={keyboard} style={{flex:1}}>
     {(failure||missing)&&<View style={{paddingHorizontal:16,paddingVertical:6,backgroundColor:p.wrong}}><T live color={p.error}>
       {failure?t('Couldn’t save. Check your storage and try again.','सहेज नहीं पाए। जगह जाँचकर फिर कोशिश करें।','ਸੰਭਾਲ ਨਹੀਂ ਸਕੇ। ਥਾਂ ਵੇਖ ਕੇ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।'):
         t('This passage is unavailable. Try another.','यह अंश उपलब्ध नहीं है।','ਇਹ ਅੰਸ਼ ਨਹੀਂ ਮਿਲਿਆ।')}

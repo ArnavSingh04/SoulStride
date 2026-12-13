@@ -10,6 +10,8 @@ import {Aa,Layers,Link,type Save} from './Controls';
 import {Divider,Sheet,Tool} from './reader/controls';
 import {angOf} from './reading';
 import {Button,T,useUI} from './ui';
+import {StoryMark} from './Art';
+import {starter} from '../shared/v2';
 import {loadVariant} from './segments';
 import {finish,miss,profile,shuffled,type State,type Step} from './model';
 import {nextStep,practiceTask} from './learning';
@@ -33,9 +35,9 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
       </T>}
     </View>
     {long&&!expanded&&!all&&<Link id="show-lines" icon="chevron-down" label={t('Show all ','सभी पंक्तियाँ दिखाएँ · ','ਸਾਰੀਆਂ ਪੰਕਤੀਆਂ ਵੇਖੋ · ')+lines.length+t(' lines','','')} action={()=>expand(true)}/>}
-    <View style={{alignItems:'flex-start'}}>
+    {all&&<View style={{alignItems:'flex-start'}}>
       <Link id="open-source" icon="book-outline" label={t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ')} action={()=>read(entry.lineIds[0])}/>
-    </View>
+    </View>}
   </View>;
 }
 function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&Props){
@@ -56,8 +58,15 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
   const choice=q?.options.find(o=>o.id===step.choice);
   const checked=!!step.checked&&!!choice;
   const right=checked&&choice?.id===q?.correctId;
-  const total=review?1:count+3+(step.missed.length?1:0);
+  const total=review?1:count+3;
   const current=review?1:recap?total:recall?total-1:scene?1:explain?2:index+2;
+  const first=entry.id===starter;
+  const prompt={
+    child:t('What do you want to say before the photo?','फ़ोटो से पहले क्या कहना चाहोगे?','ਫ਼ੋਟੋ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕਹਿਣਾ ਚਾਹੇਂਗੀ?'),
+    teen:t('What would sitting in the front row feel like?','आगे बैठकर कैसा लगेगा?','ਸਭ ਤੋਂ ਮੂਹਰੇ ਬੈਠ ਕੇ ਕਿਵੇਂ ਲੱਗੇਗਾ?'),
+    young:t('What would you say while he’s still on the line?','फ़ोन रखने से पहले आप क्या कहेंगे?','ਫ਼ੋਨ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?'),
+    adult:t('Whose needs are on your mind in that moment?','उस पल आपको किस-किस की चिंता होगी?','ਉਸ ਪਲ ਤੁਹਾਨੂੰ ਕਿਸ ਕਿਸ ਦਾ ਫ਼ਿਕਰ ਹੋਵੇਗਾ?')
+  }[v.stage];
   const title=t('Words in context','शब्दों का अर्थ','ਸ਼ਬਦਾਂ ਦਾ ਭਾਵ');
   const refLabel=t('Read the source','मूल अंश पढ़ें','ਸਰੋਤ ਪੜ੍ਹੋ');
   const tight=width/fontScale<285;
@@ -118,18 +127,22 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
     <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{padding:18,gap:14,paddingBottom:22}}>
       {scene&&<>
         <T color={p.action} size={14} heavy>{entry.chapter[lang]}</T>
-        <T heading size={24}>{v.title}</T>
+        {first&&fontScale<=1.3&&height>520&&<StoryMark stage={v.stage}/>}
+        <T heading size={22}>{v.title}</T>
         <T size={18} linespace={1.56}>{v.scene}</T>
-        <View style={{paddingVertical:16}}><Divider inset={0}/></View>
-        <View style={{gap:5}}>
+        {first?<View style={{borderLeftWidth:3,borderColor:p.amber,paddingLeft:12}}>
+          <T size={16} heavy color={p.deep}>{prompt}</T>
+        </View>:<View style={{gap:8,paddingTop:10}}>
+          <Divider inset={0}/>
           <T size={14} heavy color={p.action}>{t('As you read','पढ़ते हुए','ਪੜ੍ਹਦਿਆਂ')}</T>
           <T size={16} color={p.soft}>{v.goal}</T>
-        </View>
+        </View>}
       </>}
       {explain&&<>
         <Context entry={entry} s={s} read={read}/>
         <T heading size={19}>{t('One way to read it','समझने का एक नज़रिया','ਸਮਝਣ ਦਾ ਇੱਕ ਤਰੀਕਾ')}</T>
         <T size={16} linespace={1.55}>{v.explanation}</T>
+        <Link id="open-source" icon="book-outline" label={t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ')} action={()=>read(entry.lineIds[0])}/>
         {reachable&&<Link id="look-up" label={title} icon="language-outline" action={()=>panel('glossary')}/>}
       </>}
       {!!q&&<>
@@ -162,7 +175,6 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
         </View>
         <T heading size={22}>{t('Take this with you','इसे साथ रखें','ਇਹ ਨਾਲ ਰੱਖੋ')}</T>
         <T size={17} heavy>{v.goal}</T>
-        <T size={16}>{v.explanation}</T>
         <View style={{borderLeftWidth:3,borderColor:p.amber,paddingLeft:12,gap:4}}>
           <T color={p.deep} size={14} heavy>{t('For your own reflection','अपने लिए सोचें','ਆਪਣੇ ਲਈ ਸੋਚੋ')}</T>
           <T size={16}>{v.reflection}</T>

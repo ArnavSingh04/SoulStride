@@ -53,11 +53,13 @@ export function Toggle({label,detail,id,checked,onChange,disabled=false}:{label:
 export function Options<T extends string>({items,selected,select,id}:{items:readonly (readonly [T,string])[];selected:T;select:(key:T)=>void;id:string}){
   const {p}=useUI();
   const {fontScale,width}=useWindowDimensions();
-  const stack=width/fontScale<280;
-  return <View style={{marginHorizontal:16,borderRadius:15,backgroundColor:p.mint,padding:3,flexDirection:stack?'column':'row',gap:2}}>
+  const stack=width/fontScale<260;
+  const pair=!stack&&items.length===4&&width/fontScale<385;
+  return <View style={{marginHorizontal:16,borderRadius:15,backgroundColor:p.mint,padding:3,flexDirection:stack?'column':'row',flexWrap:pair?'wrap':'nowrap',gap:2}}>
     {items.map(([key,label])=><Pressable key={key} testID={id+'-'+key} onPress={()=>select(key)}
       accessibilityRole="radio" accessibilityLabel={label} accessibilityState={{checked:key===selected}}
-      style={({pressed})=>({flex:stack?undefined:1,justifyContent:'center',minHeight:48,backgroundColor:key===selected?p.action:pressed?p.card:'transparent',
+      style={({pressed})=>({flex:stack||pair?undefined:items.length===4&&key==='deva'?1.45:1,
+        width:pair?'48%':undefined,flexGrow:pair?1:undefined,justifyContent:'center',minHeight:48,backgroundColor:key===selected?p.action:pressed?p.card:'transparent',
         borderRadius:12,paddingVertical:6,paddingHorizontal:3})}>
       <T size={14} center heavy color={key===selected?p.on:p.ink}>{label}</T>
     </Pressable>)}
@@ -111,6 +113,7 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
   return <Sheet title={t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ')} close={close} expanded footer={footer}>
     <ScrollView contentContainerStyle={{paddingBottom:18}}>
       <View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
+        <T color={p.action} size={13} heavy>{t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28')}</T>
         {valid?<Layers s={{...s,...draft}} line={lineById('jp.292')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
       </View>
       <Toggle label={t('Original Gurmukhi','मूल गुरमुखी','ਮੂਲ ਗੁਰਮੁਖੀ')} id="original" checked={draft.original} onChange={original=>change({original})}/>

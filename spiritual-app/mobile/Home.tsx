@@ -6,7 +6,7 @@ import type {Entry} from '../shared/v2';
 import {starter} from '../shared/v2';
 import type {State} from './model';
 import {clock,nextSlot} from './routine';
-import {lastTarget,resume,occurrence,titleFor,positionLabel} from './reading';
+import {lastTarget,resume,occurrence,prayerTitle,titleFor,positionLabel} from './reading';
 import {recommend,titleForLesson,type Plan} from './learning';
 import type {Open} from './Library';
 import {Valley} from './Art';
@@ -19,7 +19,7 @@ export type HomeProps={s:State;entries:Entry[];now:Date;settings:()=>void;open:O
 function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;detail:string;id:string;action:()=>void;hint?:string}){
   const {p}=useUI();
   return <Pressable testID={id} accessibilityRole="button" accessibilityLabel={[label,detail,hint].filter(Boolean).join('. ')} onPress={action}
-    style={({pressed})=>({flexDirection:'row',alignItems:'center',minHeight:74,paddingHorizontal:4,paddingVertical:10,
+    style={({pressed})=>({flexDirection:'row',alignItems:'center',minHeight:64,paddingHorizontal:4,paddingVertical:8,
       borderRadius:14,backgroundColor:pressed?p.mint:'transparent',gap:12})}>
     <View style={{width:40,height:40,alignItems:'center',justifyContent:'center',borderRadius:14,backgroundColor:p.mint}}>
       <Ionicons name={icon} size={21} color={p.action}/>
@@ -37,13 +37,14 @@ export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
   const compact=width/fontScale<320;
   const large=width/fontScale<250;
   const hour=now.getHours();
-  const greeting=hour<12?t('Good morning','शुभ प्रभात','ਸ਼ੁਭ ਸਵੇਰ'):hour<17?t('Good afternoon','नमस्ते','ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ'):
+  const greeting=hour<5?t('Welcome','नमस्ते','ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ'):hour<12?t('Good morning','शुभ प्रभात','ਸ਼ੁਭ ਸਵੇਰ'):hour<17?t('Good afternoon','नमस्ते','ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ'):
     t('Good evening','शुभ संध्या','ਸ਼ੁਭ ਸ਼ਾਮ');
   const day=now.toLocaleDateString({en:'en-AU',hi:'hi-IN',pa:'pa-IN'}[lang],{weekday:'long',day:'numeric',month:'long'});
   const item=nextSlot(s,now);
   const due=item&&item.day===0&&item.slot.hour*60+item.slot.minute<=hour*60+now.getMinutes();
   const slot=item?.slot;
-  const name=corpus.prayers.find(p=>p.id===slot?.prayer)?.title[lang];
+  const prayer=corpus.prayers.find(p=>p.id===slot?.prayer);
+  const name=prayer&&prayerTitle(prayer,lang);
   const dayName=item?.date.toLocaleDateString({en:'en-AU',hi:'hi-IN',pa:'pa-IN'}[lang],{weekday:'long'});
   const when=item?.day===0?t('Today','आज','ਅੱਜ'):item?.day===1?t('Tomorrow','कल','ਕੱਲ੍ਹ'):dayName??'';
   const routine=<Shortcut id="today" icon="time-outline" label={slot?when+(due?t(' · Due now',' · अभी',' · ਹੁਣ'):''):t('Today','आज','ਅੱਜ')}
@@ -60,14 +61,14 @@ export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
   const action=plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):first?t('Start lesson','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):next;
   const detail=plan.resume&&s.step?.index?t('Step ','चरण ','ਕਦਮ ')+(s.step.index+1):e.chapter[lang];
   const lesson=<Pressable accessibilityRole="button" testID="continue" accessibilityLabel={[section,title,detail,action].join('. ')}
-    onPress={()=>study(plan)} style={({pressed})=>({padding:16,borderRadius:23,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
-    {!compact&&<View style={{position:'absolute',right:2,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(156,width*.35)} night={p.on!=='#FFFFFF'}/></View>}
+    onPress={()=>study(plan)} style={({pressed})=>({padding:15,borderRadius:22,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
+    {!compact&&<View style={{position:'absolute',right:8,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(152,width*.319)} night={p.on!=='#FFFFFF'}/></View>}
     <View style={{gap:4,paddingRight:compact?0:Math.min(142,width*.317)}}>
       <T color={p.action} size={14} heavy>{section}</T>
       <T size={compact?19:21} heading>{title}</T>
       <T size={13} color={p.soft}>{detail}</T>
     </View>
-    <View style={{alignSelf:'flex-start',marginTop:12,borderRadius:26,flexDirection:'row',alignItems:'center',gap:8,
+    <View style={{alignSelf:'flex-start',marginTop:10,borderRadius:26,flexDirection:'row',alignItems:'center',gap:8,
       paddingHorizontal:18,minHeight:48,paddingVertical:6,backgroundColor:p.action}}>
       <T size={15} heavy color={p.on} style={{flexShrink:1}}>{action}</T>
       <Ionicons name="arrow-forward" color={p.on} size={18}/>
@@ -79,8 +80,8 @@ export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
       borderWidth:1,borderColor:p.edge})}>
     <Ionicons name={icon} size={21} color={p.action}/><T size={15} heavy style={{flexShrink:1}}>{label}</T>
   </Pressable>;
-  return <ScrollView testID="home-screen" contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:8}}>
-    <View style={{flexDirection:'row',alignItems:'center',gap:6,marginBottom:6}}>
+  return <ScrollView testID="home-screen" contentContainerStyle={{paddingHorizontal:16,paddingVertical:10,gap:7}}>
+    <View style={{flexDirection:'row',alignItems:'center',gap:6,marginBottom:5}}>
       <View style={{flex:1,gap:2}}><T heading size={23}>{greeting}</T><T size={14} color={p.soft}>{day}</T></View>
       <View style={{backgroundColor:p.mint,borderRadius:24}}>
         <Tool id="settings" label={config} icon="person-outline" onPress={settings}/>

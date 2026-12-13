@@ -43,12 +43,12 @@ export function Welcome({s,save}:{s:State;save:Save}){
       <View style={{flex:1}}><T heavy color={p.action} size={19}>SoulStride</T></View>
       <T color={p.soft} size={14}>{step+1} / 3</T>
     </View>
-    <ScrollView key={step} contentContainerStyle={{paddingHorizontal:20,paddingVertical:8,gap:10}}>
+    <ScrollView key={step} contentContainerStyle={{paddingHorizontal:20,paddingVertical:8,gap:compact&&step===2?7:10}}>
       {step===0?<React.Fragment>
         <View style={{alignItems:'center'}}><Valley width={compact?120:170} night={p.on!=='#FFFFFF'}/></View>
         <View style={{marginBottom:8,gap:6}}>
           <T heading size={23}>Choose your language</T>
-          <T size={15} color={p.soft}>हिन्दी या English · ਪੰਜਾਬੀ ਜਾਂ English</T>
+          <T size={15} color={p.soft}>अपनी भाषा चुनें  ·  ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</T>
         </View>
         {locales.map(l=><Row id={'lang-'+l} key={l} badge={{en:'A',hi:'अ',pa:'ਅ'}[l]}
           label={languages[l]+{en:'',hi:'  ·  Hindi',pa:'  ·  Punjabi'}[l]} action={()=>language(l)}/>)}
@@ -58,11 +58,11 @@ export function Welcome({s,save}:{s:State;save:Save}){
         {stages.map(k=><Row key={k} id={'stage-'+k} icon={({child:'sunny-outline',teen:'school-outline',young:'compass-outline',adult:'people-outline'} as const)[k]}
           label={labels[k][0]} detail={labels[k][1]} action={()=>stage(k)}/>)}
       </React.Fragment>:<>
-        <T heading size={22}>{t('What can you comfortably read?','आप किस लिपि में आसानी से पढ़ते हैं?','ਤੁਹਾਨੂੰ ਕਿਹੜੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਸੌਖੀ ਹੈ?')}</T>
-        <T size={14} color={p.soft}>{t('Choose a script. Tap Aa any time to mix layers.','एक लिपि चुनें। Aa से कभी भी और जोड़ें।','ਇੱਕ ਲਿਪੀ ਚੁਣੋ। Aa ਨਾਲ ਹੋਰ ਵੀ ਜੋੜ ਸਕਦੇ ਹੋ।')}</T>
+        <T heading size={22}>{t('Which script feels easiest?','आप किस लिपि में आसानी से पढ़ते हैं?','ਤੁਹਾਨੂੰ ਕਿਹੜੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਸੌਖੀ ਹੈ?')}</T>
+        <T size={14} color={p.soft}>{t('Use Aa to mix reading styles later.','एक लिपि चुनें। Aa से कभी भी और जोड़ें।','ਇੱਕ ਲਿਪੀ ਚੁਣੋ। Aa ਨਾਲ ਹੋਰ ਵੀ ਜੋੜ ਸਕਦੇ ਹੋ।')}</T>
         {modes.map(m=><Row key={m} id={'comfort-'+m} label={names[m]} chosen={choice===m}
           right={m===choice?'radio-button-on':'ellipse-outline'} action={()=>select(m)}/>)}
-        <View style={{borderRadius:15,padding:14,backgroundColor:p.mint,gap:5}}>
+        <View style={{borderRadius:15,padding:compact?11:14,backgroundColor:p.mint,gap:5}}>
           <T size={13} color={p.action} heavy>{t('Japji Sahib · Opening','जपुजी साहिब · आरंभ','ਜਪੁਜੀ ਸਾਹਿਬ · ਆਰੰਭ')}</T>
           <Layers s={draft} line={lineById('jp.003')!}/>
         </View>

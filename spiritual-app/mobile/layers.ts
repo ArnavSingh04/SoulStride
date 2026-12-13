@@ -32,7 +32,8 @@ export function resolveLayers(line:Line,s:State):ReadingLayer[]{
   if(s.original)out.push({kind:'original',text:line.original,size});
   const aid=(kind:'roman'|'devanagari')=>{
     const v=line[kind];
-    if(v&&!gum.test(v))out.push({kind,text:v,size:out.length?companion:size});
+    // In the Roman projection a pipe represents the canonical double danda.
+    if(v&&!gum.test(v))out.push({kind,text:kind==='roman'?v.replace(/\|/g,'॥'):v,size:out.length?companion:size});
   };
   if(s.roman)aid('roman');
   if(s.script)aid('devanagari');
