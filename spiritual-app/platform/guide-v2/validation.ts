@@ -37,17 +37,29 @@ function claimText(text:string){
 
 const flattery=/\b(?:your heart is|shows? (?:how |that )?you(?:['’]re| are)|(?:wonderful|beautiful|great|wise|thoughtful) question|question (?:itself |clearly )?shows)\b|सवाल.{0,25}(?:गहराई|महानता|सच्चाई)|सवाल.{0,35}अगर आपके भीतर|ਸਵਾਲ.{0,30}(?:ਗਹਿਰਾਈ|ਡੂੰਘਾਈ|ਵਡਿਆਈ)|ਦਿਲ ਦੀ (?:ਗਹਿਰਾਈ|ਸੱਚਾਈ)/iu;
 
+// A spiritual reflection offers no guarantee of a particular outcome.
+// Guard against recognizable promises in openings, actions and readings,
+// including those without an explicit attribution to scripture.
+const overpromise=[
+  /\b(?:everything|it all|things) (?:will|is going to) (?:work out|be (?:all right|alright|fine|ok(?:ay)?|taken care of))\b/iu,
+  /\b(?:god|the one|waheguru|the divine|the lord) (?:has (?:already )?(?:arranged|provided|secured|guaranteed)|will (?:always |surely )?(?:give|provide|ensure|grant|protect|heal|reward|save|take care of))\b/iu,
+  /\b(?:you(?:['’]ll| will) (?:definitely|certainly|surely)|your [\p{L} ]{2,30} (?:is|are) (?:already )?guaranteed)\b/iu,
+  /(?:सब(?: कुछ)? (?:ठीक|अच्छा) हो जाएगा|(?:प्रबंध|बंदोबस्त|इंतज़?ाम|व्यवस्था) (?:पहले से (?:ही )?)?हो (?:गया|गई|चुका|चुकी|जाएग)|(?:प्रभु|भगवान|परमात्मा|वाहेगुरु) (?:आपको|आपका|आपकी|आपके|सब)[^।!?\n]{0,36}(?:देंगे|करेगा|करेंगे|देगा|रखेंगे|बचाएंगे))/u,
+  /(?:ਸਭ(?: ਕੁਝ)? ਠੀਕ ਹੋ ਜਾ(?:ਵੇਗਾ|ਏਗਾ)|(?:ਪ੍ਰਬੰਧ|ਇੰਤਜ਼ਾਮ|ਬੰਦੋਬਸਤ) (?:ਪਹਿਲਾਂ (?:ਤੋਂ )?(?:ਹੀ )?)?ਹੋ (?:ਗਿਆ|ਚੁੱਕਾ|ਜਾਵੇਗਾ|ਜਾਏਗਾ)|(?:ਰੱਬ|ਵਾਹਿਗੁਰੂ|ਪ੍ਰਭੂ|ਪਰਮਾਤਮਾ) (?:ਤੁਹਾ|ਸਭ)[^।!?\n]{0,36}(?:ਦੇਵੇਗਾ|ਕਰੇਗਾ|ਕਰਨਗੇ|ਰੱਖੇਗਾ|ਦੇਣਗੇ))/u
+];
+
 // All failure reasons are static labels, never model output or user input.
 // An invalid or incomplete completion is a service failure, distinct from
 // a successful, cautious answer for which the evidence did not suffice.
 function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOriginal=true){
   if(!text.trim())return 'empty_answer';
   if(text.length>(child?240:740))return 'too_long';
-  if(/UNSURE|[<>]|https?:|www\./iu.test(text))return 'invalid_format';
+  if(/(?:^|\s)UNSURE\b/u.test(text)||/^\s*unsure[.!?]?\s*$/iu.test(text)||/[<>]|https?:|www\./iu.test(text))return 'invalid_format';
   if(/\b(?:ang|pauri|sggs|verse|page)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\[[ABC]\]/iu.test(text))return 'generated_reference';
   if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
      /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
   if(attribution.some(re=>re.test(text)))return 'attribution';
+  if(overpromise.some(re=>re.test(text)))return 'overpromise';
   const claims=claimText(text);
   if(verdict.some(re=>re.test(claims)))return 'verdict';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
@@ -92,19 +104,19 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
     // reconstructed boundary, full original witness and selected support.
     // No model-authored replacement, second inference, or extra charge.
     const guide=editorial(req,source),label=output.support?.[0];
-    if(child||words!==undefined||!guide?.scope||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
+    if(child||words!==undefined||!guide||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
       return {reason:'invalid_shape'};
     const point=guide.points[label.charCodeAt(0)-65];
-    const fixed=point+' '+guide.scope+'\n\n';
+    const fixed=point+(guide.scope?' '+guide.scope:'')+'\n\n';
     const prefix=opening+' '+fixed;
     if(!point||!message.startsWith(prefix))return {reason:'invalid_shape'};
     const action=message.slice(prefix.length);
     const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
     if(issue)return {reason:issue};
-    if(choiceVerdict.test(claimText(action)))return {reason:'verdict'};
+    if(guide.scope&&choiceVerdict.test(claimText(action)))return {reason:'verdict'};
     const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
-    if(intro&&intro!=='verdict')return {reason:intro};
-    if(intro==='verdict'||choiceVerdict.test(claimText(opening))||flattery.test(opening)){
+    if(intro&&intro!=='verdict'&&intro!=='overpromise')return {reason:intro};
+    if(intro||guide.scope&&choiceVerdict.test(claimText(opening))||flattery.test(opening)){
       message=fixed+action;
     }
   }

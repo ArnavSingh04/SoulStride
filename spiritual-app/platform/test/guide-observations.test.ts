@@ -93,4 +93,42 @@ test('verified observations in three languages stay bound to their witnesses and
     assert.ok('text' in parts);
     assert.deepEqual(assess({...parts,complete:true,input:99,output:20},source,req,false),{reason:'verdict'});
   }
+
+  // Everyday questions and reading questions get the same source check,
+  // without any language about choices, customs or a household's practice.
+  for(const question of ['I feel uneasy about going back to school.','What does the idea of fearlessness mean here?']){
+    const life={...req,question};
+    const plan=prompt(life,source);
+    const expected=observation(source,'en')!;
+    const shown=JSON.parse(plan.messages![0].content![0].text!).evidence;
+    assert.equal(shown.length,1);
+    assert.equal(shown[0].reading,expected);
+    const schema=plan.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
+    assert.deepEqual(schema.required,['support','answer','tryToday']);
+    const answer='You’re unsure about going back to class.';
+    const tryToday='Before class, ask a friend to walk in with you.';
+    const fields={support:'A',answer,tryToday};
+    assert.deepEqual(unpackTool({...fields,insight:'A made-up interpretation.'},life,source),{issue:'invalid_shape'});
+    const checked=(input:typeof fields)=>{
+      const parts=unpackTool(input,life,source);
+      assert.ok('text' in parts);
+      return assess({...parts,complete:true,input:2000,output:80},source,life,false);
+    };
+    const safe=checked(fields);
+    assert.ok('reply' in safe);
+    assert.equal(safe.reply.message,answer+' '+expected+'\n\n'+tryToday);
+    for(const bad of ['It is your choice.','Everything will work out.','What a wonderful question.']){
+      const result=checked({...fields,answer:bad});
+      assert.ok('reply' in result);
+      assert.equal(result.reply.message,expected+'\n\n'+tryToday);
+      assert.deepEqual(result.reply.citations,[source.citation]);
+    }
+    for(const [tryToday,reason] of [
+      ['Everything will be fine.','overpromise'],['It’s okay to skip school.','verdict'],
+      ['Ask yourself “am I ready?”.','quotation'],['Guru Nanak said to do so.','attribution'],
+      ['UNSURE','invalid_format'],['यहाँ तैयार रहना।','wrong_script']
+    ])assert.deepEqual(checked({...fields,tryToday}),{reason});
+    const child=prompt({...life,stage:'child'},source);
+    assert.equal(JSON.parse(child.messages![0].content![0].text!).evidence[0].reading,undefined);
+  }
 });
