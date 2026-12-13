@@ -7,7 +7,7 @@ export type State={
   schema:1; locale?:Locale; stage?:Stage; ready:boolean; dailyMinutes?:number;
   theme:'system'|'light'|'dark'; size:number; gap:number; roman:boolean; script:boolean; language:Locale;
   step?:Step; done:Record<string,Completion>; pending:ProgressEvent[];
-  bookmarks:string[]; positions:Record<string,string>; lastLine?:string; lastSequence?:string;
+  bookmarks:string[]; positions:Record<string,string>; lastLine?:string; lastSequence?:string;lastOccurrence?:string;
   routine:Occurrence[]; log:Record<string,string>; legacyXp?:number;
 };
 export const empty:State={
@@ -72,20 +72,32 @@ export async function readLocal(kv:KV,scope='guest'){
   if(raw)return parseState(raw);
   if(scope!=='guest')return empty;
   const id=await kv.getItem('@soulstride:guest-device-id')||await kv.getItem('@soulstride:lesson-progress-user-id');
-  if(!id)return empty;
+  const stored=await kv.getItem('@soulstride:theme-mode');
+  const theme:State['theme']=stored==='dark'||stored==='light'?stored:'system';
+  if(!id)return {...empty,theme};
   const legacy=async(key:string)=>{
     const value=await kv.getItem('@soulstride:'+key+':'+id);
     return value?JSON.parse(value):{};
   };
-  const [prefs,old,account,progress]=await Promise.all(['prayer-preferences','routine','user-profile','progress'].map(legacy));
+  const [prefs,old,account,progress,history]=await Promise.all(['prayer-preferences','routine','user-profile','progress','completions'].map(legacy));
+  const available=new Set(['japji-sahib','jaap-sahib','sukhmani-sahib','rehraas-sahib']);
+  // Legacy completion was per prayer. Preserve one entry, never credit every repeat slot.
+  const log:State['log']={};
+  if(Array.isArray(history))for(const item of history){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(item?.date))continue;
+    for(const [prayer,done] of Object.entries(item.completedPrayers??{})){
+      if(done===true&&available.has(prayer))log[item.date+'|prior-'+prayer]=prayer;
+    }
+  }
   const routine:Occurrence[]=[];
   for(const [i,slot] of (old.slots??[]).entries()){
     for(const [j,prayer] of (slot.prayerIds??[]).entries()){
+      if(!available.has(prayer))continue;
       routine.push({id:'legacy-'+i+'-'+j,prayer,hour:slot.reminder?.hour??7,minute:slot.reminder?.minute??0,
         weekdays:[1,2,3,4,5,6,7],remind:!!slot.reminder?.enabled});
     }
   }
-  return {...empty,routine,legacyXp:Number(progress.xp)||0,roman:prefs.showTransliteration??true,
+  return {...empty,theme,log,routine,legacyXp:Number(progress.xp)||0,roman:prefs.showTransliteration??true,
     size:prefs.contentFontSize==='large'?29:prefs.contentFontSize==='small'?20:23,
     language:prefs.translationLanguage==='hindi'?'hi' as const:'en' as const,dailyMinutes:Number(account.dailyMinutes)||undefined};
 }

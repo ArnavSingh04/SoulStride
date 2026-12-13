@@ -24,6 +24,8 @@ Env vars:
   GEMINI_MODEL_WRITER (default: gemini-2.0-flash)
 """
 
+raise SystemExit("Retired. Author in Codex and validate versioned curriculum with npm run verify.")
+
 import os
 import re
 import json

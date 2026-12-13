@@ -74,7 +74,7 @@ export function searchKey(raw:string):string {
   const text=raw.toLowerCase().normalize('NFC')
     .replace(/[\u200c\u200d\ufe00॥।.,;:|()'"’–\-]/g,'')
     .replace(/\s+/g,' ').trim();
-  if(!/^[a-z ]+$/.test(text)) return text;
+  if(!/[a-z]/.test(text)||/[\u0900-\u097f\u0a00-\u0a7f]/.test(text)) return text;
   return text.replace(/ /g,'')
     .replace(/w/g,'v').replace(/aa+/g,'a').replace(/ee+/g,'i').replace(/oo+/g,'u')
     .replace(/ai/g,'e').replace(/ik[ou]n?kar/g,'ikoankar').replace(/vaheguru/g,'vahiguru');

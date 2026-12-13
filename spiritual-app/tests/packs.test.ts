@@ -29,4 +29,10 @@ test('bound pack rejects corrupted and incompatible updates, falls back or rolls
   a.equal((await load()).version,c.version);
   files.clear();
   a.equal(await load(),pack);
+  const prior={...pack,version:'1.0.0',previous:null,objectives:pack.objectives.filter(o=>['japji.mool','japji.time','japji.28'].includes(o.id))};
+  a.equal(await hash(JSON.stringify(prior)),'15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d');
+  await apply(prior);
+  a.deepEqual(await load(),prior);
+  await apply(pack);
+  a.deepEqual(await load(),pack);
 });

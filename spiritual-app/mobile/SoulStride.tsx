@@ -4,11 +4,12 @@ import {SafeAreaView} from 'react-native-safe-area-context';
 import {StatusBar} from 'expo-status-bar';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {useFonts} from 'expo-font';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import {locales,stages,variantFor,type Objective} from '../shared/v1';
-import {changeProfile,prefix,profile,readLocal,reviewQueue,start,type State} from './model';
+import {changeProfile,profile,reviewQueue,start,type State} from './model';
 import {Button,Chip,Dawn,Label,Panel,Row,T,UI,day,night,languages,useUI,type Icon} from './ui';
-import {sample,pack,passage} from './content';
+import {sample,passage} from './content';
+import {useDevice} from './device';
+import {Guide} from './guide';
 import {Lesson} from './Lesson';
 import {Library,Reading} from './Library';
 import {locate,remember,resume as resumeReading,type Target} from './reading';
@@ -29,40 +30,28 @@ const fonts={
   HindiBold:require('@expo-google-fonts/noto-sans-devanagari/600SemiBold/NotoSansDevanagari_600SemiBold.ttf'),
   ...Ionicons.font
 };
-type Save=(next:State)=>Promise<boolean>;
 export default function SoulStride(){
   const [loaded,fontError]=useFonts(fonts);
-  const [s,set]=useState<State>();
-  const [failure,fail]=useState(false);
-  const lock=useRef(false);
-  const restore=useCallback(()=>{fail(false);readLocal(AsyncStorage).then(set).catch(()=>fail(true))},[]);
-  useEffect(restore,[restore]);
-  const save:Save=async next=>{
-    if(lock.current)return false;
-    lock.current=true;
-    try{await AsyncStorage.setItem(prefix+'guest',JSON.stringify(next));set(next);fail(false);return true}
-    catch{fail(true);return false}
-    finally{lock.current=false}
-  };
+  const device=useDevice();
+  const {s,failure,restore}=device;
   const system=useColorScheme();
   const dark=s?.theme==='dark'||(s?.theme!=='light'&&system==='dark');
   const p=dark?night:day;
   return <UI.Provider value={{p,lang:s?.locale??'en'}}>
     <SafeAreaView style={{backgroundColor:p.paper,flex:1}}>
       <StatusBar style={dark?'light':'dark'}/>
-      {s&&(loaded||fontError)?<Shell s={s} save={save} failure={failure}/>:<View style={{flex:1,justifyContent:'center',padding:24}}>
+      {s&&(loaded||fontError)?<Shell key={device.scope} {...device} s={s}/>:<View style={{flex:1,justifyContent:'center',padding:24}}>
         {failure?<><T>Couldn’t open your progress. डेटा नहीं खुला। ਡਾਟਾ ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ।</T><Button action={restore} label="Retry · फिर से · ਮੁੜ ਕੋਸ਼ਿਸ਼"/></>:<ActivityIndicator color={p.action}/>}
       </View>}
     </SafeAreaView>
   </UI.Provider>;
 }
-function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
+function Shell({s,save,failure,session,setSession,scope,pack,synchronize,canClaim,syncStatus}:ReturnType<typeof useDevice>&{s:State}){
   const ui=useUI(),{p,t,lang,back,stages:stageLabels,learn,settings,read,home}=ui;
   const [stack,navigate]=useState<Page[]>([s.ready?'home':'language']);
   const page=stack[stack.length-1];
   const [focus,setFocus]=useState<Target>();
   const [denied,setDenied]=useState(false);
-  const scope='guest';
   const reminder=useRef<(id:string)=>void>(()=>{});
   const {ready,routine,locale}=s;
   useEffect(()=>{
@@ -94,7 +83,7 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
   const current=profile(s);
   const list=pack.objectives;
   const objective=(id?:string)=>list.find(x=>x.id===id);
-  const due=objective(reviewQueue(s)[0]);
+  const due=reviewQueue(s).map(objective).find(Boolean);
   const featured=objective(s.step?.id)??due??(s.done[sample]?list.find(x=>!s.done[x.id]&&x.prerequisites.every(k=>s.done[k])):objective(sample))??list[0];
   const lesson=objective(s.step?.id);
   const launch=async(o:Objective,review=false)=>{
@@ -172,14 +161,15 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
         <Button label={t('Choose this course','यह कोर्स चुनें','ਇਹ ਕੋਰਸ ਚੁਣੋ')} id="course" action={async()=>{if(await save({...s,ready:true}))replace('home')}}/>
       </>;
       case 'home':return <>
-        <Dawn height={Math.min(168,height*.2)}/>
+        <Dawn height={Math.min(142,height*.17)}/>
         <Label>{passage(featured.passageId)?.title[lang]}   ·   {ui.ang} {featured.ang}</Label>
         <T heading size={29}>{lead.title}</T>
         <T color={p.soft} size={16}>{lead.goal}</T>
         <Button id="start" label={label(featured)} action={()=>launch(featured,s.step?.review??due?.id===featured.id)}/>
         <Row icon="checkmark-circle-outline" id="progress" label={done+' / '+list.length+' '+t('lessons complete','पाठ पूरे','ਪਾਠ ਪੂਰੇ')} detail={japji+'   ·   '+(done*25)+' XP'} action={()=>replace('learn')}/>
         {next&&<Row icon="calendar-outline" label={corpus.prayers.find(x=>x.id===next.slot.prayer)?.title[lang]??next.slot.prayer} detail={next.date.toLocaleDateString(lang)+' · '+clock(next.slot)} action={()=>reminder.current(next.slot.id)}/>}
-        {s.lastLine&&<Row icon="bookmark-outline" label={t('Continue reading','पढ़ना जारी रखें','ਅੱਗੇ ਪੜ੍ਹੋ')} detail={s.lastLine} action={()=>openTarget(s.lastSequence?resumeReading(s,s.lastSequence):locate(s.lastLine!))}/>}
+        {s.lastLine&&<Row icon="bookmark-outline" label={t('Continue reading','पढ़ना जारी रखें','ਅੱਗੇ ਪੜ੍ਹੋ')} detail={s.lastLine} action={()=>openTarget(s.lastSequence?resumeReading(s,s.lastSequence,false,s.lastOccurrence):locate(s.lastLine!))}/>}
+        <Row id="guide" icon="chatbubbles-outline" label={t('Spiritual Guide','आध्यात्मिक मार्गदर्शन','ਆਤਮਕ ਮਾਰਗਦਰਸ਼ਨ')} action={()=>go('guide')}/>
         <Row id="live" icon="musical-notes-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} detail={t('Manual · no microphone','मैनुअल · माइक बंद','ਹੱਥੀਂ · ਮਾਈਕ ਬੰਦ')} action={()=>go('live')}/>
       </>;
       case 'learn':return <>
@@ -211,7 +201,11 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
         <View style={{flexDirection:'row',gap:8,flexWrap:'wrap'}}>
           {(['system','light','dark'] as const).map((theme,i)=><Chip key={theme} label={[t('System','सिस्टम','ਸਿਸਟਮ'),t('Light','हल्का','ਹਲਕਾ'),t('Dark','गहरा','ਗੂੜ੍ਹਾ')][i]} chosen={s.theme===theme} action={()=>save({...s,theme})}/>)}
         </View>
-        <T color={p.soft}>{t('Guest · progress stays on this device','अतिथि · प्रगति इस डिवाइस पर रहती है','ਮਹਿਮਾਨ · ਤਰੱਕੀ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀ ਹੈ')}</T>
+        {!session?<T color={p.soft}>{t('Guest · progress stays on this device','अतिथि · प्रगति इस डिवाइस पर रहती है','ਮਹਿਮਾਨ · ਤਰੱਕੀ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀ ਹੈ')}</T>:<>
+          <Row label={t('Private account','निजी खाता','ਨਿੱਜੀ ਖਾਤਾ')} icon="person-circle-outline" action={()=>go('guide')}/>
+          {session.cloud&&<Button secondary action={()=>synchronize()} icon="sync" label={syncStatus==='saved'?t('Progress synced','प्रगति सहेजी गई','ਤਰੱਕੀ ਸੰਭਾਲੀ ਗਈ'):syncStatus==='blocked'?t('Check sign-in and consent','प्रवेश और अनुमति जाँचें','ਖਾਤਾ ਤੇ ਇਜਾਜ਼ਤ ਵੇਖੋ'):t('Sync lesson progress','पाठ की प्रगति मिलाएँ','ਪਾਠ ਦੀ ਤਰੱਕੀ ਮਿਲਾਓ')}/>}
+          {canClaim&&<Button secondary action={()=>synchronize(true)} icon="download-outline" label={t('Import guest lessons once','अतिथि के पाठ एक बार जोड़ें','ਮਹਿਮਾਨ ਦੇ ਪਾਠ ਇੱਕ ਵਾਰੀ ਜੋੜੋ')}/>}
+        </>}
         <T color={p.soft} size={13}>SoulStride · {pack.version}</T>
         <Row label={t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ')} icon="document-text-outline" action={()=>go('notices')}/>
       </>;
@@ -229,10 +223,13 @@ function Shell({s,save,failure}:{s:State;save:Save;failure:boolean}){
       <T size={14} color={p.action} heavy>{done*25} XP</T>}
     </View>
     {failure&&<T live color={p.error}>{t('Couldn’t save. Free some space and retry.','सहेज नहीं पाए। जगह ख़ाली करके फिर कोशिश करें।','ਸੰਭਾਲ ਨਹੀਂ ਸਕੇ। ਥਾਂ ਖਾਲੀ ਕਰਕੇ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।')}</T>}
-    <ScrollView key={page+(page==='lesson'?s.step?.index:'')} ref={scroll} keyboardShouldPersistTaps="handled"
+    {stack.includes('guide')&&<ScrollView style={{display:page==='guide'?'flex':'none'}} keyboardShouldPersistTaps="handled" contentContainerStyle={{gap:15,padding:22}}>
+      <Guide s={s} open={open} session={session} setSession={setSession}/>
+    </ScrollView>}
+    {page!=='guide'&&<ScrollView key={page+(page==='lesson'?s.step?.index:'')} ref={scroll} keyboardShouldPersistTaps="handled"
       contentContainerStyle={{gap:15,paddingHorizontal:22,paddingTop:8,paddingBottom:36}}>
       {content()}
-    </ScrollView>
+    </ScrollView>}
     {tab&&<View style={{flexDirection:'row',borderTopColor:p.edge,borderTopWidth:1,backgroundColor:p.card,paddingVertical:6}}>
       {tabs.map(([to,icon,title])=><Pressable key={to} testID={'tab-'+to} accessibilityRole="tab" accessibilityState={{selected:page===to}} accessibilityLabel={title} onPress={()=>replace(to)}
         style={{flex:1,alignItems:'center',gap:3,minHeight:58,paddingVertical:4}}>

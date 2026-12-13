@@ -27,7 +27,10 @@ export function Routine({s,save,open,denied}:{s:State;save:(s:State)=>Promise<bo
     try{
       const [hour,minute]=time.split(':').map(Number);
       const remind=edit.remind&&await allowReminders();
-      if(await save({...s,routine:updateSlot(s.routine,{...edit,hour,minute,remind})})){
+      const changed=s.routine.some(x=>x.id===edit.id&&x.prayer!==edit.prayer);
+      const replace=changed?{...edit,id:randomUUID()}:edit;
+      const routine=changed?s.routine.map(x=>x.id===edit.id?{...replace,hour,minute,remind}:x):updateSlot(s.routine,{...edit,hour,minute,remind});
+      if(await save({...s,routine})){
         warn(edit.remind&&!remind);setEdit(undefined);
       }
     }finally{wait(false)}

@@ -26,9 +26,10 @@ export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Obje
     }else if(await save(moved))choose('');
   };
   const parts=lesson.lineIds.map(id=>byId.get(id)!);
+  const lastAng=parts[parts.length-1]?.ang;
   const open=t('Open in Reader','पाठ में खोलें','ਪਾਠ ਵਿੱਚ ਖੋਲ੍ਹੋ');
   const text=<Panel warm>
-    <T size={14} heavy color={p.deep}>{source} · {ang} {lesson.ang}</T>
+    <T size={14} heavy color={p.deep}>{source} · {ang} {lesson.ang}{lastAng&&lastAng!==lesson.ang?'–'+lastAng:''}</T>
     <T size={23} color={p.deep} linespace={1.7}>{lesson.quote}</T>
     {s.roman&&parts.every(l=>l.roman)&&<T color={p.deep}>{parts.map(l=>l.roman).join(' ')}</T>}
     <T color={p.deep} size={14}>{t(lesson.author,'गुरु नानक देव जी','ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ')}</T>

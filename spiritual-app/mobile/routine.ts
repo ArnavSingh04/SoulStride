@@ -5,7 +5,10 @@ export function record(s:State,id:string,date:Date){
   const k=key(id,date);
   if(s.log[k])return s;
   const slot=s.routine.find(x=>x.id===id);
-  return slot?{...s,log:{...s.log,[k]:slot.prayer}}:s;
+  if(!slot)return s;
+  const positions={...s.positions};
+  delete positions['slot:'+id];
+  return {...s,positions,log:{...s.log,[k]:slot.prayer}};
 }
 export function updateSlot(list:Occurrence[],slot:Occurrence){
   return list.some(x=>x.id===slot.id)?list.map(x=>x.id===slot.id?slot:x):[...list,slot];

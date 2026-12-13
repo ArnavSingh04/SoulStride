@@ -115,9 +115,9 @@ document.querySelector('nav').addEventListener('change', apply)
 apply()
 </script></body></html>`;
 
-const path=resolve('curriculum/preview.local.html');
-writeFileSync(path,html);
-console.log(path);
+const outputPath=resolve('curriculum/preview.local.html');
+writeFileSync(outputPath,html);
+console.log(outputPath);
 if (issues.length) {
   console.error(issues.join('\n'));
   process.exitCode=1;

@@ -33,7 +33,7 @@ export function Library({s,open,live=false,routine}:{s:State;open:Open;live?:boo
     if(revision.current===token){show(found);wait(false)}
   }
   const hint=live?t('Words or first letters','शब्द या पहले अक्षर','ਸ਼ਬਦ ਜਾਂ ਪਹਿਲੇ ਅੱਖਰ'):t('Ang 1–1430 or words','अंग 1–1430 या शब्द','ਅੰਗ 1–1430 ਜਾਂ ਸ਼ਬਦ');
-  const saved=s.lastSequence?resume(s,s.lastSequence,live):s.lastLine?locate(s.lastLine,live):undefined;
+  const saved=s.lastSequence?resume(s,s.lastSequence,live,s.lastOccurrence):s.lastLine?locate(s.lastLine,live):undefined;
   return <>
     <T size={30} heading>{live?t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ'):read}</T>
     <T color={p.soft}>{live?t('Follow manually. Find a line, confirm the passage and move at your own pace. The microphone is off.','हाथ से पंक्ति खोजें और पाठ की पुष्टि करें। अपनी गति से आगे बढ़ें। माइक बंद है।','ਆਪ ਪੰਕਤੀ ਲੱਭੋ ਤੇ ਪਾਠ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ। ਆਪਣੀ ਰਫ਼ਤਾਰ ਨਾਲ ਅੱਗੇ ਵਧੋ। ਮਾਈਕ ਬੰਦ ਹੈ।'):t('Sri Guru Granth Sahib Ji · 1,430 Angs offline','श्री गुरु ग्रंथ साहिब जी · 1,430 अंग ऑफ़लाइन','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ · 1,430 ਅੰਗ ਔਫਲਾਈਨ')}</T>

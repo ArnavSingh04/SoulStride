@@ -28,10 +28,11 @@ export function locate(id:string,live=false):Target|undefined{
 }
 export function remember(s:State,target:Target):State{
   const {seq,index,id}=target;
-  return {...s,lastSequence:seq,lastLine:id,positions:{...s.positions,[seq]:id+'|'+index}};
+  const k=target.occurrence?'slot:'+target.occurrence:seq;
+  return {...s,lastSequence:seq,lastOccurrence:target.occurrence,lastLine:id,positions:{...s.positions,[k]:id+'|'+index}};
 }
 export function resume(s:State,key:string,live=false,scheduled?:string){
-  const [id,raw]=(s.positions[key]??'').split('|');
+  const [id,raw]=(s.positions[scheduled?'slot:'+scheduled:key]??'').split('|');
   const ids=sequence(key)?.lineIds;
   if(!ids?.length)return;
   const i=raw&&ids[Number(raw)]===id?Number(raw):Math.max(ids.indexOf(id),0);
@@ -42,7 +43,7 @@ export function ref(line:Line,l:Locale){
   return [line.ang?ang+' '+line.ang:'Dasam · '+lineById(line.id)?.sourcePage,line.id].join(' · ');
 }
 export function initialKey(original:string){
-  return searchKey(original).split(/\s+/).map(w=>w[0]).join('');
+  return original.toLowerCase().split(/\s+/).map(w=>w.match(/[a-z\u0904-\u0939\u0a05-\u0a39\u0a59-\u0a5e\u0a72-\u0a74]/)?.[0]??'').join('').replace(/w/g,'v');
 }
 // Let the JS thread yield between Angs during an offline phrase/initials scan.
 export async function lookup(raw:string,initials:boolean,stopped:()=>boolean,limit=40){
@@ -50,7 +51,7 @@ export async function lookup(raw:string,initials:boolean,stopped:()=>boolean,lim
   const items:Line[]=[];
   if(!q)return items;
   const script=/[\u0900-\u097F]/.test(q)?'devanagari':/[a-z]/.test(q)?'roman':'original';
-  const target=initials?q.replace(/\s/g,''):q;
+  const target=initials?raw.toLowerCase().replace(/\s/g,'').replace(/w/g,'v'):q;
   function consider(l:Line){
     const value=l[script];
     if(!value)return;
