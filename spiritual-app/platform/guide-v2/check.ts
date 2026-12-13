@@ -4,11 +4,15 @@ import {readFileSync} from 'node:fs';
 import {published,seed} from '../indexer';
 import {cachePath,readCache} from './cache';
 import {catalogue} from './catalogue';
-import {evaluate} from './evaluation';
+import {evaluate,evaluateDevelopment} from './evaluation';
 import {prepare,stageIndex,verifyIndex} from './publication';
 
 async function main(){
-  const [mode,revision]=process.argv.slice(2);
+  const [mode,revision,suite]=process.argv.slice(2);
+  const run=async(...params:Parameters<typeof evaluate>)=>{
+    await evaluate(...params);
+    if(suite==='development'||revision==='development')await evaluateDevelopment(...params);
+  };
   const source=await published();
   const c=await catalogue(source);
   const offline=mode==='offline';
@@ -26,7 +30,7 @@ async function main(){
       const coverage=await verifyIndex(db,candidate.revision);
       console.log(JSON.stringify({mode,...coverage}));
       await db.exec('SET ROLE soul_api');
-      await evaluate(db,{build:coverage.build,semantic:!!coverage.model},c,vectors);
+      await run(db,{build:coverage.build,semantic:!!coverage.model},c,vectors);
     }finally{await db.close()}
   }else{
     if(candidate.revision!==revision)throw Error('Local revision differs');
@@ -34,7 +38,7 @@ async function main(){
     await withStaging(async db=>{
       const coverage=await verifyIndex(db,revision);
       console.log(JSON.stringify({mode,...coverage}));
-      await evaluate(db,{build:coverage.build,semantic:!!coverage.model},c,vectors);
+      await run(db,{build:coverage.build,semantic:!!coverage.model},c,vectors);
     });
   }
 }

@@ -1,7 +1,7 @@
 import type {Citation} from '../shared/v1';
 import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
-import {terms,overlap} from './guide-v2/terms';
+import {broadTerm,concept,terms,overlap} from './guide-v2/terms';
 
 export type Context={
   citation:Citation;passage:string;context:Citation[];annotation:string;
@@ -34,7 +34,8 @@ export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Ca
       SELECT kind,first_seq,1-(embedding <=> $4::vector) AS similarity
       FROM soul.guide_spans WHERE build=$1 AND ${boundedScope} AND embedding IS NOT NULL AND $4::vector IS NOT NULL
     ), keep AS (
-      (SELECT kind,first_seq FROM lexical ORDER BY cardinality(matches) DESC,kind,first_seq LIMIT 40)
+      (SELECT kind,first_seq FROM lexical WHERE kind='focus')
+      UNION (SELECT kind,first_seq FROM lexical WHERE kind='text' ORDER BY cardinality(matches) DESC,first_seq LIMIT 40)
       UNION (SELECT kind,first_seq FROM nearest WHERE kind='focus' ORDER BY similarity DESC LIMIT 12)
       UNION (SELECT kind,first_seq FROM nearest WHERE kind='text' ORDER BY similarity DESC LIMIT 16)
     )
@@ -52,21 +53,33 @@ export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Ca
 
 export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const result:Ranked[]=[];
+  const pa=/[\u0a00-\u0a7f]/u.test(plan.question);
+  const length=Math.max(new Set(plan.keys.map(concept)).size,1);
+  const focusHits=candidates.filter(h=>h.kind==='focus'&&h.similarity!==null);
+  const top=Math.max(0,...focusHits.map(h=>h.similarity!));
+  const aligned=Math.max(0,...focusHits.filter(h=>h.matches.length).map(h=>h.similarity!));
   for(const hit of candidates){
     const similarity=Math.max(0,hit.similarity??0);
     if(hit.kind==='prior'){
-      result.push({...hit,score:plan.exact?2:1.32});continue;
+      result.push({...hit,score:plan.exact?2:1.19});continue;
     }
     const focus=hit.kind==='focus';
-    const matches=hit.matches.length;
-    const coverage=matches/Math.max(1,plan.keys.length);
-    // A keyword in the primary text alone is weak evidence for a modern
-    // question. A matching editorial concept has additional context. Require
-    // stronger evidence to carry a cross-language semantic hit alone.
-    if(!matches&&similarity<(focus?0.28:0.42))continue;
-    if(!focus&&matches===1&&coverage<0.5&&similarity<0.27)continue;
-    const lexical=matches?(focus?0.56:0.24)+Math.min(matches,4)*0.135+coverage*0.2:0;
-    const semantic=similarity*(matches?0.58:1.15);
+    // Count shared ideas once even when two spellings or languages match.
+    const matched=[...new Set(hit.matches.map(concept))];
+    const specific=matched.filter(key=>!broadTerm(key)).length;
+    const matches=matched.length,coverage=matches/length;
+    // Isolated same-script neighbours can be close without addressing the
+    // question. Give the leading semantic concept room when it disagrees
+    // with a weaker keyword match. The focus notes never replace the text.
+    if(!matches){
+      const standout=focus&&aligned>0&&similarity===top&&top-aligned>0.025&&top>=(pa?0.36:0.255);
+      if(!standout&&similarity<(focus?(pa?0.365:0.33):(pa?0.54:0.46)))continue;
+    }
+    if(!specific&&matches&&length>2&&(!focus||similarity<0.2&&hit.similarity!==null))continue;
+    if(!focus&&matches===1&&coverage<0.5&&similarity<(pa?0.39:0.33))continue;
+    const lexical=matches?(focus?0.39:0.12)+Math.min(specific,4)*0.18+
+      Math.min(matches-specific,3)*0.055+coverage*0.12:0;
+    const semantic=matches?similarity*(focus?0.92:0.54):focus?similarity*1.38+0.18:similarity*1.08;
     result.push({...hit,score:lexical+semantic});
   }
   result.sort((a,b)=>b.score-a.score||a.first_seq-b.first_seq);

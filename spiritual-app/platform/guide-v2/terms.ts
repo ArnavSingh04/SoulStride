@@ -44,8 +44,63 @@ export function terms(text:string,limit=4096){
   return [...set];
 }
 
+// Conversation carries many particles, auxiliary verbs and colloquialisms
+// that also occur in transliterations. Do not promote a passage merely
+// because it contains those. These filters affect concept queries only.
+const conversational=new Set(terms(
+  'now thing being someone person going cannot tell help ask there almost wanted again '+
+  'वह उसे उनको उनका इसकी इसके इसी किसी जिन्होंने जिन अब पहले अपने अपना अपनी कुछ ये एक उन्हें उसका '+
+  'रहे रहा रही रहना करने होना करो करूँ करूं करना करूँगी हो हूँ जाता जाते '+
+  'जाना गए था थे आई गई लगने लगा लगी लगते लगती देता हैं होता हुई दूँ आता मेरे पास '+
+  'ਵਿਚ ਏਦੇ ਇਹਦੇ ਉਸ ਜਿਸ ਉਨ੍ਹਾਂ ਆਪਣੀ ਆਪਣੇ ਕਿਸੇ ਹਰ ਆਪ ਕੇ ਹੀ ਜੋ ਉੱਤੇ ਇੱਥੇ ਜੇ ਜਦੋਂ ਇੱਕ '+
+  'ਕੀਤੀ ਕੀਤਾ ਰਹਿ ਕਰਦਾ ਕਰਦੀ ਕਰਦੇ ਕਰਨਾ ਹੋਇਆ ਹੋਣ ਹੋਏ ਹੋਵੇਗਾ ਲੱਗਦਾ ਲੱਗਦੀ ਹੈਗਾ ਨਹੀਂ ਸੀ ਗਏ ਜਾਂ ਜਾਂਦੀ '+
+  'ਸਕਦਾ ਸਕਦੇ ਸਕਦੀ ਹੈਂ ਹੈਗੀ ਲੋਕਾਂ ਵਾਲਾ ਵਾਲੀ ਵਾਲੇ ਦੱਸੋ ਦੱਸਣਾ ਕਿੱਥੇ ਕਿਹੜਾ ਕੌਣ ਕਿਨ੍ਹਾਂ '+
+  'ae vi vich wich ne hon kive kiven ke hai karan kara na nai nahi painda hona hun haan'
+));
+// Low-information terms remain useful when the question really is about
+// one of them. In a longer sentence a less ambiguous term carries more.
+const broad=new Set(terms(
+  'right wrong good bad one life real word time truth power name family people friend giving old work different kind feeling '+
+  'शब्द बुरा अच्छा परिवार समय घर काम दोस्त मन नाम भीतर मानना '+
+  'ਬੋਲ ਘਰ ਪਰਿਵਾਰ ਕੰਮ ਸੰਗਤ ਸਮਾਂ ਮਨ ਜੀਵਨ ਚੰਗਾ ਬੁਰਾ ਅੰਦਰ ਨਾਮ'
+));
+export const broadTerm=(word:string)=>broad.has(word);
+
+// Bridge common spoken forms to independent search vocabulary, across
+// scripts. Neither the literal corpus aliases nor the index are rewritten.
+const equivalent=new Map<string,string>();
+for(const family of [
+  'contentment content contented', 'employment employer workplace employee unemployment redundancy',
+  'anxiety anxious चिंतित ਬੇਚੈਨੀ', 'generosity generous', 'anger angered irritability',
+  'selfless nishkaam nishkam', 'forgive forgiving', 'volunteer volunteering',
+  'loneliness lonesome', 'integrity ethical', 'service sewa seva', 'praise praised',
+  'comparison तुलना ਤੁਲਨਾ', 'humility humble modesty', 'dignity हीन हीनता ਹੀਣ ਹੀਣਤਾ',
+  'pride arrogant अहंकारी ਹੰਕਾਰੀ', 'compassion compassionate merciful',
+  'alone अकेले अकेली अकेला ਤਨਹਾਈ ਇਕੱਲੇ ਇਕੱਲੀ', 'respect respectful सम्मान इज़्ज़त ਇੱਜ਼ਤ',
+  'speech बोलने बोलता बोलती ਬੋਲਣ ਬੋਲਦਾ ਬੋਲਦੀ', 'judging आलोचना बुराई ਖੋਟ',
+  'hurt चोट ਸੱਟ', 'old बुढ़ापा बुढ़ापे ਬੁਢਾਪੇ', 'fear डरता डरती डरते डरा डरी ਡਰਦਾ ਡਰਦੀ ਡਰਦੇ',
+  'attention ਧਿਆਨ ਧਿਆਨੁ ਇਕਾਗਰਤਾ concentration', 'listen listening सुनने सुनती ਸੁਣਨ',
+  'enemy ਵੈਰ vair vaer', 'friendship friendships ਦੋਸਤੀ दोस्ती', 'suffering पीड़ा ਪੀੜ',
+  'meditate meditating', 'morning अमृतवेला ਅੰਮ੍ਰਿਤਵੇਲਾ', 'devotion devotional ਭਗਤੀ',
+  'truthful सचाई सच्चाई ਸਚਾਈ ਸੱਚਾਈ', 'meditation ध्यान सिमरण ਸਿਮਰਣ', 'hunger hungry',
+  'doubt doubts संशय ਸ਼ੰਕਾ', 'devotional bhagti bhakti', 'gratitude grateful thankful'
+]){
+  const [root,...aliases]=terms(family);
+  for(const item of aliases)if(item!==root)equivalent.set(item,root);
+}
+export const concept=(key:string)=>equivalent.get(key)??key;
+
 export function keywords(text:string){
-  return terms(text,28);
+  const direct=terms(text,44).filter(k=>!conversational.has(k)).slice(0,28);
+  const result=new Set(direct);
+  for(const word of direct){
+    const alias=equivalent.get(word);
+    if(alias)result.add(alias);
+    // Regular nominalisations, e.g. meditate → meditation.
+    if(/^[a-z]{3,}ate$/.test(word))result.add(word.slice(0,-1)+'ion');
+    if(result.size>=40)break;
+  }
+  return [...result].slice(0,40);
 }
 
 export function overlap(a:readonly string[],b:readonly string[]){

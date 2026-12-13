@@ -6,6 +6,7 @@ import type {Query} from '../db';
 import {retrieve,supports} from '../retrieve';
 import {type Catalogue} from './catalogue';
 import {holdout} from './holdout';
+import {development} from './development';
 import {planTurn,type Index,type Thread} from './intent';
 import {pilot} from './legacy';
 import {referenceIds} from './rubric';
@@ -94,4 +95,29 @@ export async function evaluate(db:Query,index:Index,c:Catalogue,vectors:Map<stri
   }
   console.log(JSON.stringify({exact,verified:exact.filter(x=>x.verified).length,pilot:exact.filter(x=>x.pilot).length}));
   if(exact.some(x=>!x.verified))throw Error('Check exact retrieval');
+}
+
+export async function evaluateDevelopment(db:Query,index:Index,c:Catalogue,vectors:Map<string,Embedding>){
+  const corpus=new Map(c.rows.map(r=>[r.id,r]));
+  let questions=0,top1=0,top3=0,empty=0,negativeControls=0,controlsClear=0;
+  for(const [i,t] of development.entries()){
+    const turn=await planTurn(db,index,request(t.locale,t.question),{anchor:'',history:null});
+    const sample=vectors.get(inputDigest(t.question));
+    if(index.semantic&&!sample)throw Error('Missing synthetic vector for trial '+(i+1));
+    const answer='direct' in turn?undefined:await retrieve(db,turn.plan,sample?.vector);
+    const citations='direct' in turn?turn.direct.citations:answer?supports(answer).map(h=>h.citation):[];
+    if(citations.some(c=>corpus.get(c.lineId)?.original!==c.quote))throw Error('Unresolvable support');
+    const ids=citations.map(r=>r.lineId);
+    console.log(JSON.stringify({development:i+1,lang:t.locale,ids}));
+    if(t.refs.length){
+      questions++;
+      if(t.refs.includes(ids[0]))top1++;
+      if(ids.some(id=>t.refs.includes(id)))top3++;
+      if(!ids.length)empty++;
+    }else{
+      negativeControls++;
+      if(!ids.length)controlsClear++;
+    }
+  }
+  console.log(JSON.stringify({suite:'development',questions,top1,top3,empty,negativeControls,controlsClear}));
 }
