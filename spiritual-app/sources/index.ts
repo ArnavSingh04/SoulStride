@@ -2,6 +2,7 @@ import { pilotLines } from '../shared/pilot';
 import type { Corpus, Edition, Line, Passage, Prayer, Rights } from '../shared/v1';
 import family from './data/family.json';
 import { pageText } from './pages';
+import { enrich } from './aids';
 import { sectionTitle } from './titles';
 
 // The application only consumes verified primary projections. No database,
@@ -45,7 +46,7 @@ export function unpack(row:string):SourceLine {
   const japji = id.startsWith('jp.');
   const cue = pilot.get(id);
   if (cue && original !== cue.original) throw new Error('Unverified reference '+id);
-  return {
+  return enrich<SourceLine>({
     id, rawId, groupId, sectionId, sourcePage:Number(page), order:Number(order),
     edition:dasam?'ss-dasam-1':japji?'ss-japji-1':'ss-sggs-1',
     composition:japji?'japji':sectionId==='3HWM'?'jaap':groupId,
@@ -54,7 +55,7 @@ export function unpack(row:string):SourceLine {
     original, roman:cue?.roman ?? (roman || undefined), devanagari:devanagari || undefined,
     ...(id==='jp.292' ? {translations:{en:historical}} : {}),
     review:'verified'
-  };
+  });
 }
 
 const lines = family.lines.split('\n').map(unpack);

@@ -1,6 +1,6 @@
 import type { Line, Passage } from '../shared/v1';
 import { corpus, prayerLines, sourceSections, unpack, type SourceLine } from './index';
-import { pageText } from './pages';
+import { pageText, searchPreview } from './pages';
 import { sectionTitle } from './titles';
 
 // Hold a few expanded pages around the active reading position. The rest remain
@@ -21,7 +21,7 @@ export function lineById(id:string):SourceLine|undefined {
   const known=prayerLines.get(id);
   if(known) return known;
   const loc=/^sg\.(\d{1,4})\.[A-Z0-9]+$/.exec(id);
-  return loc?getAng(Number(loc[1])).find(l=>l.id===id):undefined;
+  return loc?getAng(Number(loc[1])).find(l=>l.id===id)??searchPreview(id):undefined;
 }
 
 export const compositions:Passage[]=[
@@ -52,7 +52,7 @@ export function getPassage(lineId:string):Passage|undefined {
   const selected=lineById(lineId);
   if(!selected) return undefined;
   if(lineId.startsWith('jp.')) return corpus.passages.find(p=>p.lineIds.includes(lineId));
-  const sameGroup=(l:SourceLine)=>l.groupId===selected.groupId;
+  const sameGroup=(l?:SourceLine)=>l?.groupId===selected.groupId;
   let group:SourceLine[];
   if(selected.ang){
     let first=selected.ang;
@@ -65,6 +65,7 @@ export function getPassage(lineId:string):Passage|undefined {
     // Only the referenced Dasam portions are present in this reader.
     group=Array.from(prayerLines.values()).filter(sameGroup);
   }
+  if(!group.length)return;
   const title=group[0].original;
   return {id:'group.'+selected.groupId,lineIds:group.map(l=>l.id),title:{en:title,hi:title,pa:title}};
 }
@@ -95,7 +96,7 @@ export function searchLines(query:string,limit=30):Line[] {
   const words=q.split(' ');
   for(let a=1;a<=1430;a++){
     const page=pageText(a);
-    if(a>8 && !words.every(w=>page.includes(w))) continue;
+    if(!page||(a>8&&!roman&&!words.every(w=>page.includes(w)))) continue;
     for(const row of page.split('\n')){
       const values=row.split('\t');
       if(roman ? values[11].includes(q) || (a<=8 && matches(unpack(row),q))

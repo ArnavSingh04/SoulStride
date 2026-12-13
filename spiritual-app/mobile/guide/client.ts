@@ -22,12 +22,8 @@ const credential=(v:unknown):v is string=>text(v,43)&&/^[a-zA-Z0-9_-]{43}$/.test
 const timestamp=(v:unknown):v is string=>text(v,40)&&Number.isFinite(Date.parse(v));
 const amount=(v:unknown):v is number=>typeof v==='number'&&Number.isSafeInteger(v)&&v>=0;
 
-export function baseAddress(value?:string) {
-  const url=value?.trim().replace(/\/+$/,'')??'';
-  // A fixed HTTPS origin and optional API stage. Never follow a host from user input.
-  return /^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)+(?::\d{1,5})?(?:\/[a-z0-9_-]+)*$/i.test(url)?url:'';
-}
-export const apiBase=baseAddress(process.env.EXPO_PUBLIC_API_URL);
+import {apiBase,baseAddress} from '../endpoint';
+export {apiBase,baseAddress};
 
 export function parseSession(v:unknown):Session {
   check(object(v)&&credential(v.token)&&uuid(v.subject)&&timestamp(v.expiresAt));

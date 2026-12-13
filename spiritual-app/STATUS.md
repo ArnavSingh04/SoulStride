@@ -2,12 +2,12 @@
 
 Updated 13 December 2026 in Sydney. Baseline `ca99d9e24202e006ec8f976ebdcbf1a6a33d11bc`. The integration lead owns shared/v1.ts, manifests, curriculum/ledger.json and releases. Keep the local prompt pack untracked. No store release or legacy writes. [Operator guide and hashes](OPERATIONS.md) · [emulator evidence](evidence/README.md) · [curriculum ledger](curriculum/ledger.json).
 
-## Overnight checkpoint · 13 December, 23:17 AEDT
+## Overnight checkpoint · 13 December, 23:37 AEDT
 
-- Started at 23:08 AEDT, targeting 04:09 AEDT on 14 December. Branch `codex/soulstride-overnight-20261213-a` from `1922578`. Original checkout and private 108 preserved. Lead owns integration, native builds and staging. Reader and routine, Guide retrieval and curriculum are in separate worktrees. Machine-local notes and test results are in `C:/ss1312/RUN.md` and neighbouring files.
-- Preflight passed 99 application and 13 service tests, four tooling checks, five importer checks and eight audio checks. The import changed zero files. Verified the signing identity, AWS account, Sydney stacks, pinned service identifiers and alias v3. The first signed engineering candidate will be 109. No channel switch yet. Next work starts at `sg.10.5Z1H`.
-- The 256-dimensional Titan V2 sample used 505 input tokens across 16 in-region requests. It ranked three of four queries first in each tested language against four modern Punjabi summaries. This is a feasibility probe. Keep cloud audio off until privacy conditions have been verified. Test local recognition separately.
-- Resume by checking `git status --short --branch`, worker commits, `C:/ss1312/seed108.out` and the staging alias before any deploy.
+- Started at 23:08 AEDT with a target around 04:09 AEDT on 14 December. Branch `codex/soulstride-overnight-20261213-a` from `1922578`. Original checkout and private 108 preserved. Lead owns integration, native builds and staging. Reader and routine, Guide retrieval and curriculum have separate worktrees. Machine-local notes and test results in `C:/ss1312/RUN.md`.
+- Confirmed an encrypted recovery point, Sydney staging stacks and dedicated Railway staging IDs. Additive Guide tables installed, pilot still selected. Alias v3 and the 1.8.0 channel remain live. No cloud audio. A local, foreground-only audio path compiles. Preview 108 anchors, two slots and 50 XP seeded on the upgrade emulator.
+- Checkpoint includes the segmented channel, reader and four new So Purakh objectives through `sg.11.GMYB`. Next is `sg.11.PU4S`. 116 app checks and 17 service checks passed independently. The new shell still needs integration and rendered testing. No new APK or content published yet.
+- Resume with `git status --short --branch`, compare worker commits and inspect `C:/ss1312/titan.out` before any further indexing. First disposable build reserved as 109.
 
 ## Verified baseline
 

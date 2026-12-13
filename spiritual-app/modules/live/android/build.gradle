@@ -14,7 +14,7 @@ android {
     if (!System.getenv('SS_AUDIO_LAB_DIR')) throw new GradleException('Missing private fixture directory')
     sourceSets.main.assets.srcDir System.getenv('SS_AUDIO_LAB_DIR')
   }
-  defaultConfig { consumerProguardFiles 'consumer-rules.pro' }
+  defaultConfig { versionCode 1; versionName '1.0.0'; consumerProguardFiles 'consumer-rules.pro' }
 }
 
 dependencies {

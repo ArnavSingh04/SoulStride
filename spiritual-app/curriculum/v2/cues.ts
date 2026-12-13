@@ -16,7 +16,7 @@ const lines=corpus.lines.filter(l=>l.ang&&l.order<=469).sort((a,b)=>a.order-b.or
 for(const line of lines){
   if(!line.roman||!line.devanagari)throw Error('Source cue layer missing '+line.id);
   const original=line.original.split(/\s+/u);
-  const devanagari=line.devanagari.split(/\s+/u);
+  const devanagari=line.devanagari.replace(/इक ओंकार/gu,'इक_ओंकार').split(/\s+/u);
   const roman=line.roman.replace(/^ik oankaar\b/i,'Ik_Oankaar').split(/\s+/u);
   // The five hand-checked Japji Roman cues use a full stop in place of
   // double danda. The title has a leading and trailing double danda too.
