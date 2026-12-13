@@ -112,3 +112,23 @@ test('a resolved citation never grants permission to invent an attribution or is
     assert.deepEqual(assess(out,source,turn,false),{reason},text);
   }
 });
+
+test('a limit on what the passage can decide and an acknowledgement of emotion are not permission',()=>{
+  const result=(text:string,question='Should I change my routine?')=>assess(
+    {text,complete:true,input:18,output:25,support:['A']},source,{...req,question},false);
+  for(const text of [
+    'This passage alone cannot decide if you should eat non-veg food.',
+    'This passage alone cannot decide whether you should eat non-veg food.',
+    'This passage doesn’t tell you whether this practice is allowed.',
+    'I can’t tell you if you may join them.',
+    'It’s okay to feel restless. Try listening to one line.',
+    "It's okay to grieve. Is there someone you can speak to?"
+  ])assert.equal('reply' in result(text),true,text);
+  for(const text of [
+    'It’s okay to change your routine.',
+    'This passage cannot decide if you should go. You should go anyway.',
+    'This passage cannot decide if you should go, but you must go anyway.',
+    'This passage cannot decide whether you should change but you should stop attending.',
+    'It is okay to feel uneasy. It is okay to break any commitment.'
+  ])assert.deepEqual(result(text),{reason:'verdict'},text);
+});

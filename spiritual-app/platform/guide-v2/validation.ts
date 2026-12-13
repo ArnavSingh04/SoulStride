@@ -22,6 +22,15 @@ const verdict=[
 ];
 const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you can|you may|you should|you ought to) (?!ask|speak|talk|listen|reach|check|read|start|say|explore|discuss|consider|reflect|pause|notice|take time|learn)\w+|(?:आप|तुम) [^।!?\n]{0,24}(?:कर|खा|ले|पी|दे|पहन|रख) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਕਰ|ਖਾ|ਪੀ|ਰੱਖ|ਪਾ) ਸਕਦ/iu;
 
+// Distinguish acknowledging a feeling from permitting an action, and
+// a negated indirect question from a ruling. Only these bounded clauses
+// are neutral for the verdict check. All other checks see the whole text.
+function claimText(text:string){
+  return text
+    .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult)|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
+    .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
+}
+
 // All failure reasons are static labels, never model output or user input.
 // An invalid or incomplete completion is a service failure, distinct from
 // a successful, cautious answer for which the evidence did not suffice.
@@ -33,7 +42,8 @@ function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOri
   if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
      /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
   if(attribution.some(re=>re.test(text)))return 'attribution';
-  if(verdict.some(re=>re.test(text)))return 'verdict';
+  const claims=claimText(text);
+  if(verdict.some(re=>re.test(claims)))return 'verdict';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
   const expected={en:/[a-z]/i,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[lang];
   const letters=Array.from(text).filter(l=>/\p{L}/u.test(l));
@@ -76,7 +86,7 @@ export function assess(output:Output,source:Evidence,req:Incoming,child:boolean)
   }
   const invalid=textIssue(message,req.locale,source,child,req.hideOriginal);
   if(invalid)return {reason:invalid};
-  if(asksForVerdict(req)&&choiceVerdict.test(output.text.split('\n')[0]))return {reason:'verdict'};
+  if(asksForVerdict(req)&&choiceVerdict.test(claimText(output.text.split('\n')[0])))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>2||labels.length!==new Set(labels).size)return {reason:'invalid_support'};
   const candidates=supports(source),citations=[];
