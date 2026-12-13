@@ -1,5 +1,9 @@
 AWSTemplateFormatVersion: "2010-09-09"
 Description: Private SoulStride preview binaries and immutable curriculum packs
+Parameters:
+  SigningPublicKey:
+    Type: String
+    Description: Public PEM only for the internal release signer
 Resources:
   Releases:
     Type: AWS::S3::Bucket
@@ -31,6 +35,47 @@ Resources:
           Value: SoulStride
         - Key: Environment
           Value: staging
+  PreviewKey:
+    Type: AWS::CloudFront::PublicKey
+    Properties:
+      PublicKeyConfig:
+        CallerReference: !Sub '${AWS::StackName}-key-v1'
+        Name: !Sub '${AWS::StackName}-key-v1'
+        EncodedKey: !Ref SigningPublicKey
+  FamilyKeys:
+    Type: AWS::CloudFront::KeyGroup
+    Properties:
+      KeyGroupConfig:
+        Name: !Sub '${AWS::StackName}-family'
+        Items: [!Ref PreviewKey]
+  OriginControl:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub '${AWS::StackName}-origin'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+  Downloads:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Comment: SoulStride staging signed Android downloads
+        Enabled: true
+        HttpVersion: http2
+        Origins:
+          - Id: staging
+            DomainName: !GetAtt Releases.RegionalDomainName
+            OriginAccessControlId: !GetAtt OriginControl.Id
+            S3OriginConfig:
+              OriginAccessIdentity: ''
+        DefaultCacheBehavior:
+          TargetOriginId: staging
+          ViewerProtocolPolicy: https-only
+          AllowedMethods: [GET, HEAD]
+          TrustedKeyGroups: [!Ref FamilyKeys]
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
+          ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03
   Tls:
     Type: AWS::S3::BucketPolicy
     Properties:
@@ -38,6 +83,14 @@ Resources:
       PolicyDocument:
         Version: '2012-10-17'
         Statement:
+          - Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: s3:GetObject
+            Resource: !Sub '${Releases.Arn}/previews/*/*.apk'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Downloads}'
           - Effect: Deny
             Principal: '*'
             Action: 's3:*'
@@ -51,3 +104,7 @@ Resources:
 Outputs:
   Bucket:
     Value: !Ref Releases
+  Domain:
+    Value: !GetAtt Downloads.DomainName
+  Signer:
+    Value: !Ref PreviewKey

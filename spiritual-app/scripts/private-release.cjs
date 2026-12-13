@@ -7,7 +7,9 @@ const dir=path.join(process.env.LOCALAPPDATA,'SoulStride');
 const [build,sha]=process.argv.slice(2);
 if(!/^\d+$/.test(build)||!/^[a-f0-9]{40}$/.test(sha))throw Error('Provide local build number and full SHA');
 const aws=(...args)=>execFileSync('aws.exe',['--profile','soulstride','--region','ap-southeast-2','--no-cli-pager',...args],{encoding:'utf8',windowsHide:true}).trim();
-const b=aws('cloudformation','describe-stacks','--stack-name','soulstride-staging-releases','--query','Stacks[0].Outputs[0].OutputValue','--output','text');
+const stack=JSON.parse(aws('cloudformation','describe-stacks','--stack-name','soulstride-staging-releases','--query','Stacks[0].Outputs','--output','json'));
+const outputs=Object.fromEntries(stack.map(x=>[x.OutputKey,x.OutputValue]));
+const b=outputs.Bucket;
 if(!/^soulstride-staging-releases-releases-[a-z0-9]+$/.test(b))throw Error('Unexpected release target');
 const protection=JSON.parse(aws('s3api','get-public-access-block','--bucket',b)).PublicAccessBlockConfiguration;
 if(!['BlockPublicAcls','IgnorePublicAcls','BlockPublicPolicy','RestrictPublicBuckets'].every(k=>protection[k]))throw Error('Release target is not protected');
@@ -31,12 +33,17 @@ async function release(){
   const digest=publish(target,key,'application/vnd.android.package-archive');
   if(publish('dist/packs/'+manifest.url,'preview/v1/'+manifest.url,'application/json')!==manifest.sha256)throw Error('Pack digest mismatch');
   publish('dist/packs/manifest.json','packs/'+manifest.version+'/manifest.json','application/json');
-  const url=aws('s3','presign','s3://'+b+'/'+key,'--expires-in','21600');
-  if(!url.startsWith('https://'+b+'.s3.'))throw Error('Unexpected region or protocol');
+  const edge=outputs.Domain&&outputs.Signer;
+  const expires=Math.floor(Date.now()/1000)+7*24*3600;
+  const url=edge?require('./edge.cjs').signed(outputs.Domain,outputs.Signer,key,expires):
+    aws('s3','presign','s3://'+b+'/'+key,'--expires-in','21600');
+  if(!edge&&!url.startsWith('https://'+b+'.s3.'))throw Error('Unexpected region or protocol');
+  const unsecured=await fetch(url.split('?')[0],{method:'HEAD'});
+  if(unsecured.status!==403)throw Error('Unexpected unsigned response '+unsecured.status);
   const res=await fetch(url,{headers:{range:'bytes=0-3'}});
-  if(res.status!==206||Buffer.from(await res.arrayBuffer()).toString('hex')!=='504b0304')throw Error('Download check failed');
-  const ticket=JSON.parse(aws('configure','export-credentials','--format','process'));
-  const expiry=new Date(Math.min(Date.now()+21590000,ticket.Expiration?Date.parse(ticket.Expiration):Infinity));
+  if(res.status!==206||Buffer.from(await res.arrayBuffer()).toString('hex')!=='504b0304')throw Error('Download check failed '+res.status);
+  const ticket=edge?{}:JSON.parse(aws('configure','export-credentials','--format','process'));
+  const expiry=new Date(edge?expires*1000:Math.min(Date.now()+21590000,ticket.Expiration?Date.parse(ticket.Expiration):Infinity));
   const qr=new QRCode(-1,L);
   qr.addData(url);qr.make();
   const size=qr.moduleCount+8;
@@ -51,6 +58,6 @@ async function release(){
   <p>Link valid until at most ${expiry.toLocaleString('en-AU',{timeZone:'Australia/Sydney'})} Sydney time. Your installed app works offline after expiry.</p>
   <p>Keep the original SoulStride installed. Look for SoulStride Preview. When updating this preview, install over the earlier build to keep your progress.</p>
   <small>Commit ${sha}<br>SHA-256 ${digest}</small>`);
-  console.log('Verified signed range GET. Private handoff',out,'until at most',expiry.toISOString());
+  console.log('Verified unsigned 403 and signed range GET. Private handoff',out,'until at most',expiry.toISOString());
 }
 release().catch(e=>{console.error(e.message?.includes('http')?'Download failed':e.message);process.exitCode=1});
