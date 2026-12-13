@@ -11,7 +11,7 @@ test('mobile JS needs smoke, dependencies require a fresh binary and SQL only ne
   equal(native.native,true);equal(native.mobile,true);
   const audio=checks(['spiritual-app/modules/live/android/build.gradle']);
   equal(audio.native&&audio.mobile&&audio.bench,true);
-  for(const name of ['fixture_server.py','fixture-network.cjs','android-smoke.py','course.ts','local-preview.ps1'])
+  for(const name of ['fixture_server.py','fixture_apk.py','fixture-network.cjs','android-smoke.py','course.ts','local-preview.ps1'])
     equal(checks(['spiritual-app/scripts/'+name]).mobile,true);
   const db=checks(['spiritual-app/platform/001.sql']);
   equal(db.platform,true);equal(db.mobile,false);
