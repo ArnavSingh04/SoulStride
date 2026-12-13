@@ -1,6 +1,6 @@
 {
   "edition": "ss-reading-aids-1",
-  "aligned": 1124,
+  "aligned": 1925,
   "segments": [
     {
       "key": "japji",
@@ -49,6 +49,14 @@
       "last": "sg.518.GDHS",
       "sourceSha256": "c60af04d0cdd2d8e8af502123e33fab49aed037086cfdba9d12624c18e57f861",
       "notesSha256": "d91dc04d9e3ece78193faa1bdc627bdef0dd44708ac232c2edcceeb39c079644"
+    },
+    {
+      "key": "jaap",
+      "count": 801,
+      "first": "dg.PXES",
+      "last": "dg.1032",
+      "sourceSha256": "c83ef6a80984e0fd78ee65a87e40bbb1a1cea9f4c5beda23bedec0be86a090f7",
+      "notesSha256": "46eed5ca641a7eaf8ce59f52c025bb30b8feee0de4213b3d1445d56e7ded5ca7"
     }
   ],
   "prayers": {
@@ -81,19 +89,12 @@
         "pa": 0
       },
       "meanings": {
-        "en": 0,
-        "hi": 0,
-        "pa": 0
+        "en": 801,
+        "hi": 801,
+        "pa": 801
       },
       "sourceSha256": "c83ef6a80984e0fd78ee65a87e40bbb1a1cea9f4c5beda23bedec0be86a090f7",
-      "unmapped": [
-        {
-          "start": 1,
-          "end": 801,
-          "first": "dg.PXES",
-          "last": "dg.1032"
-        }
-      ]
+      "unmapped": []
     },
     "sukhmani-sahib": {
       "total": 2027,
@@ -242,18 +243,11 @@
       "pa": 0
     },
     "meanings": {
-      "en": 111,
-      "hi": 111,
-      "pa": 111
+      "en": 912,
+      "hi": 912,
+      "pa": 912
     },
     "sourceSha256": "80069da6262da83336e72a1ccab65fac32ecd9ee2fae0a0778bb8c990da9349f",
-    "unmapped": [
-      {
-        "start": 1,
-        "end": 801,
-        "first": "dg.PXES",
-        "last": "dg.1032"
-      }
-    ]
+    "unmapped": []
   }
 }

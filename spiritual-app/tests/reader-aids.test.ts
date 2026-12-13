@@ -95,3 +95,21 @@ test('Rehras keeps its exact selected sources including Anand 1–5 and 40',()=>
     a.equal(lines[288].meanings?.[l]?.text,lines[293].meanings?.[l]?.text);
   }
 });
+
+test('Jaap binds every heading, salutation and closing verse to its own Dasam occurrence',async()=>{
+  const {default:jaap}=await import('../sources/aids/jaap.json');
+  const ids=corpus.prayers.find(p=>p.id==='jaap-sahib')!.lineIds;
+  a.equal(ids.length,801);
+  a.deepEqual(Object.keys(jaap),ids);
+  const lines=ids.map(id=>enrich(lineById(id)!));
+  a.ok(lines.every(line=>line.id.startsWith('dg.')&&!line.ang));
+  a.match(lines[800].original,/॥੧੯੯॥$/);
+  for(const l of locales){
+    a.equal(lines.filter(line=>line.meanings?.[l]?.text).length,801);
+    a.equal(lines.filter(line=>line.translations?.[l]).length,0);
+    for(const repeats of [[11,739,789],[336,641],[441,449,463],[442,450,464],[508,585],[709,713,717]]){
+      a.equal(new Set(repeats.map(n=>lines[n-1].id)).size,repeats.length);
+      a.equal(new Set(repeats.map(n=>lines[n-1].meanings?.[l]?.text)).size,1);
+    }
+  }
+});
