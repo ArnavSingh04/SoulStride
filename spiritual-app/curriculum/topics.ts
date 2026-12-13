@@ -4,16 +4,16 @@ import type {Topic} from '../shared/v2';
 // needn't infer meaning from the spelling or order of future lesson IDs.
 const groups: Record<Topic, string> = {
   listen: 'japji.8 japji.9 japji.10 japji.11 siree.7 siree.10',
-  trust: 'japji.2 japji.12 japji.13 japji.14 japji.15 japji.28.signs japji.37.grace japji.37 sodar.2 sopurakh.2.river siree.9 siree.16',
+  trust: 'japji.2 japji.12 japji.13 japji.14 japji.15 japji.28.signs japji.37.grace japji.37 sodar.2 sopurakh.2.river siree.9 siree.16 siree.22',
   belong: 'japji.28 japji.salok sodar.4 sopurakh.1 sohila.2 siree.3.beside siree.15.light siree.18',
   praise: 'japji.3.voices japji.5.sing japji.26 japji.27.song japji.27 japji.28.salute sodar.1.opening sodar.1.song sodar.1 sopurakh.1.praise sohila.1',
   wonder: 'japji.time japji.16.honour japji.16.support japji.16 japji.17 japji.18 japji.19.words japji.19 japji.21 japji.22 japji.23 japji.24 japji.26.trade japji.29 japji.30 japji.34.earth japji.35 japji.36 sohila.3 sohila.3.light siree.2',
-  practice: 'japji.1.limits japji.6 japji.20 japji.32 japji.38 sodar.3 sopurakh.3 siree.1 siree.6 siree.7.home siree.12 siree.13 siree.13.adorn siree.16.each',
+  practice: 'japji.1.limits japji.6 japji.20 japji.32 japji.38 sodar.3 sopurakh.3 siree.1 siree.6 siree.7.home siree.12 siree.13 siree.13.adorn siree.16.each siree.20',
   courage: 'japji.mool sodar.3.opening sodar.5 sopurakh.1.fear siree.11',
   humble: 'japji.5.giver japji.7 japji.33 sohila.4 siree.1.power siree.8 siree.14 siree.18.unstruck siree.19',
   giving: 'japji.3.giving japji.4 japji.25 japji.31 sodar.2.opening sopurakh.1.service sopurakh.2',
   time: 'sopurakh.4 sohila.1.call sohila.5 siree.3 siree.17',
-  truth: 'japji.1.walk japji.34 siree.4 siree.5 siree.11.trade siree.15'
+  truth: 'japji.1.walk japji.34 siree.4 siree.5 siree.11.trade siree.15 siree.21'
 };
 const index = new Map<string, Topic>();
 for (const topic of Object.keys(groups) as Topic[]) {
