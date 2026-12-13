@@ -53,7 +53,7 @@ export const power:Chapter={
     ['loud',['The orders carry far.','आदेश दूर तक पहुँचते हैं।','ਹੁਕਮ ਦੂਰ ਤੱਕ ਪਹੁੰਚਦੇ ਹਨ।'],
       ['Wind can carry sound. Here even the power to issue commands is called wind.',
         'हवा आवाज़ ले जा सकती है। यहाँ आदेश की ताक़त को भी हवा कहा है।','ਹਵਾ ਆਵਾਜ਼ ਲਿਜਾ ਸਕਦੀ ਹੈ। ਇੱਥੇ ਹੁਕਮ ਦੀ ਤਾਕਤ ਨੂੰ ਵੀ ਹਵਾ ਕਿਹਾ ਹੈ।']],
-    ['brief',['That power can pass.','ताक़त चली भी जाती है।','ਤਾਕਤ ਚਲੀ ਵੀ ਜਾਂਦੀ ਹੈ।'],
+    ['brief',['A ruler’s power can pass.','बादशाह की ताक़त जा सकती है।','ਬਾਦਸ਼ਾਹ ਦੀ ਤਾਕਤ ਚਲੀ ਵੀ ਜਾਂਦੀ ਹੈ।'],
       ['Think of what can be held in the hand after the wind passes.',
         'हवा चली जाए तो हाथ में क्या रहता है?','ਹਵਾ ਲੰਘ ਜਾਵੇ ਤਾਂ ਹੱਥ ਵਿਚ ਕੀ ਰਹਿੰਦਾ ਹੈ?']],
     ['hide',['The ruler disappears.','बादशाह छिप जाता है।','ਬਾਦਸ਼ਾਹ ਲੁਕ ਜਾਂਦਾ ਹੈ।'],

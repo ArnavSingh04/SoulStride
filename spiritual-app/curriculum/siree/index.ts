@@ -7,5 +7,8 @@ import {beside} from './beside';
 import {mirror} from './mirror';
 import {fragrance} from './fragrance';
 import {scribe} from './scribe';
+import {flavours} from './flavours';
+import {home} from './home';
+import {name} from './name';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name].map(chapter);

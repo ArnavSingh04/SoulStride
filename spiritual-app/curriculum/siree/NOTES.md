@@ -29,3 +29,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 16 · group.UN2
 
 `siree.6` covers 664–678, `sg.16.9HPC` to `sg.16.1JE5`. Heading 664. Understanding as paper, love as pen and the mind as writer lead through asking the Guru to writing praise. The pause 668–669 introduces the true mark. Grace and the Name in 670–672 help distinguish this account from the important names and titles of 673–678. The single writing image frames both ends. The precise understanding of fear in 676 is deferred. The account is an image and gives no permission to infer the worth of a person from their status.
+
+## Guru Nanak Dev Ji · Angs 16–17 · group.MDE
+
+* `siree.7` covers 679–689, `sg.16.U4CF` to `sg.16.SMQ6`. Heading 679. The taste of trust and listening, love of the One, white with truth and giving, and contentment as a sash are assessed. The first two pauses at 683–684 and 688–689 echo the same concern for body and mind. The other seasonings and colours are context. This reading derives no diet, dress code or health advice.
+* `siree.7.home` covers 690–699, `sg.16.FNNF` to `sg.17.1M4Y`. The third stanza pictures a procession and closes with grace in place of inherited rank. The fourth opens on Ang 16 with the joy of Naam as home and the gracious gaze as family before moving to Ang 17. The third and fourth pauses at 693–694 and 698–699 keep riding and sleep in the earlier pattern. The lesson follows that sequence without testing the individual objects in the procession. Kingship and command in 696–697 need a fuller study. Compare [Ang 17](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17).
+
+## Guru Nanak Dev Ji · Ang 17 · group.412
+
+`siree.8` covers 700–714, `sg.17.28QX` to `sg.17.GFUS`. Heading 700. The opening imagery of precious materials and pilgrimage at 701–703 leads to praise. The line on repetition at the pause 704–705 prepares for the contrast between making a public name in 706–708 and the inward treasure of Naam in 709–711. Dust, cleverness and the final question in 712–714 supply context for that distinction. No claims about an individual speaker’s spiritual condition, a community’s titles or an afterlife are tested.

@@ -44,7 +44,7 @@ export const mirror:Chapter={
     'ਦੋਸਤ ਨੂੰ ਸੋਨਾ, ਮਹਿਕ ਤੇ ਮਠਿਆਈਆਂ ਚੇਤੇ ਹਨ। ਇਨ੍ਹਾਂ ਖਿੱਚਾਂ ਮਗਰੋਂ ਕਿਹੜਾ ਸਵਾਲ ਹੈ?'],'heart',
     ['good',['Which one brings most honour?','सबसे ज़्यादा मान किससे मिले?','ਸਭ ਤੋਂ ਵੱਧ ਮਾਣ ਕਿਹਦੇ ਨਾਲ ਮਿਲੇ?'],
       ['Honour returns with speech. The list ends with a question about what dwells within.','मान की बात बोली के साथ आती है। सूची का सवाल भीतर बसने का है।','ਮਾਣ ਦੀ ਗੱਲ ਬੋਲੀ ਨਾਲ ਆਉਂਦੀ ਹੈ। ਸੂਚੀ ਦਾ ਸਵਾਲ ਅੰਦਰ ਵੱਸਣ ਦਾ ਹੈ।']],
-    ['heart',['Where will Naam dwell?','नाम कहाँ बसेगा?','ਨਾਮ ਕਿੱਥੇ ਵੱਸੇਗਾ?'],
+    ['heart',['Where in the heart can Naam dwell?','मन में नाम के लिए कहाँ जगह रहेगी?','ਮਨ ਵਿਚ ਨਾਮ ਲਈ ਥਾਂ ਕਿੱਥੇ ਰਹੇਗੀ?'],
       ['The picture asks what occupies the heart when delights multiply.','इतने रसों के बीच मन में क्या बसा है?','ਇੰਨੇ ਰਸਾਂ ਵਿਚ ਮਨ ਵਿਚ ਕੀ ਵੱਸਿਆ ਹੈ?']],
     ['price',['Who can pay for all of them?','सबका दाम कौन दे सकता है?','ਸਭ ਦਾ ਭਾਅ ਕੌਣ ਦੇ ਸਕਦਾ ਹੈ?'],
       ['We hear of costly objects. Listen for Naam in the line that follows.','कीमती चीज़ें ज़रूर हैं। अगली पंक्ति में नाम सुनें।','ਕੀਮਤੀ ਚੀਜ਼ਾਂ ਜ਼ਰੂਰ ਹਨ। ਅਗਲੀ ਪੰਕਤੀ ਵਿਚ ਨਾਮ ਸੁਣੋ।']]],
