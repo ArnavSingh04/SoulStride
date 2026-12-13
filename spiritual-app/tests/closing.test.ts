@@ -36,3 +36,21 @@ test('pauri 36 keeps knowledge and inner shaping together across Angs 7 and 8',(
   });
   assert.deepEqual(closing[0].lineIds.slice(0,3).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[7,7,8]);
 });
+
+test('pauri 37 distinguishes the realms of grace and truth while keeping one source',()=>{
+  checkIntent('japji.37.grace',{
+    child:['strong','full','joy'],
+    teen:['presence','inside','power'],
+    young:['form','heart','deceit'],
+    adult:['true','link','joy']
+  });
+  checkIntent('japji.37',{
+    child:['formless','world','truth'],
+    teen:['worlds','more','limits'],
+    young:['action','half','walk'],
+    adult:['delight','care','hard']
+  });
+  const pair=closing.filter(o=>o.passageId==='japji.37');
+  assert.deepEqual(pair.map(o=>o.lineIds[0]),['jp.354','jp.364']);
+  assert.equal(pair[1].quote.split('ਵੇਖੈ').length-1,2);
+});
