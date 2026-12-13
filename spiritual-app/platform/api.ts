@@ -1,14 +1,16 @@
 import {ZodError} from 'zod';
 import {authenticate,identifier,signIn,sync} from './auth';
 import {Denied,lock,type DB} from './db';
-import {guide} from './guide';
+import {guide,cancelGuide} from './guide';
+import {grant,reader,current,lookup,objectBytes} from './content';
+import {consent,repeats} from './member';
 import {Meter} from './meter';
 import {manifest} from './publication';
 import {download,type Store} from './packs';
 import type {Provider} from './provider';
 
 type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string};
-type Response={statusCode:number;headers:Record<string,string>;body:string};
+type Response={statusCode:number;headers:Record<string,string>;body:string;isBase64Encoded?:boolean};
 const respond=(data:unknown,code=200):Response=>({statusCode:code,
   headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'},body:JSON.stringify(data)});
 export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?:Store){
@@ -23,6 +25,14 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       let payload;
       try{payload=body?JSON.parse(body):undefined}catch{throw new Denied(400)}
       if(method==='POST'&&path==='/v1/session')return respond(await signIn(db,payload,ip,clock()));
+      if(method==='POST'&&path==='/v2/access')return respond(await grant(db,ip,clock(),payload));
+      if((method==='GET'&&(path==='/v2/current'||path.startsWith('/v2/objects/')))||
+         (method==='POST'&&path==='/v2/search')){
+        await reader(db,bearer,clock(),ip,path==='/v2/search');
+        if(path==='/v2/current')return respond(await current(db));
+        if(path==='/v2/search')return respond(await lookup(db,payload));
+        return await objectBytes(db,store,path.slice('/v2/objects/'.length));
+      }
       const user=await authenticate(db,bearer,clock()), subject=user.subject;
       if(method==='DELETE'&&path==='/v1/session'){
         await db.transaction(async tx=>{
@@ -38,7 +48,13 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       }
       if(method==='GET'&&path==='/v1/budget')return respond(await new Meter(db,clock).budget(subject));
       if(method==='POST'&&path==='/v1/progress')return respond(await sync(db,subject,payload,guest));
-      if(method==='POST'&&path==='/v1/guide')return respond(await guide(db,user,payload,provider,clock));
+      if(method==='POST'&&path==='/v2/reviews')return respond(await repeats(db,user,payload,guest));
+      if(path==='/v2/consent'&&(method==='POST'||method==='GET'))
+        return respond(await consent(db,user,clock(),method==='POST'?payload??null:undefined));
+      if(method==='POST'&&(path==='/v2/guide'||path==='/v1/guide'))
+        return respond(await guide(db,{...user,explicitConsent:path==='/v2/guide'},payload,provider,clock));
+      const pending=path.match(/^\/v1\/guide\/([^/]+)\/pending\/([^/]+)$/);
+      if(method==='DELETE'&&pending)return respond(await cancelGuide(db,user,pending[1],pending[2],clock));
       if((method==='GET'||method==='DELETE')&&path.startsWith('/v1/guide/')){
         const thread=identifier.parse(path.slice(10));
         if(method==='DELETE'){

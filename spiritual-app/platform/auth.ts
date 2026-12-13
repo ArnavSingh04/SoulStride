@@ -8,7 +8,7 @@ const progress=z.strictObject({events:z.array(z.strictObject({
   eventId:identifier,objectiveId:identifier,kind:z.enum(['complete','review']),score:z.number().int().min(0).max(100),
   at:z.iso.datetime({offset:true})
 })).max(100)});
-export type Identity={subject:string;managed:boolean;cloud:boolean;tokenHash:string};
+export type Identity={subject:string;managed:boolean;cloud:boolean;tokenHash:string;explicitConsent?:boolean};
 
 export async function signIn(db:DB,body:unknown,ip:string,now:Date){
   await limited(db,'invite',ip,8,now);

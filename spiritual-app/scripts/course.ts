@@ -5,7 +5,7 @@ import {gzipSync} from 'node:zlib';
 import {pack} from '../mobile/content';
 import {revise} from '../curriculum/revision';
 import {validatePack} from '../curriculum/validate';
-import {corpus} from '../sources';
+import {courseCorpus} from '../curriculum/v2/extended';
 import {pageText} from '../sources/pages';
 import {locales,stages,variantFor} from '../shared/v1';
 import {type CourseManifest,type Entry,type Seed,groupSize,starter,angKey,lessonKey,viewKey,
@@ -13,6 +13,7 @@ import {type CourseManifest,type Entry,type Seed,groupSize,starter,angKey,lesson
 
 const hash=(s:string)=>createHash('sha256').update(s,'utf8').digest('hex');
 export function buildCourse(version='2.0.0',previous:string|null=null,out='dist/v2'){
+  const corpus=courseCorpus();
   const objectives=revise(pack.objectives);
   const issues=validatePack({...pack,objectives},corpus);
   if(issues.length)throw Error(issues.slice(0,8).join('\n'));

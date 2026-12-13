@@ -1,6 +1,9 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
 Description: SoulStride staging only. Apply in Sydney.
+Metadata:
+  AWSToolsMetrics:
+    AWSAgentToolkit: aws-cloudformation@3
 Parameters:
   StagingDbSecretArn:
     Type: String
@@ -20,6 +23,11 @@ Conditions:
 Resources:
   PreviewApi:
     Type: AWS::Serverless::HttpApi
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Share the existing throttled endpoint across installed preview builds.
+        must:
+          - Preserve the default stage and v1 route. The origin is compiled into Android.
     Properties:
       StageName: '$default'
       DefaultRouteSettings:
@@ -27,6 +35,12 @@ Resources:
         ThrottlingRateLimit: 4
   Requests:
     Type: AWS::Serverless::Function
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Serve private preview content and opt-in, bounded Guide turns.
+        must:
+          - Keep the Sydney-only model list and scoped staging secret.
+          - Route requests through the preview alias for controlled recovery.
     Properties:
       FunctionName: soulstride-staging-api
       CodeUri: dist/
@@ -50,14 +64,29 @@ Resources:
               Resource: !Ref StagingDbSecretArn
             - Effect: Allow
               Action: 'bedrock:InvokeModel'
-              Resource: arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.nova-lite-v1:0
+              Resource:
+                - arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.nova-lite-v1:0
+                - arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.titan-embed-text-v2:0
             - Effect: Allow
               Action: 's3:GetObject'
               Resource: !If
                 - NeedBucket
                 - !Sub '${Packs.Arn}/preview/v1/*'
                 - !Sub 'arn:aws:s3:::${ExistingPackBucket}/preview/v1/*'
+            - Effect: Allow
+              Action: 's3:GetObject'
+              Resource: !If
+                - NeedBucket
+                - !Sub '${Packs.Arn}/preview/v2/*'
+                - !Sub 'arn:aws:s3:::${ExistingPackBucket}/preview/v2/*'
       Events:
+        Content:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PreviewApi
+            Method: ANY
+            Path: /v2/{proxy+}
+            PayloadFormatVersion: '2.0'
         App:
           Type: HttpApi
           Properties:
@@ -74,10 +103,20 @@ Resources:
             PayloadFormatVersion: '2.0'
   ApiLogs:
     Type: AWS::Logs::LogGroup
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Retain status-only diagnostics for the family preview.
+        must:
+          - Never log questions, responses, access tokens or private download URLs.
     Properties:
       LogGroupName: /aws/lambda/soulstride-staging-api
       RetentionInDays: 14
   Packs:
+    Metadata:
+      com.aws.cloudformation.Context:
+        why: Use private versioned storage only on installations without an existing bucket.
+        must:
+          - Preserve version history, retention and all public access blocks.
     Condition: NeedBucket
     Type: AWS::S3::Bucket
     DeletionPolicy: Retain

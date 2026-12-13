@@ -1,0 +1,47 @@
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {digestPattern} from '../shared/v2';
+import {withStaging} from './guide-v2/operator';
+import {activateCourse,files,stageCourse,status} from './course';
+import {contentStore} from './packs';
+
+const [command,sha,target,expected]=process.argv.slice(2);
+async function main(){
+  const dir=fileURLToPath(new URL('../dist/v2/',import.meta.url));
+  if(!['plan','stage','activate','status','migrate'].includes(command))throw Error('Choose command');
+  if(command==='plan'){
+    const c=files(dir);
+    console.log({version:c.catalog.version,previous:c.catalog.previous,sha:c.sha,objects:c.data.size,
+      bytes:[...c.data.values()].reduce((n,v)=>n+v.length,0)});
+    return;
+  }
+  await withStaging(async db=>{
+    if(command==='migrate'){
+      await db.query(readFileSync(new URL('./003-content.sql',import.meta.url),'utf8'));
+      const {rows:[caps]}=await db.query(`SELECT
+        has_table_privilege('soulstride_runtime','soul.guest_access','INSERT') AS guest,
+        has_table_privilege('soulstride_runtime','soul.course_objects','SELECT') AS reader,
+        has_table_privilege('soulstride_runtime','soul.course_channel','UPDATE') AS publisher,
+        has_table_privilege('soulstride_runtime','soul.repeats','UPDATE') AS rewrite`);
+      if(!caps?.guest||!caps.reader||caps.publisher||caps.rewrite)throw Error('Grant check');
+      console.log(caps);
+    }
+    if(command==='stage'||command==='activate'){
+      if(!digestPattern.test(sha)||process.env.SS_COURSE!=='verified')throw Error('Pin digest and opt in');
+      const active=await status(db);
+      console.log('Before',active);
+      if(command==='stage'){
+        const c=files(dir),bucket=process.env.SS_PACK_BUCKET;
+        if(c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
+           process.env.AWS_REGION!=='ap-southeast-2')throw Error('Target check');
+        await stageCourse(db,contentStore(bucket),c,(n,m)=>{if(n%30===0||n===m)console.log('Verified',n,m)});
+        if((await status(db)).version!==active.version)throw Error('Pointer moved');
+        console.log('Staged',c.catalog.version,c.sha);
+      }else{
+        await activateCourse(db,target,expected,sha);
+      }
+    }
+    console.log('Active',await status(db));
+  });
+}
+main().catch(()=>{console.error('Course operation failed. Verify TLS, deployment, schema, expected digest and active pointer.');process.exitCode=1});

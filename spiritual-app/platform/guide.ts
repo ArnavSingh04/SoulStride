@@ -81,15 +81,18 @@ const cancellation=(subject:string,p:Pending)=>'guide-cancel:'+digest(JSON.strin
 
 async function authorize(tx:Query,user:Identity,now:Date,pending?:Pending) {
   const {rows:[row]}=await tx.query(`SELECT m.cloud,m.managed,
+    coalesce((SELECT approved AND version=2 AND (NOT m.managed OR visit_hash=$2)
+        FROM soul.guide_consent WHERE subject=$1),NOT m.managed AND NOT $7::boolean) AS approved,
     ($5::uuid IS NULL OR EXISTS(SELECT 1 FROM soul.threads
       WHERE subject=$1 AND thread=$4 AND generation=$5 AND expires>$3)) AS valid,
     EXISTS(SELECT 1 FROM soul.limits WHERE bucket=$6 AND expires>$3) AS cancelled
     FROM soul.members m JOIN soul.sessions s USING(subject)
     WHERE m.subject=$1 AND s.token_hash=$2 AND m.active AND m.expires>$3 AND s.expires>$3`,
     [user.subject,user.tokenHash,now,pending?.threadId??null,pending?.generation??null,
-      pending?cancellation(user.subject,pending):null]);
+      pending?cancellation(user.subject,pending):null,!!user.explicitConsent]);
   if(!row)throw new Denied(401);
   if(!row.cloud||row.managed!==user.managed||!row.valid||row.cancelled)throw new Denied(409);
+  if(!row.approved)throw new Denied(403);
 }
 
 // A short-lived hashed tombstone also handles cancellation arriving before
@@ -239,7 +242,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     }
     return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,reply)});
   }catch(error){
-    if(error instanceof Denied&&(error.code===409||error.code===401))throw error;
+    if(error instanceof Denied&&(error.code===409||error.code===401||error.code===403))throw error;
     if(error instanceof Denied&&error.code===402)return fallback('limit');
     // Never print provider messages, requests or personal text.
     const name=error instanceof Error?error.name:'Error';

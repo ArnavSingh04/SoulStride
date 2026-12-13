@@ -16,5 +16,8 @@ export async function fresh() {
   const migration=readFileSync(new URL('../001.sql',import.meta.url),'utf8');
   await db.exec(migration);
   await db.exec(migration);
+  const content=readFileSync(new URL('../003-content.sql',import.meta.url),'utf8');
+  await db.exec(content);
+  await db.exec(content);
   return db;
 }

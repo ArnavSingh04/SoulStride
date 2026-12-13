@@ -16,7 +16,7 @@ test('three languages, exact anchors, isolated history, ambiguity, provider and 
     assert.ok(source.context.length>=4);
     return {input:185,output:33,complete:true,text:messages[req.locale]};
   };
-  const {call,db,source}=await fixture(provider,()=>now);
+  const {call,db,source,credentials}=await fixture(provider,()=>now);
   t.after(()=>db.close());
   let i=0;
   const base:GuideRequest={requestId:'intro',threadId:'same',question:'I envy my friend',locale:'en',stage:'young'};
@@ -84,6 +84,8 @@ test('three languages, exact anchors, isolated history, ambiguity, provider and 
     assert.equal((await ask({stage:'adult',remember:true,...overrides},3)).status,'unavailable');
   }
   assert.equal(calls,beforeManaged);
+  assert.equal((await call('POST','/v1/guide',{...base,question:preset},3)).statusCode,403);
+  assert.equal((await call('POST','/v2/consent',{version:2,allow:true,parent:true,approval:credentials[3].invite},3)).statusCode,200);
   for(const [locale,jealous,worry,fearless,more] of [
     ['en',preset,'What can I do when I worry?','What does fearless mean in the opening?','Tell me more'],
     ['hi','मुझे जलन हो तो क्या करूँ?','चिंता हो तो क्या करूँ?','शुरुआत में निर्भय का क्या अर्थ है?','और समझाएँ'],

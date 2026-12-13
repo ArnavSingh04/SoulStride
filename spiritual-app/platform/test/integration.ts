@@ -20,5 +20,5 @@ export async function fixture(provider:Provider,clock:()=>Date){
   }));
   const call=async(method:string,path:string,body?:unknown,user=0)=>handle({
     method,path,body:JSON.stringify(body),ip:'127.0.0.1',bearer:members[user]});
-  return {call,source,db,count};
+  return {call,source,db,count,credentials};
 }

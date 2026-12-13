@@ -2,12 +2,12 @@
 
 Updated 13 December 2026 in Sydney. Baseline `ca99d9e24202e006ec8f976ebdcbf1a6a33d11bc`. The integration lead owns shared/v1.ts, manifests, curriculum/ledger.json and releases. Keep the local prompt pack untracked. No store release or legacy writes. [Operator guide and hashes](OPERATIONS.md) · [emulator evidence](evidence/README.md) · [curriculum ledger](curriculum/ledger.json).
 
-## Overnight checkpoint · 13 December, 23:37 AEDT
+## Overnight checkpoint · 14 December, 00:16 AEDT
 
-- Started at 23:08 AEDT with a target around 04:09 AEDT on 14 December. Branch `codex/soulstride-overnight-20261213-a` from `1922578`. Original checkout and private 108 preserved. Lead owns integration, native builds and staging. Reader and routine, Guide retrieval and curriculum have separate worktrees. Machine-local notes and test results in `C:/ss1312/RUN.md`.
-- Confirmed an encrypted recovery point, Sydney staging stacks and dedicated Railway staging IDs. Additive Guide tables installed, pilot still selected. Alias v3 and the 1.8.0 channel remain live. No cloud audio. A local, foreground-only audio path compiles. Preview 108 anchors, two slots and 50 XP seeded on the upgrade emulator.
-- Checkpoint includes the segmented channel, reader and four new So Purakh objectives through `sg.11.GMYB`. Next is `sg.11.PU4S`. 116 app checks and 17 service checks passed independently. The new shell still needs integration and rendered testing. No new APK or content published yet.
-- Resume with `git status --short --branch`, compare worker commits and inspect `C:/ss1312/titan.out` before any further indexing. First disposable build reserved as 109.
+- Run from 23:08 AEDT to a target near 04:09 AEDT. Preview engineering branch `codex/soulstride-overnight-20261213-a` began at `1922578`. Lead owns shared contracts, builds, integration and staging. Separate reader, curriculum and retrieval worktrees. Original checkout, private 108, its signing pair and the old channel are intact.
+- 109 is an internal audio-fixture exercise, **never distribute**. Headless 360 × 640 Android passed setup, a wrong answer, return from a passage, force-stop, correction and 25 XP. Pauri 12 retained after resize. Closing jump exposed a measured-list bug. Integrate `6392690` and retest. Native local decoder ran a 90 s licensed clip with 87 windows. First candidate at 5 s. No live microphone, payment or real-world validation. A separate 108 upgrade device retains 50 XP and two routine slots.
+- 70 lessons through `sg.12.9B0E`, 840 variants, next `sg.12.EJU3`. 2.0.0 has 265 verified staged objects including its manifest. v1.8.0 is unchanged. Railway now has additive tables and a complete staged 60,555-occurrence Guide index. Original retrieval top three 28/32, unannotated 4/12. Both releases await activation. Alias v3 and pilot remain live, rollback package and encrypted database archive verified.
+- Next inspect the permissions change set, test a separate version before moving the alias, integrate Sohila and reader corrections and capture a second pass. Check `C:/ss1312/RUN.md`, operator logs, git and actual stack status before resuming. Reuse the existing embedding cache.
 
 ## Verified baseline
 
