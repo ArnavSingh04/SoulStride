@@ -58,7 +58,7 @@ class Edition:
 
     def report(self):
         for pair in [('corrupt-manifest','objects'),('missing','objects'),('damaged','objects'),
-                     ('slow','objects'),('outage','current'),('expired','objects'),('ok','access')]:
+                     ('slow','objects'),('outage','access'),('expired','objects'),('ok','access')]:
             assert pair in self.events,pair
         assert 0<self.bytes<2*1024*1024
         print('Test channel requests',len(self.events),'including retries. Object bytes',self.bytes,flush=True)

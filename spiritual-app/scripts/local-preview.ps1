@@ -5,6 +5,7 @@ $root=(Resolve-Path "$PSScriptRoot\..").Path
 Set-Location $root
 if($env:EXPO_PUBLIC_SS_FIXTURE -or (Test-Path -LiteralPath 'android\app\src\main\res\xml\fixture_network.xml')){throw 'Test endpoint in a signing worktree.'}
 $env:EXPO_NO_DOTENV='1'
+$env:EXPO_PUBLIC_SS_FIXTURE='off'
 $env:NODE_ENV='production'
 $env:CI='1'
 $env:SS_BUILD="$Build"

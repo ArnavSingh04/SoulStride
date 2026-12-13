@@ -12,6 +12,7 @@ import {client,expired} from './guide/client';
 import {writeDraft} from './guide/session';
 import {audio} from './live/native';
 import notices from './font-notices.json';
+import speech from './speech-notices.json';
 
 type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit';
 type Props={device:Device;back:()=>void;openAa:()=>void;routine:()=>void;live:()=>void};
@@ -149,7 +150,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
           <T>{t('Rehras follows the named Shabad OS order. Your family’s sequence may differ.',
             'रहरास का क्रम Shabad OS से है। आपके परिवार का क्रम अलग हो सकता है।','ਰਹਰਾਸਿ ਦਾ ਕ੍ਰਮ Shabad OS ਤੋਂ ਹੈ। ਪਰਿਵਾਰ ਦਾ ਕ੍ਰਮ ਵੱਖ ਹੋ ਸਕਦਾ ਹੈ।')}</T>
           <T heavy>IndicConformer Punjabi CTC</T>
-          <T size={14}>AI4Bharat · Karanbir Singh · MIT · ONNX Runtime</T>
+          {speech.map((value,i)=><T key={i} size={14}>{value}</T>)}
         </>}
       </ScrollView>
     </Sheet>}

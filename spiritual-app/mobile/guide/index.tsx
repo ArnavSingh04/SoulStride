@@ -27,6 +27,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
   const [issue,warn]=useState<Fault>();
   const [failed,retry]=useState<string>();
   const scroll=useRef<ScrollView>(null);
+  const focusReply=useRef<string|undefined>(undefined);
   const current=useRef<Work|undefined>(undefined);
   const thread=useRef(randomUUID());
   const usingDraft=useRef(false);
@@ -81,6 +82,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
         requestId:request,threadId:thread.current,question,remember:false,scope:'sggs',recent},controller.signal);
       if(!alive.current||controller.signal.aborted)return;
       if(response.turn){
+        focusReply.current=request;
         const fresh:Exchange={...response.turn,id:request};
         add(items=>[...items.slice(-19),fresh]);retry(undefined);
         if(!managed)update('');
@@ -118,8 +120,8 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
     </Bar>
     <Divider inset={0}/>
     <ScrollView ref={scroll} keyboardShouldPersistTaps="handled"
-      onContentSizeChange={()=>{if(turns.length||busy||issue)scroll.current?.scrollToEnd({animated:false})}}
-      onLayout={()=>{if(turns.length)scroll.current?.scrollToEnd({animated:false})}}
+      onContentSizeChange={()=>{if(!focusReply.current&&(busy||issue))scroll.current?.scrollToEnd({animated:false})}}
+      onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
       {!turns.length&&!busy&&!failed&&<View style={{gap:14,paddingVertical:8}}>
         <View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
@@ -131,7 +133,14 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
           'ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਵਿਚਾਰ ਕਰੋ। ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹਨ ਲਈ ਹਵਾਲਾ ਛੂਹੋ।')}</T>
         {allowed&&suggest}
       </View>}
-      {turns.map(exchange=><View key={exchange.id} style={{gap:12}}>
+      {turns.map(exchange=><View key={exchange.id} style={{gap:12}} onLayout={event=>{
+        if(focusReply.current!==exchange.id)return;
+        const y=Math.max(0,event.nativeEvent.layout.y-6);
+        requestAnimationFrame(()=>{
+          if(focusReply.current!==exchange.id)return;
+          scroll.current?.scrollTo({y,animated:false});focusReply.current=undefined;
+        });
+      }}>
         {bubble(exchange.question)}
         <T size={16} linespace={1.55} live>{allowedProse(exchange.message,s)?exchange.message:
           t('This earlier reply uses a hidden script.','पिछले उत्तर में छिपाई लिपि है।','ਪਿਛਲੇ ਜਵਾਬ ਵਿੱਚ ਲੁਕਾਈ ਲਿਪੀ ਹੈ।')}</T>

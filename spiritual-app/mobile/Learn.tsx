@@ -56,10 +56,14 @@ function Picker({entries,s,choose,focus,close,linear,change}:{entries:Entry[];s:
 function River({boxes,i,width,done,before}:{boxes:NodeBox[];i:number;width:number;done:boolean;before:boolean}){
   const {p}=useUI();
   const box=boxes[i],prev=boxes[i-1],next=boxes[i+1];
+  const stream=(path:string,passed:boolean)=><>
+    <Path d={path} fill="none" stroke={passed?p.action:p.edge} strokeWidth={passed?11:12}/>
+    <Path d={path} fill="none" stroke={passed?p.on:p.mint} strokeWidth={passed?2:7} strokeOpacity={passed?.4:1}/>
+  </>;
   return <View style={{position:'absolute',top:0,left:0,overflow:'hidden'}} pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants">
     <Svg height={box.length} width={width}>
-      {prev&&<Path d={riverPath(prev,box,box)} fill="none" stroke={before?p.action:p.edge} strokeWidth={before?7:9}/>}
-      {next&&<Path d={riverPath(box,next,box)} fill="none" stroke={done?p.action:p.edge} strokeWidth={done?7:9}/>}
+      {prev&&stream(riverPath(prev,box,box),before)}
+      {next&&stream(riverPath(box,next,box),done)}
     </Svg>
   </View>;
 }
@@ -94,7 +98,8 @@ function PathLab({course,s,...props}:Props){
 }
 function Journey({course,s,save,entries,today,study,read,active,linked,testPath}:Props){
   const {p,t,lang,learn,next}=useUI();
-  const {width,fontScale}=useWindowDimensions();
+  const {width,height,fontScale}=useWindowDimensions();
+  const short=height<480||height/fontScale<385;
   const [actual,resized]=useState(width);
   const [picker,toggle]=useState(false);
   const [preview,peek]=useState<Entry>();
@@ -115,10 +120,10 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
   const boxes=useMemo(()=>geometry(path.map(e=>titleForLesson(e,s)),actual,fontScale,linear,current,
     measured.key===layoutKey?measured.rows:{}),[s,path,actual,fontScale,linear,current,layoutKey,measured]);
   const offset=(i:number)=>boxes[Math.max(0,i)]?.offset??0;
-  const first=Math.max(0,current-1);
+  const first=short?current:Math.max(0,current-1);
   const more=t('Choose what to study','क्या सीखना है चुनें','ਕੀ ਸਿੱਖਣਾ ਹੈ ਚੁਣੋ');
   const home=t('Back to current','अभी वाले पाठ पर','ਮੌਜੂਦਾ ਪਾਠ ਵੱਲ');
-  const go=(i:number)=>list.current?.scrollToOffset({offset:offset(i-1),animated:false});
+  const go=(i:number)=>list.current?.scrollToOffset({offset:offset(short?i:i-1),animated:false});
   const previous=useRef(current);
   const firstOffset=offset(first);
   useEffect(()=>{
@@ -150,6 +155,7 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
     const limit=linear?68:x+size/2+12;
     const cap=linear?0:actual-x+size/2+12;
     const illustration=(last||!i||path[i-1].strand!==e.strand)&&!linear&&fontScale<=1.07;
+    const valley=Math.min(48,Math.floor(Math.min(x,actual-x)-size/2)-6);
     return <Pressable testID={'node-'+i} onPress={()=>view(e)} accessibilityLabel={[label,title,e.chapter[lang]].join('. ')}
       accessibilityRole="button" accessibilityState={{selected:here}}
       style={({pressed})=>({height:rhythm,justifyContent:'center',backgroundColor:pressed?p.mint:'transparent'})}>
@@ -167,7 +173,7 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
         <T size={here?16:14} heavy={here||done||open} color={open?p.ink:p.soft} linespace={1.32}
           style={{textAlign:right?'left':'right'}}>{title}</T>
       </View>
-      {illustration&&x>size/2+48&&x<actual-size/2-48&&<View style={{position:'absolute',left:right?3:actual-49,top:9}}><Valley width={46}/></View>}
+      {illustration&&valley>=30&&<View style={{position:'absolute',left:right?3:actual-valley-3,top:10}}><Valley width={valley} night={p.on!=='#FFFFFF'}/></View>}
     </Pressable>;
   };
   const required=preview?unmet(s,entries,preview):[];
@@ -175,15 +181,16 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
   const done=preview&&!!s.done[preview.id];
   return <View style={{flex:1}} onLayout={e=>resized(e.nativeEvent.layout.width)}>
     <Bar title={learn}>
+      {short&&<T color={p.action} size={13} heavy>{complete} / {path.length}</T>}
       <Tool id="choose-study" icon="options-outline" label={more} onPress={()=>toggle(true)}/>
     </Bar>
-    <View testID="unit" style={{paddingVertical:9,paddingHorizontal:14,marginHorizontal:16,backgroundColor:p.mint,borderRadius:15,gap:5}}>
+    {!short&&<View testID="unit" style={{paddingVertical:9,paddingHorizontal:14,marginHorizontal:16,backgroundColor:p.mint,borderRadius:15,gap:5}}>
       <View style={{flexDirection:'row',gap:8,alignItems:'center'}}>
-        <View style={{flex:1}}><T heavy size={16}>{plan.entry.id===starter?t('A first step · Japji Sahib','पहली शुरुआत · जपुजी साहिब','ਪਹਿਲਾ ਕਦਮ · ਜਪੁਜੀ ਸਾਹਿਬ'):plan.entry.chapter[lang]}</T></View>
+        <View style={{flex:1}}><T heavy size={16}>{plan.entry.id===starter?t('Japji Sahib · Belonging','जपुजी साहिब · अपनापन','ਜਪੁਜੀ ਸਾਹਿਬ · ਅਪਣੱਤ'):plan.entry.chapter[lang]}</T></View>
         <T size={14} color={p.action} heavy>{complete} / {path.length}</T>
       </View>
       <View style={{height:4,borderRadius:4,backgroundColor:p.card}}><View style={{width:(complete/path.length*100+'%') as `${number}%`,height:4,borderRadius:4,backgroundColor:p.action}}/></View>
-    </View>
+    </View>}
     <FlatList ref={list} key={layoutKey} data={path} keyExtractor={e=>e.id} testID="journey"
       renderItem={row} initialNumToRender={9} maxToRenderPerBatch={9} windowSize={7} initialScrollIndex={first}
       getItemLayout={(_,index)=>boxes[index]}

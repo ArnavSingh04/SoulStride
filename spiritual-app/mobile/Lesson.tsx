@@ -25,9 +25,17 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
   const long=lines.length>2;
   const lastShown=expanded||all||!long?lines.length:2;
   const reference=ang+' '+entry.ang+(last&&last!==entry.ang?'–'+last:'');
-  return <View style={{gap:8}}>
-    <T size={14} color={p.action} heavy>{entry.chapter[lang]} · {reference}</T>
-    <View style={{paddingLeft:14,borderLeftWidth:3,borderColor:p.action,gap:8}}>
+  const source=t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ');
+  const location=entry.chapter[lang]+' · '+reference;
+  return <View style={{gap:all?8:4}}>
+    {all?<T size={14} color={p.action} heavy>{location}</T>:
+      <Pressable testID="open-source" onPress={()=>read(entry.lineIds[0])} accessibilityRole="button"
+        accessibilityLabel={source+' · '+location} style={({pressed})=>({flexDirection:'row',gap:6,minHeight:48,
+          alignItems:'center',borderRadius:10,backgroundColor:pressed?p.mint:'transparent'})}>
+        <T size={14} color={p.action} heavy style={{flexShrink:1,textDecorationLine:'underline'}}>{location}</T>
+        <Ionicons name="open-outline" size={16} color={p.action}/>
+      </Pressable>}
+    <View style={{paddingLeft:12,borderLeftWidth:3,borderColor:p.action,gap:6}}>
       {lines.slice(0,lastShown).map(line=>line&&<Layers key={line.id} line={line} s={s}/>)}
       <T size={13} color={p.soft}>{authorName(entry.author,lang)}{s.meaning&&lines.some(l=>l?.meanings?.[s.language])?
         t(' · Provisional notes',' · आरंभिक भाव',' · ਮੁੱਢਲੇ ਭਾਵ'):''}</T>
@@ -122,7 +130,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       <Aa onPress={openAa}/>
     </View>
     <Divider inset={0}/>
-    <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{padding:18,gap:explain?11:14,paddingBottom:22}}>
+    <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{paddingHorizontal:16,paddingTop:explain?2:16,gap:explain?9:14,paddingBottom:22}}>
       {scene&&<>
         <T color={p.action} size={14} heavy>{entry.chapter[lang]}</T>
         {first&&fontScale<=1.3&&height>520&&<StoryMark stage={v.stage}/>}
@@ -139,9 +147,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       {explain&&<>
         <Context entry={entry} s={s} read={read}/>
         <T heading size={19}>{t('One way to read it','समझने का एक नज़रिया','ਸਮਝਣ ਦਾ ਇੱਕ ਤਰੀਕਾ')}</T>
-        <T size={16} linespace={1.55}>{v.explanation}</T>
-        <Link id="open-source" icon="book-outline" label={t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ')} action={()=>read(entry.lineIds[0])}/>
-        {reachable&&<Link id="look-up" label={title} icon="language-outline" action={()=>panel('glossary')}/>}
+        <T size={16} linespace={1.5}>{v.explanation}</T>
       </>}
       {!!q&&<>
         <T color={p.action} size={14} heavy>{heading}</T>

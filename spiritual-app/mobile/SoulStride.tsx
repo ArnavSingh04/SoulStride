@@ -1,5 +1,5 @@
 import React,{useCallback,useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
-import {ActivityIndicator,AppState,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,ScrollView,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
+import {ActivityIndicator,AppState,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useLocalSearchParams} from 'expo-router';
 import {StatusBar} from 'expo-status-bar';
@@ -56,8 +56,8 @@ export default function SoulStride(){
 }
 function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
   const {p,t,home,learn,read}=useUI();
-  const {width,fontScale}=useWindowDimensions();
-  const large=width/fontScale<248;
+  const {width,height,fontScale}=useWindowDimensions();
+  const large=width/fontScale<248||height<460;
   const actions:[Tab,string,Icon,Icon][]=[
     ['home',home,'home-outline','home'],['learn',learn,'trail-sign-outline','trail-sign'],['reader',read,'book-outline','book'],
     ['routine',t('Routine','दिनचर्या','ਨੇਮ'),'time-outline','time'],['guide',t('Guide','मार्गदर्शन','ਸੇਧ'),'chatbubble-ellipses-outline','chatbubble-ellipses']
@@ -66,15 +66,15 @@ function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
     {actions.map(([key,label,icon,on])=>{
       const active=tab===key,color=active?p.action:p.soft;
       return <Pressable key={key} testID={'tab-'+key} accessibilityRole="tab" accessibilityState={{selected:active}} accessibilityLabel={label} onPress={()=>jump(key)}
-        style={{flex:large?undefined:1,paddingHorizontal:large?12:0,minWidth:48,minHeight:52,alignItems:'center',justifyContent:'center',gap:2}}>
+        style={{flex:large?(active?2:1):1,paddingHorizontal:0,minWidth:48,minHeight:large?48:52,alignItems:'center',justifyContent:'center',gap:2}}>
         <View collapsable={false} style={{width:50,height:28,borderRadius:15,alignItems:'center',justifyContent:'center',backgroundColor:active?p.mint:'transparent'}}>
           <Ionicons name={active?on:icon} color={color} size={21}/>
         </View>
-        <T heavy={active} size={12} color={color} center>{label}</T>
+        {(!large||active)&&<T heavy={active} size={12} color={color} center>{label}</T>}
       </Pressable>;
     })}
   </View>;
-  return large?<View><ScrollView horizontal showsHorizontalScrollIndicator={false} keyboardShouldPersistTaps="handled">{bar}</ScrollView></View>:bar;
+  return bar;
 }
 type Route={kind:'line';target:Target}|{kind:'lesson';entry:Entry}|{kind:'settings'|'live'};
 function Screen({visible,children}:{visible:boolean;children:ReactNode}){
