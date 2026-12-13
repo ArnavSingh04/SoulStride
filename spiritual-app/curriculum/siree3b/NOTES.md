@@ -25,3 +25,15 @@ These lessons each study one full shabad. Headings give the setting. The pause i
 ## 55 · group.YW5 · Ang 35
 
 `siree.55` spans 1433–1451, `sg.35.3NXE` to `sg.35.65KM`. Heading 1433. The opening question about *velaa* leads to a call for remembrance and the presence of Hari in the mind at 1438–39, the pause. This field at 1440–41 differs from the preceding one. The seed is true Naam and the crop satisfies the mind. The tasks connect timing with presence without turning reminders, duration or interruptions into a religious rule. Speech and sight at 1444 and grace and company at 1448–49 provide context for ongoing devotion. See [Ang 35](https://www.gurugranthdarpan.net/0035.html).
+
+## 56 · group.P3F · Angs 35–36
+
+`siree.56` spans 1452–1470, `sg.35.6Y77` to `sg.36.JPCK`. Heading 1452. Consideration of the Shabad at 1453 introduces the pause at 1457–58. We trace the mind’s burden of haumai to the question of denial at 1467 and the limits of self-directed sight at 1469–70. The scenes practise separating fact from inference, allowing for privacy, without equating honesty with public disclosure. Light, destiny and separation at 1460–66 provide context for recognition given through the Guru. We leave further study of light merging with light for later. Compare [Ang 35](https://www.gurugranthdarpan.net/0035.html) and [Ang 36](https://www.gurugranthdarpan.net/0036.html).
+
+## 57 · group.JVY · Ang 36
+
+`siree.57` spans 1471–1485, `sg.36.G9H3` to `sg.36.367R`. Heading 1471. The pause at 1475–76 draws the mind home through praise of Naam. We follow the Giver at 1477–79, two uses of *sukh* at 1478 and 1480, and the life and body sustained at 1483. The sense of worry in *ganat* informs our reading of anxious reckoning. A private score of favours is one everyday analogy. The lesson protects practical record keeping and asking for help. Illness and poison are images in this shabad. Rebirth and liberation frame the lesson, which does not attempt to resolve them. See [Ang 36](https://www.gurugranthdarpan.net/0036.html).
+
+## 58 · group.67N · Ang 36
+
+`siree.58` spans 1486–1504, `sg.36.VQ91` to `sg.36.04Z7`. Heading 1486. The invitation to sing at the pause 1491–92 returns in the tongue’s delight at 1495. Learners follow colour at 1493 into the difficulty of description at 1494, taste at 1495 and grace at 1496, recalling the opening gift of devotion at 1490. We distinguish imagery from literal colour or measures of a singer’s devotion. Sleep, attachment, guidance and the merging of light at 1497–1504 are context for a return to absorption in Naam. We defer fuller questions about divine agency. See [Ang 36](https://www.gurugranthdarpan.net/0036.html).
