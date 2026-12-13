@@ -23,7 +23,8 @@ export function useUI(){
 export const languages={en:'English',hi:'हिन्दी',pa:'ਪੰਜਾਬੀ'};
 export type Icon=React.ComponentProps<typeof Ionicons>['name'];
 export function font(str:string,mode:'body'|'bold'|'display'='body'){
-  const hi=/[\u0900-\u097F]/.test(str);
+  // The shared danda marks U+0964/5 also occur in Gurmukhi scripture.
+  const hi=/[\u0900-\u0963\u0966-\u097F]/.test(str);
   const pa=/[\u0A00-\u0A7F]/.test(str);
   if(hi||pa)return (hi?'Hindi':'Punjab')+(mode==='body'?'':'Bold');
   return mode==='display'?'Lora':mode==='bold'?'Strong':'Body';
@@ -33,9 +34,11 @@ export function T({children,size=16,color,heavy=false,heading=false,style,center
 }){
   const {p}=useUI();
   const str=React.Children.toArray(children).join('');
+  const segments=str.split(/([\u0A00-\u0A7F]+(?:[ \u0964\u0965]+[\u0A00-\u0A7F]+)*)/g);
+  const bilingual=segments.length>1&&/[\u0900-\u0963\u0966-\u097F]/.test(str);
   return <Text accessibilityLiveRegion={live?'polite':'none'} accessibilityRole={heading?'header':undefined}
     style={[{color:color??p.ink,fontFamily:font(str,heading?'display':heavy?'bold':'body'),fontSize:size,
-      lineHeight:Math.ceil(size*(/[\u0900-\u0A7F]/.test(str)?Math.max(1.62,linespace):heading?1.27:linespace)),textAlign:center?'center':'left'},style]}>{children}</Text>;
+      lineHeight:Math.ceil(size*(/[\u0900-\u0A7F]/.test(str)?Math.max(1.62,linespace):heading?1.27:linespace)),textAlign:center?'center':'left'},style]}>{bilingual?segments.map((run,i)=>i%2?<Text key={i} style={{fontFamily:font(run,heavy||heading?'bold':'body')}}>{run}</Text>:run):children}</Text>;
 }
 export function Button({label,action,icon='arrow-forward',id,secondary=false,disabled=false}:{
   label:string;action:()=>void;icon?:Icon;id?:string;secondary?:boolean;disabled?:boolean;
