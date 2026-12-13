@@ -13,3 +13,15 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 73 · group.GFF · 1735–1749
 
 `siree.73` spans `sg.43.HZ0D` to `sg.43.U9T1`. Heading 1735. Gain and the passing night at the pause (1739–1740) raise a question of purpose under the limit of a lifetime. Read the net, freedom through remembrance in 1741–1743, the house one must leave and the closing rescue together. The ordinary stories explore limited opportunities without equating spiritual gain with efficiency or making a rule against sleep. The opening care for the body and the last search in four directions remain in the larger arc of refuge.
+
+## 74 · group.AMT · 1750–1764
+
+`siree.74` spans `sg.43.AYS7` to `sg.43.YPCN`. Heading 1750. A brief visit and a precarious seat frame the pause at 1754–1755 and its call to live the Guru’s word. Ripening grain and reaping lead into the four watches at 1759–1761. This lesson follows the change from dawn without recollection to insight in holy company and recognition of the One as always near (1762–1764). Distinguish growing awareness from a change in divine presence. The harvest, prior writing and mortality remain in view without predictions or an exact timetable for recitation.
+
+## 75 · group.X5N · 1765–1783
+
+`siree.75` spans `sg.43.UZLQ` to `sg.44.9Z9R`. Heading 1765. Trace the movement from many hopes to one hope (1766–1768), the pause’s call to praise the Creator (1770–1771), and the servant’s request for service at 1776. The ending repeatedly names the One and the steadied mind. The language about protection, hunger and fulfilled wishes is prayerful context, never a guarantee that harm cannot happen or a reason to neglect material needs.
+
+## 76 · group.HYC · 1784–1798
+
+`siree.76` spans `sg.44.T98F` to `sg.44.HVVG`. Heading 1784. The opening asks how this life can bear fruit. The pause at 1788–1789 turns the mind to the One. Place the vast number of joys and kingdoms beside one instant with Naam in the Guru’s grace (1790–1791). Love identifies the fruitful time at 1793. The closing holy company and home beyond birth and ageing keep the language of cooling in a spiritual setting. Neither measuring minutes nor promising pain relief follows.
