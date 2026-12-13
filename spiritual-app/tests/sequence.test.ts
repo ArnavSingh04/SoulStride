@@ -8,9 +8,9 @@ import {validatePack} from '../curriculum/validate';
 test('the ordered course covers a continuous prefix of Japji, retains the approved example and has no broken edges',()=>{
   assert.deepEqual(validatePack(pack,corpus),[]);
   assert.equal(pack.objectives.find(o=>o.id==='japji.28'),win);
-  const path=pack.objectives.filter(o=>o!==win||pack.objectives.some(other=>other.lineIds.includes('jp.291')));
+  const path=pack.objectives;
   const ids=path.flatMap(o=>o.lineIds);
-  assert.ok(ids.length>=171);
+  assert.ok(ids.length>=311);
   assert.deepEqual(ids,Array.from({length:ids.length},(_,i)=>'jp.'+String(i+1).padStart(3,'0')));
   for(const o of path){
     const passage=corpus.passages.find(p=>p.id===o.passageId)!;
