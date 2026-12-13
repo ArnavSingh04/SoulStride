@@ -78,3 +78,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 20 · group.36H
 
 `siree.17` covers 841–855, `sg.20.Q40H` to `sg.20.214J`. Heading 841. The invitation to the beloved mind is read with the opportunity named in the opening and the gain in the pause at 845–846. Reading, writing, hearing, cleverness and large numbers of friends may coexist with longing. The lesson distinguishes their value from what the shabad says of saadh sangat. The last line points to nearness after the search through the three worlds. The language of giving oneself is figurative and the invitation does not exclude older learners.
+
+## Guru Nanak Dev Ji · Angs 20–21 · group.6JP
+
+* `siree.18` covers 856–861, `sg.20.ZTX5` to `sg.20.PEKZ`. Heading 856. The speaker’s trust in the face of life and death is followed by a direct address to the One sustaining all. Breath and a morsel are considered with the pronoun *too*. The pause 860–861 speaks of remembrance and wisdom, with inward burning extinguished. This is neither a tally for the learner nor a test of anyone’s reaction to mortality.
+* `siree.18.unstruck` covers 862–873, `sg.21.L1DY` to `sg.21.JXKW`. On [Ang 21](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21) the repeated *anhad* links stanzas 2 and 3. The local reference to the loss of ego guides a figurative reading of the language of dying while alive and subduing the mind. The detached mind at home, wisdom and hunger at the close place this in a wider picture of union. The relationship of Shiv and Shakti and the three qualities need fuller study. Neither bodily harm nor an auditory experience is implied as a requirement.
+
+## Guru Nanak Dev Ji · Ang 21 · group.DHQ
+
+`siree.19` covers 874–888, `sg.21.U5G4` to `sg.21.DHBV`. Heading 874. The opening repeats sounds of greed. The pair *gumaan* and *maan* frame the pool image in the pause 878–879. The first line after the pause places remembrance beside wealth. Company and the gift of Naam, the warning about falsehood, the contrast of orientations in 885 and the true record at the close complete the setting. The source spelling in 875 has a double vowel mark. The learner’s sound cue is a provisional reading. The severe imagery of the third stanza is never applied as a name for another person.
