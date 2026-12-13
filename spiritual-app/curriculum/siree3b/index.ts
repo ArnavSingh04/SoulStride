@@ -11,7 +11,10 @@ import {colour} from './colour';
 import {weary} from './weary';
 import {care} from './care';
 import {friends} from './friends';
+import {adornment} from './adornment';
+import {judge} from './judge';
+import {lamp} from './lamp';
 
 export const laterThird:Chapter[]=[
-  taste, effort, within, present, crane, season, deceit, counting, colour, weary, care, friends
+  taste, effort, within, present, crane, season, deceit, counting, colour, weary, care, friends, adornment, judge, lamp
 ];

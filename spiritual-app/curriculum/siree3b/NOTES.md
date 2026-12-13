@@ -49,3 +49,15 @@ These lessons each study one full shabad. Headings give the setting. The pause i
 ## 61 · group.MWJ · Angs 37–38
 
 `siree.61` spans 1543–1561, `sg.37.K9CY` to `sg.38.3FY5`. Heading 1543. *Pir prabh* at the pause 1548–49 anchors the soul-bride reading. We study the sharp call to listen at 1544, the speaker bowing and wishing to learn from friends at 1546–47 and her request at 1556, alongside the Guru at 1557. Ego’s departure at 1552 and 1560 and grace at 1558 frame the change. Imagery of the night, desire, separation and offering body and mind is read within longing for the Divine. We draw no rule for women or human spouses. Compare [Ang 37](https://www.gurugranthdarpan.net/0037.html) and [Ang 38](https://www.gurugranthdarpan.net/0038.html).
+
+## 62 · group.6TA · Ang 38
+
+`siree.62` spans 1562–1576, `sg.38.JGMR` to `sg.38.Q200`. Heading 1562. The question of whose door at 1563 meets the language of nearness at 1565–66. The pause at 1567–68 leads to repeated *sabad* and adornment at 1569, home at 1570 and the mind at 1572. We learn to read the soul-bride image without judging clothing or outward appearance. The bed and full store at 1571 deepen intimacy and devotion. Offering and bowing at 1573–74 express reverence here. The closing recognition of the One and release of divided love are context. See [Ang 38](https://www.gurugranthdarpan.net/0038.html).
+
+## 63 · group.54A · Angs 38–39
+
+`siree.63` spans 1577–1595, `sg.38.2SGE` to `sg.39.4AJ7`. Heading 1577. The praise of the one Naam at the pause 1582–83 frames the judgement scene at 1584–87. We follow Dharam Rai receiving a command, the shift from divided love to seekers remembering the One and the judge serving them. The next line at 1588 removes grounds for pride. We make no inference about privileges or exemptions among people. Longing, forgiveness and the distinction between talk and recognition of the Shabad are context. The closing speech and union lead back to the peace of the pause. See [Ang 38](https://www.gurugranthdarpan.net/0038.html) and [Ang 39](https://www.gurugranthdarpan.net/0039.html).
+
+## 64 · group.48G · Ang 39
+
+`siree.64` spans 1596–1614, `sg.39.L32K` to `sg.39.N0J4`. Heading 1596. The stain at 1597–1600 is explicitly haumai. The pause at 1601–02 pairs the Guru’s shelter with the weariness of self-directed repetition. A lamp at 1606 makes the Guru’s wisdom imaginable. Learners hear the boast of *ham* at 1607 beside the forgotten Doer at 1608 and revisit repetition in light of mind and tongue at 1613. The last line returns to remembering Naam. The scenes avoid prescribing counts or attacking anyone’s bathing, reading or prayer. Maya and the gift of union are context for further study. See [Ang 39](https://www.gurugranthdarpan.net/0039.html).
