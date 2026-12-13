@@ -8,6 +8,7 @@ import java.util.concurrent.ArrayBlockingQueue
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
+import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.concurrent.thread
 
 class FollowModule : Module() {
@@ -52,7 +53,7 @@ class FollowModule : Module() {
     val session = generation.get()
     val ctx = checkNotNull(appContext.reactContext)
     val dir = modelDir()
-    fun active() = visible && session == generation.get()
+    fun active() = visible && session == generation.get() && !worker.isShutdown
     fun emit(status: String, value: Int = 0, cue: String = "", millis: Int = 0) {
       if (active()) sendEvent("update", mapOf("session" to session, "status" to status,
         "value" to value, "cue" to cue, "millis" to millis))
@@ -76,6 +77,7 @@ class FollowModule : Module() {
           val pending = ArrayBlockingQueue<Pair<Int, ShortArray>>(1)
           // Only the latest complete window survives a slow decode. Capture
           // never waits on inference, JavaScript, a socket or the filesystem.
+          val inputFailed = AtomicBoolean(false)
           val capture = thread(name = "SoulStride input") {
             val ring = ShortArray(64000)
             val block = ShortArray(1600)
@@ -85,7 +87,7 @@ class FollowModule : Module() {
             try {
               while (active() && SystemClock.elapsedRealtime() - started < 3600000L) {
                 val count = source.read(block)
-                if (count <= 0) break
+                if (count <= 0) { inputFailed.set(true); break }
                 for (i in 0 until count) {
                   ring[cursor] = block[i]
                   cursor = (cursor + 1) % ring.size
@@ -95,13 +97,14 @@ class FollowModule : Module() {
                   val frame = ShortArray(ring.size)
                   ring.copyInto(frame, 0, cursor, ring.size)
                   ring.copyInto(frame, ring.size - cursor, 0, cursor)
+                  if (!active()) { frame.fill(0); break }
                   pending.poll()?.second?.fill(0)
                   pending.offer(Pair(total / 16, frame))
                   next += 16000
                 }
               }
             } catch (_: Exception) {
-              emit("interrupted")
+              inputFailed.set(true)
             } finally {
               ring.fill(0)
               block.fill(0)
@@ -114,7 +117,8 @@ class FollowModule : Module() {
             val cue = try { recognizer.cue(frame) } finally { frame.fill(0) }
             emit("cue", time, cue, (SystemClock.elapsedRealtime() - start).toInt())
           }
-          emit(if (Input.simulated || SystemClock.elapsedRealtime() - started >= 3599000L) "ended" else "interrupted")
+          pending.poll()?.second?.fill(0)
+          emit(if (!inputFailed.get() && SystemClock.elapsedRealtime() - started >= 3599000L) "ended" else "interrupted")
         }
       } catch (_: Exception) {
         emit(if (download) "downloadFailed" else "interrupted")
