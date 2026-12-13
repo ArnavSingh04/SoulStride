@@ -60,3 +60,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 
 * `siree.13` covers 775–783, `sg.18.4JVT` to `sg.19.E3J9`. Heading 775. The wall crumbles and the question about the bride’s adornment carries the pause across the Ang boundary at 779–780. On [Ang 19](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19) the True Farmer prepares the ground and gives a grain of the True Name. The image is read with the closing reference to grace. It offers no formula for earning Naam.
 * `siree.13.adorn` covers 784–792, `sg.19.7MFC` to `sg.19.GFS2`. Knowing and missing the Guru, forgetting Naam and returning repeatedly precede a vivid list of fragrances that takes us back to adornment at the pause. The question about being touched by Shabad and the blessing of love close the poem. The language of sight is metaphorical. The bridal role belongs to the poem. The lesson grades no one’s looks, gender, marriage, sight or love.
+
+## Guru Nanak Dev Ji · Ang 19 · group.N2F
+
+`siree.14` covers 793–807, `sg.19.EDTC` to `sg.19.85F7`. Heading 793. The first fire goes out when life leaves the body. The pause 797–798 brings a call to remember the One and attend to virtues. The next fire is named with *trisnaa*, here read as craving. The later list of attachments, grace and truthful work give the warning a wider setting. The identity of the five and the precise sense of dying in the third stanza are left open. Grief and the worth of a life are never assessed.
+
+## Guru Nanak Dev Ji · Angs 19–20 · group.JTN
+
+* `siree.15` covers 808–816, `sg.19.YE2H` to `sg.19.4NTZ`. Heading 808. From the burning body, rusted mind and sinking in the opening, the pause 812–813 calls the mind to cross through attention to the Shabad. The True Name and the tongue with a taste for truth turn the image of purity inward. No claim is made about the appearance, health or status of a person.
+* `siree.15.light` covers 817–822, `sg.19.JV9Y` to `sg.20.PUSL`. The chain of air, water and worlds comes from the True One and opens onto light in every heart. The closing stanza crosses onto [Ang 20](https://www.commonlight.world/texts/guru-granth-sahib/20), bringing light into the mind. Five elements, grace and protection from faults remain part of the reading. This is a literary sequence, without a test of scientific chronology.
