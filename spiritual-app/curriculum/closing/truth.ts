@@ -60,7 +60,7 @@ export const truth:Objective = {
       goal:'ਬਿਨਾਂ ਆਕਾਰ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਸ਼ਬਦ ਪਛਾਣ।',
       misconception:'ਇੱਥੇ ਹਰ ਸ਼ਬਦ ਦਾ ਆਕਾਰ ਬਣਾ ਸਕਦਾ ਹਾਂ।',
       scene:'ਗ੍ਰਹਿ ਲਈ ਗੋਲਾ ਬਣਾਇਆ ਤੇ ਚੰਦ ਲਈ ਪਤਲੀ ਜਿਹੀ ਫਾੜੀ। ਕਿਸੇ ਆਖਿਆ ਕਿ ਬਣਾਉਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਵੀ ਚਿੱਤਰ ਬਣਾ। ਕੀ ਵੱਡਾ ਗੋਲਾ ਚੱਲੇਗਾ?',
-      explanation:'ਸਚ ਖੰਡ ਯਾਨੀ ਸੱਚ ਦੇ ਖੇਤਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨਿਰੰਕਾਰੁ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਪ੍ਰਭੂ ਦਾ ਆਪਣਾ ਕੋਈ ਆਕਾਰ ਨਹੀਂ। ਉਹਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿੰਨੇ ਲੋਕ ਤੇ ਆਕਾਰ ਹਨ!',
+      explanation:'ਸਚ ਖੰਡ ਯਾਨੀ ਸੱਚ ਦੇ ਖੇਤਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨਿਰੰਕਾਰੁ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਪ੍ਰਭੂ ਦਾ ਆਪਣਾ ਕੋਈ ਆਕਾਰ ਨਹੀਂ। ਉਹਦੀ ਰਚਨਾ ਵਿੱਚ ਕਿੰਨੇ ਜਹਾਨ ਤੇ ਆਕਾਰ ਹਨ!',
       exercises:[
         ask('words','ਕਿਹੜਾ ਸ਼ਬਦ ਬਿਨਾਂ ਆਕਾਰ ਵਾਲੇ ਪ੍ਰਭੂ ਨੂੰ ਦੱਸਦਾ ਹੈ?','formless',
           option('formless','ਨਿਰੰਕਾਰੁ','ਸਚ ਖੰਡ ਵਾਲੀ ਪੰਕਤੀ ਵਿੱਚ ਲੱਭ।'),
@@ -100,7 +100,7 @@ export const truth:Objective = {
       goal:'सुनो कि दोहराव से रचना का चित्र कैसे फैलता है।',
       misconception:'सूची में सारे लोकों की आख़िरी गिनती है।',
       scene:'दोस्त ने आसमान का नक़्शा भेजा। जितना पास से देखो उतनी और रोशनियाँ दिखती हैं। तुम सबको एक तस्वीर में लेना चाहते हो।',
-      explanation:'खंड, मंडल और ब्रह्मांड आते हैं। फिर एक छोटी पंक्ति में ਅੰਤ दो बार है। अगली पंक्ति के साथ चलो। लोक आते जाते हैं और लोक का शब्द भी दो बार आता है।',
+      explanation:'खंड, मंडल और ब्रह्मांड आते हैं। फिर एक छोटी पंक्ति में ਅੰਤ दो बार है। अगली पंक्ति के साथ चलो। आगे और भी लोक दिखते हैं। लोक के लिए आया शब्द भी दो बार है।',
       exercises:[
         ask('words','कहाँ लोक का शब्द दोहराया है?','worlds',
           option('worlds','ਲੋਅ ਲੋਅ','दो बार आए ਅੰਤ के बाद पढ़ो।'),
@@ -118,20 +118,20 @@ export const truth:Objective = {
       stage:'teen',locale:'pa',
       title:'ਖੁੱਲ੍ਹਦਾ ਹੀ ਜਾਂਦਾ ਨਕਸ਼ਾ',
       goal:'ਸੁਣ ਕਿ ਦੁਹਰਾਅ ਨਾਲ ਰਚਨਾ ਦਾ ਚਿੱਤਰ ਕਿਵੇਂ ਫੈਲਦਾ ਹੈ।',
-      misconception:'ਸੂਚੀ ਵਿੱਚ ਸਾਰੇ ਲੋਕਾਂ ਦੀ ਅਖ਼ੀਰਲੀ ਗਿਣਤੀ ਹੈ।',
+      misconception:'ਸੂਚੀ ਵਿੱਚ ਸਾਰੇ ਜਹਾਨਾਂ ਦੀ ਅਖ਼ੀਰਲੀ ਗਿਣਤੀ ਹੈ।',
       scene:'ਮਿੱਤਰ ਨੇ ਅਸਮਾਨ ਦਾ ਨਕਸ਼ਾ ਭੇਜਿਆ। ਜਿੰਨਾ ਨੇੜਿਓਂ ਵੇਖੋ ਓਨੀਆਂ ਹੋਰ ਰੋਸ਼ਨੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਤੂੰ ਸਾਰੀਆਂ ਨੂੰ ਇੱਕ ਤਸਵੀਰ ਵਿੱਚ ਲੈਣਾ ਚਾਹੁੰਦਾ ਹੈਂ।',
-      explanation:'ਖੰਡ, ਮੰਡਲ ਤੇ ਬ੍ਰਹਿਮੰਡ ਆਉਂਦੇ ਹਨ। ਫੇਰ ਇੱਕ ਨਿੱਕੀ ਪੰਕਤੀ ਵਿੱਚ ਅੰਤ ਦੋ ਵਾਰ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਨਾਲ ਤੁਰ। ਲੋਕ ਆਉਂਦੇ ਜਾਂਦੇ ਹਨ ਤੇ ਲੋਕ ਦਾ ਸ਼ਬਦ ਵੀ ਦੋ ਵਾਰ ਆਉਂਦਾ ਹੈ।',
+      explanation:'ਖੰਡ, ਮੰਡਲ ਤੇ ਬ੍ਰਹਿਮੰਡ ਆਉਂਦੇ ਹਨ। ਫੇਰ ਇੱਕ ਨਿੱਕੀ ਪੰਕਤੀ ਵਿੱਚ ਅੰਤ ਦੋ ਵਾਰ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਨਾਲ ਤੁਰ। ਅੱਗੇ ਹੋਰ ਜਹਾਨ ਦਿਸਦੇ ਹਨ। ਜਹਾਨ ਲਈ ਵਰਤਿਆ ਸ਼ਬਦ ਵੀ ਦੋ ਵਾਰ ਆਉਂਦਾ ਹੈ।',
       exercises:[
-        ask('words','ਕਿੱਥੇ ਲੋਕ ਦਾ ਸ਼ਬਦ ਦੁਹਰਾਇਆ ਹੈ?','worlds',
+        ask('words','ਕਿਹੜੇ ਬੋਲਾਂ ਵਿੱਚ ਜਹਾਨ ਲਈ ਵਰਤਿਆ ਸ਼ਬਦ ਦੁਹਰਾਇਆ ਹੈ?','worlds',
           option('action','ਜਿਵ ਜਿਵ','ਇਹ ਦੁਹਰਾਅ ਹੁਕਮ ਵਾਲੀ ਪੰਕਤੀ ਵਿੱਚ ਹੈ।'),
           option('worlds','ਲੋਅ ਲੋਅ','ਦੋ ਵਾਰ ਆਏ ਅੰਤ ਮਗਰੋਂ ਪੜ੍ਹ।')),
         ask('reading','ਦੋਵੇਂ ਦੁਹਰਾਅ ਇੰਨੇ ਨੇੜੇ ਕਿਉਂ?','more',
-          option('more','ਅੰਤ ਲੱਭਦਿਆਂ ਹੀ ਹੋਰ ਲੋਕ ਦਿਸਣ ਲੱਗਦੇ ਹਨ।','ਧੁਨ ਅਖ਼ੀਰਲੀ ਗਿਣਤੀ ਤੋਂ ਅੱਗੇ ਲੈ ਜਾਂਦੀ ਹੈ।'),
-          option('two','ਦੱਸਦੇ ਹਨ ਕਿ ਪੂਰੇ ਦੋ ਲੋਕ ਹਨ।','ਪਹਿਲਾਂ ਦੀ ਸੂਚੀ ਦਾ ਪਸਾਰਾ ਵੇਖ।'))
+          option('more','ਅੰਤ ਲੱਭਦਿਆਂ ਹੀ ਹੋਰ ਜਹਾਨ ਦਿਸਣ ਲੱਗਦੇ ਹਨ।','ਧੁਨ ਅਖ਼ੀਰਲੀ ਗਿਣਤੀ ਤੋਂ ਅੱਗੇ ਲੈ ਜਾਂਦੀ ਹੈ।'),
+          option('two','ਦੱਸਦੇ ਹਨ ਕਿ ਪੂਰੇ ਦੋ ਜਹਾਨ ਹਨ।','ਪਹਿਲਾਂ ਦੀ ਸੂਚੀ ਦਾ ਪਸਾਰਾ ਵੇਖ।'))
       ],
       recall:ask('recall','ਪਹਿਲਾਂ ਕਿਹੜੀ ਪਉੜੀ ਵਾਰ-ਵਾਰ ਅੰਤੁ ਨਾਲ ਸ਼ੁਰੂ ਹੋਈ ਸੀ?','limits',
         option('song','ਸਤਾਈਵੀਂ ਦਾ ਦਰਵਾਜ਼ਾ ਤੇ ਗਾਇਕ।','ਉਹ ਦਰ ਦੇ ਸਵਾਲ ਨਾਲ ਸ਼ੁਰੂ ਹੋਈ।'),
-        option('limits','ਚੌਵੀਵੀਂ ਵਿੱਚ ਹੱਦ ਦੀ ਭਾਲ।','ਲੋਕਾਂ ਵਿਚਕਾਰ ਉਹੀ ਸਵਾਲ ਮੁੜਦਾ ਹੈ।')),
+        option('limits','ਚੌਵੀਵੀਂ ਵਿੱਚ ਹੱਦ ਦੀ ਭਾਲ।','ਜਹਾਨਾਂ ਵਿਚਕਾਰ ਉਹੀ ਸਵਾਲ ਮੁੜਦਾ ਹੈ।')),
       reflection:'ਨੇੜਿਓਂ ਵੇਖਣ ਉੱਤੇ ਕਦੋਂ ਕੋਈ ਚੀਜ਼ ਹੋਰ ਵੱਡੀ ਲੱਗੀ?'
     },
     {
@@ -140,7 +140,7 @@ export const truth:Objective = {
       goal:'Hear the relationship between Hukam and action.',
       misconception:'The language of Hukam leaves no place for action.',
       scene:'One person in your reading group says, “If everything is within Hukam, why talk about doing anything?” You divide a line in two and take a half each.',
-      explanation:'In the realm of truth the pauri takes in worlds of many forms. Listen to the answering rhythm of ਜਿਵ ਜਿਵ and ਤਿਵੈ ਤਿਵ. As the divine ordering, Hukam, so the activity. The line brings Hukam and action together.',
+      explanation:'In the realm of truth the pauri takes in worlds of many forms. Listen to the answering rhythm of ਜਿਵ ਜਿਵ and ਤਿਵੈ ਤਿਵ. What happens in creation follows Hukam, the divine order. The line brings Hukam and action together.',
       exercises:[
         ask('words','Which words answer ਜਿਵ ਜਿਵ ਹੁਕਮੁ?','action',
           option('action','ਤਿਵੈ ਤਿਵ ਕਾਰ','The second half answers with activity.'),
@@ -180,7 +180,7 @@ export const truth:Objective = {
       goal:'ਹੁਕਮ ਤੇ ਕਾਰ ਦਾ ਰਿਸ਼ਤਾ ਸੁਣੋ।',
       misconception:'ਹੁਕਮ ਦੀ ਗੱਲ ਵਿੱਚ ਕੰਮ ਕਰਨ ਦੀ ਥਾਂ ਨਹੀਂ।',
       scene:'ਨਾਲ ਪੜ੍ਹਦਿਆਂ ਕਿਸੇ ਆਖਿਆ, “ਸਭ ਹੁਕਮ ਵਿੱਚ ਹੈ ਤਾਂ ਕੁਝ ਕਰਨ ਦੀ ਗੱਲ ਕਿਉਂ?” ਤੁਸੀਂ ਇੱਕ ਪੰਕਤੀ ਅੱਧੀ-ਅੱਧੀ ਵੰਡ ਕੇ ਪੜ੍ਹਦੇ ਹੋ।',
-      explanation:'ਸਚ ਖੰਡ ਵਿੱਚ ਕਈ ਲੋਕ ਤੇ ਰੂਪ ਆਉਂਦੇ ਹਨ। ਜਿਵ ਜਿਵ ਤੇ ਤਿਵੈ ਤਿਵ ਦੀ ਜਵਾਬ ਦਿੰਦੀ ਲੈਅ ਸੁਣੋ। ਜਿਹੋ ਜਿਹਾ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਉਹੋ ਜਿਹੀ ਕਾਰ। ਪੰਕਤੀ ਹੁਕਮ ਤੇ ਕਾਰ ਨੂੰ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ।',
+      explanation:'ਸਚ ਖੰਡ ਵਿੱਚ ਕਈ ਜਹਾਨ ਤੇ ਰੂਪ ਆਉਂਦੇ ਹਨ। ਜਿਵ ਜਿਵ ਤੇ ਤਿਵੈ ਤਿਵ ਦੀ ਜਵਾਬ ਦਿੰਦੀ ਲੈਅ ਸੁਣੋ। ਜਿਹੋ ਜਿਹਾ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਉਹੋ ਜਿਹੀ ਕਾਰ। ਪੰਕਤੀ ਹੁਕਮ ਤੇ ਕਾਰ ਨੂੰ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ।',
       exercises:[
         ask('words','ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਦਾ ਜਵਾਬ ਕਿਹੜੇ ਬੋਲਾਂ ਵਿੱਚ ਹੈ?','action',
           option('action','ਤਿਵੈ ਤਿਵ ਕਾਰ','ਦੂਜੇ ਹਿੱਸੇ ਵਿੱਚ ਕਾਰ ਨਾਲ ਜਵਾਬ ਆਇਆ।'),

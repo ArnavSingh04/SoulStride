@@ -202,7 +202,7 @@ export const strength:Objective = {
       goal:'Find the thread between strength and joy in Karam Khand.',
       misconception:'The heroes and the devotees belong to unrelated stories.',
       scene:'Two family members choose a line to linger over. One chooses the great heroes. The other chooses devotees in joy. What would they hear reading their choices together?',
-      explanation:'The lines on heroes describe fullness of divine presence. Again a mind where the One dwells. Finally the devotees rejoice with the True One in mind. In this reading of the realm of grace, the images of strength and joy share a centre.',
+      explanation:'The lines on heroes describe fullness of divine presence. Then we hear of the mind where the One dwells. Finally the devotees rejoice with the True One in mind. In this reading of the realm of grace, the images of strength and joy share a centre.',
       exercises:[
         ask('words','Which phrase gives the closing image of the True One in mind?','true',
           option('heroes','ਤਿਥੈ ਜੋਧ ਮਹਾਬਲ ਸੂਰ','These are the heroes near the start.'),

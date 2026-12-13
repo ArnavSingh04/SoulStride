@@ -100,7 +100,7 @@ export const shape:Objective = {
       goal:'जानने के आनंद से भीतर के सँवरने तक का मोड़ देखो।',
       misconception:'एक बार समझ गया तो अब कुछ सँवरना बाक़ी नहीं।',
       scene:'रिकॉर्डिंग सुनते ही राग पहचान लिया। अगले दिन टोली के साथ गाया। अपनी आवाज़ कहाँ मिलानी है यह सुनने में अलग ही ध्यान लगा।',
-      explanation:'ज्ञान खंड में तेज़ ज्ञान के साथ नाद और आनंद हैं। फिर सरम खंड आता है, जिसे यहाँ मेहनत के क्षेत्र की तरह समझते हैं। अब बहुत सुंदर रूप गढ़ने का चित्र है।',
+      explanation:'ज्ञान खंड में ज्ञान का प्रकाश है, साथ में नाद और आनंद। फिर सरम खंड आता है, जिसे यहाँ मेहनत के क्षेत्र की तरह समझते हैं। अब बहुत सुंदर रूप गढ़ने का चित्र है।',
       exercises:[
         ask('words','शुरू की दो पंक्तियों में ख़ुशी वाला शब्द कौन सा है?','joy',
           option('joy','ਅਨੰਦੁ','ज्ञान के साथ नाद और आनंद हैं।'),
@@ -149,7 +149,7 @@ export const shape:Objective = {
           option('empty','“If I can’t explain it, I probably learnt nothing.”','A limit in words tells you little about what changed.'),
           option('practice','“I notice sooner when someone needs a break. There’s more I can’t explain yet.”','One change can be named without claiming the whole experience.'))
       ],
-      recall:ask('recall','Where does the pauri return after that pause?','mind',
+      recall:ask('recall','After describing the limits of words, what does the pauri return to?','mind',
         option('mind','To the shaping of attention and understanding.','Find ਸੁਰਤਿ and ਬੁਧਿ in one line.'),
         option('joy','To the opening sounds of delight.','They come before Saram Khand.')),
       reflection:'What small change could you describe more easily than a whole experience?'
@@ -169,7 +169,7 @@ export const shape:Objective = {
           option('practice','“अब जल्दी दिखता है कि किसे आराम चाहिए। और भी है जो अभी कह नहीं सकता।”','एक बदलाव कहने से पूरे अनुभव का दावा नहीं होता।'),
           option('empty','“बता नहीं सकता तो कुछ सीखा ही नहीं होगा।”','शब्दों की सीमा से क्या बदला इसका पता कहाँ चलता है?'))
       ],
-      recall:ask('recall','ठहराव के बाद पउड़ी कहाँ लौटती है?','mind',
+      recall:ask('recall','शब्दों की सीमा बताने के बाद पौड़ी किस बात पर लौटती है?','mind',
         option('joy','शुरू के आनंद भरे नाद पर।','वे सरम खंड से पहले आए।'),
         option('mind','ध्यान और समझ के गढ़े जाने पर।','एक पंक्ति में ਸੁਰਤਿ और ਬੁਧਿ देखें।')),
       reflection:'किस छोटे बदलाव का वर्णन पूरे अनुभव से आसान होगा?'
@@ -189,7 +189,7 @@ export const shape:Objective = {
           option('empty','“ਦੱਸ ਨਹੀਂ ਸਕਦਾ ਤਾਂ ਕੁਝ ਸਿੱਖਿਆ ਹੀ ਨਹੀਂ ਹੋਣਾ।”','ਸ਼ਬਦਾਂ ਦੀ ਹੱਦ ਤੋਂ ਕੀ ਬਦਲਿਆ ਇਹ ਕਿੱਥੇ ਪਤਾ ਲੱਗਦਾ ਹੈ?'),
           option('practice','“ਹੁਣ ਛੇਤੀ ਦਿਸਦਾ ਹੈ ਕਿ ਕਿਹਨੂੰ ਆਰਾਮ ਚਾਹੀਦਾ ਹੈ। ਹੋਰ ਵੀ ਹੈ ਜੋ ਅਜੇ ਆਖ ਨਹੀਂ ਸਕਦਾ।”','ਇੱਕ ਬਦਲਾਅ ਦੱਸਣ ਨਾਲ ਸਾਰੇ ਅਨੁਭਵ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਹੁੰਦਾ।'))
       ],
-      recall:ask('recall','ਠਹਿਰਾਅ ਮਗਰੋਂ ਪਉੜੀ ਕਿੱਥੇ ਪਰਤਦੀ ਹੈ?','mind',
+      recall:ask('recall','ਸ਼ਬਦਾਂ ਦੀ ਹੱਦ ਦੱਸਣ ਮਗਰੋਂ ਪਉੜੀ ਕਿਹੜੀ ਗੱਲ ਵੱਲ ਪਰਤਦੀ ਹੈ?','mind',
         option('mind','ਧਿਆਨ ਤੇ ਸਮਝ ਦੇ ਘੜੇ ਜਾਣ ਵੱਲ।','ਇੱਕ ਪੰਕਤੀ ਵਿੱਚ ਸੁਰਤਿ ਤੇ ਬੁਧਿ ਵੇਖੋ।'),
         option('joy','ਸ਼ੁਰੂ ਦੇ ਅਨੰਦ ਭਰੇ ਨਾਦ ਵੱਲ।','ਉਹ ਸਰਮ ਖੰਡ ਤੋਂ ਪਹਿਲਾਂ ਆਏ।')),
       reflection:'ਕਿਹੜੇ ਨਿੱਕੇ ਬਦਲਾਅ ਦਾ ਵਰਣਨ ਸਾਰੇ ਅਨੁਭਵ ਤੋਂ ਸੌਖਾ ਹੋਵੇਗਾ?'
