@@ -19,9 +19,12 @@ import {assess} from './validation';
 
 // Sydney catalog 20261211204013 on-demand, USD nanodollars per token.
 // Lite VE26ZEBZ95PNKV6H + 8QD3UNYB3WE6E2YA, Pro GYXPG7Q84HT36QA9 + 87XC7TRUVX2ECEK7.
+// Qwen standard S6S262W8M2584SQV + CTDGQ966MVU9K297. Per-token rates are
+// the same for bedrock-runtime and bedrock-mantle. Round both rates up.
 const options={
   lite:{modelId:'amazon.nova-lite-v1:0',input:63,output:252},
-  pro:{modelId:'amazon.nova-pro-v1:0',input:840,output:3360}
+  pro:{modelId:'amazon.nova-pro-v1:0',input:840,output:3360},
+  qwen:{modelId:'qwen.qwen3-235b-a22b-2507-v1:0',input:227,output:907}
 };
 const ceiling=550000;
 const env=process.env;
@@ -104,10 +107,21 @@ async function main(){
           output.record(row);console.log(JSON.stringify(row));continue;
         }
         const modelStart=Date.now();
-        const generated=await aws.send(new ConverseCommand({...prompt(req,evidence),modelId:rate.modelId}),
+        const request={...prompt(req,evidence),modelId:rate.modelId};
+        if(which==='qwen'){
+          // Client tools are supported. Forced tool selection varies by
+          // model. Require a single call in the response, without retries.
+          request.toolConfig={tools:request.toolConfig!.tools,toolChoice:{auto:{}}};
+          request.system=[{text:request.system![0].text!+
+            '\nRespond only with one call of reply. Use the exact requested fields. No extra text, explanation, reasoning or code.'}];
+        }
+        const generated=await aws.send(new ConverseCommand(request),
           {abortSignal:AbortSignal.timeout(26000)});
         const modelMs=Date.now()-modelStart;
         const result=completion(generated,req);
+        if(which==='qwen'&&result.complete&&generated.output?.message?.content?.some(b=>!b.toolUse&&b.text?.trim()!=='')){
+          result.complete=false;result.issue='invalid_shape';
+        }
         const charge=price(result.input,result.output,embedding);
         spent+=charge;
         const checked=assess(result,evidence,req,false);
