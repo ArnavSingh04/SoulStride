@@ -47,10 +47,10 @@ export const hunger:Chapter={
         ['more',['Could I have some more?','थोड़ा और मिलेगा?','ਥੋੜ੍ਹਾ ਹੋਰ ਮਿਲੇਗਾ?'],
           ['He may bring more dal.','वे और दाल ला सकते हैं।','ਉਹ ਹੋਰ ਦਾਲ ਲਿਆ ਸਕਦੇ ਹਨ।']],
         ['story',['Will you tell me a story?','कहानी सुनाओगे?','ਕਹਾਣੀ ਸੁਣਾਓਗੇ?'],
-          ['Now he knows what you meant by more.','अब उन्हें पता है और किस चीज़ का था।','ਹੁਣ ਉਹਨਾਂ ਨੂੰ ਪਤਾ ਹੈ ਹੋਰ ਕਿਸ ਚੀਜ਼ ਦਾ ਸੀ।']],
+          ['Now he knows you miss the story.','अब उन्हें पता है कि कहानी की कमी लगी।','ਹੁਣ ਉਹਨਾਂ ਨੂੰ ਪਤਾ ਹੈ ਕਿ ਕਹਾਣੀ ਦੀ ਘਾਟ ਲੱਗੀ।']],
         ['time',['Can I sit a bit longer?','थोड़ी देर और बैठूँ?','ਥੋੜ੍ਹਾ ਚਿਰ ਹੋਰ ਬਹਾਂ?'],
           ['Sitting longer leaves the story unspoken.','बैठने से कहानी की बात छूट गई।','ਬੈਠਣ ਤੋਂ ਕਹਾਣੀ ਦੀ ਗੱਲ ਰਹਿ ਗਈ।']]],
-      reflection:['When might more mean more time together?','कब और का मतलब साथ में ज़्यादा समय होगा?','ਹੋਰ ਦਾ ਭਾਵ ਕਦੋਂ ਸਾਥ ਦਾ ਵੇਲਾ ਹੋ ਸਕਦਾ ਹੈ?']
+      reflection:['When would you like a little more time together?','कब तुम्हें साथ में थोड़ा और समय चाहिए होता है?','ਕਦੋਂ ਤੁਹਾਨੂੰ ਇਕੱਠੇ ਥੋੜ੍ਹਾ ਹੋਰ ਵੇਲਾ ਚਾਹੀਦਾ ਹੈ?']
     },
     teen:{
       title:['Four corners of the hall','हॉल के चार कोने','ਹਾਲ ਦੇ ਚਾਰੇ ਕੋਨੇ'],

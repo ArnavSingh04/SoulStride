@@ -47,7 +47,7 @@ export const moment:Chapter={
         ['more',['Try to fit in two lines.','दो पंक्तियाँ जल्दी कहूँ।','ਦੋ ਤੁਕਾਂ ਛੇਤੀ ਆਖਾਂ।'],
           ['Two is more. What might you miss in a rush?','दो ज़्यादा हैं। जल्दी में क्या छूटेगा?','ਦੋ ਵੱਧ ਹਨ। ਕਾਹਲੀ ਵਿਚ ਕੀ ਰਹਿ ਜਾਵੇਗਾ?']],
         ['listen',['Say one and hear each word.','एक कहूँ और हर शब्द सुनूँ।','ਇਕ ਆਖਾਂ ਤੇ ਹਰ ਲਫ਼ਜ਼ ਸੁਣਾਂ।'],
-          ['You gave the words your attention.','तुमने शब्दों को ध्यान दिया।','ਤੁਸੀਂ ਲਫ਼ਜ਼ ਧਿਆਨ ਨਾਲ ਸੁਣੇ।']],
+          ['You gave the words your attention.','तुमने हर शब्द ध्यान से सुना।','ਤੁਸੀਂ ਲਫ਼ਜ਼ ਧਿਆਨ ਨਾਲ ਸੁਣੇ।']],
         ['save',['Save it all for tonight.','सारा शाम को पढ़ूँ।','ਸਾਰਾ ਸ਼ਾਮ ਨੂੰ ਪੜ੍ਹਾਂ।'],
           ['Tonight is good too. What space is here now?','शाम भी अच्छी है। अभी कितनी जगह है?','ਸ਼ਾਮ ਵੀ ਚੰਗੀ ਹੈ। ਹੁਣ ਕਿੰਨੀ ਥਾਂ ਹੈ?']]],
       reflection:['Which sound would you like to hear again?','कौन सी ध्वनि फिर सुनना चाहोगे?','ਕਿਹੜੀ ਆਵਾਜ਼ ਫੇਰ ਸੁਣਨੀ ਚਾਹੋਗੇ?']
@@ -67,11 +67,11 @@ export const moment:Chapter={
     },
     young:{
       title:['A gap between trains','दो रेलों के बीच','ਦੋ ਗੱਡੀਆਂ ਵਿਚਕਾਰ'],
-      scene:['During a long commute you race through a recording to finish before changing trains. At the platform you can recall the speed setting better than the shabad.','लंबे सफ़र में गाड़ी बदलने से पहले शबद तेज़ चलाकर पूरा किया। उतरकर बोल से ज़्यादा उसकी रफ़्तार याद है।','ਲੰਮੇ ਸਫ਼ਰ ਵਿਚ ਗੱਡੀ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਤੇਜ਼ ਚਲਾ ਕੇ ਪੂਰਾ ਕੀਤਾ। ਉਤਰ ਕੇ ਬੋਲਾਂ ਨਾਲੋਂ ਵੱਧ ਉਹਦੀ ਰਫ਼ਤਾਰ ਚੇਤੇ ਹੈ।'],
+      scene:['During a long commute you race through a recording to finish before changing trains. At the platform you can recall the speed setting better than the shabad.','लंबे सफ़र में गाड़ी बदलने से पहले शबद तेज़ चलाकर पूरा किया। उतरकर बोलों से ज़्यादा उसकी रफ़्तार याद है।','ਲੰਮੇ ਸਫ਼ਰ ਵਿਚ ਗੱਡੀ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਤੇਜ਼ ਚਲਾ ਕੇ ਪੂਰਾ ਕੀਤਾ। ਉਤਰ ਕੇ ਬੋਲਾਂ ਨਾਲੋਂ ਵੱਧ ਉਹਦੀ ਰਫ਼ਤਾਰ ਚੇਤੇ ਹੈ।'],
       explanation:['The pause asks where attention settles. One instant with Naam offers another way to think about completing a track.','टेक पूछती है ध्यान कहाँ टिका। नाम का एक पल सोचने देता है कि पूरा सुनने का क्या मतलब हुआ।','ਟੇਕ ਪੁੱਛਦੀ ਹੈ ਧਿਆਨ ਕਿੱਥੇ ਟਿਕਿਆ। ਨਾਮ ਦਾ ਇਕ ਪਲ ਸੋਚਣ ਦਿੰਦਾ ਹੈ ਕਿ ਪੂਰਾ ਸੁਣਨ ਦਾ ਕੀ ਮਤਲਬ ਹੋਇਆ।'],
       decision:[['When seated again, what would bring the pause into focus?','फिर बैठकर टेक पर ध्यान कैसे लाएँ?','ਫੇਰ ਬੈਠ ਕੇ ਟੇਕ ਵੱਲ ਧਿਆਨ ਕਿਵੇਂ ਲਿਆਓਗੇ?'],'return',
         ['sort',['Put shorter tracks first.','छोटे शबद पहले लगाऊँ।','ਛੋਟੇ ਸ਼ਬਦ ਪਹਿਲਾਂ ਲਾਵਾਂ।'],
-          ['That changes what fits. How will you listen?','इससे समय में बैठेंगे। सुनेंगे कैसे?','ਇਸ ਨਾਲ ਵੇਲੇ ਵਿਚ ਆ ਜਾਣਗੇ। ਸੁਣੋਗੇ ਕਿਵੇਂ?']],
+          ['That changes what fits. How will you listen?','इससे समय तो बचेगा। सुनेंगे कैसे?','ਇਸ ਨਾਲ ਵੇਲਾ ਤਾਂ ਬਚੇਗਾ। ਸੁਣੋਗੇ ਕਿਵੇਂ?']],
         ['mark',['Note the finish time.','पूरा होने का समय लिखूँ।','ਪੂਰਾ ਹੋਣ ਦਾ ਵੇਲਾ ਲਿਖਾਂ।'],
           ['That tracks duration alone.','इससे बस अवधि मिली।','ਇਸ ਤੋਂ ਬਸ ਸਮਾਂ ਮਿਲਿਆ।']],
         ['return',['Replay it and follow the words.','टेक फिर सुनकर बोलों पर ध्यान दूँ।','ਟੇਕ ਫੇਰ ਸੁਣ ਕੇ ਬੋਲਾਂ ਵੱਲ ਧਿਆਨ ਦਿਆਂ।'],

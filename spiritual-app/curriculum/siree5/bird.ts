@@ -13,7 +13,7 @@ export const bird:Chapter={
   notice:[['Read the first line past the word for sweet. What taste arises?','पहली पंक्ति में मीठे से आगे पढ़ें। कैसा स्वाद आया?','ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਮਿੱਠੇ ਤੋਂ ਅੱਗੇ ਪੜ੍ਹੋ। ਕਿਹੋ ਜਿਹਾ ਸੁਆਦ ਆਇਆ?'],'bitter',
     ['more',['Sweeter still','और मीठा','ਹੋਰ ਮਿੱਠਾ'],
       ['Sweet describes the first expectation. Look beyond the eating.','मीठा पहली उम्मीद है। खाने के आगे देखें।','ਮਿੱਠਾ ਪਹਿਲੀ ਆਸ ਹੈ। ਖਾਣ ਤੋਂ ਅੱਗੇ ਵੇਖੋ।']],
-    ['bitter',['Bitter','कड़वा','ਕੌੜਾ'],
+    ['bitter',['A bitter taste','कड़वा स्वाद','ਕੌੜਾ ਸੁਆਦ'],
       ['Kaurraa changes our reading of the first taste.','कउड़ा से पहले स्वाद का भाव बदला।','ਕਉੜਾ ਤੋਂ ਪਹਿਲੇ ਸੁਆਦ ਦਾ ਭਾਵ ਬਦਲਿਆ।']],
     ['none',['No taste left','कोई स्वाद नहीं','ਕੋਈ ਸੁਆਦ ਨਹੀਂ'],
       ['The line names a second taste quite clearly.','दूसरा स्वाद साफ़ कहा है।','ਦੂਜਾ ਸੁਆਦ ਸਾਫ਼ ਆਖਿਆ ਹੈ।']]],
@@ -36,11 +36,11 @@ export const bird:Chapter={
       ['Friends appear before the pause. Listen for laag.','मित्र टेक से पहले हैं। लागु सुनें।','ਮਿੱਤਰ ਟੇਕ ਤੋਂ ਪਹਿਲਾਂ ਹਨ। ਲਾਗੁ ਸੁਣੋ।']],
     ['serve',['Serving the True Guru','सतिगुरु की सेवा','ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ'],
       ['The call to service gives the mind a direction amid passing things.','बीतती चीज़ों में सेवा के बुलावे ने दिशा दी।','ਬੀਤਦੀਆਂ ਚੀਜ਼ਾਂ ਵਿਚ ਸੇਵਾ ਦੇ ਸੱਦੇ ਨੇ ਪਾਸਾ ਦਿੱਤਾ।']],
-    ['way',['Searching every direction','सभी दिशा में खोजना','ਸਭ ਪਾਸੇ ਲੱਭਣਾ'],
+    ['way',['Searching every direction','सभी दिशाओं में खोजना','ਸਭ ਪਾਸੇ ਲੱਭਣਾ'],
       ['The restless running comes after the pause.','बेचैन दौड़ टेक के बाद है।','ਬੇਚੈਨ ਦੌੜ ਟੇਕ ਮਗਰੋਂ ਹੈ।']]],
   stories:{
     child:{
-      title:['The shiny sticker book','चमकीली किताब','ਚਮਕੀਲੀ ਕਿਤਾਬ'],
+      title:['The last pencil','आख़िरी पेंसिल','ਅਖੀਰਲੀ ਪੈਨਸਿਲ'],
       scene:['You trade a pencil for a shiny sticker. You like it so much you want another. Only one pencil is left and drawing time starts soon.','एक पेंसिल के बदले चमकीली पर्ची ली। इतनी अच्छी लगी कि एक और चाहिए। आख़िरी पेंसिल बची है और चित्र बनाने का समय आ रहा है।','ਇਕ ਪੈਨਸਿਲ ਵੱਟੇ ਚਮਕੀਲੀ ਪਰਚੀ ਲਈ। ਐਨੀ ਚੰਗੀ ਲੱਗੀ ਕਿ ਇਕ ਹੋਰ ਚਾਹੀਦੀ ਹੈ। ਅਖੀਰਲੀ ਪੈਨਸਿਲ ਬਚੀ ਹੈ ਤੇ ਤਸਵੀਰ ਵਾਹੁਣ ਦਾ ਵੇਲਾ ਆ ਰਿਹਾ ਹੈ।'],
       explanation:['Guru Arjan Dev Ji pictures a bird drawn to grain inside a net. What else is around the shiny thing you can see?','गुरु अर्जन देव जी जाल के दाने की ओर खिंचता पक्षी दिखाते हैं। चमकती चीज़ के पास और क्या है?','ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਜਾਲ ਦੇ ਦਾਣੇ ਵੱਲ ਖਿੱਚਿਆ ਪੰਛੀ ਵਿਖਾਉਂਦੇ ਹਨ। ਚਮਕਦੀ ਚੀਜ਼ ਕੋਲ ਹੋਰ ਕੀ ਹੈ?'],
       decision:[['What might you miss if you trade again?','फिर बदलोगे तो किसकी कमी लगेगी?','ਫੇਰ ਵਟਾਓਗੇ ਤਾਂ ਕਿਸ ਦੀ ਘਾਟ ਲੱਗੇਗੀ?'],'pencil',
@@ -57,7 +57,7 @@ export const bird:Chapter={
       scene:['You send a clever reply in a group chat. Everyone laughs. Now you keep checking for more reactions even as practice begins.','टोली में मज़ेदार जवाब भेजा। सब हँसे। अभ्यास शुरू होने पर भी तुम बार बार देखते हो और किसने जवाब दिया।','ਟੋਲੀ ਵਿਚ ਮਜ਼ੇਦਾਰ ਜਵਾਬ ਭੇਜਿਆ। ਸਭ ਹੱਸੇ। ਅਭਿਆਸ ਸ਼ੁਰੂ ਹੋਣ ਤੇ ਵੀ ਤੁਸੀਂ ਮੁੜ ਮੁੜ ਵੇਖਦੇ ਹੋ ਹੋਰ ਕਿਸ ਨੇ ਜਵਾਬ ਦਿੱਤਾ।'],
       explanation:['The laugh can be lovely. Watch what happens next. In the shabad a bird of craving loses its way out.','हँसी प्यारी हो सकती है। आगे देखो क्या हुआ। शबद में तृष्णा का पक्षी निकलने का रास्ता खो देता है।','ਹਾਸਾ ਪਿਆਰਾ ਹੋ ਸਕਦਾ ਹੈ। ਅੱਗੇ ਵੇਖੋ ਕੀ ਹੋਇਆ। ਸ਼ਬਦ ਵਿਚ ਤ੍ਰਿਸ਼ਨਾ ਦਾ ਪੰਛੀ ਨਿਕਲਣ ਦਾ ਰਾਹ ਗੁਆ ਲੈਂਦਾ ਹੈ।'],
       decision:[['Which detail comes closest to being caught?','फँसने के सबसे पास कौन सी बात है?','ਫਸਣ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਕਿਹੜੀ ਗੱਲ ਹੈ?'],'stuck',
-        ['stuck',['Still checking as practice starts','अभ्यास में भी बार बार देखना','ਅਭਿਆਸ ਵਿਚ ਵੀ ਮੁੜ ਮੁੜ ਵੇਖਣਾ'],
+        ['stuck',['Checking during practice','अभ्यास में भी देखना','ਅਭਿਆਸ ਵਿਚ ਵੀ ਵੇਖਣਾ'],
           ['Your attention followed the replies past the time you meant to stop.','रुकने के समय के बाद भी ध्यान जवाबों में था।','ਰੁਕਣ ਦੇ ਵੇਲੇ ਮਗਰੋਂ ਵੀ ਧਿਆਨ ਜਵਾਬਾਂ ਵਿਚ ਸੀ।']],
         ['wit',['Thinking up a witty remark','मज़ेदार बात सोचना','ਮਜ਼ੇਦਾਰ ਗੱਲ ਸੋਚਣੀ'],
           ['Creative thought alone tells us little about being caught.','सोचने से ही फँसने का पता नहीं चला।','ਸੋਚਣ ਤੋਂ ਹੀ ਫਸਣ ਦਾ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ।']],
@@ -87,7 +87,7 @@ export const bird:Chapter={
           ['That helps plan the celebration alone.','इससे बस समारोह की योजना बनी।','ਇਸ ਤੋਂ ਬਸ ਸਮਾਗਮ ਦੀ ਯੋਜਨਾ ਬਣੀ।']],
         ['group',['Take the role with a larger team.','बड़ी टोली लेकर काम लूँ।','ਵੱਡੀ ਟੋਲੀ ਨਾਲ ਕੰਮ ਲਵਾਂ।'],
           ['Sharing may help, but the weekend is still booked.','बँटवारा मदद दे सकता है। समय फिर भी गया।','ਵੰਡ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ। ਵੇਲਾ ਫੇਰ ਵੀ ਗਿਆ।']],
-        ['time',['Arrange the visit first and protect that time.','पहले मिलने का समय तय कर बचाऊँ।','ਪਹਿਲਾਂ ਮਿਲਣ ਦਾ ਵੇਲਾ ਮਿਥ ਕੇ ਰੱਖਾਂ।'],
+        ['time',['Set a time for the visit first.','पहले मिलने का समय तय करूँ।','ਪਹਿਲਾਂ ਮਿਲਣ ਦਾ ਵੇਲਾ ਮਿਥਾਂ।'],
           ['You addressed a real cost of the repeated yes.','बार बार हाँ का एक नुक़सान सँभाला।','ਮੁੜ ਮੁੜ ਹਾਂ ਦਾ ਇਕ ਨੁਕਸਾਨ ਸੰਭਾਲਿਆ।']]],
       reflection:['What could you offer without taking the lead?','अगुआई लिए बिना क्या दे सकते हैं?','ਅਗਵਾਈ ਲਏ ਬਿਨਾਂ ਕੀ ਦੇ ਸਕਦੇ ਹੋ?']
     }

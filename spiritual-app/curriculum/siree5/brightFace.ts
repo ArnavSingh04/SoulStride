@@ -7,7 +7,7 @@ export const brightFace:Chapter={
   vocabulary:[
     ['within',['antar','अंतरि','ਅੰਤਰਿ'],['Within','भीतर','ਅੰਦਰ']],
     ['face',['mukh aoojalaa','मुखु ऊजला','ਮੁਖੁ ਊਜਲਾ'],['A radiant face, honour','उजला मुख, सम्मान','ਉੱਜਲਾ ਮੂੰਹ, ਮਾਣ']],
-    ['pride',['abhimaan','अभिमानु','ਅਭਿਮਾਨੁ'],['Pride in oneself','अपने पर घमंड','ਆਪਣੇ ਉੱਤੇ ਮਾਣ ਦਾ ਗੁਮਾਨ']],
+    ['pride',['abhimaan','अभिमानु','ਅਭਿਮਾਨੁ'],['Pride in oneself','अपने पर घमंड','ਆਪਣੇ ਉੱਤੇ ਘੁਮੰਡ']],
     ['virtue',['gun','गुण','ਗੁਣ'],['Good qualities','अच्छे गुण','ਚੰਗੇ ਗੁਣ']]
   ],
   notice:[['Where does the light shine just before the first bright face?','पहले उजले मुख के ठीक पहले जोत कहाँ चमकी?','ਪਹਿਲੇ ਉੱਜਲੇ ਮੁਖ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਜੋਤ ਕਿੱਥੇ ਚਮਕੀ?'],'within',
@@ -84,8 +84,8 @@ export const brightFace:Chapter={
       explanation:['The pause values service to the Guru. The image of honour can send us looking for work that continues when smiles and visitors disappear.','टेक गुरु की सेवा का मान रखती है। उजले मुख का चित्र याद दिला सकता है कि मेहमानों के बाद भी काम होता है।','ਟੇਕ ਗੁਰੂ ਦੀ ਸੇਵਾ ਦਾ ਮਾਣ ਰੱਖਦੀ ਹੈ। ਉੱਜਲੇ ਮੁਖ ਦਾ ਚਿੱਤਰ ਚੇਤੇ ਕਰਾ ਸਕਦਾ ਹੈ ਕਿ ਮਹਿਮਾਨਾਂ ਮਗਰੋਂ ਵੀ ਕੰਮ ਹੁੰਦਾ ਹੈ।'],
       decision:[['What could lighten the load right now?','अभी बोझ कैसे घटाएँगे?','ਹੁਣੇ ਭਾਰ ਕਿਵੇਂ ਘਟਾਓਗੇ?'],'share',
         ['repeat',['Pass along every compliment.','सारी तारीफ़ सुना दूँ।','ਸਾਰੀ ਸਿਫ਼ਤ ਸੁਣਾ ਦਿਆਂ।'],
-          ['Kind words may matter. The work still remains.','बोल अच्छे हैं। काम बाकी है।','ਬੋਲ ਚੰਗੇ ਹਨ। ਕੰਮ ਬਾਕੀ ਹੈ।']],
-        ['share',['Offer to wash up.','मैं बर्तन धो दूँ?','ਭਾਂਡੇ ਧੋਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਾਂ।'],
+          ['Those words may be welcome. What work remains?','बोल अच्छे हैं। काम बाकी है।','ਬੋਲ ਚੰਗੇ ਹਨ। ਕੰਮ ਬਾਕੀ ਹੈ।']],
+        ['share',['Offer to wash up.','बर्तन धोने की पेशकश करूँ।','ਭਾਂਡੇ ਧੋਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਾਂ।'],
           ['The offer takes on some of the work.','पेशकश ने काम बाँटा।','ਪੇਸ਼ਕਸ਼ ਨੇ ਕੰਮ ਵੰਡਿਆ।']],
         ['plan',['Invite fewer guests next time.','अगली बार कम लोग बुलाऊँ।','ਅਗਲੀ ਵਾਰ ਘੱਟ ਲੋਕ ਸੱਦਾਂ।'],
           ['Planning helps later. What about tonight?','योजना आगे काम आएगी। आज रात का क्या?','ਯੋਜਨਾ ਅੱਗੇ ਕੰਮ ਆਵੇਗੀ। ਅੱਜ ਰਾਤ ਦਾ ਕੀ?']]],

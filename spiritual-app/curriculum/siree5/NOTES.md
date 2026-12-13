@@ -32,7 +32,7 @@ Each objective follows one complete shabad, including the heading and the marked
 
 ## 78 · group.QNL · 1814–1828
 
-`siree.78` spans `sg.44.UFA3` to `sg.45.F1F7`. Heading 1814. Read lasting help at the pause (1818–1819) against public acclaim and Maya’s fading colour (1820–1821). After Har in the heart, dust, setting self aside and the cooling of ego’s fever open a way to service (1822–1827). The jewel is received, not purchased. These images invite humility without erasing contributions, tolerating harm or assigning spiritual rank.
+`siree.78` spans `sg.44.UFA3` to `sg.45.F1F7`. Heading 1814. Read lasting help at the pause (1818–1819) against public acclaim and Maya’s fading colour (1820–1821). After Har in the heart, dust, setting self aside and the cooling of ego’s fever open a way to service (1822–1827). The jewel is received as a gift. These images invite humility without erasing contributions, tolerating harm or assigning spiritual rank.
 
 ## 79 · group.2KY · 1829–1843
 
@@ -64,7 +64,7 @@ Each objective follows one complete shabad, including the heading and the marked
 
 ## 86 · group.MLH · 1942–1956
 
-`siree.86` spans `sg.48.50LN` to `sg.48.VZEP`. Heading 1942. The Guru’s instruction and grace open the shabad. The pause calls for service and remembrance even for an instant (1946–1947). After praise, disciplines and the dust of the holy comes a question about concealed acts (1952), answered by presence everywhere (1953). Repeated forms of truth shape the closing stanza. Explore integrity in private without teaching fear of surveillance or encouraging disclosure of private matters.
+`siree.86` spans `sg.48.50LN` to `sg.48.VZEP`. Heading 1942. The Guru’s instruction and grace open the shabad. The pause calls for service and remembrance without a moment of forgetting (1946–1947). After praise, disciplines and the dust of the holy comes a question about concealed acts (1952), answered by presence everywhere (1953). Repeated forms of truth shape the closing stanza. Explore integrity in private without teaching fear of surveillance or encouraging disclosure of private matters.
 
 ## 87 · group.MPA · 1957–1967
 

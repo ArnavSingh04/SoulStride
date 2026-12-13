@@ -32,11 +32,11 @@ export const twoSounds:Chapter={
     ['other',['Who sang it better today?','आज किसने अच्छा गाया?','ਅੱਜ ਕਿਸ ਨੇ ਚੰਗਾ ਗਾਇਆ?'],
       ['Comparing voices cannot reveal another heart.','स्वर मिलाने से दूसरे का मन नहीं दिखता।','ਸੁਰ ਮਿਲਾਉਣ ਨਾਲ ਦੂਜੇ ਦਾ ਮਨ ਨਹੀਂ ਦਿੱਸਦਾ।']]],
   recall:[['Later the Giver is described as one. For whom?','आगे दाता एक बताया है। किसके लिए?','ਅੱਗੇ ਦਾਤਾ ਇਕ ਦੱਸਿਆ ਹੈ। ਕਿਸ ਲਈ?'],'all',
-    ['few',['Those with knowledge','ज्ञान पाने वालों के लिए','ਗਿਆਨ ਪਾਉਣ ਵਾਲਿਆਂ ਲਈ'],
+    ['few',['Those with wisdom','ज्ञानियों के लिए','ਗਿਆਨੀਆਂ ਲਈ'],
       ['Knowledge arises in the opening. Look for sabhanaa.','ज्ञान शुरुआत में उपजा। सभना खोजें।','ਗਿਆਨ ਸ਼ੁਰੂ ਵਿਚ ਉਪਜਿਆ। ਸਭਨਾ ਲੱਭੋ।']],
-    ['leader',['Those called foremost','श्रेष्ठ कहलाने वालों के लिए','ਮੁੱਖ ਅਖਵਾਉਣ ਵਾਲਿਆਂ ਲਈ'],
-      ['That description frames the shabad. Here the scope is wider.','श्रेष्ठ आरंभ और अंत में है। यहाँ दायरा बड़ा है।','ਮੁੱਖ ਸ਼ੁਰੂ ਤੇ ਅੰਤ ਵਿਚ ਹੈ। ਇੱਥੇ ਘੇਰਾ ਵੱਡਾ ਹੈ।']],
-    ['all',['Everyone','सबके लिए','ਸਭ ਲਈ'],
+    ['leader',['Those who lead','अगुओं के लिए','ਆਗੂਆਂ ਲਈ'],
+      ['That description frames the shabad. Here the scope is wider.','परधान शुरू और अंत में है। यहाँ दायरा बड़ा है।','ਮੁੱਖ ਸ਼ੁਰੂ ਤੇ ਅੰਤ ਵਿਚ ਹੈ। ਇੱਥੇ ਘੇਰਾ ਵੱਡਾ ਹੈ।']],
+    ['all',['Every one of us','सभी लोगों के लिए','ਸਾਰੇ ਜੀਆਂ ਲਈ'],
       ['Sabhanaa daataa keeps everyone in view.','सभना दाता में सब आ गए।','ਸਭਨਾ ਦਾਤਾ ਵਿਚ ਸਭ ਆ ਗਏ।']]],
   stories:{
     child:{

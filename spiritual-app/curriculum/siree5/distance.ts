@@ -32,11 +32,11 @@ export const distance:Chapter={
     ['count',['Measure the noise at rush hour.','भीड़ के समय शोर नापें।','ਭੀੜ ਵੇਲੇ ਰੌਲਾ ਮਾਪੀਏ।'],
       ['That measures noise alone.','इससे बस शोर नपा।','ਇਸ ਤੋਂ ਬਸ ਰੌਲਾ ਮਾਪਿਆ।']]],
   recall:[['What does the closing prayer ask never to forget?','अंत की प्रार्थना में क्या कभी न भूलने की माँग है?','ਅੰਤ ਦੀ ਬੇਨਤੀ ਵਿਚ ਕੀ ਕਦੇ ਨਾ ਭੁੱਲਣ ਦੀ ਮੰਗ ਹੈ?'],'name',
-    ['wealth',['The wealth received','मिला हुआ धन','ਮਿਲਿਆ ਹੋਇਆ ਧਨ'],
+    ['wealth',['Wealth','धन दौलत','ਧਨ ਦੌਲਤ'],
       ['Wealth comes in the first line among gifts.','धन पहली पंक्ति में देन में है।','ਧਨ ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਦਾਤਾਂ ਵਿਚ ਹੈ।']],
-    ['name',['Naam','नाम','ਨਾਮ'],
+    ['name',['Har’s Naam','हरि का नाम','ਹਰਿ ਦਾ ਨਾਮ'],
       ['Read naam na veesrau as a plea for grace.','नामु न वीसरउ कृपा की विनती है।','ਨਾਮੁ ਨ ਵੀਸਰਉ ਮਿਹਰ ਦੀ ਬੇਨਤੀ ਹੈ।']],
-    ['fear',['The fear of death','मृत्यु का भय','ਮੌਤ ਦਾ ਡਰ'],
+    ['fear',['Fear of death','मृत्यु का भय','ਮੌਤ ਦਾ ਡਰ'],
       ['Fear appears a line earlier. Read to the end.','भय एक पंक्ति पहले है। अंत तक पढ़ें।','ਡਰ ਇਕ ਤੁਕ ਪਹਿਲਾਂ ਹੈ। ਅੰਤ ਤਕ ਪੜ੍ਹੋ।']]],
   stories:{
     child:{

@@ -67,7 +67,7 @@ export const unseen:Chapter={
     },
     young:{
       title:['The empty studio','खाली कमरा','ਖਾਲੀ ਕਮਰਾ'],
-      scene:['You used a shared studio for a full hour. It is empty when you leave. The next booking starts later. Your record says you used half an hour.','साझा कमरा एक घंटा लिया और इस्तेमाल किया। जाते समय कोई नहीं। अगली बारी देर से है। हिसाब में आधा घंटा दिखा।','ਸਾਂਝਾ ਕਮਰਾ ਇਕ ਘੰਟਾ ਲਿਆ ਤੇ ਵਰਤਿਆ। ਜਾਣ ਵੇਲੇ ਕੋਈ ਨਹੀਂ। ਅਗਲੀ ਵਾਰੀ ਪਿੱਛੋਂ ਹੈ। ਹਿਸਾਬ ਵਿਚ ਅੱਧਾ ਘੰਟਾ ਦਿੱਸਿਆ।'],
+      scene:['You used a shared studio for a full hour. It is empty when you leave. The next booking starts later. Your record says you used half an hour.','आपने साझा कमरा पूरे एक घंटे इस्तेमाल किया। जाते समय कोई नहीं। अगली बारी देर से है। हिसाब में आधा घंटा दिखा।','ਤੁਸੀਂ ਸਾਂਝਾ ਕਮਰਾ ਪੂਰਾ ਇਕ ਘੰਟਾ ਵਰਤਿਆ। ਜਾਣ ਵੇਲੇ ਕੋਈ ਨਹੀਂ। ਅਗਲੀ ਵਾਰੀ ਪਿੱਛੋਂ ਹੈ। ਹਿਸਾਬ ਵਿਚ ਅੱਧਾ ਘੰਟਾ ਦਿੱਸਿਆ।'],
       explanation:['The question about hiding can turn an empty room into a moment of attention. What would the record say if you wrote it yourself?','छिपने का सवाल खाली कमरे में भी ध्यान दिलाता है। अगर हिसाब आप लिखते तो क्या होता?','ਲੁਕਣ ਦਾ ਸਵਾਲ ਖਾਲੀ ਕਮਰੇ ਵਿਚ ਵੀ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ। ਜੇ ਹਿਸਾਬ ਤੁਸੀਂ ਲਿਖਦੇ ਤਾਂ ਕੀ ਹੁੰਦਾ?'],
       decision:[['What would make the record match your use?','हिसाब इस्तेमाल से कैसे मिले?','ਹਿਸਾਬ ਵਰਤੋਂ ਨਾਲ ਕਿਵੇਂ ਮਿਲੇ?'],'full',
         ['less',['Book a shorter session next time.','अगली बार कम समय लूँ।','ਅਗਲੀ ਵਾਰ ਘੱਟ ਵੇਲਾ ਲਵਾਂ।'],

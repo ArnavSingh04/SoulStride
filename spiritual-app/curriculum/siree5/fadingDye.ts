@@ -7,7 +7,7 @@ export const fadingDye:Chapter={
   vocabulary:[
     ['help',['sahaaee','सहाई','ਸਹਾਈ'],['One who helps','सहारा देने वाला','ਸਹਾਰਾ ਦੇਣ ਵਾਲਾ']],
     ['fade',['fikaa','फिका','ਫਿਕਾ'],['Pale, losing colour','फीका पड़ा','ਫਿੱਕਾ ਪਿਆ']],
-    ['dust',['renukaa','रेणुका','ਰੇਣੁਕਾ'],['A tiny speck of dust','धूल का कण','ਧੂੜ ਦਾ ਕਣ']],
+    ['dust',['renukaa','रेणुका','ਰੇਣੁਕਾ'],['A speck of dust','धूल का कण','ਧੂੜ ਦਾ ਕਣ']],
     ['fever',['haumai taap','हउमै तापु','ਹਉਮੈ ਤਾਪੁ'],['The fever of ego','अहंकार का ताप','ਹਉਮੈ ਦਾ ਤਾਪ']]
   ],
   notice:[['Just after a question about worldly honours, what fades?','दुनिया की बड़ाई के सवाल के ठीक बाद क्या फीका पड़ता है?','ਦੁਨੀਆ ਦੀ ਵਡਿਆਈ ਦੇ ਸਵਾਲ ਪਿੱਛੋਂ ਕੀ ਫਿੱਕਾ ਪੈਂਦਾ ਹੈ?'],'colour',
@@ -41,10 +41,10 @@ export const fadingDye:Chapter={
   stories:{
     child:{
       title:['The paper elephant','काग़ज़ का हाथी','ਕਾਗਜ਼ ਦਾ ਹਾਥੀ'],
-      scene:['You made the head. Nimi cut all the ears. A visitor points to the paper elephant and asks if you made it.','तुमने सिर बनाया। निम्मी ने दोनों कान काटे। कोई काग़ज़ के हाथी को देखकर पूछता है, तुमने बनाया?','ਤੁਸੀਂ ਸਿਰ ਬਣਾਇਆ। ਨਿੰਮੀ ਨੇ ਦੋਵੇਂ ਕੰਨ ਕੱਟੇ। ਕੋਈ ਕਾਗਜ਼ ਦਾ ਹਾਥੀ ਵੇਖ ਕੇ ਪੁੱਛਦਾ ਹੈ, ਤੁਸੀਂ ਬਣਾਇਆ?'],
+      scene:['You made a paper elephant’s head. Nimi cut out both ears. A visitor points to the elephant and asks if you made it.','तुमने काग़ज़ के हाथी का सिर बनाया। निम्मी ने काग़ज़ से दोनों कान बनाए। कोई हाथी देखकर पूछता है, तुमने बनाया?','ਤੁਸੀਂ ਕਾਗਜ਼ ਦੇ ਹਾਥੀ ਦਾ ਸਿਰ ਬਣਾਇਆ। ਨਿੰਮੀ ਨੇ ਕਾਗਜ਼ ਦੇ ਦੋਵੇਂ ਕੰਨ ਬਣਾਏ। ਕੋਈ ਹਾਥੀ ਵੇਖ ਕੇ ਪੁੱਛਦਾ ਹੈ, ਤੁਸੀਂ ਬਣਾਇਆ?'],
       explanation:['Guru Arjan Dev Ji gives us a picture of tiny dust and setting self aside. You can make room in your answer for Nimi.','गुरु अर्जन देव जी धूल का छोटा कण और अपना बड़प्पन छोड़ना दिखाते हैं। जवाब में निम्मी की जगह बना सकते हो।','ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਧੂੜ ਦਾ ਨਿੱਕਾ ਕਣ ਤੇ ਆਪਣਾ ਵਡੱਪਣ ਛੱਡਣਾ ਵਿਖਾਉਂਦੇ ਹਨ। ਜਵਾਬ ਵਿਚ ਨਿੰਮੀ ਦੀ ਥਾਂ ਬਣਾ ਸਕਦੇ ਹੋ।'],
       decision:[['What would show the two parts?','दोनों हिस्से कैसे बताओगे?','ਦੋਵੇਂ ਹਿੱਸੇ ਕਿਵੇਂ ਦੱਸੋਗੇ?'],'both',
-        ['both',['My head and Nimi’s ears!','सिर मेरा, कान निम्मी के!','ਸਿਰ ਮੇਰਾ, ਕੰਨ ਨਿੰਮੀ ਦੇ!'],
+        ['both',['I made the head, Nimi the ears.','सिर मैंने बनाया, कान निम्मी ने।','ਸਿਰ ਮੈਂ ਬਣਾਇਆ, ਕੰਨ ਨਿੰਮੀ ਨੇ।'],
           ['Now the visitor can see two makers.','अब दोनों बनाने वाले दिखे।','ਹੁਣ ਦੋਵੇਂ ਬਣਾਉਣ ਵਾਲੇ ਦਿੱਸੇ।']],
         ['point',['I made the bit at the front.','आगे का हिस्सा मैंने बनाया।','ਅਗਲਾ ਹਿੱਸਾ ਮੈਂ ਬਣਾਇਆ।'],
           ['True. Whose work comes after it?','सही। उसके पीछे किसका काम है?','ਸਹੀ। ਉਸ ਦੇ ਪਿੱਛੇ ਕਿਸ ਦਾ ਕੰਮ ਹੈ?']],

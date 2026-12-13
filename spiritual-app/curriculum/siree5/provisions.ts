@@ -22,7 +22,7 @@ export const provisions:Chapter={
       ['Peace appears in the final line. Check the opening too.','अंत में सुख है। शुरुआत भी जाँचें।','ਅੰਤ ਵਿਚ ਸੁਖ ਹੈ। ਸ਼ੁਰੂ ਵੀ ਪਰਖੋ।']],
     ['hand',['A steadying hand','सँभालता हाथ','ਸੰਭਾਲਦਾ ਹੱਥ'],
       ['Find the Guru’s hand in the third stanza.','गुरु का हाथ तीसरे पद में खोजें।','ਗੁਰੂ ਦਾ ਹੱਥ ਤੀਜੇ ਬੰਦ ਵਿਚ ਲੱਭੋ।']],
-    ['name',['Naam','नाम','ਨਾਮ'],
+    ['name',['The true Naam','सच्चा नाम','ਸੱਚਾ ਨਾਮ'],
       ['The gathering is called to cherish it. The True Guru gives it at the close.','संगत को इसे सँभालने का बुलावा है। अंत में सतिगुरु इसे देते हैं।','ਸੰਗਤ ਨੂੰ ਇਹਨੂੰ ਸੰਭਾਲਣ ਦਾ ਸੱਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਸਤਿਗੁਰੂ ਇਹ ਦਿੰਦੇ ਹਨ।']]],
   transfer:[['A friend asks how something can travel without luggage. Which example fits this image?','दोस्त पूछता है बिना सामान कोई चीज़ साथ कैसे जाए। कौन सी मिसाल इस चित्र से जुड़ती है?','ਦੋਸਤ ਪੁੱਛਦਾ ਹੈ ਬਿਨਾਂ ਸਾਮਾਨ ਕੋਈ ਚੀਜ਼ ਨਾਲ ਕਿਵੇਂ ਜਾਵੇ। ਕਿਹੜੀ ਮਿਸਾਲ ਇਸ ਚਿੱਤਰ ਨਾਲ ਜੁੜਦੀ ਹੈ?'],'carry',
     ['book',['Pack a tiny book in a pocket.','जेब में छोटी किताब रखो।','ਜੇਬ ਵਿਚ ਨਿੱਕੀ ਕਿਤਾਬ ਰੱਖੋ।'],

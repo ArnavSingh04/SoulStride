@@ -40,15 +40,15 @@ export const earn:Chapter={
       ['The later jewels come without a price tag.','आगे रत्नों का कोई दाम नहीं दिया।','ਅੱਗੇ ਰਤਨਾਂ ਦਾ ਕੋਈ ਭਾਅ ਨਹੀਂ ਦਿੱਤਾ।']]],
   stories:{
     child:{
-      title:['No more beads','मनके ख़त्म','ਮਣਕੇ ਮੁੱਕ ਗਏ'],
+      title:['A full string','भरा हुआ धागा','ਭਰਿਆ ਹੋਇਆ ਧਾਗਾ'],
       scene:['Each time you learn a line you add a bead to a string. Today the string is full. A new line sounds lovely.','हर पंक्ति सीखकर धागे में मनका डालते हो। आज धागा भर गया। नई पंक्ति प्यारी लगती है।','ਹਰ ਤੁਕ ਸਿੱਖ ਕੇ ਧਾਗੇ ਵਿਚ ਮਣਕਾ ਪਾਉਂਦੇ ਹੋ। ਅੱਜ ਧਾਗਾ ਭਰ ਗਿਆ। ਨਵੀਂ ਤੁਕ ਪਿਆਰੀ ਲੱਗਦੀ ਹੈ।'],
       explanation:['Guru Arjan Dev Ji puts the Name among jewels. A bead can mark your work. You can carry a line even when the string is full.','गुरु अर्जन देव जी नाम को रत्नों में रखते हैं। मनका मेहनत दिखाता है। धागा भरने पर भी पंक्ति साथ ले जा सकते हो।','ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨਾਮ ਨੂੰ ਰਤਨਾਂ ਵਿਚ ਰੱਖਦੇ ਹਨ। ਮਣਕਾ ਮਿਹਨਤ ਵਿਖਾਉਂਦਾ ਹੈ। ਧਾਗਾ ਭਰਨ ਤੇ ਵੀ ਤੁਕ ਨਾਲ ਲੈ ਜਾ ਸਕਦੇ ਹੋ।'],
       decision:[['How can you carry the new line without a bead?','बिना मनके के नई पंक्ति कैसे साथ ले जाओगे?','ਬਿਨਾਂ ਮਣਕੇ ਦੇ ਨਵੀਂ ਤੁਕ ਕਿਵੇਂ ਨਾਲ ਲੈ ਜਾਓਗੇ?'],'echo',
-        ['echo',['The words I sing on the way home','घर लौटते गाए बोल','ਘਰ ਮੁੜਦਿਆਂ ਗਾਏ ਬੋਲ'],
+        ['echo',['Sing it on the way home.','लौटते हुए गाऊँ।','ਮੁੜਦਿਆਂ ਗਾਵਾਂ।'],
           ['You carried the new sound yourself.','नई आवाज़ ख़ुद साथ ले गए।','ਨਵੀਂ ਆਵਾਜ਼ ਆਪ ਨਾਲ ਲੈ ਗਏ।']],
-        ['count',['The number of beads I still need','और कितने मनके चाहिए','ਹੋਰ ਕਿੰਨੇ ਮਣਕੇ ਚਾਹੀਦੇ ਹਨ'],
-          ['That remembers supplies. What about the line?','सामान याद रहा। पंक्ति का क्या?','ਸਾਮਾਨ ਚੇਤੇ ਰਿਹਾ। ਤੁਕ ਦਾ ਕੀ?']],
-        ['plan',['A plan for a longer string','लंबे धागे की योजना','ਲੰਮੇ ਧਾਗੇ ਦੀ ਯੋਜਨਾ'],
+        ['count',['Count how many beads I need.','मनके गिनकर देखूँ।','ਮਣਕੇ ਗਿਣ ਕੇ ਵੇਖਾਂ।'],
+          ['You counted supplies. What about the line?','सामान याद रहा। पंक्ति का क्या?','ਸਾਮਾਨ ਚੇਤੇ ਰਿਹਾ। ਤੁਕ ਦਾ ਕੀ?']],
+        ['plan',['Plan to buy a longer string.','लंबा धागा लेने की सोचूँ।','ਲੰਮਾ ਧਾਗਾ ਲੈਣ ਦੀ ਸੋਚਾਂ।'],
           ['A plan helps tomorrow. What could you sing now?','योजना कल के लिए है। अब क्या गा सकते हो?','ਯੋਜਨਾ ਕੱਲ੍ਹ ਲਈ ਹੈ। ਹੁਣ ਕੀ ਗਾ ਸਕਦੇ ਹੋ?']]],
       reflection:['Where might that tune return to you?','धुन फिर कहाँ याद आएगी?','ਧੁਨ ਫੇਰ ਕਿੱਥੇ ਚੇਤੇ ਆਵੇਗੀ?']
     },

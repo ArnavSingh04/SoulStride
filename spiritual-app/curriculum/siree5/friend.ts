@@ -40,7 +40,7 @@ export const friend:Chapter={
       ['The first stanza says the True One is beyond coming and going.','पहले पद में सच्चा आने जाने से परे है।','ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਸੱਚਾ ਆਉਣ ਜਾਣ ਤੋਂ ਪਰੇ ਹੈ।']]],
   stories:{
     child:{
-      title:['Two mittens','दो दस्ताने','ਦੋ ਦਸਤਾਨੇ'],
+      title:['The missing mitten','खोया दस्ताना','ਗੁਆਚਿਆ ਦਸਤਾਨਾ'],
       scene:['You find a classmate’s lost mitten again. Last time you returned it they ran out to play without a word.','साथी का खोया दस्ताना फिर मिला। पिछली बार लौटाया तो वह कुछ कहे बिना खेलने भाग गया।','ਸਾਥੀ ਦਾ ਗੁਆਚਿਆ ਦਸਤਾਨਾ ਫੇਰ ਮਿਲਿਆ। ਪਿਛਲੀ ਵਾਰ ਮੋੜਿਆ ਤਾਂ ਉਹ ਬਿਨਾਂ ਬੋਲੇ ਖੇਡਣ ਭੱਜ ਗਿਆ।'],
       explanation:['Guru Arjan Dev Ji describes a Friend who cares even when thanks are missing. We do not know why your classmate ran off.','गुरु अर्जन देव जी ऐसे मित्र की बात करते हैं जो बिना धन्यवाद भी सँभालता है। साथी क्यों भागा, हमें पता नहीं।','ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਅਜਿਹੇ ਮਿੱਤਰ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ ਜੋ ਬਿਨਾਂ ਧੰਨਵਾਦ ਵੀ ਸੰਭਾਲਦਾ ਹੈ। ਸਾਥੀ ਕਿਉਂ ਭੱਜਿਆ, ਸਾਨੂੰ ਪਤਾ ਨਹੀਂ।'],
       decision:[['How could the mitten get back without a test?','बिना परीक्षा लिए दस्ताना कैसे लौटेगा?','ਬਿਨਾਂ ਪਰਖ ਲਏ ਦਸਤਾਨਾ ਕਿਵੇਂ ਮੁੜੇਗਾ?'],'back',
