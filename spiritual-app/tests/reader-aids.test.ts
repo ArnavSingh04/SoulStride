@@ -67,3 +67,17 @@ test('each Japji refrain is aligned independently, including repetitions at Ang 
     a.equal(new Set(lines.map(line=>JSON.stringify(line.meanings))).size,1);
   }
 });
+
+test('app layers agree with the pinned per-prayer and full-source coverage',async()=>{
+  const {coverage}=await import('../sources/aids/verify');
+  const {readFileSync}=await import('node:fs');
+  const expected=JSON.parse(readFileSync('sources/aids/coverage.json','utf8'));
+  const report=coverage();
+  a.deepEqual(report,expected);
+  a.equal(report.SGGS.roman,60555);
+  a.equal(report.SGGS.devanagari,60555);
+  a.deepEqual(report.SGGS.translations,{en:1,hi:0,pa:0});
+  a.equal(report.selectedDasam.roman,912);
+  a.equal(report.selectedDasam.devanagari,912);
+  a.equal(report.firstHundred.unmapped[0]?.start??4041,report.firstHundred.meanings.en+1);
+});

@@ -1,9 +1,8 @@
 import type {Layer,Line,Locale} from '../../shared/v1';
 import repairs from './repairs.json';
-import japji from './japji.json';
+import {notes} from './catalog';
 
 const corrections:Record<string,(string|null)[]>=repairs;
-const notes:Record<string,string[]>={...japji};
 const credit={
   en:'SoulStride · provisional reading aid',
   hi:'SoulStride · समझ के लिए प्रारंभिक टिप्पणी',

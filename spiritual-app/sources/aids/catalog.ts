@@ -1,0 +1,11 @@
+import japji from './japji.json';
+import soDar from './so-dar.json';
+import soPurakh from './so-purakh.json';
+import sohila from './sohila.json';
+
+// Keep by-occurrence dictionaries small and independently auditable. Their
+// source and editorial hashes are pinned by verify.ts, outside the app graph.
+export const catalog:Record<string,Record<string,string[]>>={
+  japji,soDar,soPurakh,sohila
+};
+export const notes:Record<string,string[]>=Object.assign(Object.create(null),...Object.values(catalog));
