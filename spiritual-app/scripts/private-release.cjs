@@ -29,7 +29,7 @@ if(manifest.url!==manifest.sha256+'.json'||!/^[a-f0-9]{64}$/.test(manifest.sha25
 const key='previews/'+sha+'/'+file;
 async function release(){
   const digest=publish(target,key,'application/vnd.android.package-archive');
-  if(publish('dist/packs/'+manifest.url,'packs/'+manifest.url,'application/json')!==manifest.sha256)throw Error('Pack digest mismatch');
+  if(publish('dist/packs/'+manifest.url,'preview/v1/'+manifest.url,'application/json')!==manifest.sha256)throw Error('Pack digest mismatch');
   publish('dist/packs/manifest.json','packs/'+manifest.version+'/manifest.json','application/json');
   const url=aws('s3','presign','s3://'+b+'/'+key,'--expires-in','21600');
   if(!url.startsWith('https://'+b+'.s3.'))throw Error('Unexpected region or protocol');
