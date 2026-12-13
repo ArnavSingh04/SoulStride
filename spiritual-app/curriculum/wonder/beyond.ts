@@ -25,63 +25,63 @@ export const beyond:Objective = {
   variants:[
     {
       stage:'child',locale:'en',
-      title:'Another sheet of paper',
+      title:'One more thank you',
       goal:'Spot the words for giving without end.',
-      misconception:'When my list is finished, I have named every gift.',
-      scene:'You draw things you are thankful for. The last space fits a mango. Then you remember the shade of the mango tree!',
-      explanation:'The page can end while the gifts keep coming to mind. Guru Nanak Dev Ji says we cannot find the end of the One’s giving. The more we say in praise, the more there is to say.',
+      misconception:'Once my turn is over, I have named every gift.',
+      scene:'At lunch you take turns naming one gift each. You say, “This sweet mango!” Just as it’s your cousin’s turn, you remember the shade of the mango tree.',
+      explanation:'Your turn can end while the gifts keep coming to mind. Guru Nanak Dev Ji says we cannot find the end of the One’s giving. The more we say in praise, the more there is to say.',
       exercises:[
         ask('words','Which words go with giving without end?','give',
           option('give','ਦੇਣਿ ਨ ਅੰਤੁ','ਦੇਣਿ is about giving.'),
           option('hear','ਸੁਣਣਿ ਨ ਅੰਤੁ','This is about hearing. Look one line up.')),
         ask('application','What did the tree teach you?','more',
-          option('page','I should have drawn a smaller mango.','That might save space. What happens on the next page?'),
-          option('more','Even after the page fills up I can think of another gift.','There was shade as well as fruit.'))
+          option('page','I need a longer turn so I can name every gift.','More time might help. How would you know you had named them all?'),
+          option('more','Even when my turn ends I can think of another gift.','There was shade as well as fruit.'))
       ],
       recall:ask('recall','What does ਅੰਤੁ mean in the opening lines?','end',
         option('end','An end','The same word keeps coming back.'),
         option('gift','A gift','Look for ਦਾਤਿ near the close for a gift.')),
-      reflection:'What would you draw on a fresh page?'
+      reflection:'Which gift would you mention on your next turn?'
     },
     {
       stage:'child',locale:'hi',
-      title:'एक पन्ना और',
+      title:'एक और शुक्रिया',
       goal:'बिना अंत के देने वाले बोल पहचानो।',
-      misconception:'सूची पूरी हुई तो सारी देन गिना दी।',
-      scene:'तुम उन चीज़ों का चित्र बना रहे हो जिनके लिए मन में शुक्र है। बची जगह में एक आम आ गया। फिर आम के पेड़ की छाँव याद आई!',
-      explanation:'पन्ना ख़त्म हो सकता है और देन याद आती रहती है। गुरु नानक देव जी कहते हैं कि प्रभु के देने का अंत नहीं मिलता। जितनी सिफ़त करें उतनी और रह जाती है।',
+      misconception:'मेरी बारी ख़त्म हुई तो सारी देन गिना दी।',
+      scene:'खाना खाते हुए सब बारी-बारी से एक देन का नाम लेते हैं। तुम कहते हो, “ये मीठा आम!” अब बहन की बारी आई तो तुम्हें आम के पेड़ की छाँव भी याद आ गई।',
+      explanation:'बारी ख़त्म हो सकती है और देन याद आती रहती है। गुरु नानक देव जी कहते हैं कि प्रभु के देने का अंत नहीं मिलता। जितनी सिफ़त करें उतनी और रह जाती है।',
       exercises:[
         ask('words','कौन से बोल बताते हैं कि देने का अंत नहीं?','give',
           option('hear','ਸੁਣਣਿ ਨ ਅੰਤੁ','यह सुनने की बात है। एक पंक्ति ऊपर देखो।'),
           option('give','ਦੇਣਿ ਨ ਅੰਤੁ','ਦੇਣਿ देने की बात है।')),
         ask('application','पेड़ से क्या सीखा?','more',
-          option('more','पन्ना भर गया फिर भी एक और देन याद आ गई।','फल के साथ छाँव भी थी।'),
-          option('page','मुझे छोटा आम बनाना चाहिए था।','जगह बचती। फिर अगले पन्ने का क्या होता?'))
+          option('more','बारी ख़त्म होने पर भी एक और देन याद आ गई।','फल के साथ छाँव भी थी।'),
+          option('page','थोड़ा और समय मिले तो सारी देन गिना दूँ।','समय और मिल जाए तो कैसे जानोगे कि कुछ भी नहीं छूटा?'))
       ],
       recall:ask('recall','शुरू की पंक्तियों में ਅੰਤੁ का क्या मतलब है?','end',
         option('gift','देन','देन के लिए आख़िर में ਦਾਤਿ देखो।'),
         option('end','अंत','यही शब्द बार-बार लौटता है।')),
-      reflection:'नए पन्ने पर क्या बनाओगे?'
+      reflection:'अगली बारी में किस देन का नाम लोगे?'
     },
     {
       stage:'child',locale:'pa',
-      title:'ਇੱਕ ਹੋਰ ਸਫ਼ਾ',
+      title:'ਇੱਕ ਹੋਰ ਸ਼ੁਕਰਾਨਾ',
       goal:'ਬਿਨਾਂ ਅੰਤ ਦੇ ਦੇਣ ਵਾਲੇ ਬੋਲ ਪਛਾਣ।',
-      misconception:'ਸੂਚੀ ਮੁੱਕੀ ਤਾਂ ਸਾਰੀਆਂ ਦਾਤਾਂ ਗਿਣ ਦਿੱਤੀਆਂ।',
-      scene:'ਤੂੰ ਉਨ੍ਹਾਂ ਚੀਜ਼ਾਂ ਦਾ ਚਿੱਤਰ ਬਣਾਉਂਦਾ ਹੈਂ ਜਿਨ੍ਹਾਂ ਲਈ ਮਨ ਵਿੱਚ ਸ਼ੁਕਰ ਹੈ। ਬਚੀ ਥਾਂ ਵਿੱਚ ਅੰਬ ਆ ਗਿਆ। ਫੇਰ ਅੰਬ ਦੇ ਰੁੱਖ ਦੀ ਛਾਂ ਚੇਤੇ ਆ ਗਈ!',
-      explanation:'ਸਫ਼ਾ ਮੁੱਕ ਸਕਦਾ ਹੈ ਤੇ ਦਾਤਾਂ ਚੇਤੇ ਆਉਂਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਕਰਤਾਰ ਦੇ ਦੇਣ ਦਾ ਅੰਤ ਨਹੀਂ ਲੱਭਦਾ। ਜਿੰਨੀ ਸਿਫ਼ਤ ਕਰੀਏ ਓਨੀ ਹੋਰ ਰਹਿ ਜਾਂਦੀ ਹੈ।',
+      misconception:'ਮੇਰੀ ਵਾਰੀ ਮੁੱਕੀ ਤਾਂ ਸਾਰੀਆਂ ਦਾਤਾਂ ਗਿਣ ਦਿੱਤੀਆਂ।',
+      scene:'ਰੋਟੀ ਖਾਂਦਿਆਂ ਸਾਰੇ ਵਾਰੋ ਵਾਰੀ ਇੱਕ ਦਾਤ ਦਾ ਨਾਂ ਲੈਂਦੇ ਹੋ। ਤੂੰ ਆਖਦਾ ਹੈਂ, “ਇਹ ਮਿੱਠਾ ਅੰਬ!” ਭੈਣ ਦੀ ਵਾਰੀ ਆਈ ਤਾਂ ਤੈਨੂੰ ਅੰਬ ਦੇ ਰੁੱਖ ਦੀ ਛਾਂ ਵੀ ਚੇਤੇ ਆ ਗਈ।',
+      explanation:'ਵਾਰੀ ਮੁੱਕ ਸਕਦੀ ਹੈ ਤੇ ਦਾਤਾਂ ਚੇਤੇ ਆਉਂਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਕਰਤਾਰ ਦੇ ਦੇਣ ਦਾ ਅੰਤ ਨਹੀਂ ਲੱਭਦਾ। ਜਿੰਨੀ ਸਿਫ਼ਤ ਕਰੀਏ ਓਨੀ ਹੋਰ ਰਹਿ ਜਾਂਦੀ ਹੈ।',
       exercises:[
         ask('words','ਕਿਹੜੇ ਬੋਲ ਦੱਸਦੇ ਹਨ ਕਿ ਦੇਣ ਦਾ ਅੰਤ ਨਹੀਂ?','give',
           option('give','ਦੇਣਿ ਨ ਅੰਤੁ','ਦੇਣਿ ਦੇਣ ਦੀ ਗੱਲ ਹੈ।'),
           option('hear','ਸੁਣਣਿ ਨ ਅੰਤੁ','ਇਹ ਸੁਣਨ ਦੀ ਗੱਲ ਹੈ। ਇੱਕ ਪੰਕਤੀ ਉੱਪਰ ਵੇਖ।')),
         ask('application','ਰੁੱਖ ਤੋਂ ਕੀ ਸਿੱਖਿਆ?','more',
-          option('page','ਮੈਨੂੰ ਨਿੱਕਾ ਅੰਬ ਬਣਾਉਣਾ ਚਾਹੀਦਾ ਸੀ।','ਥਾਂ ਬਚਦੀ। ਫੇਰ ਅਗਲੇ ਸਫ਼ੇ ਦਾ ਕੀ ਹੁੰਦਾ?'),
-          option('more','ਸਫ਼ਾ ਭਰ ਗਿਆ ਤਾਂ ਵੀ ਇੱਕ ਹੋਰ ਦਾਤ ਚੇਤੇ ਆ ਗਈ।','ਫਲ ਦੇ ਨਾਲ ਛਾਂ ਵੀ ਸੀ।'))
+          option('page','ਥੋੜ੍ਹਾ ਹੋਰ ਸਮਾਂ ਮਿਲੇ ਤਾਂ ਸਾਰੀਆਂ ਦਾਤਾਂ ਗਿਣ ਦਿਆਂ।','ਹੋਰ ਸਮਾਂ ਮਿਲ ਜਾਵੇ ਤਾਂ ਕਿਵੇਂ ਜਾਣੇਂਗਾ ਕਿ ਕੋਈ ਦਾਤ ਨਹੀਂ ਰਹਿ ਗਈ?'),
+          option('more','ਵਾਰੀ ਮੁੱਕ ਗਈ ਤਾਂ ਵੀ ਇੱਕ ਹੋਰ ਦਾਤ ਚੇਤੇ ਆ ਗਈ।','ਫਲ ਦੇ ਨਾਲ ਛਾਂ ਵੀ ਸੀ।'))
       ],
       recall:ask('recall','ਸ਼ੁਰੂ ਦੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਅੰਤੁ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?','end',
         option('end','ਅਖ਼ੀਰ','ਉਹੀ ਸ਼ਬਦ ਵਾਰ-ਵਾਰ ਮੁੜਦਾ ਹੈ।'),
         option('gift','ਦਾਤ','ਦਾਤ ਲਈ ਅਖ਼ੀਰ ਉੱਤੇ ਦਾਤਿ ਵੇਖ।')),
-      reflection:'ਨਵੇਂ ਸਫ਼ੇ ਉੱਤੇ ਕੀ ਬਣਾਏਂਗਾ?'
+      reflection:'ਅਗਲੀ ਵਾਰੀ ਕਿਹੜੀ ਦਾਤ ਦਾ ਨਾਂ ਲਵੇਂਗਾ?'
     },
     {
       stage:'teen',locale:'en',

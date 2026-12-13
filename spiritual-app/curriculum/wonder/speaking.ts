@@ -31,7 +31,7 @@ export const speaking:Objective = {
       scene:'Everyone in a circle takes a turn describing the sea. You say “blue”. The next child says “noisy”. What will the next voice add?',
       explanation:'Look for ਆਖਹਿ, “they speak”. Guru Nanak Dev Ji brings many voices into praise of the One. A different voice comes in and the same word returns.',
       exercises:[
-        ask('words','Which word can you point to as each new line begins here?','say',
+        ask('words','Which word starts each of the first three lines here?','say',
           option('say','ਆਖਹਿ','Try the first three lines of this part.'),
           option('many','ਕੇਤੇ','This means many. It starts two lines later on.')),
         ask('reading','What changes in those first lines?','voices',
@@ -51,7 +51,7 @@ export const speaking:Objective = {
       scene:'गोले में बैठे बच्चे बारी से समंदर के बारे में बताते हैं। तुम कहते हो “नीला”। अगला बच्चा कहता है “शोर वाला”। अब क्या आएगा?',
       explanation:'ਆਖਹਿ ढूँढ़ो यानी “कहते हैं”। गुरु नानक देव जी प्रभु की सिफ़त में कई आवाज़ें लाते हैं। आवाज़ बदलती है और वही शब्द लौटता है।',
       exercises:[
-        ask('words','यहाँ शुरू की पंक्तियों में किस शब्द पर बार-बार उँगली रख सकते हो?','say',
+        ask('words','यहाँ पहली तीन पंक्तियाँ किस शब्द से शुरू होती हैं?','say',
           option('many','ਕੇਤੇ','यह कितने ही का भाव है। आगे दो पंक्तियाँ इससे शुरू होती हैं।'),
           option('say','ਆਖਹਿ','इस हिस्से की पहली तीन पंक्तियाँ देखो।')),
         ask('reading','उन पंक्तियों में क्या बदलता है?','voices',
@@ -71,7 +71,7 @@ export const speaking:Objective = {
       scene:'ਗੋਲ ਬੈਠੇ ਬੱਚੇ ਵਾਰੀ ਨਾਲ ਸਮੁੰਦਰ ਬਾਰੇ ਦੱਸਦੇ ਹਨ। ਤੂੰ ਆਖਦਾ ਹੈਂ “ਨੀਲਾ”। ਅਗਲਾ ਬੱਚਾ ਆਖਦਾ ਹੈ “ਰੌਲੇ ਵਾਲਾ”। ਹੁਣ ਕੀ ਆਵੇਗਾ?',
       explanation:'ਆਖਹਿ ਲੱਭ ਯਾਨੀ “ਆਖਦੇ ਹਨ”। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤ ਵਿੱਚ ਕਈ ਆਵਾਜ਼ਾਂ ਲਿਆਉਂਦੇ ਹਨ। ਆਵਾਜ਼ ਬਦਲਦੀ ਹੈ ਤੇ ਉਹੀ ਸ਼ਬਦ ਮੁੜਦਾ ਹੈ।',
       exercises:[
-        ask('words','ਇੱਥੇ ਸ਼ੁਰੂ ਦੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਬਦ ਉੱਤੇ ਵਾਰ-ਵਾਰ ਉਂਗਲ ਰੱਖ ਸਕਦਾ ਹੈਂ?','say',
+        ask('words','ਇੱਥੇ ਪਹਿਲੀਆਂ ਤਿੰਨ ਪੰਕਤੀਆਂ ਕਿਹੜੇ ਸ਼ਬਦ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ?','say',
           option('say','ਆਖਹਿ','ਇਸ ਹਿੱਸੇ ਦੀਆਂ ਪਹਿਲੀਆਂ ਤਿੰਨ ਪੰਕਤੀਆਂ ਵੇਖ।'),
           option('many','ਕੇਤੇ','ਇਹ ਕਿੰਨੇ ਹੀ ਦਾ ਭਾਵ ਹੈ। ਅੱਗੇ ਦੋ ਪੰਕਤੀਆਂ ਇਸ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।')),
         ask('reading','ਉਨ੍ਹਾਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਕੀ ਬਦਲਦਾ ਹੈ?','voices',
@@ -91,7 +91,7 @@ export const speaking:Objective = {
       scene:'You colour-code a reading for two groups. In one line you spot both demons and divine beings. Which side gets the speaking part?',
       explanation:'The pauri gathers scriptures, learned readers, deities, seekers and many others. ਆਖਹਿ appears before both ਦਾਨਵ and ਦੇਵ. Even this striking contrast fits within the reach of praise.',
       exercises:[
-        ask('words','Which line gives both groups the same action?','both',
+        ask('words','Which line gives demons and divine beings the same action?','both',
           option('other','ਆਖਹਿ ਈਸਰ ਆਖਹਿ ਸਿਧ','The pattern fits. The second group here is the siddhs.'),
           option('both','ਆਖਹਿ ਦਾਨਵ ਆਖਹਿ ਦੇਵ','Each half begins the same way.')),
         ask('application','Which reading plan keeps that contrast audible?','share',
@@ -111,7 +111,7 @@ export const speaking:Objective = {
       scene:'दो टोलियों के लिए तुम पंक्तियाँ अलग रंग से चिन्हित करते हो। एक में दानव और देव दोनों हैं। बोलने का हिस्सा किसे मिलेगा?',
       explanation:'पउड़ी में ग्रंथ, विद्वान, देवता, साधक और कई दूसरे हैं। ਦਾਨਵ और ਦੇਵ दोनों से पहले ਆਖਹਿ आता है। सिफ़त के दायरे में इतना अंतर भी समा जाता है।',
       exercises:[
-        ask('words','किस पंक्ति में दोनों टोलियाँ एक ही काम करती हैं?','both',
+        ask('words','किस पंक्ति में दानव और देव दोनों एक ही काम करते हैं?','both',
           option('both','ਆਖਹਿ ਦਾਨਵ ਆਖਹਿ ਦੇਵ','दोनों हिस्सों की शुरुआत एक सी है।'),
           option('other','ਆਖਹਿ ਈਸਰ ਆਖਹਿ ਸਿਧ','बनावट सही है। यहाँ दूसरी टोली सिद्धों की है।')),
         ask('application','फ़र्क़ सुनाई देने के लिए कैसे पढ़ोगे?','share',
@@ -131,7 +131,7 @@ export const speaking:Objective = {
       scene:'ਦੋ ਟੋਲੀਆਂ ਲਈ ਤੂੰ ਪੰਕਤੀਆਂ ਉੱਤੇ ਵੱਖਰੇ ਰੰਗ ਲਾਉਂਦਾ ਹੈਂ। ਇੱਕ ਵਿੱਚ ਦਾਨਵ ਤੇ ਦੇਵ ਦੋਵੇਂ ਹਨ। ਬੋਲਣ ਦਾ ਹਿੱਸਾ ਕਿਹਨੂੰ ਮਿਲੇਗਾ?',
       explanation:'ਪਉੜੀ ਵਿੱਚ ਗ੍ਰੰਥ, ਵਿਦਵਾਨ, ਦੇਵਤੇ, ਸਾਧਕ ਤੇ ਕਈ ਹੋਰ ਹਨ। ਦਾਨਵ ਤੇ ਦੇਵ ਦੋਹਾਂ ਤੋਂ ਪਹਿਲਾਂ ਆਖਹਿ ਆਉਂਦਾ ਹੈ। ਸਿਫ਼ਤ ਦੇ ਘੇਰੇ ਵਿੱਚ ਇੰਨਾ ਫ਼ਰਕ ਵੀ ਸਮਾ ਜਾਂਦਾ ਹੈ।',
       exercises:[
-        ask('words','ਕਿਹੜੀ ਪੰਕਤੀ ਵਿੱਚ ਦੋਵੇਂ ਟੋਲੀਆਂ ਇੱਕੋ ਕੰਮ ਕਰਦੀਆਂ ਹਨ?','both',
+        ask('words','ਕਿਹੜੀ ਪੰਕਤੀ ਵਿੱਚ ਦਾਨਵ ਤੇ ਦੇਵ ਦੋਵੇਂ ਇੱਕੋ ਕੰਮ ਕਰਦੇ ਹਨ?','both',
           option('other','ਆਖਹਿ ਈਸਰ ਆਖਹਿ ਸਿਧ','ਬਣਤਰ ਠੀਕ ਹੈ। ਇੱਥੇ ਦੂਜੀ ਟੋਲੀ ਸਿੱਧਾਂ ਦੀ ਹੈ।'),
           option('both','ਆਖਹਿ ਦਾਨਵ ਆਖਹਿ ਦੇਵ','ਦੋਵੇਂ ਹਿੱਸੇ ਇੱਕੋ ਤਰ੍ਹਾਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।')),
         ask('application','ਫ਼ਰਕ ਸੁਣਨ ਲਈ ਕਿਵੇਂ ਪੜ੍ਹੇਂਗਾ?','share',

@@ -57,7 +57,7 @@ export const meal:Objective = {
       words:[['Which words extend the sound to each heart?','कौन से शब्द नाद को हर हृदय तक ले जाते हैं?','ਕਿਹੜੇ ਸ਼ਬਦ ਨਾਦ ਨੂੰ ਹਰੇਕ ਹਿਰਦੇ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ?'],'each',
         ['each','ਘਟਿ ਘਟਿ',['The repetition includes each one.','दोहराव से हर एक शामिल है।','ਦੁਹਰਾਓ ਨਾਲ ਹਰੇਕ ਸ਼ਾਮਲ ਹੈ।']],
         ['powers','ਰਿਧਿ ਸਿਧਿ',['These powers appear in the next line.','इन शक्तियों का ज़िक्र अगली पंक्ति में है।','ਇਨ੍ਹਾਂ ਤਾਕਤਾਂ ਦੀ ਗੱਲ ਅਗਲੀ ਤੁਕ ਵਿਚ ਹੈ।']]],
-      reading:[['What would the flyer have to add to make this a test?','इसे परीक्षा बनाने के लिए पर्चे को क्या जोड़ना पड़ेगा?','ਇਸ ਨੂੰ ਪਰਖ ਬਣਾਉਣ ਲਈ ਪਰਚੇ ਨੂੰ ਕੀ ਜੋੜਨਾ ਪਵੇਗਾ?'],'rule',
+      reading:[['Which restriction would the flyer add that these lines never set?','पर्चे की कौन सी शर्त इन पंक्तियों में नहीं है?','ਪਰਚੇ ਦੀ ਕਿਹੜੀ ਸ਼ਰਤ ਇਨ੍ਹਾਂ ਤੁਕਾਂ ਵਿਚ ਨਹੀਂ ਹੈ?'],'rule',
         ['sound',['An image of sound','नाद की छवि','ਨਾਦ ਦੀ ਮਿਸਾਲ'],['That image is already here.','वह तो यहाँ पहले से है।','ਇਹ ਤਾਂ ਇੱਥੇ ਪਹਿਲਾਂ ਹੀ ਹੈ।']],
         ['rule',['A rule that only a few qualify','केवल कुछ लोग योग्य हैं, ऐसा नियम','ਕੇਵਲ ਕੁਝ ਜਣੇ ਯੋਗ ਹਨ, ਅਜਿਹਾ ਨੇਮ'],['The lines set no such entry test.','पंक्तियाँ ऐसी शर्त नहीं लगातीं।','ਤੁਕਾਂ ਅਜਿਹੀ ਸ਼ਰਤ ਨਹੀਂ ਲਾਉਂਦੀਆਂ।']]],
       recall:[['A friend reports no unusual experience. Can this pauri score their spiritual progress?','दोस्त को कोई अनोखा अनुभव नहीं हुआ। क्या इससे उसकी आध्यात्मिक प्रगति आँक सकते हैं?','ਦੋਸਤ ਨੂੰ ਕੋਈ ਅਨੋਖਾ ਅਨੁਭਵ ਨਹੀਂ ਹੋਇਆ। ਕੀ ਇਸ ਤੋਂ ਉਹਦੀ ਆਤਮਕ ਤਰੱਕੀ ਮਾਪ ਸਕਦੇ ਹੋ?'],'no',
