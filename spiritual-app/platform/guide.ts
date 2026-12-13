@@ -11,6 +11,19 @@ const request=z.strictObject({
   locale:z.enum(locales),stage:z.enum(stages),scope:identifier.optional(),remember:z.boolean().optional(),
   dailyMinutes:z.number().int().positive().optional()
 });
+// Only the fixed questions shown by mobile/guide are eligible for managed
+// profiles. Check the full text, locale and scope before creating a thread.
+const presets={
+  en:['What helps when I feel jealous?','Tell me more','What can I do when I worry?','What does fearless mean in the opening?'],
+  hi:['मुझे जलन हो तो क्या करूँ?','और समझाएँ','चिंता हो तो क्या करूँ?','शुरुआत में निर्भय का क्या अर्थ है?'],
+  pa:['ਜਦੋਂ ਮੈਨੂੰ ਸਾੜਾ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰਾਂ?','ਹੋਰ ਸਮਝਾਓ','ਜਦੋਂ ਮੈਨੂੰ ਫ਼ਿਕਰ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰਾਂ?','ਸ਼ੁਰੂ ਵਿੱਚ ਨਿਰਭਉ ਦਾ ਕੀ ਅਰਥ ਹੈ?']
+};
+function approvedPreset({locale,scope,question}:z.infer<typeof request>){
+  const [jealous,more,worry,fearless]=presets[locale];
+  if(scope==='japji'||scope==='japji-sahib')return [jealous,more,fearless].includes(question);
+  if(!scope||scope==='all'||scope==='sggs')return [jealous,more,worry].includes(question);
+  return false;
+}
 const messages={
   uncertain:{
     en:'I can’t identify a single passage with confidence. Can you share a few exact words or the pauri number?',
@@ -53,7 +66,10 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
   });
   // The server's managed profile wins over a conflicting handset selection.
   if(!user.cloud||(!user.managed&&req.stage==='child'))return fallback('unavailable');
-  if(user.managed){req.stage='child';req.remember=false}
+  if(user.managed){
+    if(!approvedPreset(req))return fallback('unavailable');
+    req.stage='child';req.remember=false;
+  }
   await limited(db,'guide',subject,8,clock());
   // Establish the generation before retrieval, including on the very first turn.
   // Keep no question or answer in this short-lived placeholder. Never hold a

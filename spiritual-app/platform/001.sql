@@ -76,6 +76,9 @@ CREATE TABLE IF NOT EXISTS soul.evidence (
   concept vector(5) NOT NULL, ang int, annotation text NOT NULL
 );
 CREATE INDEX IF NOT EXISTS by_passage ON soul.evidence(passage);
+-- Empty means unique. NULL means the operator must rebuild the occurrence index.
+ALTER TABLE soul.evidence ADD COLUMN IF NOT EXISTS repeated_sggs text;
+ALTER TABLE soul.evidence ADD COLUMN IF NOT EXISTS repeated_japji text;
 
 -- Runtime login must be granted this non-login role separately by the database owner.
 DO $$ BEGIN

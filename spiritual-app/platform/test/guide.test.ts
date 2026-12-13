@@ -44,7 +44,7 @@ test('three languages, exact anchors, isolated history, ambiguity, provider and 
     ['en','I am overthinking about exams','sg.10.5PF1'],
     ['hi','परीक्षा की चिंता होती है','sg.10.5PF1'],
     ['pa','ਮੈਨੂੰ ਭਵਿੱਖ ਦਾ ਫ਼ਿਕਰ ਹੈ','sg.10.5PF1'],
-    ['en','man jeetai','jp.292'],['hi','तुलना कैसे छोड़ूँ','jp.292'],['pa','ਸਾੜਾ ਕਿਵੇਂ ਛੱਡਾਂ','jp.292'],
+    ['en','sagal jamaatee man jeetai','jp.292'],['hi','तुलना कैसे छोड़ूँ','jp.292'],['pa','ਸਾੜਾ ਕਿਵੇਂ ਛੱਡਾਂ','jp.292'],
     ['en','I am worried about my job','sg.10.5PF1'],['en','May I eat meat?'],['pa','ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥'],
     ['hi','मांस खाना चाहिए?'],['en','What is the weather?'],['en','Did the Guru say “envy rewards the wise”?']
   ];
@@ -54,10 +54,45 @@ test('three languages, exact anchors, isolated history, ambiguity, provider and 
     if(id){assert.equal(answer.message,messages[locale]);assert.deepEqual(answer.citations,[{lineId:id,quote:source.lineById(id)!.original}]);}
     else assert.deepEqual(answer.citations,[]);
   }
+  // Each of these has a single hit in the approved subset but at least two
+  // occurrences across SGGS. Neither a quote nor an alias may bypass this.
+  const literal=(id:string)=>source.lineById(id)!.original;
+  const priorCalls=calls;
+  for(const question of [literal('sg.10.5PF1'),literal('jp.003'),literal('jp.001'),
+    '“'+literal('jp.003')+'”','ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ','man jeetai']){
+    for(const scope of [undefined,'sggs','all']){
+      const result=await ask({scope,question});
+      assert.equal(result.status,'uncertain',question);
+      assert.deepEqual(result.citations,[]);
+    }
+  }
+  assert.equal((await ask({question:literal('jp.293'),scope:'japji'})).status,'uncertain');
+  assert.equal(calls,priorCalls);
+  for(const [id,scope] of [['jp.003','japji'],['jp.001','japji-sahib'],['sg.10.5PF1','group.38V'],
+    ['jp.293','japji.28'],['jp.292','sggs']]){
+    const res=await ask({scope,question:literal(id)});
+    assert.equal(res.citations[0]?.lineId,id);
+  }
+  assert.equal((await ask({scope:'japji',question:'man jeetai'})).citations[0]?.lineId,'jp.292');
   assert.equal((await ask({scope:'japji',question:'I worry about exams'})).status,'uncertain');
   assert.equal((await ask({stage:'child'})).status,'unavailable');
   assert.equal((await ask({stage:'adult'},2)).status,'unavailable');
-  assert.equal((await ask({stage:'adult',remember:true},3)).status,'ok');
+  const beforeManaged=calls;
+  const preset='What helps when I feel jealous?';
+  for(const overrides of [{},{question:preset+' My private name'},{question:preset,locale:'hi' as const},
+    {question:'What can I do when I worry?',scope:'japji'}]){
+    assert.equal((await ask({stage:'adult',remember:true,...overrides},3)).status,'unavailable');
+  }
+  assert.equal(calls,beforeManaged);
+  for(const [locale,jealous,worry,fearless,more] of [
+    ['en',preset,'What can I do when I worry?','What does fearless mean in the opening?','Tell me more'],
+    ['hi','मुझे जलन हो तो क्या करूँ?','चिंता हो तो क्या करूँ?','शुरुआत में निर्भय का क्या अर्थ है?','और समझाएँ'],
+    ['pa','ਜਦੋਂ ਮੈਨੂੰ ਸਾੜਾ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰਾਂ?','ਜਦੋਂ ਮੈਨੂੰ ਫ਼ਿਕਰ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰਾਂ?','ਸ਼ੁਰੂ ਵਿੱਚ ਨਿਰਭਉ ਦਾ ਕੀ ਅਰਥ ਹੈ?','ਹੋਰ ਸਮਝਾਓ']
+  ] as const){
+    for(const [question,scope] of [[jealous,'sggs'],[worry,'sggs'],[fearless,'japji'],[more,'japji']]){
+      assert.equal((await ask({locale,question,scope,stage:'adult',remember:true},3)).status,'ok',question);
+    }
+  }
   assert.equal(stage,'child');
   assert.equal((await call('GET','/v1/guide/same',undefined,3)).body,'{"history":[]}');
   assert.equal((await ask({requestId:'invented'})).status,'uncertain');
