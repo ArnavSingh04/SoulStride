@@ -150,3 +150,12 @@ test('pauri nine keeps changed speech and the cross-Ang refrain in context',()=>
   const p9=path.find(o=>o.id==='japji.9')!;
   assert.deepEqual(p9.lineIds.slice(-2).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[2,3]);
 });
+
+test('pauri ten keeps contentment, pilgrimage, study and ease in sequence',()=>{
+  checkIntent('japji.10',{
+    child:['enough','stars','listen'],
+    teen:['read','say','ease'],
+    young:['bath','image','first'],
+    adult:['ease','return','study']
+  });
+});

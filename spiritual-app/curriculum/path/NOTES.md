@@ -96,3 +96,9 @@ Read these four six-line pauris together. The repeated ਸੁਣਿਐ opens the
 * `japji.9` jp.067–068 · Children locate praise in a changed voice. Teens follow the surprising transition from names of deities to a person who has done wrong, then distinguish the everyday example of apologising from the explicit mention of praise.
 * jp.069–070 · Young adults place listening alongside bodily practice and textual study. These lines need neither a yoga instruction nor a hierarchy of religious traditions.
 * jp.071–072 · Adults join the refrain across the Ang boundary using the closing numeral.
+
+### Pauri 10
+
+* `japji.10` jp.073 · Children explore contentment while retaining delight. This lesson assesses ਸੰਤੋਖੁ. Readings of ਸਤੁ vary, including generosity in [Guru Granth Darpan](https://www.gurugranthdarpan.net/0003.html). Keep that term in the line without marking one English equivalent correct.
+* jp.074 · Young adults revisit the bathing image in pauri six and consider what listening brings to the image of pilgrimage.
+* jp.075–076 · Teens distinguish repeated reading from settled attention. Adults explore ਸਹਜਿ through an interruption and return. jp.077–078 preserve the refrain.
