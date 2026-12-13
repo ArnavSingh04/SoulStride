@@ -5,6 +5,7 @@ import {empty,parseState} from '../mobile/model';
 import {adjacent,initialKey,locate,occurrence,remember,resume,sequence,lookup,bookmark,divisionStarts,fullTarget,japjiStart,lastAng,lastTarget,markedTarget,positionLabel,titleFor} from '../mobile/reading';
 import {corpus} from '../sources';
 import {record} from '../mobile/routine';
+import {jumpTo,numericQuery,range} from '../mobile/reader/search';
 
 import {atScroll,boundary,extend,initialRows,maxRows,measuredY,rowKey} from '../mobile/reader/window';
 test('two reminders for the same prayer retain separate positions and reset independently',()=>{
@@ -120,4 +121,35 @@ test('name-scoped phrase search never leaves its paath or returns stale hits',as
   a.ok(candidates.every(x=>x.id.startsWith('jp.')));
   a.deepEqual(await lookup('aades',false,()=>true,30,'japji-sahib'),[]);
   a.deepEqual(await lookup('aades',false,()=>false,30,'unknown'),[]);
+});
+
+test('jumps honour each paath, a second scheduled occurrence and the 1–1430 SGGS range',()=>{
+  const scheduled=occurrence('japji-sahib',0,false,'evening');
+  const pauri=jumpTo(scheduled,'division',28)?.target;
+  a.equal(pauri?.id,'jp.290');
+  a.equal(pauri?.occurrence,'evening');
+  a.equal(jumpTo(scheduled,'division',39),undefined);
+  a.equal(jumpTo(scheduled,'line',385)?.target?.id,'jp.385');
+  a.equal(jumpTo(scheduled,'line',386),undefined);
+  a.equal(jumpTo(scheduled,'ang',6),undefined);
+  a.equal(jumpTo(undefined,'ang',1430)?.ang,1430);
+  a.equal(jumpTo(undefined,'ang',1431),undefined);
+  a.equal(jumpTo(undefined,'ang',0),undefined);
+  a.equal(jumpTo(occurrence('sukhmani-sahib',0),'division',24)?.target?.index,1943);
+  a.equal(jumpTo(occurrence('jaap-sahib',0),'division',200),undefined);
+  a.deepEqual(numericQuery('ਪਉੜੀ ੨੮','line'),{mode:'division',n:28});
+  a.deepEqual(numericQuery('अंग १४३०','ang'),{mode:'ang',n:1430});
+  a.deepEqual(numericQuery('Line 292','division'),{mode:'line',n:292});
+  a.equal(range(scheduled,'division','hi'),'पौड़ी 1–38');
+  a.equal(range(undefined,'ang','pa'),'ਅੰਗ 1–1430');
+});
+test('all 2,858 bidirectional SGGS Ang transitions preserve occurrence order',()=>{
+  for(let a1=1;a1<1430;a1++){
+    const seq='ang:'+a1;
+    const last=occurrence(seq,sequence(seq)!.lineIds.length-1)!;
+    const next=adjacent(last,1)!;
+    a.equal(next.seq,'ang:'+(a1+1));
+    a.equal(next.index,0);
+    a.deepEqual(adjacent(next,-1),last);
+  }
 });
