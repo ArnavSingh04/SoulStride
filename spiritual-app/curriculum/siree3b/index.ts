@@ -8,7 +8,10 @@ import {season} from './season';
 import {deceit} from './deceit';
 import {counting} from './counting';
 import {colour} from './colour';
+import {weary} from './weary';
+import {care} from './care';
+import {friends} from './friends';
 
 export const laterThird:Chapter[]=[
-  taste, effort, within, present, crane, season, deceit, counting, colour
+  taste, effort, within, present, crane, season, deceit, counting, colour, weary, care, friends
 ];

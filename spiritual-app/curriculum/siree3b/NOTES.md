@@ -37,3 +37,15 @@ These lessons each study one full shabad. Headings give the setting. The pause i
 ## 58 · group.67N · Ang 36
 
 `siree.58` spans 1486–1504, `sg.36.VQ91` to `sg.36.04Z7`. Heading 1486. The invitation to sing at the pause 1491–92 returns in the tongue’s delight at 1495. Learners follow colour at 1493 into the difficulty of description at 1494, taste at 1495 and grace at 1496, recalling the opening gift of devotion at 1490. We distinguish imagery from literal colour or measures of a singer’s devotion. Sleep, attachment, guidance and the merging of light at 1497–1504 are context for a return to absorption in Naam. We defer fuller questions about divine agency. See [Ang 36](https://www.gurugranthdarpan.net/0036.html).
+
+## 59 · group.DQW · Angs 36–37
+
+`siree.59` spans 1505–1523, `sg.36.5AQX` to `sg.37.TGB2`. Heading 1505. The invitation to live at home within at the pause 1510–11 frames the shift from plural *thake* at 1518 to the feminine voice *thakee* at 1520. Her own distress returns in the line about meeting the Beloved through the Shabad at 1521. We resist using her experience as a reason to withhold friendship or care. Colour at 1507 and 1516–17 carries forward the previous study. Nearness and distance at 1512–15 and the economic images at 1522 give context for lasting union. Compare [Ang 36](https://www.gurugranthdarpan.net/0036.html) and [Ang 37](https://www.gurugranthdarpan.net/0037.html).
+
+## 60 · group.A04 · Ang 37
+
+`siree.60` spans 1524–1542, `sg.37.HK9S` to `sg.37.XLVE`. Heading 1524. The opening *dekhai* at 1525 is read in light of *saar karee* at 1531. The One who creates also tends. The pause at 1529–30 locates the cooling effect of Naam in both mind and body. The adult application brings this reading into conversation with gathering virtues at 1540. We draw on this image for human tasks while recognising human limits. Compassion, Hukam, the grieving bride and union provide context. Further readings of Hukam and the bride are deferred. See [Ang 37](https://www.gurugranthdarpan.net/0037.html).
+
+## 61 · group.MWJ · Angs 37–38
+
+`siree.61` spans 1543–1561, `sg.37.K9CY` to `sg.38.3FY5`. Heading 1543. *Pir prabh* at the pause 1548–49 anchors the soul-bride reading. We study the sharp call to listen at 1544, the speaker bowing and wishing to learn from friends at 1546–47 and her request at 1556, alongside the Guru at 1557. Ego’s departure at 1552 and 1560 and grace at 1558 frame the change. Imagery of the night, desire, separation and offering body and mind is read within longing for the Divine. We draw no rule for women or human spouses. Compare [Ang 37](https://www.gurugranthdarpan.net/0037.html) and [Ang 38](https://www.gurugranthdarpan.net/0038.html).
