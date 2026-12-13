@@ -1,4 +1,5 @@
 import type { Objective } from '../../shared/v1';
+import { awareness } from './awareness';
 import { description } from './description';
 
-export const assent:Objective[] = [description];
+export const assent:Objective[] = [description, awareness];
