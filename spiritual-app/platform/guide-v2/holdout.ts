@@ -1,7 +1,8 @@
 import type {Locale} from '../../shared/v1';
 
 // Reserved before implementing the replacement retriever. These prompts and
-// rubrics never enter the Lambda bundle, embeddings or production annotations.
+// rubrics never enter the Lambda bundle, corpus vectors or production annotations.
+// Only the synthetic queries are embedded separately for the operator's test.
 // A reviewer assesses relevance against the cited passage, not string overlap.
 export type Trial={locale:Locale;question:string;criterion:string;thread?:string};
 export const holdout:Trial[]=[
