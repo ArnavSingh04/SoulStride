@@ -2,9 +2,11 @@ import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {locales} from '../shared/v1';
 import {empty,parseState} from '../mobile/model';
-import {adjacent,initialKey,locate,occurrence,remember,resume,sequence,lookup} from '../mobile/reading';
+import {adjacent,initialKey,locate,occurrence,remember,resume,sequence,lookup,bookmark,divisionStarts,fullTarget,japjiStart,lastAng,lastTarget,markedTarget,positionLabel,titleFor} from '../mobile/reading';
 import {corpus} from '../sources';
 import {record} from '../mobile/routine';
+
+import {atScroll,boundary,extend,initialRows,maxRows,measuredY,rowKey} from '../mobile/reader/window';
 test('two reminders for the same prayer retain separate positions and reset independently',()=>{
   const prayer='sukhmani-sahib';
   const routine=['a','b'].map(id=>({id,prayer,hour:7,minute:0,weekdays:[1],remind:false}));
@@ -16,13 +18,13 @@ test('two reminders for the same prayer retain separate positions and reset inde
   a.equal(resume(s,prayer,false,'a')?.index,0);
   a.equal(resume(s,prayer,false,'b')?.index,1100);
 });
-test('Ang boundaries retain manual mode and previous opens the last page',()=>{
+test('Ang boundaries retain manual mode and previous opens the last occurrence',()=>{
   const final=sequence('ang:1')!.lineIds;
   const prev=adjacent(occurrence('ang:2',0,true)!,-1)!;
   a.equal(prev.id,final.at(-1));a.equal(prev.live,true);
   a.equal(adjacent(prev,1)?.seq,'ang:2');
   const page=adjacent(occurrence('ang:2',0)!,-1)!;
-  a.ok(page.index>=final.length-6);
+  a.equal(page.index,final.length-1);
   a.equal(adjacent(occurrence('ang:1',0)!,-1),undefined);
 });
 test('long reading resumes on the exact ordered occurrence, repeated lines keep unique locations',()=>{
@@ -45,4 +47,77 @@ test('manual search returns candidates without inventing a citation',async()=>{
   a.equal((await lookup('apsjmjjj',true,()=>false,1))[0]?.id,'jp.292');
   a.equal((await lookup('hukam rajaaee chalanaa naanak',false,()=>false,1))[0]?.id,'jp.010');
   a.deepEqual(await lookup('this is not a quote',false,()=>false),[]);
+});
+
+test('every prayer can be traversed in either direction without losing, reordering or duplicating an occurrence',()=>{
+  for(const prayer of corpus.prayers)for(const dir of [1,-1] as const){
+    const start=dir===1?0:prayer.lineIds.length-1;
+    let rows=initialRows(occurrence(prayer.id,start)!);
+    let all=rows.map(r=>r.at.id);
+    while(!boundary(dir===1?rows.at(-1)!:rows[0],dir)){
+      const before=rows;
+      rows=extend(rows,dir);
+      a.notEqual(before,rows);
+      a.ok(rows.length<=maxRows);
+      a.equal(new Set(rows.map(r=>r.key)).size,rows.length);
+      const added=rows.filter(r=>!before.some(o=>o.key===r.key)).map(r=>r.at.id);
+      a.ok(added.length);
+      if(dir===1)all.push(...added);
+      else all=added.concat(all);
+    }
+    a.deepEqual(all,prayer.lineIds);
+  }
+});
+
+test('a closing prayer line, an old source bookmark and a new sequence bookmark resume at the right occurrence',()=>{
+  const p='japji-sahib';
+  a.equal(japjiStart(0),0);
+  a.equal(japjiStart(28),289);
+  a.equal(japjiStart(39),378);
+  a.equal(japjiStart(40),undefined);
+  a.equal(divisionStarts('sukhmani-sahib').length,24);
+  a.equal(divisionStarts('jaap-sahib').length,199);
+  const t={...occurrence(p,297)!,offset:0.57};
+  let s=parseState(JSON.stringify(remember({...empty,bookmarks:['jp.293']},t)));
+  a.deepEqual(lastTarget(s),t);
+  a.equal(positionLabel(t,'en'),'Pauri 29');
+  a.equal(titleFor(t,'en'),'Japji Sahib');
+  a.equal(fullTarget(markedTarget(s,'jp.293')!)?.index,292);
+  s=bookmark(s,t);
+  a.deepEqual(s.bookmarks,['jp.298','jp.293']);
+  a.equal(markedTarget(s,t.id)?.index,297);
+  a.equal(markedTarget(s,t.id)?.seq,p);
+  s=bookmark(s,t);
+  a.deepEqual(s.bookmarks,['jp.293']);
+  const previous=remember(s,{...occurrence('ang:8',3)!,offset:0.125});
+  a.deepEqual(lastAng(remember(previous,t)),lastTarget(previous));
+  const rehras=occurrence('rehraas-sahib',12)!;
+  a.equal(markedTarget(bookmark(s,rehras),rehras.id)?.seq,rehras.seq);
+  a.equal(fullTarget(locate('jp.292')!)?.index,291);
+});
+
+test('variable heights, font reflow and page prepend keep measured location across 8 → 9 → 8 and final Ang',()=>{
+  const old=occurrence('ang:8',sequence('ang:8')!.lineIds.length-1)!;
+  const next=adjacent(old,1)!;
+  a.equal(next.seq,'ang:9');
+  a.deepEqual(adjacent(next,-1),old);
+  const rows=initialRows(next),mapped=new Map(rows.map((r,i)=>[r.key,{y:i*(i+1)/2*10,height:(i+1)*10}]));
+  const frame=mapped.get(rowKey(next))!;
+  const current=atScroll(rows,mapped,frame.y+frame.height*0.35)!;
+  a.equal(current.offset,0.35);
+  a.equal(current.id,next.id);
+  a.equal(measuredY({y:1202,height:200},current.offset),1272);
+  const larger=extend(rows,-1);
+  a.deepEqual(larger.slice(-rows.length).map(r=>r.key),rows.map(r=>r.key));
+  const end=extend(initialRows(occurrence('ang:1430',0)!),1);
+  a.equal(boundary(end.at(-1)!,1),true);
+  a.equal(extend(end,1),end);
+});
+
+test('name-scoped phrase search never leaves its paath or returns stale hits',async()=>{
+  const candidates=await lookup('aades',false,()=>false,30,'japji-sahib');
+  a.ok(candidates.length>=4);
+  a.ok(candidates.every(x=>x.id.startsWith('jp.')));
+  a.deepEqual(await lookup('aades',false,()=>true,30,'japji-sahib'),[]);
+  a.deepEqual(await lookup('aades',false,()=>false,30,'unknown'),[]);
 });
