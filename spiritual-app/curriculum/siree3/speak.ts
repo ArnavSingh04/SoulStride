@@ -29,7 +29,7 @@ export const speak:Chapter={
       ['You know when he came. Do you know how seriously he takes the shift?','समय पता है। उसकी गंभीरता भी पता है?','ਵੇਲਾ ਪਤਾ ਹੈ। ਉਹਦੀ ਗੰਭੀਰਤਾ ਵੀ ਪਤਾ ਹੈ?']],
     ['regular',['He’s usually the last here.','वह अकसर आख़िरी होता है।','ਉਹ ਅਕਸਰ ਅਖ਼ੀਰਲਾ ਹੁੰਦਾ ਹੈ।'],
       ['One morning is not enough to establish a pattern.','एक सुबह से आदत नहीं जान सकते।','ਇਕ ਸਵੇਰ ਤੋਂ ਆਦਤ ਨਹੀਂ ਜਾਣ ਸਕਦੇ।']],
-    ['fact',['He came after we opened.','वह खुलने के बाद आया।','ਉਹ ਖੁੱਲ੍ਹਣ ਮਗਰੋਂ ਆਇਆ।'],
+    ['fact',['He came after the doors opened.','वह दरवाज़े खुलने के बाद आया।','ਉਹ ਦਰਵਾਜ਼ੇ ਖੁੱਲ੍ਹਣ ਮਗਰੋਂ ਆਇਆ।'],
       ['Now the organiser can ask what happened without first undoing a label.','अब आयोजक सीधे पूछ सकते हैं क्या हुआ।','ਹੁਣ ਪ੍ਰਬੰਧਕ ਸਿੱਧਾ ਪੁੱਛ ਸਕਦੇ ਹਨ ਕੀ ਹੋਇਆ।']]],
   recall:[['A poster says “Stop other people gossiping.” Whose mind does the pause address first?','पोस्टर पर लिखा है “लोगों को चुगली से रोको।” टेक पहले किसके मन से बात करती है?','ਇਸ਼ਤਿਹਾਰ ਤੇ ਲਿਖਿਆ ਹੈ “ਲੋਕਾਂ ਨੂੰ ਚੁਗਲੀ ਤੋਂ ਰੋਕੋ।” ਟੇਕ ਪਹਿਲਾਂ ਕਿਸ ਦੇ ਮਨ ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ?'],'own',
     ['hear',['The people listening','सुनने वालों के','ਸੁਣਨ ਵਾਲਿਆਂ ਦੇ'],

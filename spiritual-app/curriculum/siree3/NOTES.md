@@ -37,3 +37,15 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 42 · group.ZVY · 1226–1240
 
 `siree.42` spans `sg.29.8QG6` to `sg.30.GB8K`. Heading 1226. The inner search at 1227–1229 frames the address to one’s own mind at 1230–1231. The learner names nindaa alongside ego and pride, then turns to remembrance of the One. The same sweep reaches one Giver for all in 1238. Distinguishing a report of harm from belittling is a present application. No rule to silence a child, disallow a complaint or expose private information follows. The palace within, honour imagery, judgement and grace remain visible in context.
+
+## 43 · group.WBF · 1241–1255
+
+`siree.43` spans `sg.30.PDXH` to `sg.30.0RJF`. Heading 1241. The running mind and gracious glance at 1244, a place and the indwelling treasure at the pause (1245–1246), and the sudden absence of a place in 1247 prepare the crow in an empty house at 1248. This is a comparison within a stanza about wandering through births. Inner light and the Shabad follow. The exercises trace the change of scene without reducing grace to willpower or applying the crow as a label. The three qualities, recitation, greed and mortality need a wider reading than the image task.
+
+## 44 · group.1E8 · 1256–1270
+
+`siree.44` spans `sg.30.ECV4` to `sg.30.5YWK`. Heading 1256. The pause at 1260–1261 contains rahaau twice. Read the first as remaining in the True One under the Guru’s guidance, the second as the marker after the numeral. The echo of saach and the call to practise in the Shabad carry the learning beyond punctuation. Compare [Ang 30 commentary](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=30&g=1&h=0&k=1&p=1&r=0&t=1). Grace, the four states and the closing image of one light in two forms remain in view without a definitive claim about metaphysics or performance conventions.
+
+## 45 · group.5LB · 1271–1285
+
+`siree.45` spans `sg.31.TBVF` to `sg.31.RRAP`. Heading 1271. In 1272–1274, turning from nectar, being lured away and failing to remember lead to the startling image of drowning without water. The pause (1275–1276) turns to refuge and the Guru’s Shabad dwelling within so that the One is remembered. The exercises ask what a metaphor makes visible. The body as a figure of maya, service, fruit, joy and grace carry the argument further. The lesson draws no promises of material reward from 1280 and no conclusion about a learner’s spiritual state.
