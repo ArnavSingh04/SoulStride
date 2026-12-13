@@ -11,5 +11,9 @@ import {speak} from './speak';
 import {crow} from './crow';
 import {pauseTwice} from './pauseTwice';
 import {dryGround} from './dryGround';
+import {sweetSpeech} from './sweetSpeech';
+import {longing} from './longing';
+import {givenChance} from './givenChance';
+import {homecoming} from './homecoming';
 
-export const third:Chapter[]=[thirst,atHome,touchstone,safflower,wash,stock,ocean,blossom,speak,crow,pauseTwice,dryGround];
+export const third:Chapter[]=[thirst,atHome,touchstone,safflower,wash,stock,ocean,blossom,speak,crow,pauseTwice,dryGround,sweetSpeech,longing,givenChance,homecoming];

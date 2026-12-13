@@ -49,3 +49,19 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 45 · group.5LB · 1271–1285
 
 `siree.45` spans `sg.31.TBVF` to `sg.31.RRAP`. Heading 1271. In 1272–1274, turning from nectar, being lured away and failing to remember lead to the startling image of drowning without water. The pause (1275–1276) turns to refuge and the Guru’s Shabad dwelling within so that the One is remembered. The exercises ask what a metaphor makes visible. The body as a figure of maya, service, fruit, joy and grace carry the argument further. The lesson draws no promises of material reward from 1280 and no conclusion about a learner’s spiritual state.
+
+## 46 · group.GXW · 1286–1300
+
+`siree.46` spans `sg.31.LLKB` to `sg.31.3KVL`. Heading 1286. The comparison in 1287–1289 uses a bride’s ornaments and the absence of the beloved. The pause (1290–1291) joins undivided remembrance with company. In 1292–1294 inward closeness to the Beloved is accompanied by gentle speech and humility. These images address spiritual orientation across genders. They set no expectations about a spouse, clothing, obedience or tolerating harm. The closing account of grace, the Guru’s way and loss of ego gives context to the change.
+
+## 47 · group.7YR · 1301–1315
+
+`siree.47` spans `sg.31.KF4G` to `sg.32.YY4A`. Heading 1301. At 1305–1306 the words gur bin and bin gur turn around, while the second half adds the possibility that everyone might long for devotion. The loss of sleep and longing for the Beloved at 1307–1309 continue the comparison, with the Shabad named explicitly. The focus is the relation of desire to guidance, never a claim to authority by a person. The wandering voice, treasure of Naam and lasting colour at 1310–1315 show the movement towards a different kind of wealth.
+
+## 48 · group.DDU · 1316–1330
+
+`siree.48` spans `sg.32.7XAT` to `sg.32.8TS8`. Heading 1316. Read the urgency of the pause at 1320–1321 about the loss of a life without devotion alongside the repeated aape in 1322–1324. It is the One who also enables service. The objective is to see both responsibility and gift. A present application is to notice conditions that allow others to serve. It is never a verdict on someone’s worth or religious commitment. Family attachment, the enduring Friend in 1327 and grace in the closing stanza remain in context.
+
+## 49 · group.08G · 1331–1345
+
+`siree.49` spans `sg.32.LU33` to `sg.32.NDZ8`. Heading 1331. The opening honours parents alongside service and the departure of pride. The Shabad makes a home in the mind at the pause (1335–1336). Read the coming home in grace, enduring union and reunion after long separation at 1337–1342 alongside the final reference to the Shabad at 1345. This teaches spiritual homecoming, distinct from predicting a family event or imposing reconciliation. Repeated words on agency in 1340 and 1342 frame the reunion. Their broader implications and the final fearless Name are left for study.
