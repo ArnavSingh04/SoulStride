@@ -68,6 +68,10 @@ def fixture(phone):
     edition=Edition()
     class Handler(BaseHTTPRequestHandler):
         def serve(self):
+            if self.command=='POST':
+                n=int(self.headers.get('Content-Length','0'))
+                if not 0<=n<=1024 or self.rfile.read(n)!=b'{}':self.send_error(400);return
+            if self.headers.get('Cache-Control')!='no-store':self.send_error(400);return
             status,body=edition.request(self.command,self.path,self.headers.get('Authorization'))
             if not isinstance(body,bytes):body=json.dumps(body).encode()
             self.send_response(status)

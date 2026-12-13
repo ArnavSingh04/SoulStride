@@ -73,6 +73,8 @@ test('only the invite goes to sign-in; managed questions cannot persist, and all
   assert.deepEqual(await client.budget(session),budget);
   await client.signOut(session);
   for(const {init,url} of calls.slice(1)){
+    assert.equal(init.cache,undefined,'React Native must preserve the exact URL');
+    assert.equal(new Headers(init.headers).get('Cache-Control'),'no-store');
     assert.equal(new Headers(init.headers).get('Authorization'),'Bearer '+session.token);
     assert.ok(url.startsWith(endpoint+'/v1/'));
     assert.ok(!url.includes(session.token));

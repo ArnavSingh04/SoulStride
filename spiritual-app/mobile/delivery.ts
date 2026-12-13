@@ -25,8 +25,11 @@ export function channel(base:string,transport:typeof fetch) {
     const timer=setTimeout(()=>controller.abort(),13000);
     try{
       const url=origin+'/v2/'+path;
-      const result=await transport(url,{method:body?'POST':'GET',credentials:'omit',cache:'no-store',
-        headers:{Accept:'application/json',...(body?{'Content-Type':'application/json'}:{}),
+      // The React Native fetch polyfill rewrites the GET URL when the
+      // cache option is set. Send the HTTP directive without weakening the
+      // exact endpoint and redirect checks.
+      const result=await transport(url,{method:body?'POST':'GET',credentials:'omit',
+        headers:{Accept:'application/json','Cache-Control':'no-store',...(body?{'Content-Type':'application/json'}:{}),
           ...(token?{Authorization:'Bearer '+token}:{})},
         redirect:'error',signal:controller.signal,body:body?JSON.stringify(body):undefined});
       if(result.redirected||result.url&&result.url!==url)throw Error('Unexpected content host');

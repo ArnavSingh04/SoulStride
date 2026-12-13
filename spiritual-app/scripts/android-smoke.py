@@ -298,7 +298,10 @@ class TestPhone:
         self.tap('tab-home')
 
     def connectivity(self,ed):
-        assert ('corrupt-manifest','objects') in ed.events
+        for _ in range(20):
+            if ('corrupt-manifest','objects') in ed.events:break
+            time.sleep(.2)
+        assert ('corrupt-manifest','objects') in ed.events,ed.events
         self.tap('settings')
         item=self.find('check-course',True)
         assert 'Offline' in label(item)

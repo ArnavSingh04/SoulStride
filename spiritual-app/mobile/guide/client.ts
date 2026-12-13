@@ -76,7 +76,7 @@ export function makeClient(base:string,transport:typeof fetch) {
   const endpoint=baseAddress(base);
   async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string,abort?:AbortSignal) {
     check(endpoint,'offline');
-    const headers:Record<string,string>={Accept:'application/json'};
+    const headers:Record<string,string>={Accept:'application/json','Cache-Control':'no-store'};
     if(session){
       check(!expired(parseSession(session)),'expired');
       headers.Authorization='Bearer '+session.token;
@@ -90,7 +90,7 @@ export function makeClient(base:string,transport:typeof fetch) {
     const timer=setTimeout(()=>controller.abort(),path.endsWith('/guide')?27000:10000);
     try{
       const response=await transport(endpoint+path,{method,headers,body:data?JSON.stringify(data):undefined,
-        signal:controller.signal,redirect:'error',credentials:'omit',cache:'no-store'});
+        signal:controller.signal,redirect:'error',credentials:'omit'});
       const status=response.status;
       if(!response.ok){
         throw new GuideError(status===401?(session?'expired':'invalid'):status===403?'blocked':

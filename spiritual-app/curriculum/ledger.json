@@ -1587,10 +1587,10 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.1.0",
-    "sha256": "b2d90af888be4a2fa192aec22324dc605b45c0a3b8ce4f226f4c11b1357308b3",
-    "reviewDigest": "75a7cd9157d8f23cec74a1734c06613bbee6966272155ffebaad3c2a0d35213b",
-    "previous": "2.0.0",
+    "version": "2.2.0",
+    "sha256": "de413cae366f173c729d75dfc2cf8edaa74ef4144850930f3366a73308f8b15f",
+    "reviewDigest": "27abeff5bdea5c162da6161f81ea06df01ea48744a81a6d668174068e7cf934d",
+    "previous": "2.1.0",
     "next": "sg.14.6QG7",
     "claims": [],
     "published": [
@@ -1613,51 +1613,60 @@
         "objectives": 77,
         "variants": 924,
         "distribution": "staging only, engineering fixture 110"
+      },
+      {
+        "version": "2.2.0",
+        "sha256": "de413cae366f173c729d75dfc2cf8edaa74ef4144850930f3366a73308f8b15f",
+        "reviewDigest": "27abeff5bdea5c162da6161f81ea06df01ea48744a81a6d668174068e7cf934d",
+        "commit": "a38a202d65abf89cea990c596b64d0fda10ed3f1",
+        "build": 111,
+        "objectives": 77,
+        "variants": 924
       }
     ],
     "occurrences": 587,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 3726,
-        "chance": 41.56,
+        "questions": 4665,
+        "chance": 37.72,
         "positions": {
-          "1": 1500,
-          "2": 1656,
-          "3": 570
+          "1": 1680,
+          "2": 1944,
+          "3": 1041
         },
         "chars": {
-          "longest": 45.15,
-          "shortest": 35.69,
-          "uniqueLongest": 1553
+          "longest": 37.8,
+          "shortest": 35.07,
+          "uniqueLongest": 1602
         },
         "words": {
-          "longest": 46.14,
-          "shortest": 35.29,
-          "uniqueLongest": 1180
+          "longest": 39.27,
+          "shortest": 34.33,
+          "uniqueLongest": 1269
         }
       },
       "application": {
-        "questions": 1002,
-        "chance": 37.72,
+        "questions": 1470,
+        "chance": 36.29,
         "positions": {
-          "1": 372,
-          "2": 373,
-          "3": 257
+          "1": 528,
+          "2": 553,
+          "3": 389
         },
         "chars": {
-          "longest": 43.2,
-          "shortest": 29.03,
-          "uniqueLongest": 408
+          "longest": 36.18,
+          "shortest": 32.3,
+          "uniqueLongest": 489
         },
         "words": {
-          "longest": 45.11,
-          "shortest": 28.14,
-          "uniqueLongest": 367
+          "longest": 38.84,
+          "shortest": 31.77,
+          "uniqueLongest": 424
         }
       },
-      "nearFlags": 91,
-      "lengthFlags": 51
+      "nearFlags": 184,
+      "lengthFlags": 39
     },
     "objectives": [
       {
@@ -2108,7 +2117,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2130,7 +2139,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2158,7 +2167,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2186,7 +2195,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2214,7 +2223,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2239,7 +2248,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2261,7 +2270,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.4.0"
@@ -2321,7 +2330,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2342,7 +2351,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2362,7 +2371,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2394,7 +2403,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2427,7 +2436,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2453,7 +2462,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2485,7 +2494,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2517,7 +2526,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2539,7 +2548,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2557,7 +2566,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2589,9 +2598,10 @@
         "scope": "curriculum/yogis/NOTES.md",
         "focus": "Distinguish Aad and anaad in the closing line.",
         "practice": [
-          "reading"
+          "reading",
+          "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2612,7 +2622,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2631,9 +2641,10 @@
         "scope": "curriculum/yogis/NOTES.md",
         "focus": "Follow who sees whom and why this evokes wonder.",
         "practice": [
-          "reading"
+          "reading",
+          "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2655,7 +2666,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.5.0"
@@ -2676,7 +2687,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2700,7 +2711,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2721,7 +2732,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2743,7 +2754,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2769,7 +2780,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2793,7 +2804,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2819,7 +2830,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2840,9 +2851,10 @@
         "scope": "curriculum/closing/NOTES.md",
         "focus": "Hear the relationship between Hukam and action.",
         "practice": [
-          "reading"
+          "reading",
+          "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2865,7 +2877,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2891,7 +2903,7 @@
           "reading",
           "application"
         ],
-        "assessed": 27,
+        "assessed": 51,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.6.0"
@@ -2917,7 +2929,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.7.0"
@@ -2946,7 +2958,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.7.0"
@@ -2972,7 +2984,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.7.0"
@@ -3005,7 +3017,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.8.0"
@@ -3033,7 +3045,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.8.0"
@@ -3062,7 +3074,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.8.0"
@@ -3094,7 +3106,7 @@
           "reading",
           "application"
         ],
-        "assessed": 24,
+        "assessed": 48,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.8.0"
@@ -3127,7 +3139,7 @@
           "reading",
           "application"
         ],
-        "assessed": 36,
+        "assessed": 60,
         "recall": 12,
         "variants": 12,
         "firstPublished": "1.8.0"
@@ -3596,6 +3608,6 @@
         "firstPublished": "2.1.0"
       }
     ],
-    "contentCommit": "158fe5fbbb98059faa3055385af9e22cd4bde2b8"
+    "contentCommit": "a38a202d65abf89cea990c596b64d0fda10ed3f1"
   }
 }

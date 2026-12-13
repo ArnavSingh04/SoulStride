@@ -122,7 +122,9 @@ test('corrupt or interrupted download never activates, concurrent usage shares o
 test('guest content grant retries once on expiry and refuses redirects',async()=>{
   const base='https://example.org',d={sha256:'e'.repeat(64),bytes:20};
   let grants=0;
-  const api=channel(base,async(url)=>{
+  const api=channel(base,async(url,init)=>{
+    a.equal(init?.cache,undefined,'native fetch mutates the URL for cache overrides');
+    a.equal(new Headers(init?.headers).get('Cache-Control'),'no-store');
     if(url===base+'/v2/access')return Response.json({ttl:120,token:String(++grants).repeat(43)});
     if(grants===1)return new Response('',{status:401});
     return Response.json(d);
