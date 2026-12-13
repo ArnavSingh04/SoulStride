@@ -5,5 +5,8 @@ import {touchstone} from './touchstone';
 import {safflower} from './safflower';
 import {wash} from './wash';
 import {stock} from './stock';
+import {ocean} from './ocean';
+import {blossom} from './blossom';
+import {speak} from './speak';
 
-export const third:Chapter[]=[thirst,atHome,touchstone,safflower,wash,stock];
+export const third:Chapter[]=[thirst,atHome,touchstone,safflower,wash,stock,ocean,blossom,speak];

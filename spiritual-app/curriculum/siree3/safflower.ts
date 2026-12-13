@@ -31,13 +31,13 @@ export const safflower:Chapter={
       ['You can see the size of the gathering, but only on one day.','सबकी गिनती दिखती है पर बस एक दिन की।','ਸਾਰਿਆਂ ਦੀ ਗਿਣਤੀ ਦਿੱਸਦੀ ਹੈ ਪਰ ਇਕ ਦਿਨ ਦੀ।']],
     ['colour',['Bright flags above the new plants','नए पौधों के ऊपर रंगीन झंडे','ਨਵੇਂ ਬੂਟਿਆਂ ਉੱਤੇ ਰੰਗਲੇ ਝੰਡੇ'],
       ['The colours mark a celebration. Who comes back after it?','रंग उत्सव दिखाते हैं। बाद में कौन लौटता है?','ਰੰਗ ਜਸ਼ਨ ਵਿਖਾਉਂਦੇ ਹਨ। ਮਗਰੋਂ ਕੌਣ ਮੁੜਦਾ ਹੈ?']]],
-  recall:[['Near the start, what is paired with hearing and then repeated before the flower image?','आरंभ में सुनने के साथ क्या आया जो फूल से पहले फिर आया?','ਸ਼ੁਰੂ ਵਿਚ ਸੁਣਨ ਨਾਲ ਕੀ ਆਇਆ ਜੋ ਫੁੱਲ ਤੋਂ ਪਹਿਲਾਂ ਫਿਰ ਆਇਆ?'],'accept',
+  recall:[['Someone recalls only “hearing”. Read the opening and the lines before the flower again. What went with hearing both times?','किसी को बस “सुनना” याद है। आरंभ और फूल से पहले की पंक्तियाँ फिर पढ़ें। दोनों बार सुनने के साथ क्या था?','ਕਿਸੇ ਨੂੰ ਬਸ “ਸੁਣਨਾ” ਚੇਤੇ ਹੈ। ਸ਼ੁਰੂ ਤੇ ਫੁੱਲ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਤੁਕਾਂ ਮੁੜ ਪੜ੍ਹੋ। ਦੋਵੇਂ ਵਾਰ ਸੁਣਨ ਨਾਲ ਕੀ ਸੀ?'],'accept',
     ['sing',['Singing together','मिलकर गाना','ਰਲ ਕੇ ਗਾਉਣਾ'],
       ['Singing praise comes towards the end. Look for sun near the start.','गुण गाना अंत में है। आरंभ में सुणि देखें।','ਗੁਣ ਗਾਉਣੇ ਅੰਤ ਵਿਚ ਹਨ। ਸ਼ੁਰੂ ਵਿਚ ਸੁਣਿ ਵੇਖੋ।']],
     ['copy',['Following a crowd','देखादेखी करना','ਦੇਖਾ ਦੇਖੀ ਕਰਨੀ'],
       ['Copying is questioned in the final stanza. What can we take inward?','अंतिम पद में देखादेखी पर सवाल है। भीतर क्या उतार सकते हैं?','ਆਖ਼ਰੀ ਬੰਦ ਵਿਚ ਦੇਖਾ ਦੇਖੀ ਉੱਤੇ ਸਵਾਲ ਹੈ। ਅੰਦਰ ਕੀ ਲੈ ਸਕਦੇ ਹਾਂ?']],
     ['accept',['Taking it to heart','मन से मानना','ਮਨੋਂ ਮੰਨਣਾ'],
-      ['Hearing and accepting belong together in both places.','दोनों जगह सुनना और मानना साथ हैं।','ਦੋਵੇਂ ਥਾਵਾਂ ਤੇ ਸੁਣਨਾ ਤੇ ਮੰਨਣਾ ਇਕੱਠੇ ਹਨ।']]],
+      ['Maniaa appears twice. Hearing reaches the heart when the listener takes in what was heard.','मंनिआ दो बार है। सुनी बात को मान लेने में वह मन में उतरती है।','ਮੰਨਿਆ ਦੋ ਵਾਰ ਹੈ। ਸੁਣੀ ਗੱਲ ਨੂੰ ਮੰਨ ਲੈਣ ਨਾਲ ਉਹ ਮਨ ਵਿਚ ਉਤਰਦੀ ਹੈ।']]],
   stories:{
     child:{
       title:['After the ribbons','फीतों के बाद','ਫੀਤਿਆਂ ਮਗਰੋਂ'],

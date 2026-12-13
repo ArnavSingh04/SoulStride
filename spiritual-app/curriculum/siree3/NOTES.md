@@ -25,3 +25,15 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 39 · group.32L · 1181–1195
 
 `siree.39` spans `sg.28.YSLY` to `sg.29.YAGD`. Heading 1181. Trading under guidance, Naam as the goods and support, and an inexhaustible store fill 1182–1184. The pause at 1185–1186 abruptly addresses the mind and its sluggishness about remembering. Here the link between the two is the lesson. The closing emphasis on grace at 1193–1195 keeps the store from becoming wages for effort. Discernment, hypocrisy and the image of many lives remain in context. No one is marked for needing rest.
+
+## 40 · group.1V7 · 1196–1210
+
+`siree.40` spans `sg.29.SLH7` to `sg.29.3T8W`. Heading 1196. Opening Naam as an ocean of peace at 1197, the repeated anadin at 1198 and the pause at 1200–1201 let us read suffering alongside refuge, remembrance and peace. The last line widens support to all beings. The question work is about duration and scope, leaving the related images of fire and darkness at 1204, stain and the restless game for later study. No illness, grief or other hardship is attributed to a person’s devotion.
+
+## 41 · group.RHL · 1211–1225
+
+`siree.41` spans `sg.29.GG60` to `sg.29.CKJS`. Heading 1211 retains ਸ੍ਰੀਰਾਗੁ. As in 35, the pause (1215–1216) situates detachment at home. Here the independent question is how to read udaasaa with blossoming, joy and company in 1217–1219 and the heart filled with Naam at 1220. This is a contextual gloss on one register of bairaag, not an exhaustive definition. The final question on reverence at 1225 stays open. Compared the verse sequence and the Punjabi commentary on [Ang 29](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=29&g=1&h=1&k=1&p=0&r=0&t=2).
+
+## 42 · group.ZVY · 1226–1240
+
+`siree.42` spans `sg.29.8QG6` to `sg.30.GB8K`. Heading 1226. The inner search at 1227–1229 frames the address to one’s own mind at 1230–1231. The learner names nindaa alongside ego and pride, then turns to remembrance of the One. The same sweep reaches one Giver for all in 1238. Distinguishing a report of harm from belittling is a present application. No rule to silence a child, disallow a complaint or expose private information follows. The palace within, honour imagery, judgement and grace remain visible in context.
