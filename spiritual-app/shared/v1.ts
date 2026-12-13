@@ -22,13 +22,14 @@ export interface Line {
 export interface Passage {id:string; lineIds:string[]; title:Localized}
 export interface Prayer extends Passage {edition:string; complete:boolean}
 export interface Corpus {editions:Edition[]; lines:Line[]; passages:Passage[]; prayers:Prayer[]}
-export type Option = {id:string; text:string; feedback:string};
+export type Option = {id:string; text:string; feedback:string; conceptId?:string};
 export interface Exercise {
   id:string; kind:'words'|'application'|'recall'|'reading'; prompt:string;
   options:Option[]; correctId:string;
 }
 export interface Variant {
   locale:Locale; stage:Stage; title:string; scene:string; explanation:string;
+  glossary?:{conceptId:string;term:string;meaning:string}[];
   goal:string; misconception:string; exercises:Exercise[]; recall:Exercise; reflection:string;
 }
 export interface Objective {
@@ -50,7 +51,9 @@ export interface ProgressRequest {events:ProgressEvent[]}
 export interface ProgressReply {events:ProgressEvent[]}
 export interface Budget {spentMicros:number; heldMicros:number; limitMicros:number; resetAt:string}
 export interface Citation {lineId:string; quote:string}
-export interface GuideRequest extends Profile {requestId:string; question:string; threadId:string; scope?:string; remember?:boolean}
+export interface GuideRequest extends Profile {requestId:string; question:string; threadId:string; scope?:string; remember?:boolean;
+  hideOriginal?:boolean; recent?:{question:string;message:string}[];
+}
 export interface GuideReply {
   status:'ok'|'uncertain'|'limit'|'offline'|'unavailable'; message:string;
   citations:Citation[]; budget?:Budget;
