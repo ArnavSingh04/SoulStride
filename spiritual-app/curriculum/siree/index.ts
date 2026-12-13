@@ -1,6 +1,7 @@
 import {chapter} from '../v2/author';
 import {third} from '../siree3';
 import {laterThird} from '../siree3b';
+import {fourth} from '../siree4';
 import {pearls} from './pearls';
 import {power} from './power';
 import {ink} from './ink';
@@ -52,6 +53,6 @@ const opening=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,h
 
 // Assign consecutive sort keys here so each author's sequence remains intact
 // when a single shabad needs two readings. Prerequisites still use stable IDs.
-const continuation=[...third,...laterThird];
+const continuation=[...third,...laterThird,...fourth];
 const offset=opening.at(-1)!.order;
 export const siree=[...opening,...continuation.map((c,i)=>({...c,order:offset+i+1}))].map(chapter);

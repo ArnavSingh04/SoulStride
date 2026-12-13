@@ -124,7 +124,7 @@ export const dye:Chapter={
           ['That keeps the same boundary. Where would everyone else go?', 'सीमा वही रही। और सब कहाँ आएँगे?', 'ਹੱਦ ਉਹੀ ਰਹੀ। ਹੋਰ ਸਾਰੇ ਕਿੱਥੇ ਆਉਣਗੇ?']],
         ['apart',['A wider circle beside the first','पहले के पास एक बड़ा घेरा','ਪਹਿਲੇ ਕੋਲ ਇਕ ਵੱਡਾ ਘੇਰਾ'],
           ['Separate circles would leave the first group outside the line about hope.', 'अलग घेरों में पहली टोली आस से बाहर रह जाएगी।','ਵੱਖ ਘੇਰਿਆਂ ਵਿਚ ਪਹਿਲੀ ਟੋਲੀ ਆਸ ਤੋਂ ਬਾਹਰ ਰਹਿ ਜਾਵੇਗੀ।']]],
-      reflection:['Which small word changed your drawing most?', 'किस छोटे शब्द ने चित्र सबसे ज़्यादा बदला?', 'ਕਿਹੜੇ ਨਿੱਕੇ ਲਫ਼ਜ਼ ਨੇ ਤਸਵੀਰ ਸਭ ਤੋਂ ਵੱਧ ਬਦਲੀ?']
+      reflection:['Who might we leave outside the circle if we miss the word “all”?','“सब” शब्द छूटे तो किसे घेरे से बाहर रख देंगे?','“ਸਭ” ਲਫ਼ਜ਼ ਰਹਿ ਜਾਵੇ ਤਾਂ ਕਿਹਨੂੰ ਘੇਰੇ ਤੋਂ ਬਾਹਰ ਰੱਖ ਦੇਵਾਂਗੇ?']
     }
   }
 };

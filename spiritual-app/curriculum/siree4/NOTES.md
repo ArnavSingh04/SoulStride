@@ -10,3 +10,13 @@ Read the complete six shabads in order with the exact reader text in `sources/da
 ## Shabad 66 · Ang 40 · group.DPP
 
 * `siree.66` covers 1630–1644, `sg.40.03CZ` to `sg.40.2EPK`. Heading 1630. A friend turned towards the Guru, the pause at 1634–1635 and Naam as a jewel beyond price lead to the image of the Guru as a pool of amrit. Track the sound of *pargaas* and the phrase about Naam taking root. The severe laments, language of total devotion and warning about anger in the third stanza remain available in context. They are never applied as labels for a person or social group, or as instructions to the learner.
+
+## Shabad 67 · Ang 40 · group.8WE
+
+* `siree.67` covers 1645–1653, `sg.40.HKW0` to `sg.40.VAFL`. Heading 1645. The three occurrences of *gun* in 1646 lead into praise among friends, diamonds and deep colour. The pause at 1649–1650 holds both satisfaction in praise and thirst for Naam. A tally of actions cannot substitute for the Guru. The identity of each diamond remains open. The rhythm example is a listening exercise, with no claim to prescribe musical practice.
+* `siree.67.boat` covers 1654–1659, `sg.40.PBCP` to `sg.40.1YPT`. Nearness and distance are kept together by the image of the curtain. Gold, iron and a boat nearby lead into the boarding question, answered by a line that holds walking and sitting together. The close speaks of the Guru bringing about union.
+
+## Shabad 68 · Ang 41 · group.0CJ
+
+* `siree.68` covers 1660–1668, `sg.41.0W1S` to `sg.41.RZU8`. Heading 1660. The feminine forms *kharhee* and *nimaanee* are reflected in the voice of the seeker, without an inference about who may speak the words. Asking, eagerness and following lead to the appeal at 1664–1665. Listen for *nimaanee*, *nimaaneaa* and *maan*, then for the direction of praise. The learning example gives no one authority over a learner.
+* `siree.68.water` covers 1669–1674, `sg.41.NGJC` to `sg.41.1VSG`. Shared longing and unfulfilled longing precede the line about what is written. Repeated *aape* and *aap* carry the turn towards the One. Mercy, following and the final image are held together without assessing a single metaphysical reading of water meeting water. Compare [Ang 41](https://www.commonlight.world/texts/guru-granth-sahib/41).
