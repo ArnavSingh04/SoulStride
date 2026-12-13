@@ -7,8 +7,9 @@ import { corpus } from '../sources';
 import { opening } from './opening';
 import { validateObjectives } from './validate';
 import { win } from './win';
+import { path } from './path';
 
-const all = [...opening,win];
+const all = [...opening,...path,win];
 const issues=validateObjectives(all,corpus.lines,corpus.passages);
 const labels = {child:'Independent reader', teen:'Teen', young:'Young adult', adult:'Work and care'};
 const languages = {en:'English', hi:'हिन्दी', pa:'ਪੰਜਾਬੀ'};
@@ -114,9 +115,9 @@ document.querySelector('nav').addEventListener('change', apply)
 apply()
 </script></body></html>`;
 
-const path=resolve('curriculum/preview.local.html');
-writeFileSync(path,html);
-console.log(path);
+const outputPath=resolve('curriculum/preview.local.html');
+writeFileSync(outputPath,html);
+console.log(outputPath);
 if (issues.length) {
   console.error(issues.join('\n'));
   process.exitCode=1;

@@ -8,6 +8,9 @@ test('force-close round trip, first attempts, stage changes, idempotent replay a
   let s=start({...empty,ready:true,locale:'en',stage:'young'},o);
   a.equal(finish(s,2),s);
   s=miss(miss(s,'words'),'words');
+  s=changeProfile({...s,step:{...s.step!,index:1}},{locale:'en'});
+  a.equal(s.step?.index,1);
+  a.deepEqual(s.step?.missed,['words']);
   s=finish({...s,step:{...s.step!,index:3}},2,now);
   for(const stage of stages)for(const locale of locales){
     s=changeProfile(parseState(JSON.stringify(s)),{stage,locale});
@@ -27,10 +30,12 @@ test('force-close round trip, first attempts, stage changes, idempotent replay a
   a.throws(()=>parseState('{"schema":4}'));
 });
 test('stable shuffles and read-only guest migration preserve repeat slots and isolate accounts',async()=>{
-  const keys:Record<string,string>={'guest-device-id':'123','routine:123':JSON.stringify({slots:[{prayerIds:['a','a']}]}),'progress:123':'{"xp":50}'};
+  const keys:Record<string,string>={'guest-device-id':'123','theme-mode':'dark','routine:123':JSON.stringify({slots:[{prayerIds:['japji-sahib','kirtan-sohila','japji-sahib']}]}),'progress:123':'{"xp":50}',
+    'completions:123':JSON.stringify([{date:'2026-09-01',completedPrayers:{'japji-sahib':true,'jaap-sahib':false}}])};
   const kv={getItem:async(k:string)=>keys[k.replace('@soulstride:','')]??null,setItem:async()=>{throw Error()}};
   const s=await readLocal(kv);
   a.equal(s.routine.length,2); a.notEqual(s.routine[0].id,s.routine[1].id);
   a.equal(s.legacyXp,50); a.deepEqual(await readLocal(kv,'other'),empty);
+  a.equal(s.theme,'dark');a.deepEqual(s.log,{'2026-09-01|prior-japji-sahib':'japji-sahib'});
   a.deepEqual(shuffled([1,2,3],90),shuffled([1,2,3],90));
 });

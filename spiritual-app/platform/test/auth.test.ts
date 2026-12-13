@@ -14,7 +14,7 @@ test('bearer scope, expiry, reinstalls, guest transfer and conflicting upload',a
   await assert.rejects(signIn(db,{invite:'a'.repeat(43)},'test',date),{code:401});
   const first=await signIn(db,req,'test',date);
   const other=await signIn(db,req,'test',date);
-  assert.notEqual(first.token,other.token);assert.equal(first.subject,other.subject);
+  assert.equal(first.cloud,true);assert.equal(first.managed,false);assert.notEqual(first.token,other.token);assert.equal(first.subject,other.subject);
   const token='Bearer '+first.token;
   await assert.rejects(authenticate(db,token,new Date(first.expiresAt)),{code:401});
   const user=await authenticate(db,token,date);

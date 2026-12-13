@@ -1,0 +1,40 @@
+# Japji Sahib • teaching notes
+
+## Pauri 1 · Ang 1
+
+The verse moves from limits to two questions and an answer. The four opening lines belong together because each contains ਨ. The next two lines form the second lesson. Learners can revisit the full pauri from either lesson. Each stage practises a different aspect of the same reading.
+
+| Objective | Lines | Direct work | In context |
+|---|---|---|---|
+| japji.1.limits | jp.005–008 | All four profiles read across repetition, silence, accumulating things and cleverness. Children hear the two uses of quiet, teens examine hunger, young adults compare interpretations of repetition, adults follow a change from thousands to one. | Each profile studies one image closely and revisits another. No score for experiencing stillness or for giving up a possession. |
+| japji.1.walk | jp.009–010 | The repeated ਕਿਵ, becoming truthful, the barrier of falsehood, and ਚਲਣਾ in Hukam. Learners practise connecting the response to real speech and action. | The ending ਲਿਖਿਆ ਨਾਲਿ is presented in context. Its interpretive range is not independently assessed. The next pauri develops Hukam. |
+
+[Professor Sahib Singh’s Darpan, Ang 1](https://www.gurugranthdarpan.net/0001.html) reads the opening image in terms of outward cleansing. [SriGranth, Ang 1](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1) displays an English rendering in terms of thought. The learning materials quote the app’s verified original. They examine the shared emphasis on limits and leave room for both readings. Neither gloss is a keyed answer.
+
+The examples of a printed credit, a puzzle piece, a lease and a private conversation illustrate possible actions. Truthful living has a wider spiritual scope than reporting a fact. The answer never equates a person’s command with divine will or treats a need for privacy as falsehood. The final review should check that distinction in each locale.
+
+## Pauri 2 · Ang 1
+
+`japji.2` keeps jp.011–016 together. The structure moves from naming what comes into being through Hukam to a claim about all, then to a change in the speaker. The lesson distinguishes universal scope from the possibility of describing Hukam fully. See [Ang 1](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1) and the [Darpan discussion](https://www.gurugranthdarpan.net/0001.html).
+
+| Lines | Direct work | Boundaries |
+|---|---|---|
+| jp.011–012 | Children consider the growing bean. Young adults test the limits of a map. Teens revisit honour. | Naming dependence on Hukam leaves room to recognise a person’s effort. |
+| jp.013–014 | Teens identify the pair for pain and joy. Adults read difference, blessing and wandering in the context of losing work. | High and low remain part of the contrast. No caste hierarchy, diagnosis of spiritual worth or explanation of an individual's suffering is taught. |
+| jp.015–016 | Every stage distinguishes everyone's inclusion in Hukam from understanding it. Practice and recall examine the self-centred claim to know or control the whole. | Counting pronouns is a distractor. The explanation of haumai introduces self-centredness and leaves its fuller study for later. |
+
+## Pauri 3 · Angs 1–2
+
+Eight entries beginning ਗਾਵੈ ਕੋ lead into a shift in sound, then the contrast between enduring giving and the finite recipient. The source continues from [Ang 1](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1) to [Ang 2](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2). Both lessons preserve the original order.
+
+| Objective | Lines | Practice and assessment |
+|---|---|---|
+| japji.3.voices | jp.017–018 | Children compare power and gift in one rainstorm. |
+| japji.3.voices | jp.019–020 | Young adults read the repeated opening aloud and distinguish qualities and difficult reflection. |
+| japji.3.voices | jp.021–022 | Adults read creation and mortality together. The album is an illustration. No claims about an individual's afterlife or how grief must feel. |
+| japji.3.voices | jp.023–024 | Teens read distance and presence across the turn of the Ang. Splitting here would separate the pair. |
+| japji.3.giving | jp.025–026 | Teens hear repeated telling on a scale that defeats a complete catalogue. |
+| japji.3.giving | jp.027–028 | Children and young adults identify who gives and who grows weary. A deliberately mistaken paraphrase appears as a draft for correction in the young adult scene. |
+| japji.3.giving | jp.029–030 | Young adults revisit Hukam. Adults read joy and freedom from anxiety in the closing line and question using it to impose an unlimited obligation on a volunteer. |
+
+Each profile sees every cited line. The assessment covers the shared movement with the specific emphases above, without testing every vocabulary item in every profile.

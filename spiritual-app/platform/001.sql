@@ -33,6 +33,20 @@ CREATE TABLE IF NOT EXISTS soul.threads (
   anchor text NOT NULL, expires timestamptz NOT NULL, history jsonb,
   PRIMARY KEY(subject,thread)
 );
+-- A deleted thread cannot be recreated by an older in-flight provider reply.
+-- Re-running migration 001 upgrades pre-release databases without dropping rows.
+ALTER TABLE soul.threads ADD COLUMN IF NOT EXISTS generation uuid NOT NULL DEFAULT gen_random_uuid();
+
+CREATE OR REPLACE FUNCTION soul.invalidate_threads() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  DELETE FROM soul.threads WHERE subject=NEW.subject;
+  RETURN NEW;
+END $$;
+CREATE OR REPLACE TRIGGER invalidate_guide_on_access_change
+  AFTER UPDATE OF active, managed, cloud ON soul.members
+  FOR EACH ROW WHEN ((OLD.active,OLD.managed,OLD.cloud) IS DISTINCT FROM (NEW.active,NEW.managed,NEW.cloud))
+  EXECUTE FUNCTION soul.invalidate_threads();
+
 CREATE TABLE IF NOT EXISTS soul.limits (
   bucket text PRIMARY KEY, count int NOT NULL, expires timestamptz NOT NULL
 );

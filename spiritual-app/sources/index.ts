@@ -1,29 +1,84 @@
-import {pilotLines} from '../shared/pilot';
-import type {Corpus, Edition, Line, Passage} from '../shared/v1';
-import rows from './pilot.json';
+import { pilotLines } from '../shared/pilot';
+import type { Corpus, Edition, Line, Passage, Prayer, Rights } from '../shared/v1';
+import family from './data/family.json';
 
-// Only the original, historical text is projected out of the existing prayer file.
-// The digest covers UTF-8 JSON.stringify(rows), independent of Git line endings.
-const edition: Edition = {
-  id:'ss-japji-1', name:'SoulStride · Japji Sahib · SGGS 1, 6–7',
-  source:'data/prayers.json · japji sahib.html · Gurmukhi · SriGranth.org Ang 1, 6, 7',
-  sha256:'1e80d783464c65e74076342aafcab084bbabb69dd41052d4ccd8a208ba54c5a1',
-  rights:{comparison:'allowed', editorial:'allowed', bundle:'allowed', offline:'allowed', publicRepo:'allowed', paid:'unknown'},
-  review:'verified'
+// The application only consumes verified primary projections. No database,
+// translation, narration, import utility or comparison files enter Metro.
+const rights: Rights = { comparison:'allowed', editorial:'allowed', bundle:'allowed',
+  offline:'allowed', publicRepo:'allowed', paid:'unknown' };
+const sha256 = '517890c7e7c2f3dcef7f21b51d074a581b8eded4ebe14c504b84ea075ff16aeb';
+const historical = {
+  edition:'macauliffe-1909-1',
+  attribution:'Max Arthur Macauliffe · The Sikh Religion (1909), I, p. 212',
+  text:'Make association with men thine Ai Panth, and the conquest of thy heart the conquest of the world.'
 };
-const lines = (rows as [number,number,string][]).map(([order,ang,original]):Line => {
-  const pilot = pilotLines.find(x=>x.order===order);
-  return pilot ?? {
-    id:'jp.'+String(order).padStart(3,'0'), edition:edition.id, composition:'japji', order, ang,
-    author:'Guru Nanak Dev Ji', original, review:'verified'
+const editions: Edition[] = [
+  { id:'ss-japji-1', name:'Japji Sahib · SGGS 1–8',
+    source:'Shabad OS 5.0.0-next.0 · SGPC Shabadaarth · JAPJ', sha256, rights, review:'verified' },
+  { id:'ss-sggs-1', name:'Sri Guru Granth Sahib Ji',
+    source:'Shabad OS 5.0.0-next.0 · SGPC Shabadaarth 2009–12 · SSA2', sha256, rights, review:'verified' },
+  { id:'ss-dasam-1', name:'Sri Dasam Granth · Das Granthi',
+    source:'Shabad OS 5.0.0-next.0 · SGPC Das Granthi 2014 · DGDG', sha256, rights, review:'verified' },
+  { id:'ss-rhrs-1', name:'Shabad OS · Rehras Sahib (S.)',
+    source:'Shabad OS 5.0.0-next.0 · RHRS · SGGS + Sri Dasam Granth', sha256, rights, review:'verified' },
+  { id:historical.edition, name:historical.attribution,
+    source:'https://en.wikisource.org/wiki/Page:The_Sikh_Religion,_its_gurus,_sacred_writings_and_authors_Vol_1.djvu/308',
+    sha256:'18365e3baaae5b059a51ac1d9aa612df938e9fd9980d3d3fd45d4dbbaede465f', rights, review:'verified' },
+];
+export const sourceSections: Record<string, (string|number)[]> = family.sections;
+const authors: Record<string, string> = family.authors;
+const pilot = new Map(pilotLines.map(l=>[l.id,l]));
+
+export interface SourceLine extends Line {
+  rawId:string;
+  sectionId:string;
+  groupId:string;
+  /** For Dasam references, page is the source locator and ang is deliberately absent. */
+  sourcePage:number;
+}
+
+export function unpack(row:string):SourceLine {
+  const [id, rawId, groupId, sectionId, writer, order, page, , original, roman, devanagari] = row.split('\t');
+  const dasam = id.startsWith('dg.');
+  const japji = id.startsWith('jp.');
+  const cue = pilot.get(id);
+  if (cue && original !== cue.original) throw new Error('Unverified reference '+id);
+  return {
+    id, rawId, groupId, sectionId, sourcePage:Number(page), order:Number(order),
+    edition:dasam?'ss-dasam-1':japji?'ss-japji-1':'ss-sggs-1',
+    composition:japji?'japji':sectionId==='3HWM'?'jaap':groupId,
+    ...(dasam?{}:{ang:Number(page)}),
+    author:authors[writer] ? authors[writer]+' Ji' : '',
+    original, roman:cue?.roman ?? (roman || undefined), devanagari:devanagari || undefined,
+    ...(id==='jp.292' ? {translations:{en:historical}} : {}),
+    review:'verified'
   };
-});
-const ids = (first:number,last:number) => lines.filter(l=>l.order>=first && l.order<=last).map(l=>l.id);
-const passages:Passage[] = [
-  {id:'japji.opening', lineIds:ids(1,4), title:{en:'Japji Sahib · Opening',hi:'जपुजी साहिब · आरंभ',pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਆਰੰਭ'}},
-  {id:'japji.28', lineIds:ids(290,294), title:{en:'Japji Sahib · Pauri 28',hi:'जपुजी साहिब · पौड़ी २८',pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ ੨੮'}},
-  {id:'japji.29', lineIds:ids(295,299), title:{en:'Japji Sahib · Pauri 29',hi:'जपुजी साहिब · पौड़ी २९',pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ ੨੯'}}
+}
+
+const lines = family.lines.split('\n').map(unpack);
+export const prayerLines = new Map(lines.map(l=>[l.id,l]));
+const { JAPJ, JAAP, SKMI, RHRS } = family.sequences;
+const prayers: Prayer[] = [
+  {id:'japji-sahib', edition:'ss-japji-1', complete:true, lineIds:JAPJ,
+    title:{en:'Japji Sahib',hi:'जपुजी साहिब',pa:'ਜਪੁਜੀ ਸਾਹਿਬ'}},
+  {id:'jaap-sahib', edition:'ss-dasam-1', complete:true, lineIds:JAAP,
+    title:{en:'Jaap Sahib',hi:'जाप साहिब',pa:'ਜਾਪੁ ਸਾਹਿਬ'}},
+  {id:'sukhmani-sahib', edition:'ss-sggs-1', complete:true, lineIds:SKMI,
+    title:{en:'Sukhmani Sahib',hi:'सुखमनी साहिब',pa:'ਸੁਖਮਨੀ ਸਾਹਿਬ'}},
+  {id:'rehraas-sahib', edition:'ss-rhrs-1', complete:true, lineIds:RHRS,
+    title:{en:'Rehras Sahib (S.)',hi:'रहरास साहिब (स.)',pa:'ਰਹਰਾਸਿ ਸਾਹਿਬ (ਸ.)'}}
 ];
 
-// A passage is not a complete paath. Do not present this slice as one.
-export const corpus: Corpus = {editions:[edition], lines, passages, prayers:[]};
+// The opening salok and final salok both end in ੧. Neither is pauri one.
+const ends=JAPJ.map((id,i)=>/॥[੦-੯]+॥$/.test(prayerLines.get(id)!.original)?i+1:0).filter(Boolean);
+const passages:Passage[]=ends.map((end,i)=>{
+  const lineIds=JAPJ.slice(ends[i-1] ?? 0,end);
+  if (i===0) return {id:'japji.opening',lineIds,title:{
+    en:'Japji Sahib · Opening',hi:'जपुजी साहिब · आरंभ',pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਆਰੰਭ'}};
+  if (i===39) return {id:'japji.salok',lineIds,title:{
+    en:'Japji Sahib · Closing salok',hi:'जपुजी साहिब · अंतिम सलोक',pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਅੰਤਲਾ ਸਲੋਕ'}};
+  return {id:'japji.'+i,lineIds,title:{
+    en:'Japji Sahib · Pauri '+i,hi:'जपुजी साहिब · पौड़ी '+i,pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ '+i}};
+});
+
+export const corpus: Corpus = { editions, lines, passages, prayers };

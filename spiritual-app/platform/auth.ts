@@ -8,13 +8,13 @@ const progress=z.strictObject({events:z.array(z.strictObject({
   eventId:identifier,objectiveId:identifier,kind:z.enum(['complete','review']),score:z.number().int().min(0).max(100),
   at:z.iso.datetime({offset:true})
 })).max(100)});
-export type Identity={subject:string;managed:boolean;cloud:boolean};
+export type Identity={subject:string;managed:boolean;cloud:boolean;tokenHash:string};
 
 export async function signIn(db:DB,body:unknown,ip:string,now:Date){
   await limited(db,'invite',ip,8,now);
   const {invite}=z.strictObject({invite:credential}).parse(body);
   return db.transaction(async tx=>{
-    const {rows:[member]}=await tx.query(`SELECT subject,expires FROM soul.members
+    const {rows:[member]}=await tx.query(`SELECT subject,expires,managed,cloud FROM soul.members
       WHERE invite_hash=$1 AND active AND expires>$2`,[digest(invite),now]);
     if(!member)throw new Denied(401);
     const token=randomBytes(32).toString('base64url');
@@ -22,7 +22,7 @@ export async function signIn(db:DB,body:unknown,ip:string,now:Date){
     await tx.query('INSERT INTO soul.sessions VALUES ($1,$2,$3)',[digest(token),member.subject,expiresAt]);
     // Also pruned by the operator maintenance script.
     for (const table of ['threads','limits','sessions']) await tx.query('DELETE FROM soul.'+table+' WHERE expires<=$1',[now]);
-    return {token,subject:String(member.subject),expiresAt};
+    return {token,subject:String(member.subject),expiresAt,managed:Boolean(member.managed),cloud:Boolean(member.cloud)};
   });
 }
 export async function authenticate(db:DB,bearer:string|undefined,now:Date):Promise<Identity> {
@@ -32,7 +32,7 @@ export async function authenticate(db:DB,bearer:string|undefined,now:Date):Promi
     WHERE m.active AND m.expires>$1 AND s.expires>$1 AND s.token_hash=$2`,[now,digest(token)]);
   if(!row)throw new Denied(401);
   await limited(db,'api',String(row.subject),60,now);
-  return {subject:String(row.subject),managed:Boolean(row.managed),cloud:Boolean(row.cloud)};
+  return {subject:String(row.subject),managed:Boolean(row.managed),cloud:Boolean(row.cloud),tokenHash:digest(token)};
 }
 
 export async function sync(db:DB,subject:string,body:unknown,guest?:string):Promise<ProgressReply>{
