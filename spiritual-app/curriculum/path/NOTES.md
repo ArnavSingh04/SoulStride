@@ -72,3 +72,11 @@ The second lesson emphasises the content of the insight without requiring a part
 * jp.049–050 · Young adults consider the condition ਜੇ without a blanket rule about visiting a pilgrimage place. Adults follow the change in scale from creation to one teaching.
 * jp.051 · Children locate the jewels in understanding. The image and the act of listening connect all four stages.
 * jp.052–053 · Teens identify this return by the preceding line about jewels and the closing numeral. Adults revisit the different lead-ins. The common wording of jp.047 and jp.052 alone cannot locate a reader. Preserve both separate ID pairs in the pack.
+
+## Pauri 7 · Ang 2
+
+`japji.7` reads jp.054–060 as a sustained thought experiment. The first three lines imagine a long life, worldwide recognition and praise. The second ਜੇ changes the direction towards grace. The final lines turn to the source of qualities. See [Ang 2](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2).
+
+* jp.054–056 · Children distinguish fame from growing in goodness. Teens compare reach and spiritual worth. The immense time and place images are read as poetic scale, without a numerical cosmology test.
+* jp.057–058 · Teens find ਨਦਰਿ. Young adults trace the sharp reversal from reputation to the image of a worm. Keep that image in context without applying it as an insult or a grade for a learner.
+* jp.059–060 · Young adults and adults distinguish recognition of qualities from the One who bestows them. The final question matters to the interpretation of the earlier lines.

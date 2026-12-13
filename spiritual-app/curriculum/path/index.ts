@@ -5,8 +5,9 @@ import { hukam } from './hukam';
 import { jewels } from './jewels';
 import { limits } from './limits';
 import { offer } from './offer';
+import { praise } from './praise';
 import { sing } from './sing';
 import { voices } from './voices';
 import { walk } from './walk';
 
-export const path:Objective[] = [limits, walk, hukam, voices, giving, offer, sing, giver, jewels];
+export const path:Objective[] = [limits, walk, hukam, voices, giving, offer, sing, giver, jewels, praise];

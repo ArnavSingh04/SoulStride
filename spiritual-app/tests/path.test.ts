@@ -121,3 +121,12 @@ test('the returned prayer has two anchors, distinct lead-ins and different closi
   assert.match(b[2],/॥੬॥$/);
   assert.equal(a[2].slice(0,-3),b[2].slice(0,-3));
 });
+
+test('pauri seven separates reputation and grace and retains the gift of qualities',()=>{
+  checkIntent('japji.7',{
+    child:['name','yes','notice'],
+    teen:['grace','reach','grow'],
+    young:['low','gift','both'],
+    adult:['direction','thanks','both']
+  });
+});
