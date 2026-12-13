@@ -1,5 +1,6 @@
 import {locales,type Objective, type Variant} from '../shared/v1';
 import {task, vocabulary, type LessonVariant, type Study} from './v2/author';
+import {editWording} from './v2/wording';
 import {readable} from './v2/cues';
 import {panch,panchScene,refrains} from './v2/refrains';
 import {fellowship} from './v2/fellowship';
@@ -27,7 +28,7 @@ const studies:Record<string,Study>={...opening,...walk,...turning,...singing,...
 
 function edition(o:Objective,old:Variant):LessonVariant {
   if(o.id==='japji.28')return fellowship(o,old);
-  const v=readable(o.id,old);
+  const v=editWording(o.id,readable(o.id,old));
   const resource=studies[o.id];
   if(!resource)throw Error('Missing revised study '+o.id);
   const {locale}=v;

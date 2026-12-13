@@ -8,6 +8,7 @@ import {locales,stages} from '../shared/v1';
 import {validatePack} from '../curriculum/validate';
 import {revise} from '../curriculum/revision';
 import {courseCorpus} from '../curriculum/v2/extended';
+import {wording} from '../curriculum/v2/wording';
 import type {LessonVariant} from '../curriculum/v2/author';
 
 const before=JSON.stringify(pack);
@@ -90,4 +91,17 @@ test('each learner sees unique readable alternatives aligned to the same concept
     }
   }
   a.equal(redesigned,edition.length);
+});
+test('each targeted alternative reaches the right learner and concept in all three languages',()=>{
+  const checks=new Set<string>();
+  for(const o of edition)for(const v of o.variants)for(const q of [...v.exercises,v.recall]){
+    for(const option of q.options){
+      const key=[o.id,v.stage,q.id,option.id].join('.');
+      const revised=wording[key];
+      if(!revised)continue;
+      a.equal(option.text,revised[locales.indexOf(v.locale)],key);
+      checks.add(key+'.'+v.locale);
+    }
+  }
+  a.equal(checks.size,Object.keys(wording).length*locales.length);
 });
