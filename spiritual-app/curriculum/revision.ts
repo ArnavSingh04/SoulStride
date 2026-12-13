@@ -4,6 +4,7 @@ import {readable} from './v2/cues';
 import {fellowship} from './v2/fellowship';
 import {opening} from './v2/opening';
 import {paper} from './v2/paper';
+import {sopurakh} from './sopurakh';
 
 // Authoring boundary. Build the new course from immutable 1.8.0 learning
 // identities. Neither archived pack bytes nor downloaded lessons are mutated.
@@ -27,5 +28,5 @@ function edition(o:Objective,old:Variant):LessonVariant {
 }
 
 export function revise(objectives:Objective[]):Objective[]{
-  return objectives.map(o=>({...o,variants:o.variants.map(v=>edition(o,v))}));
+  return [...objectives.map(o=>({...o,variants:o.variants.map(v=>edition(o,v))})),...sopurakh];
 }
