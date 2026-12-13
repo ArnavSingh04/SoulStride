@@ -3,11 +3,13 @@ import {catalogue} from './catalogue';
 import {cachePath,estimate,fill,readCache} from './cache';
 import {titan} from './titan';
 import {CARD} from '../pricing';
+import {focusFor} from './notes';
 
 async function main(){
   const [cmd]=process.argv.slice(2);
   if(!['plan','embed'].includes(cmd))throw Error('Choose plan or embed');
-  const {spans}=await catalogue();
+  const c=await catalogue();
+  const spans=[...c.spans,...focusFor(c)];
   const path=process.env.SS_GUIDE_DIR&&cachePath();
   console.log(estimate(spans,path?readCache(path):undefined));
   if(cmd==='plan')return;

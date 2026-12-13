@@ -8,10 +8,20 @@ import {cachePath,estimate,fill,readCache} from '../guide-v2/cache';
 import {dimensions,inputDigest,validEmbedding} from '../guide-v2/titan';
 import {CARD,MAX_EMBED,cost,maximum} from '../pricing';
 import {holdout} from '../guide-v2/holdout';
+import {focusFor} from '../guide-v2/notes';
+import {aliases,initialsKey,searchReader} from '../guide-v2/reader';
+import {literalKey} from '../guide-v2/terms';
 import {date} from './fixture';
 
 test('every occurrence is present in contextual passage order before any paid call',async()=>{
-  const {rows,groups,spans}=await catalogue();
+  const c=await catalogue();
+  const {rows,groups,spans}=c;
+  const notes=focusFor(c);
+  assert.ok(notes.length>=64);
+  for(const note of notes){
+    assert.ok(!note.hints.split(/\s+/).some(t=>/[\u0900-\u097F]/.test(t)&&/[\u0A00-\u0A7F]/.test(t)));
+    assert.ok(!holdout.some(x=>note.input.includes(x.question)));
+  }
   assert.equal(rows.length,60555);
   assert.equal(groups.size,5550);
   assert.equal(new Set(rows.map(r=>r.ang)).size,1430);
@@ -30,6 +40,13 @@ test('every occurrence is present in contextual passage order before any paid ca
     ['jp.293','jp.298','jp.304','jp.310']);
   const all=spans.flatMap(s=>rows.slice(s.first_seq-1,s.last_seq).map(r=>r.id));
   assert.deepEqual(all,rows.map(r=>r.id));
+  const pilot=aliases(rows[291]);
+  for(const phrase of ['man jeetai','ਮਨਿ ਜੀਤੈ','मनि जीतै'])assert.ok(pilot.searchable.includes(literalKey(phrase)),phrase);
+  for(const pattern of ['s j m j','ਸ ਜ ਮ ਜ','स ज म ज'])assert.ok(pilot.initials.includes(initialsKey(pattern,true)),pattern);
+  const db={query:async(_sql:string,args?:unknown[])=>{assert.equal(args?.[1],40);return {rows:[]}},
+    transaction:async()=>{throw Error('No transaction')}};
+  await searchReader(db,'s j m j',true,99);
+  assert.deepEqual(await searchReader(db,' ',true,1),[]);
   for(const span of spans){
     assert.ok(Buffer.byteLength(span.input)<=6000);
     assert.equal(span.input_hash,inputDigest(span.input));
