@@ -4,6 +4,7 @@ import type {Incoming} from './guide-v2/intent';
 import {titan,type Embed} from './guide-v2/titan';
 import {supports,type Context,type Evidence} from './retrieve';
 import {observation} from './guide-v2/observations';
+import {overlap,terms} from './guide-v2/terms';
 
 export const providerIssues=['truncated','filtered','unexpected_stop','missing_tool','extra_tool',
   'invalid_shape','missing_answer','missing_insight','missing_action','invalid_support','missing_scope'] as const;
@@ -85,15 +86,39 @@ const limits={
   }
 };
 const worth=/\b(?:faithful|good sikh|bad sikh|less devout|less of a|worthy)\b|श्रद्धा|भक्ति|अच्छा सिख|बुरा सिख|ਸ਼ਰਧਾ|ਸ਼ਰਧਾ|ਭਗਤੀ|ਚੰਗਾ ਸਿੱਖ|ਮਾੜਾ ਸਿੱਖ/iu;
+const explaining=/(?:\b(?:explain|understand|meaning|means?|why|how|interpret|symboli[sz]e|represent|describe|compare)\b|अर्थ|मतलब|समझा|कैसे|क्यों|भावार्थ|ਅਰਥ|ਭਾਵ|ਮਤਲਬ|ਸਮਝਾ|ਕਿਵੇਂ|ਕਿਉਂ)/iu;
+const textual=/(?:\b(?:image|imagery|metaphor|idea|word|phrase|line|verse|text|passage|pauri|ang|shabad|salok|refrain|paradox|meaning)\b|\bwhat does .{1,90} mean\b|पंक्ति|शब्द|शबद|अर्थ|मतलब|रूपक|पौड़ी|सलोक|श्लोक|ਤੁਕ|ਪੰਕਤੀ|ਸ਼ਬਦ|ਸ਼ਬਦ|ਅਰਥ|ਮਤਲਬ|ਚਿੱਤਰ|ਰੂਪਕ|ਪਉੜੀ|ਸਲੋਕ|["“«॥])/iu;
+const personal=/(?:\b(?:i|my|myself|our|we|apply|cope|struggle)\b|(?:^|\s)(?:मैं|मुझे|मेर[ाीे]|हम|हमार[ाीे]|अपने|ਮੈਂ|ਮੈਨੂੰ|ਮੇਰ[ਾੀੇ]|ਅਸੀਂ|ਸਾਡ[ਾੀੇ]|ਆਪਣ[ਾੀੇ])(?:\s|$))/iu;
+function studying(question:string,reading:string){
+  const q=question.trim().replace(/^(?:i (?:want|would like) to |help me )(?=understand\b)/iu,'');
+  if(personal.test(q)||!explaining.test(q))return false;
+  if(textual.test(q))return true;
+  // Readers often ask how a particular image works without naming the
+  // line. Require two meaningful words shared with that actual reading.
+  const significant=(value:string)=>terms(value).filter(t=>t.length>=3);
+  return overlap(significant(q),significant(reading))>=2;
+}
 export function editorial(req:Incoming,source?:Evidence){
   if(!source?.fromIndex||req.stage==='child')return;
   const choice=asksForVerdict(req);
   const prior=source.recent?.at(-1)?.message??'';
-  const points=supports(source).map(hit=>observation(hit,req.locale,prior));
+  const available=supports(source);
+  const points=available.map(hit=>observation(hit,req.locale,prior));
   if(!points[0])return;
+  const study=!choice&&!wantsWords(req)&&studying(req.question,points[0]);
+  if(study){
+    // Explain the neighbouring idea using a second reading of the very
+    // same witness, never an extra inferred label or invented translation.
+    for(const [i,point] of points.entries()){
+      if(!point)continue;
+      const companion=observation(available[i],req.locale,point);
+      if(!companion||point===companion||prior.includes(companion)||prior.includes(point))continue;
+      if(point.length+companion.length+1<=240)points[i]=point+' '+companion;
+    }
+  }
   const follow=choice&&!!source.recent?.length&&another.test(req.question.trim());
   const kind=follow?'follow':worth.test(req.question)?'worth':'choice';
-  return {points,follow,scope:choice?limits[req.locale][kind]:''};
+  return {points,follow,study,scope:choice?limits[req.locale][kind]:''};
 }
 
 export function prompt(req:Incoming,source:Evidence):ConverseCommandInput {
@@ -127,6 +152,7 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     agency,
     'Avoid medical, legal or financial advice. No blame, shame or pressure. No quotes, quotation marks, headings, source labels or numbers in prose. One short sentence per field, under 20 words. Use respectful forms of address throughout.',
     speech?'Change perspective after the acknowledgement. In the next two fields speak as the person asking the question, directly to the person they are trying to reach.':
+      guide.study?'They are asking how the passage works. The app presents the reading. Help them notice the connection between the ideas, without assuming a personal problem or adding a new interpretation.':
       !choice?practical:
       guide.follow?'Help the person learn what a household or community actually practises. Never presume a rule applies by analogy.':
         'Help them distinguish outside pressure from a personal commitment. Never recommend trying either option.',
@@ -164,6 +190,7 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     support:{type:'string',description:'One single evidence letter only. Choose '+evidence.map(x=>x.label).concat('NONE').join(' or ')+'.'},
     answer:{type:'string',description:language+'. '+(guide?
       (speech?'Acknowledge the hurt or concern in this situation directly. Never judge anyone.':
+        guide.study?'In plain words, identify the contrast, image or question that prompted this reader’s interest. Leave the explanation to the displayed reading.':
         !choice?'Name a detail from their question and acknowledge what is hard or meaningful about it, as a friend would. Use plain words without praise or platitudes. For study, name the image or idea of interest. Avoid restating the attached reading.':
         guide.follow?'Acknowledge that the user wonders if the same idea applies to their new example. Name the example. Do not add any facts, claims or opinions.':
         'Name the specific concern in one simple sentence, about 12 words. Never assume they have acted. No compliment, opinion, evaluation or mention of a text.'):
@@ -185,7 +212,9 @@ export function modelPrompt(req:Incoming,source:Evidence,model:GuideModel):Conve
     properties.inMyWords={type:'string',description:language+'. Role-play as the person asking the question now. Start in the first person with I. Tell the other person what mattered or hurt, naming the specific issue in their question. Only words to speak aloud, about 14 words.'};
     properties.myRequest={type:'string',description:language+'. Stay in character. Ask the other person directly for something specific about this situation using you or we. One gentle question. No introduction, quotation marks, preaching or third person.'};
   }
-  else properties.tryToday={type:'string',description:language+'. '+(guide&&choice&&!guide.follow?
+  else properties.tryToday={type:'string',description:language+'. '+(guide?.study?
+    'Suggest one specific detail to notice on rereading, using only the images or ideas in this reading. Avoid quotes and references.':
+    guide&&choice&&!guide.follow?
     'One practical way to clarify a commitment or find out about a practice. Identify whom to ask or what to check next. Do not recommend either option.':
     choice?
     'Suggest a small conversation the person can start today. Name who to ask and the specific thing to listen for. Avoid questions to the user. Do not recommend either option. One short sentence.':

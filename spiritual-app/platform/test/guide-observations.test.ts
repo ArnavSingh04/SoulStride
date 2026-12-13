@@ -4,7 +4,7 @@ import {catalogue} from '../guide-v2/catalogue';
 import {observation} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {assess} from '../guide-v2/validation';
-import {prompt,unpackTool} from '../provider';
+import {editorial,prompt,unpackTool} from '../provider';
 import type {Evidence} from '../retrieve';
 
 test('verified observations in three languages stay bound to their witnesses and to the model’s chosen label',async()=>{
@@ -23,6 +23,9 @@ test('verified observations in three languages stay bound to their witnesses and
     pa:{answer:'ਤੁਸੀਂ ਇਸ ਫ਼ੈਸਲੇ ਨੂੰ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ।',tryToday:'ਕਿਸੇ ਆਪਣੇ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਨ੍ਹਾਂ ਲਈ ਕੀ ਗੱਲ ਜ਼ਰੂਰੀ ਹੈ।'}
   };
   const all=new Set<string>();
+  const studyQuestions={
+    en:'Explain the two ideas in this line.',hi:'इस पंक्ति का अर्थ समझाइए।',pa:'ਇਸ ਪੰਕਤੀ ਦਾ ਅਰਥ ਸਮਝਾਓ।'
+  };
   for(const [i,entry] of entries.entries()){
     const first=entries[(i+1)%entries.length];
     const source={...first,also:[entry]};
@@ -35,6 +38,21 @@ test('verified observations in three languages stay bound to their witnesses and
       const next=observation(entry,locale,point);
       assert.ok(next&&point!==next);
       all.add(point);all.add(next);
+      const study={...turn,question:studyQuestions[locale]};
+      const paired=point+' '+next;
+      const detail=editorial(study,source);
+      assert.ok(detail?.study);
+      assert.equal(detail.points[1],paired);
+      assert.equal(detail.scope,'');
+      const result=unpackTool({support:'B',...data[locale]},study,source);
+      assert.ok('text' in result&&result.text.includes(paired));
+      const checkedStudy=assess({...result,complete:true,input:20,output:20},source,study,false);
+      assert.ok('reply' in checkedStudy,JSON.stringify({i,locale,checkedStudy}));
+      assert.deepEqual(checkedStudy.reply.citations,[entry.citation]);
+      const tampered={...result,complete:true,input:20,output:20,text:result.text.replace(paired,point)};
+      assert.deepEqual(assess(tampered,source,study,false),{reason:'invalid_shape'});
+      const continuing={...source,recent:[{question:'Earlier.',message:point}]};
+      assert.equal(editorial(study,continuing)?.points[1],next);
       for(const previous of ['',point]){
         const focus={...source,recent:previous?[{question:'Earlier question.',message:previous}]:[]};
         const fields=unpackTool({support:'B',...data[locale]},turn,focus);
@@ -49,6 +67,32 @@ test('verified observations in three languages stay bound to their witnesses and
   assert.equal(all.size,384);
   const omitted={...entries[1],annotation:''};
   const source={...entries[0],also:[omitted]};
+  const opener=observation(source,'en')!;
+  const additional=observation(source,'en',opener)!;
+  for(const question of [
+    'How can fear and enmity be related?',
+    'What does the idea of fearlessness mean here?',
+    'Help me understand the image in the opening.'
+  ]){
+    const study={...req,question},plan=prompt(study,source);
+    assert.ok(editorial(study,source)?.study,question);
+    assert.equal(JSON.parse(plan.messages![0].content![0].text!).evidence[0].reading,opener+' '+additional);
+    assert.match(plan.system![0].text!,/how the passage works/);
+    const schema=plan.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {properties:{tryToday:{description:string}}};
+    assert.match(schema.properties.tryToday.description,/rereading/);
+  }
+  for(const [locale,question] of [
+    ['en','How can I apply this image at work?'],
+    ['en','Why are my evenings full of fear and enmity?'],
+    ['en','How can I explain this idea to a friend?'],
+    ['en','Must I wear this colour?'],
+    ['hi','मेरे लिए इस पंक्ति का अर्थ क्या है?'],
+    ['pa','ਮੈਂ ਇਹ ਸ਼ਬਦ ਕਿਵੇਂ ਸਮਝਾਂ?']
+  ] as const){
+    const turn={...req,question,locale};
+    assert.equal(editorial(turn,source)?.study,false,question);
+    assert.equal(editorial(turn,source)?.points[0],observation(source,locale));
+  }
   const spec=prompt(req,source);
   const schema=spec.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
   assert.deepEqual(schema.required,['support','answer','tryToday']);
@@ -94,9 +138,9 @@ test('verified observations in three languages stay bound to their witnesses and
     assert.deepEqual(assess({...parts,complete:true,input:99,output:20},source,req,false),{reason:'verdict'});
   }
 
-  // Everyday questions and reading questions get the same source check,
-  // without any language about choices, customs or a household's practice.
-  for(const question of ['I feel uneasy about going back to school.','What does the idea of fearlessness mean here?']){
+  // Everyday questions use the same source check without any language
+  // about choices, customs or a household's practice.
+  for(const question of ['I feel uneasy about going back to school.','How can I face my fear in class?']){
     const life={...req,question};
     const plan=prompt(life,source);
     const expected=observation(source,'en')!;
