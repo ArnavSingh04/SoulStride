@@ -24,10 +24,7 @@ test('pauris 12–15 preserve each complete Ang 3 passage and the handoff from 1
       assert.ok(eligible(line,corpus.editions));
     }
   }
-  // The preceding listening batch is authored separately. Exercise this slice
-  // against the pinned examples, having checked its real entry edge above.
-  const [first,...rest]=assent;
-  const sample=[...opening,...path,{...first,prerequisites:[]},...rest,win];
+  const sample=[...opening,...path,...assent,win];
   assert.deepEqual(validateObjectives(sample,corpus.lines,corpus.passages),[]);
 });
 

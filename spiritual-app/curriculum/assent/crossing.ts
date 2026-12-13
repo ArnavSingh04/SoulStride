@@ -77,13 +77,13 @@ export const crossing:Objective = {
       title:'Wait for me on the next line',
       goal:'Read crossing and helping across together.',
       misconception:'Getting across is only about my own progress.',
-      scene:'You read Gurmukhi faster than your cousin. At the bottom of the page she whispers, “I lost my place three lines ago.” You had hoped to finish before practice.',
+      scene:'You read Gurmukhi faster than your cousin. At the bottom of the page she whispers, “I lost my place three lines ago. Can you help me find my line?” You had hoped to finish before practice.',
       explanation:'The door of liberation leads into support for family. Then listen to ਤਰੈ ਤਾਰੇ, crossing and helping across, in a line about Guru and Sikh. Sharing a page is one small way to explore that image.',
       exercises:[
         ask('words','Which pair brings the two actions together?','cross',
           option('cross','ਤਰੈ ਤਾਰੇ','Hear how similar they sound. The second brings another person into the crossing.'),
           option('who','ਗੁਰੁ ਸਿਖ','These name Guru and Sikh. Look just before them for the actions.')),
-        ask('application','How could you help her follow with a minute left?','mark',
+        ask('application','How could you help her find her place with a minute left?','mark',
           option('finish','Finish alone now so she can say the page is done.','That finishes your reading. She still needs her place.'),
           option('mark','Find her line together and mark it for later.','You help her take the next step and keep your practice time.'),
           option('take','Read her part too and ask her to listen from wherever she is.','Listening matters. She asked to find her place on the page.'))
