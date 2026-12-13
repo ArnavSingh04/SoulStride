@@ -20,3 +20,12 @@ Read the complete six shabads in order with the exact reader text in `sources/da
 
 * `siree.68` covers 1660–1668, `sg.41.0W1S` to `sg.41.RZU8`. Heading 1660. The feminine forms *kharhee* and *nimaanee* are reflected in the voice of the seeker, without an inference about who may speak the words. Asking, eagerness and following lead to the appeal at 1664–1665. Listen for *nimaanee*, *nimaaneaa* and *maan*, then for the direction of praise. The learning example gives no one authority over a learner.
 * `siree.68.water` covers 1669–1674, `sg.41.NGJC` to `sg.41.1VSG`. Shared longing and unfulfilled longing precede the line about what is written. Repeated *aape* and *aap* carry the turn towards the One. Mercy, following and the final image are held together without assessing a single metaphysical reading of water meeting water. Compare [Ang 41](https://www.commonlight.world/texts/guru-granth-sahib/41).
+
+## Shabad 69 · Ang 41 · group.73L
+
+* `siree.69` covers 1675–1683, `sg.41.K1T4` to `sg.41.PP33`. Heading 1675. The recurring *ras* of the opening leads to the question addressed to the *sohaaganee*, a devotional image of souls in union. Their silence and the speaker’s gesture of humility precede the pause at 1679–1680. The Friend is the Satguru. The compassion that follows matters to how the silence is heard. No motive for the silence or instruction concerning gender is assigned. Compare the jewel here with 1636, reading each local wording carefully.
+* `siree.69.green` covers 1684–1689, `sg.41.0GBD` to `sg.41.4KZM`. The pairing of forest and grass opens into “everywhere”. Separate presence from tasting. The warning about anger is followed by a close on grace and greening. The sound relation between Hari and *hariaa* is a listening cue, with no claim about etymology.
+
+## Shabad 70 · Angs 41–42 · group.BD5
+
+* `siree.70` covers 1690–1704, `sg.41.8FQJ` to `sg.42.7V5U`. Heading 1690. The days and nights, mouse and rope, and fly with sweet jaggery frame a question of time and attachment. The pause at 1694–1695 identifies Prabh as friend and companion. The severe warning about *moh* is never treated as a warrant to withdraw care. On [Ang 42](https://www.commonlight.world/texts/guru-granth-sahib/42), provisions for departure, embrace, an open path, Naam and unstruck music precede the closing wish for the company of those who praise Naam. The intervening journey remains context here. The closing number 70 also gathers the preceding sections 33, 31 and 6.

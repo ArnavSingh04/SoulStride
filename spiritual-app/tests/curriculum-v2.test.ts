@@ -45,7 +45,7 @@ test('the course covers an unbroken prefix of reader occurrences in prerequisite
       a.equal(getAng(line.ang!).find(l=>l.id===id)?.original,line.original,id);
     }
   }
-  a.ok(ordinal>=1087);
+  a.ok(ordinal>=2036);
   const groups=new Set(edition.map(o=>o.passageId));
   for(const p of source.passages.filter(p=>groups.has(p.id))){
     a.deepEqual(edition.filter(o=>o.passageId===p.id).flatMap(o=>o.lineIds),p.lineIds,p.id);
