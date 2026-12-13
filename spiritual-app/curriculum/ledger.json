@@ -1587,11 +1587,11 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.6.0",
-    "sha256": "5e43910ab31732032aa41327c7c0b858cf4f46bd0666e5c6c94040d632011379",
-    "reviewDigest": "469663b86133dfabae5b81bfb073efe1428d2c6d4fb53068fe89250176f485a8",
-    "previous": "2.5.0",
-    "next": "sg.38.JGMR",
+    "version": "2.7.0",
+    "sha256": "5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef",
+    "reviewDigest": "fa13f7ef6281f8a565a0516c20ccebde75729d45234924a10396a769c397edd4",
+    "previous": "2.6.0",
+    "next": "sg.50.KKS0",
     "claims": [],
     "published": [
       {
@@ -1658,50 +1658,59 @@
         "build": 114,
         "objectives": 151,
         "variants": 1812
+      },
+      {
+        "version": "2.7.0",
+        "sha256": "5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef",
+        "reviewDigest": "fa13f7ef6281f8a565a0516c20ccebde75729d45234924a10396a769c397edd4",
+        "commit": "0ea3a4b776d1c878f87b8c86fd0f54c4a646ea30",
+        "build": 115,
+        "objectives": 185,
+        "variants": 2220
       }
     ],
-    "occurrences": 1561,
+    "occurrences": 2035,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 9105,
-        "chance": 35.58,
+        "questions": 11145,
+        "chance": 35.17,
         "positions": {
-          "1": 3054,
-          "2": 3753,
-          "3": 2298
+          "1": 3723,
+          "2": 4527,
+          "3": 2895
         },
         "chars": {
-          "longest": 33.53,
-          "shortest": 36.46,
-          "uniqueLongest": 2631
+          "longest": 32.69,
+          "shortest": 37.45,
+          "uniqueLongest": 3120
         },
         "words": {
-          "longest": 36.14,
-          "shortest": 34.51,
-          "uniqueLongest": 1880
+          "longest": 35.24,
+          "shortest": 35.32,
+          "uniqueLongest": 2211
         }
       },
       "application": {
-        "questions": 3246,
-        "chance": 34.67,
+        "questions": 4062,
+        "chance": 34.4,
         "positions": {
-          "1": 1062,
-          "2": 1198,
-          "3": 986
+          "1": 1335,
+          "2": 1444,
+          "3": 1283
         },
         "chars": {
-          "longest": 33.31,
-          "shortest": 35.7,
-          "uniqueLongest": 973
+          "longest": 33.62,
+          "shortest": 36.26,
+          "uniqueLongest": 1230
         },
         "words": {
-          "longest": 36.07,
-          "shortest": 32.67,
-          "uniqueLongest": 735
+          "longest": 36.1,
+          "shortest": 32.84,
+          "uniqueLongest": 918
         }
       },
-      "nearFlags": 579,
+      "nearFlags": 631,
       "lengthFlags": 0
     },
     "objectives": [
@@ -6227,8 +6236,1222 @@
         "recall": 12,
         "variants": 12,
         "firstPublished": "2.6.0"
+      },
+      {
+        "id": "siree.62",
+        "passage": "group.6TA",
+        "lineIds": [
+          "sg.38.JGMR",
+          "sg.38.8KU3",
+          "sg.38.KR39",
+          "sg.38.BYTR",
+          "sg.38.GSDV",
+          "sg.38.TM58",
+          "sg.38.X52S",
+          "sg.38.A7MT",
+          "sg.38.RHBN",
+          "sg.38.QU9K",
+          "sg.38.VGHS",
+          "sg.38.9QX3",
+          "sg.38.AY5T",
+          "sg.38.JWQ3",
+          "sg.38.Q200"
+        ],
+        "structural": [
+          "sg.38.JGMR"
+        ],
+        "rahau": [
+          "sg.38.X52S"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Find what adorns the soul-bride and trace a question at a door back to a home.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.63",
+        "passage": "group.54A",
+        "lineIds": [
+          "sg.38.2SGE",
+          "sg.38.FSEL",
+          "sg.38.JZE0",
+          "sg.38.9XAS",
+          "sg.38.9QKX",
+          "sg.38.H92C",
+          "sg.38.TMWA",
+          "sg.38.YEAV",
+          "sg.38.K9DC",
+          "sg.38.13MZ",
+          "sg.39.B2S5",
+          "sg.39.Z7XD",
+          "sg.39.X4MP",
+          "sg.39.8DFB",
+          "sg.39.CBR7",
+          "sg.39.ZR1X",
+          "sg.39.P7E2",
+          "sg.39.AEFP",
+          "sg.39.4AJ7"
+        ],
+        "structural": [
+          "sg.38.2SGE"
+        ],
+        "rahau": [
+          "sg.38.TMWA"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Notice who serves whom in a surprising scene of judgement.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.64",
+        "passage": "group.48G",
+        "lineIds": [
+          "sg.39.L32K",
+          "sg.39.FGXW",
+          "sg.39.DVDQ",
+          "sg.39.GGQ7",
+          "sg.39.HWMG",
+          "sg.39.85DQ",
+          "sg.39.Q2WN",
+          "sg.39.64WP",
+          "sg.39.9854",
+          "sg.39.TXZT",
+          "sg.39.M9SB",
+          "sg.39.WZ56",
+          "sg.39.9U69",
+          "sg.39.5CQH",
+          "sg.39.8UU9",
+          "sg.39.GUKW",
+          "sg.39.YCCB",
+          "sg.39.2KN5",
+          "sg.39.N0J4"
+        ],
+        "structural": [
+          "sg.39.L32K"
+        ],
+        "rahau": [
+          "sg.39.Q2WN"
+        ],
+        "scope": "curriculum/siree3b/NOTES.md",
+        "focus": "Hear the stain of ego in a boast and compare two ways of using the tongue.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.65",
+        "passage": "group.N1W",
+        "lineIds": [
+          "sg.39.CG24",
+          "sg.39.P5D8",
+          "sg.39.A59X",
+          "sg.39.R3H6",
+          "sg.39.AP2G",
+          "sg.39.D1QL",
+          "sg.39.CAPG",
+          "sg.39.XB11",
+          "sg.39.5MT8"
+        ],
+        "structural": [
+          "sg.39.CG24"
+        ],
+        "rahau": [
+          "sg.39.D1QL"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Follow the longing through a question at home, a question for friends and a direct appeal to the Guru.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.65.dye",
+        "passage": "group.N1W",
+        "lineIds": [
+          "sg.39.A0Z3",
+          "sg.40.MDBG",
+          "sg.40.HVZW",
+          "sg.40.ZSAZ",
+          "sg.40.W135",
+          "sg.40.48UT"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.39.D1QL"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Notice what a thousand clever plans cannot do. Listen for the change from trying to control the meeting to asking for help.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.66",
+        "passage": "group.DPP",
+        "lineIds": [
+          "sg.40.03CZ",
+          "sg.40.XHCZ",
+          "sg.40.AX3S",
+          "sg.40.7N6Q",
+          "sg.40.PQB6",
+          "sg.40.5EW4",
+          "sg.40.Q1KP",
+          "sg.40.K0KJ",
+          "sg.40.V6SJ",
+          "sg.40.0EZ7",
+          "sg.40.D14L",
+          "sg.40.UPZD",
+          "sg.40.EPTY",
+          "sg.40.J6C6",
+          "sg.40.2EPK"
+        ],
+        "structural": [
+          "sg.40.03CZ"
+        ],
+        "rahau": [
+          "sg.40.5EW4"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Keep track of two images. What is called a priceless jewel? Who is pictured as a pool of amrit?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.67",
+        "passage": "group.8WE",
+        "lineIds": [
+          "sg.40.HKW0",
+          "sg.40.PBL0",
+          "sg.40.69NK",
+          "sg.40.D1PQ",
+          "sg.40.L4FS",
+          "sg.40.H1CC",
+          "sg.40.JLMY",
+          "sg.40.EERR",
+          "sg.40.VAFL"
+        ],
+        "structural": [
+          "sg.40.HKW0"
+        ],
+        "rahau": [
+          "sg.40.H1CC"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Follow a word repeated three times into a pause where contentment and thirst live side by side.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.67.boat",
+        "passage": "group.8WE",
+        "lineIds": [
+          "sg.40.PBCP",
+          "sg.40.4SFB",
+          "sg.40.BY50",
+          "sg.40.R95C",
+          "sg.40.AW77",
+          "sg.40.1YPT"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.40.H1CC"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Read two pictures of nearness. Distinguish being beside a boat from the way the speaker describes boarding it.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.68",
+        "passage": "group.0CJ",
+        "lineIds": [
+          "sg.41.0W1S",
+          "sg.41.MHEG",
+          "sg.41.BFM6",
+          "sg.41.A1RJ",
+          "sg.41.H2SK",
+          "sg.41.5A7Y",
+          "sg.41.WEXP",
+          "sg.41.7GGS",
+          "sg.41.RZU8"
+        ],
+        "structural": [
+          "sg.41.0W1S"
+        ],
+        "rahau": [
+          "sg.41.5A7Y"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Read the words of a seeker asking for the way. Hear how a word for having no honour meets a word for honour.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.68.water",
+        "passage": "group.0CJ",
+        "lineIds": [
+          "sg.41.NGJC",
+          "sg.41.DRJE",
+          "sg.41.02XB",
+          "sg.41.TM2D",
+          "sg.41.0087",
+          "sg.41.1VSG"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.41.5A7Y"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Move from a longing shared across the world to a closing image of water meeting water.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.69",
+        "passage": "group.73L",
+        "lineIds": [
+          "sg.41.K1T4",
+          "sg.41.UKR2",
+          "sg.41.VLDT",
+          "sg.41.ADUN",
+          "sg.41.7Y5M",
+          "sg.41.UKM4",
+          "sg.41.WHN2",
+          "sg.41.FF3A",
+          "sg.41.PP33"
+        ],
+        "structural": [
+          "sg.41.K1T4"
+        ],
+        "rahau": [
+          "sg.41.UKM4"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Follow a question about taste through a silence. Listen for the Friend at the pause and the jewel named afterwards.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.69.green",
+        "passage": "group.73L",
+        "lineIds": [
+          "sg.41.0GBD",
+          "sg.41.KC8Z",
+          "sg.41.AV38",
+          "sg.41.URJD",
+          "sg.41.XW37",
+          "sg.41.4KZM"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.41.UKM4"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Hear the difference between a taste being everywhere and tasting it. Then follow a sound from Hari to the greening of body and mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.70",
+        "passage": "group.BD5",
+        "lineIds": [
+          "sg.41.8FQJ",
+          "sg.41.217R",
+          "sg.41.JJ93",
+          "sg.41.XV1Z",
+          "sg.41.LDLZ",
+          "sg.41.JJLH",
+          "sg.41.ZU0X",
+          "sg.42.R4PL",
+          "sg.42.BGA8",
+          "sg.42.T760",
+          "sg.42.K3KQ",
+          "sg.42.UNGF",
+          "sg.42.VKJB",
+          "sg.42.8S7U",
+          "sg.42.7V5U"
+        ],
+        "structural": [
+          "sg.41.8FQJ"
+        ],
+        "rahau": [
+          "sg.41.JJLH"
+        ],
+        "scope": "curriculum/siree4/NOTES.md",
+        "focus": "Notice time passing in three opening pictures. Read on to the Friend at the pause and to the company sought in the closing prayer.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.71",
+        "passage": "group.2GS",
+        "lineIds": [
+          "sg.42.1RW8",
+          "sg.42.DMMJ",
+          "sg.42.2EGX",
+          "sg.42.1WNB",
+          "sg.42.PF68",
+          "sg.42.GYZX",
+          "sg.42.V27Q",
+          "sg.42.4H79",
+          "sg.42.EDB7",
+          "sg.42.BK6T",
+          "sg.42.S70R",
+          "sg.42.7QZ2",
+          "sg.42.B0Z8",
+          "sg.42.HPAH",
+          "sg.42.CDYS",
+          "sg.42.SVVA",
+          "sg.42.FHR0",
+          "sg.42.817M",
+          "sg.42.QHNF"
+        ],
+        "structural": [
+          "sg.42.1RW8"
+        ],
+        "rahau": [
+          "sg.42.V27Q"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Follow the same word for being absorbed from the first question to the last line.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.72",
+        "passage": "group.Y54",
+        "lineIds": [
+          "sg.42.A75Y",
+          "sg.42.5TM0",
+          "sg.42.D6K5",
+          "sg.42.K6PP",
+          "sg.42.UYVK",
+          "sg.42.0QT0",
+          "sg.42.RR2S",
+          "sg.42.U206",
+          "sg.42.ULPD",
+          "sg.42.4XSU",
+          "sg.42.0NRJ"
+        ],
+        "structural": [
+          "sg.42.A75Y"
+        ],
+        "rahau": [
+          "sg.42.UYVK"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Listen for unease under a royal canopy and peace in holy company.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.73",
+        "passage": "group.GFF",
+        "lineIds": [
+          "sg.43.HZ0D",
+          "sg.43.LGVW",
+          "sg.43.3QZ5",
+          "sg.43.FHT8",
+          "sg.43.X06F",
+          "sg.43.7VSH",
+          "sg.43.XWVN",
+          "sg.43.L9TB",
+          "sg.43.BQJD",
+          "sg.43.MBYM",
+          "sg.43.ZR2W",
+          "sg.43.FS69",
+          "sg.43.9B41",
+          "sg.43.GX9M",
+          "sg.43.U9T1"
+        ],
+        "structural": [
+          "sg.43.HZ0D"
+        ],
+        "rahau": [
+          "sg.43.7VSH"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Ask what counts as gain while the night slips away.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.74",
+        "passage": "group.AMT",
+        "lineIds": [
+          "sg.43.AYS7",
+          "sg.43.A5W9",
+          "sg.43.0JY1",
+          "sg.43.19LS",
+          "sg.43.R1KC",
+          "sg.43.VJTP",
+          "sg.43.7H2G",
+          "sg.43.R7S3",
+          "sg.43.BVMN",
+          "sg.43.J3VU",
+          "sg.43.LG4K",
+          "sg.43.4C4A",
+          "sg.43.JH2X",
+          "sg.43.QZRL",
+          "sg.43.YPCN"
+        ],
+        "structural": [
+          "sg.43.AYS7"
+        ],
+        "rahau": [
+          "sg.43.VJTP"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Compare daybreak with the discovery at the end of the shabad.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.75",
+        "passage": "group.X5N",
+        "lineIds": [
+          "sg.43.UZLQ",
+          "sg.43.QW7N",
+          "sg.43.3QAJ",
+          "sg.43.DXY1",
+          "sg.43.Z2RP",
+          "sg.43.77QC",
+          "sg.43.980G",
+          "sg.43.7UB9",
+          "sg.43.J7LM",
+          "sg.43.9F8S",
+          "sg.43.KCHA",
+          "sg.43.N0B8",
+          "sg.44.6RNP",
+          "sg.44.S6LG",
+          "sg.44.DVTY",
+          "sg.44.3S1F",
+          "sg.44.9F7H",
+          "sg.44.ZARE",
+          "sg.44.9Z9R"
+        ],
+        "structural": [
+          "sg.43.UZLQ"
+        ],
+        "rahau": [
+          "sg.43.980G"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Find the surprising request that comes after many hopes become one.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.76",
+        "passage": "group.HYC",
+        "lineIds": [
+          "sg.44.T98F",
+          "sg.44.SNWG",
+          "sg.44.JFAW",
+          "sg.44.XL02",
+          "sg.44.Y3D5",
+          "sg.44.39XJ",
+          "sg.44.YDNT",
+          "sg.44.PL95",
+          "sg.44.HBL6",
+          "sg.44.A0XR",
+          "sg.44.Y5C6",
+          "sg.44.7WE7",
+          "sg.44.C7SN",
+          "sg.44.A6SF",
+          "sg.44.HVVG"
+        ],
+        "structural": [
+          "sg.44.T98F"
+        ],
+        "rahau": [
+          "sg.44.39XJ"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Read the move from a vast number to one instant. What gives that time value?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.77",
+        "passage": "group.KEC",
+        "lineIds": [
+          "sg.44.ABZP",
+          "sg.44.HL3U",
+          "sg.44.1HHR",
+          "sg.44.4RTU",
+          "sg.44.DR1U",
+          "sg.44.GZRK",
+          "sg.44.JQEL",
+          "sg.44.QH61",
+          "sg.44.971N",
+          "sg.44.3RJT",
+          "sg.44.XFBK",
+          "sg.44.BNXA",
+          "sg.44.2XV4",
+          "sg.44.1V3U",
+          "sg.44.5YNM"
+        ],
+        "structural": [
+          "sg.44.ABZP"
+        ],
+        "rahau": [
+          "sg.44.GZRK"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "See how a voice can keep praising and still say it cannot name the worth of the One.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.78",
+        "passage": "group.QNL",
+        "lineIds": [
+          "sg.44.UFA3",
+          "sg.44.G1GZ",
+          "sg.44.QM49",
+          "sg.44.A9QH",
+          "sg.45.670P",
+          "sg.45.S70J",
+          "sg.45.75ZQ",
+          "sg.45.RDGQ",
+          "sg.45.8RZT",
+          "sg.45.3Y79",
+          "sg.45.WKJR",
+          "sg.45.8KBG",
+          "sg.45.0WSW",
+          "sg.45.92WM",
+          "sg.45.F1F7"
+        ],
+        "structural": [
+          "sg.44.UFA3"
+        ],
+        "rahau": [
+          "sg.45.S70J"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Follow a fading colour to the image of dust. What could change when praise fades?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.79",
+        "passage": "group.2KY",
+        "lineIds": [
+          "sg.45.GPR8",
+          "sg.45.NAML",
+          "sg.45.VE39",
+          "sg.45.2S1K",
+          "sg.45.HDYZ",
+          "sg.45.2QU7",
+          "sg.45.LSD8",
+          "sg.45.5D9J",
+          "sg.45.V7X7",
+          "sg.45.SWHK",
+          "sg.45.XAGB",
+          "sg.45.6CBN",
+          "sg.45.XUXY",
+          "sg.45.ME2P",
+          "sg.45.RL7A"
+        ],
+        "structural": [
+          "sg.45.GPR8"
+        ],
+        "rahau": [
+          "sg.45.2QU7"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Track the same small word through names for loved ones and places.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.80",
+        "passage": "group.K2W",
+        "lineIds": [
+          "sg.45.4EZ1",
+          "sg.45.X5M6",
+          "sg.45.EZ3R",
+          "sg.45.7UYZ",
+          "sg.45.U443",
+          "sg.45.MST8",
+          "sg.45.85KE",
+          "sg.45.HPDC",
+          "sg.45.S4KQ",
+          "sg.45.Z3AL",
+          "sg.45.HWYQ",
+          "sg.45.M03R",
+          "sg.45.5D0K",
+          "sg.45.LP25",
+          "sg.45.475N"
+        ],
+        "structural": [
+          "sg.45.4EZ1"
+        ],
+        "rahau": [
+          "sg.45.MST8"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Hear two close sounds in one line and tell what leaves from what takes its place.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.81",
+        "passage": "group.UUS",
+        "lineIds": [
+          "sg.46.LZ8L",
+          "sg.46.866E",
+          "sg.46.ZDZ5",
+          "sg.46.3ZZZ",
+          "sg.46.MJDR",
+          "sg.46.7100",
+          "sg.46.MEU3",
+          "sg.46.TT5Z",
+          "sg.46.K26B",
+          "sg.46.RW58",
+          "sg.46.CAZK",
+          "sg.46.N6HG",
+          "sg.46.1YV6",
+          "sg.46.M2HS",
+          "sg.46.76VP",
+          "sg.46.NXFT",
+          "sg.46.ZQT0",
+          "sg.46.CBYQ",
+          "sg.46.CNNC"
+        ],
+        "structural": [
+          "sg.46.LZ8L"
+        ],
+        "rahau": [
+          "sg.46.MEU3"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Follow the bright face through three stanzas. Use the neighbouring lines to understand the image.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.82",
+        "passage": "group.YYN",
+        "lineIds": [
+          "sg.46.Q570",
+          "sg.46.VD8D",
+          "sg.46.EXA3",
+          "sg.46.XZQ9",
+          "sg.46.VQ3E",
+          "sg.46.9KFW",
+          "sg.46.MC3J",
+          "sg.46.NEYL",
+          "sg.46.6V11",
+          "sg.46.2SXJ",
+          "sg.46.MA41",
+          "sg.46.VMKT",
+          "sg.46.LQPV",
+          "sg.46.F7ZY",
+          "sg.46.27G6"
+        ],
+        "structural": [
+          "sg.46.Q570"
+        ],
+        "rahau": [
+          "sg.46.9KFW"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Connect the ruler above rulers with the honour of those others overlook.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.83",
+        "passage": "group.4FH",
+        "lineIds": [
+          "sg.46.7XX8",
+          "sg.46.UKN9",
+          "sg.46.2GS8",
+          "sg.46.BLD3",
+          "sg.46.MN1E",
+          "sg.46.DG4R",
+          "sg.47.P8YL",
+          "sg.47.K1HH",
+          "sg.47.D53T",
+          "sg.47.42JS",
+          "sg.47.6BKE",
+          "sg.47.7TEF",
+          "sg.47.Z7ZW",
+          "sg.47.B2Y3",
+          "sg.47.6XR3",
+          "sg.47.R1HD",
+          "sg.47.CMGD",
+          "sg.47.LYD6",
+          "sg.47.V2YQ"
+        ],
+        "structural": [
+          "sg.46.7XX8"
+        ],
+        "rahau": [
+          "sg.47.P8YL"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Follow the Friend from the pause to the last line. Who still receives care?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.84",
+        "passage": "group.XNX",
+        "lineIds": [
+          "sg.47.FB19",
+          "sg.47.XVXW",
+          "sg.47.6HN1",
+          "sg.47.9X58",
+          "sg.47.TW5K",
+          "sg.47.3VWT",
+          "sg.47.WEKQ",
+          "sg.47.D18V",
+          "sg.47.URF6",
+          "sg.47.79D2",
+          "sg.47.C8M5",
+          "sg.47.960P",
+          "sg.47.F9D6",
+          "sg.47.MLBA",
+          "sg.47.G68H"
+        ],
+        "structural": [
+          "sg.47.FB19"
+        ],
+        "rahau": [
+          "sg.47.3VWT"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Notice the puzzle of calling someone far away who is present within and outside.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.85",
+        "passage": "group.5BC",
+        "lineIds": [
+          "sg.47.KAEG",
+          "sg.47.E44X",
+          "sg.47.KE2N",
+          "sg.47.CQMR",
+          "sg.47.NYVZ",
+          "sg.47.GGMW",
+          "sg.47.VX0Q",
+          "sg.47.FXR3",
+          "sg.47.HG26",
+          "sg.47.YCEL",
+          "sg.47.H6QW",
+          "sg.48.AYEW",
+          "sg.48.JC3D",
+          "sg.48.1H04",
+          "sg.48.CVYG"
+        ],
+        "structural": [
+          "sg.47.KAEG"
+        ],
+        "rahau": [
+          "sg.47.GGMW"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Hear the difference between claiming something as mine and speaking to my own mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.86",
+        "passage": "group.MLH",
+        "lineIds": [
+          "sg.48.50LN",
+          "sg.48.M8TH",
+          "sg.48.K9P6",
+          "sg.48.1RL5",
+          "sg.48.AEGW",
+          "sg.48.8ZV2",
+          "sg.48.FSV0",
+          "sg.48.0SEJ",
+          "sg.48.WNTR",
+          "sg.48.HU9K",
+          "sg.48.1PA9",
+          "sg.48.J9AR",
+          "sg.48.35T9",
+          "sg.48.2MYR",
+          "sg.48.VZEP"
+        ],
+        "structural": [
+          "sg.48.50LN"
+        ],
+        "rahau": [
+          "sg.48.8ZV2"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Listen for a question about hiding an action and the answer in the next line.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.87",
+        "passage": "group.MPA",
+        "lineIds": [
+          "sg.48.KYYF",
+          "sg.48.4VZ3",
+          "sg.48.LF1P",
+          "sg.48.Q7VQ",
+          "sg.48.DMFD",
+          "sg.48.B8BQ",
+          "sg.48.1KGN",
+          "sg.48.Z0CH",
+          "sg.48.VRYN",
+          "sg.48.UA0N",
+          "sg.48.EM3U"
+        ],
+        "structural": [
+          "sg.48.KYYF"
+        ],
+        "rahau": [
+          "sg.48.DMFD"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Use the jewels at the end to understand the wealth earned at the beginning.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.88",
+        "passage": "group.X4T",
+        "lineIds": [
+          "sg.48.STRX",
+          "sg.48.5Q9F",
+          "sg.48.VRTQ",
+          "sg.48.HMV5",
+          "sg.48.07T8",
+          "sg.48.0RUK",
+          "sg.48.X58H",
+          "sg.48.P61R",
+          "sg.48.HUMR",
+          "sg.49.6ZDF",
+          "sg.49.3Z17",
+          "sg.49.H56W",
+          "sg.49.USTG",
+          "sg.49.L5EL",
+          "sg.49.2QP8",
+          "sg.49.57H6",
+          "sg.49.GT85",
+          "sg.49.6H3G",
+          "sg.49.NULY"
+        ],
+        "structural": [
+          "sg.48.STRX"
+        ],
+        "rahau": [
+          "sg.48.X58H"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Read a question about counting beside a line about tasting. What can a number leave out?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.89",
+        "passage": "group.KV5",
+        "lineIds": [
+          "sg.49.RSQ9",
+          "sg.49.K406",
+          "sg.49.2XJS",
+          "sg.49.Y4RX",
+          "sg.49.UTC0",
+          "sg.49.B03K",
+          "sg.49.UMGC",
+          "sg.49.607Y",
+          "sg.49.B00E",
+          "sg.49.H9PG",
+          "sg.49.AQLB",
+          "sg.49.G7AG",
+          "sg.49.91BN",
+          "sg.49.S3Z7",
+          "sg.49.EKDB"
+        ],
+        "structural": [
+          "sg.49.RSQ9"
+        ],
+        "rahau": [
+          "sg.49.B03K"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Trace hunger and sweetness through the same two words for mind and body.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.90",
+        "passage": "group.FG3",
+        "lineIds": [
+          "sg.49.QVTP",
+          "sg.49.VQ1D",
+          "sg.49.39X3",
+          "sg.49.A9FX",
+          "sg.49.XY4P",
+          "sg.49.3R1T",
+          "sg.49.H984",
+          "sg.49.TL23",
+          "sg.49.89WU",
+          "sg.49.0KC8",
+          "sg.49.UV91",
+          "sg.49.EERT",
+          "sg.49.HNZB",
+          "sg.49.EHAY",
+          "sg.49.EW80",
+          "sg.50.K7NV",
+          "sg.50.2EC9",
+          "sg.50.EAC0",
+          "sg.50.W4PR"
+        ],
+        "structural": [
+          "sg.49.QVTP"
+        ],
+        "rahau": [
+          "sg.49.H984"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Open the bundle prepared for the soul’s journey. Use the first and last lines to work out what it carries.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
+      },
+      {
+        "id": "siree.91",
+        "passage": "group.GP9",
+        "lineIds": [
+          "sg.50.AAYK",
+          "sg.50.NJZX",
+          "sg.50.3KD3",
+          "sg.50.EPTG",
+          "sg.50.5GN7",
+          "sg.50.SPLG",
+          "sg.50.MZS8",
+          "sg.50.5RXV",
+          "sg.50.ZZTC",
+          "sg.50.EKPA",
+          "sg.50.4TAF",
+          "sg.50.GF51",
+          "sg.50.HEUU",
+          "sg.50.105A",
+          "sg.50.TTRY"
+        ],
+        "structural": [
+          "sg.50.AAYK"
+        ],
+        "rahau": [
+          "sg.50.SPLG"
+        ],
+        "scope": "curriculum/siree5/NOTES.md",
+        "focus": "Pair the first sweet taste with the grain inside the net. What can desire keep us from seeing?",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.7.0"
       }
     ],
-    "contentCommit": "6dbf8b23454ba9fbdcb4d6533ecdce7879a98a4e"
+    "contentCommit": "0ea3a4b776d1c878f87b8c86fd0f54c4a646ea30"
   }
 }
