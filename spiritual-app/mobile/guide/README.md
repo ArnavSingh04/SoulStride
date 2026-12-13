@@ -1,26 +1,43 @@
 # Spiritual Guide on Android
 
-The offline edition opens the reviewed passages for the opening, pauri 28 and Ang 10. It also accepts phrase searches in the selected scope. A study note comes from an authored lesson. Only the invited cloud flow requests a generated suggestion.
+Guide is the online conversation tab in the private Android preview. Guests can read and learn without an invitation. Reading a new passage may still need a connection to fetch its content. Guide answers are AI-assisted reflections. A reference opens the source for the reader to check.
 
-## Connect a private build
+## Using Guide
 
-1. Deploy the staging API and seed the same edition used by the handset. The session response needs the managed and cloud flags from the platform sign-in handler.
-2. Set `EXPO_PUBLIC_API_URL` to the HTTPS API origin, with its stage path if applicable. Omit the `/v1` suffix. Build the bundle with that setting. An unset or malformed address disables all remote Guide calls.
-3. Enter the member's invitation inside Guide. Keep invitations and bearer tokens out of build settings, app logs, captures and issue reports. Invitations and AWS credentials never belong in the repo.
-4. The host should key the app's private state by session subject, persist transitions through `storeSession`, and flush pending progress only for the active account. Send an optional guest claim only for an explicitly requested one-time import. An expired session preserves access to the account's local progress but requires a fresh invitation login for network operations.
+1. Open **Guide → Use invitation** or sign in from Settings. Enter the private invitation in the protected field. Guest progress stays separate. Eligible accounts can explicitly bring in guest lessons from Settings.
+2. Choose **Set up online questions**. The app explains what goes to AWS in Sydney, how a draft is saved and how to turn questions off. A cloud-enabled account and version 2 permission are both required. An adult can withdraw permission in **Settings → Online Guide**.
+3. Choose a starter or write up to 750 characters. The starters disappear after the first exchange. During a reply, the send button becomes **Stop reply**. Stopping keeps the question available for editing. An eligible failure offers **Try again**. A manual retry is a new request.
+4. Ask a follow-up in the same conversation. Tap the book card to open the full passage at the cited occurrence. Back returns to the conversation. **Aa** uses the same script and reading preferences as the Reader.
+5. Use **Clear conversation** to remove the visible turns and draft. Clearing starts a fresh thread and requests deletion of the previous server context. If the connection fails, the old temporary reference expires independently.
 
-## Privacy and evidence
+## What is kept or sent
 
-The session and optional chat identifier live in SecureStore. A saved identifier is scoped to account, language and API origin. No transcript or draft is saved on the handset by the Guide. A temporary thread stores the current passage anchor on the server for 20 minutes. Explicitly remembered chats can be reopened on that device and deleted from the server. The server expires a saved chat 30 days after its last saved answer. Provider-side processing and retention require separate review.
+| Data | Handling |
+| --- | --- |
+| Invitation and session | Entry uses a protected field. The session is held in SecureStore and checked against the compiled API origin. A new sign-in is needed after expiry. Keep invitations and bearer tokens out of builds, screenshots, logs and reports. |
+| Draft | Signed-in readers with free typing have one subject-scoped SecureStore draft. It can survive an interruption. A successful exchange or a confirmed clear empties it. Sign-out and revocation also attempt to remove it. Managed profiles have no saved draft. |
+| Conversation | The visible thread keeps up to 20 exchanges in memory. Switching account or interface language creates a new Guide view. This screen sends `remember: false`. It does not offer saved transcripts or restore previous conversations after restart. |
+| Follow-up context | The phone can send up to three recent exchanges with the latest question. The API uses relevant recent context for a continuation and a previous passage reference that expires after 20 minutes from the last successful cited turn. Avoid identifying details. |
+| Permission | The service checks the active session and permission during a turn. Turning questions off blocks new questions on this phone. If offline, a pending revocation is retried on foregrounding, while active and on a subsequent sign-in. Online context is cleared once the server receives the revocation. |
+| Charges and failures | The server limits requests and enforces the shared Guide and Live monthly allowance. No spend controls appear in chat. Stop cancels the local wait and sends a best-effort cancellation request. Provider work already dispatched can still count. A missing service receipt can keep an allowance reserved. Guide has no automatic paid retry. |
 
-The server must enable the member for cloud use. Managed invites additionally require a parent to opt in for the current visit. Managed profiles get fixed question choices without saved chats. The in-app prompt is a consent reminder. Server-side invite flags enforce eligibility.
+Managed invitations require a parent to confirm the managed invitation again for that signed-in session. A new token requires fresh approval. The app offers prepared questions only, including a follow-up after a reply. The API enforces the exact locale, scope, question and parent approval, rejects supplied recent turns and disables saved chat history. A child profile cannot use an ordinary adult invitation to enable free typing.
 
-The client validates the response before displaying an application. Each live reference must resolve to an eligible line in scope with an exact Unicode match. The displayed quotation and any attributed translation come from the installed edition. Saved turns carry their source ID and are resolved locally on reopening. Errors omit provider details. A failed turn never triggers an automatic paid retry.
+## Evidence and deployment
 
-## Test
+The app uses the compiled HTTPS `EXPO_PUBLIC_API_URL`. Supply the origin and stage path, if any, without a version suffix. Keep database and model credentials on the service. The Android preview signs in through `/v1/session`, checks `/v2/consent` and sends turns to `/v2/guide`. The original v1 contract remains available for older clients. The local loopback fixture is for isolated testing only.
 
-Run `npm run verify` from `spiritual-app`. The Guide tests use a local transport fixture and the real source index. They do not contact a model.
+The service retrieves from the separately versioned SGGS index. For exact locations, it matches the original, Roman or Devanagari reading and asks for context when a quotation repeats. For reflection, it combines lexical and semantic retrieval. Selected passages have provisional editorial observations in three languages. Scripture text always comes from stored occurrences. An answer can be cautious without a citation when the evidence is insufficient. Service failures appear as failures.
 
-For a handset smoke, turn on airplane mode. Use the topic controls to open `jp.292`, `jp.001` and `sg.10.5PF1`. Search for `ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ` and verify the two source links `jp.293` and `jp.298` open different occurrences. Switch between English, Hindi and Punjabi and confirm the labels and study notes change.
+Before showing a cited answer, `client.ts` loads any required Ang window, checks the edition and scope, and compares the original Unicode text with the server citation. A mismatch withholds the answer. The shared layer resolver determines the visible preview. With Gurmukhi hidden in English or Hindi, generated prose is checked on both the server and device. A user’s own input is preserved.
 
-On an authorized staging build, use test invites for two distinct members. Verify a jealousy question and a pauri follow-up, open the exact Reader occurrence, delete an opted-in saved chat, switch accounts, check the balance and simulate an outage. Confirm the managed invitation cannot persist a chat. The local transport tests provide no device or hosted-service attestation.
+See [the staging Guide runbook](../../platform/guide-v2/README.md) for candidate promotion, verified corpus coverage, billing, rollback, retrieval measurements and the separate real-service test harness.
+
+## Release checks
+
+Run `npm.cmd run verify` from `spiritual-app` and `npm.cmd test` from `spiritual-app/platform`. The transport fixtures and database tests use synthetic data. Record hosted and Android results separately.
+
+* On a private build, confirm that a guest can open Read and Learn. With a disposable adult account, test opt-in, typing above the keyboard, interruption, stopping, retry, follow-up and a new topic. Reopen after a restart to check draft handling.
+* Follow a citation outside the initial reading window. Check the complete passage and exact line, Back navigation, and **Aa** changes in English, Hindi and Punjabi. Test repeated lines, missing content and a corrupt citation.
+* Check clear, sign-out, a second identity, offline revocation and reconnection. Check a separate managed invitation without approval, with approval and with a fresh token. Free typing and saved turns must stay unavailable to that profile.
+* Keep real provider traffic outside pull-request jobs. Use disposable testers and the bounded operator harness only for authorised staging checks.
