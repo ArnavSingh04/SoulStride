@@ -81,3 +81,17 @@ test('app layers agree with the pinned per-prayer and full-source coverage',asyn
   a.equal(report.selectedDasam.devanagari,912);
   a.equal(report.firstHundred.unmapped[0]?.start??4041,report.firstHundred.meanings.en+1);
 });
+
+test('Rehras keeps its exact selected sources including Anand 1–5 and 40',()=>{
+  const prayer=corpus.prayers.find(p=>p.id==='rehraas-sahib')!;
+  const lines=prayer.lineIds.map(id=>enrich(lineById(id)!));
+  a.equal(lines.filter(l=>l.ang).length,228);
+  a.equal(lines.filter(l=>!l.ang).length,111);
+  a.deepEqual([lines[298].ang,lines[299].ang,lines[305].ang],[917,922,1429]);
+  a.match(lines[304].original,/॥੪੦॥੧॥$/);
+  for(const l of locales){
+    a.equal(lines.filter(line=>line.meanings?.[l]?.text).length,339);
+    a.equal(lines.filter(line=>line.translations?.[l]).length,0);
+    a.equal(lines[288].meanings?.[l]?.text,lines[293].meanings?.[l]?.text);
+  }
+});

@@ -1,6 +1,6 @@
 {
   "edition": "ss-reading-aids-1",
-  "aligned": 933,
+  "aligned": 1124,
   "segments": [
     {
       "key": "japji",
@@ -41,6 +41,14 @@
       "last": "sg.22.UV9S",
       "sourceSha256": "22463ea2a1b530e628e565dfebe2f9688e4e51eb759db8613b9cdfd9100f3d3e",
       "notesSha256": "1e4627d853f49c761470bd143bd99b1a290c82e251dfd471bbecd95ce1d96a4a"
+    },
+    {
+      "key": "rehras",
+      "count": 191,
+      "first": "sg.451.W8FD",
+      "last": "sg.518.GDHS",
+      "sourceSha256": "c60af04d0cdd2d8e8af502123e33fab49aed037086cfdba9d12624c18e57f861",
+      "notesSha256": "d91dc04d9e3ece78193faa1bdc627bdef0dd44708ac232c2edcceeb39c079644"
     }
   ],
   "prayers": {
@@ -123,25 +131,12 @@
         "pa": 0
       },
       "meanings": {
-        "en": 148,
-        "hi": 148,
-        "pa": 148
+        "en": 339,
+        "hi": 339,
+        "pa": 339
       },
       "sourceSha256": "e26303d172ba81ee9b68f873b74c81532b2ed4cc33c82f2e5076395a3d10b51a",
-      "unmapped": [
-        {
-          "start": 1,
-          "end": 12,
-          "first": "sg.451.W8FD",
-          "last": "sg.469.K9PD"
-        },
-        {
-          "start": 161,
-          "end": 339,
-          "first": "dg.WJ68",
-          "last": "sg.518.GDHS"
-        }
-      ]
+      "unmapped": []
     }
   },
   "SGGS": {
@@ -155,16 +150,58 @@
       "pa": 0
     },
     "meanings": {
-      "en": 933,
-      "hi": 933,
-      "pa": 933
+      "en": 1013,
+      "hi": 1013,
+      "pa": 1013
     },
     "sourceSha256": "d0e239c4aef54b0e24ada69f3e2b4869cdc5dc668246f3e3d88e7693672cbf42",
     "unmapped": [
       {
         "start": 934,
-        "end": 60555,
+        "end": 20437,
         "first": "sg.22.N1P0",
+        "last": "sg.451.9GDB"
+      },
+      {
+        "start": 20442,
+        "end": 21170,
+        "first": "sg.451.0L52",
+        "last": "sg.469.T8YM"
+      },
+      {
+        "start": 21179,
+        "end": 23090,
+        "first": "sg.469.LPM7",
+        "last": "sg.517.XK79"
+      },
+      {
+        "start": 23105,
+        "end": 39263,
+        "first": "sg.518.ZH6R",
+        "last": "sg.916.8CMM"
+      },
+      {
+        "start": 39292,
+        "end": 39467,
+        "first": "sg.917.0225",
+        "last": "sg.922.CTN5"
+      },
+      {
+        "start": 39474,
+        "end": 41243,
+        "first": "sg.923.Q8FU",
+        "last": "sg.961.0SDQ"
+      },
+      {
+        "start": 41253,
+        "end": 60482,
+        "first": "sg.962.8V48",
+        "last": "sg.1429.ATZ1"
+      },
+      {
+        "start": 60494,
+        "end": 60555,
+        "first": "sg.1429.J9XT",
         "last": "sg.1430.CUSP"
       }
     ]
@@ -205,17 +242,17 @@
       "pa": 0
     },
     "meanings": {
-      "en": 0,
-      "hi": 0,
-      "pa": 0
+      "en": 111,
+      "hi": 111,
+      "pa": 111
     },
     "sourceSha256": "80069da6262da83336e72a1ccab65fac32ecd9ee2fae0a0778bb8c990da9349f",
     "unmapped": [
       {
         "start": 1,
-        "end": 912,
+        "end": 801,
         "first": "dg.PXES",
-        "last": "dg.DM0Z"
+        "last": "dg.1032"
       }
     ]
   }

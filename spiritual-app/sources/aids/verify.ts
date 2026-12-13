@@ -2,6 +2,7 @@ import {strict as a} from 'node:assert';
 import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {locales,type Line,type Layer} from '../../shared/v1';
+import {pilotLines} from '../../shared/pilot';
 import {corpus,unpack} from '../index';
 import {catalog,notes} from './catalog';
 import {enrich} from './index';
@@ -44,6 +45,14 @@ export function coverage(){
   a.deepEqual([sggs.length,dasam.length],[60555,912]);
   const byId=new Map([...sggs,...dasam].map(line=>[line.id,line]));
   a.equal(byId.size,61467);
+  // The five pre-existing pilot readings end with a full stop. Every other
+  // Roman companion marks every double danda with a single ASCII pipe.
+  const pilot=new Set(pilotLines.map(l=>l.id));
+  for(const line of byId.values()){
+    if(pilot.has(line.id))continue;
+    a.equal(line.original.split('॥').length,line.roman?.split('|').length,line.id);
+    a.doesNotMatch(line.roman!,/\|\||[\u0A00-\u0A7F]/u,line.id);
+  }
   for(const [id,line] of family){
     const primary=byId.get(id)!;
     a.equal(primary.original,line.original,id);
