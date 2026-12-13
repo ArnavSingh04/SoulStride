@@ -10,9 +10,9 @@ export const all:Chapter={
     ['giver',['daataaraa','दातारा','ਦਾਤਾਰਾ'],['The One who gives','देने वाला','ਦੇਣ ਵਾਲਾ']],
     ['service',['sevak','सेवकु','ਸੇਵਕੁ'],['One who serves','सेवा करने वाला','ਸੇਵਾ ਕਰਨ ਵਾਲਾ']]
   ],
-  notice:[['“All remember You” sounds twice. The next line says all of whom belong to You?',
-    '“सब आपको याद करते हैं” दो बार सुनते हैं। अगली पंक्ति में किन सबको आपका कहा है?',
-    '“ਸਾਰੇ ਤੁਹਾਨੂੰ ਯਾਦ ਕਰਦੇ ਹਨ” ਦੋ ਵਾਰੀ ਸੁਣਦੇ ਹਾਂ। ਅਗਲੀ ਪੰਕਤੀ ਵਿਚ ਕਿਨ੍ਹਾਂ ਸਾਰਿਆਂ ਨੂੰ ਤੁਹਾਡੇ ਕਿਹਾ ਹੈ?'],'life',
+  notice:[['After “All remember You”, who does the next line say belongs to the One?',
+    '“सब आपको याद करते हैं” के बाद अगली पंक्ति में कौन-कौन करतार के हैं?',
+    '“ਸਾਰੇ ਤੁਹਾਨੂੰ ਯਾਦ ਕਰਦੇ ਹਨ” ਮਗਰੋਂ ਅਗਲੀ ਪੰਕਤੀ ਵਿਚ ਕੌਣ ਕੌਣ ਕਰਤਾਰ ਦੇ ਹਨ?'],'life',
     ['singers',['Those singing the shabad','शबद गाने वालों को','ਸ਼ਬਦ ਗਾਉਣ ਵਾਲਿਆਂ ਨੂੰ'],
       ['The singers give us the words. Listen to how far “living beings” reaches.','गाने वालों से शब्द सुनते हैं। “जीव” में और कौन आता है?','ਗਾਉਣ ਵਾਲਿਆਂ ਤੋਂ ਸ਼ਬਦ ਸੁਣਦੇ ਹਾਂ। “ਜੀਅ” ਵਿਚ ਹੋਰ ਕੌਣ ਆਉਂਦਾ ਹੈ?']],
     ['life',['All living beings','सारे जीवों को','ਸਾਰੇ ਜੀਵਾਂ ਨੂੰ'],
