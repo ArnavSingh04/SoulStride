@@ -12,7 +12,7 @@ const source:Evidence={citation,context:[citation],passage:'japji.28',annotation
 const req={requestId:'story',threadId:'dialogue',locale:'en' as const,stage:'adult' as const,
   question:'How can I respond to them?'};
 const action={support:'A',answer:'You can be honest and keep the friendship.',
-  insight:'The circle can still include you both.',inMyWords:'Can we try the conversation again?'};
+  insight:'The circle can still include you both.',inMyWords:'I wish I had listened.',myRequest:'Can we try the conversation again?'};
 function sample(input:object,stopReason='tool_use'){
   return {stopReason,usage:{inputTokens:521,outputTokens:73,totalTokens:594},
     output:{message:{content:[{toolUse:{name:'reply',input}}]}}} as ConverseCommandOutput;
@@ -24,9 +24,9 @@ test('spoken suggestions have a distinct role and the model does not inherit ear
   assert.equal(data.recent[0].question,source.recent![0].question);
   assert.ok(!JSON.stringify(data).includes(source.recent![0].message));
   assert.deepEqual((turn.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]}).required,
-    ['support','answer','insight','inMyWords']);
+    ['support','answer','insight','inMyWords','myRequest']);
   const out=completion(sample(action),req);
-  assert.equal(out.suggestedWords,action.inMyWords);
+  assert.equal(out.suggestedWords,action.inMyWords+' '+action.myRequest);
   const result=assess(out,source,req,false);
   assert.ok('reply' in result);
   assert.equal(result.reply.status,'ok');
@@ -39,7 +39,7 @@ test('spoken suggestions have a distinct role and the model does not inherit ear
 
 test('one bounded practical step, named failures and no unverified support or content in diagnostics',()=>{
   const ask={...req,question:'I want to be a better friend.'};
-  const {inMyWords,...data}=action;
+  const {inMyWords,myRequest,...data}=action;
   const fields={...data,tryToday:'Invite a friend for a short walk today.'};
   const valid=completion(sample(fields),ask);
   assert.ok(valid.text.endsWith(fields.tryToday)&&valid.complete);
@@ -88,8 +88,13 @@ test('questions about religious permission receive a textual limit and distingui
   for(const question of ['How can I listen better?', 'What do I say?', 'How can I respond to them?']){
     assert.ok(!asksForVerdict({...req,question}),question);
   }
-  const invalidScript=completion(sample({...action,inMyWords:'I need to talk about my friend.'}),req);
+  const invalidScript=completion(sample({...action,inMyWords:'I need to talk about my friend.',myRequest:'I want to try again.'}),req);
   assert.deepEqual(assess(invalidScript,source,req,false),{reason:'invalid_speech'});
+  const missingScript=completion(sample({...action,myRequest:''}),req);
+  assert.deepEqual(assess(missingScript,source,req,false),{reason:'missing_action'});
+  const follow={...req,question:'What about the weekend?'};
+  assert.match(prompt(follow,source).system![0].text!,/new example/iu);
+  assert.doesNotMatch(prompt(follow,{...source,recent:[]}).system![0].text!,/new example/iu);
 });
 
 test('a resolved citation never grants permission to invent an attribution or issue a ruling',()=>{
