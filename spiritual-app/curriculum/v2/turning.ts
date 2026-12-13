@@ -41,7 +41,7 @@ export const turning:Record<string,Study>={
       'ਇਕ ਦਾਗ਼ ਕਮੀਜ਼ ਉੱਤੇ ਹੈ। ਦੂਜਾ ਮੇਰਾ ਮੁੜ ਮੁੜ ਝੂਠ ਬੋਲਣਾ ਹੈ। ਸਾਬਣ ਕਿੱਥੇ ਕੰਮ ਆਵੇਗਾ?'],'cloth',
       ['both',['On both, if I wash twice.','दो बार धोऊँ तो दोनों जगह।','ਦੋ ਵਾਰੀ ਧੋਵਾਂ ਤਾਂ ਦੋਹਾਂ ਥਾਂ।'],
         ['A second wash might help the cloth. What about what you say?','दूसरी धुलाई कपड़े के काम आ सकती है। बोलने का क्या?','ਦੂਜੀ ਧੁਲਾਈ ਕੱਪੜੇ ਦੇ ਕੰਮ ਆ ਸਕਦੀ ਹੈ। ਬੋਲਣ ਦਾ ਕੀ?']],
-      ['cloth',['On the shirt.','कमीज़ पर।','ਕਮੀਜ਼ ਉੱਤੇ।'],
+      ['cloth',['With the mark on the shirt.','कमीज़ पर लगे दाग़ को हटाने में।','ਕਮੀਜ਼ ਉੱਤੇ ਲੱਗਾ ਦਾਗ਼ ਲਾਹੁਣ ਵਿਚ।'],
         ['For our thinking the pauri brings in love of Naam.','सोच के लिए पौड़ी नाम के प्रेम का चित्र लाती है।','ਸੋਚ ਲਈ ਪਉੜੀ ਨਾਮ ਦੇ ਪਿਆਰ ਦੀ ਤਸਵੀਰ ਲਿਆਉਂਦੀ ਹੈ।']]]
   },
   'sodar.5':{

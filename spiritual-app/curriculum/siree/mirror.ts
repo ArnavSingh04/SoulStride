@@ -69,7 +69,7 @@ export const mirror:Chapter={
     teen:{
       title:['Who sent it on?','आगे किसने भेजा?','ਅੱਗੇ ਕਿਸ ਨੇ ਭੇਜਿਆ?'],
       scene:['A cruel nickname is going round the class. You didn’t invent it. You did forward a screenshot. Now the person it targets asks who passed it on.',
-        'कक्षा में किसी का बुरा नाम फैल रहा है। तुमने नाम नहीं बनाया। तुमने स्क्रीनशॉट ज़रूर भेजा। अब वह पूछता है, “आगे किसने भेजा?”',
+        'कक्षा में किसी का मज़ाक उड़ाने वाला नाम फैल रहा है। तुमने नाम नहीं बनाया। तुमने स्क्रीनशॉट ज़रूर भेजा। अब वह पूछता है, “आगे किसने भेजा?”',
         'ਜਮਾਤ ਵਿਚ ਕਿਸੇ ਦਾ ਮਾੜਾ ਨਾਂ ਫੈਲ ਰਿਹਾ ਹੈ। ਤੁਸੀਂ ਨਾਂ ਨਹੀਂ ਰੱਖਿਆ। ਤੁਸੀਂ ਸਕਰੀਨਸ਼ਾਟ ਜ਼ਰੂਰ ਭੇਜਿਆ। ਹੁਣ ਉਹ ਪੁੱਛਦਾ ਹੈ, “ਅੱਗੇ ਕਿਸ ਨੇ ਭੇਜਿਆ?”'],
       explanation:['The opening puts speaking ill of others beside a striking image of what enters our own mouth. Guru Nanak Dev Ji turns the uncomfortable words, including old language of caste, towards the speaker’s actions.',
         'शुरू में दूसरे की निंदा के साथ अपने मुँह में जाने वाली चीज़ का तीखा चित्र है। गुरु नानक देव जी जाति के पुराने बोलों समेत इन कठिन शब्दों को अपने कर्मों की ओर मोड़ते हैं।',

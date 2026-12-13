@@ -98,10 +98,10 @@ export const breath:Chapter={
         'ਘੜੀ ਦੀ ਮਿਸਾਲ ਕਿੱਥੇ ਆ ਕੇ ਰੁਕ ਜਾਂਦੀ ਹੈ?'],'target',
         ['target',['The shabad gives us no target score.','शबद में कोई लक्ष्य अंक नहीं दिया।','ਸ਼ਬਦ ਵਿਚ ਅੰਕਾਂ ਦਾ ਕੋਈ ਟੀਚਾ ਨਹੀਂ ਦਿੱਤਾ।'],
           ['The image reaches speech, seeing and hearing too. It never supplies a personal score.','चित्र बोलने, देखने और सुनने तक है। किसी के अंक तय नहीं हैं।','ਤਸਵੀਰ ਬੋਲਣ, ਵੇਖਣ ਤੇ ਸੁਣਨ ਤੱਕ ਹੈ। ਕਿਸੇ ਦੇ ਅੰਕ ਤੈਅ ਨਹੀਂ ਹਨ।']],
-        ['walk',['Only the watch includes walking.','केवल घड़ी में चलने की बात है।','ਕੇਵਲ ਘੜੀ ਵਿਚ ਤੁਰਨ ਦੀ ਗੱਲ ਹੈ।'],
+        ['walk',['The shabad leaves walking out of the account.','शबद में चलना लेखे से बाहर है।','ਸ਼ਬਦ ਵਿਚ ਤੁਰਨਾ ਲੇਖੇ ਤੋਂ ਬਾਹਰ ਹੈ।'],
           ['Look for vaat, the road we walk.','वाट देखें, वह राह जिस पर चलते हैं।','ਵਾਟ ਵੇਖੋ, ਉਹ ਰਾਹ ਜਿਸ ਉੱਤੇ ਤੁਰਦੇ ਹਾਂ।']],
-        ['breath',['Only the shabad includes breathing.','केवल शबद में साँस की बात है।','ਕੇਵਲ ਸ਼ਬਦ ਵਿਚ ਸਾਹ ਦੀ ਗੱਲ ਹੈ।'],
-          ['Both include breath. The question concerns the kind of account.','साँस दोनों में है। सवाल लेखे के अर्थ का है।','ਸਾਹ ਦੋਵਾਂ ਵਿਚ ਹੈ। ਸਵਾਲ ਲੇਖੇ ਦੇ ਭਾਵ ਦਾ ਹੈ।']]],
+        ['breath',['The account starts when we can read.','पढ़ना आने पर लेखा शुरू होता है।','ਪੜ੍ਹਨਾ ਆਉਣ ਉੱਤੇ ਲੇਖਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।'],
+          ['The scholars appear after the breath. Reading is never made a condition.','विद्वान साँस के बाद आते हैं। पढ़ने की कोई शर्त नहीं रखी।','ਵਿਦਵਾਨ ਸਾਹ ਤੋਂ ਬਾਅਦ ਆਉਂਦੇ ਹਨ। ਪੜ੍ਹਨ ਦੀ ਕੋਈ ਸ਼ਰਤ ਨਹੀਂ ਰੱਖੀ।']]],
       reflection:['Which number gets more attention than it deserves?','किस संख्या पर ज़रूरत से ज़्यादा ध्यान जाता है?','ਕਿਹੜੀ ਗਿਣਤੀ ਵੱਲ ਲੋੜ ਤੋਂ ਵੱਧ ਧਿਆਨ ਜਾਂਦਾ ਹੈ?']
     },
     adult:{

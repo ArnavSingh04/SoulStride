@@ -5,7 +5,18 @@ import type {T} from './author';
 // These are hand-reviewed choices for the earlier scenes and later recall.
 // The v1 archive is also the reference for completed learning identities.
 export const wording:Record<string,T>={
-  'japji.19.words.teen.application.detail':['A pale band, for a start.','एक हल्की धारी, और भी बहुत कुछ।','ਇਕ ਫਿੱਕੀ ਧਾਰੀ, ਹੋਰ ਵੀ ਬੜਾ ਕੁਝ।'],
+  'japji.17.child.recall.sounds':['How often my hand tapped','कितनी बार मैंने हाथ से थाप दी','ਕਿੰਨੀ ਵਾਰ ਮੈਂ ਹੱਥ ਨਾਲ ਥਾਪ ਦਿੱਤੀ'],
+  'japji.34.earth.child.reading.earth':['Earth as a home for living beings','जीवों का घर, हमारी धरती','ਜੀਵਾਂ ਦਾ ਘਰ, ਸਾਡੀ ਧਰਤੀ'],
+  'japji.29.child.reading.server':['The person serving the food','खाना परोसने वाले व्यक्ति को','ਰੋਟੀ ਵਰਤਾਉਣ ਵਾਲੇ ਬੰਦੇ ਨੂੰ'],
+  'japji.17.child.reading.many':['I kept hearing the word for countless.','मुझे बार बार अनगिनत वाला शब्द सुनाई दिया।','ਮੈਨੂੰ ਅਣਗਿਣਤ ਵਾਲਾ ਲਫ਼ਜ਼ ਮੁੜ ਮੁੜ ਸੁਣਿਆ।'],
+  'sodar.2.child.reading.pages':['The room left on the pages of our book','हमारी छोटी किताब के पन्नों में बची जगह','ਸਾਡੀ ਨਿੱਕੀ ਕਿਤਾਬ ਦੇ ਸਫ਼ਿਆਂ ਉੱਤੇ ਬਚੀ ਥਾਂ'],
+  'japji.19.words.child.reading.words':['The same words, written or sung','वही बोल, लिखे या गाए हुए','ਉਹੀ ਬੋਲ, ਲਿਖੇ ਜਾਂ ਗਾਏ ਹੋਏ'],
+  'japji.32.child.reading.tongues':['The number of tongues saying one Name','एक नाम बोलने वाली जीभों की गिनती','ਇਕ ਨਾਮ ਆਖਣ ਵਾਲੀਆਂ ਜੀਭਾਂ ਦੀ ਗਿਣਤੀ'],
+  'japji.28.salute.child.reading.again':['The same greeting comes back again.','वही नमस्कार फिर से सुनाई देता है।','ਉਹੀ ਨਮਸਕਾਰ ਫਿਰ ਤੋਂ ਸੁਣਦੀ ਹੈ।'],
+  'japji.16.adult.reading.you':['What pleases You.','जो तुझे भाता है।','ਜੋ ਤੈਨੂੰ ਭਾਉਂਦਾ ਹੈ।'],
+  'japji.29.adult.reading.bow':['A bow to the One','एक को नमस्कार','ਇਕ ਨੂੰ ਨਮਸਕਾਰ'],
+  'japji.30.adult.reading.turn':['From three to the One in command.','तीन से हुक्म देने वाले एक तक।','ਤਿੰਨਾਂ ਤੋਂ ਹੁਕਮ ਦੇਣ ਵਾਲੇ ਇਕ ਤੱਕ।'],
+  'japji.19.words.teen.application.detail':['A pale band swept across the sky, for a start.','आसमान में एक हल्की धारी दिखी। फिर और भी बहुत कुछ।','ਅਸਮਾਨ ਵਿਚ ਇਕ ਫਿੱਕੀ ਧਾਰੀ ਦਿਸੀ। ਫਿਰ ਹੋਰ ਵੀ ਬੜਾ ਕੁਝ।'],
   'japji.19.words.teen.application.enough':['“Countless” tells you exactly what I saw.','“अनगिनत” में जो देखा वह सब आ गया।','“ਅਣਗਿਣਤ” ਵਿਚ ਜੋ ਵੇਖਿਆ ਉਹ ਸਾਰਾ ਆ ਗਿਆ।'],
   'japji.18.child.application.seen':['My cap’s missing.','मेरी टोपी नहीं मिल रही।','ਮੇਰੀ ਟੋਪੀ ਨਹੀਂ ਲੱਭਦੀ।'],
   'japji.18.child.application.guess':['Aman took it off the hook.','अमन ने मेरी टोपी खूँटी से ले ली।','ਅਮਨ ਨੇ ਮੇਰੀ ਟੋਪੀ ਕਿੱਲੀ ਤੋਂ ਲਾਹ ਲਈ।'],
@@ -27,7 +38,7 @@ export const wording:Record<string,T>={
   'japji.18.adult.application.record':['Decision announced without a vote.','बिना मतदान के फ़ैसला सुनाया।','ਬਿਨਾਂ ਵੋਟਾਂ ਦੇ ਫ਼ੈਸਲਾ ਸੁਣਾਇਆ।'],
   'japji.29.teen.application.arrow':['“Start at the puddle. Trace it with me?”','“गड्ढे से चलें। साथ देखें तीर कहाँ गया?”','“ਟੋਏ ਤੋਂ ਤੁਰੀਏ। ਰਲ ਕੇ ਵੇਖੀਏ ਤੀਰ ਕਿੱਥੇ ਗਿਆ?”'],
   'sodar.2.opening.child.application.point':['Point to the pause. “Bigger than we can show!”','टेक दिखाकर कहें, “हाथों से दिखा भी न पाएँ!”','ਟੇਕ ਵਿਖਾ ਕੇ ਆਖੀਏ, “ਹੱਥਾਂ ਨਾਲ ਵਿਖਾ ਵੀ ਨਾ ਸਕੀਏ!”'],
-  'japji.34.earth.teen.application.check':['“Is this too much change?”','“पैसे ज़्यादा लौट आए क्या?”','“ਪੈਸੇ ਵੱਧ ਮੁੜੇ ਨੇ ਕੀ?”'],
+  'japji.34.earth.teen.application.check':['“I think I got too much back. Can we check?”','“मुझे कुछ पैसे ज़्यादा मिले हैं। हम गिन लें?”','“ਮੈਨੂੰ ਕੁਝ ਪੈਸੇ ਵੱਧ ਮਿਲੇ ਹਨ। ਆਪਾਂ ਗਿਣ ਲਈਏ?”'],
   'sodar.1.song.adult.application.shine':['“Could its sparkle be a kind of praise?”','“उसकी चमक भी एक सिफ़त हो सकती है?”','“ਉਹਦੀ ਚਮਕ ਵੀ ਇਕ ਸਿਫ਼ਤ ਹੋ ਸਕਦੀ ਹੈ?”'],
   'japji.34.earth.child.recall.days':['Days','दिन','ਦਿਨ'],
   'japji.34.earth.child.recall.fire':['A fire','अग्नि','ਅਗਨੀ'],

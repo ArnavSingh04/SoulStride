@@ -21,3 +21,11 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 15 · group.STK
 
 `siree.4` covers 634–648, `sg.15.2A5Q` to `sg.15.SGMH`. Heading 634. The opening images include historical terms used to demean people by caste. No learner is asked to repeat an insult, label a community or match a particular occupation with misconduct. The first-person turn at 637, the pause on speech and honour at 638–639 and the address to the mind at 644 stay together. Sensory attractions in 640–642 and the heart in 646 broaden the question. The distinction between gift and Name in the last line has divergent readings. No answer depends on it. The social history and further meanings deserve review with a qualified reader.
+
+## Guru Nanak Dev Ji · Angs 15–16 · group.KPT
+
+`siree.5` covers 649–663, `sg.15.6L29` to `sg.16.X0FU`. Heading 649. The brief pleasure of falsehood at 650–652 and service of the True One at the pause 653–654 lead into the change in the drink image at 655–657. Keep the line crossing to Ang 16 with its neighbours. Goodness, truth, fragrance and turning towards the One in pain at 658–660 form the second focus. The bodily imagery is metaphorical. There is no practical instruction to use a substance and no question about personal habits. The grammar of the water image, the opening gift and the closing reference to food and clothing at 661–663 deserve more study before being assessed. See [Ang 16](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16) for comparison.
+
+## Guru Nanak Dev Ji · Ang 16 · group.UN2
+
+`siree.6` covers 664–678, `sg.16.9HPC` to `sg.16.1JE5`. Heading 664. Understanding as paper, love as pen and the mind as writer lead through asking the Guru to writing praise. The pause 668–669 introduces the true mark. Grace and the Name in 670–672 help distinguish this account from the important names and titles of 673–678. The single writing image frames both ends. The precise understanding of fear in 676 is deferred. The account is an image and gives no permission to infer the worth of a person from their status.
