@@ -64,4 +64,7 @@ test('verified observations in three languages stay bound to their witnesses and
     myRequest:'Can we talk about what being a good Sikh means to you?'},speak,source);
   assert.ok('text' in script);
   assert.ok('reply' in assess({...script,complete:true,input:1,output:1},source,speak,false));
+  const limited=unpackTool({...data.en,support:'A',answer:data.en.answer+' It is your choice.'},req,source);
+  assert.ok('text' in limited&&limited.text.startsWith(data.en.answer)&&!limited.text.includes('your choice.'));
+  assert.ok('reply' in assess({...limited,complete:true,input:1,output:1},source,req,false));
 });

@@ -29,6 +29,8 @@ const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|�
 function claimText(text:string){
   return text
     .replace(/\bwhat (?:being )?a (?:good|true) sikh (?:really )?means? to (?:you|us|me)\b/giu,' ')
+    .replace(/\bwhat (?:makes|it means to be) a (?:good|true) sikh(?=[.?!"\s]|$)/giu,' ')
+    .replace(/\bit(?:['’]s| is) (?:okay|ok|fine) (?:if (?:your (?:body|mind) (?:fidgets|wanders|drifts|feels restless)|you (?:fidget|feel restless))|to (?:fidget|be restless))\b/giu,' ')
     .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult)|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
     .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }

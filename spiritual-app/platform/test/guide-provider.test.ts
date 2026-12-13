@@ -127,10 +127,14 @@ test('a limit on what the passage can decide and an acknowledgement of emotion a
     'This passage doesn’t tell you whether this practice is allowed.',
     'I can’t tell you if you may join them.',
     'It’s okay to feel restless. Try listening to one line.',
+    'It’s okay if your body fidgets. Try listening to a single word.',
+    'Can we talk about what makes a good Sikh?',
     "It's okay to grieve. Is there someone you can speak to?"
   ])assert.equal('reply' in result(text),true,text);
   for(const text of [
     'It’s okay to change your routine.',
+    'A good Sikh must never change routine.',
+    'Doing this does not make you less faithful.',
     'This passage cannot decide if you should go. You should go anyway.',
     'This passage cannot decide if you should go, but you must go anyway.',
     'This passage cannot decide whether you should change but you should stop attending.',
