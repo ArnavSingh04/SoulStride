@@ -11,6 +11,7 @@ import {activeIndex,planTurn} from '../guide-v2/intent';
 import {retrieve} from '../retrieve';
 import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
+import {consent} from '../member';
 import {CARD,cost,maximum,QWEN} from '../pricing';
 import {prompt,type Provider} from '../provider';
 import {vocabulary,imagery} from '../guide-v2/vocabulary';
@@ -185,6 +186,9 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.equal((await db.query<{history:unknown}>('SELECT history FROM soul.threads WHERE subject=$1',[person.subject])).rows[0].history,null);
   const otherThread=await guide(db,guest,{...req,question:'Tell me more',recent:[prev]},provider,clock);
   assert.equal(otherThread.status,'uncertain');
+  await assert.rejects(guide(db,child,{...req,requestId:'needs-parent',question:'What helps when I feel jealous?'},provider,clock),{code:403});
+  await assert.rejects(consent(db,child,now,{version:2,parent:true,allow:true}),{code:403});
+  await consent(db,child,now,{version:2,parent:true,allow:true,approval:managed.invite});
   const spoofed=await guide(db,child,{...req,question:'What helps when I feel jealous?',recent:[prev]},provider,clock);
   assert.equal(spoofed.status,'unavailable');
   assert.equal(requests,3);
