@@ -53,9 +53,7 @@ export const widening:Record<string,Study>={
       term('content','ਸੰਤੋਖੁ',['Contentment','संतोष','ਸੰਤੋਖ']),
       term('load','ਭਾਰੁ',['A load','भार','ਭਾਰ'])
     ],
-    notice:[['Suppose you draw a family tree for this image. What arrow would show “born of”?',
-      'इस चित्र के लिए वंश का नक़्शा बनाएँ। कौन सा तीर “से जन्मा” दिखाएगा?',
-      'ਇਸ ਤਸਵੀਰ ਲਈ ਪਰਿਵਾਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਈਏ। ਕਿਹੜਾ ਤੀਰ “ਤੋਂ ਜੰਮਿਆ” ਵਿਖਾਏਗਾ?'],'child',
+    notice:[['Draw the family link as parent → child. Which arrow fits this image?','परिवार का नाता ऐसे दिखाएँ, माता या पिता → बच्चा। चित्र के लिए कौन सा तीर ठीक है?','ਪਰਿਵਾਰ ਦਾ ਨਾਤਾ ਇਉਂ ਵਿਖਾਈਏ, ਮਾਪੇ → ਬੱਚਾ। ਤਸਵੀਰ ਲਈ ਕਿਹੜਾ ਤੀਰ ਠੀਕ ਹੈ?'],'child',
       ['child',['Compassion → dharam','दया → धरम','ਦਇਆ → ਧਰਮ'],
         ['Dharam is called the child of compassion. The arrow points from parent to child.','धरम को दया का पुत्र कहा है। तीर माता-पिता से बच्चे की ओर है।','ਧਰਮ ਨੂੰ ਦਇਆ ਦਾ ਪੁੱਤ ਆਖਿਆ ਹੈ। ਤੀਰ ਮਾਪਿਆਂ ਤੋਂ ਬੱਚੇ ਵੱਲ ਹੈ।']],
       ['reverse',['Dharam → compassion','धरम → दया','ਧਰਮ → ਦਇਆ'],
