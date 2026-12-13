@@ -5,6 +5,100 @@ Parameters:
   StagingDbSecretArn:
     Type: String
     AllowedPattern: 'arn:aws:secretsmanager:ap-southeast-2:[0-9]{12}:secret:soulstride/staging/[A-Za-z0-9_./-]+'
+  ExistingPackBucket:
+    Type: String
+    Default: ''
+    AllowedPattern: '^$|^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]    Type: Number
+    Default: 0
+    MinValue: 0
+    MaxValue: 6
+Conditions:
+  NeedBucket: !Equals [!Ref ExistingPackBucket, '']
+  CanReserve: !Not [!Equals [!Ref Concurrent, 0]]
+Resources:
+  PreviewApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: '$default'
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 8
+        ThrottlingRateLimit: 4
+  Requests:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: soulstride-staging-api
+      CodeUri: dist/
+      Handler: index.handler
+      Architectures: [arm64]
+      Runtime: nodejs22.x
+      MemorySize: 512
+      Timeout: 25
+      ReservedConcurrentExecutions: !If [CanReserve, !Ref Concurrent, !Ref 'AWS::NoValue']
+      AutoPublishAlias: preview
+      AutoPublishAliasAllProperties: true
+      Environment:
+        Variables:
+          SS_DB_SECRET_ARN: !Ref StagingDbSecretArn
+          SS_PACK_BUCKET: !If [NeedBucket, !Ref Packs, !Ref ExistingPackBucket]
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: 'secretsmanager:GetSecretValue'
+              Resource: !Ref StagingDbSecretArn
+            - Effect: Allow
+              Action: 'bedrock:InvokeModel'
+              Resource: arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.nova-lite-v1:0
+            - Effect: Allow
+              Action: 's3:GetObject'
+              Resource: !If
+                - NeedBucket
+                - !Sub '${Packs.Arn}/preview/v1/*'
+                - !Sub 'arn:aws:s3:::${ExistingPackBucket}/preview/v1/*'
+      Events:
+        App:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PreviewApi
+            Method: ANY
+            Path: /v1/{proxy+}
+            PayloadFormatVersion: '2.0'
+        Probe:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PreviewApi
+            Method: GET
+            Path: /health
+            PayloadFormatVersion: '2.0'
+  ApiLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/soulstride-staging-api
+      RetentionInDays: 14
+  Packs:
+    Condition: NeedBucket
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      VersioningConfiguration:
+        Status: Enabled
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: true
+        RestrictPublicBuckets: true
+Outputs:
+  BaseUrl:
+    Value: !Sub 'https://${PreviewApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}'
+  PackBucket:
+    Value: !If [NeedBucket, !Ref Packs, !Ref ExistingPackBucket]
+
+
   Concurrent:
     Type: Number
     Default: 0

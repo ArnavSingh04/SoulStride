@@ -1,0 +1,111 @@
+# SoulStride staging API · v1
+
+This is the optional cloud path. Guests use the APK without credentials. The HTTP API handles short requests through an on-demand Lambda event handler in Sydney. A dedicated Railway Postgres database holds app state and the reviewed retrieval index. A private S3 bucket holds immutable preview packs. Neither the mobile client nor the production lesson authoring and playback paths receive model credentials.
+
+## Verified scope · 13 December 2026
+
+- Ran the migration twice against PGlite 0.6.3 with pgvector, bootstrapped the four reviewed passages from the source worker's `5106c4d`, and exercised the API handler with isolated user data. Run `npm ci`, `npm test` and `npm run build` from `spiritual-app/platform` after integrating the reader. Tests use the local TypeScript sources and no paid provider.
+- On Windows with PostgreSQL 17 on PATH, `powershell.exe -NoProfile -ExecutionPolicy Bypass -File test/race.ps1` creates a disposable loopback cluster and exercises the accounting portion alone. One of twelve concurrent database connections reserved the last available amount. The other eleven were refused. The script stopped the server and removed that fixture.
+- A **single real** [Sydney Nova Lite](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-lite.html) request from the local handler through the metered provider took 1,320 ms. A synthetic question about envy returned a brief reflection and the exact `jp.292` citation. 371 input and 14 output tokens settled at 46 micro-AUD after a 32,097 micro-AUD reservation. The SDK used the `soulstride` login profile, explicit `ap-southeast-2` and direct in-region invocation. The discovery API returned an active authorized model and no text invocation logging configuration. Check these again before exposing real questions. Keep invocation logging off.
+- The twelve-case multilingual test uses a **stub** for prose. It checks English, Hindi and Punjabi retrieval of `jp.292` and `sg.10.5PF1`, Roman alias search, a job worry, diet, fabrication, repetition and unsupported questions. Separate assertions cover follow-ups, profile enforcement, history deletion and isolation, quota, timeout, fabricated output and retry behavior. The real English response was generic. This is early grounding evidence. Hindi and Punjabi model quality, physical citation links and real child-directed responses still need evaluation.
+- No requests went to legacy Supabase. No staging database, cross-provider TLS or Lambda deployment was available for this worker's tests. S3 publication and recovery used a fake object store. No microphone or real streaming session was tested here.
+
+### Optional provider smoke
+
+The smoke is deliberately outside CI. It uses synthetic credentials in a disposable database and **one paid** request. Each invocation is a new charge. Do not repeat a previous success without a reason. Check the provider permissions and current card first.
+
+```powershell
+$env:AWS_PROFILE='soulstride'
+$env:AWS_REGION='ap-southeast-2'
+$env:SS_BEDROCK_SMOKE='once'
+npm.cmd run smoke:bedrock
+Remove-Item Env:\SS_BEDROCK_SMOKE
+```
+
+## Provisioning
+
+1. Create a dedicated staging database named `soulstride_staging` on an explicitly selected Railway Postgres service supporting `CREATE EXTENSION vector`. Keep the migration role separate from the Lambda login. Use a publicly routable TLS endpoint with a trusted certificate whose name matches the endpoint or documented TLS server name. The client verifies the certificate chain, peer name and `pg_stat_ssl.ssl`. A raw TCP URL without trusted TLS is insufficient. Set the connection limit on the non-owner runtime login and ensure it can accommodate the deployment below.
+2. In a user-only file outside Git, store a JSON object with `url` set to the URL-encoded migration connection string and optional `ca` with its PEM trust chain and `hostname` for the TLS peer. Omit connection URL query parameters. Set `SS_STAGE_CONFIG` to that file's absolute path. Never put a password on a command line or use the old project as this endpoint.
+3. Run the following from this folder. The CLI checks the staging name and verified TLS before running migrations. The migration needs database owner privileges plus permission to create the extension and the non-login role. The indexer validates the complete source context for each approved anchor, then replaces the active evidence in one transaction. It performs no inference. After migration a database administrator must grant `soul_api` to the non-owner login, for example `GRANT soul_api TO soulstride_runtime;` and set `ALTER ROLE soulstride_runtime CONNECTION LIMIT 10;`. Grant no owner, superuser or migration rights to this login.
+
+```powershell
+$env:SS_TARGET='soulstride-staging'
+npm.cmd run admin -- check
+npm.cmd run admin -- migrate
+npm.cmd run admin -- seed
+```
+
+4. Store a **separate** runtime JSON object in AWS Secrets Manager under `soulstride/staging/` using the non-owner credentials and the same TLS format. The template grants read on the supplied secret ARN only. The Lambda retrieves it in memory and refreshes after five minutes. The AWS-managed Secrets Manager key is assumed. A customer-managed key needs a separate narrow decrypt grant.
+5. The [HTTP API](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-resource-httpapi.html) is suitable for low-volume, short requests, with lower request cost than REST API and no provisioned capacity. The handler accepts API Gateway v2 proxy events, with 25 s Lambda timeout, 11 s model deadline, 512 MB RAM and at most one pg pool client per warm process. HTTP API throttling starts at 4 requests/s and burst 8. On 13 December the Sydney account reported 10 account concurrency and 10 unreserved. [AWS leaves 100 unreserved](https://docs.aws.amazon.com/lambda/latest/dg/configuration-concurrency.html) when setting a positive function reservation. The default `Concurrent=0` **omits** that setting. Do not set Lambda reserved concurrency to zero directly unless stopping traffic. Check actual `max_connections`, account limits and spare connections before launch. Idle clients can outlive invocations, so retain a database login limit and use a TLS pooler if necessary.
+6. Package only this folder's generated `dist/index.js` using an existing private Sydney artifacts bucket. `SS_ARTIFACTS_BUCKET` and `SS_DB_SECRET_ARN` below are resource identifiers. The artifact prefix stays separate from signed APKs and user data. If the lead has already created a private release bucket, append `ExistingPackBucket=$env:SS_RELEASE_BUCKET` to the parameter overrides below after verifying that bucket blocks all public access. This reuses only the `preview/v1/` object prefix. Without that parameter a dedicated private versioned bucket is created. Run these [package](https://docs.aws.amazon.com/cli/latest/reference/cloudformation/package.html) and [deploy](https://docs.aws.amazon.com/cli/latest/reference/cloudformation/deploy.html) commands under the authorized staging deploy identity. No local SAM installation is needed.
+
+```powershell
+$env:AWS_PROFILE='soulstride'
+$env:AWS_REGION='ap-southeast-2'
+npm.cmd run build
+New-Item -ItemType Directory -Path .aws-sam -Force | Out-Null
+aws cloudformation package --region ap-southeast-2 --template-file template.yml --s3-bucket $env:SS_ARTIFACTS_BUCKET --s3-prefix api/v1 --output-template-file .aws-sam/packaged.yml
+aws cloudformation deploy --region ap-southeast-2 --template-file .aws-sam/packaged.yml --stack-name soulstride-staging-api --capabilities CAPABILITY_IAM --parameter-overrides StagingDbSecretArn=$env:SS_DB_SECRET_ARN --no-fail-on-empty-changeset
+$stack=aws cloudformation describe-stacks --region ap-southeast-2 --stack-name soulstride-staging-api | ConvertFrom-Json
+$outputs=$stack.Stacks[0].Outputs
+$origin=($outputs | Where-Object OutputKey -eq BaseUrl).OutputValue
+$env:SS_PACK_BUCKET=($outputs | Where-Object OutputKey -eq PackBucket).OutputValue
+Invoke-RestMethod -Uri "$origin/health"
+```
+
+The health response must show `ok`, `schema:1` and `guideIndexed`. Before inviting testers, exercise a clean sign-in, a progress round trip and a quoted link. Check the incoming and outbound certificate chain and database connection headroom under load. The SAM template is prepared and bundled locally. Provisioning, private TLS, provider-side logging settings, provider pricing, and rollback must be checked again on the selected staging service.
+
+## Sessions and recovery
+
+The operator issues one random 256-bit invite per member. The table stores a hash and a stable UUID. Each phone gets an opaque one-day bearer after sign-in. Reusing an invite on reinstall preserves the same budget and progress. No public account creation or email matching. Treat the invite as sensitive, including when sharing it. Output files must be new, in an owner-only directory outside the repository. No date of birth, name or reflection is required. A managed invite enforces the child setting even if the client requests an adult profile.
+
+```powershell
+npm.cmd run admin -- invite adult $privateNewFile
+npm.cmd run admin -- invite managed $privateNewChildFile
+npm.cmd run admin -- consent $subject enable
+npm.cmd run admin -- consent $subject disable
+npm.cmd run admin -- revoke $subject
+npm.cmd run admin -- prune
+```
+
+Only enable cloud Guide use after consent, with a parent for managed profiles. Disabling it removes thread data. Revoking also disables sign-in and existing tokens. A managed account cannot store chat text. Other accounts opt in using `remember:true` per request. Otherwise the server holds only the last line ID for follow-ups, expiring after 20 minutes. Saved threads expire after 30 days without activity and hold the most recent 40 turns. Expired rows cannot be read. Sign-in and the operator prune command clean them up. Schedule the latter daily on staging. App logs emit status/failure categories without raw questions or credentials.
+
+Guest sync uses an optional high-entropy UUID `x-guest-claim` header for the first migration. A unique constraint binds its hash to one member. Repeating a completion or review returns its original event. A different account cannot claim the same guest batch. Keep guest keys separate from account keys and retire locally claimed events only after acknowledgment. Progress is self-reported study state and has no spending authority.
+
+The scoped ACL rehearsal in `legacy-proposal.sql` applies **only** to a mock `legacy_preview` schema with synthetic users. The tests reproduce unrestricted writes and exposed progress, restrict content to read access, remove app writes and limit signed-in progress reads to `auth.uid()`. A live policy change would require a separate migration with an audited policy inventory, preserved backup and explicit authorization. See [Supabase RLS](https://supabase.com/docs/guides/database/postgres/row-level-security).
+
+For an approved offline identity claim, the owner can use `npm run admin -- link <absolute-private-claim-file>` with `SS_TRUSTED_JWKS` pointing to a separately verified public key set from the exact legacy project. The claim file holds only `invite` and a fresh `token` (the claimant's signed access JWT). Keep both out of logs and discard the file after verification. The operator checks [asymmetric JWT](https://supabase.com/docs/guides/auth/jwts) signature, issuer, authenticated role and audience, expiry, a ten-minute issue window, a nonanonymous subject and invite ownership. This only links the stable UUID once. Verified legacy progress stays in the access-controlled backup until an explicit lesson-ID mapping exists. Unverifiable legacy tokens and managed accounts require operator recovery. No application passwords or tokens are retained by the database.
+
+## API contract
+
+All private requests use `Authorization: Bearer <token>` over HTTPS. Only the probe and invite exchange are unscoped. All return JSON with `Cache-Control: no-store`. No token may be put in a URL.
+
+| Route | Payload and result |
+| --- | --- |
+| GET /health | Schema and index readiness |
+| POST /v1/session | `{invite}` → `{token,subject,expiresAt,managed,cloud}`. Eight requests/minute/IP |
+| DELETE /v1/session | Revoke current bearer |
+| POST /v1/progress | v1 ProgressRequest → ProgressReply. Send empty events to read, up to 100 per upload |
+| GET /v1/budget | v1 Budget in micro-AUD, calendar reset in UTC |
+| POST /v1/guide | v1 GuideRequest → GuideReply. Eight questions/minute/member. `scope` omitted, `all`, `sggs`, `japji`, `japji-sahib` or a known passage ID |
+| GET or DELETE /v1/guide/{threadId} | Saved history for this member or delete confirmation |
+| GET /v1/manifest | v1 Manifest for the compatible preview |
+| GET /v1/packs/{version} | Exact bytes of current or immediately previous pack |
+
+IDs accept 1–96 alphanumeric characters plus underscore, period and hyphen. Requests are limited to 32 KiB and 60 per member per minute. HTTP 400 is invalid input, 401 needs sign-in, 409 is an already-used request or guest claim conflict, 429 is a short cooldown. A paid request ID is never dispatched twice. A repeated request for a lost response is rejected without a second charge. Recover saved history if available. A weak result uses `uncertain`. A provider failure, expired card or disabled service gives `unavailable`, while exhausted funds give `limit`. The Guide never serves generated scripture. It retrieves literal occurrences plus five editor-authored concept coordinates in pgvector. The wider reader is outside this deliberately narrow pilot index. A canonical quote and its exact line ID come from the selected row. Generated text is only an application, validated for expected script and rejected when it appears to contain a quote, source number or citation.
+
+## Cost controls and rollback
+
+The meter uses an advisory transaction lock per member. It holds a full 300,000 input token bound and at most 192 output tokens for one Guide attempt, or a maximum of 15 seconds for a future relay window. The single A$10 monthly pool resets at UTC month boundaries. Unknown outcomes stay held, including a lost network reply after possible dispatch. An unused reservation expires and a late confirmed actual can be reconciled. No automatic stream endpoint is enabled. A future relay must close both ends on abort, meter each interval separately and validate actual billing granularity. Do not keep an hour-long microphone session in an HTTP Lambda.
+
+| Input | Sydney basis |
+| --- | --- |
+| Nova Lite | [AWS December catalog](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261211204013/ap-southeast-2/index.json) US$0.000063 input and US$0.000252 output per thousand tokens. Effective 1 December 2026 |
+| Streaming audio | [AWS November catalog](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/20261121010841/ap-southeast-2/index.json) US$0.0001667 per second. Effective 1 November 2026 |
+| FX | [RBA 11 December 2026](https://www.rba.gov.au/statistics/frequency/exchange-rates.html) USD 0.6494 per AUD plus a 10% internal margin |
+
+`pricing.ts` expires on 10 January 2027 UTC. Refresh all pinned SKUs and FX together, advance the card ID, and rerun the cap and rollover tests before any renewal. Missing or stale pricing blocks paid work. At these rates the raw transcription estimate is about A$4.07 for 240 minutes or A$5.08 for 300, before interval rounding. Guide and transcription inference share the limit. Railway tenancy and fixed infrastructure, Secrets Manager, API requests, compute, transfer, tax and any future relay costs are excluded from that estimate. No staging bill or measured relay pricing is available. Track these separately and include additional variable rates before turning on listening. Hosting estimates require the selected Railway plan and actual usage.
+
+Use `npm run admin -- publish <validated-pack.json> <origin>` with `SS_PACK_BUCKET` set to the stack output. This invokes the shared editorial validator, [conditionally creates](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html) an immutable private object keyed by SHA-256 and confirms its bytes before switching the manifest pointer in a transaction. Keep each pack under 4 MiB. Always check the same HTTPS origin before sending the session token. The app must compare exact bytes against the digest before installation. `npm run admin -- rollback <current-version>` moves one step back atomically. The old pack stays private. Never reuse an old version number with different bytes.
+
+For an API rollback, redeploy the previous retained packaged template and artifact to the same staging stack with the same secret. Keep the additive schema and existing user rows. Re-seed a last verified index revision from its pinned checkout if necessary. Review invocation errors, throttles, duration, unknown holds, rejected requests and active connections from aggregate metrics. Set alerts against observed staging traffic after a baseline exists. Logs and CI artifacts must never hold invite files, personal snapshots, raw exchanges or access URLs.
