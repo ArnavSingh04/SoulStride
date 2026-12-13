@@ -69,3 +69,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 
 * `siree.15` covers 808–816, `sg.19.YE2H` to `sg.19.4NTZ`. Heading 808. From the burning body, rusted mind and sinking in the opening, the pause 812–813 calls the mind to cross through attention to the Shabad. The True Name and the tongue with a taste for truth turn the image of purity inward. No claim is made about the appearance, health or status of a person.
 * `siree.15.light` covers 817–822, `sg.19.JV9Y` to `sg.20.PUSL`. The chain of air, water and worlds comes from the True One and opens onto light in every heart. The closing stanza crosses onto [Ang 20](https://www.commonlight.world/texts/guru-granth-sahib/20), bringing light into the mind. Five elements, grace and protection from faults remain part of the reading. This is a literary sequence, without a test of scientific chronology.
+
+## Guru Nanak Dev Ji · Ang 20 · group.1Y3
+
+* `siree.16` covers 823–831, `sg.20.YTMH` to `sg.20.PLV9`. Heading 823. The opening boat of truth and reflection, contrasted with stubbornness and sinking, carries the water image from the previous shabad forward. A question about crossing and a plea for protection form the pause at 827–828. The burning and green growth of 829 belong with the one source of coming and going in 830. The exact botanical sense is deferred.
+* `siree.16.each` covers 832–840, `sg.20.P220` to `sg.20.E0SG`. Remembrance with every breath and light in each heart give two uses of repetition. The request concerning pride is read alongside appreciation, union and contentment in Naam. There is no requirement here about breath control, frequency of prayer, physical capacity or a uniform meaning for every repeated word.
+
+## Guru Nanak Dev Ji · Ang 20 · group.36H
+
+`siree.17` covers 841–855, `sg.20.Q40H` to `sg.20.214J`. Heading 841. The invitation to the beloved mind is read with the opportunity named in the opening and the gain in the pause at 845–846. Reading, writing, hearing, cleverness and large numbers of friends may coexist with longing. The lesson distinguishes their value from what the shabad says of saadh sangat. The last line points to nearness after the search through the three worlds. The language of giving oneself is figurative and the invitation does not exclude older learners.
