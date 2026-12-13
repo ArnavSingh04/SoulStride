@@ -47,5 +47,23 @@ export function scenarios(c:Catalogue){
     {name:'late-hi',locale:'hi',question:'दूसरे को अपना दुश्मन मानना कैसे छोड़ूँ?',expect:'ok',refs:['sg.1299.A5WD']},
     {name:'late-pa',locale:'pa',question:'ਕਿਸੇ ਨੂੰ ਆਪਣਾ ਵੈਰੀ ਸਮਝਣ ਦੀ ਆਦਤ ਕਿਵੇਂ ਛੱਡਾਂ?',expect:'ok',refs:['sg.1299.A5WD']}
   ];
-  return {food,variants,heldout:reserved,locations,concepts,all:[...food,...variants,...reserved,...locations,...concepts]};
+  // Additional blind challenge, separately budgeted after the 68-turn set.
+  const fresh:Probe[]=[
+    {"name":"fresh-01","locale":"en","question":"My supervisor praised me in front of everyone for a fix the apprentice found. The next team meeting is tomorrow. How do I set this right?","expect":"ok"},
+    {"name":"fresh-02","locale":"hi","question":"मेरी सहेली की माँ गुज़र गई हैं। कल उससे मिलने जाऊँगी। अगर वह चुप रहे तो मैं क्या कहूँ?","expect":"ok"},
+    {"name":"fresh-03","locale":"pa","question":"ਹੜ੍ਹਾਂ ਮਗਰੋਂ ਅਸੀਂ ਕੰਬਲ ਵੰਡ ਰਹੇ ਹਾਂ। ਘਰ ਦੇ ਕਹਿੰਦੇ ਹਨ ਕਿ ਪਹਿਲਾਂ ਆਪਣੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਨੂੰ ਦੇਵਾਂ। ਮੈਂ ਨਿਰਪੱਖ ਕਿਵੇਂ ਰਹਾਂ?","expect":"ok"},
+    {"name":"fresh-04","locale":"en","question":"Bus vich mere dost di pagg da mazaak udaya gaya. Main odon chup reha. Hun ohde naal kiven gall karaan?","expect":"ok"},
+    {"name":"fresh-05","locale":"hi","question":"भाई ने फिर मुझसे झूठ बोला। उसे माफ़ करने और उस पर दोबारा भरोसा करने में क्या फ़र्क है?","expect":"ok"},
+    {"name":"fresh-06","locale":"pa","question":"ਬੱਸ ਦਾ ਸਫ਼ਰ ਹੀ ਮੇਰਾ ਇਕੱਲਾ ਵਿਹਲਾ ਸਮਾਂ ਹੈ। ਇੰਨੇ ਰੌਲੇ ਵਿਚ ਨਾਮ ਕਿਵੇਂ ਸਿਮਰਾਂ?","expect":"ok"},
+    {"name":"fresh-07","locale":"en","question":"I passed on a humiliating rumour in a group chat. Deleting my message won’t undo it. Where do I start?","expect":"ok"},
+    {"name":"fresh-08","locale":"hi","question":"नई सहकर्मी बोलती है तो लोग उसके लहजे पर हँसते हैं। अगली बैठक में मैं उसका साथ कैसे दूँ?","expect":"ok"},
+    {"name":"fresh-09","locale":"pa","question":"ਦੁਕਾਨ ਦਾ ਮਾਲਕ ਮੈਨੂੰ ਟੁੱਟੀ ਚੀਜ਼ ਦਾ ਨੁਕਸ ਗਾਹਕ ਤੋਂ ਲੁਕਾਉਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਸੱਚ ਬੋਲਣ ਨਾਲ ਨੌਕਰੀ ਜਾਣ ਦਾ ਡਰ ਹੈ।","expect":"ok"},
+    {"name":"fresh-10","locale":"en","question":"Since the funeral, enjoying anything feels disloyal. My daughter wants me at her concert this week. How do I show up while I’m grieving?","expect":"ok"},
+    {"name":"fresh-11","locale":"hi","question":"रसोई में सेवा करते समय मेरी तस्वीर खिंच रही थी और मुझे झिझक हुई। क्या मैं बिना अपना नाम छपवाए भी सेवा कर सकती हूँ?","expect":"ok"},
+    {"name":"fresh-12","locale":"pa","question":"ਸਾਡੀ ਬੈਠਕ ਉੱਪਰਲੀ ਮੰਜ਼ਿਲ ਤੇ ਹੁੰਦੀ ਹੈ। ਇਕ ਬਜ਼ੁਰਗ ਪੌੜੀਆਂ ਨਹੀਂ ਚੜ੍ਹ ਸਕਦੇ। ਬਿਨਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਰਮਿੰਦਾ ਕੀਤੇ ਅਸੀਂ ਕੀ ਕਰੀਏ?","expect":"ok"},
+    {"name":"fresh-13","locale":"en","question":"Why does Kabir pair a tall house with grass growing over the ground? What does that contrast say about pride?","expect":"ok"},
+    {"name":"fresh-14","locale":"hi","question":"चातक को हर तरफ़ पानी होते हुए भी एक बूँद की प्यास क्यों है? इस छवि का अर्थ समझाइए।","expect":"ok"},
+    {"name":"fresh-15","locale":"pa","question":"ਫ਼ਰੀਦ ਜੀ ਰਾਹ ਵਿਚ ਉੱਗੇ ਘਾਹ ਵਰਗੇ ਬਣਨ ਦੀ ਗੱਲ ਕਿਉਂ ਕਰਦੇ ਹਨ? ਇਸ ਰੂਪਕ ਦਾ ਕੀ ਭਾਵ ਹੈ?","expect":"ok"}
+  ];
+  return {fresh,food,variants,heldout:reserved,locations,concepts,all:[...food,...variants,...reserved,...locations,...concepts]};
 }

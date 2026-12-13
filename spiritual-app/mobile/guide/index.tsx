@@ -124,13 +124,13 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
       onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
       {!turns.length&&!busy&&!failed&&<View style={{gap:14,paddingVertical:8}}>
-        <View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
+        {!compact&&<View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
           <Ionicons name="sunny-outline" size={30} color={p.deep}/>
-        </View>
-        <T heading size={22}>{t('What’s on your mind?','आपके मन में क्या है?','ਮਨ ਵਿੱਚ ਕੀ ਚੱਲ ਰਿਹਾ ਹੈ?')}</T>
-        <T size={16} color={p.soft}>{t('Explore a question through Sri Guru Granth Sahib Ji. Tap a reference to read the passage in context.',
+        </View>}
+        <T heading size={compact?19:22}>{t('What’s on your mind?','आपके मन में क्या है?','ਮਨ ਵਿੱਚ ਕੀ ਚੱਲ ਰਿਹਾ ਹੈ?')}</T>
+        {!compact&&<T size={16} color={p.soft}>{t('Explore a question through Sri Guru Granth Sahib Ji. Tap a reference to read the passage in context.',
           'श्री गुरु ग्रंथ साहिब जी के साथ अपने सवाल पर विचार करें। संदर्भ पर टैप करके पूरा अंश पढ़ें।',
-          'ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਵਿਚਾਰ ਕਰੋ। ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹਨ ਲਈ ਹਵਾਲਾ ਛੂਹੋ।')}</T>
+          'ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਵਿਚਾਰ ਕਰੋ। ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹਨ ਲਈ ਹਵਾਲਾ ਛੂਹੋ।')}</T>}
         {allowed&&suggest}
       </View>}
       {turns.map(exchange=><View key={exchange.id} style={{gap:12}} onLayout={event=>{

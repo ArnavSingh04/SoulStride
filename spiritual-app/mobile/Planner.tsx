@@ -8,6 +8,7 @@ import {searchKey} from '../sources/reader';
 import {Button,Chip,T,useUI} from './ui';
 import {allowReminders} from './reminders';
 import {active,clock,groupOf,key,minutesBefore,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
+import {fullDays} from './calendar';
 import type {Occurrence,State} from './model';
 import {prayerTitle,resume} from './reading';
 import type {Open} from './Library';
@@ -20,11 +21,6 @@ const weekdays={
   en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
   hi:['रवि','सोम','मंगल','बुध','गुरु','शुक्र','शनि'],
   pa:['ਐਤ','ਸੋਮ','ਮੰਗਲ','ਬੁੱਧ','ਵੀਰ','ਸ਼ੁੱਕਰ','ਸ਼ਨੀ']
-};
-const fullDays={
-  en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
-  hi:['रविवार','सोमवार','मंगलवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'],
-  pa:['ਐਤਵਾਰ','ਸੋਮਵਾਰ','ਮੰਗਲਵਾਰ','ਬੁੱਧਵਾਰ','ਵੀਰਵਾਰ','ਸ਼ੁੱਕਰਵਾਰ','ਸ਼ਨੀਵਾਰ']
 };
 function useLabels(){
   const {lang,t}=useUI();

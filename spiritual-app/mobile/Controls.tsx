@@ -91,6 +91,9 @@ function Scale({label,value,set,min,max,id}:{label:string;value:number;min:numbe
 export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;full?:()=>void}){
   const {p,t,lang,settings}=useUI();
   const [draft,set]=React.useState<ReadingPrefs>(()=>prefs(s));
+  const {fontScale,height}=useWindowDimensions();
+  const compact=height/fontScale<430||s.size*fontScale>36;
+  const [expanded,expand]=React.useState(false);
   const [busy,wait]=React.useState(false);
   const [bad,warn]=React.useState(false);
   const valid=readable(draft);
@@ -113,11 +116,14 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
   </View>;
   return <Sheet title={t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ')} close={close} expanded footer={footer}>
     <ScrollView contentContainerStyle={{paddingBottom:18}}>
-      <View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
+      {compact&&<Item id="show-sample" icon="eye-outline" right={expanded?'chevron-up':'chevron-down'}
+        label={expanded?t('Hide sample','उदाहरण छिपाएँ','ਮਿਸਾਲ ਲੁਕਾਓ'):t('Show sample','उदाहरण देखें','ਮਿਸਾਲ ਵੇਖੋ')}
+        onPress={()=>expand(!expanded)}/>}
+      {(!compact||expanded)&&<View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
         <T color={p.action} size={13} heavy>{translated?t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28'):
           t('Sample · Japji Sahib, opening','उदाहरण · जपुजी साहिब, आरंभ','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਆਰੰਭ')}</T>
         {valid?<Layers s={{...s,...draft}} line={lineById(translated?'jp.292':'jp.003')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
-      </View>
+      </View>}
       <Toggle label={t('Original Gurmukhi','मूल गुरमुखी','ਮੂਲ ਗੁਰਮੁਖੀ')} id="original" checked={draft.original} onChange={original=>change({original})}/>
       <View style={{paddingHorizontal:16,paddingBottom:6,paddingTop:4}}><T heavy>{t('Pronunciation','उच्चारण','ਉਚਾਰਨ')}</T></View>
       <Options id="pronounce" selected={tab} select={v=>change({roman:v==='roman'||v==='both',script:v==='deva'||v==='both'})}

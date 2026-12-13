@@ -41,17 +41,20 @@ export function T({children,size=15,color,heavy=false,heading=false,style,center
   const str=React.Children.toArray(children).join('');
   const segments=str.split(/([\u0A00-\u0A7F]+(?:[ \u0964\u0965]+[\u0A00-\u0A7F]+)*)/g);
   const bilingual=segments.length>1&&/[\u0900-\u0963\u0966-\u097F]/.test(str);
-  return <Text accessibilityLiveRegion={live?'polite':'none'} accessibilityRole={heading?'header':undefined}
+  // A long reading line can otherwise wrap its closing danda onto an
+  // empty line. Balance verse breaks without changing text or copy/paste.
+  const verse=/[॥।][॥।०-९੦-੯0-9 ]*$/u.test(str)&&size>=16;
+  return <Text textBreakStrategy={verse?'balanced':'highQuality'} accessibilityLiveRegion={live?'polite':'none'} accessibilityRole={heading?'header':undefined}
     style={[{color:color??p.ink,fontFamily:font(str,heading?'display':heavy?'bold':'body'),fontSize:size,
       lineHeight:Math.ceil(size*(/[\u0900-\u0A7F]/.test(str)?Math.max(1.57,linespace):heading?1.32:linespace)),textAlign:center?'center':'left'},style]}>{bilingual?segments.map((run,i)=>i%2?<Text key={i} style={{fontFamily:font(run,heavy||heading?'bold':'body')}}>{run}</Text>:run):children}</Text>;
 }
 export function Button({label,action,icon='arrow-forward',id,secondary=false,disabled=false}:{
   label:string;action:()=>void;icon?:Icon;id?:string;secondary?:boolean;disabled?:boolean;
 }){
-  const {p}=useUI(),color=secondary?p.action:p.on;
+  const {p}=useUI(),color=disabled?p.soft:secondary?p.action:p.on;
   return <Pressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{disabled}} disabled={disabled} testID={id}
-    onPress={action} style={({pressed})=>({flexDirection:'row',alignItems:'center',justifyContent:'center',gap:8,backgroundColor:secondary?p.mint:p.action,minHeight:50,borderRadius:15,paddingHorizontal:15,paddingVertical:9,opacity:disabled?0.5:pressed?0.75:1})}>
-    <T size={16} heavy color={color} style={{flexShrink:1}}>{label}</T><Ionicons name={icon} size={20} color={color}/>
+    onPress={action} style={({pressed})=>({flexDirection:'row',alignItems:'center',justifyContent:'center',gap:8,backgroundColor:disabled?p.paper:secondary?p.mint:p.action,borderWidth:disabled?1:0,borderColor:p.edge,minHeight:50,borderRadius:15,paddingHorizontal:15,paddingVertical:9,opacity:pressed&&!disabled?0.75:1})}>
+    <T size={16} heavy color={color} style={{flexShrink:1}}>{label}</T>{!disabled&&<Ionicons name={icon} size={20} color={color}/>}
   </Pressable>;
 }
 export function Row({label,detail,icon,action,id,chosen=false,disabled=false,right,badge}:{

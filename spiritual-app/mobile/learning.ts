@@ -18,6 +18,16 @@ export function available(s:State,entries:Entry[],e:Entry){
   return !!s.done[e.id]||!unmet(s,entries,e).length;
 }
 export type Plan={entry:Entry;review:boolean;again:boolean;resume:boolean};
+// A story and the reading precede question one. A missed question prompts a
+// repeat just before the last screen. A scheduled review has a single prompt.
+export function resumeNumber(s:State,plan:Plan){
+  if(!plan.resume||plan.review)return;
+  const id=plan.entry.id;
+  const step=s.step?.id===id&&!s.step.review&&!s.step.practice?s.step:s.parked?.[id+'/study'];
+  if(!step)return;
+  if(!step.index)return step.insight?2:1;
+  return step.index+(step.revisit?1:2);
+}
 export function recommend(s:State,entries:Entry[],strand=s.strand,today?:string):Plan{
   const ordered=pathway(entries,strand);
   const choices=ordered.length?ordered:pathway(entries);
