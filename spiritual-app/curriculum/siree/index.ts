@@ -40,5 +40,10 @@ import {hope} from './hope';
 import {voice} from './voice';
 import {belong} from './belong';
 import {deeds} from './deeds';
+import {river} from './river';
+import {prayer} from './prayer';
+import {gift} from './gift';
+import {fruit} from './fruit';
+import {lamp} from './lamp';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer,ground,bee,green,hope,voice,belong,deeds].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling,goods,guests,swan,farmer,ground,bee,green,hope,voice,belong,deeds,river,prayer,gift,fruit,lamp].map(chapter);

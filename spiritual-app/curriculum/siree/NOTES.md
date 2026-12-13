@@ -134,3 +134,17 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 
 * `siree.30` covers 1022–1032, `sg.24.X87P` to `sg.25.YP6L`. Heading 1022, Ghar 4. The scope of *surat* across the Ang and the relation of awareness to a path are considered together. The pause at 1027–1028 questions cleverness. The question about anger is enclosed by two statements of belonging. The order of the two directions reverses at the close. The passage is not made into a rule about which feelings belong to the Creator.
 * `siree.30.deeds` covers 1033–1040, `sg.25.7PFK` to `sg.25.35WZ`. On [Ang 25](https://www.commonlight.world/texts/guru-granth-sahib/25) the “we” who distort words and “You” who weigh introduce the paired lines on conduct and understanding. The last stanza asks what a wise person is like. Self-recognition and the Guru’s grace remain together, leaving the full scope of wisdom open.
+
+## Guru Nanak Dev Ji · Ang 25 · group.A4F
+
+* `siree.31` covers 1041–1049, `sg.25.LGVM` to `sg.25.NBHR`. Heading 1041, Ghar 4. The opening question and its two first-person negations in the pause at 1044–1045 give the fish a limited view even in water. Pain prompts remembrance. The reversal of felt distance at 1046 and the confession about denial at 1048 bring the image into the speaker’s actions. Pain is neither prescribed nor solicited.
+* `siree.31.prayer` covers 1050–1056, `sg.25.W3N2` to `sg.25.HJ4E`. The speaker’s reliance leads into the named prayer. Notice the pairing of life and body. Repeated *aape* spans three locations and two actions before the ending on creation and Hukam. The opening river is recalled as a way to picture these distances, without equating the prayer to a rule about receiving help.
+
+## Guru Nanak Dev Ji · Ang 25 · group.GKL
+
+* `siree.32` covers 1057–1063, `sg.25.28KL` to `sg.25.1CC3`. Heading 1057, Ghar 4. Two questions frame the gift, the hand and the Giver. The first line of the pause at 1062–1063 repeats *sach*. The second contains a difficult image of spiritual immaturity. No human impairment or learner is given that label. The questions distinguish an offered gift from an agreed payment.
+* `siree.32.fruit` covers 1064–1071, `sg.25.72AM` to `sg.25.4M8U`. Trees and names lead to flower, love, fruit and what is written. The repeated “self” links sowing and eating. Neither the relation of grace to action nor the cause of another person’s hardship is settled by the application. The fragile wall, unsalted understanding and the closing return to Naam are read in sequence. No fixed identity for the figure inside the wall is assessed.
+
+## Guru Nanak Dev Ji · Angs 25–26 · group.63C
+
+* `siree.33` covers 1072–1086, `sg.25.0CU0` to `sg.26.E27J`. Heading 1072, Ghar 5. Instability in the opening leads to the lamp. The first marked pause at 1075 asks how it can burn. Practice, a wick of reverent awe and understanding of truth intervene before the second marked pause at 1079–1080 answers with *iu*. Bani and seva in the body lead across the Ang to service within the passing world on [Ang 26](https://www.commonlight.world/texts/guru-granth-sahib/26). The echo of *kamaa-ee-ai* at 1076 and 1084 rewards reading beyond the illustration. The difficult opening and closing idioms are not assessed as fixed translations.
