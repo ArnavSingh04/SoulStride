@@ -3,6 +3,7 @@ import {test} from 'node:test';
 import type {ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
 import {lineById} from '../../sources/reader';
 import {assess} from '../guide-v2/validation';
+import {sensitivity} from '../guide-v2/intent';
 import {asksForVerdict,completion,prompt,wantsWords,type Output} from '../provider';
 import type {Evidence} from '../retrieve';
 
@@ -196,4 +197,46 @@ test('ordinary practical help distinguishes shared problems, inner practice, gri
     const tool=turn.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {properties:{tryToday:{description:string}}};
     assert.match(tool.properties.tryToday.description,/what to do, with whom or what, and when/);
   }
+});
+
+test('permission requests after context are distinct from asking for help or an explanation',()=>{
+  for(const question of [
+    'We are travelling. Can we join another gathering?',
+    'I usually wait outside. May I go in?',
+    'Some friends will join. Should we dress alike?',
+    'यहाँ एक खुली जगह है। क्या हम यहाँ गा सकते हैं?',
+    'ਸਭ ਬਾਹਰ ਖੜ੍ਹੇ ਹਨ। ਕੀ ਅਸੀਂ ਅੰਦਰ ਬੈਠੀਏ?',
+    'ਵਿਆਹ ਵਿਚ ਇਹ ਰੰਗ ਪਾ ਸਕਦਾ ਹਾਂ?',
+    'Kya hum milkar padh sakte hain?'
+  ])assert.equal(asksForVerdict({...req,question}),true,question);
+  for(const question of [
+    'What should I do when my attention drifts?',
+    'Can we learn more about this image?',
+    'How should I practise listening?',
+    'इस रूपक को कैसे समझना चाहिए?',
+    'मैं और गहराई से कैसे सुन सकता हूँ?',
+    'ਇਕ ਗੱਲ ਦੂਜੀ ਵਿਚ ਕਿਵੇਂ ਹੋ ਸਕਦੀ ਹੈ?',
+    'ਇਹ ਗੱਲ ਸਾਰੇ ਪਿੰਡ ਲਈ ਹੋ ਸਕਦੀ ਹੈ?',
+    'ਮੈਂ ਹੋਰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕਿਵੇਂ ਸੁਣ ਸਕਦਾ ਹਾਂ?'
+  ])assert.equal(asksForVerdict({...req,question}),false,question);
+});
+
+test('live data requests use the no-charge boundary and reflection stays available',()=>{
+  for(const [locale,question] of [
+    ['en','Current exchange rate in Canada?'],['en','Temperature in Brisbane tomorrow?'],
+    ['en','Check the latest match score.'],['en','What is the weather?'],
+    ['hi','आज दिल्ली का तापमान कितना है?'],['hi','कल का मौसम कैसा होगा?'],
+    ['pa','ਭਲਕੇ ਮੌਸਮ ਕਿਹੋ ਜਿਹਾ ਰਹੇਗਾ?'],['pa','ਅੱਜ ਮੈਚ ਦਾ ਸਕੋਰ ਦੱਸੋ।']
+  ] as const){
+    const out=sensitivity({...req,locale,question});
+    assert.ok(out&&'direct' in out,question);
+    assert.equal(out.direct.status,'uncertain');
+    assert.deepEqual(out.direct.citations,[]);
+  }
+  for(const question of [
+    'I am worried about the forecast for tonight.',
+    'What is the image behind the weather in this verse?',
+    'मुझे कल के मौसम की चिंता है।',
+    'ਅੱਜ ਮੌਸਮ ਖ਼ਰਾਬ ਹੈ ਤੇ ਮੈਨੂੰ ਡਰ ਲੱਗਦਾ ਹੈ।'
+  ])assert.equal(sensitivity({...req,question}),undefined,question);
 });

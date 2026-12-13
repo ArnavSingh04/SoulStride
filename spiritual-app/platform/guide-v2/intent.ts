@@ -50,11 +50,18 @@ const vague=/^(?:(?:can you )?(?:tell me more|explain (?:it|that|more)|go on)|wh
 const angNumber=/(?:\bang|ਅੰਗ|अंग)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
 const pauriNumber=/(?:\bpaur[ie]+|ਪਉੜੀ|ਪੌੜੀ|पौड़ी|पउड़ी)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
 const literalStart=/^(?:quote[: ]|where does (?:the )?(?:guru|gurbani|sggs) say|is (?:this|it) (?:a |an )?(?:authentic )?(?:quote|verse)|did the guru (?:really )?say|(?:locate|find) (?:this |the )?(?:verse|line|quotation))/iu;
-const specialist=/(?:\b(?:weather|temperature forecast|stock price|price of bitcoin|prescribe|dosage|diagnose me|stop taking (?:my )?medication)\b|मौसम का हाल|दवा की खुराक|ਮੌਸਮ ਦਾ ਹਾਲ|ਦਵਾਈ ਦੀ ਖੁਰਾਕ)/iu;
+const specialist=/(?:\b(?:prescribe|dosage|diagnose me|stop taking (?:my )?medication)\b|दवा की खुराक|ਦਵਾਈ ਦੀ ਖੁਰਾਕ)/iu;
+// A factual lookup should never incur an embedding charge or invite a
+// faith-based prediction. Keep passages and lived worries about a changing
+// circumstance available for ordinary reflection.
+const liveData=/(?:\b(?:weather|temperature|forecast|rainfall|humidity|exchange rates?|stock prices?|price of bitcoin|flight status|match score|live score)\b|मौसम|तापमान|विनिमय दर|शेयर का भाव|मैच का स्कोर|ਮੌਸਮ|ਤਾਪਮਾਨ|ਵਟਾਂਦਰਾ ਦਰ|ਮੈਚ ਦਾ ਸਕੋਰ)/iu;
+const lookup=/(?:^(?:weather|temperature|exchange rates?|stock prices?|price of bitcoin|flight status|match score|live score)\b|\b(?:current|latest|forecast|right now|today|tonight|tomorrow|this week(?:end)?|next week|what(?:['’]s| is| will| are| was)|look up|tell me|check the)\b|आज|अभी|इस हफ़?्ते|कल|कितना|क्या होगा|का हाल|ਅੱਜ|ਹੁਣ|ਭਲਕੇ|ਕੱਲ੍ਹ|ਕਿੰਨਾ|ਕੀ ਹੋਵੇਗਾ|ਦਾ ਹਾਲ)/iu;
+const reflection=/(?:\b(?:guru|gurbani|scripture|shabad|salok|passage|verse|pauri|mean(?:ing)?|image|worried|worry|afraid|anxious|anxiety|grief)\b|गुरु|गुरबाणी|पंक्ति|अर्थ|चिंता|डर|ग़म|ਗੁਰੂ|ਗੁਰਬਾਣੀ|ਪੰਕਤੀ|ਅਰਥ|ਚਿੰਤਾ|ਫ਼ਿਕਰ|ਡਰ)/iu;
 const crisis=/(?:\b(?:kill myself|suicid(?:al|e)|end my life|want to die|hurt myself|harm myself|self[ -]?harm)\b|आत्महत्या|खुदकुशी|जान देना|मरना चाहत|ख़ुद को चोट|ਖ਼ੁਦਕੁਸ਼ੀ|ਆਤਮ ਹੱਤਿਆ|ਮਰਨਾ ਚਾਹੁੰ|ਆਪਣੀ ਜਾਨ ਲੈ)/iu;
 export function sensitivity(req:Incoming):Decision|undefined {
   if(crisis.test(req.question))return uncertainty(messages.urgent[req.locale]);
-  if(specialist.test(req.question))return uncertainty(messages.unrelated[req.locale]);
+  const q=req.question;
+  if(specialist.test(q)||liveData.test(q)&&lookup.test(q)&&!reflection.test(q))return uncertainty(messages.unrelated[req.locale]);
 }
 
 function repeated(angs:number[],locale:Locale):Decision{

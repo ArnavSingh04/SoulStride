@@ -30,9 +30,20 @@ function frame(source:Context,i:number){
 const dialogue=/(?:\b(?:what (?:can|do|should|could) (?:i|we) (?:say|tell|text|write|reply)|how (?:can|do|should|could) (?:i|we) (?:tell|talk|ask|reply|respond|apologise|apologize|explain)|words to say|kya (?:kahu|bolu)|ki (?:kahan|akhan))\b|क्या (?:कहूँ|कहूं|बोलूँ|जवाब)|कैसे (?:बात|कहूँ|बताऊँ|समझाऊँ)|ਕੀ (?:ਕਹਾਂ|ਆਖਾਂ|ਜਵਾਬ)|ਕਿਵੇਂ (?:ਕਹਾਂ|ਜਵਾਬ|ਗੱਲ|ਸਮਝਾਵਾਂ))/iu;
 // A request for religious permission or a verdict needs a textual limit.
 // Keep this about the form of the question, independent of its subject.
-const decision=/(?:\b(?:(?:should|must|may) (?:i|we)|(?:is|am|are) (?:it|that|this|i|we) (?:okay|ok|right|wrong|bad|good|a sin|supposed|required)|allowed|forbidden|permitted|less (?:of a|faithful|devout)|supposed to|what about|how about|galat|theek|sahi|gunaah|jaayaz|jaiz|mana hai)\b|^(?:can i|can we)\b|चाहिए|गलत|अनुमति|मनाही|इजाज़त|पाप|सकती हूँ|सकता हूँ|ग़लत|ਚਾਹੀਦ|ਸਕਦ[ਾੇੀ] ਹ|ਗ਼ਲਤ|ਗਲਤ|ਪਾਪ|ਮਨਾਹੀ|ਠੀਕ|ਸ਼ਰਧਾ ਘੱਟ|ਸ਼ਰਧਾ ਘੱਟ|ਕੀ ਮੈਂ)/iu;
+const decision=/(?:\b(?:(?:is|am|are) (?:it|that|this|i|we) (?:okay|ok|right|wrong|bad|good|a sin|supposed|required)|allowed|forbidden|permitted|less (?:of a|faithful|devout)|supposed to|what about|how about|galat|theek|sahi|gunaah|jaayaz|jaiz|mana hai)\b|गलत|अनुमति|मनाही|इजाज़?त|पाप|ग़लत|ਗ਼ਲਤ|ਗਲਤ|ਪਾਪ|ਮਨਾਹੀ|ਠੀਕ|ਸ਼ਰਧਾ ਘੱਟ|ਸ਼ਰਧਾ ਘੱਟ)/iu;
+const firstPerson=/^(?:(?:can|could|should|must|may) (?:i|we)\b|(?:kya|ki) (?:main|mai|hum|asi|assin)\b|क्या (?:मैं|हम) |ਕੀ (?:ਮੈਂ|ਅਸੀਂ) )/iu;
+const modal=/(?:चाहिए|सकत[ाीे] (?:हूँ|हूं|हैं)|ਚਾਹੀਦ[ਾੇੀ]|ਸਕਦ[ਾੇੀ] ਹਾਂ)(?:\s|$)/u;
+const howTo=/^(?:(?:can|could|may) (?:i|we) (?:understand|learn|explore|look at|find out|ask you|have an example)\b)|कैसे|क्यों|क्या करना|ਕਿਵੇਂ|ਕਿਉਂ|ਕੀ ਕਰਨਾ|ਕੀ ਕਰਾਂ/iu;
 export const wantsWords=(req:Incoming)=>req.stage!=='child'&&dialogue.test(req.question);
-export const asksForVerdict=(req:Incoming)=>req.stage!=='child'&&!wantsWords(req)&&decision.test(req.question.trim());
+export function asksForVerdict(req:Incoming){
+  if(req.stage==='child'||wantsWords(req))return false;
+  // A request can follow a sentence of personal context. Distinguish
+  // asking permission from asking how something works or can be done.
+  return req.question.normalize('NFC').split(/[.!?।\n:]+/u).some(part=>{
+    const sentence=part.trim().replace(/\s+/gu,' ');
+    return decision.test(sentence)||!howTo.test(sentence)&&(firstPerson.test(sentence)||modal.test(sentence));
+  });
+}
 
 const register={
   en:'Use everyday words, contractions and active verbs. Never lift a sentence from the reading note.',
