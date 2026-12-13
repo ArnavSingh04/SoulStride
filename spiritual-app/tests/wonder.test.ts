@@ -65,3 +65,21 @@ test('pauri 26 moves from the priceless to the many voices across Angs 5 and 6',
   assert.deepEqual(v.lineIds.slice(2,4).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[5,6]);
   assert.equal(v.quote.split('\n').filter(s=>s.startsWith('ਆਖਹਿ ')).length,8);
 });
+
+test('pauri 27 keeps the singers and the turn to the One in sequence',()=>{
+  checkIntent('japji.27.song',{
+    child:['three','water','door'],
+    teen:['still','widen','sing'],
+    young:['worlds','sing','places'],
+    adult:['mind','open','devotees']
+  });
+  checkIntent('japji.27',{
+    child:['colours','many','maker'],
+    teen:['time','creator','opening'],
+    young:['order','must','act'],
+    adult:['live','voice','walk']
+  });
+  assert.equal(wonder.at(-1)?.id,'japji.27');
+  assert.equal(new Set(wonder.flatMap(o=>o.lineIds)).size,81);
+  assert.equal(wonder.at(-1)?.lineIds.at(-1),'jp.289');
+});
