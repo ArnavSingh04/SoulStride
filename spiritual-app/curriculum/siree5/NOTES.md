@@ -57,3 +57,19 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 84 · group.XNX · 1912–1926
 
 `siree.84` spans `sg.47.FB19` to `sg.47.G68H`. Heading 1912. The gifts and boundless light within (1913–1914) lead to remembrance in the heart and refuge at the pause (1916–1917). Read jewels, wealth and kin as unreliable ultimate shelter in the light of that pause. The One within and without is perceived as distant (1921), with craving and ego close by (1922). End on the prayer to remember Naam (1926). The strong polemic is neither a label for others nor cause to abandon family.
+
+## 85 · group.5BC · 1927–1941
+
+`siree.85` spans `sg.47.KAEG` to `sg.48.CVYG`. Heading 1927. Hear meraa around body and wealth (1928), then mere in an address to the mind at the pause (1931–1932). The focus turns from claims to Naam, the Guru’s feet and company, repeated with the pilgrimage image at 1936. The conclusion places all in Prabh’s hand (1939) and ends in refuge. Explore the shift in possessive language without giving a rule against ownership or using the family list to treat people as belongings.
+
+## 86 · group.MLH · 1942–1956
+
+`siree.86` spans `sg.48.50LN` to `sg.48.VZEP`. Heading 1942. The Guru’s instruction and grace open the shabad. The pause calls for service and remembrance even for an instant (1946–1947). After praise, disciplines and the dust of the holy comes a question about concealed acts (1952), answered by presence everywhere (1953). Repeated forms of truth shape the closing stanza. Explore integrity in private without teaching fear of surveillance or encouraging disclosure of private matters.
+
+## 87 · group.MPA · 1957–1967
+
+`siree.87` spans `sg.48.KYYF` to `sg.48.EM3U`. Heading 1957. The first pair (1958–1959) links effort and earning to remembrance with holy company. Read the fruit at the pause (1960–1961) in light of the One seen alongside and the gracious glance (1962–1963). The closing names jewels beside Har’s Name and turns to singing virtues (1966–1967). These lines hold effort beside grace. They offer neither financial advice nor an exchange rate for devotion.
+
+## 88 · group.X4T · 1968–1986
+
+`siree.88` spans `sg.48.STRX` to `sg.49.NULY`. Heading 1968. The opening recognises occasions by remembrance and names true capital. The pause holds one devotion beside the One present in each heart (1973–1974). Counting the expanse of joy becomes a question in 1975. Tasting, satisfaction and the soul that knows follow in 1976. The tongue later voices praise (1980), and the lost person returns to the path without a ledger of virtues and faults (1985). Distinguish these contexts. A taste is an analogy for experience, never a requirement to feel something on demand.

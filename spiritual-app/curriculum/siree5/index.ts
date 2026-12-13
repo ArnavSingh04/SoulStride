@@ -13,5 +13,9 @@ import {brightFace} from './brightFace';
 import {honour} from './honour';
 import {friend} from './friend';
 import {distance} from './distance';
+import {mine} from './mine';
+import {unseen} from './unseen';
+import {earn} from './earn';
+import {taste} from './taste';
 
-export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment,measure,fadingDye,homeAndAway,twoSounds,brightFace,honour,friend,distance];
+export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment,measure,fadingDye,homeAndAway,twoSounds,brightFace,honour,friend,distance,mine,unseen,earn,taste];
