@@ -7,9 +7,11 @@ Parameters:
     AllowedPattern: 'arn:aws:secretsmanager:ap-southeast-2:[0-9]{12}:secret:soulstride/staging/[A-Za-z0-9_./-]+'
   Concurrent:
     Type: Number
-    Default: 3
-    MinValue: 1
+    Default: 0
+    MinValue: 0
     MaxValue: 6
+Conditions:
+  CanReserve: !Not [!Equals [!Ref Concurrent, 0]]
 Resources:
   PreviewApi:
     Type: AWS::Serverless::HttpApi
@@ -28,12 +30,13 @@ Resources:
       Runtime: nodejs22.x
       MemorySize: 512
       Timeout: 25
-      ReservedConcurrentExecutions: !Ref Concurrent
+      ReservedConcurrentExecutions: !If [CanReserve, !Ref Concurrent, !Ref 'AWS::NoValue']
       AutoPublishAlias: preview
       AutoPublishAliasAllProperties: true
       Environment:
         Variables:
           SS_DB_SECRET_ARN: !Ref StagingDbSecretArn
+          SS_PACK_BUCKET: !Ref Packs
       Policies:
         - Version: '2012-10-17'
           Statement:
@@ -43,6 +46,9 @@ Resources:
             - Effect: Allow
               Action: 'bedrock:InvokeModel'
               Resource: arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.nova-lite-v1:0
+            - Effect: Allow
+              Action: 's3:GetObject'
+              Resource: !Sub '${Packs.Arn}/preview/v1/*'
       Events:
         App:
           Type: HttpApi

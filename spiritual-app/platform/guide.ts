@@ -74,6 +74,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     ON CONFLICT(subject,thread) DO UPDATE SET anchor=excluded.anchor,expires=excluded.expires,
     history=CASE WHEN excluded.history IS NULL THEN NULL
       WHEN soul.threads.expires<=$6 THEN excluded.history
+      WHEN jsonb_array_length(soul.threads.history)>=40 THEN (soul.threads.history-0)||excluded.history
       ELSE (coalesce(soul.threads.history,'[]'::jsonb)||excluded.history) END`,
     [subject,threadId,source.citation.lineId,expires,history,now]);
   return {status:'ok',message:result.text,citations:[source.citation],budget:await meter.budget(subject)};

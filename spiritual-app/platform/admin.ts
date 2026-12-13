@@ -5,8 +5,10 @@ import {isAbsolute,resolve,relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {type Secret,digest,postgres} from './db';
 import {published,seed} from './indexer';
-import {publish,rollback,manifest} from './publication';
+import {rollback,manifest} from './publication';
+import {contentStore,stage} from './packs';
 import {z} from 'zod';
+import {link} from './link';
 
 const [cmd,arg,extra]=process.argv.slice(2);
 const repo=resolve(fileURLToPath(new URL('../../',import.meta.url)));
@@ -47,6 +49,10 @@ try{
       if(!updated.rows.length)throw Error('No active member');
     }
     if(cmd==='revoke'||extra==='disable')await db.query('DELETE FROM soul.threads WHERE subject=$1',[subject]);
+  }else if(cmd==='link'){
+    const keys=JSON.parse(readFileSync(outside(process.env.SS_TRUSTED_JWKS!),'utf8'));
+    const claim=JSON.parse(readFileSync(outside(arg),'utf8'));
+    await link(db,claim,keys);
   }else if(cmd==='prune'){
     for(const name of ['limits','threads','sessions'])await db.query('DELETE FROM soul.'+name+' WHERE expires<=now()');
   }else if(cmd==='publish'){
@@ -56,11 +62,8 @@ try{
     const validator=new URL('../curriculum/validate.ts',import.meta.url);
     const {validatePack}=await import(validator.href);
     if(validatePack(pack,source.corpus).length)throw Error('Editorial validation failed');
-    const url=new URL(extra);
-    if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash)throw Error('Expect immutable HTTPS object');
-    const remote=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(10000)});
-    if(!remote.ok)throw Error('Cannot download pack');
-    await publish(db,pack,url.href,Buffer.from(await remote.arrayBuffer()),digest(bytes));
+    const bucket=z.string().min(3).parse(process.env.SS_PACK_BUCKET);
+    await stage(db,contentStore(bucket),pack,bytes,extra);
     console.log('Published',(await manifest(db)).version);
   }else if(cmd==='rollback')console.log('Recovered',await rollback(db,arg));
   else throw Error('Unknown operation');

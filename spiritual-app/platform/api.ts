@@ -4,13 +4,14 @@ import {Denied,digest,type DB} from './db';
 import {guide} from './guide';
 import {Meter} from './meter';
 import {manifest} from './publication';
+import {download,type Store} from './packs';
 import type {Provider} from './provider';
 
 type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string};
 type Response={statusCode:number;headers:Record<string,string>;body:string};
 const respond=(data:unknown,code=200):Response=>({statusCode:code,
   headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'},body:JSON.stringify(data)});
-export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date()){
+export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?:Store){
   return async(input:Input):Promise<Response>=>{
     try{
       const {method,path,body='',ip,bearer,guest}=input;
@@ -28,6 +29,10 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date()){
         return respond({ok:true});
       }
       if(method==='GET'&&path==='/v1/manifest')return respond(await manifest(db));
+      if(method==='GET'&&path.startsWith('/v1/packs/')&&store){
+        const data=await download(db,store,identifier.parse(path.slice(10)));
+        return {...respond(null),body:data};
+      }
       if(method==='GET'&&path==='/v1/budget')return respond(await new Meter(db,clock).budget(subject));
       if(method==='POST'&&path==='/v1/progress')return respond(await sync(db,subject,payload,guest));
       if(method==='POST'&&path==='/v1/guide')return respond(await guide(db,user,payload,provider,clock));
