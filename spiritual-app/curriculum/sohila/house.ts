@@ -40,11 +40,11 @@ export const house:Chapter={
   recall:[['A friend remembers the house and the singing. What thought belongs beside the praise?',
     'दोस्त को घर और गाना याद हैं। गुणगान के साथ क्या बात थी?',
     'ਮਿੱਤਰ ਨੂੰ ਘਰ ਤੇ ਗਾਉਣਾ ਯਾਦ ਹਨ। ਸਿਫ਼ਤ ਨਾਲ ਕਿਹੜੀ ਗੱਲ ਸੀ?'],'creator',
-    ['house',['Who brought everyone together?','सबको किसने इकट्ठा किया?','ਸਾਰਿਆਂ ਨੂੰ ਕਿਹਨੇ ਇਕੱਠਾ ਕੀਤਾ?'],
+    ['house',['Thank the host.','मेज़बान का शुक्र करें।','ਮੇਜ਼ਬਾਨ ਦਾ ਸ਼ੁਕਰ ਕਰੀਏ।'],
       ['The host might be worth thanking. The opening names a different focus.','मेज़बान का शुक्र कर सकते हैं। शुरू में ध्यान किस पर है?','ਮੇਜ਼ਬਾਨ ਦਾ ਧੰਨਵਾਦ ਕਰ ਸਕਦੇ ਹਾਂ। ਸ਼ੁਰੂ ਵਿਚ ਧਿਆਨ ਕਿਹਦੇ ਉੱਤੇ ਹੈ?']],
     ['creator',['Think about the Creator.','करतार का विचार करें।','ਕਰਤਾਰ ਦਾ ਵਿਚਾਰ ਕਰੀਏ।'],
       ['The next line carries that thought into remembrance as we sing.','अगली पंक्ति में वही विचार गाते समय याद करने में ढलता है।','ਅਗਲੀ ਪੰਕਤੀ ਵਿਚ ਉਹੀ ਵਿਚਾਰ ਗਾਉਂਦਿਆਂ ਯਾਦ ਕਰਨ ਵਿਚ ਢਲਦਾ ਹੈ।']],
-    ['cost',['How much did each gift cost?','हर भेंट का दाम क्या था?','ਹਰੇਕ ਭੇਟ ਦਾ ਮੁੱਲ ਕਿੰਨਾ ਸੀ?'],
+    ['cost',['Add up the cost of the gifts.','भेंटों के दाम जोड़ें।','ਭੇਟਾਂ ਦੇ ਭਾਅ ਜੋੜੀਏ।'],
       ['A question of value comes later. It points beyond any price list.','मोल का सवाल आगे है। उसका जवाब दामों की सूची से नहीं मिलेगा।','ਮੁੱਲ ਦਾ ਸਵਾਲ ਅੱਗੇ ਹੈ। ਉਸ ਦਾ ਜਵਾਬ ਭਾਵਾਂ ਦੀ ਸੂਚੀ ਤੋਂ ਨਹੀਂ ਮਿਲੇਗਾ।']]],
   stories:{
     child:{

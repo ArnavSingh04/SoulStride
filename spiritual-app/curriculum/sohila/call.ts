@@ -42,9 +42,9 @@ export const call:Chapter={
     'ਕਿਸੇ ਨੂੰ ਵਿਆਹ ਦਾ ਦਿਨ, ਤੇਲ ਤੇ ਪ੍ਰਾਹੁਣੇ ਯਾਦ ਹਨ। ਅੰਤ ਵਿਚ ਸਾਨੂੰ ਕੀ ਕਰਨ ਨੂੰ ਕਿਹਾ ਹੈ?'],'remember',
     ['visit',['Call at each house','हर घर जाएँ','ਹਰ ਘਰ ਜਾਈਏ'],
       ['Every home receives the call. The last line points to its source.','हर घर बुलावा आता है। आख़िरी पंक्ति में वह कहाँ से आया?','ਹਰ ਘਰ ਸੱਦਾ ਆਉਂਦਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਪੰਕਤੀ ਵਿਚ ਉਹ ਕਿੱਥੋਂ ਆਇਆ?']],
-    ['remember',['Remember the One who calls','बुलाने वाले को याद करें','ਸੱਦਣ ਵਾਲੇ ਨੂੰ ਚੇਤੇ ਕਰੀਏ'],
+    ['remember',['Remember the Caller','बुलाने वाले को याद करें','ਸੱਦਣ ਵਾਲੇ ਨੂੰ ਚੇਤੇ ਕਰੀਏ'],
       ['The final invitation turns from the day to the Caller.','दिन से ध्यान बुलाने वाले की ओर जाता है।','ਦਿਨ ਤੋਂ ਧਿਆਨ ਸੱਦਣ ਵਾਲੇ ਵੱਲ ਜਾਂਦਾ ਹੈ।']],
-    ['return',['Send blessings back','जवाब में असीसें भेजें','ਜਵਾਬ ਵਿਚ ਅਸੀਸਾਂ ਭੇਜੀਏ'],
+    ['return',['Send our own blessings in reply','बदले में अपनी असीसें भेजें','ਜਵਾਬ ਵਿਚ ਆਪਣੀਆਂ ਅਸੀਸਾਂ ਭੇਜੀਏ'],
       ['A kind reply. It was the friends who were asked for blessings earlier.','यह प्यार भरा जवाब है। पहले मित्रों से असीसें माँगी थीं।','ਇਹ ਪਿਆਰ ਭਰਿਆ ਜਵਾਬ ਹੈ। ਪਹਿਲਾਂ ਸੱਜਣਾਂ ਤੋਂ ਅਸੀਸਾਂ ਮੰਗੀਆਂ ਸਨ।']]],
   stories:{
     child:{
