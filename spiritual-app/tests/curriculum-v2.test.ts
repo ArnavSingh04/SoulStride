@@ -2,6 +2,7 @@ import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {createHash} from 'node:crypto';
 import {pack} from '../mobile/content';
+import {shuffled} from '../mobile/model';
 import {corpus} from '../sources';
 import {getAng} from '../sources/reader';
 import {locales,stages} from '../shared/v1';
@@ -104,4 +105,28 @@ test('each targeted alternative reaches the right learner and concept in all thr
     }
   }
   a.equal(checks.size,Object.keys(wording).length*locales.length);
+});
+test('the player shuffle distributes correct positions across the real profiles and review seeds',t=>{
+  // Each seed starts one study. All its tasks share that seed, exactly as
+  // they do on resume. Sample repeat rounds separately with the player offset.
+  const groups=new Map<string,number[]>();
+  for(let seed=0;seed<128;seed++)for(const o of edition)for(const v of o.variants){
+    const base=Math.floor(2147483647*createHash('sha256').update([seed,o.id,v.stage,v.locale].join('/')).digest().readUInt32BE(0)/4294967296);
+    for(const [j,q] of [...v.exercises,v.recall].entries()){
+      const recall=q===v.recall;
+      const key=(recall?'later':'study')+'/'+q.options.length;
+      const bins=groups.get(key)??q.options.map(()=>0);
+      const result=shuffled(q.options,base+(recall?seed%6*139:(j+1)*7919));
+      const chosen=result.findIndex(a=>a.id===q.correctId);
+      a.ok(chosen>=0,q.id);
+      bins[chosen]++;
+      groups.set(key,bins);
+    }
+  }
+  for(const [key,counts] of groups){
+    const total=counts.reduce((n,x)=>n+x,0);
+    const percentages=counts.map(n=>Math.round(10000*n/total)/100);
+    t.diagnostic(key+' shuffled positions % '+percentages.join(', '));
+    a.ok(percentages.every(p=>Math.abs(p-100/counts.length)<2),key);
+  }
 });

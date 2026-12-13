@@ -38,3 +38,11 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 17 · group.412
 
 `siree.8` covers 700–714, `sg.17.28QX` to `sg.17.GFUS`. Heading 700. The opening imagery of precious materials and pilgrimage at 701–703 leads to praise. The line on repetition at the pause 704–705 prepares for the contrast between making a public name in 706–708 and the inward treasure of Naam in 709–711. Dust, cleverness and the final question in 712–714 supply context for that distinction. No claims about an individual speaker’s spiritual condition, a community’s titles or an afterlife are tested.
+
+## Guru Nanak Dev Ji · Ang 17 · group.21S
+
+`siree.9` covers 715–729, `sg.17.6QKD` to `sg.17.DEW4`. Heading 715. The bridal voice of 716–718 expresses longing for the One. The pause at 719–720 and the ending at 727–729 share the image of the unshaken, complete throne. A missing boat, raft and ladder reappear in the guidance imagery at 724–726. The extended water imagery holds the journey together. The lesson does not prescribe conduct for women or make a particular marriage a condition of understanding. The description of the palace is read here as poetry, without assigning a modern address.
+
+## Guru Nanak Dev Ji · Angs 17–18 · group.A5J
+
+`siree.10` covers 730–744, `sg.17.40MF` to `sg.18.1PDG`. Heading 730. The initial invitation to meet and speak, the pause on the Creator and one Shabad at 734–735, and the reply about ease, contentment, sweet words and listening at 736–738 belong together. On [Ang 18](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18) the voices multiply and the closing lines return union to the One. The bridal address and embrace are poetic images. No real-life gender role or physical contact is expected. The difficult reading of *bhau* at 743 remains open.

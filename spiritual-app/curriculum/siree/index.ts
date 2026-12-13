@@ -10,5 +10,7 @@ import {scribe} from './scribe';
 import {flavours} from './flavours';
 import {home} from './home';
 import {name} from './name';
+import {ladder} from './ladder';
+import {friends} from './friends';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends].map(chapter);
