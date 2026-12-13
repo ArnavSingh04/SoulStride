@@ -13,7 +13,7 @@ import {type CourseManifest,type Entry,type Seed,groupSize,starter,angKey,lesson
   windowWidth,projection,validateManifest,validateBlock,validateAngs,maxManifestBytes} from '../shared/v2';
 
 const hash=(s:string)=>createHash('sha256').update(s,'utf8').digest('hex');
-export function buildCourse(version='2.6.0',previous:string|null='2.5.0',out='dist/v2'){
+export function buildCourse(version='2.7.0',previous:string|null='2.6.0',out='dist/v2'){
   const corpus=courseCorpus();
   const objectives=revise(pack.objectives);
   const issues=validatePack({...pack,objectives},corpus);
