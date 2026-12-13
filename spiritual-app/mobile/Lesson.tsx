@@ -4,6 +4,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import {variantFor,type Objective} from '../shared/v1';
 import {Button,Label,Panel,T,useUI} from './ui';
 import {finish,miss,profile,shuffled,type State} from './model';
+import {authorName} from '../sources/titles';
 import {byId,passage} from './content';
 
 export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Objective;save:(s:State)=>Promise<boolean>;read:(id:string)=>void;complete:()=>void;scroll:()=>void}){
@@ -32,7 +33,7 @@ export function Lesson({s,lesson,save,read,complete,scroll}:{s:State;lesson:Obje
     <T size={14} heavy color={p.deep}>{source} · {ang} {lesson.ang}{lastAng&&lastAng!==lesson.ang?'–'+lastAng:''}</T>
     <T size={23} color={p.deep} linespace={1.7}>{lesson.quote}</T>
     {s.roman&&parts.every(l=>l.roman)&&<T color={p.deep}>{parts.map(l=>l.roman).join(' ')}</T>}
-    <T color={p.deep} size={14}>{t(lesson.author,'गुरु नानक देव जी','ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ')}</T>
+    <T color={p.deep} size={14}>{authorName(lesson.author,lang)}</T>
     <Pressable accessibilityRole="button" testID="open-source" onPress={()=>read(lesson.lineIds[0])} style={{minHeight:48,justifyContent:'center'}}>
       <T color={p.deep} heavy>{open} ↗</T>
     </Pressable>

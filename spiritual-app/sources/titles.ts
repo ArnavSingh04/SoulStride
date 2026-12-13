@@ -31,3 +31,14 @@ export function sectionTitle(id:string,en:string) {
   const [hi,pa]=names[id];
   return {en,hi,pa};
 }
+
+// Preserve the edition's supplied attribution when there is no local label.
+const writers = new Map<string,[string,string]>([
+  ['Guru Nanak Dev Ji',['गुरु नानक देव जी','ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ']],
+  ['Guru Ramdas Ji',['गुरु राम दास जी','ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ']],
+  ['Guru Arjan Ji',['गुरु अर्जन जी','ਗੁਰੂ ਅਰਜਨ ਜੀ']],
+  ['Guru Gobind Singh Ji',['गुरु गोबिंद सिंह जी','ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ']]
+]);
+export function authorName(author:string,lang:'en'|'hi'|'pa') {
+  return lang==='en'?author:writers.get(author)?.[lang==='hi'?0:1]??author;
+}

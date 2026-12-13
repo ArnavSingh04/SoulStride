@@ -1,6 +1,8 @@
 import { pilotLines } from '../shared/pilot';
 import type { Corpus, Edition, Line, Passage, Prayer, Rights } from '../shared/v1';
 import family from './data/family.json';
+import { pageText } from './pages';
+import { sectionTitle } from './titles';
 
 // The application only consumes verified primary projections. No database,
 // translation, narration, import utility or comparison files enter Metro.
@@ -81,8 +83,28 @@ const passages:Passage[]=ends.map((end,i)=>{
     en:'Japji Sahib · Pauri '+i,hi:'जपुजी साहिब · पौड़ी '+i,pa:'ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ '+i}};
 });
 
-// This exact So Dar group is already in the trusted Rehras projection.
-// Keep its own anchors distinct from the similar words in Japji pauri 27.
-const door:Passage={id:'group.4CW',lineIds:RHRS.slice(12,36),
-  title:{en:'So Dar · Raag Aasaa',hi:'सो दर · राग आसा',pa:'ਸੋ ਦਰੁ · ਰਾਗੁ ਆਸਾ'}};
-export const corpus: Corpus = { editions, lines, passages:[...passages,door], prayers };
+// Reader order is authoritative. Reuse occurrences from the prayers without
+// inferring scripture order or authorship from their position in a prayer.
+export const courseSections=['C47D','3V9J','7DC2'] as const;
+export const sectionByPassage=new Map<string,string>();
+const courseLines=[...lines];
+const numbers=new Map<string,number>();
+for(let a=8;a<=13;a++){
+  for(const row of pageText(a).split('\n')){
+    const [id,,group,section]=row.split('\t',4);
+    if(!courseSections.some(key=>key===section))continue;
+    const passageId='group.'+group;
+    if(passages[passages.length-1]?.id!==passageId){
+      const n=(numbers.get(section)??0)+1;
+      numbers.set(section,n);
+      const label=sectionTitle(section,String(sourceSections[section][0]));
+      sectionByPassage.set(passageId,section);
+      passages.push({id:passageId,lineIds:[],title:{
+        en:label.en+' · Shabad '+n,hi:label.hi+' · शबद '+n,pa:label.pa+' · ਸ਼ਬਦ '+n
+      }});
+    }
+    passages[passages.length-1].lineIds.push(id);
+    if(!prayerLines.has(id))courseLines.push(unpack(row));
+  }
+}
+export const corpus: Corpus = { editions, lines:courseLines, passages, prayers };

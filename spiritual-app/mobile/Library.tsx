@@ -1,5 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react';
 import {TextInput,View,ActivityIndicator} from 'react-native';
+import {authorName} from '../sources/titles';
 import {corpus} from '../sources';
 import {compositions,lineById} from '../sources/reader';
 import {eligible,type Line} from '../shared/v1';
@@ -58,7 +59,7 @@ export function Library({s,open,live=false,routine}:{s:State;open:Open;live?:boo
         {s.bookmarks.map(id=><Row key={id} icon="bookmark" label={lineById(id)?.original??id} action={()=>open(locate(id,live))}/>)}
         <Row label={t('Browse by section','भाग के अनुसार पढ़ें','ਭਾਗ ਅਨੁਸਾਰ ਪੜ੍ਹੋ')} icon="list-outline" action={()=>expand(!sections)}/>
         {sections&&compositions.filter(c=>c.id.startsWith('section.')).map(c=><Row key={c.id} label={c.title[lang]} action={()=>open(resume(s,c.id,live))}/>)}
-        <Label>{t('Course passages','कोर्स के अंश','ਕੋਰਸ ਦੇ ਭਾਗ')}</Label>
+        <Label>{t('Browse passages','अंश चुनें','ਅੰਸ਼ ਚੁਣੋ')}</Label>
         {corpus.passages.map(c=><Row key={c.id} label={c.title[lang]} detail={ang+' '+lineById(c.lineIds[0])?.ang} action={()=>open(occurrence(c.id,0,live))}/>)}
       </>}
   </>;
@@ -98,7 +99,7 @@ export function Reading({s,save,open,at,correct}:{s:State;at:Target;correct:()=>
       const translation=line.translations?.[s.language],meaning=line.meanings?.[s.language],marked=s.bookmarks.includes(id);
       const pin=()=>save({...remember(s,{...at,id,index:offset+at.index}),bookmarks:marked?s.bookmarks.filter(b=>b!==id):[id,...s.bookmarks]});
       return <View key={id+offset} style={{paddingBottom:16,gap:9,borderBottomWidth:1,borderBottomColor:p.edge}}>
-        <T size={13} heavy color={p.soft}>{ref(line,lang)} · {line.author}</T>
+        <T size={13} heavy color={p.soft}>{ref(line,lang)} · {authorName(line.author,lang)}</T>
         <T size={s.size} linespace={s.gap}>{line.original}</T>
         {s.roman&&<T size={Math.max(16,s.size-5)} color={p.soft}>{line.roman??t('Roman unavailable','रोमन उपलब्ध नहीं','ਰੋਮਨ ਉਪਲਬਧ ਨਹੀਂ')}</T>}
         {s.script&&<T size={s.size-3} color={p.soft}>{line.devanagari??t('Devanagari unavailable','देवनागरी उपलब्ध नहीं','ਦੇਵਨਾਗਰੀ ਉਪਲਬਧ ਨਹੀਂ')}</T>}

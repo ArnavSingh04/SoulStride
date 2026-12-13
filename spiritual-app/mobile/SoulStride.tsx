@@ -18,6 +18,7 @@ import {Routine} from './Planner';
 import {reconcile,listenReminders} from './reminders';
 import {clock,nextSlot} from './routine';
 import {corpus} from '../sources';
+import {courseGroups} from './sections';
 import notices from './font-notices.json';
 
 type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'finished'|'line'|'notices'|'routine'|'live'|'guide';
@@ -117,8 +118,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const stageTitle=t('Life stage','जीवन का पड़ाव','ਜ਼ਿੰਦਗੀ ਦਾ ਪੜਾਅ');
   const course=t('Sri Guru Granth Sahib Ji','श्री गुरु ग्रंथ साहिब जी','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ');
   const japji=t('Japji Sahib','जपुजी साहिब','ਜਪੁਜੀ ਸਾਹਿਬ');
-  const soDar=t('So Dar','सो दर','ਸੋ ਦਰੁ');
-  const pathTitle=list.some(o=>o.passageId==='group.4CW')?japji+' · '+soDar:japji;
+  const groups=courseGroups(list,lang);
+  const pathTitle=[japji,...groups.map(g=>g.title)].join(' · ');
   const resume=t('Resume lesson','आगे सीखें','ਅੱਗੇ ਸਿੱਖੋ');
   const review=t('Review','दोहराएँ','ਦੁਹਰਾਓ');
   const startLabel=t('Start lesson','पाठ शुरू करें','ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ');
@@ -184,14 +185,15 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         const parts=[
           [0,7,t('Opening – 7','आरंभ – ७','ਆਰੰਭ – ੭')],
           [8,15,'8 – 15'],[16,23,'16 – 23'],[24,31,'24 – 31'],
-          [32,39,t('32 – Salok','३२ – सलोक','੩੨ – ਸਲੋਕ')],
-          [40,40,soDar]
+          [32,39,t('32 – Salok','३२ – सलोक','੩੨ – ਸਲੋਕ')]
         ] as const;
         const sections=parts.map(([first,last,title])=>({first,title,items:list.filter(o=>{
-          const number=o.passageId==='group.4CW'?40:o.passageId==='japji.salok'?39:Number(o.passageId.split('.')[1])||0;
+          if(!o.passageId.startsWith('japji.'))return false;
+          const number=o.passageId==='japji.salok'?39:Number(o.passageId.split('.')[1])||0;
           return number>=first&&number<=last;
         })})).filter(x=>x.items.length);
-        const selected=sections.find(x=>x.first===section)??sections.find(x=>x.items.includes(featured))??sections[0];
+        const available=[...sections,...groups];
+        const selected=available.find(x=>x.first===section)??available.find(x=>x.items.includes(featured))??available[0];
         return <>
         <Label>{course}</Label>
         <T heading size={32}>{pathTitle}</T>
@@ -199,7 +201,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
         {recent&&<><Label>{t('Last completed','पिछला पूरा पाठ','ਪਿਛਲਾ ਪੂਰਾ ਕੀਤਾ ਪਾਠ')}</Label>{row(recent,true)}</>}
         <Label>{t('Browse sections','भाग देखें','ਭਾਗ ਵੇਖੋ')}</Label>
         <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>
-          {sections.map(x=><Chip key={x.first} id={'section-'+x.first} label={x.title} chosen={x===selected} action={()=>pickSection(x.first)}/>)}
+          {available.map(x=><Chip key={x.first} id={'section-'+x.first} label={x.title} chosen={x===selected} action={()=>pickSection(x.first)}/>)}
         </View>
         {selected.items.map(o=>row(o))}
         {s.legacyXp!==undefined&&<T>{t('Previous activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
