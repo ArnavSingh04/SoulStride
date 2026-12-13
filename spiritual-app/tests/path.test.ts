@@ -50,3 +50,25 @@ test('pauri two distinguishes universal scope from understanding and ego',()=>{
     assert.deepEqual([...v.exercises,v.recall].map(q=>q.correctId),keys[stage]);
   }
 });
+
+test('pauri three keeps the far/near pair across the Ang and the shift to receiving',()=>{
+  const pair=path.filter(o=>o.passageId==='japji.3');
+  const [voices,giving]=pair;
+  assert.equal(voices.quote.split('\n').filter(l=>l.startsWith('ਗਾਵੈ ਕੋ ')).length,8);
+  assert.deepEqual(voices.lineIds.slice(-2),['jp.023','jp.024']);
+  assert.deepEqual(voices.lineIds.slice(-2).map(id=>corpus.lines.find(l=>l.id===id)?.ang),[1,2]);
+  assert.equal(giving.ang,2);
+  const keys={
+    child:['gift','voices','power','receive','one','ages'],
+    teen:['near','both','open','count','giver','takers'],
+    young:['study','rhythm','gift','take','shift','order'],
+    adult:['dust','hold','common','free','share','human']
+  };
+  for (const locale of locales) for (const stage of stages) {
+    const actual=pair.flatMap(o=>{
+      const v=variantFor(o,{locale,stage})!;
+      return [...v.exercises,v.recall].map(q=>q.correctId);
+    });
+    assert.deepEqual(actual,keys[stage]);
+  }
+});

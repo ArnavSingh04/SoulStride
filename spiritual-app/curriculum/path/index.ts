@@ -1,6 +1,8 @@
 import type { Objective } from '../../shared/v1';
+import { giving } from './giving';
 import { hukam } from './hukam';
 import { limits } from './limits';
+import { voices } from './voices';
 import { walk } from './walk';
 
-export const path:Objective[] = [limits, walk, hukam];
+export const path:Objective[] = [limits, walk, hukam, voices, giving];
