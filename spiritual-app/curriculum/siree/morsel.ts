@@ -55,7 +55,7 @@ export const morsel:Chapter={
     ['out',['It is put out.','वह बुझ जाती है।','ਉਹ ਬੁੱਝ ਜਾਂਦੀ ਹੈ।'],
       ['Bujhee comes before the words about wisdom through the Guru.',
         'बुझी के बाद गुरु से ज्ञान की बात है।','ਬੁਝੀ ਮਗਰੋਂ ਗੁਰੂ ਤੋਂ ਗਿਆਨ ਦੀ ਗੱਲ ਹੈ।']],
-    ['outside',['It moves outside.','वह बाहर चली जाती है।','ਉਹ ਬਾਹਰ ਚਲੀ ਜਾਂਦੀ ਹੈ।'],
+    ['outside',['It moves outside.','बाहर जाती है।','ਉਹ ਬਾਹਰ ਚਲੀ ਜਾਂਦੀ ਹੈ।'],
       ['The change takes place within. Does the line name a second place?',
         'बदलाव भीतर हुआ। क्या पंक्ति दूसरी जगह बताती है?', 'ਤਬਦੀਲੀ ਅੰਦਰ ਹੋਈ। ਕੀ ਪੰਕਤੀ ਦੂਜੀ ਥਾਂ ਦੱਸਦੀ ਹੈ?']]],
   stories:{

@@ -53,7 +53,7 @@ export const unstruck:Chapter={
     ['home',['At home','घर में','ਘਰ ਵਿਚ'],
       ['The image holds detachment and being at home together.',
         'चित्र में बैराग और घर में बसना एक साथ हैं।','ਤਸਵੀਰ ਵਿਚ ਬੈਰਾਗ ਤੇ ਘਰ ਵੱਸਣਾ ਇਕੱਠੇ ਹਨ।']],
-    ['far',['Far away','दूर कहीं','ਦੂਰ ਕਿਤੇ'],
+    ['far',['Far away','दूर','ਦੂਰ ਕਿਤੇ'],
       ['A mind free from clinging need not be pictured on a distant road.',
         'पकड़ छोड़ते मन को दूर की राह पर ही दिखाना ज़रूरी नहीं।','ਪਕੜ ਛੱਡਦੇ ਮਨ ਨੂੰ ਦੂਰ ਦੇ ਰਾਹ ਉੱਤੇ ਹੀ ਵਿਖਾਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।']]],
   stories:{
