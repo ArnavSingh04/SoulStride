@@ -1,0 +1,30 @@
+# Reviewing the Japji Sahib pilot
+
+Run from `spiritual-app` with the lockfile dependencies installed.
+
+```sh
+npm run verify
+npx --no-install tsx curriculum/preview.ts
+```
+
+Open [the local review page](./preview.local.html) after running the second command. It is a standalone HTML file. Select a stage to compare the three languages, a language to compare four contexts, or both to follow one learner. Expand the passage to see each occurrence, editorial status and reuse decision. Every keyed option appears beside its own feedback and stable ID. Rebuild after changing the source files. The output is ignored by Git.
+
+## What this pilot teaches
+
+| Objective | Source | Reading and practice | Limits |
+|---|---|---|---|
+| `japji.mool` | `jp.001` | Read ੴ with ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Identify whose qualities are described and distinguish this from advice to a reader. | The whole opening line is shown. Additional terms still need individual study. |
+| `japji.time` | `jp.002–004` | Identify the title, then follow the recurring ਸਚੁ across time. Examine a change in a learner's life or the structure of the verse. | The title is structural. The two lines of the salok belong together. |
+| `japji.28` | `jp.292` | Read fellowship and mastery of one's mind together. Respond to a friend's win or a colleague's practical needs. | A focused preview in the context of `jp.290–294`. Other images in this pauri still need study. |
+
+Each objective has 12 authored variants. Every learner gets two questions and one later recall in another setting. Reflections are optional and ungraded. The explanations and pronunciation aids are separate from the original wording. No translator's words have been supplied for these pilot lessons. See [source evidence](../sources/README.md). The lead maintains the release and coverage ledger separately.
+
+## Review and regressions
+
+The owner's approval concerns the example and editorial approach. The validator checks the structure of a batch against the host corpus. Independent review should still check the meaning, register, reading level, distractors and whether a second option could plausibly be just as sound.
+
+For example, the final editorial test keeps the entire pauri 28 quotation intact and changes the keyed response from `listen` to `wait`. Both IDs exist. Structural validation passes. The sample comparison fails because it would teach that all disappointment must disappear before congratulations can be sincere. A short pause is legitimate. The claim about emotional purity is what needs correction.
+
+A batch should be reviewed in source order and in all three languages. Confirm the opening introduces the One, and a reader's nervousness is never graded. Check that the final word of each phrase in the salok is present. In pauri 28, check that the person with school pickup still has the freedom to seek a fair arrangement. Compare the earlier and later situations for each stage. Record unresolved wording and interpretation with the affected objective and profile.
+
+The authoring inputs are versioned TypeScript data. `option` and `ask` only group supplied fields into the shared contract. The preview, validation and tests require no generation endpoint or API key.
