@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.4.0",
-  "sha256": "df0b518c5b9e0ccabf2fb7dc659e426208847e64754fccba112f2c7a4bd3fa69",
-  "contentCommit": "db191712b6355aa3c42e0926815b7c5424286a75",
+  "version": "1.5.0",
+  "sha256": "1308dec14387f7af1f3c08e2883ee5e68c01dface263cae379e638f0b17f8bbe",
+  "contentCommit": "6f6707df1d7f44f3edb61b67d92ac2e9f18e67ba",
   "locales": [
     "en",
     "hi",
@@ -16,7 +16,7 @@
   ],
   "editorial": {
     "style": "owner approved sample",
-    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171."
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once."
   },
   "published": [
     {
@@ -58,6 +58,14 @@
       "build": 104,
       "objectives": 28,
       "variants": 336
+    },
+    {
+      "version": "1.5.0",
+      "sha256": "1308dec14387f7af1f3c08e2883ee5e68c01dface263cae379e638f0b17f8bbe",
+      "commit": "6f6707df1d7f44f3edb61b67d92ac2e9f18e67ba",
+      "build": 104,
+      "objectives": 43,
+      "variants": 516
     }
   ],
   "readable": [
@@ -674,6 +682,301 @@
       "scope": "curriculum/creation/NOTES.md"
     },
     {
+      "id": "japji.20",
+      "passage": "japji.20",
+      "taught": [
+        "jp.172",
+        "jp.173",
+        "jp.174",
+        "jp.175",
+        "jp.176",
+        "jp.177",
+        "jp.178",
+        "jp.179",
+        "jp.180",
+        "jp.181"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/bathing/NOTES.md"
+    },
+    {
+      "id": "japji.21",
+      "passage": "japji.21",
+      "taught": [
+        "jp.182",
+        "jp.183",
+        "jp.184",
+        "jp.185",
+        "jp.186",
+        "jp.187",
+        "jp.188",
+        "jp.189",
+        "jp.190",
+        "jp.191",
+        "jp.192",
+        "jp.193",
+        "jp.194",
+        "jp.195",
+        "jp.196",
+        "jp.197",
+        "jp.198",
+        "jp.199"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/bathing/NOTES.md"
+    },
+    {
+      "id": "japji.22",
+      "passage": "japji.22",
+      "taught": [
+        "jp.200",
+        "jp.201",
+        "jp.202",
+        "jp.203",
+        "jp.204"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/bathing/NOTES.md"
+    },
+    {
+      "id": "japji.23",
+      "passage": "japji.23",
+      "taught": [
+        "jp.205",
+        "jp.206",
+        "jp.207",
+        "jp.208"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/bathing/NOTES.md"
+    },
+    {
+      "id": "japji.24",
+      "passage": "japji.24",
+      "taught": [
+        "jp.209",
+        "jp.210",
+        "jp.211",
+        "jp.212",
+        "jp.213",
+        "jp.214",
+        "jp.215",
+        "jp.216",
+        "jp.217",
+        "jp.218",
+        "jp.219",
+        "jp.220",
+        "jp.221",
+        "jp.222",
+        "jp.223",
+        "jp.224"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.25",
+      "passage": "japji.25",
+      "taught": [
+        "jp.225",
+        "jp.226",
+        "jp.227",
+        "jp.228",
+        "jp.229",
+        "jp.230",
+        "jp.231",
+        "jp.232",
+        "jp.233",
+        "jp.234",
+        "jp.235",
+        "jp.236",
+        "jp.237",
+        "jp.238",
+        "jp.239",
+        "jp.240",
+        "jp.241"
+      ],
+      "practice": [
+        "words",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.26.trade",
+      "passage": "japji.26",
+      "taught": [
+        "jp.242",
+        "jp.243",
+        "jp.244",
+        "jp.245",
+        "jp.246",
+        "jp.247",
+        "jp.248",
+        "jp.249",
+        "jp.250",
+        "jp.251"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.26",
+      "passage": "japji.26",
+      "taught": [
+        "jp.252",
+        "jp.253",
+        "jp.254",
+        "jp.255",
+        "jp.256",
+        "jp.257",
+        "jp.258",
+        "jp.259",
+        "jp.260",
+        "jp.261",
+        "jp.262",
+        "jp.263",
+        "jp.264",
+        "jp.265",
+        "jp.266",
+        "jp.267"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.27.song",
+      "passage": "japji.27",
+      "taught": [
+        "jp.268",
+        "jp.269",
+        "jp.270",
+        "jp.271",
+        "jp.272",
+        "jp.273",
+        "jp.274",
+        "jp.275",
+        "jp.276",
+        "jp.277",
+        "jp.278",
+        "jp.279",
+        "jp.280",
+        "jp.281",
+        "jp.282",
+        "jp.283"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.27",
+      "passage": "japji.27",
+      "taught": [
+        "jp.284",
+        "jp.285",
+        "jp.286",
+        "jp.287",
+        "jp.288",
+        "jp.289"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/wonder/NOTES.md"
+    },
+    {
+      "id": "japji.28.signs",
+      "passage": "japji.28",
+      "taught": [
+        "jp.290",
+        "jp.291"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
       "id": "japji.28",
       "passage": "japji.28",
       "taught": [
@@ -687,15 +990,91 @@
       "recall": 12,
       "variants": 12,
       "firstPublished": "1.0.0",
-      "scope": "Revisit the surrounding pauri when the path reaches 28."
+      "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
+      "id": "japji.28.salute",
+      "passage": "japji.28",
+      "taught": [
+        "jp.293",
+        "jp.294"
+      ],
+      "practice": [
+        "words",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
+      "id": "japji.29",
+      "passage": "japji.29",
+      "taught": [
+        "jp.295",
+        "jp.296",
+        "jp.297",
+        "jp.298",
+        "jp.299"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
+      "id": "japji.30",
+      "passage": "japji.30",
+      "taught": [
+        "jp.300",
+        "jp.301",
+        "jp.302",
+        "jp.303",
+        "jp.304",
+        "jp.305"
+      ],
+      "practice": [
+        "words",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/yogis/NOTES.md"
+    },
+    {
+      "id": "japji.31",
+      "passage": "japji.31",
+      "taught": [
+        "jp.306",
+        "jp.307",
+        "jp.308",
+        "jp.309",
+        "jp.310",
+        "jp.311"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.5.0",
+      "scope": "curriculum/yogis/NOTES.md"
     }
   ],
   "claims": [
-    {
-      "branch": "integration/family-preview",
-      "range": "japji.20–31",
-      "state": "review"
-    },
     {
       "branch": "task/creation",
       "base": "d156443",
