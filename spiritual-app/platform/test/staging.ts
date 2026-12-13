@@ -19,12 +19,12 @@ async function call(path:string,auth='',body?:object,expected=200,method=body?'P
   assert.equal(res.status,expected,path+' HTTP status');
   return path.startsWith('packs/')?text:JSON.parse(text);
 }
-async function tester(cloud=true){
+async function tester(cloud=true,managed=false){
   const subject=randomUUID(),invite=randomBytes(32).toString('base64url');
-  await db.query("INSERT INTO soul.members(subject,invite_hash,cloud,expires) VALUES ($1,$2,$3,now()+interval '20 minutes')",[subject,digest(invite),cloud]);
+  await db.query("INSERT INTO soul.members(subject,invite_hash,cloud,managed,expires) VALUES ($1,$2,$3,$4,now()+interval '20 minutes')",[subject,digest(invite),cloud,managed]);
   ids.push(subject);
   const info=await call('session','',{invite});
-  assert.ok(info.subject===subject&&info.cloud===cloud);
+  assert.ok(info.subject===subject&&info.cloud===cloud&&info.managed===managed);
   return info.token as string;
 }
 try{
@@ -35,11 +35,24 @@ try{
   const bytes=await call('packs/'+m.version,a);
   assert.equal(digest(bytes),m.sha256);
   console.log('Authenticated pack',m.version,m.sha256);
+  if(m.previous){
+    const previous=JSON.parse(await call('packs/'+m.previous,a));
+    assert.equal(previous.version,m.previous);
+    console.log('Previous edition available',previous.version);
+  }
   const events=[{eventId:'japji.28.complete',objectiveId:'japji.28',kind:'complete',score:50,at:new Date().toISOString()}];
   for(let i=0;i<2;i++)assert.deepEqual((await call('progress',a,{events})).events,events);
   const fresh=await tester();
   assert.equal((await call('progress',fresh,{events:[]})).events.length,0);
   const threadId=randomUUID();
+  const managed=await tester(true,true);
+  const blocked=await call('guide',managed,{requestId:randomUUID(),threadId,question:'A free text request outside the presets',
+    stage:'adult',locale:'en',remember:true,scope:'sggs'});
+  assert.equal(blocked.status,'unavailable');
+  assert.deepEqual((await call('guide/'+threadId,managed)).history,[]);
+  const balance=await call('budget',managed);
+  assert.equal(balance.spentMicros+balance.heldMicros,0);
+  console.log('Managed free text blocked with no history or spend');
   async function ask(locale:string,question:string,anchor?:string,same=false){
     const start=Date.now();
     const r=await call('guide',a,{requestId:randomUUID(),threadId:same?threadId:randomUUID(),question,

@@ -2,9 +2,9 @@
 
 ## Install on Android
 
-On the Windows release PC, open `%LOCALAPPDATA%\SoulStride\Install-SoulStride-104.html`. Scan the QR with the phone's camera. Alternatively copy `SoulStride-104.apk` from that folder to Downloads on the phone. Open it and follow Android's installer. If necessary, temporarily allow that file manager to install this APK, then restore the setting. Keep the original SoulStride installed. An existing **SoulStride Preview** installation should offer **Update**. Stop if Android wants an uninstall. Removing the preview deletes its guest data.
+On the Windows release PC, open `%LOCALAPPDATA%\SoulStride\Install-SoulStride-106.html`. Scan the QR with the phone's camera. Alternatively copy `SoulStride-106.apk` from that folder to Downloads on the phone. Open it and follow Android's installer. If necessary, temporarily allow that file manager to install this APK, then restore the setting. Keep the original SoulStride installed. An existing **SoulStride Preview** installation should offer **Update**. Stop if Android wants an uninstall. Removing the preview deletes its guest data.
 
-Build 104 needs Android 7 or later on arm64 or x86_64. Make the first run in airplane mode. Choose a language, stage and course. Open **When your friend gets the win you wanted**. Try one wrong answer, retry it, then close the app midway. Resume, finish, force-close and reopen. Home should show 25 XP and one completed objective. Replay in another language and check XP stays at 25. Test large type, TalkBack, quiet reminders under the phone's battery settings and actual local-day rollover. Read through the family's own Rehras edition before assuming the sequence matches.
+Build 106 needs Android 7 or later on arm64 or x86_64. Make the first run in airplane mode. Choose a language, stage and course. Open **When your friend gets the win you wanted**. Try one wrong answer, retry it, then close the app midway. Resume, finish, force-close and reopen. Home should show 25 XP and one completed objective. Replay in another language and check XP stays at 25. Test large type, TalkBack, quiet reminders under the phone's battery settings and actual local-day rollover. Read through the family's own Rehras edition before assuming the sequence matches.
 
 ## Release records
 
@@ -16,6 +16,10 @@ The signed Android package is `com.soulstride.spiritualapp.preview`, app version
 | 102 | `7803a6829ef8871215922d20d0a33d03d5d0b69e` | 1.1.0 | `cd7cb4129b2930c82bcb81ffa321a8ef33bf8dca5875176ac5f692af9caaa0b6` |
 | 103 | `3e9f9fe6325778c36f6ecd62b76a45c63767116a` | 1.2.0 | `2553c0234216612e9d84ac620ece244a9a565cf1edba5c01552d32c079fe15ef` |
 | 104 | `da81d98d2b5f70025a0a446cdc6475b5f4de207a` | 1.3.0 | `b81c5211e17369a6b43796986a743da1f3b854bd0e666e136d12bbb4905a98c5` |
+| 105 · QA only | `7b787d7888f07c305689fec4ab6792e2d03dfb62` | 1.6.0 | `d3b464856e644c0b338b44bb3751696da0ed9ca870113c46224f1a2ccc7b9d87` |
+| 106 | `5a0aad96f7b77ebc61ac38d1d693d1106d146f02` | 1.7.0 | `b785edc9f0fee5e8e03dbde6c2289783edac4ef36ca8be805ba7709bebc18ee7` |
+
+The 106 QR expires on 20 December 2026 at 16:44 Sydney time. The 102,081,717-byte APK stays usable. The QR was independently decoded and a full HTTPS download matched the local digest. Build 105 verified full Japji on device and stayed internal for QA. Use 106 for the revised Reader labels, recovery after repeated corruption and the first So Dar shabad. The current API manifest and previous pointer are 1.7.0 and 1.6.0.
 
 Build 104 added the hosted Guide and optional sync. On that build, 1.4.0 and 1.5.0 installed from private links and survived a cold launch in airplane mode. These releases add pauris 12–19 and 20–31. On 103 the previous 1.1.0 pack was recovered and 1.2.0 restored. The staging database channel was also rolled back from 1.2.0 to 1.1.0, verified and advanced again. See [device checks](evidence/README.md).
 
@@ -49,13 +53,20 @@ The importer should report zero differences. Its pinned archive and source compa
 
 ```powershell
 $sha=git rev-parse HEAD
-$build=105   # replace with the next unused versionCode
+$build=107   # replace with the next unused versionCode
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/local-preview.ps1 -Build $build
 adb.exe -s emulator-5582 install -r "$d/SoulStride-$build.apk"
 py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --upgrade
 ```
 
 Omit `--upgrade` on a fresh disposable emulator. It will complete the pilot in three locales. Follow with `--family all` on the fresh test state. This creates two Jaap sittings and tests denial before granting permission on that emulator. Then `--family notify` schedules an upcoming reminder and opens it. The checks force airplane mode and intentionally refuse physical serials. Use the [Android evidence](evidence/) to compare renders.
+
+For the longer course on 106, run the following from the tested 25 XP state in English. Use currently valid private links on the operator PC. The script types them to a local emulator without sending them to logs.
+
+```powershell
+py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --family path
+py -3.12 -X utf8 scripts/android-smoke.py --serial emulator-5582 --family editions --packs 1.6.0 1.7.0
+```
 
 ## Private accounts and guest data
 
@@ -84,6 +95,6 @@ Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/staging-rep
 
 For a non-disruptive API rollback check use `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/rehearse-api.ps1 -Prior 1`. The commands check the AWS account before running. In a release shell with cfn-lint 1.63.0 on PATH, run `scripts/check-templates.ps1`. It expects the [Guard 3.4.0 Windows x64 binary](https://github.com/aws-cloudformation/cloudformation-guard/releases/tag/3.4.0) under `%LOCALAPPDATA%\SoulStride\cfn-guard-3.4.0`. The downloaded archive SHA-256 was `e57fdf88bf6c3b151c35a5b3e2463bc8660dbf1011d0e639c1096f920f87fdd0`. Nine pinned AWS registry rules passed 14 applicable checks across the two templates. The original deployment wrote the IAM transport condition as a string. Its live deny policy was confirmed separately. The local template now uses the equivalent YAML boolean for Guard. AWS service template validation also passed. Review change sets before deployment. These selected rules cover bucket protection and download HTTPS only.
 
-The staging release store holds approximately 380 MB of APKs plus small packs. Meter storage, requests and data transfer separately using [S3](https://aws.amazon.com/s3/pricing/) and [CloudFront](https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/). Railway runs a dedicated Postgres service. A ten-minute sample near idle averaged 92 MB RAM and 0.001046 vCPU with about 87 MB stored. Applying [Railway usage rates](https://docs.railway.com/pricing/plans) gives roughly US$0.95 per month if sustained, before subscription, included credits, egress, backups or growth. This is an extrapolation. Include the runtime [secret](https://aws.amazon.com/secrets-manager/pricing/), API Gateway, Lambda, logs and transfer charges. Check the bills after the first week.
+The staging release store holds approximately 481 MB of APKs plus small packs. Meter storage, requests and data transfer separately using [S3](https://aws.amazon.com/s3/pricing/) and [CloudFront](https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/). Railway runs a dedicated Postgres service. A ten-minute sample near idle averaged 92 MB RAM and 0.001046 vCPU with about 87 MB stored. Applying [Railway usage rates](https://docs.railway.com/pricing/plans) gives roughly US$0.95 per month if sustained, before subscription, included credits, egress, backups or growth. This is an extrapolation. Include the runtime [secret](https://aws.amazon.com/secrets-manager/pricing/), API Gateway, Lambda, logs and transfer charges. Check the bills after the first week.
 
 The [price card](platform/pricing.ts) blocks paid requests when stale. Modelled transcription for four and five hours is A$4.07 and A$5.08 before retries, relay, hosting and tax. Automatic audio is disabled. See [assumptions and denominators](bench/README.md). The A$10 monthly ceiling applies to variable Guide and Live usage combined. Watch denied reservations, failed reconciliations, rejected content digests and elevated API errors. Disable paid routes on unexplained usage. Do not record questions, audio, signed links or tokens. The local report checks the most recent hour. There is no outbound alert subscription.

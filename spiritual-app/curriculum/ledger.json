@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.6.0",
-  "sha256": "f2411088afdfb4b9edc8b0c56b8cea1d50f7def56ff4f730a7ca83c67d3c8c81",
-  "contentCommit": "7b787d7888f07c305689fec4ab6792e2d03dfb62",
+  "version": "1.7.0",
+  "sha256": "8528a0dea88d733993a380c14bf236ba0cbe2b77e7bc4fec001c832c2e6082e8",
+  "contentCommit": "5a0aad96f7b77ebc61ac38d1d693d1106d146f02",
   "locales": [
     "en",
     "hi",
@@ -16,7 +16,7 @@
   ],
   "editorial": {
     "style": "owner approved sample",
-    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once. Pauris 32–38 and salok at 3848cef and ecd856f. Changes checked at ff10000, 780f558 and cc2228e, then complete unit rechecked at 7b787d7. All 1,914 questions passed 20 shuffles each."
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98. Pauris 12–19 reviewed at a277aec. Revisions verified at 70515b7 and db19171. Pauris 20–31 at 54e3b30, 144674c and d156443, revisions checked at 4f211e0, 012ae82 and adf8afc. Original 28 retained once. Pauris 32–38 and salok at 3848cef and ecd856f. Changes checked at ff10000, 780f558 and cc2228e, then complete unit rechecked at 7b787d7. All 1,914 Japji questions passed 20 shuffles each. First So Dar group reviewed at 20ef8ba and b06889b and revised at 7ae3636 and 6d05ac3. All 108 additional questions checked. Independent offline simulation of the full course at 5a0aad9."
   },
   "published": [
     {
@@ -74,6 +74,14 @@
       "build": 105,
       "objectives": 53,
       "variants": 636
+    },
+    {
+      "version": "1.7.0",
+      "sha256": "8528a0dea88d733993a380c14bf236ba0cbe2b77e7bc4fec001c832c2e6082e8",
+      "commit": "5a0aad96f7b77ebc61ac38d1d693d1106d146f02",
+      "build": 106,
+      "objectives": 56,
+      "variants": 672
     }
   ],
   "readable": [
@@ -1315,16 +1323,84 @@
       "variants": 12,
       "firstPublished": "1.6.0",
       "scope": "curriculum/closing/NOTES.md"
-    }
-  ],
-  "claims": [
+    },
     {
-      "branch": "task/creation",
-      "base": "3848cef",
-      "range": "group.4CW",
-      "state": "authoring"
+      "id": "sodar.1.opening",
+      "passage": "group.4CW",
+      "taught": [
+        "sg.8.GFAU",
+        "sg.8.LH7J",
+        "sg.8.3HXF",
+        "sg.8.GBW3"
+      ],
+      "structural": [
+        "sg.8.9ANB"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.7.0",
+      "scope": "curriculum/door/NOTES.md",
+      "assessedHeading": "sg.8.9ANB"
+    },
+    {
+      "id": "sodar.1.song",
+      "passage": "group.4CW",
+      "taught": [
+        "sg.8.J190",
+        "sg.8.012K",
+        "sg.8.NWQV",
+        "sg.8.BV0B",
+        "sg.8.0458",
+        "sg.9.7AGV",
+        "sg.9.8JZZ",
+        "sg.9.M1J8",
+        "sg.9.J64E",
+        "sg.9.WSFG",
+        "sg.9.AEML"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.7.0",
+      "scope": "curriculum/door/NOTES.md"
+    },
+    {
+      "id": "sodar.1",
+      "passage": "group.4CW",
+      "taught": [
+        "sg.9.S13U",
+        "sg.9.3407",
+        "sg.9.3MUK",
+        "sg.9.DG4Z",
+        "sg.9.52A7",
+        "sg.9.F8PK",
+        "sg.9.RMED",
+        "sg.9.K69L"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.7.0",
+      "scope": "curriculum/door/NOTES.md"
     }
   ],
+  "claims": [],
   "next": "sg.9.G9XC",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",

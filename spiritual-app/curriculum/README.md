@@ -1,4 +1,4 @@
-# Reviewing the Japji Sahib course
+# Reviewing the SoulStride course
 
 Run from `spiritual-app` with the lockfile dependencies installed.
 
@@ -20,6 +20,21 @@ The page renders the exact pack consumed by the app. [The release ledger](ledger
 | `japji.28` | `jp.292` | Read fellowship and mastery of one's mind together. Respond to a friend's win or a colleague's practical needs. | [The complementary lessons](yogis/NOTES.md) cover the surrounding lines without changing the identity of this one. |
 
 Each objective has 12 authored variants, at least two questions and one later recall. Reflections are optional and ungraded. The explanations and pronunciation aids are separate from the original wording. The Reader includes a separately attributed historical English translation on jp.292. See [source evidence](../sources/README.md).
+
+## Private publication history
+
+| Edition | New coverage | New objectives | New variants |
+|---|---|---:|---:|
+| 1.0.0 | Opening and original pauri 28 sample | 3 | 36 |
+| 1.1.0 | [Pauris 1–3](path/NOTES.md) | 5 | 60 |
+| 1.2.0 | [Pauris 4–7](path/NOTES.md) | 5 | 60 |
+| 1.3.0 | [Pauris 8–11](path/NOTES.md) | 4 | 48 |
+| 1.4.0 | [Pauris 12–15](assent/NOTES.md) and [16–19](creation/NOTES.md) | 11 | 132 |
+| 1.5.0 | [Pauris 20–23](bathing/NOTES.md), [24–27](wonder/NOTES.md), [28–31](yogis/NOTES.md), reusing the sample once | 15 | 180 |
+| 1.6.0 | [Pauris 32–35](realms/NOTES.md), [36–38 and closing salok](closing/NOTES.md) | 10 | 120 |
+| 1.7.0 | [So Dar, first shabad, Angs 8–9](door/NOTES.md) | 3 | 36 |
+
+This covers 409 consecutive source occurrences including headings, with distinct occurrences retained for the parallels between Japji pauri 27 and So Dar. Each profile studies selected themes in context. Line coverage does not imply a test of every word. The next assignment begins at `sg.9.G9XC`, the heading of `group.9UG`. Follow the [course source inventory](../sources/course-map/README.md) when planning compositions through the end of the group crossing Ang 100.
 
 ## Review and regressions
 
