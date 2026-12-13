@@ -38,12 +38,17 @@ function Story({v,...props}:ReadingProps&{v:Variant}){
 }
 
 // Reading ahead neither replaces a saved question nor awards completion.
-export function ReadAhead({previous,back,...props}:ReadingProps&{previous:string;back:()=>void}){
+export function ReadAhead({previous,back,...props}:ReadingProps&{previous:string[];back:()=>void}){
   const {t,p}=useUI();
   const v=variantFor(props.lesson,profile(props.s))!;
   return <>
     <Label>{t('Read ahead','आगे के पाठ की झलक','ਅਗਲੇ ਪਾਠ ਦੀ ਝਲਕ')}</Label>
-    <T size={15} color={p.soft}>{t('Practice opens after “'+previous+'”.','“'+previous+'” के बाद अभ्यास खुलेगा।','“'+previous+'” ਮਗਰੋਂ ਅਭਿਆਸ ਖੁੱਲ੍ਹੇਗਾ।')}</T>
+    {previous.length===1
+      ? <T size={15} color={p.soft}>{t('Practice opens after “'+previous[0]+'”.','“'+previous[0]+'” के बाद अभ्यास खुलेगा।','“'+previous[0]+'” ਮਗਰੋਂ ਅਭਿਆਸ ਖੁੱਲ੍ਹੇਗਾ।')}</T>
+      : <View style={{gap:4}}>
+        <T size={15} heavy color={p.soft}>{t('Finish these lessons to unlock practice','अभ्यास के लिए पहले ये पाठ पूरे करें','ਅਭਿਆਸ ਲਈ ਪਹਿਲਾਂ ਇਹ ਪਾਠ ਪੂਰੇ ਕਰੋ')}</T>
+        {previous.map((title,i)=><T key={i} size={15} color={p.soft}>• {title}</T>)}
+      </View>}
     <Story {...props} v={v}/>
     <Button id="back-to-path" secondary icon="arrow-back" action={back} label={t('Back to lessons','पाठों पर लौटें','ਪਾਠਾਂ ਵੱਲ ਮੁੜੋ')}/>
   </>;

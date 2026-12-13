@@ -1,4 +1,6 @@
 import type {Locale,Objective} from '../shared/v1';
+import {variantFor} from '../shared/v1';
+import {profile,type State} from './model';
 import {courseSections,sectionByPassage,sourceSections} from '../sources';
 import {sectionTitle} from '../sources/titles';
 
@@ -10,4 +12,10 @@ export function courseGroups(list:Objective[],lang:Locale){
     title:sectionTitle(id,String(sourceSections[id][0]))[lang],
     items:list.filter(o=>sectionByPassage.get(o.passageId)===id)
   })).filter(g=>g.items.length);
+}
+
+export function requiredTitles(list:Objective[],lesson:Objective,s:State){
+  const current=profile(s);
+  return lesson.prerequisites.filter(id=>!s.done[id])
+    .map(id=>variantFor(list.find(o=>o.id===id)!,current)!.title);
 }

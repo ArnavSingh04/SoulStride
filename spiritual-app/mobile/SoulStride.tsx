@@ -18,7 +18,7 @@ import {Routine} from './Planner';
 import {reconcile,listenReminders} from './reminders';
 import {clock,nextSlot} from './routine';
 import {corpus} from '../sources';
-import {courseGroups} from './sections';
+import {courseGroups,requiredTitles} from './sections';
 import notices from './font-notices.json';
 
 type Page='language'|'stage'|'course'|'home'|'learn'|'reader'|'settings'|'lesson'|'ahead'|'finished'|'line'|'notices'|'routine'|'live'|'guide';
@@ -54,7 +54,7 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const page=stack[stack.length-1];
   const [focus,setFocus]=useState<Target>();
   const [section,pickSection]=useState<number>();
-  const [ahead,preview]=useState<{id:string;previous:string}>();
+  const [ahead,preview]=useState<string>();
   const [denied,setDenied]=useState(false);
   const reminder=useRef<(id:string)=>void>(()=>{});
   const {ready,routine,locale}=s;
@@ -134,14 +134,13 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
   const row=(o:Objective,shortcut=false)=>{
     const v=variantFor(o,current)!;
     const active=s.step?.id===o.id;
-    const before=objective(o.prerequisites.find(k=>!s.done[k]));
-    const locked=before&&!s.done[o.id]&&!active;
+    const locked=!active&&!s.done[o.id]&&o.prerequisites.some(k=>!s.done[k]);
     const status=locked?t('Read ahead','झलक देखें','ਝਲਕ ਵੇਖੋ'):active?resume:due?.id===o.id?review:s.done[o.id]?doneText:'';
     return <Row key={(shortcut?'shortcut-':'')+o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],status].filter(Boolean).join(' · ')}
       chosen={active||(!shortcut&&o===featured)} right={locked?'eye-outline':'chevron-forward'}
       id={(shortcut?'recent-':'lesson-')+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
       action={()=>{
-        if(locked&&before){preview({id:o.id,previous:variantFor(before,current)!.title});go('ahead')}
+        if(locked){preview(o.id);go('ahead')}
         else launch(o,active?s.step!.review:due?.id===o.id);
       }}/>;
   };
@@ -214,8 +213,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
       </>;
       }
       case 'ahead':{
-        const view=objective(ahead?.id);
-        return view&&ahead?<ReadAhead s={s} lesson={view} previous={ahead.previous} read={open} back={pop}/>:null;
+        const view=objective(ahead);
+        return view?<ReadAhead s={s} lesson={view} previous={requiredTitles(list,view,s)} read={open} back={pop}/>:null;
       }
       case 'lesson':return lesson?<Lesson s={s} lesson={lesson} save={save} read={open}
         scroll={()=>setTimeout(()=>scroll.current?.scrollToEnd({animated:false}),120)}
