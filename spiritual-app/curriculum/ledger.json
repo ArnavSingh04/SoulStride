@@ -1584,5 +1584,1803 @@
     "japji.salok",
     "complete compositions through Ang 100",
     "complete SGGS through Ang 1430"
-  ]
+  ],
+  "courseV2": {
+    "schema": 2,
+    "version": "2.0.0",
+    "sha256": "563c9fb9360eac428d9a9a680d47501445ac6086e73163f2de5e12dde3757c2b",
+    "reviewDigest": "3098255173d0daa7fd13eb2704b510db5dc3ca6ad096aaf89030996c5e77bf6f",
+    "previous": null,
+    "next": "sg.12.EJU3",
+    "claims": [],
+    "published": [
+      {
+        "version": "2.0.0",
+        "sha256": "563c9fb9360eac428d9a9a680d47501445ac6086e73163f2de5e12dde3757c2b",
+        "reviewDigest": "3098255173d0daa7fd13eb2704b510db5dc3ca6ad096aaf89030996c5e77bf6f",
+        "commit": "17f6720075a433983a84d3f2f501cf73c035631c",
+        "build": 109,
+        "objectives": 70,
+        "variants": 840,
+        "distribution": "staging only, engineering fixture 109"
+      }
+    ],
+    "occurrences": 533,
+    "editorial": {
+      "scope": "curriculum/README.md",
+      "all": {
+        "questions": 2955,
+        "chance": 44.82,
+        "positions": {
+          "1": 1305,
+          "2": 1374,
+          "3": 276
+        },
+        "chars": {
+          "longest": 53.12,
+          "shortest": 36.19,
+          "uniqueLongest": 1461
+        },
+        "words": {
+          "longest": 52.97,
+          "shortest": 35.92,
+          "uniqueLongest": 1087
+        }
+      },
+      "application": {
+        "questions": 666,
+        "chance": 39.94,
+        "positions": {
+          "1": 261,
+          "2": 256,
+          "3": 149
+        },
+        "chars": {
+          "longest": 50.38,
+          "shortest": 28,
+          "uniqueLongest": 325
+        },
+        "words": {
+          "longest": 52,
+          "shortest": 27.45,
+          "uniqueLongest": 294
+        }
+      },
+      "nearFlags": 11,
+      "lengthFlags": 94
+    },
+    "objectives": [
+      {
+        "id": "japji.mool",
+        "passage": "japji.opening",
+        "lineIds": [
+          "jp.001"
+        ],
+        "scope": "ੴ, ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Other terms need study.",
+        "focus": "Read nirbhau and nirvair in relation to Ik Oankaar.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 51,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.0.0"
+      },
+      {
+        "id": "japji.time",
+        "passage": "japji.opening",
+        "lineIds": [
+          "jp.002",
+          "jp.003",
+          "jp.004"
+        ],
+        "structural": [
+          "jp.002"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Notice how repetition carries the same claim across four references to time.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.0.0"
+      },
+      {
+        "id": "japji.1.limits",
+        "passage": "japji.1",
+        "lineIds": [
+          "jp.005",
+          "jp.006",
+          "jp.007",
+          "jp.008"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Find the pattern that holds across different readings of sochai.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.1.0"
+      },
+      {
+        "id": "japji.1.walk",
+        "passage": "japji.1",
+        "lineIds": [
+          "jp.009",
+          "jp.010"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Read the move from asking how to becoming a person who lives truthfully.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 51,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.1.0"
+      },
+      {
+        "id": "japji.2",
+        "passage": "japji.2",
+        "lineIds": [
+          "jp.011",
+          "jp.012",
+          "jp.013",
+          "jp.014",
+          "jp.015",
+          "jp.016"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Distinguish living within Hukam from claiming to explain it fully.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 54,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.1.0"
+      },
+      {
+        "id": "japji.3.voices",
+        "passage": "japji.3",
+        "lineIds": [
+          "jp.017",
+          "jp.018",
+          "jp.019",
+          "jp.020",
+          "jp.021",
+          "jp.022",
+          "jp.023",
+          "jp.024"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "See how repetition brings praise of qualities and searching thought into one sequence.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.1.0"
+      },
+      {
+        "id": "japji.3.giving",
+        "passage": "japji.3",
+        "lineIds": [
+          "jp.025",
+          "jp.026",
+          "jp.027",
+          "jp.028",
+          "jp.029",
+          "jp.030"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Find the shift from the Giver to those receiving and back to Hukam.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.1.0"
+      },
+      {
+        "id": "japji.4",
+        "passage": "japji.4",
+        "lineIds": [
+          "jp.031",
+          "jp.032",
+          "jp.033",
+          "jp.034",
+          "jp.035",
+          "jp.036",
+          "jp.037"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Read the questions about gifts and speech in light of the Giver and grace.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.2.0"
+      },
+      {
+        "id": "japji.5.sing",
+        "passage": "japji.5",
+        "lineIds": [
+          "jp.038",
+          "jp.039",
+          "jp.040",
+          "jp.041",
+          "jp.042",
+          "jp.043"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Relate the opening negatives to the turn towards service and praise.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.2.0"
+      },
+      {
+        "id": "japji.5.giver",
+        "passage": "japji.5",
+        "lineIds": [
+          "jp.044",
+          "jp.045",
+          "jp.046",
+          "jp.047",
+          "jp.048"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Trace the movement from the Guru’s teaching to the limits of description.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.2.0"
+      },
+      {
+        "id": "japji.6",
+        "passage": "japji.6",
+        "lineIds": [
+          "jp.049",
+          "jp.050",
+          "jp.051",
+          "jp.052",
+          "jp.053"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Hear the question about pilgrimage without turning it into a rule about travel.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.2.0"
+      },
+      {
+        "id": "japji.7",
+        "passage": "japji.7",
+        "lineIds": [
+          "jp.054",
+          "jp.055",
+          "jp.056",
+          "jp.057",
+          "jp.058",
+          "jp.059",
+          "jp.060"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Trace how the pauri builds up reputation, overturns it and returns to the source of virtue.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.2.0"
+      },
+      {
+        "id": "japji.8",
+        "passage": "japji.8",
+        "lineIds": [
+          "jp.061",
+          "jp.062",
+          "jp.063",
+          "jp.064",
+          "jp.065",
+          "jp.066"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Follow the change from the vastness of creation to the hold of death.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.3.0"
+      },
+      {
+        "id": "japji.9",
+        "passage": "japji.9",
+        "lineIds": [
+          "jp.067",
+          "jp.068",
+          "jp.069",
+          "jp.070",
+          "jp.071",
+          "jp.072"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Trace the link between embodied practice and sacred learning.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.3.0"
+      },
+      {
+        "id": "japji.10",
+        "passage": "japji.10",
+        "lineIds": [
+          "jp.073",
+          "jp.074",
+          "jp.075",
+          "jp.076",
+          "jp.077",
+          "jp.078"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Read the bathing image alongside listening.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.3.0"
+      },
+      {
+        "id": "japji.11",
+        "passage": "japji.11",
+        "lineIds": [
+          "jp.079",
+          "jp.080",
+          "jp.081",
+          "jp.082",
+          "jp.083",
+          "jp.084"
+        ],
+        "scope": "curriculum/path/NOTES.md",
+        "focus": "Notice who appears on either side of a single line.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.3.0"
+      },
+      {
+        "id": "japji.12",
+        "passage": "japji.12",
+        "lineIds": [
+          "jp.085",
+          "jp.086",
+          "jp.087",
+          "jp.088",
+          "jp.089",
+          "jp.090"
+        ],
+        "scope": "curriculum/assent/NOTES.md",
+        "focus": "Distinguish taking Naam to heart from where it is known.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.13",
+        "passage": "japji.13",
+        "lineIds": [
+          "jp.091",
+          "jp.092",
+          "jp.093",
+          "jp.094",
+          "jp.095",
+          "jp.096"
+        ],
+        "scope": "curriculum/assent/NOTES.md",
+        "focus": "Trace the shift in scale without claiming every fact.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.14",
+        "passage": "japji.14",
+        "lineIds": [
+          "jp.097",
+          "jp.098",
+          "jp.099",
+          "jp.100",
+          "jp.101",
+          "jp.102"
+        ],
+        "scope": "curriculum/assent/NOTES.md",
+        "focus": "Trace path words to the relationship in the fourth line.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.15",
+        "passage": "japji.15",
+        "lineIds": [
+          "jp.103",
+          "jp.104",
+          "jp.105",
+          "jp.106",
+          "jp.107",
+          "jp.108"
+        ],
+        "scope": "curriculum/assent/NOTES.md",
+        "focus": "Identify this return of the refrain and its place after liberation.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.16.honour",
+        "passage": "japji.16",
+        "lineIds": [
+          "jp.109",
+          "jp.110",
+          "jp.111",
+          "jp.112",
+          "jp.113",
+          "jp.114"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Hear where the subject changes to the Creator’s works.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.16.support",
+        "passage": "japji.16",
+        "lineIds": [
+          "jp.115",
+          "jp.116",
+          "jp.117",
+          "jp.118",
+          "jp.119",
+          "jp.120"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Trace the question about support.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.16",
+        "passage": "japji.16",
+        "lineIds": [
+          "jp.121",
+          "jp.122",
+          "jp.123",
+          "jp.124",
+          "jp.125",
+          "jp.126",
+          "jp.127",
+          "jp.128",
+          "jp.129",
+          "jp.130",
+          "jp.131",
+          "jp.132"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Distinguish the Pen from the person attempting an account.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.17",
+        "passage": "japji.17",
+        "lineIds": [
+          "jp.133",
+          "jp.134",
+          "jp.135",
+          "jp.136",
+          "jp.137",
+          "jp.138",
+          "jp.139",
+          "jp.140",
+          "jp.141",
+          "jp.142",
+          "jp.143",
+          "jp.144"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Follow a pattern across an Ang boundary.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.18",
+        "passage": "japji.18",
+        "lineIds": [
+          "jp.145",
+          "jp.146",
+          "jp.147",
+          "jp.148",
+          "jp.149",
+          "jp.150",
+          "jp.151",
+          "jp.152",
+          "jp.153",
+          "jp.154",
+          "jp.155",
+          "jp.156"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Locate a change in the refrain.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.19.words",
+        "passage": "japji.19",
+        "lineIds": [
+          "jp.157",
+          "jp.158",
+          "jp.159",
+          "jp.160",
+          "jp.161",
+          "jp.162",
+          "jp.163",
+          "jp.164",
+          "jp.165"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Track the change from asankh to akharee.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.19",
+        "passage": "japji.19",
+        "lineIds": [
+          "jp.166",
+          "jp.167",
+          "jp.168",
+          "jp.169",
+          "jp.170",
+          "jp.171"
+        ],
+        "scope": "curriculum/creation/NOTES.md",
+        "focus": "Connect the reach of Naam with a limit on speech.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.4.0"
+      },
+      {
+        "id": "japji.20",
+        "passage": "japji.20",
+        "lineIds": [
+          "jp.172",
+          "jp.173",
+          "jp.174",
+          "jp.175",
+          "jp.176",
+          "jp.177",
+          "jp.178",
+          "jp.179",
+          "jp.180",
+          "jp.181"
+        ],
+        "scope": "curriculum/bathing/NOTES.md",
+        "focus": "Follow the turn from a garment to the mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.21",
+        "passage": "japji.21",
+        "lineIds": [
+          "jp.182",
+          "jp.183",
+          "jp.184",
+          "jp.185",
+          "jp.186",
+          "jp.187",
+          "jp.188",
+          "jp.189",
+          "jp.190",
+          "jp.191",
+          "jp.192",
+          "jp.193",
+          "jp.194",
+          "jp.195",
+          "jp.196",
+          "jp.197",
+          "jp.198",
+          "jp.199"
+        ],
+        "scope": "curriculum/bathing/NOTES.md",
+        "focus": "Follow the questions about creation to the one who knows.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.22",
+        "passage": "japji.22",
+        "lineIds": [
+          "jp.200",
+          "jp.201",
+          "jp.202",
+          "jp.203",
+          "jp.204"
+        ],
+        "scope": "curriculum/bathing/NOTES.md",
+        "focus": "Read the condition that comes before writing a complete account.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.23",
+        "passage": "japji.23",
+        "lineIds": [
+          "jp.205",
+          "jp.206",
+          "jp.207",
+          "jp.208"
+        ],
+        "scope": "curriculum/bathing/NOTES.md",
+        "focus": "Trace the change in scale across the last two lines.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.24",
+        "passage": "japji.24",
+        "lineIds": [
+          "jp.209",
+          "jp.210",
+          "jp.211",
+          "jp.212",
+          "jp.213",
+          "jp.214",
+          "jp.215",
+          "jp.216",
+          "jp.217",
+          "jp.218",
+          "jp.219",
+          "jp.220",
+          "jp.221",
+          "jp.222",
+          "jp.223",
+          "jp.224"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Trace the search for an outer limit.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.25",
+        "passage": "japji.25",
+        "lineIds": [
+          "jp.225",
+          "jp.226",
+          "jp.227",
+          "jp.228",
+          "jp.229",
+          "jp.230",
+          "jp.231",
+          "jp.232",
+          "jp.233",
+          "jp.234",
+          "jp.235",
+          "jp.236",
+          "jp.237",
+          "jp.238",
+          "jp.239",
+          "jp.240",
+          "jp.241"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Read the difficult turn from hunger to gift in its own voice.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.26.trade",
+        "passage": "japji.26",
+        "lineIds": [
+          "jp.242",
+          "jp.243",
+          "jp.244",
+          "jp.245",
+          "jp.246",
+          "jp.247",
+          "jp.248",
+          "jp.249",
+          "jp.250",
+          "jp.251"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Find the turn from a market to a court.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.26",
+        "passage": "japji.26",
+        "lineIds": [
+          "jp.252",
+          "jp.253",
+          "jp.254",
+          "jp.255",
+          "jp.256",
+          "jp.257",
+          "jp.258",
+          "jp.259",
+          "jp.260",
+          "jp.261",
+          "jp.262",
+          "jp.263",
+          "jp.264",
+          "jp.265",
+          "jp.266",
+          "jp.267"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Trace the move from named voices to countless possible speakers.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.27.song",
+        "passage": "japji.27",
+        "lineIds": [
+          "jp.268",
+          "jp.269",
+          "jp.270",
+          "jp.271",
+          "jp.272",
+          "jp.273",
+          "jp.274",
+          "jp.275",
+          "jp.276",
+          "jp.277",
+          "jp.278",
+          "jp.279",
+          "jp.280",
+          "jp.281",
+          "jp.282",
+          "jp.283"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Trace the widening scale of the song.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.27",
+        "passage": "japji.27",
+        "lineIds": [
+          "jp.284",
+          "jp.285",
+          "jp.286",
+          "jp.287",
+          "jp.288",
+          "jp.289"
+        ],
+        "scope": "curriculum/wonder/NOTES.md",
+        "focus": "Recognise who cannot be commanded.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.28.signs",
+        "passage": "japji.28",
+        "lineIds": [
+          "jp.290",
+          "jp.291"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Read the staff and trust as a pair.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.28",
+        "passage": "japji.28",
+        "lineIds": [
+          "jp.292"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Keep a friend in the circle when comparison starts.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.0.0"
+      },
+      {
+        "id": "japji.28.salute",
+        "passage": "japji.28",
+        "lineIds": [
+          "jp.293",
+          "jp.294"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Distinguish Aad and anaad in the closing line.",
+        "practice": [
+          "reading"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.29",
+        "passage": "japji.29",
+        "lineIds": [
+          "jp.295",
+          "jp.296",
+          "jp.297",
+          "jp.298",
+          "jp.299"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Read the reach of the sound beside the mention of powers.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.30",
+        "passage": "japji.30",
+        "lineIds": [
+          "jp.300",
+          "jp.301",
+          "jp.302",
+          "jp.303",
+          "jp.304",
+          "jp.305"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Follow who sees whom and why this evokes wonder.",
+        "practice": [
+          "reading"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.31",
+        "passage": "japji.31",
+        "lineIds": [
+          "jp.306",
+          "jp.307",
+          "jp.308",
+          "jp.309",
+          "jp.310",
+          "jp.311"
+        ],
+        "scope": "curriculum/yogis/NOTES.md",
+        "focus": "Read the words about giving once alongside the Creator’s watching.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.5.0"
+      },
+      {
+        "id": "japji.32",
+        "passage": "japji.32",
+        "lineIds": [
+          "jp.312",
+          "jp.313",
+          "jp.314",
+          "jp.315",
+          "jp.316"
+        ],
+        "scope": "curriculum/realms/NOTES.md",
+        "focus": "Trace a change of scale without turning the images into a formula.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.33",
+        "passage": "japji.33",
+        "lineIds": [
+          "jp.317",
+          "jp.318",
+          "jp.319",
+          "jp.320",
+          "jp.321",
+          "jp.322",
+          "jp.323",
+          "jp.324"
+        ],
+        "scope": "curriculum/realms/NOTES.md",
+        "focus": "Follow jor from knowledge to the source of power.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.34.earth",
+        "passage": "japji.34",
+        "lineIds": [
+          "jp.325",
+          "jp.326",
+          "jp.327",
+          "jp.328",
+          "jp.329"
+        ],
+        "scope": "curriculum/realms/NOTES.md",
+        "focus": "Track the repeated tis vich as the focus narrows.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.34",
+        "passage": "japji.34",
+        "lineIds": [
+          "jp.330",
+          "jp.331",
+          "jp.332",
+          "jp.333",
+          "jp.334",
+          "jp.335"
+        ],
+        "scope": "curriculum/realms/NOTES.md",
+        "focus": "Use neighbouring words to read karamee and karam.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.35",
+        "passage": "japji.35",
+        "lineIds": [
+          "jp.336",
+          "jp.337",
+          "jp.338",
+          "jp.339",
+          "jp.340",
+          "jp.341",
+          "jp.342",
+          "jp.343",
+          "jp.344",
+          "jp.345"
+        ],
+        "scope": "curriculum/realms/NOTES.md",
+        "focus": "Read the first line back towards pauri 34 and the next one forwards.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.36",
+        "passage": "japji.36",
+        "lineIds": [
+          "jp.346",
+          "jp.347",
+          "jp.348",
+          "jp.349",
+          "jp.350",
+          "jp.351",
+          "jp.352",
+          "jp.353"
+        ],
+        "scope": "curriculum/closing/NOTES.md",
+        "focus": "Read the pause about what words cannot convey.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.37.grace",
+        "passage": "japji.37",
+        "lineIds": [
+          "jp.354",
+          "jp.355",
+          "jp.356",
+          "jp.357",
+          "jp.358",
+          "jp.359",
+          "jp.360",
+          "jp.361",
+          "jp.362",
+          "jp.363"
+        ],
+        "scope": "curriculum/closing/NOTES.md",
+        "focus": "Distinguish the presence described from the appearance we cannot capture.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.37",
+        "passage": "japji.37",
+        "lineIds": [
+          "jp.364",
+          "jp.365",
+          "jp.366",
+          "jp.367",
+          "jp.368",
+          "jp.369",
+          "jp.370",
+          "jp.371"
+        ],
+        "scope": "curriculum/closing/NOTES.md",
+        "focus": "Hear the relationship between Hukam and action.",
+        "practice": [
+          "reading"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.38",
+        "passage": "japji.38",
+        "lineIds": [
+          "jp.372",
+          "jp.373",
+          "jp.374",
+          "jp.375",
+          "jp.376",
+          "jp.377",
+          "jp.378"
+        ],
+        "scope": "curriculum/closing/NOTES.md",
+        "focus": "Read the workshop as an image of inner formation.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "japji.salok",
+        "passage": "japji.salok",
+        "lineIds": [
+          "jp.379",
+          "jp.380",
+          "jp.381",
+          "jp.382",
+          "jp.383",
+          "jp.384",
+          "jp.385"
+        ],
+        "structural": [
+          "jp.379"
+        ],
+        "scope": "curriculum/closing/NOTES.md",
+        "focus": "Read near and far alongside each person’s actions.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 27,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.6.0"
+      },
+      {
+        "id": "sodar.1.opening",
+        "passage": "group.4CW",
+        "lineIds": [
+          "sg.8.9ANB",
+          "sg.8.GFAU",
+          "sg.8.LH7J",
+          "sg.8.3HXF",
+          "sg.8.GBW3"
+        ],
+        "structural": [
+          "sg.8.9ANB",
+          "sg.8.GFAU"
+        ],
+        "rahau": [],
+        "scope": "curriculum/door/NOTES.md",
+        "focus": "Distinguish the heading, invocation and opening question.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.7.0"
+      },
+      {
+        "id": "sodar.1.song",
+        "passage": "group.4CW",
+        "lineIds": [
+          "sg.8.J190",
+          "sg.8.012K",
+          "sg.8.NWQV",
+          "sg.8.BV0B",
+          "sg.8.0458",
+          "sg.9.7AGV",
+          "sg.9.8JZZ",
+          "sg.9.M1J8",
+          "sg.9.J64E",
+          "sg.9.WSFG",
+          "sg.9.AEML"
+        ],
+        "structural": [],
+        "rahau": [],
+        "scope": "curriculum/door/NOTES.md",
+        "focus": "Use the local wording to distinguish this list from Japji pauri 27.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.7.0"
+      },
+      {
+        "id": "sodar.1",
+        "passage": "group.4CW",
+        "lineIds": [
+          "sg.9.S13U",
+          "sg.9.3407",
+          "sg.9.3MUK",
+          "sg.9.DG4Z",
+          "sg.9.52A7",
+          "sg.9.F8PK",
+          "sg.9.RMED",
+          "sg.9.K69L"
+        ],
+        "structural": [],
+        "rahau": [],
+        "scope": "curriculum/door/NOTES.md",
+        "focus": "Follow the reordered address and distinguish the ending from Japji 27.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.7.0"
+      },
+      {
+        "id": "sodar.2.opening",
+        "passage": "group.9UG",
+        "lineIds": [
+          "sg.9.G9XC",
+          "sg.9.6K1B",
+          "sg.9.JP9V",
+          "sg.9.H5HB",
+          "sg.9.SVR1",
+          "sg.9.WL9H",
+          "sg.9.AX53",
+          "sg.9.WC54",
+          "sg.9.TXLX",
+          "sg.9.YVTH",
+          "sg.9.M65L"
+        ],
+        "structural": [
+          "sg.9.G9XC"
+        ],
+        "rahau": [
+          "sg.9.AX53"
+        ],
+        "scope": "curriculum/measure/NOTES.md",
+        "focus": "Read the two uses of mil in light of the closing line of stanza two.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sodar.2",
+        "passage": "group.9UG",
+        "lineIds": [
+          "sg.9.F7WM",
+          "sg.9.M6TF",
+          "sg.9.T68Y",
+          "sg.9.0UHE",
+          "sg.9.36YB",
+          "sg.9.Q5BK",
+          "sg.9.3N6N",
+          "sg.9.R8CU"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.9.AX53"
+        ],
+        "scope": "curriculum/measure/NOTES.md",
+        "focus": "Recognise disciplined practice and dependence on the One in the same stanza.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sodar.3.opening",
+        "passage": "group.SPX",
+        "lineIds": [
+          "sg.9.5ZH5",
+          "sg.9.W829",
+          "sg.9.J2BJ",
+          "sg.9.15PS",
+          "sg.9.S8J4",
+          "sg.9.2SET",
+          "sg.9.9T2G"
+        ],
+        "structural": [
+          "sg.9.5ZH5"
+        ],
+        "rahau": [
+          "sg.9.9T2G"
+        ],
+        "scope": "curriculum/hunger/NOTES.md",
+        "focus": "Read the question to Mother and the words about the True One as a pair.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sodar.3",
+        "passage": "group.SPX",
+        "lineIds": [
+          "sg.9.ZMHE",
+          "sg.9.3PAD",
+          "sg.9.TM30",
+          "sg.9.6VZM",
+          "sg.9.D3SF",
+          "sg.9.JCB0",
+          "sg.9.KSKR",
+          "sg.9.DEKT",
+          "sg.9.KAQZ",
+          "sg.10.CSBR",
+          "sg.10.PH3Z",
+          "sg.10.ZTUC"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.9.9T2G"
+        ],
+        "scope": "curriculum/hunger/NOTES.md",
+        "focus": "Trace the concern about forgetting from the refrain into the closing warning.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 24,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sodar.4",
+        "passage": "group.DYZ",
+        "lineIds": [
+          "sg.10.LMBS",
+          "sg.10.2TNR",
+          "sg.10.NRC0",
+          "sg.10.6C6N",
+          "sg.10.V7G9",
+          "sg.10.QEHF",
+          "sg.10.TZFJ",
+          "sg.10.J5YR",
+          "sg.10.3B06",
+          "sg.10.4174",
+          "sg.10.H5GP"
+        ],
+        "structural": [
+          "sg.10.LMBS"
+        ],
+        "rahau": [
+          "sg.10.V7G9"
+        ],
+        "scope": "curriculum/companion/NOTES.md",
+        "focus": "Read both lines of the refrain to distinguish the friend addressed from the companion named.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 36,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sodar.5",
+        "passage": "group.38V",
+        "lineIds": [
+          "sg.10.9P2F",
+          "sg.10.5PF1",
+          "sg.10.ZH72",
+          "sg.10.C143",
+          "sg.10.WQNK",
+          "sg.10.7L0M",
+          "sg.10.HJQL",
+          "sg.10.TYVV",
+          "sg.10.59FL",
+          "sg.10.F2Z9",
+          "sg.10.URFH"
+        ],
+        "structural": [
+          "sg.10.9P2F"
+        ],
+        "rahau": [
+          "sg.10.WQNK"
+        ],
+        "scope": "curriculum/care/NOTES.md",
+        "focus": "Distinguish a useful next step from going over the same worry again.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "1.8.0"
+      },
+      {
+        "id": "sopurakh.1",
+        "passage": "group.823",
+        "lineIds": [
+          "sg.10.5Z1H",
+          "sg.10.XLBA",
+          "sg.10.546S",
+          "sg.10.7A3W",
+          "sg.10.R0RP",
+          "sg.10.Y4GD",
+          "sg.10.RSG2"
+        ],
+        "structural": [
+          "sg.10.5Z1H",
+          "sg.10.XLBA"
+        ],
+        "rahau": [],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Trace who is included when “all” returns.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.1.service",
+        "passage": "group.823",
+        "lineIds": [
+          "sg.11.19B9",
+          "sg.11.L2H2",
+          "sg.11.VYNS",
+          "sg.11.RBRY",
+          "sg.11.J3TN"
+        ],
+        "structural": [],
+        "rahau": [],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Read the contrast between giving and asking in light of the One in every heart.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.1.fear",
+        "passage": "group.823",
+        "lineIds": [
+          "sg.11.WA39",
+          "sg.11.WXAW",
+          "sg.11.E68A",
+          "sg.11.AZ2A",
+          "sg.11.ZPJH"
+        ],
+        "structural": [],
+        "rahau": [],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Follow the movement from the Fearless One to the release of fear.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.1.praise",
+        "passage": "group.823",
+        "lineIds": [
+          "sg.11.BWH4",
+          "sg.11.BZ3S",
+          "sg.11.20JR",
+          "sg.11.VPRV",
+          "sg.11.EG5N",
+          "sg.11.DREX",
+          "sg.11.X5GM",
+          "sg.11.XMW3",
+          "sg.11.Z23M",
+          "sg.11.GMYB"
+        ],
+        "structural": [],
+        "rahau": [],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Follow a long list of practices to its ending in praise.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.2",
+        "passage": "group.8GT",
+        "lineIds": [
+          "sg.11.PU4S",
+          "sg.11.GWN2",
+          "sg.11.J4VD",
+          "sg.11.2Q5J",
+          "sg.11.QNAM",
+          "sg.11.118H",
+          "sg.11.WPW0"
+        ],
+        "structural": [
+          "sg.11.PU4S"
+        ],
+        "rahau": [
+          "sg.11.J4VD"
+        ],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Hear the refrain about receiving before reading the image of a jewel.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.2.river",
+        "passage": "group.8GT",
+        "lineIds": [
+          "sg.11.VSZM",
+          "sg.11.ZRNB",
+          "sg.11.X4LD",
+          "sg.11.R647",
+          "sg.11.FPYB",
+          "sg.11.7906",
+          "sg.11.D9TJ",
+          "sg.11.N8TZ",
+          "sg.12.XXG7",
+          "sg.12.FB8H",
+          "sg.12.C9G1",
+          "sg.12.V9GC"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.11.J4VD"
+        ],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Keep separation and meeting inside the picture of one river.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.3",
+        "passage": "group.JHX",
+        "lineIds": [
+          "sg.12.QMNP",
+          "sg.12.C1M8",
+          "sg.12.3BMK",
+          "sg.12.DM2A",
+          "sg.12.35VY",
+          "sg.12.PBVU",
+          "sg.12.A1MY"
+        ],
+        "structural": [
+          "sg.12.QMNP"
+        ],
+        "rahau": [
+          "sg.12.35VY"
+        ],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Notice how a picture of being stuck becomes a question to one’s own mind.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      },
+      {
+        "id": "sopurakh.4",
+        "passage": "group.919",
+        "lineIds": [
+          "sg.12.YTAK",
+          "sg.12.Y2GA",
+          "sg.12.4RGG",
+          "sg.12.QSEF",
+          "sg.12.6LJU",
+          "sg.12.RZ95",
+          "sg.12.9108",
+          "sg.12.17FB",
+          "sg.12.FHZR",
+          "sg.12.BMYR",
+          "sg.12.9B0E"
+        ],
+        "structural": [
+          "sg.12.YTAK"
+        ],
+        "rahau": [
+          "sg.12.9108"
+        ],
+        "scope": "curriculum/sopurakh/NOTES.md",
+        "focus": "Hold together the urgency of this opportunity and the humility of the closing request.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.0.0"
+      }
+    ],
+    "contentCommit": "17f6720075a433983a84d3f2f501cf73c035631c"
+  }
 }
