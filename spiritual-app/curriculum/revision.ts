@@ -13,6 +13,7 @@ import {measure} from './v2/measure';
 import {limits} from './v2/limits';
 import {symbols} from './v2/symbols';
 import {scales} from './v2/scales';
+import {craft} from './v2/craft';
 import {paper} from './v2/paper';
 import {turning} from './v2/turning';
 import {sopurakh} from './sopurakh';
@@ -20,7 +21,7 @@ import {sohila} from './sohila';
 
 // Authoring boundary. Build the new course from immutable 1.8.0 learning
 // identities. Neither archived pack bytes nor downloaded lessons are mutated.
-const studies:Record<string,Study>={...opening,...walk,...turning,...singing,...listening,...trust,...widening,...countless,...measure,...limits,...symbols,...scales,'japji.12':paper};
+const studies:Record<string,Study>={...opening,...walk,...turning,...singing,...listening,...trust,...widening,...countless,...measure,...limits,...symbols,...scales,...craft,'japji.12':paper};
 
 function edition(o:Objective,old:Variant):LessonVariant {
   if(o.id==='japji.28')return fellowship(o,old);
