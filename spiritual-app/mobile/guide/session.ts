@@ -34,3 +34,17 @@ export async function setPointer(s:Session,locale:Locale,saved?:Saved){
   if(saved)return SecureStore.setItemAsync(pointer(s,locale),JSON.stringify({...saved,base:apiBase}),options);
   await SecureStore.deleteItemAsync(pointer(s,locale),options);
 }
+
+const draftKey=(s:Session)=>key+'.draft.'+s.subject;
+let writing=Promise.resolve();
+export async function readDraft(s:Session){
+  if(s.managed)return '';
+  await writing;
+  return (await SecureStore.getItemAsync(draftKey(s),options)??'').slice(0,750);
+}
+export function writeDraft(s:Session,text:string){
+  if(s.managed)return Promise.resolve();
+  writing=writing.catch(()=>{}).then(()=>text?
+    SecureStore.setItemAsync(draftKey(s),text.slice(0,750),options):SecureStore.deleteItemAsync(draftKey(s),options));
+  return writing;
+}

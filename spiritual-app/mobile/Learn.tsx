@@ -1,0 +1,174 @@
+import React,{useEffect,useMemo,useRef,useState} from 'react';
+import {FlatList,Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
+import Svg,{Path} from 'react-native-svg';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import type {Entry} from '../shared/v2';
+import {starter} from '../shared/v2';
+import type {State} from './model';
+import {available,pathway,recommend,strandTitle,theme,titleForLesson,unmet,type Plan} from './learning';
+import {Bar,Link,type Save} from './Controls';
+import {Divider,Field,Item,Sheet,Tool} from './reader/controls';
+import {Valley} from './Art';
+import {Button,Chip,T,useUI,type Icon} from './ui';
+
+type Props={s:State;save:Save;entries:Entry[];today:string;study:(p:Plan)=>void;read:(entry:Entry)=>void;active:boolean};
+function Picker({entries,s,choose,focus,close,linear,change}:{entries:Entry[];s:State;choose:(strand?:string)=>void;focus:(e:Entry)=>void;close:()=>void;linear:boolean;change:()=>void}){
+  const {p,t,lang}=useUI();
+  const [query,type]=useState('');
+  const [by,mode]=useState<'book'|'part'|'theme'>('book');
+  const [topic,filter]=useState<string>();
+  const names:Record<string,string>={
+    listen:t('Listening','सुनना','ਸੁਣਨਾ'),trust:t('Trust','भरोसा','ਭਰੋਸਾ'),belong:t('Belonging','अपनापन','ਅਪਣੱਤ'),
+    praise:t('Praise','स्तुति','ਸਿਫ਼ਤ'),wonder:t('Wonder','विस्मय','ਅਸਚਰਜ'),practice:t('Daily practice','रोज़ का अभ्यास','ਰੋਜ਼ ਦਾ ਅਭਿਆਸ')
+  };
+  const search=query.trim().toLowerCase();
+  const source=entries.filter(e=>(!topic||theme(e)===topic)&&(!search||[titleForLesson(e,s),e.chapter[lang],names[theme(e)]].some(v=>v.toLowerCase().includes(search))));
+  const list=search||topic?source:[...new Map([...source].reverse().map(e=>[by==='book'?e.strand:by==='part'?e.passageId:theme(e),e])).values()].reverse().sort((a,b)=>a.order-b.order);
+  const q=t('Find a story or unit','कहानी या इकाई खोजें','ਕਹਾਣੀ ਜਾਂ ਇਕਾਈ ਲੱਭੋ');
+  return <Sheet expanded title={t('Choose what to study','क्या सीखना है चुनें','ਕੀ ਸਿੱਖਣਾ ਹੈ ਚੁਣੋ')} close={close}>
+    <View style={{gap:8,paddingHorizontal:16,paddingBottom:6}}>
+      <Field testID="path-search" accessibilityLabel={q} placeholder={q} value={query} onChangeText={type} maxLength={160}/>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{gap:7}}>
+        {([['book',t('Composition','रचना','ਰਚਨਾ')],['part',t('Unit','इकाई','ਇਕਾਈ')],['theme',t('Theme','विषय','ਵਿਸ਼ਾ')]] as const)
+          .map(([key,name])=><Chip key={key} id={'by-'+key} chosen={by===key&&!topic} action={()=>{mode(key);filter(undefined);type('')}} label={name}/>)}
+      </ScrollView>
+      {topic&&<Link label={names[topic]} icon="arrow-back" action={()=>filter(undefined)}/>}
+    </View>
+    <FlatList keyboardShouldPersistTaps="handled" data={list} keyExtractor={e=>e.id} ItemSeparatorComponent={()=> <Divider/>}
+      ListHeaderComponent={!search&&!topic&&by==='book'?<Item id="all-strands" selected={!s.strand} icon="trail-sign-outline" onPress={()=>choose()}
+        label={t('Main journey','मुख्य यात्रा','ਮੁੱਖ ਸਫ਼ਰ')}/>:null}
+      ListEmptyComponent={<View style={{padding:20}}><T>{t('No stories found. Try a different word.','दूसरे शब्द से खोजें।','ਹੋਰ ਲਫ਼ਜ਼ ਨਾਲ ਲੱਭੋ।')}</T></View>}
+      renderItem={({item:e,index})=>{
+        if(search||topic)return <Item id={'found-'+index} label={titleForLesson(e,s)} detail={e.chapter[lang]} onPress={()=>focus(e)}/>;
+        if(by==='theme')return <Item id={'topic-'+theme(e)} label={names[theme(e)]} onPress={()=>filter(theme(e))}/>;
+        if(by==='part')return <Item id={'part-'+index} label={e.chapter[lang]} detail={titleForLesson(e,s)} onPress={()=>focus(e)}/>;
+        const group=entries.filter(x=>x.strand===e.strand);
+        return <Item id={'strand-'+e.strand} label={strandTitle(e,lang)} selected={s.strand===e.strand}
+          onPress={()=>choose(e.strand)} detail={group.filter(x=>s.done[x.id]).length+' / '+group.length}/>;
+      }}/>
+    <Divider/>
+    <Item id="linear" onPress={change} icon={linear?'git-branch-outline':'list-outline'} label={linear?t('Show the winding path','घुमावदार रास्ता दिखाएँ','ਮੋੜਾਂ ਵਾਲਾ ਰਾਹ ਵੇਖੋ'):t('Show as a list','सूची में देखें','ਸੂਚੀ ਵਿਚ ਵੇਖੋ')}/>
+  </Sheet>;
+}
+const bends=[.245,.355,.585,.735,.665,.435,.225,.18];
+const bend=(i:number)=>bends[(i+bends.length)%bends.length];
+function River({x,start,end,y,width,done,before}:{x:number;start:number;end:number;y:number;width:number;done:boolean;before:boolean}){
+  const {p}=useUI();
+  const h=y/2;
+  return <View style={{position:'absolute',top:0,left:0}} pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants">
+    <Svg height={y+1} width={width}>
+      <Path d={'M'+start+' -1 C '+(2*x+start)/3+' '+h*.42+' '+x+' '+h*.57+' '+x+' '+h}
+        fill="none" stroke={before?p.action:p.edge} strokeWidth={before?7:9} strokeLinecap="round"/>
+      <Path d={'M'+x+' '+h+' C '+x+' '+h*1.43+' '+(2*x+end)/3+' '+h*1.58+' '+end+' '+(y+1)}
+        fill="none" stroke={done?p.action:p.edge} strokeWidth={done?7:9} strokeLinecap="round"/>
+    </Svg>
+  </View>;
+}
+export function Learn({s,save,entries,today,study,read,active}:Props){
+  const {p,t,lang,learn,next}=useUI();
+  const {width,fontScale}=useWindowDimensions();
+  const [actual,resized]=useState(width);
+  const [picker,toggle]=useState(false);
+  const [preview,peek]=useState<Entry>();
+  const [distant,setDistant]=useState(false);
+  const list=useRef<FlatList<Entry>>(null);
+  const strand=s.strand&&entries.some(e=>e.strand===s.strand)?s.strand:undefined;
+  const path=useMemo(()=>pathway(entries,strand),[entries,strand]);
+  const plan=recommend(s,entries,strand,today);
+  const current=Math.max(0,path.indexOf(plan.entry));
+  const complete=path.filter(e=>s.done[e.id]).length;
+  const linear=!!s.linear||actual/fontScale<290;
+  const rhythm=linear?Math.round(46+65*fontScale):Math.round(34+70*fontScale);
+  const first=Math.max(0,current-1);
+  const more=t('Choose what to study','क्या सीखना है चुनें','ਕੀ ਸਿੱਖਣਾ ਹੈ ਚੁਣੋ');
+  const home=t('Back to current','अभी वाले पाठ पर','ਮੌਜੂਦਾ ਪਾਠ ਵੱਲ');
+  const go=(i:number)=>list.current?.scrollToOffset({offset:Math.max(0,i-1)*rhythm,animated:false});
+  const previous=useRef(current);
+  useEffect(()=>{
+    if(previous.current===current||!active)return;
+    previous.current=current;
+    list.current?.scrollToOffset({offset:first*rhythm,animated:false});
+  },[active,current,first,rhythm]);
+  const status=plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):
+    plan.again?t('Practise','अभ्यास करें','ਅਭਿਆਸ ਕਰੋ'):next;
+  const view=(e:Entry)=>{
+    if(e===plan.entry){study(plan);return}
+    if(s.done[e.id]||!available(s,entries,e))peek(e);
+    else study({entry:e,review:false,resume:!!s.parked?.[e.id+'/study'],again:false});
+  };
+  const choose=async(chosen?:string)=>{
+    if(await save({...s,strand:chosen})){toggle(false);setDistant(false);if(chosen===strand)go(current)}
+  };
+  const row=({item:e,index:i}:{item:Entry;index:number})=>{
+    const done=!!s.done[e.id],here=i===current,open=available(s,entries,e);
+    const last=i===path.length-1||path[i+1].strand!==e.strand||i>0&&i%6===0;
+    const x=linear?32:actual*bend(i);
+    const right=x<actual*.5;
+    const start=(x+actual*bend(i-1))/2,end=(x+actual*bend(i+1))/2;
+    const title=titleForLesson(e,s);
+    const label=here?status:done?t('Completed','पूरा','ਪੂਰਾ'):open?t('Start','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):t('Preview','झलक','ਝਲਕ');
+    const icon:Icon=here?(plan.review?'refresh':'play'):done?'checkmark':open?'play-outline':last?'flag-outline':'lock-closed-outline';
+    const size=linear?46:here?68:54;
+    const fill=here?p.action:done?p.mint:p.card;
+    const color=here?p.on:done||open?p.action:p.soft;
+    const limit=linear?68:x+size/2+12;
+    const cap=linear?0:actual-x+size/2+12;
+    const illustration=(!i||path[i-1].strand!==e.strand)&&!linear&&!here&&fontScale<=1.07;
+    return <Pressable testID={'node-'+i} onPress={()=>view(e)} accessibilityLabel={[label,title,e.chapter[lang]].join('. ')}
+      accessibilityRole="button" accessibilityState={{selected:here}}
+      style={({pressed})=>({height:rhythm,justifyContent:'center',backgroundColor:pressed?p.mint:'transparent'})}>
+      {!linear?<River width={actual} x={x} start={i?start:x} end={end} y={rhythm} done={done} before={!!i&&!!s.done[path[i-1].id]}/>:
+        <View style={{position:'absolute',left:32,top:0,bottom:0,width:3,backgroundColor:p.edge}}/>}
+      <View style={{position:'absolute',left:x-size/2,width:size,height:size,borderRadius:size/2,justifyContent:'center',alignItems:'center',
+        backgroundColor:fill,borderWidth:here?4:2,borderColor:here?p.amber:done||open?p.action:p.edge}}>
+        <Ionicons name={icon} color={color} size={here?27:23}/>
+      </View>
+      <View style={{marginLeft:right?limit:14,marginRight:right?14:cap,alignItems:right?'flex-start':'flex-end',gap:3}}>
+        {(here||done)&&<T size={13} heavy color={p.action}>{label}</T>}
+        <T size={here?16:14} heavy={here||done||open} color={open?p.ink:p.soft} linespace={1.32}
+          style={{textAlign:right?'left':'right'}}>{title}</T>
+      </View>
+      {illustration&&x>105&&x<actual-105&&<View style={{position:'absolute',left:right?8:actual-72}}><Valley width={56}/></View>}
+    </Pressable>;
+  };
+  const required=preview?unmet(s,entries,preview):[];
+  const accessible=preview&&!required.length;
+  const done=preview&&!!s.done[preview.id];
+  return <View style={{flex:1}} onLayout={e=>resized(e.nativeEvent.layout.width)}>
+    <Bar title={learn}>
+      {distant&&<Tool id="current" icon="locate-outline" label={home} onPress={()=>go(current)}/>}
+      <Tool id="choose-study" icon="options-outline" label={more} onPress={()=>toggle(true)}/>
+    </Bar>
+    <Pressable testID="unit" accessibilityRole="button" accessibilityLabel={more+' · '+plan.entry.chapter[lang]}
+      onPress={()=>toggle(true)} style={{paddingVertical:9,paddingHorizontal:14,marginHorizontal:16,backgroundColor:p.mint,borderRadius:15,gap:5}}>
+      <View style={{flexDirection:'row',gap:8,alignItems:'center'}}>
+        <View style={{flex:1}}><T heavy size={16}>{plan.entry.id===starter?t('A first step · Japji Sahib','पहली शुरुआत · जपुजी साहिब','ਪਹਿਲਾ ਕਦਮ · ਜਪੁਜੀ ਸਾਹਿਬ'):plan.entry.chapter[lang]}</T></View>
+        <T size={14} color={p.action} heavy>{complete} / {path.length}</T>
+        <Ionicons name="chevron-down" size={17} color={p.action}/>
+      </View>
+      <View style={{height:4,borderRadius:4,backgroundColor:p.card}}><View style={{width:(complete/path.length*100+'%') as `${number}%`,height:4,borderRadius:4,backgroundColor:p.action}}/></View>
+    </Pressable>
+    <FlatList ref={list} key={[strand,linear,actual,rhythm].join('-')} data={path} keyExtractor={e=>e.id} testID="journey"
+      renderItem={row} initialNumToRender={9} maxToRenderPerBatch={9} windowSize={7} initialScrollIndex={first}
+      getItemLayout={(_,index)=>({length:rhythm,offset:rhythm*index,index})}
+      onScroll={({nativeEvent:e})=>{const y=e.contentOffset.y;setDistant(current*rhythm<y-rhythm*.5||current*rhythm>y+e.layoutMeasurement.height-rhythm*.5)}}
+      scrollEventThrottle={100} ListFooterComponent={<View style={{height:rhythm+80}}/>}/>
+    <View style={{paddingHorizontal:16,paddingTop:8,paddingBottom:10,borderTopWidth:1,borderColor:p.edge}}>
+      {distant?<Button id="return-current" secondary icon="locate-outline" action={()=>go(current)} label={home}/>:
+        <Button id="learn-continue" label={status} action={()=>study(plan)}/>}
+    </View>
+    {picker&&<Picker s={s} entries={entries} choose={v=>void choose(v)} linear={!!s.linear}
+      change={()=>{void save({...s,linear:!s.linear});toggle(false)}} focus={e=>{toggle(false);peek(e)}} close={()=>toggle(false)}/>}
+    {preview&&<Sheet title={preview.chapter[lang]} close={()=>peek(undefined)}>
+      <ScrollView contentContainerStyle={{paddingHorizontal:18,paddingBottom:20,gap:12}}>
+        <T heading size={20}>{titleForLesson(preview,s)}</T>
+        {!accessible&&!done&&<><T color={p.soft}>{t('First, finish','पहले ये पूरे करें','ਪਹਿਲਾਂ ਇਹ ਪੂਰੇ ਕਰੋ')}</T>
+          {required.map(e=><Item key={e.id} label={titleForLesson(e,s)} icon="lock-open-outline" onPress={()=>{peek(undefined);view(e)}}/>)}</>}
+        <Link id="preview-source" icon="book-outline" action={()=>{peek(undefined);read(preview)}} label={t('Read the passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ')}/>
+        {(accessible||done)&&<Button id="preview-start" action={()=>{peek(undefined);study({entry:preview,review:false,again:!!done,resume:false})}}
+          label={done?t('Revisit this story','कहानी फिर देखें','ਕਹਾਣੀ ਫੇਰ ਵੇਖੋ'):t('Start lesson','पाठ शुरू करें','ਸਬਕ ਸ਼ੁਰੂ ਕਰੋ')}/>}
+        <Button id="view-strand" secondary label={strandTitle(preview,lang)} action={()=>{void choose(preview.strand);peek(undefined)}}/>
+      </ScrollView>
+    </Sheet>}
+  </View>;
+}

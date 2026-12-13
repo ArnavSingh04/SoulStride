@@ -1,4 +1,6 @@
 import { eligible, type Budget, type GuideRequest, type Line, type ProgressEvent } from '../../shared/v1';
+import type {Repeat} from '../model';
+import {ensureAng} from '../../sources/pages';
 import { corpus } from '../../sources';
 import { lineById, searchKey, searchLines } from '../../sources/reader';
 
@@ -72,7 +74,7 @@ export function reply(v:unknown,question:string,scope:Scope) {
 
 export function makeClient(base:string,transport:typeof fetch) {
   const endpoint=baseAddress(base);
-  async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string) {
+  async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string,abort?:AbortSignal) {
     check(endpoint,'offline');
     const headers:Record<string,string>={Accept:'application/json'};
     if(session){
@@ -82,7 +84,10 @@ export function makeClient(base:string,transport:typeof fetch) {
     if(claim!==undefined){check(uuid(claim));headers['x-guest-claim']=claim}
     if(data)headers['Content-Type']='application/json';
     const controller=new AbortController();
-    const timer=setTimeout(()=>controller.abort(),path==='/v1/guide'?18000:9000);
+    const cancel=()=>controller.abort();
+    if(abort?.aborted)cancel();
+    abort?.addEventListener('abort',cancel);
+    const timer=setTimeout(()=>controller.abort(),path.endsWith('/guide')?27000:10000);
     try{
       const response=await transport(endpoint+path,{method,headers,body:data?JSON.stringify(data):undefined,
         signal:controller.signal,redirect:'error',credentials:'omit',cache:'no-store'});
@@ -96,7 +101,7 @@ export function makeClient(base:string,transport:typeof fetch) {
     }catch(error){
       if(error instanceof GuideError)throw error;
       throw new GuideError(controller.signal.aborted?'timeout':error instanceof SyntaxError?'unavailable':'offline');
-    }finally{clearTimeout(timer)}
+    }finally{clearTimeout(timer);abort?.removeEventListener('abort',cancel)}
   }
   return {
     async signIn(invite:string) {
@@ -113,6 +118,45 @@ export function makeClient(base:string,transport:typeof fetch) {
         all=v.events.map(progress);
       }
       return all;
+    },
+    async repeats(s:Session,reviews:Repeat[],claim?:string){
+      let all:Repeat[]=[];
+      for(let i=0;i<Math.max(1,reviews.length);i+=24){
+        const reply=await call('/v2/reviews','POST',s,{reviews:reviews.slice(i,i+24)},claim);
+        check(object(reply)&&Array.isArray(reply.reviews));
+        all=reply.reviews.map(v=>{
+          check(object(v)&&id(v.objectiveId)&&timestamp(v.at)&&amount(v.round)&&v.round>=2&&amount(v.score)&&v.score<=100);
+          return {objectiveId:v.objectiveId,at:v.at,round:v.round,score:v.score};
+        });
+      }
+      return all;
+    },
+    async consent(s:Session,allow?:boolean,parent=false,approval?:string){
+      const v=await call('/v2/consent',allow===undefined?'GET':'POST',s,allow===undefined?undefined:{version:2,allow,parent,...(approval?{approval}:{})});
+      check(object(v)&&typeof v.allow==='boolean'&&v.version===2);
+      return v.allow;
+    },
+    async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal){
+      check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
+      check(id(req.threadId)&&id(req.requestId)&&text(req.question));
+      const safe=s.managed?{...req,stage:'child',remember:false}:req;
+      const v=await call('/v2/guide','POST',s,safe,undefined,signal);
+      if(object(v)){
+        if(req.hideOriginal&&req.locale!=='pa'&&typeof v.message==='string')check(!/[\u0a00-\u0a7f]/.test(v.message),'mismatch');
+        if(Array.isArray(v.citations)){
+          check(v.citations.length<=8);
+          await Promise.all(v.citations.map(async c=>{
+            check(object(c)&&id(c.lineId),'mismatch');
+            const page=/^sg\.(\d{1,4})\./.exec(c.lineId);
+            if(page)await ensureAng(Number(page[1]));
+          }));
+        }
+      }
+      return reply(v,req.question,req.scope);
+    },
+    async cancel(s:Session,thread:string,request:string){
+      check(id(thread)&&id(request));
+      await call('/v1/guide/'+thread+'/pending/'+request,'DELETE',s);
     },
     async ask(s:Session,req:GuideRequest&{scope:Scope}){
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');

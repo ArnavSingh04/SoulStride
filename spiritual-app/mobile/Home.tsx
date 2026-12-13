@@ -1,0 +1,100 @@
+import React from 'react';
+import {Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import {corpus} from '../sources';
+import type {Entry} from '../shared/v2';
+import {starter} from '../shared/v2';
+import type {State} from './model';
+import {clock,nextSlot} from './routine';
+import {lastTarget,resume,occurrence,titleFor,positionLabel} from './reading';
+import {recommend,titleForLesson,type Plan} from './learning';
+import type {Open} from './Library';
+import {Valley} from './Art';
+import {Divider,Tool} from './reader/controls';
+import {T,useUI,type Icon} from './ui';
+
+export type Tab='home'|'learn'|'reader'|'routine'|'guide';
+export type HomeProps={s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;
+  jump:(tab:Tab)=>void;study:(plan:Plan)=>void;live:()=>void};
+function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;detail:string;id:string;action:()=>void;hint?:string}){
+  const {p}=useUI();
+  return <Pressable testID={id} accessibilityRole="button" accessibilityLabel={[label,detail,hint].filter(Boolean).join('. ')} onPress={action}
+    style={({pressed})=>({flexDirection:'row',alignItems:'center',minHeight:74,paddingHorizontal:4,paddingVertical:10,
+      borderRadius:14,backgroundColor:pressed?p.mint:'transparent',gap:12})}>
+    <View style={{width:40,height:40,alignItems:'center',justifyContent:'center',borderRadius:14,backgroundColor:p.mint}}>
+      <Ionicons name={icon} size={21} color={p.action}/>
+    </View>
+    <View style={{flex:1,gap:1}}>
+      <T size={14} color={p.soft}>{label}</T><T size={16} heavy>{detail}</T>
+    </View>
+    {hint&&<T color={p.action} size={15} heavy>{hint}</T>}
+    <Ionicons name="chevron-forward" size={17} color={p.soft}/>
+  </Pressable>;
+}
+export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
+  const {p,t,lang,next,settings:config}=useUI();
+  const {width,fontScale}=useWindowDimensions();
+  const compact=width/fontScale<320;
+  const large=width/fontScale<250;
+  const hour=now.getHours();
+  const greeting=hour<12?t('Good morning','शुभ प्रभात','ਸ਼ੁਭ ਸਵੇਰ'):hour<17?t('Good afternoon','नमस्ते','ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ'):
+    t('Good evening','शुभ संध्या','ਸ਼ੁਭ ਸ਼ਾਮ');
+  const day=now.toLocaleDateString({en:'en-AU',hi:'hi-IN',pa:'pa-IN'}[lang],{weekday:'long',day:'numeric',month:'long'});
+  const item=nextSlot(s,now);
+  const due=item&&item.day===0&&item.slot.hour*60+item.slot.minute<=hour*60+now.getMinutes();
+  const slot=item?.slot;
+  const name=corpus.prayers.find(p=>p.id===slot?.prayer)?.title[lang];
+  const dayName=item?.date.toLocaleDateString({en:'en-AU',hi:'hi-IN',pa:'pa-IN'}[lang],{weekday:'long'});
+  const when=item?.day===0?t('Today','आज','ਅੱਜ'):item?.day===1?t('Tomorrow','कल','ਕੱਲ੍ਹ'):dayName??'';
+  const routine=<Shortcut id="today" icon="time-outline" label={slot?when+(due?t(' · Due now',' · अभी',' · ਹੁਣ'):''):t('Today','आज','ਅੱਜ')}
+    detail={name??t('Add a paath','एक पाठ जोड़ें','ਪਾਠ ਜੋੜੋ')} hint={slot?clock(slot):undefined}
+    action={()=>slot?open(resume(s,slot.prayer,false,slot.id)):jump('routine')}/>;
+  const saved=lastTarget(s);
+  const reading=saved??occurrence('japji-sahib',0)!;
+  const plan=recommend(s,entries);
+  const e=plan.entry;
+  const first=e.id===starter&&!s.done[starter]&&!plan.resume;
+  const title=titleForLesson(e,s);
+  const section=plan.review?t('Time to revisit','दोहराएँ','ਦੁਹਰਾਓ'):first?t('Your first story','आपकी पहली कहानी','ਤੁਹਾਡੀ ਪਹਿਲੀ ਕਹਾਣੀ'):
+    plan.again?t('Read again','फिर पढ़ें','ਫੇਰ ਪੜ੍ਹੋ'):t('Continue learning','सीखना जारी रखें','ਅੱਗੇ ਸਿੱਖੋ');
+  const action=plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):first?t('Start lesson','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):next;
+  const detail=plan.resume&&s.step?.index?t('Step ','चरण ','ਕਦਮ ')+(s.step.index+1):e.chapter[lang];
+  const lesson=<Pressable accessibilityRole="button" testID="continue" accessibilityLabel={[section,title,detail,action].join('. ')}
+    onPress={()=>study(plan)} style={({pressed})=>({padding:16,borderRadius:23,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
+    {!compact&&<View style={{position:'absolute',right:2,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(156,width*.35)} night={p.on!=='#FFFFFF'}/></View>}
+    <View style={{gap:4,paddingRight:compact?0:Math.min(142,width*.317)}}>
+      <T color={p.action} size={14} heavy>{section}</T>
+      <T size={compact?19:21} heading>{title}</T>
+      <T size={13} color={p.soft}>{detail}</T>
+    </View>
+    <View style={{alignSelf:'flex-start',marginTop:12,borderRadius:26,flexDirection:'row',alignItems:'center',gap:8,
+      paddingHorizontal:18,minHeight:48,paddingVertical:6,backgroundColor:p.action}}>
+      <T size={15} heavy color={p.on} style={{flexShrink:1}}>{action}</T>
+      <Ionicons name="arrow-forward" color={p.on} size={18}/>
+    </View>
+  </Pressable>;
+  const fast=(id:string,icon:Icon,label:string,go:()=>void)=><Pressable testID={id} accessibilityRole="button"
+    accessibilityLabel={label} onPress={go} style={({pressed})=>({flex:large?undefined:1,flexDirection:'row',gap:8,padding:9,
+      borderRadius:16,minHeight:52,alignItems:'center',justifyContent:'center',backgroundColor:pressed?p.mint:p.card,
+      borderWidth:1,borderColor:p.edge})}>
+    <Ionicons name={icon} size={21} color={p.action}/><T size={15} heavy style={{flexShrink:1}}>{label}</T>
+  </Pressable>;
+  return <ScrollView testID="home-screen" contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:8}}>
+    <View style={{flexDirection:'row',alignItems:'center',gap:6,marginBottom:6}}>
+      <View style={{flex:1,gap:2}}><T heading size={23}>{greeting}</T><T size={14} color={p.soft}>{day}</T></View>
+      <View style={{backgroundColor:p.mint,borderRadius:24}}>
+        <Tool id="settings" label={config} icon="person-outline" onPress={settings}/>
+      </View>
+    </View>
+    {due&&routine}
+    {lesson}
+    {!due&&routine}
+    {!due&&<Divider inset={4}/>}
+    <Shortcut id="keep-reading" label={saved?t('Keep reading','आगे पढ़ें','ਅੱਗੇ ਪੜ੍ਹੋ'):t('Read from the beginning','शुरू से पढ़ें','ਸ਼ੁਰੂ ਤੋਂ ਪੜ੍ਹੋ')}
+      icon="book-outline" detail={[titleFor(reading,lang),saved&&positionLabel(reading,lang)].filter(Boolean).join(' · ')} action={()=>open(reading)}/>
+    <View style={{flexDirection:large?'column':'row',gap:10}}>
+      {fast('home-live','radio-outline',t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ'),live)}
+      {fast('ask','chatbubble-ellipses-outline',t('Ask Guide','सवाल पूछें','ਸਵਾਲ ਪੁੱਛੋ'),()=>jump('guide'))}
+    </View>
+  </ScrollView>;
+}
