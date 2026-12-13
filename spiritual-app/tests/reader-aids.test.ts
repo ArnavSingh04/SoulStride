@@ -184,3 +184,24 @@ test('opening SGGS notes follow the original order, authors, pauses and final cr
     a.deepEqual(notes[x[0]],notes[y[0]]);
   }
 });
+
+test('the food citation, both saloks across the boundary and the last Ang have distinct reading aids',async()=>{
+  const {catalog}=await import('../sources/aids/catalog');
+  const {getAng}=await import('../sources/reader');
+  for(const [notes,start,end,ang] of [[catalog.food,55325,55360,1289],[catalog.raagMaala,60494,60555,1429]] as const){
+    const rows=[...getAng(ang),...getAng(ang+1)].filter(line=>line.order>=start&&line.order<=end);
+    a.equal(rows.length,end-start+1);
+    a.deepEqual(rows.map(l=>l.id),Object.keys(notes));
+    for(const row of rows)for(const locale of locales){
+      a.equal(row.meanings?.[locale]?.edition,'ss-reading-aids-1',row.id);
+      a.equal(row.translations?.[locale],undefined,row.id);
+    }
+  }
+  for(const [first,again] of [['QZS2','9TTL'],['MX1T','CQDE']]){
+    const keys=[first,again].map(key=>'sg.1290.'+key);
+    a.equal(lineById(keys[0])?.original,lineById(keys[1])?.original);
+    a.deepEqual(catalog.food[keys[0]],catalog.food[keys[1]]);
+  }
+  a.match(lineById('sg.1289.7F9X')!.meanings!.en!.text,/meat/);
+  a.match(lineById('sg.1430.CUSP')!.meanings!.en!.text,/forty-eight/);
+});

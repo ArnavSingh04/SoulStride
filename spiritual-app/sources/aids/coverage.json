@@ -1,6 +1,6 @@
 {
   "edition": "ss-reading-aids-1",
-  "aligned": 7059,
+  "aligned": 7157,
   "segments": [
     {
       "key": "japji",
@@ -185,6 +185,22 @@
       "last": "sg.101.HQW4",
       "sourceSha256": "4efbdbb24309f2afb5d375183d7f8849486103cf60e26e90a87ddf8a86cbcdaa",
       "notesSha256": "f6060829cac9074df45090660a070642066a4fccdb7ab7752011930b8c9a6463"
+    },
+    {
+      "key": "food",
+      "count": 36,
+      "first": "sg.1289.0QB0",
+      "last": "sg.1290.TVXC",
+      "sourceSha256": "cd035c552fa4b80e942ceef69041a0a4be1847d4ad74663516d6c1bcfcb8b7d4",
+      "notesSha256": "066097dc7bf2e4402e82f34c5ee93abb0da1ec980b94cb53e0da7f2d47e71bd1"
+    },
+    {
+      "key": "raagMaala",
+      "count": 62,
+      "first": "sg.1429.J9XT",
+      "last": "sg.1430.CUSP",
+      "sourceSha256": "82b5d8e1a71ba244e8c31ea3a9331806f4320dad848388a4ba84028d45fd3f5e",
+      "notesSha256": "b9618c82132b67ae7b17d22cb76d3588995b4477b35dc1deda2ffc47f62feb18"
     }
   ],
   "prayers": {
@@ -272,9 +288,9 @@
       "pa": 0
     },
     "meanings": {
-      "en": 6147,
-      "hi": 6147,
-      "pa": 6147
+      "en": 6245,
+      "hi": 6245,
+      "pa": 6245
     },
     "sourceSha256": "d0e239c4aef54b0e24ada69f3e2b4869cdc5dc668246f3e3d88e7693672cbf42",
     "unmapped": [
@@ -322,15 +338,15 @@
       },
       {
         "start": 41253,
-        "end": 60482,
+        "end": 55324,
         "first": "sg.962.8V48",
-        "last": "sg.1429.ATZ1"
+        "last": "sg.1289.Q6VV"
       },
       {
-        "start": 60494,
-        "end": 60555,
-        "first": "sg.1429.J9XT",
-        "last": "sg.1430.CUSP"
+        "start": 55361,
+        "end": 60482,
+        "first": "sg.1290.J480",
+        "last": "sg.1429.ATZ1"
       }
     ]
   },
