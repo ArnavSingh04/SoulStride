@@ -5,7 +5,7 @@ import {corpus} from '../sources';
 import {lineById} from '../sources/reader';
 import {resolveLayers} from './layers';
 import type {State} from './model';
-import {granthLabel,lastAng,lastTarget,markedTarget,occurrence,positionLabel,resume,titleFor,type Target} from './reading';
+import {granthLabel,lastAng,lastTarget,markedTarget,occurrence,positionLabel,prayerTitle,resume,titleFor,type Target} from './reading';
 import {T,useUI} from './ui';
 import {Divider,Item,Sheet,Tool} from './reader/controls';
 import {SearchSheet} from './reader/SearchSheet';
@@ -43,7 +43,7 @@ export function Library({s,open,openAa,onLive}:Props){
       {corpus.prayers.filter(prayer=>prayer.complete).map(prayer=>{
         const savedPrayer=s.positions[prayer.id]&&resume(s,prayer.id);
         const more=savedPrayer&&(savedPrayer.index||savedPrayer.offset)?savedPrayer:undefined;
-        const title=prayer.title[lang];
+        const title=prayerTitle(prayer,lang);
         return <View key={prayer.id}>
           <View style={{flexDirection:stacked?'column':'row',alignItems:stacked?'stretch':'center',paddingRight:10}}>
             <Pressable testID={prayer.id} onPress={()=>open(occurrence(prayer.id,0))} accessibilityRole="button"

@@ -5,7 +5,7 @@ import {compositions,getAng,lineById,searchKey} from '../../sources/reader';
 import {ensureAng,searchCorpus} from '../../sources/pages';
 import type {Line} from '../../shared/v1';
 import {resolveLayers} from '../layers';
-import {angLabel,firstAng,japjiStart,lookup,occurrence,pageOf,positionLabel,ref,sectionName,type Target} from '../reading';
+import {angLabel,firstAng,japjiStart,lookup,occurrence,pageOf,positionLabel,prayerTitle,ref,sectionName,type Target} from '../reading';
 import type {State} from '../model';
 import {Chip,T,useUI} from '../ui';
 import {Field,Item,Sheet,Tool} from './controls';
@@ -118,7 +118,7 @@ export function SearchSheet({s,at,select,close}:Props){
     if(at&&pageOf(at.seq)&&!query)data.push({id:'from-start',label:fromStart,detail:angLabel(1,lang),pick:()=>goAng(1)});
     for(const name of names){
       const a=firstAng(name.id),section=name.id.startsWith('section.');
-      data.push({id:'find-'+name.id,label:name.title[lang],detail:section&&a?angLabel(a,lang):undefined,
+      data.push({id:'find-'+name.id,label:prayerTitle(name,lang),detail:section&&a?angLabel(a,lang):undefined,
         pick:()=>section&&a?goAng(a,name.id.slice(8)):finish(occurrence(name.id,0))});
     }
   }else if(!numeric&&!query&&prayer&&at){
@@ -128,7 +128,7 @@ export function SearchSheet({s,at,select,close}:Props){
     else data.push({id:'last-line',label:t('Last line','अंतिम पंक्ति','ਅਖੀਰਲੀ ਪੰਕਤੀ'),pick:()=>start(prayer.lineIds.length-1)});
   }
   const placeholder=initials?first:t('Name or words','नाम या शब्द','ਨਾਂ ਜਾਂ ਸ਼ਬਦ');
-  return <Sheet title={prayer?.title[lang]??t('Find a passage','अंश खोजें','ਅੰਸ਼ ਲੱਭੋ')} close={close} expanded>
+  return <Sheet title={prayer?prayerTitle(prayer,lang):t('Find a passage','अंश खोजें','ਅੰਸ਼ ਲੱਭੋ')} close={close} expanded>
     <View style={{paddingHorizontal:16,paddingBottom:5,gap:6}}>
       <View style={{flexDirection:'row',alignItems:'center',gap:2}}>
         <View style={{flex:1}}><Field testID="search-field" accessibilityLabel={placeholder+' · '+hint} value={query}

@@ -9,7 +9,7 @@ import {Button,Chip,T,useUI} from './ui';
 import {allowReminders} from './reminders';
 import {active,clock,groupOf,key,minutesBefore,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
 import type {Occurrence,State} from './model';
-import {resume} from './reading';
+import {prayerTitle,resume} from './reading';
 import type {Open} from './Library';
 import {Divider,Field,Item,Sheet,Tool} from './reader/controls';
 
@@ -28,7 +28,10 @@ const fullDays={
 };
 function useLabels(){
   const {lang,t}=useUI();
-  const title=(id:string)=>corpus.prayers.find(p=>p.id===id)?.title[lang]??t('Paath','पाठ','ਪਾਠ');
+  const title=(id:string)=>{
+    const prayer=corpus.prayers.find(p=>p.id===id);
+    return prayer?prayerTitle(prayer,lang):t('Paath','पाठ','ਪਾਠ');
+  };
   const everyday=t('Every day','हर दिन','ਹਰ ਰੋਜ਼');
   const days=(slot:Slot)=>slot.weekdays.length===7?everyday:slot.weekdays.map(d=>weekdays[lang][d-1]).join(' · ');
   const offset=(n:number)=>n?t(n+' min before',n+' मिनट पहले',n+' ਮਿੰਟ ਪਹਿਲਾਂ'):t('At start','तय समय पर','ਉਸੇ ਵੇਲੇ');
@@ -97,7 +100,7 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
       <View style={{paddingHorizontal:16,paddingBottom:10}}><Field testID="paath-filter" value={query}
         accessibilityLabel={label} placeholder={t('Search paaths','पाठ खोजें','ਪਾਠ ਲੱਭੋ')} onChangeText={type}/></View>
       <ScrollView keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag">
-        {filtered.map(prayer=><Item key={prayer.id} id={'use-'+prayer.id} label={prayer.title[lang]}
+        {filtered.map(prayer=><Item key={prayer.id} id={'use-'+prayer.id} label={prayerTitle(prayer,lang)}
           right={slot.prayer===prayer.id?'checkmark-circle':'ellipse-outline'} selected={slot.prayer===prayer.id}
           onPress={()=>{set({...slot,prayer:prayer.id});back()}}/>)}
         {!filtered.length&&<View style={{padding:16}}><T live color={p.soft}>

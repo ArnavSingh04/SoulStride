@@ -147,12 +147,20 @@ export function ref(line:Line,l:Locale){
   const page=lineById(line.id)?.sourcePage;
   return text(l,'Dasam Granth','दसम ग्रंथ','ਦਸਮ ਗ੍ਰੰਥ')+(page?' · '+page:'');
 }
+// The prayer row uses the familiar name. The exact Shabad OS edition and
+// warning about differences in family practice stay in the source sheet.
+export function prayerTitle(item:Pick<Passage,'id'|'title'>,l:Locale){
+  return item.id==='rehraas-sahib'?text(l,'Rehras Sahib','रहरास साहिब','ਰਹਰਾਸਿ ਸਾਹਿਬ'):item.title[l];
+}
 export function titleFor(at:Target,l:Locale){
   const prayer=corpus.prayers.find(p=>p.id===at.seq);
-  if(prayer)return prayer.title[l];
+  if(prayer)return prayerTitle(prayer,l);
   if(pageOf(at.seq))return granthLabel(l);
   if(at.id.startsWith('jp.'))return corpus.prayers[0].title[l];
-  if(at.id.startsWith('dg.'))return corpus.prayers.find(p=>p.lineIds.includes(at.id))?.title[l]??text(l,'Dasam Granth','दसम ग्रंथ','ਦਸਮ ਗ੍ਰੰਥ');
+  if(at.id.startsWith('dg.')){
+    const owner=corpus.prayers.find(p=>p.lineIds.includes(at.id));
+    return owner?prayerTitle(owner,l):text(l,'Dasam Granth','दसम ग्रंथ','ਦਸਮ ਗ੍ਰੰਥ');
+  }
   return granthLabel(l);
 }
 const japji=corpus.passages.filter(p=>p.id.startsWith('japji.'));

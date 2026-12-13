@@ -3,6 +3,7 @@ import {Platform} from 'react-native';
 import type {State} from './model';
 import {corpus} from '../sources';
 import {diffReminders} from './routine';
+import {prayerTitle} from './reading';
 const channelId='paath-quiet-v1';
 N.setNotificationHandler({handleNotification:async()=>({shouldShowBanner:true,shouldShowList:true,shouldPlaySound:false,shouldSetBadge:false})});
 async function channelEnabled(){
@@ -36,7 +37,7 @@ export function reconcile(s:Pick<State,'routine'|'locale'>,scope:string){
     for(const id of cancel)await N.cancelScheduledNotificationAsync(id);
     if(!enabled&&s.routine.some(x=>x.remind))throw Error('Reminders disabled');
     for(const r of schedule){
-      const title=corpus.prayers.find(p=>p.id===r.prayer)!.title[locale];
+      const title=prayerTitle(corpus.prayers.find(p=>p.id===r.prayer)!,locale);
       await N.scheduleNotificationAsync({identifier:r.identifier,content:{title:'SoulStride',body:title+' · '+r.time,sound:false,
         data:{occurrence:r.occurrence,scope,stamp:r.stamp}},
         trigger:{type:N.SchedulableTriggerInputTypes.WEEKLY,channelId,weekday:r.weekday,hour:r.hour,minute:r.minute}});

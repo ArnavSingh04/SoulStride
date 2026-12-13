@@ -94,6 +94,8 @@ test('a closing prayer line, an old source bookmark and a new sequence bookmark 
   const previous=remember(s,{...occurrence('ang:8',3)!,offset:0.125});
   a.deepEqual(lastAng(remember(previous,t)),lastTarget(previous));
   const rehras=occurrence('rehraas-sahib',12)!;
+  a.equal(titleFor(rehras,'en'),'Rehras Sahib');
+  a.equal(sequence(rehras.seq)?.title.en,'Rehras Sahib (S.)');
   a.equal(markedTarget(bookmark(s,rehras),rehras.id)?.seq,rehras.seq);
   a.equal(fullTarget(locate('jp.292')!)?.index,291);
 });
