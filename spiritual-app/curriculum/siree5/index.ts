@@ -17,5 +17,8 @@ import {mine} from './mine';
 import {unseen} from './unseen';
 import {earn} from './earn';
 import {taste} from './taste';
+import {hunger} from './hunger';
+import {provisions} from './provisions';
+import {bird} from './bird';
 
-export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment,measure,fadingDye,homeAndAway,twoSounds,brightFace,honour,friend,distance,mine,unseen,earn,taste];
+export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment,measure,fadingDye,homeAndAway,twoSounds,brightFace,honour,friend,distance,mine,unseen,earn,taste,hunger,provisions,bird];

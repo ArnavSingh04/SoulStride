@@ -73,3 +73,15 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 88 · group.X4T · 1968–1986
 
 `siree.88` spans `sg.48.STRX` to `sg.49.NULY`. Heading 1968. The opening recognises occasions by remembrance and names true capital. The pause holds one devotion beside the One present in each heart (1973–1974). Counting the expanse of joy becomes a question in 1975. Tasting, satisfaction and the soul that knows follow in 1976. The tongue later voices praise (1980), and the lost person returns to the path without a ledger of virtues and faults (1985). Distinguish these contexts. A taste is an analogy for experience, never a requirement to feel something on demand.
+
+## 89 · group.KV5 · 1987–2001
+
+`siree.89` spans `sg.49.RSQ9` to `sg.49.EKDB`. Heading 1987. Notice tongue, mind and body at the opening (1988), service for as long as breath lasts at the pause (1991–1992), hunger in mind and body followed by the plea to be brought together and a search in four directions (1994–1995). Prayer, the Guru as giver of Naam and praise lead to sweetness in mind and body (2001). Keep the address to mother and the beloved in view. These images of longing never make food or practical help dispensable.
+
+## 90 · group.FG3 · 2002–2020
+
+`siree.90` spans `sg.49.QVTP` to `sg.50.W4PR`. Heading 2002. The opening addresses a gathering and places true Naam before provisions for the soul, here and there (2003–2004). The Complete Guru and grace follow. The pause’s incomparable Guru unites with the True One (2007–2008), gives, pervades and carries the drowning across (2011–2012). Later images include a hand, a drink and an ocean of peace. The final gift of Naam as treasure (2020) illuminates the opening provision. Avoid mapping the beyond as a geographical destination.
+
+## 91 · group.GP9 · 2021–2035
+
+`siree.91` spans `sg.50.AAYK` to `sg.50.TTRY`. Heading 2021. The opening moves from what seemed sweet to a bitter taste (2022). The pause turns the mind to the Guru’s service and the passing of what is seen (2025–2026). The image of restless appetite and the explicit mention of greed (2027–2029) prepare for Maya’s net, grain inside and the bird of craving with no way out (2030–2031). The close points to divine care and loving attention (2034–2035). Read images of attachment, never a dietary instruction, a description of a person as an animal or a declaration that all pleasure is harmful. This closes the numbered 71–91 run before the next setting.
