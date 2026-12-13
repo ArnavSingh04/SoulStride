@@ -26,6 +26,19 @@ export function literalKey(value:string){
     .replace(/[^\p{L}\p{M}\p{N}]+/gu,'');
   return phonetic(clean);
 }
+// Query-side spelling alternatives leave the published search columns and
+// the original text untouched. Only a stored occurrence can be returned.
+export function literalAlternatives(raw:string){
+  const primary=literalKey(raw);
+  if(!primary)return [];
+  const spoken=raw.toLowerCase().normalize('NFC')
+    .replace(/\b(?:ik{1,2}|ek)\s*[ou]a?nka+r\b/gu,'ik oankar')
+    .replace(/(?:एक|इक|इक्क)\s*ओ(?:ं|ङ्|अं)?कार|(?:ਇਕ|ਇੱਕ|ਏਕ)\s*ਓ(?:ਅੰ|ਂ|ੰ)ਕਾਰ/gu,'ੴ')
+    .replace(/\b([a-z]{1,12})([mnt])\2\b/gu,'$1$2')
+    .replace(/([a-z])ay\b/gu,'$1ai');
+  const alternate=literalKey(spoken);
+  return alternate&&alternate!==primary?[primary,alternate]:[primary];
+}
 function stem(s:string){
   if(!/^[a-z]{4,}$/.test(s))return s;
   return s.replace(/ies$/,'y').replace(/(.{3,})ing$/,'$1').replace(/(.{3,})ed$/,'$1')

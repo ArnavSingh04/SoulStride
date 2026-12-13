@@ -1,6 +1,6 @@
 import type {DB} from '../db';
 import type {Occurrence} from './catalogue';
-import {literalKey} from './terms';
+import {literalAlternatives,literalKey} from './terms';
 
 // The three scripts use separate aliases and share one occurrence identity.
 // Keep vowel signs in full-text keys. For initials only use the first letter
@@ -18,12 +18,13 @@ export function aliases(row:Pick<Occurrence,'original'|'roman'|'deva'>){
 
 export async function searchReader(db:DB,raw:string,initials:boolean,limit:number):Promise<Occurrence[]> {
   if(!Number.isSafeInteger(limit)||limit<1||typeof raw!=='string'||raw.length>750)return [];
-  const key=initials?initialsKey(raw,true):literalKey(raw);
+  const [key,alternate]=initials?[initialsKey(raw,true)]:literalAlternatives(raw);
   if(!key||!/[\p{L}ੴ]/u.test(key))return [];
   const column=initials?'initials':'searchable';
   const {rows}=await db.query(
     'SELECT seq,id,ang,author,edition,passage,group_id,section_id,original,roman,deva,heading,rahao '+
     'FROM soul.guide_lines WHERE build=(SELECT build FROM soul.guide_channel WHERE id=1) '+
-    'AND strpos('+column+',$1)>0 ORDER BY seq LIMIT $2',[key,Math.min(limit,40)]);
+    'AND (strpos('+column+',$1)>0 OR ($3::text IS NOT NULL AND strpos('+column+',$3)>0)) ORDER BY seq LIMIT $2',
+    [key,Math.min(limit,40),alternate??null]);
   return rows as Occurrence[];
 }

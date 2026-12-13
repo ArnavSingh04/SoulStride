@@ -2,7 +2,7 @@ import type {Citation,GuideReply,GuideRequest,Locale} from '../../shared/v1';
 import type {Query} from '../db';
 import {CARD} from '../pricing';
 import {dimensions} from './titan';
-import {keywords,literalKey} from './terms';
+import {keywords,literalAlternatives} from './terms';
 
 export type Turn={question:string;message:string};
 export type Incoming=GuideRequest & {recent?:Turn[];hideOriginal?:boolean};
@@ -104,7 +104,7 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
   const literal=explicit||/॥/u.test(q)||literalStart.test(q);
   const bare=text.replace(angNumber,'').replace(pauriNumber,'').trim().replace(literalStart,'')
     .replace(/^(?:explain|meaning of|can you explain)(?: this line)?[:\s]+/iu,'');
-  const target=literalKey(explicit?phrase!:literal?bare:q);
+  const [target='',alternative]=literalAlternatives(explicit?phrase!:literal?bare:q);
   const showPrevious=!!thread.anchor&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
   // A single conversational word can also be a fragment inside a longer
   // Roman spelling. Send prose questions to concept retrieval directly.
@@ -117,11 +117,21 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
     const {rows}=await db.query(
       'SELECT id,original,passage,ang,heading FROM soul.guide_lines WHERE build=$1 AND '+boundedScope+
       ' AND ($3::int IS NULL OR ang=$3) AND ($4::text IS NULL OR passage=$4)'+
-      " AND ($5::text IS NULL OR id=$5) AND ($6::text='' OR strpos(searchable,$6)>0) ORDER BY seq LIMIT 12",
-      [index.build,scope,ang?+ang:null,pauri?'japji.'+(+pauri):null,showPrevious?thread.anchor:null,query]);
+      " AND ($5::text IS NULL OR id=$5) AND ($6::text='' OR strpos(searchable,$6)>0"+
+      " OR ($7::text IS NOT NULL AND strpos(searchable,$7)>0)) ORDER BY seq LIMIT 12",
+      [index.build,scope,ang?+ang:null,pauri?'japji.'+(+pauri):null,showPrevious?thread.anchor:null,query,alternative??null]);
     if(rows.length>1&&!location)return repeated(rows.map(r=>Number(r.ang)),locale);
     const hit=location?rows.find(l=>!l.heading)??rows[0]:rows[0];
     if(hit){
+      // A single Roman spelling can match just one transcription of a
+      // refrain printed identically elsewhere. Check the primary text
+      // again before claiming that a cross-script location is unique.
+      if(!location&&!showPrevious&&!/[\u0a00-\u0a7f]/u.test(query)){
+        const copies=await db.query('SELECT ang FROM soul.guide_lines WHERE build=$1 AND '+boundedScope+
+          ' AND ($3::int IS NULL OR ang=$3) AND ($4::text IS NULL OR passage=$4) AND original=$5 ORDER BY seq LIMIT 12',
+          [index.build,scope,ang?+ang:null,pauri?'japji.'+(+pauri):null,hit.original]);
+        if(copies.rows.length>1)return repeated(copies.rows.map(r=>Number(r.ang)),locale);
+      }
       if(!explain)return found({lineId:String(hit.id),quote:String(hit.original)},Number(hit.ang),locale,String(hit.passage));
       exact=String(hit.id);
     }

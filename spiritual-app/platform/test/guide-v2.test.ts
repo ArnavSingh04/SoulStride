@@ -66,6 +66,13 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     ['ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','uncertain'],
     ['Which pauri?','uncertain'],
     ['Sagal jamaatee man jeetai','jp.292'],
+    ['Sagal jamati mann jeetay','jp.292'],
+    ['Ikk Onkar Sat Nam Karta Purakh','uncertain'],
+    ['“Ikk Onkar Sat Nam Karta Purakh” on Ang 1','jp.001'],
+    ['“मनि जीतै जगु जीतु”','jp.292'],
+    ['“एक ओंकार सति नामु करता पुरखु”','uncertain'],
+    ['“ਇੱਕ ਓਅੰਕਾਰ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ”','uncertain'],
+    ['“Ikk Onkar”','uncertain'],
     ['Quote: sagal jamaatee man jeetai','jp.292'],
     ["Find this line 'sagal jamaatee man jeetai' on Ang 6",'jp.292'],
     ['Can you find “sagal jamaatee man jeetai” on Ang 7?','uncertain'],
@@ -98,6 +105,13 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
       {question:'A different question. Can anger help?',message:'Current concern.'}]
   });
   assert.ok('plan' in continuing&&continuing.plan.recent.length===1&&continuing.plan.recent[0].message==='Current concern.');
+  for(const change of ['A new question. Is it right to get angry?', 'दूसरा सवाल। उन्हें गुस्सा क्यों आता है?', 'ਹੋਰ ਗੱਲ। ਉਸ ਬਾਰੇ ਪਾਠ ਕੀ ਕਹਿੰਦਾ ਹੈ?']){
+    const out=await planTurn(db,index!,{...req,question:change},{anchor:'jp.292',
+      history:[{question:'What can I say to a friend?',message:'Check in.'}]});
+    assert.ok('plan' in out);
+    assert.equal(out.plan.previous,undefined);assert.deepEqual(out.plan.recent,[]);
+    assert.equal(out.plan.embeddingText,change);
+  }
   const sample=await planTurn(db,index!,{...req,question:'Should I eat non-veg food?'},{anchor:'',history:null});
   assert.ok('plan' in sample);
   const source=await retrieve(db,sample.plan,vectors.get(notes.find(n=>n.passage==='group.HH3')!.input_hash)!.vector);
@@ -126,6 +140,15 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     }
     if(body.requestId==='third')assert.equal(evidence.recent?.length,2);
     if(body.requestId==='topic')assert.equal(evidence.recent?.length,0);
+    if(body.requestId==='managed-prompt'){
+      assert.equal(body.stage,'child');assert.equal(body.remember,false);
+      assert.equal(body.recent,undefined);
+    }
+    if(body.requestId==='replaced'){
+      const newer=await guide(db,person,{...req,threadId:'overlap',requestId:'newer',
+        question:'Sagal jamaatee man jeetai',remember:true},provider,clock);
+      assert.equal(newer.citations[0]?.lineId,'jp.292');
+    }
     if(body.requestId==='cancel'){
       await cancelGuide(db,person,body.threadId,body.requestId,clock);
       return base;
@@ -180,9 +203,29 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     assert.deepEqual(result.citations,[]);
     assert.equal(result.budget?.heldMicros,0);
   }
+  const beforeIsolation=queries+requests;
+  const isolated=await guide(db,person,{...req,threadId:'fresh',requestId:'isolated',
+    question:'Tell me more',recent:[prev]},provider,clock);
+  assert.equal(isolated.status,'uncertain');assert.equal(queries+requests,beforeIsolation);
+  const managedAnswer=await guide(db,child,{...req,question:'What helps when I feel jealous?',remember:true,
+    requestId:'managed-prompt'},provider,clock);
+  assert.equal(managedAnswer.status,'ok');
+  const childThread=await db.query<{history:unknown}>('SELECT history FROM soul.threads WHERE subject=$1 AND thread=$2',[child.subject,req.threadId]);
+  assert.equal(childThread.rows[0]?.history,null);
+  const beforeCustom=queries+requests;
+  assert.equal((await guide(db,child,{...req,question:'What helps when I feel jealous? More words.',
+    requestId:'managed-extra'},provider,clock)).status,'unavailable');
+  assert.equal(queries+requests,beforeCustom);
+  now=new Date(+now+61000);
+  await assert.rejects(guide(db,person,{...req,threadId:'overlap',requestId:'replaced',
+    question:'How can I let go of anger?',remember:true},provider,clock),{code:409});
+  const competing=await db.query<{history:{lineId:string}[]}>(
+    'SELECT history FROM soul.threads WHERE subject=$1 AND thread=$2',[person.subject,'overlap']);
+  assert.deepEqual(competing.rows[0]?.history.map(v=>v.lineId),['jp.292']);
+  assert.equal((await db.query<{status:string}>("SELECT status FROM soul.usage WHERE request_id='replaced'")).rows[0].status,'settled');
   // Cancellation in the gap between query embedding and generation must
   // settle only known embedding units. No generated answer is dispatched.
-  const previousState=await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1',[person.subject]);
+  const previousState=await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1 ORDER BY thread',[person.subject]);
   const countBeforeCancel=requests;
   provider.embed=async()=>{
     await cancelGuide(db,person,req.threadId,'stop-after-embedding',clock);
@@ -196,7 +239,7 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.deepEqual(receipt.rows[0].units,expected);
   assert.equal(receipt.rows[0].status,'settled');
   assert.equal(Number(receipt.rows[0].actual),cost(expected));
-  assert.deepEqual((await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1',[person.subject])).rows,previousState.rows);
+  assert.deepEqual((await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1 ORDER BY thread',[person.subject])).rows,previousState.rows);
   // Losing an embedding receipt must not create a free retry or invoke Nova.
   let missing=0;
   provider.embed=async()=>{missing++;throw Error('Do not log the payload')};
@@ -209,10 +252,18 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));
-  for(const q of ['ਮਨਿ ਜੀਤੈ','man jeetai','मनि जीतै','s j m j','ਸ ਜ ਮ ਜ','स ज म ज']){
+  for(const q of ['ਮਨਿ ਜੀਤੈ','man jeetai','mann jeetay','मनि जीतै','s j m j','ਸ ਜ ਮ ਜ','स ज म ज']){
     const hits=await searchReader(db,q,q.split(' ').length===4,60);
     assert.ok(hits.some(r=>r.id==='jp.292'),q);
     assert.ok(hits.length<=40);
+  }
+  for(const q of ['इक ओंकार सति नामु','Ikk Onkar sat naam','ਇੱਕ ਓਅੰਕਾਰ ਸਤਿ ਨਾਮੁ']){
+    const [opening]=await searchReader(db,q,false,1);
+    assert.equal(opening?.id,'jp.001',q);
+    assert.equal(opening.original,c.rows[0].original);
+  }
+  for(const q of ['', ' ! ', "\u200d", 'a'.repeat(751)]){
+    assert.deepEqual(await searchReader(db,q,false,5),[]);
   }
   for(const seq of [56,30001,60112,60555]){
     const original=c.rows[seq-1];
