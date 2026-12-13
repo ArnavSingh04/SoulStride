@@ -267,8 +267,74 @@ const entries:Entry[]=[
 ];
 
 const observations=new Map(entries.map(([key,en,hi,pa])=>[key,{en,hi,pa}]));
+
+// Supplemental readings for primary-text spans without an indexed focus
+// note. Retrieval and ranking happen before this lookup. A reading applies
+// only to the listed lines, and only if the entire ordered passage, IDs,
+// author and selected original match. The checksum covers neighbouring
+// ideas used in the explanation, even in compositions spanning several Angs.
+type Reading={lines:string[];checksum:string;en:string;hi:string;pa:string};
+const readings:Reading[]=[
+  {
+    // The two appearances of the rainbird in one stanza.
+    lines:['sg.454.4M1D','sg.454.2131'],
+    checksum:'b2ee9ac0005b9b66ef3ca7e8e23281894e3ad13c78720e99b9b3b59c05708e82',
+    en:'The rainbird’s plea for a drop pictures longing for the One who sustains life.|In this stanza the Divine is dearer than treasure and even the closest ties.',
+    hi:'जैसे चातक एक बूँद के लिए पुकारता है, वैसे ही मन जीवन देने वाले प्रभु के लिए तरसता है।|इस पद में प्रभु धन और सबसे क़रीबी रिश्तों से भी प्यारे हैं।',
+    pa:'ਜਿਵੇਂ ਪਪੀਹਾ ਇਕ ਬੂੰਦ ਲਈ ਕੂਕਦਾ ਹੈ, ਤਿਵੇਂ ਮਨ ਜੀਵਨ ਦੇਣ ਵਾਲੇ ਪ੍ਰਭੂ ਲਈ ਤਰਸਦਾ ਹੈ।|ਇਸ ਬੰਦ ਵਿਚ ਪ੍ਰਭੂ ਧਨ ਤੇ ਨੇੜਲੇ ਰਿਸ਼ਤਿਆਂ ਤੋਂ ਵੀ ਪਿਆਰੇ ਹਨ।'
+  },{
+    // Anand Sahib, pauri 33. Har is the subject throughout this image.
+    lines:['sg.921.H0V6','sg.921.8RG4','sg.921.Y8HW','sg.921.D4YY'],
+    checksum:'3533c30eff312902e94c78cf122369ea1dc82d85a4bd337771ff4eac204bc833',
+    en:'In this part of Anand Sahib, Har, the giver of life, is pictured as both mother and father.|The speaker addresses the body and returns to the image of divine light within it.',
+    hi:'आनंद साहिब की इस पौड़ी में जीवन देने वाले प्रभु ही माता और पिता दोनों हैं।|यहाँ अपने शरीर से बात करते हुए उसके भीतर की दिव्य ज्योति पर ध्यान लौटता है।',
+    pa:'ਅਨੰਦ ਸਾਹਿਬ ਦੀ ਇਸ ਪਉੜੀ ਵਿਚ ਜੀਵਨ ਦੇਣ ਵਾਲੇ ਪ੍ਰਭੂ ਹੀ ਮਾਂ ਤੇ ਪਿਤਾ ਦੋਵੇਂ ਹਨ।|ਇੱਥੇ ਆਪਣੇ ਸਰੀਰ ਨਾਲ ਗੱਲ ਕਰਦਿਆਂ ਧਿਆਨ ਮੁੜ ਉਹਦੇ ਅੰਦਰਲੀ ਰੱਬੀ ਜੋਤ ਵੱਲ ਜਾਂਦਾ ਹੈ।'
+  },{
+    // The opening pair of stanzas moves from sustenance to nearness.
+    lines:['sg.1042.3DSQ','sg.1042.2VTS','sg.1042.QKKP','sg.1042.AA21','sg.1042.LTTL'],
+    checksum:'77728e944d1ce52cdbdd2c0aa2eb59890d1c581b7269a8aa76f039f08552e8b1',
+    en:'Here all living beings depend on the Creator for their sustenance.|With the One present in every heart, the shabad asks who can be called near or far.',
+    hi:'यहाँ सभी जीव अपने पालन के लिए सृष्टिकर्ता पर निर्भर हैं।|शबद में सवाल है कि जब प्रभु हर हृदय में हैं तो किसे पास और किसे दूर कहें।',
+    pa:'ਇੱਥੇ ਸਾਰੇ ਜੀਅ ਰਿਜ਼ਕ ਲਈ ਸਿਰਜਣਹਾਰ ਦੇ ਆਸਰੇ ਹਨ।|ਸ਼ਬਦ ਵਿਚ ਸਵਾਲ ਹੈ ਕਿ ਜਦੋਂ ਪ੍ਰਭੂ ਹਰ ਹਿਰਦੇ ਵਿਚ ਹਨ ਤਾਂ ਕਿਸ ਨੂੰ ਨੇੜੇ ਤੇ ਕਿਸ ਨੂੰ ਦੂਰ ਆਖੀਏ।'
+  },{
+    // Only the first Kaliaan shabad in this source group.
+    lines:['sg.1321.BS5K','sg.1321.W3DF'],
+    checksum:'29861968a340675ad284f64a84b41f4d98a7978db05d1a3464115424d2364aeb',
+    en:'Other water cannot replace the one drop the rainbird seeks. The image expresses longing for the Divine.|The stanza connects contentment with meeting the Beloved.',
+    hi:'चातक जिस बूँद को तरसता है उसकी जगह कोई और जल नहीं ले सकता। इस छवि में प्रभु से मिलने की लालसा है।|इस पद में प्रियतम से मिलकर ही मन को संतोष मिलता है।',
+    pa:'ਪਪੀਹਾ ਜਿਸ ਬੂੰਦ ਨੂੰ ਤਰਸਦਾ ਹੈ ਉਹਦੀ ਥਾਂ ਹੋਰ ਪਾਣੀ ਨਹੀਂ ਲੈ ਸਕਦਾ। ਇਸ ਤਸਵੀਰ ਵਿਚ ਪ੍ਰਭੂ ਨੂੰ ਮਿਲਣ ਦੀ ਤਾਂਘ ਹੈ।|ਇਸ ਬੰਦ ਵਿਚ ਸੰਤੋਖ ਦਾ ਨਾਤਾ ਪਿਆਰੇ ਦੇ ਮਿਲਾਪ ਨਾਲ ਹੈ।'
+  },{
+    // Phunhe, stanza 11.
+    lines:['sg.1362.CU05','sg.1362.VL3E','sg.1362.4PPT','sg.1362.E4PL'],
+    checksum:'6a91a6149a10a0e1dda014e37b39c1656ee3097edb38a9f8af14582483741da2',
+    en:'The rainbird searches forest after forest for one drop. Its thirst mirrors a devotee’s longing for Naam.|The stanza begins with the desire to be with the One on whom life depends.',
+    hi:'चातक एक बूँद के लिए वन वन भटकता है। भक्त भी इसी तरह प्रभु के नाम के लिए तरसता है।|पद के शुरू में उस प्रियतम की चाह है जिससे प्राण जुड़े हैं।',
+    pa:'ਪਪੀਹਾ ਇਕ ਬੂੰਦ ਲਈ ਜੰਗਲ ਜੰਗਲ ਭਟਕਦਾ ਹੈ। ਉਹਦੀ ਪਿਆਸ ਵਿਚ ਭਗਤ ਦੀ ਨਾਮ ਲਈ ਤਾਂਘ ਝਲਕਦੀ ਹੈ।|ਬੰਦ ਦੇ ਸ਼ੁਰੂ ਵਿਚ ਉਸ ਸੱਜਣ ਦੀ ਚਾਹ ਹੈ ਜਿਸ ਨਾਲ ਜਿੰਦ ਜੁੜੀ ਹੈ।'
+  },{
+    lines:['sg.1366.DZ5Q','sg.1366.6RBK'],
+    checksum:'5721e95549350faaa60fda1a59935b6695e1ba893c7adae7d97d088bea2be6d3',
+    en:'Kabir pictures someone proud of a tall house. One day that person will lie in the earth with grass growing above.|The shift from looking up to lying low calls that pride into question.',
+    hi:'कबीर जी के सलोक में जिसे अपने ऊँचे घर का अभिमान है वही एक दिन धरती पर लेटेगा और ऊपर घास उगेगी।|घर की ऊँचाई से धरती तक नज़र लाकर सलोक उस अभिमान पर सवाल उठाता है।',
+    pa:'ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕ ਵਿਚ ਜਿਸ ਨੂੰ ਆਪਣੇ ਉੱਚੇ ਘਰ ਦਾ ਮਾਣ ਹੈ ਉਹੀ ਇਕ ਦਿਨ ਧਰਤੀ ਉੱਤੇ ਪਏਗਾ ਤੇ ਉੱਤੇ ਘਾਹ ਉੱਗੇਗਾ।|ਘਰ ਦੀ ਉਚਾਈ ਤੋਂ ਧਰਤੀ ਤੱਕ ਨਜ਼ਰ ਲਿਆ ਕੇ ਸਲੋਕ ਉਸ ਮਾਣ ਉੱਤੇ ਸਵਾਲ ਕਰਦਾ ਹੈ।'
+  },{
+    lines:['sg.1378.D7V0','sg.1378.SD3N','sg.1378.0M2G','sg.1378.TZ3S'],
+    checksum:'92344b26f77af5379406522418d04c602eda57804f5ec81a6445a8badf7a5b81',
+    en:'Farid’s image of grass low on the path suggests humility in seeking the Beloved.|The salok moves from grass underfoot to the Beloved’s door. Humility leaves room for protecting yourself.',
+    hi:'फ़रीद जी के सलोक में राह की दूब प्रभु को पाने की चाह में नम्रता का बिंब है।|पाँव तले की दूब से बात प्रभु के द्वार तक जाती है। नम्र रहते हुए भी अपनी रक्षा की जा सकती है।',
+    pa:'ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕ ਵਿਚ ਰਾਹ ਦਾ ਘਾਹ ਸਾਈਂ ਨੂੰ ਮਿਲਣ ਦੀ ਤਾਂਘ ਵਿਚ ਨਿਮਰਤਾ ਦੀ ਤਸਵੀਰ ਹੈ।|ਪੈਰਾਂ ਹੇਠਲੇ ਘਾਹ ਤੋਂ ਗੱਲ ਸਾਈਂ ਦੇ ਦਰ ਤੱਕ ਜਾਂਦੀ ਹੈ। ਨਿਮਰ ਰਹਿ ਕੇ ਵੀ ਆਪਣੀ ਰਾਖੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।'
+  }
+];
+const byLine=new Map(readings.flatMap(row=>row.lines.map(id=>[id,row] as const)));
+function contextualReading({citation,context,passage,author}:Context){
+  const reading=byLine.get(citation.lineId);
+  if(!reading||!context.some(line=>line.lineId===citation.lineId&&line.quote===citation.quote))return;
+  const checksum=digest(JSON.stringify([passage,author,context.map(line=>[line.lineId,line.quote])]));
+  return checksum===reading.checksum?reading:undefined;
+}
+
 export function observation(context:Context,locale:Locale,previous=''){
-  const row=context.annotation&&observations.get(digest(JSON.stringify([context.annotation,context.citation.quote])));
+  const row=context.annotation===''?contextualReading(context):
+    observations.get(digest(JSON.stringify([context.annotation,context.citation.quote])));
   if(!row)return;
   const [main,also]=row[locale].split('|');
   return previous.includes(main)?also:main;
