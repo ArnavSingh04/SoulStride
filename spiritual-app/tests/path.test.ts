@@ -36,3 +36,17 @@ test('the questions and response in pauri one preserve intent in each locale',()
     assert.deepEqual(actual,keys[stage]);
   }
 });
+
+test('pauri two distinguishes universal scope from understanding and ego',()=>{
+  const keys={
+    child:['all','part','nobody'],
+    teen:['pain','include','room','ego'],
+    young:['unsaid','inside','ego'],
+    adult:['scope','listen','ego']
+  };
+  const pauri=path.find(o=>o.id==='japji.2')!;
+  for (const locale of locales) for (const stage of stages){
+    const v=variantFor(pauri,{locale,stage})!;
+    assert.deepEqual([...v.exercises,v.recall].map(q=>q.correctId),keys[stage]);
+  }
+});

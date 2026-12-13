@@ -12,3 +12,13 @@ The verse moves from limits to two questions and an answer. The four opening lin
 [Professor Sahib Singh’s Darpan, Ang 1](https://www.gurugranthdarpan.net/0001.html) reads the opening image in terms of outward cleansing. [SriGranth, Ang 1](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1) displays an English rendering in terms of thought. The learning materials quote the app’s verified original. They examine the shared emphasis on limits and leave room for both readings. Neither gloss is a keyed answer.
 
 The examples of a printed credit, a puzzle piece, a lease and a private conversation illustrate possible actions. Truthful living has a wider spiritual scope than reporting a fact. The answer never equates a person’s command with divine will or treats a need for privacy as falsehood. The final review should check that distinction in each locale.
+
+## Pauri 2 · Ang 1
+
+`japji.2` keeps jp.011–016 together. The structure moves from naming what comes into being through Hukam to a claim about all, then to a change in the speaker. The lesson distinguishes universal scope from the possibility of describing Hukam fully. See [Ang 1](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1) and the [Darpan discussion](https://www.gurugranthdarpan.net/0001.html).
+
+| Lines | Direct work | Boundaries |
+|---|---|---|
+| jp.011–012 | Children consider the growing bean. Young adults test the limits of a map. Teens revisit honour. | Naming dependence on Hukam leaves room to recognise a person’s effort. |
+| jp.013–014 | Teens identify the pair for pain and joy. Adults read difference, blessing and wandering in the context of losing work. | High and low remain part of the contrast. No caste hierarchy, diagnosis of spiritual worth or explanation of an individual's suffering is taught. |
+| jp.015–016 | Every stage distinguishes everyone's inclusion in Hukam from understanding it. Practice and recall examine the self-centred claim to know or control the whole. | Counting pronouns is a distractor. The explanation of haumai introduces self-centredness and leaves its fuller study for later. |
