@@ -38,3 +38,16 @@ Eight entries beginning ਗਾਵੈ ਕੋ lead into a shift in sound, then the
 | japji.3.giving | jp.029–030 | Young adults revisit Hukam. Adults read joy and freedom from anxiety in the closing line and question using it to impose an unlimited obligation on a volunteer. |
 
 Each profile sees every cited line. The assessment covers the shared movement with the specific emphases above, without testing every vocabulary item in every profile.
+
+## Pauri 4 · Ang 2
+
+`japji.4` keeps the two questions between the lines describing the Giver and the response about Amrit Vela. This preserves the move from asking for something to reflecting on the source of gifts.
+
+| Lines | Scope |
+|---|---|
+| jp.031–032 | Love, requests, gifts and the Giver. Children find ਦੇਹਿ ਦੇਹਿ. Young adults connect the Giver with an offering. |
+| jp.033–034 | What could we offer and say? Teens examine a prayer for an exam without a promised outcome. |
+| jp.035 | Early morning remembrance of the Name and reflection. Adults distinguish a calendar entry from the practice itself. No exact clock time or score for waking is asserted. |
+| jp.036–037 | ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ connects liberation and grace. The True One closes the reading. The final words are contextual, without a separate assessment. |
+
+[Ang 2 on SriGranth](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2) and [Professor Sahib Singh’s Darpan](https://www.gurugranthdarpan.net/0002.html) differ on some terms, including the garment image. This lesson avoids testing a single interpretation of ਕਰਮੀ ਆਵੈ ਕਪੜਾ or ਸਾਚੁ ਨਾਇ. The application checks neither prohibit offerings nor turn them into a transaction.

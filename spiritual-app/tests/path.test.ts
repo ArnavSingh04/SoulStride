@@ -72,3 +72,23 @@ test('pauri three keeps the far/near pair across the Ang and the shift to receiv
     assert.deepEqual(actual,keys[stage]);
   }
 });
+
+function checkIntent(section:string,keys:Record<typeof stages[number],string[]>) {
+  const parts=path.filter(o=>o.passageId===section);
+  for (const locale of locales) for (const stage of stages) {
+    const actual=parts.flatMap(o=>{
+      const v=variantFor(o,{locale,stage})!;
+      return [...v.exercises,v.recall].map(q=>q.correctId);
+    });
+    assert.deepEqual(actual,keys[stage]);
+  }
+}
+
+test('pauri four connects asking and offering to remembrance and grace',()=>{
+  checkIntent('japji.4',{
+    child:['ask','remember','dawn'],
+    teen:['say','reflect','think'],
+    young:['giver','grace','love'],
+    adult:['practice','return','grace']
+  });
+});
