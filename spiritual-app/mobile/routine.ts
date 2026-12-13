@@ -1,29 +1,67 @@
 import {localDay,type Occurrence,type State} from './model';
+
 export const clock=(x:Occurrence)=>String(x.hour).padStart(2,'0')+':'+String(x.minute).padStart(2,'0');
 export function key(id:string,date:Date){return localDay(date)+'|'+id}
-export function record(s:State,id:string,date:Date){
+export function active(x:Occurrence,date:Date){return x.weekdays.includes(date.getDay()+1)}
+export function ordered(list:Occurrence[]){
+  return list.slice().sort((a,b)=>a.hour-b.hour||a.minute-b.minute);
+}
+export function groupOf(hour:number){
+  return hour<12?'morning':hour<17?'afternoon':'evening';
+}
+export function record(s:State,id:string,date:Date):State{
   const k=key(id,date);
   if(s.log[k])return s;
   const slot=s.routine.find(x=>x.id===id);
-  if(!slot||!slot.weekdays.includes(date.getDay()+1))return s;
+  if(!slot||!active(slot,date))return s;
   const positions={...s.positions};
-  delete positions['slot:'+id];
+  const reading='slot:'+id;
+  const backup='undo:'+id;
+  if(positions[reading])positions[backup]=localDay(date)+'|'+positions[reading];
+  else delete positions[backup];
+  delete positions[reading];
   return {...s,positions,log:{...s.log,[k]:slot.prayer}};
+}
+export function undo(s:State,id:string,date:Date):State{
+  const k=key(id,date);
+  if(!s.log[k]||!s.routine.some(x=>x.id===id&&x.prayer===s.log[k]))return s;
+  const log={...s.log},positions={...s.positions};
+  delete log[k];
+  const backup='undo:'+id;
+  const [day,...old]=(positions[backup]??'').split('|');
+  if(day===localDay(date)&&old.length&&!positions['slot:'+id])positions['slot:'+id]=old.join('|');
+  delete positions[backup];
+  return {...s,positions,log};
 }
 export function updateSlot(list:Occurrence[],slot:Occurrence){
   return list.some(x=>x.id===slot.id)?list.map(x=>x.id===slot.id?slot:x):[...list,slot];
 }
 export function nextSlot(s:State,now:Date){
+  // Local calendar days, not 24-hour jumps. The first uncompleted paath can
+  // already be due. Noon avoids the clock transition at either end of a day.
+  const list=ordered(s.routine);
   for(let day=0;day<=7;day++){
     const date=new Date(now.getFullYear(),now.getMonth(),now.getDate()+day,12);
-    const slot=s.routine.filter(x=>x.weekdays.includes(date.getDay()+1)&&!s.log[key(x.id,date)]).sort((a,b)=>clock(a).localeCompare(clock(b)))[0];
+    const slot=list.find(x=>active(x,date)&&!s.log[key(x.id,date)]);
     if(slot)return {date,slot,day};
   }
 }
+export const reminderOffsets=[0,5,10,15,30];
+export function minutesBefore(x:Occurrence&{offset?:number}){
+  return x.offset&&reminderOffsets.includes(x.offset)?x.offset:0;
+}
 export function requests(list:Occurrence[],scope:string){
-  return list.filter(x=>x.remind).flatMap(x=>x.weekdays.map(weekday=>({
-    identifier:['ss',scope,x.id,weekday].join('.'),occurrence:x.id,prayer:x.prayer,weekday,hour:x.hour,minute:x.minute
-  })));
+  return list.filter(x=>x.remind).flatMap(x=>[...new Set(x.weekdays)].map(day=>{
+    const local=x.hour*60+x.minute-minutesBefore(x);
+    const when=(local+1440)%1440;
+    // Expo weekdays use Sunday=1. Keep the identifier tied to the actual
+    // sitting, even when its advance reminder falls the night before.
+    return {
+      identifier:['ss',scope,x.id,day].join('.'),occurrence:x.id,prayer:x.prayer,
+      weekday:local<0?(day===1?7:day-1):day,hour:Math.floor(when/60),minute:when%60,
+      time:clock(x)
+    };
+  }));
 }
 export function diffReminders(list:Occurrence[],scope:string,previous:{identifier:string; stamp?:unknown}[],zone:string){
   const wanted=requests(list,scope).map(r=>({...r,stamp:JSON.stringify([r,zone])}));
