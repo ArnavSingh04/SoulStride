@@ -165,7 +165,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
       case 'reader':return <Library s={s} open={open} openAa={openAa} onLive={live}/>;
       case 'routine':return <Routine s={s} save={save} open={open} denied={denied}/>;
       case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>open(locate(e.lineIds[0]))}/>;
-      case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={open} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible}/>;
+      case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={open} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible} keyboard={keyboard}/>;
     }
   };
   const overlay=(page:Route,active:boolean)=>{

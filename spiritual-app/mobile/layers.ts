@@ -51,5 +51,17 @@ export function resolveLayers(line:Line,s:State):ReadingLayer[]{
   }
   return out;
 }
+// Keep per-line controls and accessibility in sync with the resolved text.
+// A pronunciation substituted for missing reading notes needs an explicit
+// explanation, even if the visible section has no translation at all.
+export function availability(line:Line,s:State){
+  const layers=resolveLayers(line,s);
+  const has=(kind:ReadingLayer['kind'])=>layers.some(l=>l.kind===kind);
+  return {
+    fallback:has('fallback')&&layers.length>1,
+    noNote:s.meaning&&!has('meaning'),
+    noTranslation:s.translation&&!has('translation')
+  };
+}
 export const hideOriginal=(s:State)=>!s.original&&s.locale!=='pa';
 export const allowedProse=(v:string,s:State)=>!hideOriginal(s)||!gum.test(v);

@@ -14,10 +14,10 @@ import {client,expired,type Turn,type Fault} from './client';
 import {CloudChoice,Invitation,Notice,fault} from './Account';
 import {readDraft,writeDraft} from './session';
 
-type Props={device:Device;open:Open;openAa:()=>void;settings:()=>void;toRead:()=>void;visible:boolean};
+type Props={device:Device;open:Open;openAa:()=>void;settings:()=>void;toRead:()=>void;visible:boolean;keyboard:boolean};
 type Exchange=Turn&{id:string};
 type Work={controller:AbortController;thread:string;request:string};
-export function Guide({device,open,openAa,settings,toRead,visible}:Props){
+export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Props){
   const {s,session}=device;
   const {t,lang,p}=useUI();
   const [sheet,set]=useState<'invitation'|'cloud'|'clear'>();
@@ -36,7 +36,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
   const signed=!!session&&!expired(session);
   const allowed=signed&&session.cloud&&(!managed||session.managed)&&s.consent===2&&!s.revocationPending;
   const {fontScale,height}=useWindowDimensions();
-  const compact=height/fontScale<480;
+  const compact=keyboard||height/fontScale<480;
   const clearLabel=t('Clear conversation','बातचीत हटाएँ','ਗੱਲਬਾਤ ਹਟਾਓ');
   const composer=t('Ask a question…','सवाल पूछें…','ਸਵਾਲ ਪੁੱਛੋ…');
   const stop=useCallback(()=>{
@@ -123,7 +123,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
       onContentSizeChange={()=>{if(!focusReply.current&&(busy||issue))scroll.current?.scrollToEnd({animated:false})}}
       onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
-      {!turns.length&&!busy&&!failed&&<View style={{gap:14,paddingVertical:8}}>
+      {!turns.length&&!busy&&!failed&&<View style={{gap:compact?6:14,paddingVertical:compact?2:8}}>
         {!compact&&<View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
           <Ionicons name="sunny-outline" size={30} color={p.deep}/>
         </View>}
@@ -131,7 +131,8 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
         {!compact&&<T size={16} color={p.soft}>{t('Explore a question through Sri Guru Granth Sahib Ji. Tap a reference to read the passage in context.',
           'श्री गुरु ग्रंथ साहिब जी के साथ अपने सवाल पर विचार करें। संदर्भ पर टैप करके पूरा अंश पढ़ें।',
           'ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਵਿਚਾਰ ਕਰੋ। ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹਨ ਲਈ ਹਵਾਲਾ ਛੂਹੋ।')}</T>}
-        {allowed&&suggest}
+        {keyboard&&!!draft&&<T size={14} color={p.soft}>{t('Leave out names and personal details.','नाम और निजी जानकारी न लिखें।','ਨਾਂ ਅਤੇ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਾ ਲਿਖੋ।')}</T>}
+        {allowed&&(!keyboard||!draft)&&suggest}
       </View>}
       {turns.map(exchange=><View key={exchange.id} style={{gap:12}} onLayout={event=>{
         if(focusReply.current!==exchange.id)return;
@@ -182,7 +183,7 @@ export function Guide({device,open,openAa,settings,toRead,visible}:Props){
           autoComplete="off" importantForAutofill="no"
           style={{flex:1,minHeight:48,maxHeight:compact?88:132,paddingLeft:12,paddingVertical:11,fontSize:16,fontFamily:font(draft||composer),color:p.ink}}/>
         <Pressable accessibilityRole="button" testID={busy?'cancel-turn':'send'} accessibilityLabel={busy?cancel:send}
-          disabled={!busy&&!draft.trim()} onPress={()=>busy?stop():void ask(draft)}
+          accessibilityState={{disabled:!busy&&!draft.trim()}} disabled={!busy&&!draft.trim()} onPress={()=>busy?stop():void ask(draft)}
           style={{height:48,width:48,borderRadius:24,alignItems:'center',justifyContent:'center',backgroundColor:busy||draft.trim()?p.action:p.mint}}>
           <Ionicons name={busy?'stop':'arrow-up'} size={24} color={busy||draft.trim()?p.on:p.soft}/>
         </Pressable>

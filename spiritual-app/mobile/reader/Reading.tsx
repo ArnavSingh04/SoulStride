@@ -6,7 +6,7 @@ import {ensureAng} from '../../sources/pages';
 import {sectionTitle} from '../../sources/titles';
 import type {Open} from '../Library';
 import type {State} from '../model';
-import {resolveLayers} from '../layers';
+import {availability,resolveLayers} from '../layers';
 import {active,key,record,undo} from '../routine';
 import {angOf,bookmark,fullTarget,pageOf,positionLabel,remember,titleFor,type Target} from '../reading';
 import {Button,T,useUI} from '../ui';
@@ -88,7 +88,10 @@ function Loaded({s,save,at,correct,openAa,select,highlight}:Props&{select:(targe
   const line=lineById(visible.id);
   const section=line&&page&&line.sectionId!=='1DSA'?line.sectionId:undefined;
   const title=prayer?titleFor(visible,lang):here;
-  const location=prayer?here:section&&sourceSections[section]?sectionTitle(section,String(sourceSections[section][0]))[lang]:'';
+  const info=line&&availability(line,s);
+  const location=info?.fallback?t('Pronunciation only','केवल उच्चारण','ਸਿਰਫ਼ ਉਚਾਰਨ'):
+    info?.noNote?t('No note here','यहाँ भाव नहीं है','ਇੱਥੇ ਭਾਵ ਨਹੀਂ'):
+    prayer?here:section&&sourceSections[section]?sectionTitle(section,String(sourceSections[section][0]))[lang]:'';
   const tight=width/fontScale<278;
   const options=t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ');
   const book=saved?t('Remove bookmark','बुकमार्क हटाएँ','ਨਿਸ਼ਾਨ ਹਟਾਓ'):t('Bookmark this line','पंक्ति सहेजें','ਪੰਕਤੀ ਸੰਭਾਲੋ');
@@ -135,7 +138,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight}:Props&{select:(targe
       <View style={{flex:1,paddingLeft:1}} accessible accessibilityRole="header"
         accessibilityLabel={[title,location].filter(Boolean).join('. ')}>
         <T heavy size={tight?14:16}>{tight&&prayer?here:title}</T>
-        {!tight&&!!location&&<T size={13} color={p.soft}>{location}</T>}
+        {(!tight||info?.fallback)&&!!location&&<T size={13} color={p.soft}>{location}</T>}
       </View>
       <Tool id="layers" label={options} onPress={()=>{flush();openAa()}}/>
       <Tool id="bookmark-current" icon={saved?'bookmark':'bookmark-outline'} chosen={saved} label={book} onPress={()=>void mark(current.current)}/>

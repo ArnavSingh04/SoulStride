@@ -3,7 +3,7 @@ import {Pressable,ScrollView,Text,View} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {corpus} from '../../sources';
 import {authorName} from '../../sources/titles';
-import {resolveLayers} from '../layers';
+import {availability,resolveLayers} from '../layers';
 import type {State} from '../model';
 import {lineLabel,marker,pageOf,positionLabel,ref,titleFor} from '../reading';
 import {Button,font,T,useUI} from '../ui';
@@ -17,6 +17,7 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
   const saved=s.bookmarks.includes(line.id);
   const label=saved?t('Remove bookmark','बुकमार्क हटाएँ','ਨਿਸ਼ਾਨ ਹਟਾਓ'):t('Bookmark this line','पंक्ति सहेजें','ਪੰਕਤੀ ਸੰਭਾਲੋ');
   const part=positionLabel(at,lang);
+  const info=availability(line,s);
   const reference=ref(line,lang);
   const credit=authorName(line.author,lang);
   const edition=corpus.editions.find(e=>e.id===line.edition);
@@ -36,6 +37,8 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
         <Text selectable style={{color:p.ink,fontFamily:font(layer.text),fontSize:layer.size,lineHeight:Math.ceil(layer.size*Math.max(1.65,s.gap))}}>{layer.text}</Text>
         {layer.attribution&&<T color={p.soft} size={13}>{layer.attribution}</T>}
       </View>)}
+      {info.noNote&&<T size={14} color={p.soft}>{t('There’s no reading note for this line yet.','इस पंक्ति का सरल भाव अभी नहीं है।','ਇਸ ਪੰਕਤੀ ਦਾ ਸੌਖਾ ਭਾਵ ਹਾਲੇ ਨਹੀਂ ਹੈ।')}</T>}
+      {info.noTranslation&&<T size={14} color={p.soft}>{t('No historical translation is available for this line in your selected language.','चुनी भाषा में इस पंक्ति का ऐतिहासिक अनुवाद उपलब्ध नहीं है।','ਚੁਣੀ ਭਾਸ਼ਾ ਵਿਚ ਇਸ ਪੰਕਤੀ ਦਾ ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ ਨਹੀਂ ਮਿਲਿਆ।')}</T>}
       {credit?<T heavy>{credit}</T>:null}
       {edition&&<T color={p.soft} size={14}>{edition.source}</T>}
       {at.seq==='rehraas-sahib'&&<T size={14} color={p.soft}>{t('Shabad OS Rehras Sahib (S.). Your family’s order may differ.',
@@ -68,6 +71,9 @@ export const Verse=React.memo(function Verse({s,row,saved,highlight,show}:{saved
       <View style={{height:1,flex:1,backgroundColor:p.edge}}/>
     </View>}
     {layers.map((layer,index)=>{
+      // Keep a long run readable. The header carries the persistent notice,
+      // the full hint is spoken per occurrence and repeated at each marker.
+      if(layer.kind==='fallback'&&layers.length>1&&!location&&!highlight)return null;
       const first=index===0||layers[index-1].kind==='fallback';
       const tone=layer.kind==='fallback'?p.soft:first?p.ink:layer.kind==='roman'||layer.kind==='devanagari'?p.action:p.soft;
       return <View key={layer.kind} style={{gap:4}}>
