@@ -26,5 +26,8 @@ import {now} from './now';
 import {morsel} from './morsel';
 import {unstruck} from './unstruck';
 import {pool} from './pool';
+import {lotus} from './lotus';
+import {diamond} from './diamond';
+import {mingling} from './mingling';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn,embers,tongue,light,ferry,each,now,morsel,unstruck,pool,lotus,diamond,mingling].map(chapter);

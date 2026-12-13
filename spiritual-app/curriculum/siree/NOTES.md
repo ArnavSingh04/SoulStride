@@ -87,3 +87,15 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 21 · group.DHQ
 
 `siree.19` covers 874–888, `sg.21.U5G4` to `sg.21.DHBV`. Heading 874. The opening repeats sounds of greed. The pair *gumaan* and *maan* frame the pool image in the pause 878–879. The first line after the pause places remembrance beside wealth. Company and the gift of Naam, the warning about falsehood, the contrast of orientations in 885 and the true record at the close complete the setting. The source spelling in 875 has a double vowel mark. The learner’s sound cue is a provisional reading. The severe imagery of the third stanza is never applied as a name for another person.
+
+## Guru Nanak Dev Ji · Angs 21–22 · group.4U1
+
+`siree.20` covers 889–903, `sg.21.GJND` to `sg.22.GNHS`. Heading 889. Forgetting the Beloved is described as painful. The pause 893–894 pairs day and night with even a moment. The repeated light and awareness at 895 lead into the departure of cruelty and ego. The bridal stanza describes devotion. The fourth stanza on [Ang 22](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22) returns to fire, then water, an opening lotus and friendship with the True Guru. The individual fires are not identified in the lesson. Illness imagery is read figuratively, never used to explain anyone’s health or bar a learner from reading.
+
+## Guru Nanak Dev Ji · Ang 22 · group.4H1
+
+`siree.21` covers 904–918, `sg.22.SU63` to `sg.22.33JK`. Heading 904. The opening test of the mind and the priceless jewel prepare for the diamond in the Guru at the pause 908–909. Truthful trade, water on fire and the contrasts in stanza 3 lead back to the jewel, Naam and compassion. The price image is not a scale of human worth. Testing is directed towards the reader’s own mind.
+
+## Guru Nanak Dev Ji · Ang 22 · group.TBP
+
+`siree.22` covers 919–933, `sg.22.5LAQ` to `sg.22.UV9S`. Heading 919. Doubt and a change of place or clothing open the shabad. The pause 923–924 brings the fire inside and names the Guru’s words. The jewel of the mind, company and water merging into water at 925–927 prepare for the contrast of jewel and cowrie in 930. The return to crossing and the sound of the Shabad in the fourth stanza are kept distinct from the water image. No claim about the merit of a particular journey or dress is assessed.
