@@ -7,6 +7,11 @@ import family from './data/family.json';
 const rights: Rights = { comparison:'allowed', editorial:'allowed', bundle:'allowed',
   offline:'allowed', publicRepo:'allowed', paid:'unknown' };
 const sha256 = '517890c7e7c2f3dcef7f21b51d074a581b8eded4ebe14c504b84ea075ff16aeb';
+const historical = {
+  edition:'macauliffe-1909-1',
+  attribution:'Max Arthur Macauliffe · The Sikh Religion (1909), I, p. 212',
+  text:'Make association with men thine Ai Panth, and the conquest of thy heart the conquest of the world.'
+};
 const editions: Edition[] = [
   { id:'ss-japji-1', name:'Japji Sahib · SGGS 1–8',
     source:'Shabad OS 5.0.0-next.0 · SGPC Shabadaarth · JAPJ', sha256, rights, review:'verified' },
@@ -16,6 +21,9 @@ const editions: Edition[] = [
     source:'Shabad OS 5.0.0-next.0 · SGPC Das Granthi 2014 · DGDG', sha256, rights, review:'verified' },
   { id:'ss-rhrs-1', name:'Shabad OS · Rehras Sahib (S.)',
     source:'Shabad OS 5.0.0-next.0 · RHRS · SGGS + Sri Dasam Granth', sha256, rights, review:'verified' },
+  { id:historical.edition, name:historical.attribution,
+    source:'https://en.wikisource.org/wiki/Page:The_Sikh_Religion,_its_gurus,_sacred_writings_and_authors_Vol_1.djvu/308',
+    sha256:'18365e3baaae5b059a51ac1d9aa612df938e9fd9980d3d3fd45d4dbbaede465f', rights, review:'verified' },
 ];
 export const sourceSections: Record<string, (string|number)[]> = family.sections;
 const authors: Record<string, string> = family.authors;
@@ -42,6 +50,7 @@ export function unpack(row:string):SourceLine {
     ...(dasam?{}:{ang:Number(page)}),
     author:authors[writer] ? authors[writer]+' Ji' : '',
     original, roman:cue?.roman ?? (roman || undefined), devanagari:devanagari || undefined,
+    ...(id==='jp.292' ? {translations:{en:historical}} : {}),
     review:'verified'
   };
 }

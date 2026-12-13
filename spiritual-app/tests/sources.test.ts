@@ -39,6 +39,18 @@ test('identical refrains are separate occurrences, even across Ang boundaries',(
 });
 
 
+test('Macauliffe is identified as a separate historical translation for a single occurrence',()=>{
+  const translated=corpus.lines.filter(l=>l.translations);
+  assert.deepEqual(translated.map(l=>l.id),['jp.292']);
+  const layer=getAng(6).find(l=>l.id==='jp.292')?.translations?.en;
+  assert.ok(layer);
+  const book=corpus.editions.find(e=>e.id===layer.edition);
+  assert.equal(book?.sha256,createHash('sha256').update(layer.text).digest('hex'));
+  assert.equal(book?.rights.offline,'allowed');
+  assert.equal(book?.name,layer.attribution);
+  assert.ok(!translated[0].translations?.hi);
+});
+
 test('published source files are exactly the reviewed projection',()=>{
   const hash=createHash('sha256');
   for(const name of ['family',...Array.from({length:29},(_,i)=>'ang-'+(i*50+1))]){
