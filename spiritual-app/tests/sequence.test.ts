@@ -14,7 +14,7 @@ test('the whole Japji path is reachable from a fresh guest or with the sample al
   assert.deepEqual(japji.flatMap(o=>o.lineIds),corpus.prayers.find(p=>p.id==='japji-sahib')!.lineIds);
   assert.equal(japji.at(-1)?.id,'japji.salok');
   const ordered=path.flatMap(o=>o.lineIds.map(k=>lineById(k)?.order));
-  assert.deepEqual(ordered,Array.from({length:409},(_,i)=>i+1));
+  assert.deepEqual(ordered,Array.from({length:469},(_,i)=>i+1));
   for(const done of [new Set<string>(),new Set([win.id])]){
     for(const o of path){
       assert.ok(o.prerequisites.every(k=>done.has(k)),o.id);
