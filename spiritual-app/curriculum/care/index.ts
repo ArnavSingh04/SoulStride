@@ -74,7 +74,7 @@ export const care:Objective[] = [{
     }),
     ...study({
       stage:'adult',
-      title:['A box for the first night','पहली रात के लिए एक डिब्बा','ਪਹਿਲੀ ਰਾਤ ਲਈ ਇਕ ਡੱਬਾ'],
+      title:['Just one bag','बस एक थैला','ਬੱਸ ਇਕ ਝੋਲਾ'],
       goal:['Read the family list in light of the questions on either side of it.','परिवार की सूची को उसके दोनों ओर के सवालों के साथ पढ़ें।','ਪਰਿਵਾਰ ਦੀ ਸੂਚੀ ਨੂੰ ਉਹਦੇ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੇ ਸਵਾਲਾਂ ਨਾਲ ਪੜ੍ਹੋ।'],
       misconception:['If I cannot make everything turn out well, the help I give counts for very little.','अगर मैं सब कुछ ठीक नहीं कर सकता तो मेरी मदद का भी क्या मोल है।','ਜੇ ਮੈਂ ਸਭ ਕੁਝ ਠੀਕ ਨਹੀਂ ਕਰ ਸਕਦਾ ਤਾਂ ਮੇਰੀ ਮਦਦ ਦਾ ਵੀ ਕੀ ਮੁੱਲ ਹੈ।'],
       scene:['Your daughter is moving into her first rented room, a day’s train ride away. She asks you to pack a little dal for the first night. You have filled three bags already. “If I forget something,” you think, “who will look after her there?”','बेटी पहली बार किराये के कमरे में रहने जा रही है। ट्रेन से पूरे दिन का सफ़र है। उसने पहली रात के लिए थोड़ी सी दाल बाँधने को कहा था। आप तीन थैले भर चुके हैं। मन में सवाल है, “मुझसे कुछ छूट गया तो वहाँ इसका ख़याल कौन रखेगा?”','ਧੀ ਪਹਿਲੀ ਵਾਰ ਕਿਰਾਏ ਦੇ ਕਮਰੇ ਵਿਚ ਰਹਿਣ ਜਾ ਰਹੀ ਹੈ। ਰੇਲ ਦਾ ਪੂਰੇ ਦਿਨ ਦਾ ਸਫ਼ਰ ਹੈ। ਉਹਨੇ ਪਹਿਲੀ ਰਾਤ ਲਈ ਥੋੜ੍ਹੀ ਜਿਹੀ ਦਾਲ ਬੰਨ੍ਹਣ ਨੂੰ ਆਖਿਆ ਸੀ। ਤੁਸੀਂ ਤਿੰਨ ਝੋਲੇ ਭਰ ਲਏ ਹਨ। ਮਨ ਵਿਚ ਸਵਾਲ ਹੈ, “ਜੇ ਮੈਥੋਂ ਕੁਝ ਰਹਿ ਗਿਆ ਤਾਂ ਉੱਥੇ ਇਹਦਾ ਖ਼ਿਆਲ ਕੌਣ ਰੱਖੇਗਾ?”'],

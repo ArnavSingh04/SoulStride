@@ -7,7 +7,7 @@ Guru Nanak Dev Ji, SGGS Ang 9, reader group `group.9UG`. The [verified source ed
 | Objective | Source orders | Teaching and practice |
 |---|---|---|
 | sodar.2.opening · 41 | 410 | The heading identifies Raag Aasaa and the first Guru. The adult explanation identifies both. Keep this structural line with the first stanza, without a separate test. The next shabad has the same heading at 429. Its occurrence is distinct. |
-| sodar.2.opening | 411–414 | Children distinguish saying “great” from the question of how great. Adults trace hearing, seeing, the limits of comparison and absorption in the One. They put aside a household account to practise direct address. |
+| sodar.2.opening | 411–414 | Children distinguish saying “great” from the question of how great. Adults trace hearing, seeing, the limits of comparison and absorption in the One. They put aside their list of supplies for langar to practise direct address. |
 | sodar.2.opening | 415–416 | Keep the whole two-line refrain together. The marker at the end of the second line applies to the preceding address too. Teens locate the beginning and restore a missing line in their notes. Children compare ਸਭੁ ਕੋਇ with ਕੋਇ ਨ ਜਾਣੈ. |
 | sodar.2.opening | 417–420 | The two uses of ਮਿਲਿ build a joint effort. Young adults test a proposed summary against the tiny measure ਤਿਲੁ in the stanza’s conclusion. Reading through the ending avoids taking ਕੀਮਤਿ ਪਾਈ in isolation. |
 | sodar.2 · 41.5 | 421–424 | After the close of stanza two, attention turns to the source of human attainments. Teens distinguish school records of service from grace. Young adults follow the shift from ਸਿਧਾ to ਸਿਧੀ and ask how to acknowledge both practice and grace. |
