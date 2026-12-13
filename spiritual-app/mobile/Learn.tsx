@@ -2,13 +2,13 @@ import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {FlatList,Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
 import Svg,{Path} from 'react-native-svg';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import type {Entry,CourseManifest} from '../shared/v2';
+import type {Entry,CourseManifest,Topic} from '../shared/v2';
 import {starter} from '../shared/v2';
 import {profile,type State} from './model';
 import {geometry,riverPath,type NodeBox} from './pathGeometry';
 import {loadVariant} from './segments';
 import {linkEntry,pathProbe} from './pathProbe';
-import {available,pathway,recommend,strandTitle,theme,titleForLesson,unmet,type Plan} from './learning';
+import {available,pathway,recommend,strandTitle,studyKey,theme,titleForLesson,unmet,type Plan} from './learning';
 import {Bar,Link,type Save} from './Controls';
 import {Divider,Field,Item,Sheet,Tool} from './reader/controls';
 import {Valley} from './Art';
@@ -19,13 +19,16 @@ function Picker({entries,s,choose,focus,close,linear,change}:{entries:Entry[];s:
   const {t,lang}=useUI();
   const [query,type]=useState('');
   const [by,mode]=useState<'book'|'part'|'theme'>('book');
-  const [topic,filter]=useState<string>();
-  const names:Record<string,string>={
+  const [topic,filter]=useState<Topic>();
+  const names:Record<Topic,string>={
     listen:t('Listening','सुनना','ਸੁਣਨਾ'),trust:t('Trust','भरोसा','ਭਰੋਸਾ'),belong:t('Belonging','अपनापन','ਅਪਣੱਤ'),
-    praise:t('Praise','स्तुति','ਸਿਫ਼ਤ'),wonder:t('Wonder','विस्मय','ਅਸਚਰਜ'),practice:t('Daily practice','रोज़ का अभ्यास','ਰੋਜ਼ ਦਾ ਅਭਿਆਸ')
+    praise:t('Praise','स्तुति','ਸਿਫ਼ਤ'),wonder:t('Wonder','विस्मय','ਅਸਚਰਜ'),practice:t('Daily practice','रोज़ का अभ्यास','ਰੋਜ਼ ਦਾ ਅਭਿਆਸ'),
+    courage:t('Fear and courage','डर और साहस','ਡਰ ਤੇ ਹਿੰਮਤ'),humble:t('Ego and humility','अहंकार और नम्रता','ਹਉਮੈ ਤੇ ਨਿਮਰਤਾ'),
+    giving:t('Giving and receiving','देना और पाना','ਦੇਣਾ ਤੇ ਲੈਣਾ'),time:t('Our time here','जीवन का समय','ਜੀਵਨ ਦਾ ਸਮਾਂ'),
+    truth:t('Living truthfully','सच्चा आचरण','ਸੱਚਾ ਆਚਰਨ')
   };
-  const search=query.trim().toLowerCase();
-  const source=entries.filter(e=>(!topic||theme(e)===topic)&&(!search||[titleForLesson(e,s),e.chapter[lang],names[theme(e)]].some(v=>v.toLowerCase().includes(search))));
+  const search=studyKey(query);
+  const source=entries.filter(e=>(!topic||theme(e)===topic)&&(!search||[titleForLesson(e,s),e.chapter[lang],e.chapter.en,names[theme(e)]].some(v=>studyKey(v).includes(search))));
   const list=search||topic?source:[...new Map([...source].reverse().map(e=>[by==='book'?e.strand:by==='part'?e.passageId:theme(e),e])).values()].reverse().sort((a,b)=>a.order-b.order);
   const q=t('Find a story or unit','कहानी या इकाई खोजें','ਕਹਾਣੀ ਜਾਂ ਇਕਾਈ ਲੱਭੋ');
   return <Sheet expanded title={t('Choose what to study','क्या सीखना है चुनें','ਕੀ ਸਿੱਖਣਾ ਹੈ ਚੁਣੋ')} close={close}>
@@ -37,13 +40,17 @@ function Picker({entries,s,choose,focus,close,linear,change}:{entries:Entry[];s:
       </ScrollView>
       {topic&&<Link label={names[topic]} icon="arrow-back" action={()=>filter(undefined)}/>}
     </View>
-    <FlatList keyboardShouldPersistTaps="handled" data={list} keyExtractor={e=>e.id} ItemSeparatorComponent={()=> <Divider/>}
+    <FlatList key={topic??(search?'search':by)} keyboardShouldPersistTaps="handled" data={list} keyExtractor={e=>e.id} ItemSeparatorComponent={()=> <Divider/>}
       ListHeaderComponent={!search&&!topic&&by==='book'?<Item id="all-strands" selected={!s.strand} icon="trail-sign-outline" onPress={()=>choose()}
         label={t('Main journey','मुख्य यात्रा','ਮੁੱਖ ਸਫ਼ਰ')}/>:null}
       ListEmptyComponent={<View style={{padding:20}}><T>{t('No stories found. Try a different word.','दूसरे शब्द से खोजें।','ਹੋਰ ਲਫ਼ਜ਼ ਨਾਲ ਲੱਭੋ।')}</T></View>}
       renderItem={({item:e,index})=>{
         if(search||topic)return <Item id={'found-'+index} label={titleForLesson(e,s)} detail={e.chapter[lang]} onPress={()=>focus(e)}/>;
-        if(by==='theme')return <Item id={'topic-'+theme(e)} label={names[theme(e)]} onPress={()=>filter(theme(e))}/>;
+        if(by==='theme'){
+          const group=entries.filter(x=>theme(x)===theme(e));
+          return <Item id={'topic-'+theme(e)} label={names[theme(e)]} onPress={()=>filter(theme(e))}
+            detail={group.filter(x=>s.done[x.id]).length+' / '+group.length}/>;
+        }
         if(by==='part')return <Item id={'part-'+index} label={e.chapter[lang]} detail={titleForLesson(e,s)} onPress={()=>focus(e)}/>;
         const group=entries.filter(x=>x.strand===e.strand);
         return <Item id={'strand-'+e.strand} label={strandTitle(e,lang)} selected={s.strand===e.strand}

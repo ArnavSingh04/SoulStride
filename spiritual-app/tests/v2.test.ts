@@ -11,6 +11,8 @@ import {delivery,channel,utf8Length,toEvict} from '../mobile/delivery';
 import {groupSize,maxSegmentBytes,validateManifest,validateBlock,viewKey,angKey,windowWidth,lessonKey,type CourseManifest,type Entry} from '../shared/v2';
 import {pack} from '../mobile/content';
 import {revise} from '../curriculum/revision';
+import {topicFor} from '../curriculum/topics';
+import {studyKey,theme} from '../mobile/learning';
 import {courseCorpus} from '../curriculum/v2/extended';
 
 test('restoring 108 treats script as Devanagari, migrates once without disturbing existing anchors or steps',()=>{
@@ -75,6 +77,16 @@ test('multiple sessions retain their steps and recall intervals grow without ano
   const mirror=mergeProgress(empty,s.pending,s.pendingReviews);
   a.deepEqual(mirror.done,s.done);a.deepEqual(mergeProgress(mirror,s.pending,s.pendingReviews),mirror);
 });
+test('readable themes travel with a course and native-keyboard chapter search keeps vowel signs',()=>{
+  a.equal(studyKey('  Pauri  28'),studyKey('Pauri२८'));
+  a.equal(studyKey('ਪਉੜੀ · ੨੮'),studyKey('ਪਉੜੀ28'));
+  a.notEqual(studyKey('नाम'),studyKey('नम'));
+  a.equal(topicFor('sopurakh.1.praise'),'praise');
+  a.equal(topicFor('siree.18.unstruck'),'humble');
+  a.equal(theme({id:'sopurakh.1.praise'} as Entry),'praise');
+  a.equal(theme({id:'unknown.1',topic:'giving'} as Entry),'giving');
+  a.throws(()=>topicFor('test.unreviewed'));
+});
 test('all visible course variants have safe, distinct choices in non-reader modes',()=>{
   const edited=revise(pack.objectives);
   const passages=courseCorpus().passages;
@@ -93,6 +105,9 @@ test('all visible course variants have safe, distinct choices in non-reader mode
   for(const [i,e] of entries.entries())for(const v of edited[i].variants)chunks[lessonKey(e,v)]=example;
   const m=validateManifest({schema:2,sourceHash:'5d53634c2fb4e2d0b7785088c841217158e3d17520ce8262958f6cef4756f55f',sourceIds:pack.sourceIds,
     version:'2.0.0',previous:null,catalog:entries,review:'verified',rights:{bundle:'allowed',offline:'allowed'},chunks});
+  const withTopics=entries.map(e=>({...e,topic:topicFor(e.id)}));
+  a.equal(validateManifest({...m,catalog:withTopics}).catalog.length,entries.length);
+  a.throws(()=>validateManifest({...m,catalog:[{...entries[0],topic:'unknown' as never},...entries.slice(1)]}));
   const upgrade={...m,version:'2.1.0',previous:'2.0.0'};
   a.equal(validateManifest(m,upgrade),m);
   a.throws(()=>validateManifest({...m,sourceHash:'a'.repeat(64)}));

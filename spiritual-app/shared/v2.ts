@@ -8,9 +8,12 @@ export const windowWidth = 12;
 export const groupSize = 6;
 export const starter = 'japji.28';
 export type ViewKey = `${Locale}.${Stage}`;
+export const topics=['listen','trust','belong','praise','wonder','practice','courage','humble','giving','time','truth'] as const;
+export type Topic=typeof topics[number];
 export type Entry = Omit<Objective,'variants'|'quote'> & {
   titles: Record<ViewKey,string>;
   chapter: Localized;
+  topic?: Topic; // Optional on editions published before 2.5.
   strand: string;
   batch: number;
 };
@@ -55,6 +58,7 @@ export function validateManifest(m:CourseManifest,prior?:CourseManifest) {
       Number.isFinite(e.order)&&(!i||e.order>m.catalog[i-1].order)&&
       Array.isArray(e.prerequisites)&&e.prerequisites.every(k=>seen.has(k))&&
       Array.isArray(e.lineIds)&&e.lineIds.length>0&&e.lineIds.length<=400&&e.batch===Math.floor(i/groupSize));
+    insist(e.topic===undefined||topics.includes(e.topic));
     for(const key of e.lineIds){insist(sourceId.test(key)&&!used.has(key));used.add(key);}
     for(const locale of locales){
       insist(validText(e.chapter?.[locale])&&(locale==='pa'||!hidden.test(e.chapter[locale])));

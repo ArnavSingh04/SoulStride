@@ -1,5 +1,5 @@
 import type {Locale,Variant} from '../shared/v1';
-import {starter,viewKey,type Entry} from '../shared/v2';
+import {starter,viewKey,type Entry,type Topic} from '../shared/v2';
 import {profile,reviewQueue,type State,type Step} from './model';
 
 export const titleForLesson=(entry:Entry,s:State)=>entry.titles[viewKey(profile(s))];
@@ -40,13 +40,23 @@ export function recommend(s:State,entries:Entry[],strand=s.strand,today?:string)
   if(next)return {entry:next,review:false,again:false,resume:!!s.parked?.[next.id+'/study']};
   return {entry:choices.at(-1)!,review:false,again:true,resume:false};
 }
-export function theme(entry:Entry){
+// Keep old editions usable after an explicit channel rollback. Later lessons
+// carry an editor's classification and don't rely on their numeric prefix.
+export function theme(entry:Entry):Topic{
+  if(entry.topic)return entry.topic;
   if(/^japji\.(8|9|10|11)$/.test(entry.id))return 'listen';
   if(/^japji\.(12|13|14|15)$/.test(entry.id)||entry.id.includes('fear'))return 'trust';
-  if(/^(japji\.(28|29|salok)|sopurakh\.1)/.test(entry.id))return 'belong';
+  if(/^(japji\.(28|29|salok)|sopurakh\.1)$/.test(entry.id))return 'belong';
   if(/^(sodar\.|japji\.(3\.|27|32)|sopurakh\.1\.praise)/.test(entry.id))return 'praise';
   if(/^japji\.(16|17|18|19|2[1-6]|3[0145678])/.test(entry.id))return 'wonder';
   return 'practice';
+}
+// Search across a chapter's punctuation and accept the number keys on
+// Hindi and Punjabi keyboards. Preserve vowel signs in both scripts.
+export function studyKey(text:string){
+  return text.normalize('NFC').toLowerCase()
+    .replace(/[०-९੦-੯]/g,d=>String(d.charCodeAt(0)-(d<'੦'?0x966:0xa66)))
+    .replace(/[\s·'’.,:–—-]+/gu,'');
 }
 export function nextStep(v:Variant,step:Step){
   if(step.review||step.revisit)return 0;

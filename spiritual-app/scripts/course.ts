@@ -3,6 +3,7 @@ import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {gzipSync} from 'node:zlib';
 import {pack} from '../mobile/content';
+import {topicFor} from '../curriculum/topics';
 import {revise} from '../curriculum/revision';
 import {validatePack} from '../curriculum/validate';
 import {courseCorpus} from '../curriculum/v2/extended';
@@ -22,7 +23,7 @@ export function buildCourse(version='2.4.0',previous:string|null='2.3.0',out='di
   const catalog:Entry[]=objectives.map(({quote,variants,...o},i)=>{
     const passage=corpus.passages.find(p=>p.id===o.passageId)!;
     const titles=Object.fromEntries(variants.map(v=>[viewKey(v),v.title])) as Entry['titles'];
-    return {...o,titles,chapter:passage.title,strand:o.id.split('.')[0],batch:Math.floor(i/groupSize)};
+    return {...o,titles,topic:topicFor(o.id),chapter:passage.title,strand:o.id.split('.')[0],batch:Math.floor(i/groupSize)};
   });
   const chunks:CourseManifest['chunks']={};
   const manifest:CourseManifest={schema:2,version,previous,sourceHash:projection,review:'verified',
