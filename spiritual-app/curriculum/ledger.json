@@ -1587,11 +1587,11 @@
   ],
   "courseV2": {
     "schema": 2,
-    "version": "2.2.0",
-    "sha256": "de413cae366f173c729d75dfc2cf8edaa74ef4144850930f3366a73308f8b15f",
-    "reviewDigest": "27abeff5bdea5c162da6161f81ea06df01ea48744a81a6d668174068e7cf934d",
-    "previous": "2.1.0",
-    "next": "sg.14.6QG7",
+    "version": "2.3.0",
+    "sha256": "abde20c386567798b5c60853622f1ab682826f03c6ca868a2d350dc9ec464785",
+    "reviewDigest": "15f74ae4888fa689bf24fd4286eddbccbe43b10999232384b0fb332b68a96603",
+    "previous": "2.2.0",
+    "next": "sg.15.6L29",
     "claims": [],
     "published": [
       {
@@ -1622,51 +1622,60 @@
         "build": 111,
         "objectives": 77,
         "variants": 924
+      },
+      {
+        "version": "2.3.0",
+        "sha256": "abde20c386567798b5c60853622f1ab682826f03c6ca868a2d350dc9ec464785",
+        "reviewDigest": "15f74ae4888fa689bf24fd4286eddbccbe43b10999232384b0fb332b68a96603",
+        "commit": "4f81c133250d229b195e31a46b78cdb9278b925d",
+        "build": 111,
+        "objectives": 83,
+        "variants": 996
       }
     ],
-    "occurrences": 587,
+    "occurrences": 648,
     "editorial": {
       "scope": "curriculum/README.md",
       "all": {
-        "questions": 4665,
-        "chance": 37.72,
+        "questions": 5025,
+        "chance": 37.4,
         "positions": {
-          "1": 1680,
-          "2": 1944,
-          "3": 1041
+          "1": 1785,
+          "2": 2118,
+          "3": 1122
         },
         "chars": {
-          "longest": 37.8,
-          "shortest": 35.07,
-          "uniqueLongest": 1602
+          "longest": 34.21,
+          "shortest": 38.03,
+          "uniqueLongest": 1539
         },
         "words": {
-          "longest": 39.27,
-          "shortest": 34.33,
-          "uniqueLongest": 1269
+          "longest": 36.07,
+          "shortest": 36.76,
+          "uniqueLongest": 1181
         }
       },
       "application": {
-        "questions": 1470,
-        "chance": 36.29,
+        "questions": 1614,
+        "chance": 36.03,
         "positions": {
-          "1": 528,
-          "2": 553,
-          "3": 389
+          "1": 573,
+          "2": 619,
+          "3": 422
         },
         "chars": {
-          "longest": 36.18,
-          "shortest": 32.3,
-          "uniqueLongest": 489
+          "longest": 31.89,
+          "shortest": 36.01,
+          "uniqueLongest": 464
         },
         "words": {
-          "longest": 38.84,
-          "shortest": 31.77,
-          "uniqueLongest": 424
+          "longest": 35.51,
+          "shortest": 34.77,
+          "uniqueLongest": 410
         }
       },
       "nearFlags": 184,
-      "lengthFlags": 39
+      "lengthFlags": 5
     },
     "objectives": [
       {
@@ -3606,8 +3615,198 @@
         "recall": 12,
         "variants": 12,
         "firstPublished": "2.1.0"
+      },
+      {
+        "id": "siree.1",
+        "passage": "group.4ZR",
+        "lineIds": [
+          "sg.14.6QG7",
+          "sg.14.V3RU",
+          "sg.14.QG3S",
+          "sg.14.8MYA",
+          "sg.14.T1KV",
+          "sg.14.HSEE",
+          "sg.14.Y5V4"
+        ],
+        "structural": [
+          "sg.14.6QG7",
+          "sg.14.V3RU"
+        ],
+        "rahau": [
+          "sg.14.Y5V4"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Trace the turn from delight to the fear of forgetting Naam.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.1.power",
+        "passage": "group.4ZR",
+        "lineIds": [
+          "sg.14.WKBU",
+          "sg.14.JN37",
+          "sg.14.VP8Y",
+          "sg.14.3A5Q",
+          "sg.14.CGL7",
+          "sg.14.18JP",
+          "sg.14.YSFS",
+          "sg.14.0YTQ",
+          "sg.14.38DF"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.14.Y5V4"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Hear the same warning when admiration turns to authority.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.2",
+        "passage": "group.9VE",
+        "lineIds": [
+          "sg.14.6Z4H",
+          "sg.14.C6X7",
+          "sg.14.08AQ",
+          "sg.14.7XC0",
+          "sg.14.Y88L",
+          "sg.14.AXHS",
+          "sg.14.B4KX",
+          "sg.14.8EQV",
+          "sg.14.Z90A",
+          "sg.14.3ACG",
+          "sg.14.6UU4",
+          "sg.14.SXVA",
+          "sg.15.V17S",
+          "sg.15.E3JV",
+          "sg.15.3VSK"
+        ],
+        "structural": [
+          "sg.14.6Z4H"
+        ],
+        "rahau": [
+          "sg.14.AXHS"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "See why even a pen with endless ink cannot measure the One.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.3",
+        "passage": "group.9YX",
+        "lineIds": [
+          "sg.15.260S",
+          "sg.15.E1AC",
+          "sg.15.J72A",
+          "sg.15.Q6E1",
+          "sg.15.VULP",
+          "sg.15.2JP8",
+          "sg.15.C9TN",
+          "sg.15.ZTBF",
+          "sg.15.YG3A"
+        ],
+        "structural": [
+          "sg.15.260S"
+        ],
+        "rahau": [
+          "sg.15.2JP8"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Follow the word for an account from ordinary speech to a single breath.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.3.beside",
+        "passage": "group.9YX",
+        "lineIds": [
+          "sg.15.VXLH",
+          "sg.15.4BJV",
+          "sg.15.ZZ8J",
+          "sg.15.RFV7",
+          "sg.15.GLEZ",
+          "sg.15.PY7S"
+        ],
+        "structural": [],
+        "rahau": [
+          "sg.15.2JP8"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Find where praise of the One leads when people are pushed aside.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
+      },
+      {
+        "id": "siree.4",
+        "passage": "group.STK",
+        "lineIds": [
+          "sg.15.2A5Q",
+          "sg.15.96RT",
+          "sg.15.X0YP",
+          "sg.15.W6PF",
+          "sg.15.ASRM",
+          "sg.15.Y4YQ",
+          "sg.15.54GX",
+          "sg.15.A6DW",
+          "sg.15.KYHU",
+          "sg.15.PY18",
+          "sg.15.TSQT",
+          "sg.15.F1NX",
+          "sg.15.KN6M",
+          "sg.15.NDEV",
+          "sg.15.SGMH"
+        ],
+        "structural": [
+          "sg.15.2A5Q"
+        ],
+        "rahau": [
+          "sg.15.Y4YQ"
+        ],
+        "scope": "curriculum/siree/NOTES.md",
+        "focus": "Follow “my deeds” to the question of how I speak.",
+        "practice": [
+          "reading",
+          "application"
+        ],
+        "assessed": 48,
+        "recall": 12,
+        "variants": 12,
+        "firstPublished": "2.3.0"
       }
     ],
-    "contentCommit": "a38a202d65abf89cea990c596b64d0fda10ed3f1"
+    "contentCommit": "4f81c133250d229b195e31a46b78cdb9278b925d"
   }
 }

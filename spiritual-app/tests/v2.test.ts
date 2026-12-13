@@ -8,9 +8,10 @@ import {preset,resolveLayers} from '../mobile/layers';
 import {empty,parseState,start,finish,reviewQueue,miss,changeProfile,type State} from '../mobile/model';
 import {mergeProgress} from '../mobile/merge';
 import {delivery,channel,utf8Length,toEvict} from '../mobile/delivery';
-import {maxSegmentBytes,validateManifest,validateBlock,viewKey,angKey,windowWidth,lessonKey,type CourseManifest,type Entry} from '../shared/v2';
+import {groupSize,maxSegmentBytes,validateManifest,validateBlock,viewKey,angKey,windowWidth,lessonKey,type CourseManifest,type Entry} from '../shared/v2';
 import {pack} from '../mobile/content';
 import {revise} from '../curriculum/revision';
+import {courseCorpus} from '../curriculum/v2/extended';
 
 test('restoring 108 treats script as Devanagari, migrates once without disturbing existing anchors or steps',()=>{
   const raw={...empty,ready:true,locale:'hi',stage:'teen',language:'hi',script:true,roman:false,
@@ -76,8 +77,9 @@ test('multiple sessions retain their steps and recall intervals grow without ano
 });
 test('all visible course variants have safe, distinct choices in non-reader modes',()=>{
   const edited=revise(pack.objectives);
-  const entries:Entry[]=edited.map(({quote,variants,...o},i)=>({...o,chapter:corpus.passages.find(p=>p.id===o.passageId)!.title,
-    strand:o.id.split('.')[0],batch:Math.floor(i/6),titles:Object.fromEntries(variants.map(v=>[viewKey(v),v.title])) as Entry['titles']}));
+  const passages=courseCorpus().passages;
+  const entries:Entry[]=edited.map(({quote,variants,...o},i)=>({...o,chapter:passages.find(p=>p.id===o.passageId)!.title,
+    strand:o.id.split('.')[0],batch:Math.floor(i/groupSize),titles:Object.fromEntries(variants.map(v=>[viewKey(v),v.title])) as Entry['titles']}));
   for(const locale of locales)for(const [i,entry] of entries.entries()){
     const o=edited[i];a.equal(entry.lineIds.map(id=>lineById(id)?.original).join('\n'),o.quote);
     for(const v of o.variants.filter(x=>x.locale===locale)){
