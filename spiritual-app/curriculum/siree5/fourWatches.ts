@@ -11,9 +11,9 @@ export const fourWatches:Chapter={
     ['always',['sadaa naal','सदा नालि','ਸਦਾ ਨਾਲਿ'],['Always alongside','सदा साथ','ਹਮੇਸ਼ਾ ਨਾਲ']]
   ],
   notice:[['Find the four parts of the night. What happens in the fourth?','रात के चार पहर खोजें। चौथे में क्या हुआ?','ਰਾਤ ਦੇ ਚਾਰ ਪਹਿਰ ਲੱਭੋ। ਚੌਥੇ ਵਿਚ ਕੀ ਹੋਇਆ?'],'fourth',
-    ['sleep',['Deep sleep','जी भरकर सोना','ਰੱਜ ਕੇ ਸੌਣਾ'],
+    ['sleep',['Deep sleep','गहरी नींद','ਗੂੜ੍ਹੀ ਨੀਂਦ'],
       ['The second watch holds sleep. Follow the count a little further.','नींद दूसरे पहर में है। गिनती में और आगे जाएँ।','ਨੀਂਦ ਦੂਜੇ ਪਹਿਰ ਵਿਚ ਹੈ। ਗਿਣਤੀ ਵਿਚ ਹੋਰ ਅੱਗੇ ਜਾਓ।']],
-    ['fourth',['Day breaks.','भोर होती है।','ਸਵੇਰ ਹੁੰਦੀ ਹੈ।'],
+    ['fourth',['Daybreak','सुबह का उजाला','ਸਵੇਰ ਦਾ ਚਾਨਣ'],
       ['Chauthai and bhor sit together. Now notice what has still been missed.','चउथै के साथ भोरु है। अब देखें क्या फिर भी छूटा।','ਚਉਥੈ ਦੇ ਨਾਲ ਭੋਰੁ ਹੈ। ਹੁਣ ਵੇਖੋ ਕੀ ਫਿਰ ਵੀ ਰਹਿ ਗਿਆ।']],
     ['job',['Busy work','कामकाज','ਕੰਮਕਾਜ'],
       ['That filled the first watch. What comes at the end of the count?','यह पहले पहर का काम है। गिनती के अंत में क्या है?','ਇਹ ਪਹਿਲੇ ਪਹਿਰ ਦਾ ਕੰਮ ਹੈ। ਗਿਣਤੀ ਦੇ ਅੰਤ ਵਿਚ ਕੀ ਹੈ?']]],

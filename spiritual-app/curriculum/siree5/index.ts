@@ -5,5 +5,9 @@ import {passingNight} from './passingNight';
 import {fourWatches} from './fourWatches';
 import {oneHope} from './oneHope';
 import {moment} from './moment';
+import {measure} from './measure';
+import {fadingDye} from './fadingDye';
+import {homeAndAway} from './homeAndAway';
+import {twoSounds} from './twoSounds';
 
-export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment];
+export const fifth:Chapter[]=[colour,canopy,passingNight,fourWatches,oneHope,moment,measure,fadingDye,homeAndAway,twoSounds];

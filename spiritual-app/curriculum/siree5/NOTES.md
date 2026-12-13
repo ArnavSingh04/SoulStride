@@ -25,3 +25,19 @@ Each objective follows one complete shabad, including the heading and the marked
 ## 76 · group.HYC · 1784–1798
 
 `siree.76` spans `sg.44.T98F` to `sg.44.HVVG`. Heading 1784. The opening asks how this life can bear fruit. The pause at 1788–1789 turns the mind to the One. Place the vast number of joys and kingdoms beside one instant with Naam in the Guru’s grace (1790–1791). Love identifies the fruitful time at 1793. The closing holy company and home beyond birth and ageing keep the language of cooling in a spiritual setting. Neither measuring minutes nor promising pain relief follows.
+
+## 77 · group.KEC · 1799–1813
+
+`siree.77` spans `sg.44.ABZP` to `sg.44.5YNM`. Heading 1799. Read the invitation to set cleverness aside at 1802, daily praise at the pause (1803–1804), prayer before the giver of peace at 1809 and the two adjacent lines of expansive praise and confessed inability to give a measure (1811–1812). The final request is for Naam. The images of royal power, refuge and release support this inquiry without treating prayer as a trade or speaking against learning.
+
+## 78 · group.QNL · 1814–1828
+
+`siree.78` spans `sg.44.UFA3` to `sg.45.F1F7`. Heading 1814. Read lasting help at the pause (1818–1819) against public acclaim and Maya’s fading colour (1820–1821). After Har in the heart, dust, setting self aside and the cooling of ego’s fever open a way to service (1822–1827). The jewel is received, not purchased. These images invite humility without erasing contributions, tolerating harm or assigning spiritual rank.
+
+## 79 · group.2KY · 1829–1843
+
+`siree.79` spans `sg.45.GPR8` to `sg.45.RL7A`. Heading 1829. Repeated forms of one hold together intimate knowledge, protection and support at the opening. After the pause’s call to devotion (1833–1834), kinship names (1835) widen into home, outside and all places (1838) and all creatures (1839). The closing returns life and body to their source. Read this as divine nearness across changing circumstances. Do not infer that seeking help, needing friends or grieving someone is wrong.
+
+## 80 · group.K2W · 1844–1858
+
+`siree.80` spans `sg.45.4EZ1` to `sg.45.475N`. Heading 1844. The opening distinction of those oriented to the Guru returns as an inner dwelling at 1856. Between them sit remembrance at the pause (1848–1849), the sounds bhau and bhaau in one line (1850), holy company, and the Giver of all at 1854. Keep fear of birth and death and loving devotion to Gopal precise. The sound exercise is specific to this line. Applying it to everyday motivation need never deny ordinary fears.
