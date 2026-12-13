@@ -124,3 +124,13 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 24 · group.QD9
 
 `siree.28` covers 990–1000, `sg.24.2VHH` to `sg.24.M1WN`. Heading 990, Ghar 4. The echo of *maulaa* and *mauliaa* in the opening, the mortality refrain addressed to the mullah in 993–994, the support of Naam and the enduring Creator frame a question about knowledge and office. The Quran and times of prayer in the close belong to that context. Mullah and qazi are roles addressed by the poem. The course neither grades the practice of another faith nor infers a person’s character from it. Reverence is the reading used here for the second line of the pause.
+
+## Guru Nanak Dev Ji · Ang 24 · group.FKC
+
+* `siree.29` covers 1001–1009, `sg.24.BHM8` to `sg.24.EV3Y`. Heading 1001, Ghar 4. Severe self-scrutiny, the opening animals and the image of dishonesty belong to this speaker’s address to the Creator. The four-line pause at 1006–1009 moves from the first person into “Your one Name”, followed by hope and support. No exact allegorical key to the opening animals or a judgement about physical appearance is taught.
+* `siree.29.voice` covers 1010–1021, `sg.24.EDLH` to `sg.24.JHLB`. The identical close of the four numbered stanzas, at 1005, 1013, 1017 and 1021, differs from the marked pause. Each return follows fresh detail, including slander, concealed intention and burden. Harsh imagery, including historically charged social terms, is never assigned to any community or learner. The closing address remains in the first person.
+
+## Guru Nanak Dev Ji · Angs 24–25 · group.AD1
+
+* `siree.30` covers 1022–1032, `sg.24.X87P` to `sg.25.YP6L`. Heading 1022, Ghar 4. The scope of *surat* across the Ang and the relation of awareness to a path are considered together. The pause at 1027–1028 questions cleverness. The question about anger is enclosed by two statements of belonging. The order of the two directions reverses at the close. The passage is not made into a rule about which feelings belong to the Creator.
+* `siree.30.deeds` covers 1033–1040, `sg.25.7PFK` to `sg.25.35WZ`. On [Ang 25](https://www.commonlight.world/texts/guru-granth-sahib/25) the “we” who distort words and “You” who weigh introduce the paired lines on conduct and understanding. The last stanza asks what a wise person is like. Self-recognition and the Guru’s grace remain together, leaving the full scope of wisdom open.
