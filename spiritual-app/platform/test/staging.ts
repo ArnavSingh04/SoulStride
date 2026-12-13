@@ -44,6 +44,20 @@ try{
   for(let i=0;i<2;i++)assert.deepEqual((await call('progress',a,{events})).events,events);
   const fresh=await tester();
   assert.equal((await call('progress',fresh,{events:[]})).events.length,0);
+  // Exercise a full reconnect payload over the deployed database route.
+  const since=Date.now()-100000;
+  const batch=Array.from({length:100},(_,i)=>({
+    eventId:'smoke.'+i, objectiveId:'fixture.'+i,kind:'review',score:i,
+    at:new Date(since+1000*i).toISOString()
+  }));
+  for(let attempt=0;attempt<2;attempt++){
+    const start=Date.now();
+    assert.deepEqual((await call('progress',fresh,{events:batch})).events,batch);
+    console.log('100-event progress',attempt?'retry':'upload',Date.now()-start,'ms');
+  }
+  await call('progress',fresh,{events:[{...batch[0],objectiveId:'different'}]},409);
+  assert.deepEqual((await call('progress',fresh,{events:[]})).events,batch);
+  assert.deepEqual((await call('progress',a,{events:[]})).events,events);
   const threadId=randomUUID();
   const managed=await tester(true,true);
   const blocked=await call('guide',managed,{requestId:randomUUID(),threadId,question:'A free text request outside the presets',

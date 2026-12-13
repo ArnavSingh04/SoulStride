@@ -83,3 +83,25 @@ test('Guide deletion, consent and session changes defeat in-flight replies', {ti
   assert.equal(usage.rows.length,6);
   assert.ok(usage.rows.every(r=>(r as {status:string}).status==='settled'));
 });
+
+test('expired threads lose the previous context and cannot accept a stale reply',async t=>{
+  let now=date;
+  const {db,call}=await fixture(async()=>({complete:true,input:90,output:10,text:'Listen before speaking.'}),()=>now);
+  t.after(()=>db.close());
+  const ask=(requestId:string,question:string)=>call('POST','/v1/guide',{
+    requestId,threadId:'expiry',question,locale:'en',stage:'adult',remember:true
+  });
+  const thread=async()=>(await db.query<{generation:string;anchor:string;history:unknown}>(
+    "SELECT generation,anchor,history FROM soul.threads WHERE thread='expiry'"
+  )).rows[0];
+  assert.equal(JSON.parse((await ask('first','I envy my friend')).body).status,'ok');
+  const before=await thread();
+  assert.equal(before.anchor,'jp.292');
+  await db.query("UPDATE soul.threads SET expires=$1 WHERE thread='expiry'",[now]);
+  now=new Date(+now+1000);
+  assert.equal(JSON.parse((await ask('next','Tell me more')).body).status,'uncertain');
+  const after=await thread();
+  assert.notEqual(after.generation,before.generation);
+  assert.equal(after.anchor,'');
+  assert.equal(after.history,null);
+});

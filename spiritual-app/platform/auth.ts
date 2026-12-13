@@ -46,16 +46,28 @@ export async function sync(db:DB,subject:string,body:unknown,guest?:string):Prom
       const {rows:[owner]}=await tx.query('SELECT subject FROM soul.claims WHERE guest_hash=$1',[hash]);
       if(owner?.subject!==subject)throw new Denied(409);
     }
-    for(const e of events){
+    if(events.length){
+      // Keep input order so the first completion wins even if a retry has an earlier timestamp.
       await tx.query(`INSERT INTO soul.progress(subject,objective,kind,event_id,occurred,score)
-        VALUES ($1,$2,$3,$4,$5,$6) ON CONFLICT DO NOTHING`,[subject,e.objectiveId,e.kind,e.eventId,e.at,e.score]);
-      const {rows:[match]}=await tx.query('SELECT objective,kind FROM soul.progress WHERE subject=$1 AND event_id=$2',[subject,e.eventId]);
-      if(match&&(match.objective!==e.objectiveId||match.kind!==e.kind))throw new Denied(409);
+        SELECT $1, item->>'objectiveId', item->>'kind', item->>'eventId',
+               (item->>'at')::timestamptz, (item->>'score')::int
+          FROM jsonb_array_elements($2::jsonb) WITH ORDINALITY AS batch(item,seq)
+          ORDER BY seq ON CONFLICT DO NOTHING`,[subject,JSON.stringify(events)]);
     }
     const {rows}=await tx.query('SELECT * FROM soul.progress WHERE subject=$1 ORDER BY occurred,event_id',[subject]);
-    return {events:rows.map(r=>({
+    const saved=rows.map(r=>({
       eventId:String(r.event_id),objectiveId:String(r.objective),kind:r.kind as 'complete'|'review',
       score:Number(r.score),at:new Date(r.occurred as string).toISOString()
-    }))};
+    }));
+    // The response includes all stored IDs. Check it before committing the batch and guest claim.
+    if(events.length){
+      const ids=new Map(saved.map(e=>[e.eventId,e]));
+      for(const event of events){
+        const prior=ids.get(event.eventId);
+        if(prior&&(prior.objectiveId!==event.objectiveId||prior.kind!==event.kind))throw new Denied(409);
+        ids.set(event.eventId,event);
+      }
+    }
+    return {events:saved};
   });
 }

@@ -1,5 +1,5 @@
 import type {Citation,GuideRequest} from '../shared/v1';
-import type {DB} from './db';
+import type {Query} from './db';
 
 // Human-authored concept dimensions for a bounded pilot. Synonyms share
 // coordinates across scripts. No model calls or arbitrary note indexing.
@@ -23,7 +23,7 @@ export function searchText(s:string){
 export type Evidence={citation:Citation;passage:string;context:Citation[];annotation:string};
 const disputed=/(?:\b(?:meat|beef|diet|eggs?|vegetarian|food|doctor|medicine|diagnos\w*|cure|suicid\w*|self.harm|invest\w*|weather|stocks?)\b|मांस|चिकित्सा|इलाज|दवाई|खाना|ਮਾਸ|ਅੰਡਾ|ਦਵਾਈ|ਇਲਾਜ|ਖਾਣਾ)/iu;
 const follow=/(?:^(?:how (?:so|can i apply (?:this|it))|what about (?:that|this|the) (?:line|pauri|idea)|which pauri|explain (?:more|that|it)|tell me more|why|इसका मतलब|और समझा|कौन सी पौड़ी|ਹੋਰ ਸਮਝਾ|ਇਸ ਦਾ ਮਤਲਬ|ਕਿਹੜੀ ਪਉੜੀ))/iu;
-export async function retrieve(db:DB,subject:string,req:GuideRequest,now:Date):Promise<Evidence|undefined>{
+export async function retrieve(db:Query,subject:string,req:GuideRequest,now:Date):Promise<Evidence|undefined>{
   const q=req.question.trim();
   if(disputed.test(q))return;
   // A purported quotation must match literal source words. Do not recover

@@ -48,13 +48,16 @@ export function acceptable(text:string,lang:Locale,source:Evidence,child:boolean
   if(letters.length<5||letters.filter(l=>expected.test(l)).length/letters.length<0.85)return false;
   return !source.context.some(c=>searchText(c.quote).length>4&&searchText(text).includes(searchText(c.quote)));
 }
-async function authorize(tx:Query,user:Identity,now:Date) {
-  const {rows:[row]}=await tx.query(`SELECT m.cloud,m.managed FROM soul.members m
+async function authorize(tx:Query,user:Identity,now:Date,pending?:{threadId:string;generation:string}) {
+  const {rows:[row]}=await tx.query(`SELECT m.cloud,m.managed,
+    ($4::text IS NULL OR EXISTS(SELECT 1 FROM soul.threads
+      WHERE subject=$1 AND thread=$4 AND generation=$5 AND expires>$3)) AS valid
+    FROM soul.members m
     JOIN soul.sessions s USING(subject)
     WHERE m.subject=$1 AND s.token_hash=$2 AND m.active AND m.expires>$3 AND s.expires>$3`,
-    [user.subject,user.tokenHash,now]);
+    [user.subject,user.tokenHash,now,pending?.threadId??null,pending?.generation??null]);
   if(!row)throw new Denied(401);
-  if(!row.cloud||row.managed!==user.managed)throw new Denied(409);
+  if(!row.cloud||row.managed!==user.managed||!row.valid)throw new Denied(409);
 }
 
 export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,clock:()=>Date):Promise<GuideReply>{
@@ -74,28 +77,34 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
   // Establish the generation before retrieval, including on the very first turn.
   // Keep no question or answer in this short-lived placeholder. Never hold a
   // transaction open across a provider request.
-  const generation=await db.transaction(async tx=>{
+  const prepare=()=>db.transaction(async tx=>{
     await lock(tx,subject);
     const now=clock();
     await authorize(tx,user,now);
-    await tx.query('DELETE FROM soul.threads WHERE subject=$1 AND thread=$2 AND expires<=$3',[subject,threadId,now]);
-    await tx.query(`INSERT INTO soul.threads(subject,thread,anchor,expires)
-      VALUES ($1,$2,'',$3) ON CONFLICT(subject,thread) DO NOTHING`,[subject,threadId,new Date(+now+120000)]);
-    const {rows:[thread]}=await tx.query('SELECT generation FROM soul.threads WHERE subject=$1 AND thread=$2',[subject,threadId]);
+    // A new or expired thread gets a fresh generation and empty history.
+    // Existing live threads keep their original expiry until a valid reply.
+    const {rows:[thread]}=await tx.query(`INSERT INTO soul.threads AS t(subject,thread,anchor,expires)
+      VALUES ($1,$2,'',$3) ON CONFLICT(subject,thread) DO UPDATE SET
+        generation=CASE WHEN t.expires<=$4 THEN excluded.generation ELSE t.generation END,
+        history=CASE WHEN t.expires<=$4 THEN NULL ELSE t.history END,
+        anchor=CASE WHEN t.expires<=$4 THEN '' ELSE t.anchor END,
+        expires=CASE WHEN t.expires<=$4 THEN excluded.expires ELSE t.expires END
+      RETURNING generation`,[subject,threadId,new Date(+now+120000),now]);
     if(!thread)throw new Denied(409);
-    return thread.generation;
+    const source=await retrieve(tx,subject,req,clock());
+    // An exact occurrence without a reviewed annotation can only be cited.
+    if(!source?.annotation)return {source,budget:await meter.budgetLocked(tx,subject)};
+    const lease=await meter.reserveLocked(tx,subject,requestId,'guide');
+    return {source,generation:String(thread.generation),lease};
   });
-  const source=await retrieve(db,subject,req,clock());
-  if(!source)return fallback('uncertain');
-  // Repeated/transliterated occurrence queries can retrieve an unannotated line.
-  // Avoid paraphrasing any line without a reviewed editorial focus.
-  if(!source.annotation)return {...await fallback('uncertain'),citations:[source.citation]};
-  let result;
+  let result,source:Evidence,generation:string;
   try{
-    const lease=await meter.reserve(subject,requestId,'guide');
-    await authorize(db,user,clock());
-    const {rows}=await db.query('SELECT 1 FROM soul.threads WHERE subject=$1 AND thread=$2 AND generation=$3',[subject,threadId,generation]);
-    if(!rows.length)throw new Denied(409);
+    const turn=await prepare();
+    if(!turn.lease)return {status:'uncertain',message:messages.uncertain[locale],
+      citations:turn.source?[turn.source.citation]:[],budget:turn.budget};
+    ({source,generation}=turn);
+    const {lease}=turn;
+    await authorize(db,user,clock(),{threadId,generation});
     await meter.send(lease);
     const signal=AbortSignal.timeout(Math.max(1,Math.min(11000,lease.deadline-clock().valueOf())));
     result=await provider(req,source,signal);
@@ -113,8 +122,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
   const history=req.remember?JSON.stringify([entry]):null;
   // Settle actual usage even when the result must be discarded. The final read
   // and conditional write are serialized with deletion, logout and consent changes.
-  const budget=await meter.budget(subject);
-  await db.transaction(async tx=>{
+  const budget=await db.transaction(async tx=>{
     await lock(tx,subject);
     const now=clock(),expires=new Date(+now+(req.remember?30*86400:1200)*1000);
     await authorize(tx,user,now);
@@ -125,6 +133,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       WHERE subject=$1 AND thread=$2 AND generation=$6 AND expires>$7 RETURNING generation`,
       [subject,threadId,source.citation.lineId,expires,history,generation,now]);
     if(!rows.length)throw new Denied(409);
+    return meter.budgetLocked(tx,subject);
   });
   return {status:'ok',message:result.text,citations:[source.citation],budget};
 }

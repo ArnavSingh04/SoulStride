@@ -1,6 +1,10 @@
 # SoulStride
 
-> **Private Android preview** · Start with the [current status](spiritual-app/STATUS.md) and [operator guide](spiritual-app/OPERATIONS.md). The old root APK and the documentation below describe the archived application. Keep Supabase read-only. Do not run the old migration, reset, seeding, Vertex or deployment commands. The preview runs independently and authors lessons in Codex.
+> **Private Android preview** · Start with the [current status](spiritual-app/STATUS.md) and [operator guide](spiritual-app/OPERATIONS.md). On the release PC, open `View-SoulStride.html` in this folder for a walkthrough, or `Install-SoulStride.html` to scan the private QR code. You can also copy the local APK directly to Android. Choose **Update** if you already have **SoulStride Preview**. Keep the original app installed.
+>
+> The release PC has a local replacement for the archived APK at the same filename. A fresh Git checkout still contains the archived binary. Compare the SHA-256 with the operator guide. Keep the private APK and QR page out of public commits.
+>
+> The implementation below is archived. Keep Supabase read-only. Do not run the old migration, reset, seeding, Vertex or deployment commands. The preview runs independently and authors lessons in Codex.
 
 ## Archived implementation
 

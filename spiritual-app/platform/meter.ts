@@ -8,38 +8,49 @@ type Lease={subject:string;id:string;service:Service;deadline:number};
 function period(now:Date) {
   return {month:now.toISOString().slice(0,7),resetAt:new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1,1)).toISOString()};
 }
-async function summary(tx:Query,subject:string,now:Date):Promise<Budget>{
+async function summary(tx:Query,subject:string,now:Date,id?:string):Promise<Budget>{
   const {month,resetAt}=period(now);
-  await tx.query(`UPDATE soul.usage SET status=CASE WHEN status='sent' THEN 'unknown' ELSE 'expired' END
-    WHERE subject=$1 AND deadline<=$2 AND status IN ('held','sent')`,[subject,now]);
-  const {rows:[value]}=await tx.query(`SELECT
+  // The CTE and the aggregate share a pre-update snapshot. Exclude expired
+  // unsent holds explicitly. Sent and unknown amounts both stay reserved.
+  const {rows:[value]}=await tx.query(`WITH expired AS (
+    UPDATE soul.usage SET status=CASE WHEN status='sent' THEN 'unknown' ELSE 'expired' END
+    WHERE subject=$1 AND deadline<=$2 AND status IN ('held','sent')
+  ) SELECT
+    EXISTS(SELECT 1 FROM soul.usage WHERE subject=$1 AND request_id=$4) AS duplicate,
     coalesce(sum(actual),0) AS spent,
-    coalesce(sum(hold) FILTER(WHERE status IN ('held','sent','unknown')),0) AS held
-    FROM soul.usage WHERE subject=$1 AND month=$2`,[subject,month]);
+    coalesce(sum(hold) FILTER(WHERE status IN ('sent','unknown') OR (status='held' AND deadline>$2)),0) AS held
+    FROM soul.usage WHERE subject=$1 AND month=$3`,[subject,now,month,id??null]);
+  if(value.duplicate)throw new Denied(409);
   return {spentMicros:Number(value.spent),heldMicros:Number(value.held),limitMicros:CAP,resetAt};
 }
 export class Meter{
   constructor(private db:DB,private clock:()=>Date=()=>new Date()){}
+  // The locked variants reuse an existing transaction under the same subject's
+  // advisory lock. The caller must commit before dispatching any provider call.
+  budgetLocked(tx:Query,subject:string){
+    return summary(tx,subject,this.clock());
+  }
   budget(subject:string){
-    return this.db.transaction(async tx=>{await lock(tx,subject);return summary(tx,subject,this.clock())});
+    return this.db.transaction(async tx=>{await lock(tx,subject);return this.budgetLocked(tx,subject)});
   }
   reserve(subject:string,id:string,service:Service):Promise<Lease>{
     return this.db.transaction(async tx=>{
       await lock(tx,subject);
-      const now=this.clock();
-      if(!current(now))throw new Denied(503);
-      const prior=await tx.query('SELECT 1 FROM soul.usage WHERE subject=$1 AND request_id=$2',[subject,id]);
-      if(prior.rows.length)throw new Denied(409);
-      const {month}=period(now);
-      const balance=await summary(tx,subject,now), amount=cost(maximum[service]);
-      if(balance.spentMicros+balance.heldMicros+amount>CAP)throw new Denied(402);
-      const deadline=Math.min(now.valueOf()+(service==='live'?MAX_SEC*1000:25000),
-        Date.parse(balance.resetAt),Date.parse(CARD.expires));
-      if(deadline-now.valueOf()<1000)throw new Denied(503);
-      await tx.query(`INSERT INTO soul.usage(subject,request_id,service,month,price_version,hold,status,deadline)
-        VALUES($1,$2,$3,$4,$5,$6,'held',$7)`,[subject,id,service,month,CARD.version,amount,new Date(deadline)]);
-      return {subject,id,service,deadline};
+      return this.reserveLocked(tx,subject,id,service);
     });
+  }
+  async reserveLocked(tx:Query,subject:string,id:string,service:Service):Promise<Lease>{
+    const now=this.clock();
+    if(!current(now))throw new Denied(503);
+    const {month}=period(now);
+    const balance=await summary(tx,subject,now,id), amount=cost(maximum[service]);
+    if(balance.spentMicros+balance.heldMicros+amount>CAP)throw new Denied(402);
+    const deadline=Math.min(now.valueOf()+(service==='live'?MAX_SEC*1000:25000),
+      Date.parse(balance.resetAt),Date.parse(CARD.expires));
+    if(deadline-now.valueOf()<1000)throw new Denied(503);
+    await tx.query(`INSERT INTO soul.usage(subject,request_id,service,month,price_version,hold,status,deadline)
+      VALUES($1,$2,$3,$4,$5,$6,'held',$7)`,[subject,id,service,month,CARD.version,amount,new Date(deadline)]);
+    return {subject,id,service,deadline};
   }
   async send(lease:Lease){
     const now=this.clock();

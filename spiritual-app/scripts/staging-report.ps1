@@ -1,4 +1,5 @@
 # Read staging aggregates only. Invoke from spiritual-app on the release PC.
+param([DateTimeOffset]$From)
 $ErrorActionPreference='Stop'
 $env:AWS_PROFILE='soulstride'
 $env:AWS_REGION='ap-southeast-2'
@@ -9,6 +10,11 @@ $env:SS_TARGET='soulstride-staging'
 $env:SS_STAGE_CONFIG=Join-Path $d 'staging-secrets/migration.json'
 $now=[datetime]::UtcNow
 $since=$now.AddHours(-1)
+if($PSBoundParameters.ContainsKey('From')){
+  if($From.UtcDateTime -lt $since -or $From.UtcDateTime -ge $now){throw 'Choose a deployment time within the last hour'}
+  $since=$From.UtcDateTime
+}
+Write-Output ("UTC observation window {0:u} to {1:u}" -f $since,$now)
 $alert=$false
 $origin=Get-Content "$d/rail/origin" -Raw
 if($origin -notmatch '^https://[a-z0-9]+\.execute-api\.ap-southeast-2\.amazonaws\.com$'){throw 'Invalid origin'}

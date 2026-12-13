@@ -8,6 +8,7 @@ parser.add_argument('--serial', required=True)
 parser.add_argument('--out', type=Path, default=Path('dist/android-smoke'))
 parser.add_argument('--upgrade', action='store_true')
 parser.add_argument('--short', action='store_true')
+parser.add_argument('--keep-guest-separate',action='store_true',help='Use a fresh hosted member without importing this device’s guest data')
 parser.add_argument('--prerequisites', action='store_true', help='Check both prerequisites on a new guest before the first lesson')
 parser.add_argument('--onboarded', action='store_true', help='English young adult guest without a completed lesson')
 parser.add_argument('--retry-checkpoint', action='store_true', help='Resume after the first retry on the approved lesson')
@@ -254,7 +255,11 @@ def hosted():
     # Explicit opt-in only. One metered request with a built-in synthetic question.
     import os, json
     assert os.environ.get('SS_ANDROID_HOSTED')=='metered'
-    secret=Path(os.environ['LOCALAPPDATA'])/'SoulStride'/'staging-secrets'/'emulator.json'
+    # Give each run its own revocable invite. Never accept a path or the owner's file.
+    filename=os.environ.get('SS_ANDROID_FIXTURE','emulator.json')
+    if not re.fullmatch(r'emulator(?:-[0-9a-f]{32})?\.json',filename):
+        raise ValueError('Expected an emulator invite filename')
+    secret=Path(os.environ['LOCALAPPDATA'])/'SoulStride'/'staging-secrets'/filename
     invite=json.loads(secret.read_text())['invite']
     assert re.fullmatch('[a-zA-Z0-9_-]{43}',invite)
     old=shell('settings','get','global','transition_animation_scale')
@@ -277,12 +282,17 @@ def hosted():
         time.sleep(5)
         find('tab-home')
         visible('0 XP')
-        tap('tab-settings')
-        tap('Import guest lessons once')
-        time.sleep(5)
-        tap('tab-home')
-        intact()
-        snap('synced')
+        if not args.keep_guest_separate:
+            tap('tab-settings')
+            tap('Import guest lessons once')
+            time.sleep(5)
+            tap('tab-home')
+            intact()
+            snap('synced')
+        else:
+            launch()
+            visible('0 XP')
+            snap('separate-member')
         tap('guide')
         tap('allow-guide')
         tap('guide-example-0')

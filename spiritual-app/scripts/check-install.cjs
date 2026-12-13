@@ -1,6 +1,7 @@
 // Private workstation verification. Never render the URL or share the QR in CI.
 const fs=require('node:fs'), path=require('node:path'),crypto=require('node:crypto');
-const [build,commit]=process.argv.slice(2);
+const [build,commit,mode]=process.argv.slice(2);
+if(mode!==undefined&&mode!=='--root')throw Error('Optional flag: --root');
 if(!/^\d+$/.test(build)||!/^[a-f0-9]{40}$/.test(commit))throw Error('Expected preview number and full source SHA');
 const root=path.join(process.env.LOCALAPPDATA,'SoulStride');
 const jsQR=require(path.join(root,'qr-verify','node_modules','jsqr'));
@@ -23,6 +24,16 @@ const base='https://d6w0lpuwq0qbh.cloudfront.net/previews/'+commit+'/SoulStride-
 if(!decoded.startsWith(base+'?')||!html.includes('Commit '+commit))throw Error('Unexpected origin, commit or target');
 const digest=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'SoulStride-'+build+'.apk'))).digest('hex');
 if(!html.includes('SHA-256 '+digest))throw Error('Local package mismatch');
+if(mode==='--root'){
+  const repo=path.resolve(__dirname,'../..');
+  const apk=fs.readdirSync(repo).filter(name=>name.toLowerCase().endsWith('.apk'));
+  if(apk.length!==1)throw Error('Expected exactly one installer APK in the project root');
+  if(crypto.createHash('sha256').update(fs.readFileSync(path.join(repo,apk[0]))).digest('hex')!==digest)
+    throw Error('Root APK differs from the verified private release');
+  if(fs.readFileSync(path.join(repo,'Install-SoulStride.html'),'utf8')!==html)
+    throw Error('Root installer page and private QR page differ');
+  console.log('Root APK and QR page match build',build);
+}
 async function check(){
   const opt={redirect:'error',credentials:'omit',signal:AbortSignal.timeout(120000)};
   if((await fetch(base,{...opt,method:'HEAD'})).status!==403)throw Error('Expected private download');

@@ -2,11 +2,19 @@
 
 ## Install on Android
 
+On the release PC, open `View-SoulStride.html` in the project root. It includes eleven captured screens, a link to `Install-SoulStride.html` for the private QR, and a **Save APK** button. The single local root APK has the same filename as the archived copy in public Git. Keep the private replacement unstaged. The original is backed up at `%LOCALAPPDATA%\SoulStride\archive\SoulStride-original-1.0.0.apk`. Before sharing with family, verify the three copies and QR from `spiritual-app`.
+
+```powershell
+node scripts/check-install.cjs 108 c3994033d0a0aa99cd32256b4febd88b2c12a561 --root
+```
+
 On the Windows release PC, open `%LOCALAPPDATA%\SoulStride\Install-SoulStride-108.html`. Scan the QR with the phone's camera. Alternatively copy `SoulStride-108.apk` from that folder to Downloads on the phone. Open it and follow Android's installer. If necessary, temporarily allow that file manager to install this APK, then restore the setting. Keep the original SoulStride installed. An existing **SoulStride Preview** installation should offer **Update**. Stop if Android wants an uninstall. Removing the preview deletes its guest data.
 
 Build 108 needs Android 7 or later on arm64 or x86_64. Make the first run in airplane mode. Choose a language, stage and course. Open **When your friend gets the win you wanted**. Try one wrong answer, retry it, then close the app midway. Resume, finish, force-close and reopen. Home should show 25 XP and one completed objective. Replay in another language and check XP stays at 25. Test large type, TalkBack, quiet reminders under the phone's battery settings and actual local-day rollover. Read through the family's own Rehras edition before assuming the sequence matches.
 
 ## Release records
+
+The 13 December root install ran on an Android 13 emulator. A fresh guest resumed the interrupted question after a forced stop, earned 25 XP and reopened offline. All four paaths, manual Follow Live, bookmarking and quiet reminders passed. Opening an actual reminder resumed Jaap Sahib at lines 7–12. A disposable account imported the guest record by choice. A second account stayed at 0 XP across a restart and opened the hosted Guide citation in the Reader. Signing out returned to the 25 XP guest. Both invitations were revoked. Physical phone checks remain open.
 
 The signed Android package is `com.soulstride.spiritualapp.preview`, app version 1.1.0. These are standalone local release builds with bundled Hermes JS and no OTA. The optional API is v1 with migration 001. No cloud account is needed. The [screenshots](evidence/) contain only disposable emulator data.
 

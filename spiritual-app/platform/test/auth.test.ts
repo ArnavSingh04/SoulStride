@@ -5,7 +5,7 @@ import {fresh,member,date} from './fixture';
 import {authenticate,signIn,sync} from '../auth';
 import {manifest,publish,rollback} from '../publication';
 import type {Pack} from '../../shared/v1';
-import {digest} from '../db';
+import {type DB,digest} from '../db';
 
 test('bearer scope, expiry, reinstalls, guest transfer and conflicting upload',async t=>{
   const db=await fresh();t.after(()=>db.close());
@@ -38,6 +38,44 @@ test('bearer scope, expiry, reinstalls, guest transfer and conflicting upload',a
   await assert.rejects(authenticate(db,token,date),{code:401});
   for(let i=0;i<5;i++)await assert.rejects(signIn(db,req,'test',date),{code:401});
   await assert.rejects(signIn(db,req,'test',date),{code:429});
+});
+test('100 progress events take the same query count as one, with stable ordering on retry',async t=>{
+  const db=await fresh();t.after(()=>db.close());
+  const {subject}=await member(db);
+  await db.exec('SET ROLE soul_api');
+  let count=0;
+  const counted:DB={
+    query:(sql,args)=>db.query(sql,args),
+    transaction:fn=>db.transaction(tx=>fn({query:(sql,args)=>{count++;return tx.query(sql,args)}}))
+  };
+  const events=Array.from({length:100},(_,i)=>({
+    eventId:'event.'+i,objectiveId:'lesson.'+i,kind:'complete',score:i,
+    at:new Date(+date-i*1000).toISOString()
+  }));
+  const expected={events:[...events].reverse()};
+  assert.deepEqual(await sync(counted,subject,{events}),expected);
+  const full=count;
+  count=0;
+  assert.deepEqual(await sync(counted,subject,{events:[events[0]]}),expected);
+  assert.equal(full,count);
+  assert.equal(full,3);
+  assert.deepEqual(await sync(counted,subject,{events:events.map(e=>({...e,score:100}))}),expected);
+});
+test('first progress per objective and kind wins, reused IDs roll back the upload and guest claim',async t=>{
+  const db=await fresh();t.after(()=>db.close());
+  const a=await member(db),b=await member(db);
+  await db.exec('SET ROLE soul_api');
+  const first={eventId:'a',objectiveId:'lesson',kind:'complete',score:60,at:date.toISOString()};
+  const retry={...first,eventId:'b',score:100,at:new Date(+date-1000).toISOString()};
+  const review={...first,eventId:'c',kind:'review'};
+  const saved={events:[first,review]};
+  assert.deepEqual(await sync(db,a.subject,{events:[first,retry,first,review]}),saved);
+  const claim=randomUUID(),next={...first,eventId:'d',objectiveId:'next'};
+  await assert.rejects(sync(db,a.subject,{events:[next,{...first,kind:'review'}]},claim),{code:409});
+  assert.deepEqual(await sync(db,a.subject,{events:[]}),saved);
+  assert.deepEqual(await sync(db,b.subject,{events:[first]},claim),{events:[first]});
+  await assert.rejects(sync(db,a.subject,{events:[next,{...next,objectiveId:'elsewhere'}]}),{code:409});
+  assert.deepEqual(await sync(db,a.subject,{events:[]}),saved);
 });
 test('manifest refuses corrupt, incompatible, out-of-order and overwritten releases, permits rollback',async t=>{
   const db=await fresh();t.after(()=>db.close());
