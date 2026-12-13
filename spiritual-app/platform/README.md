@@ -53,7 +53,9 @@ $env:SS_PACK_BUCKET=($outputs | Where-Object OutputKey -eq PackBucket).OutputVal
 Invoke-RestMethod -Uri "$origin/health"
 ```
 
-The health response must show `ok`, `schema:1` and `guideIndexed`. Before inviting testers, exercise a clean sign-in, a progress round trip and a quoted link. Check the incoming and outbound certificate chain and database connection headroom under load. The SAM template is prepared and bundled locally. Provisioning, private TLS, provider-side logging settings, provider pricing, and rollback must be checked again on the selected staging service.
+Before the first deployment or any upgrade from the early preview, run the idempotent migration command above. It adds a random generation to each Guide thread. A pending reply can only update the exact generation it started with. Thread deletion, consent changes, profile changes and session revocation invalidate pending replies. Charges for previously dispatched inference still settle. During a schema upgrade, pause Guide traffic until older handlers have drained. Never roll Guide back to a handler that ignores the generation.
+
+The health response must show `ok`, `schema:1` and `guideIndexed`. Before inviting testers, exercise a clean sign-in, a progress round trip and a quoted link. Check the incoming and outbound certificate chain and database connection headroom under load. The SAM template passed cfn-lint 1.63.0 locally for ap-southeast-2 and the Lambda bundle loaded in Node. Provisioning, private TLS, provider-side logging settings, provider pricing, and rollback must be checked again on the selected staging service.
 
 ## Sessions and recovery
 

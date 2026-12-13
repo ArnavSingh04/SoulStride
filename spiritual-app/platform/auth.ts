@@ -8,7 +8,7 @@ const progress=z.strictObject({events:z.array(z.strictObject({
   eventId:identifier,objectiveId:identifier,kind:z.enum(['complete','review']),score:z.number().int().min(0).max(100),
   at:z.iso.datetime({offset:true})
 })).max(100)});
-export type Identity={subject:string;managed:boolean;cloud:boolean};
+export type Identity={subject:string;managed:boolean;cloud:boolean;tokenHash:string};
 
 export async function signIn(db:DB,body:unknown,ip:string,now:Date){
   await limited(db,'invite',ip,8,now);
@@ -32,7 +32,7 @@ export async function authenticate(db:DB,bearer:string|undefined,now:Date):Promi
     WHERE m.active AND m.expires>$1 AND s.expires>$1 AND s.token_hash=$2`,[now,digest(token)]);
   if(!row)throw new Denied(401);
   await limited(db,'api',String(row.subject),60,now);
-  return {subject:String(row.subject),managed:Boolean(row.managed),cloud:Boolean(row.cloud)};
+  return {subject:String(row.subject),managed:Boolean(row.managed),cloud:Boolean(row.cloud),tokenHash:digest(token)};
 }
 
 export async function sync(db:DB,subject:string,body:unknown,guest?:string):Promise<ProgressReply>{

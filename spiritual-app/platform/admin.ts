@@ -3,7 +3,7 @@ import {randomBytes,randomUUID} from 'node:crypto';
 import {openSync,readFileSync,writeFileSync,closeSync} from 'node:fs';
 import {isAbsolute,resolve,relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {type Secret,digest,postgres} from './db';
+import {type Secret,digest,lock,postgres} from './db';
 import {published,seed} from './indexer';
 import {rollback,manifest} from './publication';
 import {contentStore,stage} from './packs';
@@ -42,13 +42,16 @@ try{
     console.log('Invite created with cloud off. Deliver only through a private channel.');
   }else if(cmd==='consent'||cmd==='revoke'){
     const subject=z.uuid().parse(arg);
-    if(cmd==='revoke')await db.query('UPDATE soul.members SET active=false, cloud=false WHERE subject=$1',[subject]);
-    else{
-      if(!['enable','disable'].includes(extra))throw Error('enable or disable required');
-      const updated=await db.query('UPDATE soul.members SET cloud=$2 WHERE subject=$1 AND active RETURNING subject',[subject,extra==='enable']);
-      if(!updated.rows.length)throw Error('No active member');
-    }
-    if(cmd==='revoke'||extra==='disable')await db.query('DELETE FROM soul.threads WHERE subject=$1',[subject]);
+    await db.transaction(async tx=>{
+      await lock(tx,subject);
+      if(cmd==='revoke')await tx.query('UPDATE soul.members SET active=false, cloud=false WHERE subject=$1',[subject]);
+      else{
+        if(!['enable','disable'].includes(extra))throw Error('enable or disable required');
+        const updated=await tx.query('UPDATE soul.members SET cloud=$2 WHERE subject=$1 AND active RETURNING subject',[subject,extra==='enable']);
+        if(!updated.rows.length)throw Error('No active member');
+      }
+      if(cmd==='revoke'||extra==='disable')await tx.query('DELETE FROM soul.threads WHERE subject=$1',[subject]);
+    });
   }else if(cmd==='link'){
     const keys=JSON.parse(readFileSync(outside(process.env.SS_TRUSTED_JWKS!),'utf8'));
     const claim=JSON.parse(readFileSync(outside(arg),'utf8'));
