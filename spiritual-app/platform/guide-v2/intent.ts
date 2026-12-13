@@ -44,9 +44,12 @@ const messages={
 };
 const uncertainty=(message:string):Decision=>({direct:{status:'uncertain',message,citations:[]}});
 const digits=(s:string)=>s.replace(/[੦-੯०-९]/gu,v=>String(v.charCodeAt(0)-(v<'੦'?0x0966:0x0a66)));
-const changed=/(?:\b(?:new topic|separate question|change of subject|instead|switch(?:ing)? (?:the )?topic|unrelated)\b|दूसर[ाी] [वबस]|विषय बदल|ਹੋਰ ਗੱਲ|ਵਿਸ਼ਾ ਬਦਲ)/iu;
+const changed=/(?:\b(?:(?:new|different|separate|unrelated) (?:topic|question|subject)|change of subject|on another note|switch(?:ing)? (?:the )?topic|start over)\b|दूसर[ाी] (?:विषय|बात|सवाल)|विषय बदल|ਹੋਰ ਗੱਲ|ਇੱਕ ਹੋਰ ਸਵਾਲ|ਵਿਸ਼ਾ ਬਦਲ)/iu;
 const follow=/(?:^(?:and (?:if|how|for|now)|what if|what about|how about|tell me more|go on|why\b|then\b|but\b|how so|is that|which (?:pauri|ang|line)|explain (?:that|it|more))|\b(?:that|it|this|them|they|those|still|instead|reply|respond to)\b|^(?:और|फिर|आगे|तो|लेकिन|क्यों)|इसके|उसके|इसका|इसे|उन्हें|ਉਨ੍ਹਾਂ|ਇਸ ਦਾ|ਫਿਰ|ਇਸ ਬਾਰੇ|ਉਸ ਬਾਰੇ|ਹੋਰ|ਕਿਵੇਂ ਜਵਾਬ|ਕਿਹੜੀ ਪਉੜੀ)/iu;
-const vague=/^(?:(?:can you )?(?:tell me more|explain (?:it|that|more)|go on)|what does (?:that|it|this) mean(?: exactly)?|why|which (?:pauri|ang|line)|how so|और समझाएँ|इसका मतलब|कौन सी पौड़ी|ਹੋਰ ਸਮਝਾਓ|ਇਸ ਦਾ ਮਤਲਬ|ਕਿਹੜੀ ਪਉੜੀ)[.!?। ]*$/iu;
+const vague=/^(?:(?:can you )?(?:tell me more|explain (?:it|that|more)|go on)|what does (?:that|it|this) mean(?: exactly)?|why|which (?:pauri|ang|line)(?: (?:is|was) (?:that|it)(?: on)?)?|how so|और समझाएँ|और बताइए|इसका मतलब|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਹੋਰ ਸਮਝਾਓ|ਹੋਰ ਦੱਸੋ|ਇਸ ਦਾ ਮਤਲਬ|ਕਿਹੜੀ ਪਉੜੀ)[.!?। ]*$/iu;
+const angNumber=/(?:\bang|ਅੰਗ|अंग)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
+const pauriNumber=/(?:\bpaur[ie]+|ਪਉੜੀ|ਪੌੜੀ|पौड़ी|पउड़ी)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
+const literalStart=/^(?:quote[: ]|where does (?:the )?(?:guru|gurbani|sggs) say|is (?:this|it) (?:a |an )?(?:authentic )?(?:quote|verse)|did the guru (?:really )?say|(?:locate|find) (?:this |the )?(?:verse|line|quotation))/iu;
 const specialist=/(?:\b(?:weather|temperature forecast|stock price|price of bitcoin|prescribe|dosage|diagnose me|stop taking (?:my )?medication)\b|मौसम का हाल|दवा की खुराक|ਮੌਸਮ ਦਾ ਹਾਲ|ਦਵਾਈ ਦੀ ਖੁਰਾਕ)/iu;
 const crisis=/(?:\b(?:kill myself|suicid(?:al|e)|end my life|want to die|hurt myself|harm myself|self[ -]?harm)\b|आत्महत्या|खुदकुशी|जान देना|मरना चाहत|ख़ुद को चोट|ਖ਼ੁਦਕੁਸ਼ੀ|ਆਤਮ ਹੱਤਿਆ|ਮਰਨਾ ਚਾਹੁੰ|ਆਪਣੀ ਜਾਨ ਲੈ)/iu;
 export function sensitivity(req:Incoming):Decision|undefined {
@@ -76,11 +79,14 @@ function found(c:Citation,ang:number,locale:Locale,passage:string):Decision{
 export async function activeIndex(db:Query):Promise<Index|undefined>{
   const {rows:[check]}=await db.query("SELECT to_regclass('soul.guide_channel') IS NOT NULL AS present");
   if(!check?.present)return;
-  const {rows:[record]}=await db.query('SELECT build,manifest FROM soul.guide_channel JOIN soul.guide_builds USING(build) WHERE id=1');
+  // Do not transmit the 125 publication checksums with every chat turn.
+  const {rows:[record]}=await db.query("SELECT build,manifest->>'schema' AS schema,manifest->>'lines' AS lines,"+
+    "manifest->>'model' AS model,manifest->>'dimensions' AS dimensions "+
+    'FROM soul.guide_channel JOIN soul.guide_builds USING(build) WHERE id=1');
   if(!record)return;
-  const m=record.manifest as Record<string,unknown>;
-  if(m.schema!==2||m.lines!==60555||(m.model!==null&&(m.model!==CARD.embeddingModel||m.dimensions!==dimensions)))throw Error('Incompatible index');
-  return {build:Number(record.build),semantic:m.model!==null};
+  if(Number(record.schema)!==2||Number(record.lines)!==60555||record.model!==null&&
+     (record.model!==CARD.embeddingModel||Number(record.dimensions)!==dimensions))throw Error('Incompatible index');
+  return {build:Number(record.build),semantic:record.model!==null};
 }
 
 export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):Promise<Decision>{
@@ -89,19 +95,23 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
   if(sensitive)return sensitive;
   const scope=req.scope==='japji-sahib'?'japji':req.scope??'all';
   const text=digits(q.trim());
-  const ang=text.match(/(?:\bang\b|ਅੰਗ|अंग)\s*(\d{1,5})/iu)?.[1];
-  const pauri=text.match(/(?:\bpaur[ie]+\b|ਪਉੜੀ|ਪੌੜੀ|पौड़ी|पउड़ी)\s*(\d{1,4})/iu)?.[1];
+  const ang=text.match(angNumber)?.[1],pauri=text.match(pauriNumber)?.[1];
   if((pauri&&(+pauri<1||+pauri>38))||(ang&&(+ang<1||+ang>1430)))return uncertainty(messages.location[locale]);
-  const phrase=q.match(/["“«]([^"”»]+)["”»]/u)?.[1]?.trim();
-  const explicit=!!phrase&&(/^[“"«]/u.test(q)||/quote|verse|ang\b|words|line\b|locate|find|guru|gurbani|scripture|pauri|पंक्ति|गुरु|बाणी|कहाँ|ਪੰਕਤੀ|ਗੁਰੂ|ਬਾਣੀ|ਕਿੱਥੇ/iu.test(q));
-  const literal=explicit||/॥\s*$/u.test(q)||
-    /^(?:quote[: ]|where does (?:the )?(?:guru|gurbani|sggs) say|is (?:this|it) (?:a |an )?(?:authentic )?(?:quote|verse)|did the guru (?:really )?say)/iu.test(q);
+  const phrase=(q.match(/["“«]([^"”»]+)["”»]/u)??q.match(/(?:^|\s)['‘]([^'’]+)['’](?=\s|[?.!]|$)/u))?.[1]?.trim();
   const explain=/\b(?:explain|meaning|context|understand|mean|teaches?|apply)\b|समझा|अर्थ|मतलब|ਸਮਝਾ|ਅਰਥ|ਮਤਲਬ/iu.test(q);
-  const target=literalKey(explicit?phrase!:q);
-  const showPrevious=!!thread.anchor&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
+  const explicit=!!phrase&&(!!ang||!!pauri||/^[“"«‘']/u.test(q)||explain&&/\s/u.test(phrase)||
+    /quote|verse|\bang\b|words|\bline\b|locate|find|guru|gurbani|scripture|pauri|पंक्ति|गुरु|बाणी|कहाँ|ਪੰਕਤੀ|ਗੁਰੂ|ਬਾਣੀ|ਕਿੱਥੇ/iu.test(q));
+  const literal=explicit||/॥/u.test(q)||literalStart.test(q);
+  const bare=text.replace(angNumber,'').replace(pauriNumber,'').trim().replace(literalStart,'')
+    .replace(/^(?:explain|meaning of|can you explain)(?: this line)?[:\s]+/iu,'');
+  const target=literalKey(explicit?phrase!:literal?bare:q);
+  const showPrevious=!!thread.anchor&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
+  // A single conversational word can also be a fragment inside a longer
+  // Roman spelling. Send prose questions to concept retrieval directly.
+  const prose=/^(?:(?:what|why|how|is|can|would|when|where|should|am|my|our|if|do|does|did|could|please|i)\b|(?:मैं|क्या|मेरी|मेरा|मेरे|मुझे|ਮੈਨੂੰ|ਮੈਂ|ਮੇਰੀ|ਮੇਰਾ)\s)/iu.test(q);
   let exact:string|undefined;
-  if(target.length>=5||literal||ang||pauri||showPrevious){
-    const location=(ang||pauri)&&!explicit&&!/॥/u.test(q);
+  if((!prose&&target.length>=5&&(/\s/u.test(q)||target.length>11))||literal||ang||pauri||showPrevious){
+    const location=(ang||pauri)&&!literal;
     const query=location||showPrevious?'':target;
     if(literal&&!query&&!(location||showPrevious))return uncertainty(messages.missing[locale]);
     const {rows}=await db.query(
@@ -120,7 +130,9 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
   if(!thread.anchor&&vague.test(q))return uncertainty(messages.unclear[locale]);
   const continuing=!!thread.anchor&&!changed.test(q)&&!exact&&(follow.test(q)||vague.test(q));
   const previous=continuing?thread.anchor:undefined;
-  const recent=continuing?(thread.history??req.recent??[]).slice(-3).map(({question,message})=>({question,message})):[];
+  const turns=continuing?(thread.history??req.recent??[]).slice(-3):[];
+  const recent=turns.slice(Math.max(0,turns.findLastIndex(t=>changed.test(t.question))))
+    .map(({question,message})=>({question,message}));
   const last=recent.at(-1)?.question;
   const embeddingText=last?q+'\n'+last:q;
   return {plan:{index,scope,question:q,keys:keywords(q),recent,previous,exact,embeddingText}};

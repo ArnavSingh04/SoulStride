@@ -59,12 +59,27 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     ['ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','uncertain'],
     ['Which pauri?','uncertain'],
     ['Sagal jamaatee man jeetai','jp.292'],
+    ['Quote: sagal jamaatee man jeetai','jp.292'],
+    ["Find this line 'sagal jamaatee man jeetai' on Ang 6",'jp.292'],
+    ['Can you find “sagal jamaatee man jeetai” on Ang 7?','uncertain'],
+    ['Find “ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥” in pauri no. 28','jp.293'],
+    ['ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥ ਪਉੜੀ ਨੰਬਰ ੨੮','jp.293'],
+    ['अंग १','jp.001'],['अंग १४३१','uncertain'],
+    ['Ang #1','jp.001'],['Ang1','jp.001'],
     ['Ang 1431','uncertain'],['Ang 1','jp.001']
   ])assert.equal(await search(q),want,q);
   assert.equal(await search('ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','','japji.28'),'jp.293');
   assert.equal(await search('What about eggs?','sg.1289.7F9X'),'sg.1289.7F9X');
+  assert.equal(await search('What could I choose instead?','sg.1289.7F9X'),'sg.1289.7F9X');
+  assert.equal(await search('Which Ang was that on?','sg.1289.7F9X'),'sg.1289.7F9X');
   assert.equal(await search('My parents think it makes me a bad Sikh. What do I say?','sg.1289.7F9X'),'sg.1289.7F9X');
   assert.equal(await search('How can I deal with anger?','sg.1289.7F9X'),'sg.1381.7F3V');
+  const continuing=await planTurn(db,index!,{...req,question:'What do I say to them?'},{
+    anchor:'sg.1381.7F3V',
+    history:[{question:'What about eggs?',message:'Previous concern.'},
+      {question:'A different question. Can anger help?',message:'Current concern.'}]
+  });
+  assert.ok('plan' in continuing&&continuing.plan.recent.length===1&&continuing.plan.recent[0].message==='Current concern.');
   const sample=await planTurn(db,index!,{...req,question:'Should I eat non-veg food?'},{anchor:'',history:null});
   assert.ok('plan' in sample);
   const source=await retrieve(db,sample.plan,vectors.get(notes.find(n=>n.passage==='group.HH3')!.input_hash)!.vector);
