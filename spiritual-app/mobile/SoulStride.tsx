@@ -134,7 +134,8 @@ function Shell({s,save,failure,session,setSession,scope,pack,apply,synchronize,c
     const active=s.step?.id===o.id;
     const locked=o.prerequisites.some(k=>!s.done[k]);
     return <Row key={(shortcut?'shortcut-':'')+o.id} label={v.title} detail={[passage(o.passageId)?.title[lang],active?resume:due?.id===o.id?review:s.done[o.id]?doneText:''].filter(Boolean).join(' · ')}
-      disabled={locked} chosen={active||(!shortcut&&o===featured)} id={(shortcut?'recent-':'lesson-')+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
+      disabled={locked} chosen={active||(!shortcut&&o===featured)} right={locked?'lock-closed-outline':'chevron-forward'}
+      id={(shortcut?'recent-':'lesson-')+o.id} icon={s.done[o.id]?'checkmark-circle':active?'play-circle':'book-outline'}
       action={()=>launch(o,active?s.step!.review:due?.id===o.id)}/>;
   };
   const goal=<>

@@ -58,7 +58,7 @@ export function Library({s,open,live=false,routine}:{s:State;open:Open;live?:boo
         {s.bookmarks.map(id=><Row key={id} icon="bookmark" label={lineById(id)?.original??id} action={()=>open(locate(id,live))}/>)}
         <Row label={t('Browse by section','भाग के अनुसार पढ़ें','ਭਾਗ ਅਨੁਸਾਰ ਪੜ੍ਹੋ')} icon="list-outline" action={()=>expand(!sections)}/>
         {sections&&compositions.filter(c=>c.id.startsWith('section.')).map(c=><Row key={c.id} label={c.title[lang]} action={()=>open(resume(s,c.id,live))}/>)}
-        <Label>{t('Japji Sahib by passage','जपुजी साहिब के अंश','ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਭਾਗ')}</Label>
+        <Label>{t('Course passages','कोर्स के अंश','ਕੋਰਸ ਦੇ ਭਾਗ')}</Label>
         {corpus.passages.map(c=><Row key={c.id} label={c.title[lang]} detail={ang+' '+lineById(c.lineIds[0])?.ang} action={()=>open(occurrence(c.id,0,live))}/>)}
       </>}
   </>;

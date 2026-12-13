@@ -42,5 +42,9 @@ test('file-backed snapshots retain rollback, migrate legacy keys and survive a p
   assert.ok(!data.has(first));
   data.set(last,'corrupt');
   assert.equal(await load(),'c');
+  await install('d','c');
+  assert.equal(await load(),'d');
+  data.set(last,'corrupt again');
+  assert.equal(await load(),'c');
   assert.equal(data.size,2);
 });

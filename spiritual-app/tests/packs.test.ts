@@ -31,9 +31,9 @@ test('bound pack rejects corrupted and incompatible updates, falls back or rolls
   a.equal((await load()).version,c.version);
   files.clear();
   a.equal(await load(),pack);
-  const prior={...pack,version:'1.0.0',previous:null,objectives:pack.objectives.filter(o=>['japji.mool','japji.time','japji.28'].includes(o.id))};
+  const prior={...pack,version:'1.0.0',previous:null,sourceIds:['ss-japji-1'],objectives:pack.objectives.filter(o=>['japji.mool','japji.time','japji.28'].includes(o.id))};
   a.equal(await hash(JSON.stringify(prior)),'15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d');
-  const family={...pack,version:'1.1.0',previous:prior.version,objectives:pack.objectives.filter(o=>['japji.opening','japji.1','japji.2','japji.3'].includes(o.passageId)||o.id==='japji.28')};
+  const family={...pack,version:'1.1.0',previous:prior.version,sourceIds:prior.sourceIds,objectives:pack.objectives.filter(o=>['japji.opening','japji.1','japji.2','japji.3'].includes(o.passageId)||o.id==='japji.28')};
   a.equal(await hash(JSON.stringify(family)),'daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a');
   await a.rejects(apply(prior));
   await a.rejects(apply({...family,objectives:prior.objectives}),/unknown rollback/);
@@ -44,7 +44,7 @@ test('bound pack rejects corrupted and incompatible updates, falls back or rolls
   let previous:string|null=null;
   for(const {version,sha256} of ledger.published){
     ledger.objectives.filter(x=>x.firstPublished===version).forEach(x=>ids.add(x.id));
-    const old:typeof pack={...pack,version,previous,objectives:pack.objectives.filter(o=>ids.has(o.id))};
+    const old:typeof pack={...pack,version,previous,sourceIds:ids.has('sodar.1')?pack.sourceIds:prior.sourceIds,objectives:pack.objectives.filter(o=>ids.has(o.id))};
     a.equal(await hash(JSON.stringify(old)),sha256,version);
     if(version===pack.previous){
       await apply(old);

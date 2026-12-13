@@ -65,13 +65,19 @@ export async function installPack(store:KV&{forget?:(key:string)=>Promise<void>}
   const forward=a&&b&&p&&a[0]===b[0]&&p[0]===a[0]&&number(b)>number(p)&&number(p)>number(a)&&compatible(pack,current,corpus);
   if(pack.previous!==current.version&&current.previous!==pack.version&&!forward)throw Error('lineage');
   const old=await pointer(store);
+  // If opening the current file already fell back to its predecessor, keep
+  // that known-good body. A repair must never point both slots at one digest.
+  const lastGood=await store.getItem(active+':version:'+current.version);
+  const prior=lastGood&&(lastGood===old?.current||lastGood===old?.previous)?lastGood:
+    old?.current===manifest.sha256?old?.previous:old?.current;
+  const previous=prior===manifest.sha256?undefined:prior;
   const key=active+':'+manifest.sha256;
   await store.setItem(manifestKey,manifest.sha256);
   await store.setItem(key,raw);
   if(await store.getItem(key)!==raw)throw Error('write');
-  await store.setItem(active,JSON.stringify({current:manifest.sha256,previous:old?.current,installedOn:builtIn.version}));
-  if(old?.previous&&old.previous!==manifest.sha256&&old.previous!==old.current){
-    await store.forget?.(active+':'+old.previous).catch(()=>{});
+  await store.setItem(active,JSON.stringify({current:manifest.sha256,previous,installedOn:builtIn.version}));
+  for(const id of new Set([old?.current,old?.previous])){
+    if(id&&id!==manifest.sha256&&id!==previous)await store.forget?.(active+':'+id).catch(()=>{});
   }
   return pack;
 }
