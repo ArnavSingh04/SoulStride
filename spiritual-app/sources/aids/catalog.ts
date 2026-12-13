@@ -10,10 +10,11 @@ import sukhmani2 from './sukhmani-2.json';
 import sukhmani3 from './sukhmani-3.json';
 import sukhmani4 from './sukhmani-4.json';
 import sukhmani5 from './sukhmani-5.json';
+import sukhmani6 from './sukhmani-6.json';
 
 // Keep by-occurrence dictionaries small and independently auditable. Their
 // source and editorial hashes are pinned by verify.ts, outside the app graph.
 export const catalog:Record<string,Record<string,string[]>>={
-  japji,soDar,soPurakh,sohila,siri1,rehras,jaap,sukhmani1,sukhmani2,sukhmani3,sukhmani4,sukhmani5
+  japji,soDar,soPurakh,sohila,siri1,rehras,jaap,sukhmani1,sukhmani2,sukhmani3,sukhmani4,sukhmani5,sukhmani6
 };
 export const notes:Record<string,string[]>=Object.assign(Object.create(null),...Object.values(catalog));
