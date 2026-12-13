@@ -21,9 +21,8 @@ export const awe:Chapter={
     ['turn',['Fear departs, then fear seems needed.','डर जाता है, फिर भय ज़रूरी लगता है।','ਡਰ ਲਹਿੰਦਾ ਹੈ, ਫਿਰ ਭਉ ਦੀ ਲੋੜ ਜਾਪਦੀ ਹੈ।'],
       ['The second line asks how we become fearless without bhai. Could these be two senses of fear?',
         'दूसरी पंक्ति पूछती है कि भै बिना निर्भय कैसे हों। क्या भय के दो भाव हो सकते हैं?','ਦੂਜੀ ਪੰਕਤੀ ਪੁੱਛਦੀ ਹੈ ਕਿ ਭੈ ਬਿਨਾਂ ਨਿਰਭਉ ਕਿਵੇਂ ਹੋਈਏ। ਕੀ ਭਉ ਦੇ ਦੋ ਭਾਵ ਹੋ ਸਕਦੇ ਹਨ?']],
-    ['return',['The same fear leaves and returns at once.','वही डर जाता है और तुरंत लौट आता है।','ਉਹੀ ਡਰ ਜਾਂਦਾ ਤੇ ਫੌਰਨ ਮੁੜਦਾ ਹੈ।'],
-      ['The second line poses a question. It gives no time for a fear to return.',
-        'दूसरी पंक्ति सवाल है। डर लौटने का कोई समय नहीं दिया।','ਦੂਜੀ ਪੰਕਤੀ ਸਵਾਲ ਹੈ। ਡਰ ਮੁੜਨ ਦਾ ਕੋਈ ਵੇਲਾ ਨਹੀਂ ਦੱਸਿਆ।']]],
+    ['return',['The mind asks who is causing the fear.','मन पूछता है कि डर कौन पैदा करता है।','ਮਨ ਪੁੱਛਦਾ ਹੈ ਕਿ ਡਰ ਕੌਣ ਪੈਦਾ ਕਰਦਾ ਹੈ।'],
+      ['There is a question. Listen for “how” rather than “who”.','सवाल है। “कौन” की जगह “कैसे” सुनें।','ਸਵਾਲ ਹੈ। “ਕੌਣ” ਦੀ ਥਾਂ “ਕਿਵੇਂ” ਸੁਣੋ।']]],
   connect:[['Which reading keeps both lines in view?',
     'किस अर्थ में दोनों पंक्तियाँ साथ रहती हैं?',
     'ਕਿਹੜੇ ਭਾਵ ਵਿਚ ਦੋਵੇਂ ਪੰਕਤੀਆਂ ਨਾਲ ਰਹਿੰਦੀਆਂ ਹਨ?'],'awe',
@@ -56,9 +55,8 @@ export const awe:Chapter={
     ['many',['Many traders','कई व्यापारी','ਕਈ ਵਪਾਰੀ'],
       ['The trading image comes later in the shabad. Listen for daataa here.',
         'व्यापार का चित्र शबद में आगे है। यहाँ दाता सुनें।','ਵਪਾਰ ਦੀ ਤਸਵੀਰ ਸ਼ਬਦ ਵਿਚ ਅੱਗੇ ਹੈ। ਇੱਥੇ ਦਾਤਾ ਸੁਣੋ।']],
-    ['two',['Two teachers','दो गुरु','ਦੋ ਗੁਰੂ'],
-      ['Two senses of fear do not imply two teachers. Listen for eko beside the word for giving.',
-        'भय के दो अर्थ से दो गुरु नहीं हुए। दाता के पास एको सुनें।','ਭਉ ਦੇ ਦੋ ਭਾਵਾਂ ਤੋਂ ਦੋ ਗੁਰੂ ਨਹੀਂ ਹੋਏ। ਦਾਤਾ ਕੋਲ ਏਕੋ ਸੁਣੋ।']]],
+    ['two',['Many givers','कई दाता','ਕਈ ਦਾਤੇ'],
+      ['Find the little word eko alongside daataa. Who is counted in large numbers?','दाता के पास एको ढूँढें। बड़ी गिनती किनकी है?','ਦਾਤਾ ਕੋਲ ਏਕੋ ਲੱਭੋ। ਵੱਡੀ ਗਿਣਤੀ ਕਿਨ੍ਹਾਂ ਦੀ ਹੈ?']]],
   stories:{
     child:{
       title:['A wobbly voice','काँपती आवाज़','ਕੰਬਦੀ ਆਵਾਜ਼'],

@@ -51,3 +51,12 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 
 * `siree.11` covers 745–753, `sg.18.16DH` to `sg.18.ES5R`. Heading 745. The opening on ego and trust, the paradox of fear in 749–750 and the many who ask of the one Giver in 751–753 are kept together. The distinction between departing fear and reverent awe is one reading of the pause. No exercise checks an emotional state, recommends fear as a parenting method or treats anxiety as a spiritual failing.
 * `siree.11.trade` covers 754–759, `sg.18.BVFN` to `sg.18.QWQF`. The brief game, meeting, parting and will of the One lead to a sustained image of spiritual trade. The lesson follows *sach* with both goods and capital. Modern exchanges illustrate the difference between means and ends. The larger teaching about the Guru and recognising what is genuine remains in the closing lines.
+
+## Guru Nanak Dev Ji · Ang 18 · group.KWS
+
+`siree.12` covers 760–774, `sg.18.33AV` to `sg.18.YU5G`. Heading 760. The opening images of metal and a strong dye, the dust and company of the saints at the pause 764–765, and the shift from a high palace to the recognition within at 771 stay together. The invitation to reflect on one Shabad closes the study. The exact senses of *dhen*, *tribidh* and *trikutee* are deferred. No test asks the learner to verify an inward experience.
+
+## Guru Nanak Dev Ji · Angs 18–19 · group.NHE
+
+* `siree.13` covers 775–783, `sg.18.4JVT` to `sg.19.E3J9`. Heading 775. The wall crumbles and the question about the bride’s adornment carries the pause across the Ang boundary at 779–780. On [Ang 19](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19) the True Farmer prepares the ground and gives a grain of the True Name. The image is read with the closing reference to grace. It offers no formula for earning Naam.
+* `siree.13.adorn` covers 784–792, `sg.19.7MFC` to `sg.19.GFS2`. Knowing and missing the Guru, forgetting Naam and returning repeatedly precede a vivid list of fragrances that takes us back to adornment at the pause. The question about being touched by Shabad and the blessing of love close the poem. The language of sight is metaphorical. The bridal role belongs to the poem. The lesson grades no one’s looks, gender, marriage, sight or love.

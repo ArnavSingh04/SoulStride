@@ -14,5 +14,8 @@ import {ladder} from './ladder';
 import {friends} from './friends';
 import {awe} from './awe';
 import {trade} from './trade';
+import {within} from './within';
+import {soil} from './soil';
+import {adorn} from './adorn';
 
-export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade].map(chapter);
+export const siree=[pearls,power,ink,breath,beside,mirror,fragrance,scribe,flavours,home,name,ladder,friends,awe,trade,within,soil,adorn].map(chapter);
