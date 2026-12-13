@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import { pilotLines } from '../shared/pilot';
 import { eligible } from '../shared/v1';
 import { corpus } from '../sources';
+import { enrich } from '../sources/aids';
 import rows from '../sources/pilot.json';
 import rights from '../sources/rights.json';
 import {compositions,getAng,getPassage,lineById,searchLines} from '../sources/reader';
@@ -75,11 +76,13 @@ test('all 1430 Angs have unique ordered occurrences and known, eligible sources'
       assert.match(line.original,/[\u0a01-\u0a75]/);
       assert.doesNotMatch(line.original,/[\uFFFD\u0000-\u001f]/);
       assert.equal(lineById(line.id)?.original,line.original);
-      if(line.roman) roman++;
-      if(line.devanagari) devanagari++;
+      const served=enrich(line);
+      if(served.roman) roman++;
+      if(served.devanagari) devanagari++;
+      assert.doesNotMatch((served.roman??'')+(served.devanagari??''),/[\u0a00-\u0a7f]/,line.id);
     }
   }
-  assert.deepEqual([total,roman,devanagari],[60555,60515,60425]);
+  assert.deepEqual([total,roman,devanagari],[60555,60555,60555]);
   assert.equal(lineById('sg.1336.JJSV')?.ang,1336);
   assert.equal(lineById('sg.1378.V41B')?.ang,1378);
   assert.equal(lineById('sg.1377.V41B'),undefined);
