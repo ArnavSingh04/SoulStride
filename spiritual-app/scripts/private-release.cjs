@@ -22,7 +22,16 @@ function publish(src,key,type) {
   const existing=JSON.parse(aws('s3api','list-objects-v2','--bucket',b,'--prefix',key)).Contents?.some(o=>o.Key===key);
   if(!existing)aws('s3api','put-object',...api,'--body',src,'--checksum-sha256',base64,'--if-none-match','*','--server-side-encryption','AES256','--content-type',type,'--metadata','commit='+sha);
   const head=JSON.parse(aws('s3api','head-object',...api,'--checksum-mode','ENABLED'));
-  if(head.ChecksumSHA256!==base64 || head.ServerSideEncryption!=='AES256')throw Error('Object verification failed');
+  if(head.ServerSideEncryption!=='AES256')throw Error('Object encryption verification failed');
+  if(head.ChecksumSHA256!==base64){
+    // SDK uploads may carry a provider CRC instead. Verify the full immutable bytes.
+    if(!existing||head.ChecksumSHA256||head.ContentLength!==fs.statSync(src).size)throw Error('Object verification failed');
+    const temp=path.join(dir,crypto.randomUUID()+'.check');
+    try{
+      aws('s3api','get-object',...api,'--if-match',head.ETag,temp);
+      if(crypto.createHash('sha256').update(fs.readFileSync(temp)).digest('hex')!==digest)throw Error('Object mismatch');
+    }finally{if(fs.existsSync(temp))fs.unlinkSync(temp)}
+  }
   console.log(key,digest,head.ContentLength);
   return digest;
 }

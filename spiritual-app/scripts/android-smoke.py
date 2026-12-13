@@ -8,7 +8,7 @@ parser.add_argument('--serial', required=True)
 parser.add_argument('--out', type=Path, default=Path('dist/android-smoke'))
 parser.add_argument('--upgrade', action='store_true')
 parser.add_argument('--short', action='store_true')
-parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions'))
+parser.add_argument('--family', choices=('all','reader','routine','live','guide','alarms','notify','editions','hosted'))
 parser.add_argument('--packs', nargs='+')
 args = parser.parse_args()
 if not re.fullmatch(r'emulator-\d+',args.serial):
@@ -34,7 +34,7 @@ def find(key, scroll=False):
     for attempt in range(11 if key in ('jump','layers','go-line') else 7):
         nodes=screen()
         for n in nodes:
-            if n.get('resource-id','').split('/')[-1]==key:
+            if n.get('resource-id','').split('/')[-1]==key or n.get('content-desc','')==key:
                 x,y,x1,y1=map(int,re.findall(r'\d+',n.get('bounds')))
                 if y1-y>25 and x1-x>30:
                     return n,(int((x+x1)/2),int((y+y1)/2))
@@ -235,6 +235,62 @@ def guide():
         else:
             shell('settings','put','global','transition_animation_scale',old)
 
+def hosted():
+    # Explicit opt-in only. One metered request with a built-in synthetic question.
+    import os, json
+    assert os.environ.get('SS_ANDROID_HOSTED')=='metered'
+    secret=Path(os.environ['LOCALAPPDATA'])/'SoulStride'/'staging-secrets'/'emulator.json'
+    invite=json.loads(secret.read_text())['invite']
+    assert re.fullmatch('[a-zA-Z0-9_-]{43}',invite)
+    old=shell('settings','get','global','transition_animation_scale')
+    try:
+        shell('cmd','connectivity','airplane-mode','disable')
+        shell('svc','wifi','enable')
+        shell('svc','data','enable')
+        shell('settings','put','global','transition_animation_scale','0')
+        tap('tab-home')
+        tap('guide')
+        tap('guide-invite')
+        tap('invite-code')
+        script=''.join("input text '"+invite[i:i+12]+"'\nsleep 0.3\n" for i in range(0,len(invite),12))
+        subprocess.run(['adb','-s',serial,'shell','sh'],input=script.encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=25,check=True)
+        time.sleep(.5)
+        if 'mInputShown=true' in shell('dumpsys','input_method'):
+            shell('input','keyevent','KEYCODE_BACK')
+        assert len(find('invite-code')[0].get('text',''))==43
+        tap('guide-connect')
+        time.sleep(5)
+        find('tab-home')
+        visible('0 XP')
+        tap('tab-settings')
+        tap('Import guest lessons once')
+        time.sleep(5)
+        tap('tab-home')
+        intact()
+        snap('synced')
+        tap('guide')
+        tap('allow-guide')
+        tap('guide-example-0')
+        tap('guide-ask')
+        time.sleep(8)
+        for _ in range(5):
+            if any('Guide · an idea to try' in n.get('text','') for n in screen()):break
+            shell('input','swipe',500,1700,500,960,420)
+        visible('Guide · an idea to try')
+        snap('hosted')
+        tap('guide-open-jp.292')
+        visible('jp.292')
+        snap('hosted-citation')
+        tap('back')
+        tap('guide-signout')
+        time.sleep(4)
+        intact()
+    finally:
+        shell('settings','put','global','transition_animation_scale',old)
+        shell('cmd','connectivity','airplane-mode','enable')
+        shell('svc','wifi','disable')
+        shell('svc','data','disable')
+
 def editions():
     import os
     for version in args.packs or ['1.1.0','1.2.0']:
@@ -296,6 +352,8 @@ if args.family:
         notify()
     if args.family=='editions':
         editions()
+    if args.family=='hosted':
+        hosted()
     for check in (reader,routine,alarms,live,guide):
         if args.family in ('all',check.__name__):
             check()

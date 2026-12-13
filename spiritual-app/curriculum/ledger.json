@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.2.0",
-  "sha256": "384045add588686a8e5de9822c05add79b29bad7ca2ae5243f2c34ed693275bf",
-  "contentCommit": "3e9f9fe6325778c36f6ecd62b76a45c63767116a",
+  "version": "1.3.0",
+  "sha256": "f57dfdacd2bdbd6dad96fe11d21bf953f90e9171506fa2835baf54a5dc58a86e",
+  "contentCommit": "da81d98d2b5f70025a0a446cdc6475b5f4de207a",
   "locales": [
     "en",
     "hi",
@@ -16,7 +16,7 @@
   ],
   "editorial": {
     "style": "owner approved sample",
-    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe."
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off. Independent reviews of pauris 4–7 at 1f86236, 7e14acb, f03021e, 8135500. Corrections integrated in 3e9f9fe. Listening sequence 8–11 reviewed and corrected in da81d98."
   },
   "published": [
     {
@@ -42,6 +42,14 @@
       "build": 103,
       "objectives": 13,
       "variants": 156
+    },
+    {
+      "version": "1.3.0",
+      "sha256": "f57dfdacd2bdbd6dad96fe11d21bf953f90e9171506fa2835baf54a5dc58a86e",
+      "commit": "da81d98d2b5f70025a0a446cdc6475b5f4de207a",
+      "build": 104,
+      "objectives": 17,
+      "variants": 204
     }
   ],
   "readable": [
@@ -307,6 +315,94 @@
       "scope": "curriculum/path/NOTES.md"
     },
     {
+      "id": "japji.8",
+      "passage": "japji.8",
+      "taught": [
+        "jp.061",
+        "jp.062",
+        "jp.063",
+        "jp.064",
+        "jp.065",
+        "jp.066"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.3.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.9",
+      "passage": "japji.9",
+      "taught": [
+        "jp.067",
+        "jp.068",
+        "jp.069",
+        "jp.070",
+        "jp.071",
+        "jp.072"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.3.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.10",
+      "passage": "japji.10",
+      "taught": [
+        "jp.073",
+        "jp.074",
+        "jp.075",
+        "jp.076",
+        "jp.077",
+        "jp.078"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.3.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.11",
+      "passage": "japji.11",
+      "taught": [
+        "jp.079",
+        "jp.080",
+        "jp.081",
+        "jp.082",
+        "jp.083",
+        "jp.084"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.3.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
       "id": "japji.28",
       "passage": "japji.28",
       "taught": [
@@ -326,23 +422,29 @@
   "claims": [
     {
       "branch": "integration/family-preview",
-      "range": "japji.8–11",
-      "state": "integrated, independent review"
+      "range": "japji.12–19",
+      "state": "review"
     },
     {
       "branch": "task/assent",
-      "range": "japji.12–15",
-      "base": "3e9f9fe",
+      "range": "japji.20–23",
+      "base": "f0666a6",
+      "state": "authoring"
+    },
+    {
+      "branch": "task/pauri1",
+      "range": "japji.24–27",
+      "base": "67dd169",
       "state": "authoring"
     },
     {
       "branch": "task/creation",
-      "range": "japji.16–19",
-      "base": "3e9f9fe",
+      "range": "japji.28–31 (preserve jp.292)",
+      "base": "8189a1e",
       "state": "authoring"
     }
   ],
-  "next": "japji.20",
+  "next": "japji.32",
   "blocked": [
     "Modern translations and commentary pending reuse clearance",
     "Sikh World edition and Rehras sequence unconfirmed"

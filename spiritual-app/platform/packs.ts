@@ -19,7 +19,8 @@ export function contentStore(bucket:string):Store {
     },
     async create(Key:string,Body:Buffer) {
       try{
-        await client.send(new PutObjectCommand({Bucket:bucket,Key,Body,IfNoneMatch:'*',ContentType:'application/json'}));
+        await client.send(new PutObjectCommand({Bucket:bucket,Key,Body,IfNoneMatch:'*',ContentType:'application/json',
+          ChecksumSHA256:Buffer.from(digest(Body),'hex').toString('base64'),ServerSideEncryption:'AES256'}));
       }catch(e){
         // A retry may already have created the object. Verify its bytes below.
         if(!(e instanceof Error)||e.name!=='PreconditionFailed')throw e;
