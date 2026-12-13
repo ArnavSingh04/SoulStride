@@ -6,6 +6,21 @@ export function active(x:Occurrence,date:Date){return x.weekdays.includes(date.g
 export function ordered(list:Occurrence[]){
   return list.slice().sort((a,b)=>a.hour-b.hour||a.minute-b.minute);
 }
+// Suggestions apply only while creating a new sitting. A time chosen by the
+// reader belongs to that sitting, even if they then choose a different prayer.
+export function suggestTime(prayer:string, list:Occurrence[]){
+  const preferred=prayer==='rehraas-sahib'?18*60+30:prayer==='sukhmani-sahib'?8*60:prayer==='jaap-sahib'?7*60:6*60+30;
+  const occupied=new Set(list.map(x=>x.hour*60+x.minute));
+  for(let delta=0;delta<1440;delta+=30){
+    const at=(preferred+delta)%1440;
+    if(!occupied.has(at))return {hour:Math.floor(at/60),minute:at%60};
+  }
+  return {hour:Math.floor(preferred/60),minute:preferred%60};
+}
+export function newSitting(id:string,prayers:{id:string}[],list:Occurrence[]):Occurrence{
+  const prayer=(prayers.find(p=>!list.some(slot=>slot.prayer===p.id))??prayers[0]).id;
+  return {id,prayer,...suggestTime(prayer,list),weekdays:[1,2,3,4,5,6,7],remind:false};
+}
 export function groupOf(hour:number){
   return hour<12?'morning':hour<17?'afternoon':'evening';
 }

@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {empty,localDay} from '../mobile/model';
-import {active,diffReminders,groupOf,ordered,record,reminderRouter,requests,nextSlot,updateSlot,undo} from '../mobile/routine';
+import {active,diffReminders,newSitting,suggestTime,clock,groupOf,ordered,record,reminderRouter,requests,nextSlot,updateSlot,undo} from '../mobile/routine';
 const x={id:'a',prayer:'japji-sahib',weekdays:[1,2,3,4,5,6,7],hour:6,minute:45,remind:true};
 const y={...x,id:'b',hour:9};
 test('editing one instance keeps repeated paath, reminders and daily checks separate',()=>{
@@ -102,4 +102,22 @@ test('a failed notification clear can retry without navigating a second time',()
   reminderRouter(()=>latest,()=>{throw Error('unavailable')},()=>opened++,seen)(latest);
   reminderRouter(()=>latest,()=>cleared++,()=>opened++,seen)(latest);
   a.deepEqual([opened,cleared],[1,1]);
+});
+
+test('Add suggests a missing prayer with a free time, and keeps reminders opt-in',()=>{
+  const prayers=['japji-sahib','jaap-sahib','sukhmani-sahib','rehraas-sahib'].map(id=>({id}));
+  const list:ReturnType<typeof newSitting>[]=[];
+  for(const entry of prayers){
+    const slot=newSitting(String(list.length),prayers,list);
+    a.equal(slot.prayer,entry.id);
+    a.equal(slot.remind,false);
+    list.push(slot);
+  }
+  a.deepEqual(list.map(clock),['06:30','07:00','08:00','18:30']);
+  const another=newSitting('another',prayers,list);
+  a.equal(another.prayer,x.prayer);
+  a.equal(clock(another),'07:30');
+  a.deepEqual(suggestTime('rehraas-sahib',list),{hour:19,minute:0});
+  a.equal(list.length,4);
+  a.deepEqual(requests([...list,another],'guest'),[]);
 });

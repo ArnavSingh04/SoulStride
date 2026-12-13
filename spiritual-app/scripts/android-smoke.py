@@ -291,11 +291,15 @@ class TestPhone:
         self.capture('routine-empty')
         for i,paath in enumerate(PRAYERS):
             self.tap('add-slot')
-            self.tap('choose-paath')
-            if i==0:self.capture('routine-picker')
-            self.tap('use-'+paath,True)
+            # The editor offers the next missing paath without enabling a reminder.
+            if i==0:
+                self.tap('choose-paath')
+                self.capture('routine-picker')
+                self.tap('use-'+paath,True)
             self.tap('save-slot',True)
-            self.find('slot-'+str(i),True)
+            current=label(self.find('slot-'+str(i),True))
+            assert ('Japji','Jaap','Sukhmani','Rehras')[i] in current
+            assert ('06:30','07:00','08:00','18:30')[i] in current
             if i==0:
                 self.tap('done-0')
                 assert 'Undo' in label(self.find('done-0'))
@@ -303,11 +307,17 @@ class TestPhone:
                 self.tap('done-0')
                 assert 'Mark complete' in label(self.find('done-0'))
                 self.tap('edit-0')
-                self.set_clock(6,30)
+                self.set_clock(6,15)
                 self.tap('save-slot',True)
-                assert '06:30' in label(self.find('slot-0'))
+                assert '06:15' in label(self.find('slot-0'))
         self.tap('add-slot')
         self.set_clock(19,15)
+        self.tap('choose-paath')
+        self.tap('use-jaap-sahib')
+        self.visible('19:15')
+        self.tap('choose-paath')
+        self.tap('use-japji-sahib')
+        self.visible('19:15')
         self.tap('save-slot',True)
         extra=label(self.find('slot-4',True))
         assert 'Japji Sahib' in extra and '19:15' in extra

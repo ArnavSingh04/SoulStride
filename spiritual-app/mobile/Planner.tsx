@@ -7,7 +7,7 @@ import {corpus} from '../sources';
 import {searchKey} from '../sources/reader';
 import {Button,Chip,T,useUI} from './ui';
 import {allowReminders} from './reminders';
-import {active,clock,groupOf,key,minutesBefore,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
+import {active,clock,groupOf,key,minutesBefore,newSitting,suggestTime,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
 import {fullDays} from './calendar';
 import type {Occurrence,State} from './model';
 import {prayerTitle,resume} from './reading';
@@ -41,6 +41,7 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
   const {lang,t,p}=useUI();
   const {title,everyday,days,offset,bell,cancel,saveLabel,add}=useLabels();
   const [slot,set]=useState(initial);
+  const [chosenTime,setChosenTime]=useState(false);
   const [panel,show]=useState<'main'|'prayer'|'days'|'offset'|'remove'>('main');
   const [query,type]=useState('');
   const [warning,warn]=useState('');
@@ -58,7 +59,7 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
         value:new Date(2026,0,15,slot.hour,slot.minute),mode:'time',is24Hour:true,
         positiveButton:{label:t('Set','चुनें','ਚੁਣੋ')},negativeButton:{label:cancel},
         onChange:(event,date)=>{
-          if(event.type==='set'&&date){warn('');set({...slot,hour:date.getHours(),minute:date.getMinutes()})}
+          if(event.type==='set'&&date){warn('');setChosenTime(true);set({...slot,hour:date.getHours(),minute:date.getMinutes()})}
         },onError:unavailable
       });
     }catch{unavailable()}
@@ -98,7 +99,11 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
       <ScrollView keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag">
         {filtered.map(prayer=><Item key={prayer.id} id={'use-'+prayer.id} label={prayerTitle(prayer,lang)}
           right={slot.prayer===prayer.id?'checkmark-circle':'ellipse-outline'} selected={slot.prayer===prayer.id}
-          onPress={()=>{set({...slot,prayer:prayer.id});back()}}/>)}
+          onPress={()=>{
+            const suggestion=editing||chosenTime?{}:suggestTime(prayer.id,s.routine);
+            set({...slot,prayer:prayer.id,...suggestion});
+            back();
+          }}/>)}
         {!filtered.length&&<View style={{padding:16}}><T live color={p.soft}>
           {t('No match. Try a shorter name.','मेल नहीं मिला। छोटा नाम लिखें।','ਕੋਈ ਮੇਲ ਨਹੀਂ ਮਿਲਿਆ। ਛੋਟਾ ਨਾਂ ਲਿਖੋ।')}
         </T></View>}
@@ -178,7 +183,7 @@ export function Routine({s,save,open,denied}:{s:State;save:Save;open:Open;denied
   const today=sorted.filter(x=>active(x,now)),other=sorted.filter(x=>!active(x,now));
   const count=today.filter(x=>s.log[key(x.id,now)]).length;
   const last=useMemo(()=>Object.entries(s.log).sort(([a],[b])=>b.localeCompare(a)).slice(0,35),[s.log]);
-  const addSlot=()=>start({id:randomUUID(),prayer:corpus.prayers[0].id,hour:7,minute:0,weekdays:everyDay,remind:false});
+  const addSlot=()=>start(newSitting(randomUUID(),corpus.prayers,s.routine));
   const pick=(slot:Slot)=>{
     const target=resume(s,slot.prayer,false,slot.id);
     if(target)open(target);
