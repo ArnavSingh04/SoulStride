@@ -1,7 +1,7 @@
 import type {Corpus,Passage,Line} from '../shared/v1';
 import {eligible} from '../shared/v1';
 import {lock,type DB} from './db';
-import {axes,searchText,minLiteral} from './retrieve';
+import {legacyAxes,searchText,minLiteral} from './guide-v2/legacy';
 
 export interface Source {
   corpus:Corpus;
@@ -60,8 +60,8 @@ function repetitions(source:Source,lines:Line[]){
   return (id:string,scope:'japji'|'sggs')=>summary.get(id)!.filter(p=>p[scope])
     .map(p=>p.tail.slice(0,p[scope])).join('|');
 }
-// Read the full context of each reviewed passage. Explicitly remove prior
-// evidence on republish so quarantined occurrences cannot survive a revision.
+// Only bootstrap the immutable 001 rollback fixture. New releases use the
+// append-only operator workflow in guide-v2/release.ts.
 export async function seed(db:DB,source:Source){
   const anchors=['jp.001','jp.292','jp.298','sg.10.5PF1'];
   const groups=new Map<string,Line[]>();
@@ -78,16 +78,23 @@ export async function seed(db:DB,source:Source){
   const repeated=repetitions(source,[...groups.values()].flat());
   return db.transaction(async tx=>{
     await lock(tx,'guide-index');
-    await tx.query('DELETE FROM soul.evidence');await tx.query('DELETE FROM soul.passages');
+    const existing=(await tx.query('SELECT id,original FROM soul.evidence')).rows;
+    if(existing.length){
+      const expected=new Map([...groups.values()].flat().map(l=>[l.id,l.original]));
+      if(existing.length!==expected.size||existing.some(r=>expected.get(String(r.id))!==r.original)){
+        throw Error('Existing pilot differs. Use a new revision instead.');
+      }
+      return {passages:groups.size,lines:existing.length};
+    }
     let count=0;
     for (const [id,lines] of groups){
       await tx.query('INSERT INTO soul.passages VALUES($1,$2,$3::jsonb)',[id,lines[0].composition,
         JSON.stringify(lines.map(l=>({lineId:l.id,quote:l.original})))]);
       for(const line of lines) {
-        const axis=axes.findIndex(x=>x[0]===line.id);
-        const vector=axes.map((_,i)=>Number(i===axis));
+        const axis=legacyAxes.findIndex(x=>x[0]===line.id);
+        const vector=legacyAxes.map((_,i)=>Number(i===axis));
         await tx.query('INSERT INTO soul.evidence VALUES($1,$2,$3,$4,$5::vector,$6,$7,$8,$9)',
-          [line.id,id,line.original,aliases(line).join('|'),JSON.stringify(vector),line.ang,axes[axis]?.[2]??'',
+          [line.id,id,line.original,aliases(line).join('|'),JSON.stringify(vector),line.ang,legacyAxes[axis]?.[2]??'',
             repeated(line.id,'sggs'),repeated(line.id,'japji')]);
         count++;
       }

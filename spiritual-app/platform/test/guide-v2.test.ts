@@ -1,12 +1,18 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {readFileSync} from 'node:fs';
-import {fresh} from './fixture';
+import {fresh,member,date} from './fixture';
 import {catalogue} from '../guide-v2/catalogue';
 import {focusFor} from '../guide-v2/notes';
 import {prepare,stageIndex,verifyIndex,activate,activeRevision} from '../guide-v2/publication';
 import {searchReader} from '../guide-v2/reader';
 import {dimensions} from '../guide-v2/titan';
+import {activeIndex,planTurn} from '../guide-v2/intent';
+import {retrieve} from '../retrieve';
+import {authenticate,signIn} from '../auth';
+import {guide,cancelGuide} from '../guide';
+import {cost} from '../pricing';
+import {prompt,type Provider} from '../provider';
 
 // Synthetic vectors exercise pgvector encoding, integrity and routing only.
 // The hosted semantic and answer evaluation is a separate operator command.
@@ -32,7 +38,115 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   await activate(db,p.revision,'pilot');
   await assert.rejects(activate(db,'pilot','not-current'));
   assert.equal(await activeRevision(db),p.revision);
+  const {invite}=await member(db),other=await member(db),managed=await member(db,true);
   await db.exec('SET ROLE soul_api');
+  const index=await activeIndex(db);
+  assert.deepEqual(index,{build:id,semantic:true});
+  const req={locale:'en' as const,stage:'adult' as const,requestId:'test',threadId:'test'};
+  async function search(question:string,anchor='',scope='sggs'){
+    const decision=await planTurn(db,index!,{...req,scope,question},{anchor,history:null});
+    if('direct' in decision)return decision.direct.citations[0]?.lineId??decision.direct.status;
+    const answer=await retrieve(db,decision.plan);
+    return answer?.citation.lineId??'uncertain';
+  }
+  for(const [q,want] of [
+    ['Should I eat non-veg food?','sg.1289.7F9X'],
+    ['मांस खाना चाहिए?','sg.1289.7F9X'],['ਕੀ ਮੈਂ ਮਾਸ ਖਾਵਾਂ?','sg.1289.7F9X'],
+    ['ki main maas khavaan?','sg.1289.7F9X'],
+    ['I feel jealous','jp.292'],['ਮੈਨੂੰ ਭਵਿੱਖ ਦਾ ਫ਼ਿਕਰ ਹੈ','sg.10.5PF1'],
+    ['मुझे जलन हो तो क्या करूँ?','jp.292'],
+    ['Did the Guru say “envy rewards the wise”?','uncertain'],
+    ['ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','uncertain'],
+    ['Which pauri?','uncertain'],
+    ['Sagal jamaatee man jeetai','jp.292'],
+    ['Ang 1431','uncertain'],['Ang 1','jp.001']
+  ])assert.equal(await search(q),want,q);
+  assert.equal(await search('ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','','japji.28'),'jp.293');
+  assert.equal(await search('What about eggs?','sg.1289.7F9X'),'sg.1289.7F9X');
+  assert.equal(await search('My parents think it makes me a bad Sikh. What do I say?','sg.1289.7F9X'),'sg.1289.7F9X');
+  assert.equal(await search('How can I deal with anger?','sg.1289.7F9X'),'sg.1381.7F3V');
+  const sample=await planTurn(db,index!,{...req,question:'Should I eat non-veg food?'},{anchor:'',history:null});
+  assert.ok('plan' in sample);
+  const source=await retrieve(db,sample.plan,vectors.get(notes.find(n=>n.passage==='group.HH3')!.input_hash)!.vector);
+  assert.equal(source?.context.length,27);
+  assert.equal(source?.context[0].lineId,'sg.1289.22WJ');
+  assert.equal(source?.context.at(-1)?.lineId,'sg.1290.TVXC');
+  const script=prompt({...req,question:'Should I eat non-veg food?'},source!);
+  assert.equal(script.toolConfig?.toolChoice?.tool?.name,'reply');
+  assert.ok(script.inferenceConfig!.maxTokens!>192);
+  assert.equal(JSON.parse(script.messages![0].content![0].text!).evidence[0].lines.length,27);
+  let now=date,requests=0,queries=0;
+  const clock=()=>now;
+  const identity=async(code:string)=>{
+    const session=await signIn(db,{invite:code},'127.0.0.1',date);
+    return authenticate(db,'Bearer '+session.token,date);
+  };
+  const person=await identity(invite),guest=await identity(other.invite),child=await identity(managed.invite);
+  const embedTarget=vectors.get(notes.find(n=>n.passage==='group.HH3')!.input_hash)!;
+  const provider:Provider=async(body,evidence)=>{
+    requests++;
+    assert.ok(evidence.fromIndex);
+    const base={input:1400,output:82,complete:true,text:'This reflection is based on the supplied passage.',support:['A']};
+    if(body.requestId==='second'){
+      assert.equal(evidence.recent?.length,1);
+      assert.equal(evidence.recent?.[0].question,'Should I eat non-veg food?');
+    }
+    if(body.requestId==='third')assert.equal(evidence.recent?.length,2);
+    if(body.requestId==='topic')assert.equal(evidence.recent?.length,0);
+    if(body.requestId==='cancel'){
+      await cancelGuide(db,person,body.threadId,body.requestId,clock);
+      return base;
+    }
+    if(body.requestId==='bad-support')return {...base,support:['ZZZ']};
+    if(body.requestId==='wrong-script')return {...base,text:'This is a useful thought. ਇੱਕ'};
+    if(body.requestId==='truncated')return {...base,complete:false};
+    return base;
+  };
+  provider.embed=async()=>{queries++;return embedTarget};
+  const ask=(question:string,requestId:string,remember=true)=>{
+    now=new Date(+now+61000);
+    return guide(db,person,{...req,requestId,question,remember,hideOriginal:true},provider,clock);
+  };
+  assert.equal((await ask('Did the Guru say “envy rewards the wise”?','fake')).status,'uncertain');
+  assert.equal((await ask('ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','repeated')).status,'uncertain');
+  assert.equal((await ask('Sagal jamaatee man jeetai','resolved')).citations[0]?.lineId,'jp.292');
+  assert.equal(queries+requests,0);
+  const first=await ask('Should I eat non-veg food?','first',false);
+  assert.equal(first.status,'ok');
+  assert.deepEqual(first.citations,[{lineId:'sg.1289.7F9X',quote:c.rows[55334].original}]);
+  assert.equal(first.budget?.spentMicros,cost({input:1400,output:82,embedding:embedTarget.tokens}));
+  assert.equal(first.budget?.heldMicros,0);
+  await assert.rejects(ask('Should I eat non-veg food?','first'),{code:409});
+  assert.equal(requests,1);
+  assert.equal(queries,1);
+  const prev={question:'Should I eat non-veg food?',message:first.message};
+  const second=await guide(db,person,{...req,requestId:'second',question:'What about eggs?',recent:[prev]},provider,clock);
+  assert.equal(second.citations[0].lineId,'sg.1289.7F9X');
+  const third=await guide(db,person,{...req,requestId:'third',question:'My parents think it makes me a bad Sikh. What do I say?',
+    recent:[prev,{question:'What about eggs?',message:second.message}]},provider,clock);
+  assert.equal(third.status,'ok');
+  assert.equal((await db.query<{history:unknown}>('SELECT history FROM soul.threads WHERE subject=$1',[person.subject])).rows[0].history,null);
+  const otherThread=await guide(db,guest,{...req,question:'Tell me more',recent:[prev]},provider,clock);
+  assert.equal(otherThread.status,'uncertain');
+  const spoofed=await guide(db,child,{...req,question:'What helps when I feel jealous?',recent:[prev]},provider,clock);
+  assert.equal(spoofed.status,'unavailable');
+  assert.equal(requests,3);
+  await cancelGuide(db,guest,req.threadId,'topic',clock);
+  assert.equal((await ask('Change of subject. I feel jealous.','topic')).status,'ok');
+  const prior=(await db.query('SELECT history FROM soul.threads WHERE subject=$1',[person.subject])).rows;
+  await assert.rejects(ask('What about eggs?','cancel'),{code:409});
+  assert.deepEqual((await db.query('SELECT history FROM soul.threads WHERE subject=$1',[person.subject])).rows,prior);
+  assert.equal((await db.query<{status:string}>("SELECT status FROM soul.usage WHERE request_id='cancel'")).rows[0].status,'settled');
+  await cancelGuide(db,person,req.threadId,'lost',clock);
+  const calls=requests;
+  await assert.rejects(ask('What about eggs?','lost'),{code:409});
+  assert.equal(requests,calls);
+  for(const id of ['bad-support','wrong-script','truncated']){
+    const result=await ask('Should I eat non-veg food?',id);
+    assert.equal(result.status,'unavailable');
+    assert.deepEqual(result.citations,[]);
+    assert.equal(result.budget?.heldMicros,0);
+  }
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

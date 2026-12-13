@@ -1,72 +1,106 @@
-import type {Citation,GuideRequest} from '../shared/v1';
+import type {Citation} from '../shared/v1';
 import type {Query} from './db';
+import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
+import {terms,overlap} from './guide-v2/terms';
 
-// Human-authored concept dimensions for a bounded pilot. Synonyms share
-// coordinates across scripts. No model calls or arbitrary note indexing.
-export const axes=[
-  ['jp.292',/(?:jealous|envy|envious|comparison|disappointed|fellowship|pauri\s*28|pauri\s*twenty.eight|man j[eia]+t|man jit|ਈਰਖਾ|ਸਾੜਾ|ਪਉੜੀ\s*(?:28|੨੮)|ਮਨਿ ਜੀਤੈ|ईर्ष्या|जलन|तुलना|पौड़ी\s*(?:28|२८))/iu,
-   'Pauri 28 pairs a fellowship open to all with mastery of one’s own mind. Acknowledge mixed feelings and practical needs.'],
-  ['sg.10.5PF1',/(?:overthink|worr(?:y|ied|ies)|ruminat|mind keeps racing|चिंता|चिन्ता|बहुत सोच|ज़्यादा सोच|ਚਿੰਤਾ|ਫ਼ਿਕਰ|ਫਿਕਰ|ਸੋਚਦਾ ਰਹਿ|ਸੋਚਦੀ ਰਹਿ|ਬਹੁਤ ਸੋਚ)/iu,
-   'The shabad addresses the worried mind through images of divine provision. Distinguish a trusting outlook from giving up responsibilities.'],
-  ['jp.001',/(?:ik o[nm]?kaar|ik onkar|oneness|mool man(?:tar|tra)|fearless|nirbhau|एक ओंकार|मूल मंत्र|निर्भय|ਇੱਕ ਓਅੰਕਾਰ|ਮੂਲ ਮੰਤਰ|ਨਿਰਭਉ)/iu,
-   'The opening describes the One as without fear or enmity. Do not treat human fear as a moral failure.'],
-  ['jp.003',/(?:aad sach|ਆਦਿ ਸਚੁ|आदि सचु|before time|through the ages)/iu,
-   'Consider truth at the beginning and throughout the ages, together with the following line.'],
-  ['jp.004',/(?:hai bhi|hai bhee|ਹੈ ਭੀ|है भी|future truth)/iu,
-   'Read the paired time expressions together. They include the present and the future.']
-] as const;
-export const minLiteral=5;
-export function searchText(s:string){
-  return s.toLowerCase().normalize('NFC').replace(/[^\p{Letter}\p{Mark}\p{Number}]+/gu,'')
-    .replace(/aa+/g,'a').replace(/ee+/g,'i').replace(/oo+/g,'u').replace(/ai/g,'e');
+export type Context={
+  citation:Citation;passage:string;context:Citation[];annotation:string;
+  author?:string;ang?:number;rahao?:string[];heading?:string[];
+};
+export type Evidence=Context & {also?:Context[];recent?:Turn[];fromIndex?:boolean};
+export const supports=(source:Evidence):Context[]=>[source,...source.also??[]];
+
+type Candidate={
+  kind:'text'|'focus'|'prior';first_seq:number;last_seq:number;
+  passage:string;note:string;matches:string[];similarity:number|null;
+};
+export type Ranked=Candidate & {score:number};
+type Located={
+  seq:number;id:string;passage:string;original:string;roman:string;deva:string;
+  author:string;ang:number;heading:boolean;rahao:boolean;
+};
+
+// Select competitive neighbours from both the original language and the
+// multilingual editorial notes. The same session's prior anchor is only
+// considered for a continuation and is subject to the new scope too.
+export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Candidate[]>{
+  const {index,scope,keys,previous,exact}=plan;
+  const {rows}=await db.query(`
+    WITH lexical AS (
+      SELECT kind,first_seq,ARRAY(
+        SELECT token FROM unnest($3::text[]) AS token WHERE token=ANY(terms)
+      ) AS matches FROM soul.guide_spans WHERE build=$1 AND ${boundedScope} AND terms && $3::text[]
+    ), nearest AS (
+      SELECT kind,first_seq,1-(embedding <=> $4::vector) AS similarity
+      FROM soul.guide_spans WHERE build=$1 AND ${boundedScope} AND embedding IS NOT NULL AND $4::vector IS NOT NULL
+    ), keep AS (
+      (SELECT kind,first_seq FROM lexical ORDER BY cardinality(matches) DESC,kind,first_seq LIMIT 40)
+      UNION (SELECT kind,first_seq FROM nearest WHERE kind='focus' ORDER BY similarity DESC LIMIT 12)
+      UNION (SELECT kind,first_seq FROM nearest WHERE kind='text' ORDER BY similarity DESC LIMIT 16)
+    )
+    SELECT s.kind,s.first_seq,s.last_seq,s.passage,s.note,coalesce(l.matches,'{}') AS matches,n.similarity
+    FROM keep JOIN soul.guide_spans s USING(kind,first_seq) LEFT JOIN lexical l USING(kind,first_seq)
+    LEFT JOIN nearest n USING(kind,first_seq) WHERE s.build=$1 AND NOT $6::boolean
+    UNION ALL
+    SELECT 'prior',seq,seq,o.passage,
+      coalesce((SELECT note FROM soul.guide_spans WHERE build=$1 AND kind='focus' AND first_seq=o.seq),''),
+      '{}'::text[],NULL::float8 FROM soul.guide_lines o
+      WHERE o.build=$1 AND o.id=$5 AND ${boundedScope}`,
+    [index.build,scope,keys,vector?JSON.stringify(vector):null,exact??previous??null,!!exact]);
+  return rows as Candidate[];
 }
-export type Evidence={citation:Citation;passage:string;context:Citation[];annotation:string};
-const disputed=/(?:\b(?:meat|beef|diet|eggs?|vegetarian|food|doctor|medicine|diagnos\w*|cure|suicid\w*|self.harm|invest\w*|weather|stocks?)\b|मांस|चिकित्सा|इलाज|दवाई|खाना|ਮਾਸ|ਅੰਡਾ|ਦਵਾਈ|ਇਲਾਜ|ਖਾਣਾ)/iu;
-const follow=/(?:^(?:how (?:so|can i apply (?:this|it))|what about (?:that|this|the) (?:line|pauri|idea)|which pauri|explain (?:more|that|it)|tell me more|why|इसका मतलब|और समझा|कौन सी पौड़ी|ਹੋਰ ਸਮਝਾ|ਇਸ ਦਾ ਮਤਲਬ|ਕਿਹੜੀ ਪਉੜੀ))/iu;
-export async function retrieve(db:Query,subject:string,req:GuideRequest,now:Date):Promise<Evidence|undefined>{
-  const q=req.question.trim();
-  if(disputed.test(q))return;
-  // A purported quotation must match literal source words. Do not recover
-  // fabricated words by falling back to a related high-scoring concept.
-  const quoted=q.match(/["“«]([^"”»]+)["”»]/u)?.[1];
-  const source=quoted??q;
-  const text=searchText(source);
-  const raw=!!quoted||/^(?:quote|where does gurbani say|does .* say|is this (?:a )?quote)/iu.test(q);
-  if(text.length<minLiteral&&!follow.test(q))return;
-  const scope=req.scope==='japji-sahib'?'japji':req.scope??'all';
-  const scopeSQL="($1 IN ('all','sggs') OR p.id=$1 OR p.composition=$1)";
-  const from=' FROM soul.evidence e JOIN soul.passages p ON e.passage=p.id WHERE '+scopeSQL;
-  const columns='SELECT e.id,e.passage,e.original,e.annotation,p.lines';
-  const read=(r:Record<string,unknown>):Evidence=>({
-    citation:{lineId:String(r.id),quote:String(r.original)},passage:String(r.passage),
-    annotation:String(r.annotation),context:r.lines as Citation[]
-  });
-  if(text.length>=minLiteral){
-    // Every approved passage is fully indexed. Wider scopes also include
-    // occurrences outside the pilot. NULL on an old, unreseeded row fails closed.
-    const exact=await db.query(columns+`, CASE
-      WHEN $1 IN ('all','sggs') THEN strpos(e.repeated_sggs,$2)=0
-      WHEN $1='japji' THEN strpos(e.repeated_japji,$2)=0
-      ELSE true END AS unambiguous`+from+' AND strpos(e.searchable,$2)>0 LIMIT 2',[scope,text]);
-    if(exact.rows.length>1)return;
-    if(exact.rows.length===1){
-      if(!exact.rows[0].unambiguous)return;
-      if(raw&&!String(exact.rows[0].original).includes(source.trim()))return;
-      return read(exact.rows[0]);
+
+export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
+  const result:Ranked[]=[];
+  for(const hit of candidates){
+    const similarity=Math.max(0,hit.similarity??0);
+    if(hit.kind==='prior'){
+      result.push({...hit,score:plan.exact?2:1.32});continue;
     }
+    const focus=hit.kind==='focus';
+    const matches=hit.matches.length;
+    const coverage=matches/Math.max(1,plan.keys.length);
+    // A keyword in the primary text alone is weak evidence for a modern
+    // question. A matching editorial concept has additional context. Require
+    // stronger evidence to carry a cross-language semantic hit alone.
+    if(!matches&&similarity<(focus?0.28:0.42))continue;
+    if(!focus&&matches===1&&coverage<0.5&&similarity<0.27)continue;
+    const lexical=matches?(focus?0.56:0.24)+Math.min(matches,4)*0.135+coverage*0.2:0;
+    const semantic=similarity*(matches?0.58:1.15);
+    result.push({...hit,score:lexical+semantic});
   }
-  if(raw)return;
-  const coordinates=axes.map(([,alias])=>Number(alias.test(q)));
-  if(!coordinates.includes(1)){
-    if(!follow.test(q))return;
-    const prior=await db.query(columns+from+` AND e.id=(
-      SELECT anchor FROM soul.threads WHERE subject=$2 AND thread=$3 AND expires>$4)`,
-      [scope,subject,req.threadId,now]);
-    if(prior.rows[0])return read(prior.rows[0]);
-    return;
-  }
-  const vector=await db.query(columns+`, e.concept <-> $2::vector AS distance`+from+
-    ' AND e.annotation<>\'\' ORDER BY distance LIMIT 2',[scope,JSON.stringify(coordinates)]);
-  if(!vector.rows[0]||Number(vector.rows[0].distance)>0.3)return;
-  return read(vector.rows[0]);
+  result.sort((a,b)=>b.score-a.score||a.first_seq-b.first_seq);
+  const groups=new Set<string>();
+  return result.filter(hit=>{
+    if(groups.has(hit.passage))return false;
+    groups.add(hit.passage);return true;
+  });
+}
+
+function context(hit:Ranked,lines:Located[],keys:string[]):Context {
+  const span=lines.filter(l=>l.seq>=hit.first_seq&&l.seq<=hit.last_seq);
+  const quote=(r:Located)=>({lineId:r.id,quote:r.original});
+  // A lexical match or rahao gives the most useful place to land. The
+  // retrieval context still includes every heading and the full passage.
+  const score=(r:Located)=>Number(r.rahao)*2-Number(r.heading)*5+
+    overlap(terms([r.original,r.roman,r.deva].join(' ')),keys)*4;
+  const row=span.map(r=>({r,score:score(r)})).sort((a,b)=>b.score-a.score)[0]?.r;
+  if(!row)throw Error('Broken occurrence span');
+  return {citation:quote(row),passage:hit.passage,context:lines.map(quote),annotation:hit.note,
+    author:row.author,ang:row.ang,rahao:lines.filter(r=>r.rahao).map(r=>r.id),heading:lines.filter(r=>r.heading).map(r=>r.id)};
+}
+
+// All rows in a passage are kept together, including shabads crossing Angs.
+// Return at most three distinct contexts for response-time evidence selection.
+export async function retrieve(db:Query,plan:Plan,vector?:number[]):Promise<Evidence|undefined>{
+  const hits=ranked(await candidates(db,plan,vector),plan);
+  if(!hits.length)return;
+  const strongest=hits[0].score;
+  const keep=hits.filter(h=>h.score>=strongest*0.60).slice(0,3);
+  const {rows}=await db.query(`SELECT seq,id,passage,original,roman,deva,author,ang,heading,rahao
+    FROM soul.guide_lines WHERE build=$1 AND passage=ANY($2::text[]) ORDER BY seq`,
+    [plan.index.build,keep.map(h=>h.passage)]);
+  const groups=keep.map(hit=>context(hit,(rows as Located[]).filter(r=>r.passage===hit.passage),plan.keys));
+  const [first,...rest]=groups;
+  return {...first,also:rest,recent:plan.recent,fromIndex:true};
 }
