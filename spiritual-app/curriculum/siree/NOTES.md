@@ -99,3 +99,19 @@ Compare the sequence and repeated line on [Ang 14](https://opengranth.org/ang/14
 ## Guru Nanak Dev Ji · Ang 22 · group.TBP
 
 `siree.22` covers 919–933, `sg.22.5LAQ` to `sg.22.UV9S`. Heading 919. Doubt and a change of place or clothing open the shabad. The pause 923–924 brings the fire inside and names the Guru’s words. The jewel of the mind, company and water merging into water at 925–927 prepare for the contrast of jewel and cowrie in 930. The return to crossing and the sound of the Shabad in the fourth stanza are kept distinct from the water image. No claim about the merit of a particular journey or dress is assessed.
+
+## Guru Nanak Dev Ji · Angs 22–23 · group.FVR
+
+`siree.23` covers 934–948, `sg.22.N1P0` to `sg.23.3R5B`. Heading 934. The test of what will remain with the trader becomes explicit at the pause 938–939 in the goods of praise. On [Ang 23](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23) truth as capital, the trapped deer and the repeated warning about falseness lead to the question of real gain and the presence of the Fearless One. The monetary imagery does not price a person or give status by birth.
+
+## Guru Nanak Dev Ji · Ang 23 · group.2C9
+
+`siree.24` covers 949–959, `sg.23.7JXR` to `sg.23.ZPJL`. Heading 949, Ghar 2. The brief guests, leaves and ageing garment of the opening and pause 952–953 stand beside the speaker’s loss of friends. The move between homes belongs to the bridal imagery of departure. The closing bundle brings the teaching back to the virtues we might lose. Four days is a reading of brevity, not a lifespan or deadline. No stage asks a learner to share a bereavement.
+
+## Guru Nanak Dev Ji · Ang 23 · group.9GV
+
+`siree.25` covers 960–969, `sg.23.W1CX` to `sg.23.SXPF`. Heading 960, Ghar 2. The opening plays on *ras* and the beloved before the one-line pause 963 places fullness at the centre. The fisher, fish, water and net extend the recurrence of *aape*. The address to a friend gives way to a prayer with *too*, the pool, swan and flowers. The relational language is poetic. The precise identity of the net fittings in 965 is deferred.
+
+## Guru Nanak Dev Ji · Ang 23 · group.VYY
+
+`siree.26` covers 970–978, `sg.23.PBSQ` to `sg.23.7MM8`. Heading 970, Ghar 3. The body as earth, deeds as seed and mind as farmer distinguish this opening from the True Farmer of 781–783. The pause 973–974 checks pride and names a limit on dependence, without discouraging family support. Habits, discipline, the lotus and nectar follow the field. Read the concluding numerical phrases in full. Their several interpretations and the precise reference of the water image in the first line are deferred.
