@@ -28,7 +28,7 @@ export const mint:Objective = {
           option('wait','Only when nobody touched the knot.','Look at what your cousin did.'),
           option('loop','When one loop was loosened at a time.','Careful work can be patient too.'))
       ],
-      recall:ask('recall','Which worker reminds us of patience?','gold',
+      recall:ask('recall','Which worker stands for patience in the first line?','gold',
         option('gold','A goldsmith','Remember the first line of the workshop.'),
         option('gardener','A gardener','A gardener can be patient too. Which job appears here?')),
       reflection:'What would you like to try slowly and carefully?'
@@ -48,7 +48,7 @@ export const mint:Objective = {
           option('loop','जब एक-एक फंदा खोला गया।','ध्यान से काम करने में भी धीरज है।'),
           option('wait','बस जब किसी ने गाँठ नहीं छुई।','दीदी का काम देखो।'))
       ],
-      recall:ask('recall','किस कारीगर से धीरज याद आता है?','gold',
+      recall:ask('recall','पहली पंक्ति में धीरज को कौन सा कारीगर बताया है?','gold',
         option('gardener','माली','माली में भी धीरज हो सकता है। यहाँ कौन सा काम है?'),
         option('gold','सुनार','कारख़ाने की पहली पंक्ति याद करो।')),
       reflection:'तुम क्या धीरे और ध्यान से करना चाहोगे?'
@@ -68,7 +68,7 @@ export const mint:Objective = {
           option('wait','ਬਸ ਜਦੋਂ ਕਿਸੇ ਨੇ ਗੰਢ ਨਹੀਂ ਛੋਹੀ।','ਦੀਦੀ ਦਾ ਕੰਮ ਵੇਖ।'),
           option('loop','ਜਦੋਂ ਇੱਕ-ਇੱਕ ਵਲ ਖੋਲ੍ਹਿਆ।','ਧਿਆਨ ਨਾਲ ਕੰਮ ਕਰਨ ਵਿੱਚ ਵੀ ਧੀਰਜ ਹੈ।'))
       ],
-      recall:ask('recall','ਕਿਹੜੇ ਕਾਰੀਗਰ ਤੋਂ ਧੀਰਜ ਚੇਤੇ ਆਉਂਦਾ ਹੈ?','gold',
+      recall:ask('recall','ਪਹਿਲੀ ਪੰਕਤੀ ਵਿੱਚ ਧੀਰਜ ਨੂੰ ਕਿਹੜਾ ਕਾਰੀਗਰ ਆਖਿਆ ਹੈ?','gold',
         option('gold','ਸੁਨਿਆਰਾ','ਕਾਰਖ਼ਾਨੇ ਦੀ ਪਹਿਲੀ ਪੰਕਤੀ ਚੇਤੇ ਕਰ।'),
         option('gardener','ਮਾਲੀ','ਮਾਲੀ ਵਿੱਚ ਵੀ ਧੀਰਜ ਹੋ ਸਕਦਾ ਹੈ। ਇੱਥੇ ਕਿਹੜਾ ਕੰਮ ਹੈ?')),
       reflection:'ਤੂੰ ਕੀ ਹੌਲੀ ਤੇ ਧਿਆਨ ਨਾਲ ਕਰਨਾ ਚਾਹੇਂਗਾ?'
@@ -168,7 +168,7 @@ export const mint:Objective = {
           option('inner','काम में पहले से धीरज और समझ हैं।','भीतर के गुणों से कारख़ाने का चित्र बना है।'),
           option('metal','धातु का दाम लिखा है।','पहली जोड़ियाँ फिर पढ़ें। दाम कहाँ है?'))
       ],
-      recall:ask('recall','ਘੜੀਐ से पहले की कौन सी बात लौटती है?','shape',
+      recall:ask('recall','ਘੜੀਐ सुनकर कौन सी पुरानी बात याद आती है?','shape',
         option('rank','कई तरह के गायक।','वहाँ गाने की बात बार-बार आई।'),
         option('shape','सरम खंड में सुरति का गढ़ा जाना।','वहाँ इसी शब्द के बाद ਸੁਰਤਿ आया।')),
       reflection:'अपने काम में इस कारख़ाने का कौन सा हिस्सा याद रखना चाहेंगे?'
@@ -225,7 +225,7 @@ export const mint:Objective = {
           option('work','ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ','ਨਦਰਿ और ਕਾਰ एक पंक्ति में देखें।'),
           option('mint','ਘੜੀਐ ਸਬਦੁ ਸਚੀ ਟਕਸਾਲ','अभी टकसाल सामने आई है। आगे पढ़ें।')),
         ask('reading','अंत से कैलेंडर वाला सवाल कैसे बदलता है?','grace',
-          option('days','लंबे हिसाब से दाता पर भुगतान की बाध्यता है।','अंत में दिनों और कृपा का कोई भाव तय नहीं।'),
+          option('days','इतने दिन नेम निभाया तो दाता को फल देना ही होगा।','अंत में दिनों और कृपा का कोई भाव तय नहीं।'),
           option('grace','अभ्यास कर पाना ही एक दात हो सकती है।','मेहनत का चित्र बना है। कृपा भी काम में जुड़ती है।'))
       ],
       recall:ask('recall','अंतिम दोनों पंक्तियों में कौन सा शब्द लौटता है?','glance',
@@ -246,7 +246,7 @@ export const mint:Objective = {
           option('work','ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ','ਨਦਰਿ ਤੇ ਕਾਰ ਇੱਕ ਪੰਕਤੀ ਵਿੱਚ ਵੇਖੋ।')),
         ask('reading','ਅਖ਼ੀਰ ਤੋਂ ਕੈਲੰਡਰ ਵਾਲਾ ਸਵਾਲ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?','grace',
           option('grace','ਅਭਿਆਸ ਕਰ ਸਕਣਾ ਆਪ ਇੱਕ ਦਾਤ ਹੋ ਸਕਦੀ ਹੈ।','ਮਿਹਨਤ ਦਾ ਚਿੱਤਰ ਕਾਇਮ ਹੈ। ਮਿਹਰ ਵੀ ਕੰਮ ਵਿੱਚ ਜੁੜਦੀ ਹੈ।'),
-          option('days','ਲੰਮੇ ਹਿਸਾਬ ਨਾਲ ਦਾਤਾ ਭੁਗਤਾਨ ਕਰਨ ਲਈ ਬੱਝ ਜਾਂਦਾ ਹੈ।','ਅਖ਼ੀਰ ਵਿੱਚ ਦਿਨਾਂ ਤੇ ਮਿਹਰ ਦਾ ਕੋਈ ਭਾਅ ਨਹੀਂ ਮਿੱਥਿਆ।'))
+          option('days','ਏਨੇ ਦਿਨ ਨੇਮ ਨਿਭਾਇਆ ਤਾਂ ਦਾਤੇ ਨੂੰ ਫਲ ਦੇਣਾ ਹੀ ਪਵੇਗਾ।','ਅਖ਼ੀਰ ਵਿੱਚ ਦਿਨਾਂ ਤੇ ਮਿਹਰ ਦਾ ਕੋਈ ਭਾਅ ਨਹੀਂ ਮਿੱਥਿਆ।'))
       ],
       recall:ask('recall','ਅਖ਼ੀਰਲੀਆਂ ਦੋਹਾਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਮੁੜਦਾ ਹੈ?','glance',
         option('love','ਭਾਉ','ਪਿਆਰ ਪਹਿਲਾਂ ਭਾਂਡਾ ਸੀ।'),
