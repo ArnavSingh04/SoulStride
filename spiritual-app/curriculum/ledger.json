@@ -1,19 +1,226 @@
 {
-  "schema":1,
-  "version":"1.0.0",
-  "sha256":"15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d",
-  "contentCommit":"f76f706",
-  "locales":["en","hi","pa"],
-  "stages":["child","teen","young","adult"],
-  "editorial":{"style":"owner approved","review":"Independent Codex sampling on 73a8ab0, 29 checks passed. No native or scholarly sign-off."},
-  "published":[],
-  "readable":["jp.001–004","jp.290–299"],
-  "objectives":[
-    {"id":"japji.mool","taught":["jp.001"],"practice":"word and application","assessed":true,"recall":true,"variants":12,"scope":"ੴ, ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Other terms need study."},
-    {"id":"japji.time","taught":["jp.003","jp.004"],"structural":["jp.002"],"practice":"title, recurring ਸਚੁ and time","assessed":true,"recall":true,"variants":12},
-    {"id":"japji.28","taught":["jp.292"],"practice":"fellowship and mastery of mind","assessed":true,"recall":true,"variants":12,"scope":"Revisit the surrounding pauri when the path reaches 28."}
+  "schema": 1,
+  "version": "1.1.0",
+  "sha256": "daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a",
+  "contentCommit": "7803a6829ef8871215922d20d0a33d03d5d0b69e",
+  "locales": [
+    "en",
+    "hi",
+    "pa"
   ],
-  "claims":[{"branch":"task/lessons","range":"japji.1","lines":["jp.005","jp.010"]}],
-  "next":"japji.2",
-  "blocked":["Modern translations and commentary pending reuse clearance"]
+  "stages": [
+    "child",
+    "teen",
+    "young",
+    "adult"
+  ],
+  "editorial": {
+    "style": "owner approved sample",
+    "review": "Independent Codex reviews of pilot 73a8ab0 and pauris 1–3 at 2008c2c, bee21b5, 3dfebaa. No native or scholarly sign-off."
+  },
+  "published": [
+    {
+      "version": "1.0.0",
+      "sha256": "15484a61764ae47d6b4c95f6a08cd9d9db8f895f23a693b58a5ddebd8c24832d",
+      "commit": "688cbc35830ad7447e5faa2c77cf722b94e78d8f",
+      "build": 101,
+      "objectives": 3,
+      "variants": 36
+    },
+    {
+      "version": "1.1.0",
+      "sha256": "daa2b89861c212e8644b4dd7ad2e7438a392eb72f95e6c4eb7626ded9e83792a",
+      "commit": "7803a6829ef8871215922d20d0a33d03d5d0b69e",
+      "build": 102,
+      "objectives": 8,
+      "variants": 96
+    }
+  ],
+  "readable": [
+    "SGGS Angs 1–1430",
+    "jp.001–385",
+    "Jaap Sahib",
+    "Sukhmani Sahib",
+    "Rehras Sahib (S.)"
+  ],
+  "objectives": [
+    {
+      "id": "japji.mool",
+      "passage": "japji.opening",
+      "taught": [
+        "jp.001"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.0.0",
+      "scope": "ੴ, ਨਿਰਭਉ and ਨਿਰਵੈਰੁ. Other terms need study."
+    },
+    {
+      "id": "japji.time",
+      "passage": "japji.opening",
+      "taught": [
+        "jp.003",
+        "jp.004"
+      ],
+      "structural": [
+        "jp.002"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.0.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.1.limits",
+      "passage": "japji.1",
+      "taught": [
+        "jp.005",
+        "jp.006",
+        "jp.007",
+        "jp.008"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.1.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.1.walk",
+      "passage": "japji.1",
+      "taught": [
+        "jp.009",
+        "jp.010"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.1.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.2",
+      "passage": "japji.2",
+      "taught": [
+        "jp.011",
+        "jp.012",
+        "jp.013",
+        "jp.014",
+        "jp.015",
+        "jp.016"
+      ],
+      "practice": [
+        "words",
+        "application",
+        "reading"
+      ],
+      "assessed": 27,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.1.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.3.voices",
+      "passage": "japji.3",
+      "taught": [
+        "jp.017",
+        "jp.018",
+        "jp.019",
+        "jp.020",
+        "jp.021",
+        "jp.022",
+        "jp.023",
+        "jp.024"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.1.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.3.giving",
+      "passage": "japji.3",
+      "taught": [
+        "jp.025",
+        "jp.026",
+        "jp.027",
+        "jp.028",
+        "jp.029",
+        "jp.030"
+      ],
+      "practice": [
+        "words",
+        "reading",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.1.0",
+      "scope": "curriculum/path/NOTES.md"
+    },
+    {
+      "id": "japji.28",
+      "passage": "japji.28",
+      "taught": [
+        "jp.292"
+      ],
+      "practice": [
+        "words",
+        "application"
+      ],
+      "assessed": 24,
+      "recall": 12,
+      "variants": 12,
+      "firstPublished": "1.0.0",
+      "scope": "Revisit the surrounding pauri when the path reaches 28."
+    }
+  ],
+  "claims": [
+    {
+      "branch": "task/pauri1",
+      "range": "japji.4–7",
+      "state": "4 and 5 committed. 6 and 7 in progress"
+    }
+  ],
+  "next": "japji.8",
+  "blocked": [
+    "Modern translations and commentary pending reuse clearance",
+    "Sikh World edition and Rehras sequence unconfirmed"
+  ],
+  "milestones": [
+    "japji.38",
+    "japji.salok",
+    "complete compositions through Ang 100",
+    "complete SGGS through Ang 1430"
+  ]
 }

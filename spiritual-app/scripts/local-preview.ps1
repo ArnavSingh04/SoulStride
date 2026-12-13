@@ -1,5 +1,6 @@
 param([int]$Build = 101, [switch]$Warm)
 $ErrorActionPreference='Stop'
+if($Build -lt 1 -or $env:EAS_BUILD_PROFILE){throw 'Use a positive preview number and a local shell without EAS_BUILD_PROFILE.'}
 $root=(Resolve-Path "$PSScriptRoot\..").Path
 Set-Location $root
 $env:NODE_ENV='production'
@@ -9,6 +10,8 @@ $private=Join-Path $env:LOCALAPPDATA 'SoulStride'
 New-Item -ItemType Directory -Force $private | Out-Null
 $env:SS_STORE=Join-Path $private 'preview.p12'
 $secret=Join-Path $private 'preview.dpapi'
+if((Test-Path $secret) -and !(Test-Path $env:SS_STORE)){throw 'Recover the existing signing key before rebuilding.'}
+if(!$Warm -and (Test-Path (Join-Path $private "SoulStride-$Build.apk"))){throw 'This preview number already exists. Choose a higher versionCode.'}
 if (!(Test-Path $secret)) {
   if(Test-Path $env:SS_STORE){throw 'Recover the existing signing password first.'}
   $bytes=New-Object byte[] 48
@@ -26,6 +29,7 @@ if (!(Test-Path android\gradlew.bat)) {
 }
 # Only edit the generated, ignored local prebuild. EAS owns its own signing.
 $gradle=(Get-Content -Raw android\app\build.gradle)
+if($gradle -notmatch 'applicationId\s+[''"]com\.soulstride\.spiritualapp\.preview[''"]'){throw 'Refusing to sign a different application.'}
 if (!$gradle.Contains('SS_STORE')) {
   $sign=@'
 signingConfigs {
@@ -46,8 +50,11 @@ $task=if ($Warm) { ':app:compileReleaseKotlin' } else { ':app:assembleRelease' }
 if ($LASTEXITCODE) {throw 'Gradle failed'}
 if (!$Warm) {
   $out=Join-Path $private "SoulStride-$Build.apk"
-  Copy-Item -LiteralPath .\app\build\outputs\apk\release\app-release.apk -Destination $out
-  & apksigner.bat verify --verbose --print-certs "$out"
+  $candidate='.\app\build\outputs\apk\release\app-release.apk'
+  & apksigner.bat verify --verbose --print-certs $candidate
   if ($LASTEXITCODE) {throw 'Signature failed'}
+  $badging=& aapt.exe dump badging $candidate
+  if ($LASTEXITCODE -or !$badging[0].StartsWith("package: name='com.soulstride.spiritualapp.preview' versionCode='$Build'")){throw 'Wrong package or version'}
+  [IO.File]::Copy((Resolve-Path $candidate).Path,$out,$false)
   Get-FileHash "$out"
 }
