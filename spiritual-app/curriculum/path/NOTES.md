@@ -102,3 +102,9 @@ Read these four six-line pauris together. The repeated ਸੁਣਿਐ opens the
 * `japji.10` jp.073 · Children explore contentment while retaining delight. This lesson assesses ਸੰਤੋਖੁ. Readings of ਸਤੁ vary, including generosity in [Guru Granth Darpan](https://www.gurugranthdarpan.net/0003.html). Keep that term in the line without marking one English equivalent correct.
 * jp.074 · Young adults revisit the bathing image in pauri six and consider what listening brings to the image of pilgrimage.
 * jp.075–076 · Teens distinguish repeated reading from settled attention. Adults explore ਸਹਜਿ through an interruption and return. jp.077–078 preserve the refrain.
+
+### Pauri 11
+
+* `japji.11` jp.079 · Teens connect pools of virtues with depths beyond measure in jp.082.
+* jp.080–081 · Young adults compare the list of figures here with pauri eight. Children work with finding a path. The interpretation of direction is spiritual. Avoid assumptions about a person’s eyesight, spiritual insight or ability.
+* jp.082–084 · Adults connect the closing paradox to the refrain, then distinguish all four lead-ins in retrospect. The depth reading of ਹਾਥ is informed by [Guru Granth Darpan on Ang 3](https://www.gurugranthdarpan.net/0003.html).

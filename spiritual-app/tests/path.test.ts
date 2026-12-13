@@ -159,3 +159,24 @@ test('pauri ten keeps contentment, pilgrimage, study and ease in sequence',()=>{
     adult:['ease','return','study']
   });
 });
+
+test('four listening pauris retain different settings and the shared refrain',()=>{
+  checkIntent('japji.11',{
+    child:['path','lost','listen'],
+    teen:['qualities','try','deep'],
+    young:['king','who','pir'],
+    adult:['deep','return','pools']
+  });
+  const four=path.filter(o=>o.order>=8 && o.order<12);
+  assert.equal(four.length,4);
+  const numerals=['੮','੯','੧੦','੧੧'];
+  for (const [i,o] of four.entries()) {
+    const lines=o.quote.split('\n');
+    assert.equal(lines.length,6);
+    assert.equal(lines.filter(l=>l.startsWith('ਸੁਣਿਐ ')).length,5);
+    assert.equal(lines[4],'ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥');
+    assert.equal(lines[5],'ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥'+numerals[i]+'॥');
+  }
+  assert.equal(new Set(four.flatMap(o=>o.lineIds)).size,24);
+  assert.equal(new Set(four.map(o=>o.quote.split('\n')[3])).size,4);
+});
