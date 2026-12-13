@@ -101,3 +101,23 @@ test('pauri five holds singing with listening and love, then traces one Giver fo
     adult:['home','hear','listen','wish','welcome','pair']
   });
 });
+
+test('the returned prayer has two anchors, distinct lead-ins and different closing numerals',()=>{
+  checkIntent('japji.6',{
+    child:['mind','teaching','giver'],
+    teen:['gems','example','number'],
+    young:['if','listen','hear'],
+    adult:['creation','insight','jewels']
+  });
+  const p5=path.find(o=>o.id==='japji.5.giver')!;
+  const p6=path.find(o=>o.id==='japji.6')!;
+  assert.deepEqual(p5.lineIds.slice(-2),['jp.047','jp.048']);
+  assert.deepEqual(p6.lineIds.slice(-2),['jp.052','jp.053']);
+  const a=p5.quote.split('\n').slice(-3);
+  const b=p6.quote.split('\n').slice(-3);
+  assert.notEqual(a[0],b[0]);
+  assert.equal(a[1],b[1]);
+  assert.match(a[2],/॥੫॥$/);
+  assert.match(b[2],/॥੬॥$/);
+  assert.equal(a[2].slice(0,-3),b[2].slice(0,-3));
+});

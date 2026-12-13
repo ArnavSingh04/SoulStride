@@ -64,3 +64,11 @@ The [Ang 2 text](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&P
 | jp.046–048 | japji.5.giver | Acknowledging a limit to description leads into an insight and a wish. Children follow all living beings and one Giver. Adults notice the change of scale to a personal prayer. |
 
 The second lesson emphasises the content of the insight without requiring a particular tense for ਦੇਹਿ. Keep the closing pair intact when linking readings.
+
+## Pauri 6 · Ang 2
+
+`japji.6` reads jp.049–053 as a question, a change in scale and a repeated prayer. [SriGranth](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2) and [Darpan](https://www.gurugranthdarpan.net/0002.html) inform the editorial notes. The lesson does not require a particular gloss of ਕਰਮਾ.
+
+* jp.049–050 · Young adults consider the condition ਜੇ without a blanket rule about visiting a pilgrimage place. Adults follow the change in scale from creation to one teaching.
+* jp.051 · Children locate the jewels in understanding. The image and the act of listening connect all four stages.
+* jp.052–053 · Teens identify this return by the preceding line about jewels and the closing numeral. Adults revisit the different lead-ins. The common wording of jp.047 and jp.052 alone cannot locate a reader. Preserve both separate ID pairs in the pack.
