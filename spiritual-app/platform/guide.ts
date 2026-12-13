@@ -1,13 +1,14 @@
 import {z} from 'zod';
-import {locales,stages,type GuideReply,type Locale} from '../shared/v1';
+import {locales,stages,type GuideReply} from '../shared/v1';
 import {identifier,type Identity} from './auth';
 import {Denied,digest,limited,lock,type DB,type Query} from './db';
 import {Meter} from './meter';
-import type {Output,Provider} from './provider';
-import {retrieve,supports,type Evidence} from './retrieve';
+import type {Provider} from './provider';
+import {retrieve,type Evidence} from './retrieve';
 import {activeIndex,planTurn,sensitivity,type Incoming,type Plan,type Turn} from './guide-v2/intent';
 import {pilot} from './guide-v2/legacy';
-import {literalKey} from './guide-v2/terms';
+import {assess} from './guide-v2/validation';
+export {acceptable} from './guide-v2/validation';
 import {validEmbedding} from './guide-v2/titan';
 
 const request=z.strictObject({
@@ -46,35 +47,6 @@ const messages={
     pa:'ਇਸ ਮਹੀਨੇ ਦੀ ਸਾਂਝੀ ਹੱਦ ਪੂਰੀ ਹੋ ਗਈ। ਪਾਠ ਪੜ੍ਹ ਸਕਦੇ ਹੋ ਤੇ ਸਿੱਖਣਾ ਜਾਰੀ ਰੱਖ ਸਕਦੇ ਹੋ।'
   }
 };
-export function acceptable(text:string,lang:Locale,source:Evidence,child:boolean,hideOriginal=true){
-  if(!text||text.length>(child?240:740)||/UNSURE|[<>॥]|https?:|\b(?:ang|pauri|sggs)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\[[ABC]\]/iu.test(text))return false;
-  if(/[“”"«»]/u.test(text)||/\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return false;
-  if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return false;
-  const expected={en:/[a-z]/i,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[lang];
-  const letters=Array.from(text).filter(l=>/\p{L}/u.test(l));
-  if(letters.length<5||letters.filter(l=>expected.test(l)).length/letters.length<0.83)return false;
-  const normalized=literalKey(text);
-  return !supports(source).some(group=>group.context.some(c=>{
-    const key=literalKey(c.quote);
-    return key.length>8&&normalized.includes(key);
-  }));
-}
-
-function validate(output:Output,source:Evidence,req:Incoming,child:boolean):GuideReply|undefined {
-  if(!output.complete||!acceptable(output.text,req.locale,source,child,req.hideOriginal))return;
-  const labels=output.support??(source.fromIndex?undefined:['A']);
-  if(!labels||labels.length>2||labels.length!==new Set(labels).size)return;
-  const candidates=supports(source),citations=[];
-  for(const label of labels){
-    if(!/^[ABC]$/.test(label))return;
-    const hit=candidates[label.charCodeAt(0)-65];
-    if(!hit||!hit.context.some(c=>c.lineId===hit.citation.lineId&&c.quote===hit.citation.quote))return;
-    citations.push(hit.citation);
-  }
-  // NONE can never carry a doctrinal claim with an invented attribution.
-  if(!citations.length&&/(?:guru|gurbani|scripture|shabad|sggs|ਗੁਰੂ|ਬਾਣੀ|ਸ਼ਬਦ|गुरु|गुरबाणी|ग्रंथ)/iu.test(output.text))return;
-  return {status:citations.length?'ok':'uncertain',message:output.text,citations};
-}
 
 type Pending={threadId:string;requestId:string;generation?:string};
 const cancellation=(subject:string,p:Pending)=>'guide-cancel:'+digest(JSON.stringify([subject,p.threadId,p.requestId]));
@@ -235,12 +207,12 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     }else source=next.source;
     const result=await monitored(db,user,pending,clock,remaining(13500),signal=>provider(req,source,signal));
     await meter.settle(lease,{input:result.input,output:result.output,...(embedding?{embedding}:{})});
-    const reply=validate(result,source,req,user.managed);
-    if(!reply){
-      console.warn('guide',result.complete?'invalid_output':'incomplete');
+    const outcome=assess(result,source,req,user.managed);
+    if('reason' in outcome){
+      console.warn('guide',outcome.reason);
       return fallback(source.fromIndex?'unavailable':'uncertain');
     }
-    return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,reply)});
+    return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply)});
   }catch(error){
     if(error instanceof Denied&&(error.code===409||error.code===401||error.code===403))throw error;
     if(error instanceof Denied&&error.code===402)return fallback('limit');
