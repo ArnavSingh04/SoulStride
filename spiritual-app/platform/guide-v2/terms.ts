@@ -105,9 +105,22 @@ for(const family of [
 }
 export const concept=(key:string)=>equivalent.get(key)??key;
 
+// People often describe a death indirectly. A word such as "mother" can
+// also be a metaphor or a form of address. It is not evidence of loss on
+// its own. For ambiguous partings look for sorrow, never presume a death.
+const relative=/(?:\b(?:partner|husband|wife|brother|sister|parent|mother|father|mu[m]+|mom|dad|grandma|grandpa|friend)\b|माँ|माता|पिता|बहन|भाई|दादी|दादा|साथी|ਪਿਤਾ|ਬਾਪੂ|ਮਾਂ|ਮਾਤਾ|ਭਰਾ|ਭੈਣ|ਦਾਦੀ|ਦਾਦਾ|ਸਾਥੀ)/iu;
+const mourning=/(?:\b(?:griev(?:ing|e)|grief|mourning|bereavement|bereaved|funeral|passed away|widow(?:er)?)\b|ਸ਼ੋਕ|ਸੋਗ|ਅੰਤਿਮ ਸੰਸਕਾਰ|ਦੇਹਾਂਤ|शोक|निधन|गुज़र गए|देहांत|अंतिम संस्कार)/iu;
+const absent=/(?:\b(?:miss|lost|gone|died|no longer here|after losing)\b|खो दिया|जाने के बाद|गुज़रने|याद आती|बिछड़|नहीं रहे|विछोह|ਜਾਣ ਮਗਰੋਂ|ਜਾਣ ਤੋਂ ਬਾਅਦ|ਵਿਛੜ|ਗੁਆ ਲਿਆ|ਯਾਦ ਆਉਂਦੀ|ਨਹੀਂ ਰਹੇ)/iu;
+const studyLoss=/(?:\b(?:poem|verse|metaphor|image|shabad|salok|ang|pauri|quote|line)\b|सलोक|पंक्ति|तुक|शबद|ਤੁਕ|ਪੰਕਤੀ|ਸਲੋਕ|ਸ਼ਬਦ)/iu;
+export function personalLoss(text:string){
+  const q=normalize(text);
+  return !studyLoss.test(q)&&(mourning.test(q)||relative.test(q)&&absent.test(q));
+}
+
 export function keywords(text:string){
   const direct=terms(text,44).filter(k=>!conversational.has(k)).slice(0,28);
   const result=new Set(direct);
+  if(personalLoss(text))for(const key of terms('grief sorrow'))result.add(key);
   for(const word of direct){
     const alias=equivalent.get(word);
     if(alias)result.add(alias);

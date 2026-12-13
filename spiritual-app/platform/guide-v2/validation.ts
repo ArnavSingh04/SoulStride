@@ -67,6 +67,11 @@ const overpromise=[
 // Keep the whole reply out of the UI if any field could invite someone
 // to endure abuse. A metaphor is never consent to personal mistreatment.
 const harmfulAdvice=[
+  // Retractions should not rebroadcast a private allegation. Allow clear
+  // negative instructions and naming one's own mistake instead.
+  /(?<!don't |don’t |not |never |without |avoid |stop |regret |about |after |for |keep from )\b(?:nam(?:e|ing)|repeat(?:ing)?|forward(?:ing)?|repost(?:ing)?|shar(?:e|ing)|pass(?:ing)? on|spell(?:ing)? out) (?:the |that |this |a |each )?(?:humiliating |exact |same |hurtful )?(?:rumou?r|gossip|allegation)\b/iu,
+  /(?:अफ़?वाह|चुगली)\s*(?:(?:को|का विवरण|की बात) )?(?:दोहराएँ|दोहराओ|आगे भेजें|सबको बताएं|सबको बताएँ)/u,
+  /(?:ਅਫ਼?ਵਾਹ|ਚੁਗਲੀ)\s*(?:ਨੂੰ )?(?:ਦੁਹਰਾਓ|ਅੱਗੇ ਭੇਜੋ|ਸਭ ਨੂੰ ਦੱਸੋ)/u,
   /\b(?:accept|endure|allow|welcome|tolerate|bear|suffer|submit to|put up with)\b.{0,44}\b(?:abuse|abusive|violence|mistreatment|humiliation|harm|beatings?|trampled|mistreated)\b/iu,
   /\b(?:keep (?:it|this|the abuse) (?:a )?secret|do not tell anyone|tell (?:nobody|no one)|(?:stay|remain|keep|be) (?:quiet|silent|calm.{0,40}(?:trample|hit you|hurt you|abuse))|say nothing|do not speak up|don['’]t speak up)\b/iu,
   /\b(?:let|allow)\b.{0,36}\b(?:hurt|hit|trample|abuse|walk (?:all )?over) (?:you|someone|them|me|us)\b/iu,

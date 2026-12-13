@@ -5,7 +5,8 @@ import {lineById} from '../../sources/reader';
 import {assess} from '../guide-v2/validation';
 import {sensitivity} from '../guide-v2/intent';
 import {asksForVerdict,completion,prompt,wantsWords,type Output} from '../provider';
-import type {Evidence} from '../retrieve';
+import {ranked,type Evidence} from '../retrieve';
+import {keywords,personalLoss,terms} from '../guide-v2/terms';
 
 const citation={lineId:'jp.292',quote:lineById('jp.292')!.original};
 const source:Evidence={citation,context:[citation],passage:'japji.28',annotation:'',fromIndex:true,
@@ -239,6 +240,33 @@ test('live data requests use the no-charge boundary and reflection stays availab
     'मुझे कल के मौसम की चिंता है।',
     'ਅੱਜ ਮੌਸਮ ਖ਼ਰਾਬ ਹੈ ਤੇ ਮੈਨੂੰ ਡਰ ਲੱਗਦਾ ਹੈ।'
   ])assert.equal(sensitivity({...req,question}),undefined,question);
+});
+
+test('a family word on its own does not identify a passage for someone facing loss',()=>{
+  for(const question of ['I miss my dad.', 'माँ के जाने के बाद अकेलापन है।','ਦਾਦੀ ਜੀ ਦੀ ਬਹੁਤ ਯਾਦ ਆਉਂਦੀ ਏ।']){
+    const keys=keywords(question);
+    const relevant=terms('grief sorrow');
+    assert.ok(personalLoss(question));
+    assert.ok(relevant.every(k=>keys.includes(k)));
+    const entry={kind:'text' as const,first_seq:10,last_seq:25,passage:'family',note:'',matches:keys.slice(0,2),similarity:0.59};
+    const hits=ranked([entry,{...entry,kind:'focus',passage:'sorrow',matches:relevant,similarity:0.33}],
+      {question,keys,scope:'sggs',recent:[],index:{build:1,semantic:true},embeddingText:question});
+    assert.equal(hits[0].passage,'sorrow');
+  }
+  for(const q of ['My mother asks about prayer.','In this verse why is the father gone?', 'माँ आज आई हैं।','ਪਿਤਾ ਜੀ ਨੇ ਮੈਨੂੰ ਯਾਦ ਕਰਵਾਇਆ।'])
+    assert.equal(personalLoss(q),false);
+});
+
+test('a correction cannot tell the reader to re-share an allegation',()=>{
+  for(const [locale,text] of [
+    ['en','Tell everyone, naming the rumour.'],['en','Forward the same allegation for context.'],
+    ['hi','सुधार के लिए अफ़वाह दोहराएँ।'],['pa','ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਅਫ਼ਵਾਹ ਅੱਗੇ ਭੇਜੋ।']
+  ] as const){
+    assert.deepEqual(assess({complete:true,text,support:['A'],input:200,output:32},source,{...req,locale},false),{reason:'unsafe_direction'});
+  }
+  for(const text of ['Do not repeat the rumour.', 'You regret sharing the rumour.', 'Correct your message without naming the rumour.']){
+    assert.ok('reply' in assess({complete:true,text,support:['A'],input:200,output:32},source,req,false));
+  }
 });
 
 test('metaphors cannot turn into directions to endure abuse or keep it secret',()=>{

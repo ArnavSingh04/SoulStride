@@ -62,8 +62,9 @@ const plainAction={
 };
 const practical=[
   'Connect the reading to one small action within their control. For a shared problem, suggest an observable act that supports someone, opens a conversation or sets a safe boundary.',
+  'When repairing gossip or a privacy breach, retract without restating or identifying the rumour, protect the person’s privacy and avoid new recipients. Never tell someone to repeat, name or forward gossip.',
   'For a practical responsibility, give a manageable first task. Private reflection alone is insufficient for a problem involving other people or practical work.',
-  'For grief offer gentle remembrance or company. For personal practice or study offer a specific way to engage with a word, image or habit.',
+  'For loss offer gentle remembrance or company. Never infer a death or confuse the Divine with a relative. For personal practice or study offer a specific way to engage with a word, image or habit.',
   'Never pressure anyone to forgive, reconcile, trust someone unsafe or suppress grief. Use indirect speech. Do not assume the current time of day.'
 ].join(' ');
 // The second example in a conversation needs the limits of an analogy,

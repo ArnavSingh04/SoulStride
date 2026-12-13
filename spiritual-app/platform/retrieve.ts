@@ -1,7 +1,7 @@
 import type {Citation} from '../shared/v1';
 import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
-import {broadTerm,concept,terms,overlap} from './guide-v2/terms';
+import {broadTerm,concept,terms,overlap,personalLoss} from './guide-v2/terms';
 import {imageMatches,imageScore,imagery} from './guide-v2/vocabulary';
 
 export type Context={
@@ -69,6 +69,7 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const pa=/[\u0a00-\u0a7f]/u.test(plan.question);
   const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const length=Math.max(new Set(plan.keys.map(concept)).size,1);
+  const need=personalLoss(plan.question)?new Set(terms('grief sorrow')):undefined;
   const focusHits=candidates.filter(h=>h.kind==='focus'&&h.similarity!==null);
   const top=Math.max(0,...focusHits.map(h=>h.similarity!));
   const aligned=Math.max(0,...focusHits.filter(h=>h.matches.length).map(h=>h.similarity!));
@@ -104,7 +105,10 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
     const lexical=matches?(focus?0.39:0.12)+Math.min(specific,4)*0.18+
       Math.min(matches-specific,3)*0.055+coverage*0.12:0;
     const semantic=matches?similarity*(focus?0.92:0.54):focus?similarity*1.38+0.18:similarity*1.08;
-    result.push({...hit,score:lexical+semantic});
+    // Personal requests need evidence about the experience. A match
+    // solely on a family relationship is weaker than the sorrow itself.
+    const support=need&&focus&&matched.some(k=>need.has(k)) ? 0.55 : 0;
+    result.push({...hit,score:lexical+semantic+support});
   }
   result.sort((a,b)=>b.score-a.score||a.first_seq-b.first_seq);
   const groups=new Set<string>();
