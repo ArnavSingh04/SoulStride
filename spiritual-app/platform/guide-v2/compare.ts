@@ -21,10 +21,12 @@ import {assess} from './validation';
 // Lite VE26ZEBZ95PNKV6H + 8QD3UNYB3WE6E2YA, Pro GYXPG7Q84HT36QA9 + 87XC7TRUVX2ECEK7.
 // Qwen standard S6S262W8M2584SQV + CTDGQ966MVU9K297. Per-token rates are
 // the same for bedrock-runtime and bedrock-mantle. Round both rates up.
+// GPT OSS 120B standard HV93RAEBVP3WAUFS + VCVKQBFBZWXEDMTW.
 const options={
   lite:{modelId:'amazon.nova-lite-v1:0',input:63,output:252},
   pro:{modelId:'amazon.nova-pro-v1:0',input:840,output:3360},
-  qwen:{modelId:'qwen.qwen3-235b-a22b-2507-v1:0',input:227,output:907}
+  qwen:{modelId:'qwen.qwen3-235b-a22b-2507-v1:0',input:227,output:907},
+  oss:{modelId:'openai.gpt-oss-120b-1:0',input:155,output:618}
 };
 const ceiling=550000;
 const env=process.env;
@@ -108,18 +110,23 @@ async function main(){
         }
         const modelStart=Date.now();
         const request={...prompt(req,evidence),modelId:rate.modelId};
-        if(which==='qwen'){
+        const auto=which==='qwen'||which==='oss';
+        if(auto){
           // Client tools are supported. Forced tool selection varies by
           // model. Require a single call in the response, without retries.
           request.toolConfig={tools:request.toolConfig!.tools,toolChoice:{auto:{}}};
           request.system=[{text:request.system![0].text!+
             '\nRespond only with one call of reply. Use the exact requested fields. No extra text, explanation, reasoning or code.'}];
+          if(which==='oss')request.additionalModelRequestFields={reasoning_effort:'low'};
         }
         const generated=await aws.send(new ConverseCommand(request),
           {abortSignal:AbortSignal.timeout(26000)});
         const modelMs=Date.now()-modelStart;
         const result=completion(generated,req);
-        if(which==='qwen'&&result.complete&&generated.output?.message?.content?.some(b=>!b.toolUse&&b.text?.trim()!=='')){
+        // Converse may also supply private reasoning blocks. Ignore them and
+        // reject extra prose. Never return or persist those blocks, even if
+        // the operator enables rejected-answer diagnostics for other models.
+        if(auto&&result.complete&&generated.output?.message?.content?.some(b=>!b.toolUse&&!b.reasoningContent&&b.text?.trim()!=='')){
           result.complete=false;result.issue='invalid_shape';
         }
         const charge=price(result.input,result.output,embedding);
@@ -132,7 +139,7 @@ async function main(){
           ms:Date.now()-start,modelMs,exceedsRuntimeDeadline:modelMs>13500,chargeMicroAUD:charge,spentMicroAUD:spent};
         // Private archive only. No raw provider response or metadata. Input
         // questions are compile-time synthetic fixtures, never member text.
-        const rejected=diagnostics&&!reply&&result.complete?
+        const rejected=diagnostics&&which!=='oss'&&!reply&&result.complete?
           {answer:result.text,suggestedWords:result.suggestedWords}:undefined;
         output.record({...meta,units:{input:result.input,output:result.output,embedding},answer:reply?.message,rejected});
         console.log(JSON.stringify(meta));
