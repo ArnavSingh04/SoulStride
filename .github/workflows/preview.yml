@@ -34,6 +34,7 @@ jobs:
       - run: npm run verify
       - run: node scripts/review-choices-v2.cjs
       - run: node scripts/ledger.cjs --v2 --candidate
+      - run: node --import tsx scripts/audit-reader.cjs
       - run: node scripts/review-choices.cjs
       - if: steps.plan.outputs.sources == 'true'
         run: |
