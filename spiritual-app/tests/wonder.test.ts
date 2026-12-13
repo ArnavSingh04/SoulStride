@@ -36,3 +36,14 @@ test('pauri 24 opens with limits and closes with grace',()=>{
     adult:['high','one','gift']
   });
 });
+
+test('pauri 25 distinguishes receiving, the direct address and release',()=>{
+  checkIntent('japji.25',{
+    child:['giver','both','forget'],
+    teen:['strong','ask','many'],
+    young:['you','meal','giver'],
+    adult:['will','company','praise']
+  });
+  const v=wonder.find(o=>o.id==='japji.25')!;
+  assert.deepEqual(v.lineIds.slice(7,9),['jp.232','jp.233']);
+});
