@@ -1,6 +1,6 @@
 {
   "edition": "ss-reading-aids-1",
-  "aligned": 2606,
+  "aligned": 2944,
   "segments": [
     {
       "key": "japji",
@@ -73,6 +73,14 @@
       "last": "sg.274.VCEB",
       "sourceSha256": "162dca76bc5ef00cac1e04b034e13a3dbfbaee9134d068f86533c50c16dc68ed",
       "notesSha256": "851d146caeec9262dbe788563c220848371b64478256dbc90a31b18e4cc4e231"
+    },
+    {
+      "key": "sukhmani3",
+      "count": 338,
+      "first": "sg.274.T3K1",
+      "last": "sg.279.P5GV",
+      "sourceSha256": "757090cb21620f69532ceb1d42b4a8bb79e5902db4be73add55b96f92e544554",
+      "notesSha256": "c9eda15d96bd691a328996d30da6fcd78571c24d27c0b35ba89ad119fff4e9be"
     }
   ],
   "prayers": {
@@ -123,16 +131,16 @@
         "pa": 0
       },
       "meanings": {
-        "en": 681,
-        "hi": 681,
-        "pa": 681
+        "en": 1019,
+        "hi": 1019,
+        "pa": 1019
       },
       "sourceSha256": "340a4796e4e9cd7c1cd87f8ee479c043a9071c8aa2f57f7afbef8553cca9e569",
       "unmapped": [
         {
-          "start": 682,
+          "start": 1020,
           "end": 2027,
-          "first": "sg.274.T3K1",
+          "first": "sg.279.14GM",
           "last": "sg.296.70TF"
         }
       ]
@@ -167,9 +175,9 @@
       "pa": 0
     },
     "meanings": {
-      "en": 1694,
-      "hi": 1694,
-      "pa": 1694
+      "en": 2032,
+      "hi": 2032,
+      "pa": 2032
     },
     "sourceSha256": "d0e239c4aef54b0e24ada69f3e2b4869cdc5dc668246f3e3d88e7693672cbf42",
     "unmapped": [
@@ -180,9 +188,9 @@
         "last": "sg.262.7LAQ"
       },
       {
-        "start": 12248,
+        "start": 12586,
         "end": 20437,
-        "first": "sg.274.T3K1",
+        "first": "sg.279.14GM",
         "last": "sg.451.9GDB"
       },
       {
