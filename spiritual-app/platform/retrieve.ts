@@ -2,6 +2,7 @@ import type {Citation} from '../shared/v1';
 import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
 import {broadTerm,concept,terms,overlap} from './guide-v2/terms';
+import {imageScore,imagery} from './guide-v2/vocabulary';
 
 export type Context={
   citation:Citation;passage:string;context:Citation[];annotation:string;
@@ -13,6 +14,7 @@ export const supports=(source:Evidence):Context[]=>[source,...source.also??[]];
 type Candidate={
   kind:'text'|'focus'|'prior';first_seq:number;last_seq:number;
   passage:string;note:string;matches:string[];similarity:number|null;
+  cues?:string[];rarest?:number;author?:string;
 };
 export type Ranked=Candidate & {score:number};
 type Located={
@@ -25,35 +27,47 @@ type Located={
 // considered for a continuation and is subject to the new scope too.
 export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Candidate[]>{
   const {index,scope,keys,previous,exact}=plan;
+  const images=imagery(keys.length&&!exact?plan.question:'');
   const {rows}=await db.query(`
     WITH lexical AS (
       SELECT kind,first_seq,ARRAY(
         SELECT token FROM unnest($3::text[]) AS token WHERE token=ANY(terms)
       ) AS matches FROM soul.guide_spans WHERE build=$1 AND ${boundedScope} AND terms && $3::text[]
+    ), objects AS (
+      SELECT kind,first_seq,array_agg(word) AS cues,min(frequency) AS rarest FROM (
+        SELECT kind,first_seq,word,(count(*) OVER (PARTITION BY word))::int AS frequency
+        FROM unnest($7::text[]) aliases(word) JOIN soul.guide_spans s ON s.terms @> ARRAY[word]
+        WHERE s.build=$1 AND s.kind='text' AND ${boundedScope}
+      ) matches GROUP BY kind,first_seq
     ), nearest AS (
       SELECT kind,first_seq,1-(embedding <=> $4::vector) AS similarity
       FROM soul.guide_spans WHERE build=$1 AND ${boundedScope} AND embedding IS NOT NULL AND $4::vector IS NOT NULL
     ), keep AS (
       (SELECT kind,first_seq FROM lexical WHERE kind='focus')
       UNION (SELECT kind,first_seq FROM lexical WHERE kind='text' ORDER BY cardinality(matches) DESC,first_seq LIMIT 40)
+      UNION (SELECT kind,first_seq FROM objects ORDER BY cardinality(cues) DESC,rarest,first_seq LIMIT 30)
       UNION (SELECT kind,first_seq FROM nearest WHERE kind='focus' ORDER BY similarity DESC LIMIT 12)
       UNION (SELECT kind,first_seq FROM nearest WHERE kind='text' ORDER BY similarity DESC LIMIT 16)
     )
-    SELECT s.kind,s.first_seq,s.last_seq,s.passage,s.note,coalesce(l.matches,'{}') AS matches,n.similarity
+    SELECT s.kind,s.first_seq,s.last_seq,s.passage,s.note,coalesce(l.matches,'{}') AS matches,n.similarity,
+      coalesce(i.cues,'{}') AS cues,i.rarest,CASE WHEN cardinality($8::text[])>0 THEN
+        (SELECT author FROM soul.guide_lines WHERE build=$1 AND seq=s.first_seq) END AS author
     FROM keep JOIN soul.guide_spans s USING(kind,first_seq) LEFT JOIN lexical l USING(kind,first_seq)
-    LEFT JOIN nearest n USING(kind,first_seq) WHERE s.build=$1 AND NOT $6::boolean
+    LEFT JOIN nearest n USING(kind,first_seq) LEFT JOIN objects i USING(kind,first_seq)
+    WHERE s.build=$1 AND NOT $6::boolean
     UNION ALL
     SELECT 'prior',seq,seq,o.passage,
       coalesce((SELECT note FROM soul.guide_spans WHERE build=$1 AND kind='focus' AND first_seq=o.seq),''),
-      '{}'::text[],NULL::float8 FROM soul.guide_lines o
+      '{}'::text[],NULL::float8,'{}'::text[],NULL::int,o.author FROM soul.guide_lines o
       WHERE o.build=$1 AND o.id=$5 AND ${boundedScope}`,
-    [index.build,scope,keys,vector?JSON.stringify(vector):null,exact??previous??null,!!exact]);
+    [index.build,scope,keys,vector?JSON.stringify(vector):null,exact??previous??null,!!exact,images.aliases,images.names]);
   return rows as Candidate[];
 }
 
 export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const result:Ranked[]=[];
   const pa=/[\u0a00-\u0a7f]/u.test(plan.question);
+  const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const length=Math.max(new Set(plan.keys.map(concept)).size,1);
   const focusHits=candidates.filter(h=>h.kind==='focus'&&h.similarity!==null);
   const top=Math.max(0,...focusHits.map(h=>h.similarity!));
@@ -63,6 +77,12 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
     if(hit.kind==='prior'){
       result.push({...hit,score:plan.exact?2:1.19});continue;
     }
+    if(images.names.length&&!images.names.includes(hit.author??''))continue;
+    const image=imageScore(hit,images);
+    if(image){
+      result.push({...hit,score:image+similarity*.48});continue;
+    }
+    if(!hit.matches.length&&hit.cues?.length&&images.names.length)continue;
     const focus=hit.kind==='focus';
     // Count shared ideas once even when two spellings or languages match.
     const matched=[...new Set(hit.matches.map(concept))];
@@ -96,6 +116,7 @@ function context(hit:Ranked,lines:Located[],keys:string[]):Context {
   // A lexical match or rahao gives the most useful place to land. The
   // retrieval context still includes every heading and the full passage.
   const score=(r:Located)=>Number(r.rahao)*2-Number(r.heading)*5+
+    overlap(terms(r.original),hit.cues??[])*6+
     overlap(terms([r.original,r.roman,r.deva].join(' ')),keys)*4;
   const row=span.map(r=>({r,score:score(r)})).sort((a,b)=>b.score-a.score)[0]?.r;
   if(!row)throw Error('Broken occurrence span');

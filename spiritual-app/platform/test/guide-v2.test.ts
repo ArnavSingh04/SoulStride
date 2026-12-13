@@ -13,6 +13,8 @@ import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
 import {cost} from '../pricing';
 import {prompt,type Provider} from '../provider';
+import {vocabulary,imagery} from '../guide-v2/vocabulary';
+import {terms} from '../guide-v2/terms';
 
 // Synthetic vectors exercise pgvector encoding, integrity and routing only.
 // The hosted semantic and answer evaluation is a separate operator command.
@@ -28,6 +30,11 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     return [span.input_hash,{vector:raw.map(x=>x/norm),tokens:30}];
   }));
   const p=await prepare(vectors,c);
+  const indexed=new Set(p.payload.text.flatMap(s=>s.terms));
+  for(const [,aliases] of vocabulary){
+    assert.ok(terms(aliases).every(key=>indexed.has(key)),'Unknown spelling in '+aliases);
+  }
+  assert.deepEqual(imagery('My father and mother asked about it.').aliases,[]);
   await assert.rejects(stageIndex(db,p,n=>{if(n===3)throw Error('Interrupted')}),/Interrupted/);
   await assert.rejects(activate(db,p.revision,'pilot'));
   assert.equal(await activeRevision(db),'pilot');
@@ -74,6 +81,17 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.equal(await search('Which Ang was that on?','sg.1289.7F9X'),'sg.1289.7F9X');
   assert.equal(await search('My parents think it makes me a bad Sikh. What do I say?','sg.1289.7F9X'),'sg.1289.7F9X');
   assert.equal(await search('How can I deal with anger?','sg.1289.7F9X'),'sg.1381.7F3V');
+  for(const [q,ids] of [
+    ['What do Guru Nanak’s cotton and thread represent?',['sg.471.LYZ8']],
+    ['कबीर नदी और समुद्र का रूपक क्यों देते हैं?',['sg.1103.M765']],
+    ['ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਕਮਲ ਤੇ ਭੌਰੇ ਵਾਲੀ ਮਿਸਾਲ ਕਿਵੇਂ ਸਮਝਾਂ?',['sg.670.PREL','sg.1364.9D3Q']]
+  ] as [string,string[]][]){
+    const decision=await planTurn(db,index!,{...req,question:q},{anchor:'',history:null});
+    assert.ok('plan' in decision);
+    const result=await retrieve(db,decision.plan);
+    const choices=result?[result,...result.also??[]].map(h=>h.citation.lineId):[];
+    assert.ok(ids.some(id=>choices.includes(id)),q+' '+choices.join(' '));
+  }
   const continuing=await planTurn(db,index!,{...req,question:'What do I say to them?'},{
     anchor:'sg.1381.7F3V',
     history:[{question:'What about eggs?',message:'Previous concern.'},

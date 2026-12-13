@@ -12,7 +12,9 @@ async function main(){
   const run=async(...params:Parameters<typeof evaluate>)=>{
     if(suite==='unannotated'||revision==='unannotated')return evaluateUnannotated(...params);
     await evaluate(...params);
-    if(suite==='development'||revision==='development')await evaluateDevelopment(...params);
+    const full=suite==='all'||mode==='offline'&&revision==='all';
+    if(full||suite==='development'||revision==='development')await evaluateDevelopment(...params);
+    if(full)await evaluateUnannotated(...params);
   };
   const source=await published();
   const c=await catalogue(source);
