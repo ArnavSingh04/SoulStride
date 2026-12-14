@@ -1,6 +1,8 @@
 import { pilotLines } from '../shared/pilot';
 import type { Corpus, Edition, Line, Passage, Prayer, Rights } from '../shared/v1';
 import family from './data/family.json';
+import restored from './data/restored.json';
+import {prayerCatalog} from './prayers';
 import { pageText } from './pages';
 import { enrich } from './aids';
 import { sectionTitle } from './titles';
@@ -24,53 +26,55 @@ const editions: Edition[] = [
     source:'Shabad OS 5.0.0-next.0 · SGPC Das Granthi 2014 · DGDG', sha256, rights, review:'verified' },
   { id:'ss-rhrs-1', name:'Shabad OS · Rehras Sahib (S.)',
     source:'Shabad OS 5.0.0-next.0 · RHRS · SGGS + Sri Dasam Granth', sha256, rights, review:'verified' },
+  { id:'ss-nthb-1', name:'Panthic Ardas · Nitnem Te Hor Baniaa(n)',
+    source:'Shabad OS 5.0.0-next.0 · SGPC, May 2017 · NTHB', sha256, rights, review:'verified' },
+  { id:'ss-ards-1', name:'Shabad OS · Ardas',
+    source:'Shabad OS 5.0.0-next.0 · ARDS · Sri Dasam Granth + Panthic Ardas', sha256, rights, review:'verified' },
   { id:historical.edition, name:historical.attribution,
     source:'https://en.wikisource.org/wiki/Page:The_Sikh_Religion,_its_gurus,_sacred_writings_and_authors_Vol_1.djvu/308',
     sha256:'18365e3baaae5b059a51ac1d9aa612df938e9fd9980d3d3fd45d4dbbaede465f', rights, review:'verified' },
 ];
 export const sourceSections: Record<string, (string|number)[]> = family.sections;
-const authors: Record<string, string> = family.authors;
+const authors: Record<string, string> = {...family.authors,...restored.authors};
 const pilot = new Map(pilotLines.map(l=>[l.id,l]));
 
 export interface SourceLine extends Line {
   rawId:string;
   sectionId:string;
   groupId:string;
-  /** For Dasam references, page is the source locator and ang is deliberately absent. */
-  sourcePage:number;
+  /** Dasam rows have only a source page. Ardas NTHB supplies no page at all. */
+  sourcePage?:number;
 }
 
 export function unpack(row:string):SourceLine {
   const [id, rawId, groupId, sectionId, writer, order, page, , original, roman, devanagari] = row.split('\t');
   const dasam = id.startsWith('dg.');
+  const ardas = id.startsWith('ar.');
   const japji = id.startsWith('jp.');
   const cue = pilot.get(id);
   if (cue && original !== cue.original) throw new Error('Unverified reference '+id);
   return enrich<SourceLine>({
-    id, rawId, groupId, sectionId, sourcePage:Number(page), order:Number(order),
-    edition:dasam?'ss-dasam-1':japji?'ss-japji-1':'ss-sggs-1',
-    composition:japji?'japji':sectionId==='3HWM'?'jaap':groupId,
-    ...(dasam?{}:{ang:Number(page)}),
-    author:authors[writer] ? authors[writer]+' Ji' : '',
-    original, roman:cue?.roman ?? (roman || undefined), devanagari:devanagari || undefined,
+    id, rawId, groupId, sectionId, order:Number(order),
+    edition:ardas?'ss-nthb-1':dasam?'ss-dasam-1':japji?'ss-japji-1':'ss-sggs-1',
+    composition:ardas?'ardas':japji?'japji':sectionId==='3HWM'?'jaap':groupId,
+    ...(ardas?{}:{sourcePage:Number(page)}),
+    ...(dasam||ardas?{}:{ang:Number(page)}),
+    author:ardas?authors[writer]:authors[writer]?authors[writer]+' Ji':'',
+    // The converter emits a pipe for either danda. In the ARDS portion
+    // these are all single dandas. Preserve that distinction for display.
+    original, roman:ardas?roman.replace(/\|/g,'।'):cue?.roman ?? (roman || undefined), devanagari:devanagari || undefined,
     ...(id==='jp.292' ? {translations:{en:historical}} : {}),
     review:'verified'
   });
 }
 
-const lines = family.lines.split('\n').map(unpack);
+const lines = [...family.lines.split('\n'),...restored.lines.split('\n')].map(unpack);
 export const prayerLines = new Map(lines.map(l=>[l.id,l]));
-const { JAPJ, JAAP, SKMI, RHRS } = family.sequences;
-const prayers: Prayer[] = [
-  {id:'japji-sahib', edition:'ss-japji-1', complete:true, lineIds:JAPJ,
-    title:{en:'Japji Sahib',hi:'जपुजी साहिब',pa:'ਜਪੁਜੀ ਸਾਹਿਬ'}},
-  {id:'jaap-sahib', edition:'ss-dasam-1', complete:true, lineIds:JAAP,
-    title:{en:'Jaap Sahib',hi:'जाप साहिब',pa:'ਜਾਪੁ ਸਾਹਿਬ'}},
-  {id:'sukhmani-sahib', edition:'ss-sggs-1', complete:true, lineIds:SKMI,
-    title:{en:'Sukhmani Sahib',hi:'सुखमनी साहिब',pa:'ਸੁਖਮਨੀ ਸਾਹਿਬ'}},
-  {id:'rehraas-sahib', edition:'ss-rhrs-1', complete:true, lineIds:RHRS,
-    title:{en:'Rehras Sahib (S.)',hi:'रहरास साहिब (स.)',pa:'ਰਹਰਾਸਿ ਸਾਹਿਬ (ਸ.)'}}
-];
+const sequences={...family.sequences,...restored.sequences};
+const {JAPJ}=sequences;
+const prayers:Prayer[]=prayerCatalog.map(({id,key,edition,title})=>({
+  id,edition,complete:true,lineIds:sequences[key],title
+}));
 
 // The opening salok and final salok both end in ੧. Neither is pauri one.
 const ends=JAPJ.map((id,i)=>/॥[੦-੯]+॥$/.test(prayerLines.get(id)!.original)?i+1:0).filter(Boolean);

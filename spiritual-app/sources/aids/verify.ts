@@ -42,15 +42,17 @@ export function coverage(){
   }
   const family=new Map(corpus.lines.map(line=>[line.id,enrich(line)]));
   const dasam=[...family.values()].filter(line=>line.id.startsWith('dg.'));
-  a.deepEqual([sggs.length,dasam.length],[60555,912]);
-  const byId=new Map([...sggs,...dasam].map(line=>[line.id,line]));
-  a.equal(byId.size,61467);
+  const panthic=[...family.values()].filter(line=>line.id.startsWith('ar.'));
+  a.deepEqual([sggs.length,dasam.length,panthic.length],[60555,965,17]);
+  const byId=new Map([...sggs,...dasam,...panthic].map(line=>[line.id,line]));
+  a.equal(byId.size,61537);
   // The five pre-existing pilot readings end with a full stop. Every other
   // Roman companion marks every double danda with a single ASCII pipe.
   const pilot=new Set(pilotLines.map(l=>l.id));
   for(const line of byId.values()){
     if(pilot.has(line.id))continue;
     a.equal(line.original.split('॥').length,line.roman?.split('|').length,line.id);
+    a.equal(line.original.split('।').length,line.roman?.split('।').length,line.id);
     a.doesNotMatch(line.roman!,/\|\||[\u0A00-\u0A7F]/u,line.id);
   }
   for(const [id,line] of family){
@@ -85,7 +87,7 @@ export function coverage(){
   a.equal(aligned.size,Object.keys(notes).length);
   const prayers=Object.fromEntries(corpus.prayers.map(p=>[p.id,describe(p.lineIds.map(id=>family.get(id)!))]));
   return {edition:'ss-reading-aids-1',aligned:aligned.size,segments,prayers,
-    SGGS:describe(sggs),firstHundred:describe(sggs.slice(0,4040)),selectedDasam:describe(dasam)};
+    SGGS:describe(sggs),firstHundred:describe(sggs.slice(0,4040)),selectedDasam:describe(dasam),panthicArdas:describe(panthic)};
 }
 
 if(require.main===module&&process.argv.includes('--write')){

@@ -19,7 +19,7 @@ export function enrich<T extends Line>(line:T):T{
   const aligned=repair&&repair[0]===line.original;
   const roman=line.roman||(aligned?repair[1]:undefined)||undefined;
   const deva=line.devanagari||(aligned?repair[2]:undefined);
-  // The imported Devanagari layer retains a Gurmukhi sign in 570 places.
+  // The imported Devanagari layer retains a Gurmukhi sign in 572 places.
   // Expand its reading here so a Devanagari-only reader can actually read it.
   const devanagari=deva?.includes('ੴ')?deva.split('ੴ').join('इक ओंकार'):deva||undefined;
   const note=notes[line.id];

@@ -1,6 +1,6 @@
 {
   "edition": "ss-reading-aids-1",
-  "aligned": 7157,
+  "aligned": 7489,
   "segments": [
     {
       "key": "japji",
@@ -48,7 +48,7 @@
       "first": "sg.451.W8FD",
       "last": "sg.518.GDHS",
       "sourceSha256": "c60af04d0cdd2d8e8af502123e33fab49aed037086cfdba9d12624c18e57f861",
-      "notesSha256": "d91dc04d9e3ece78193faa1bdc627bdef0dd44708ac232c2edcceeb39c079644"
+      "notesSha256": "69a6d2c9e407e3921f1a7b2a751770f5ce6654853aa47c115105be0f6195506a"
     },
     {
       "key": "jaap",
@@ -201,6 +201,38 @@
       "last": "sg.1430.CUSP",
       "sourceSha256": "82b5d8e1a71ba244e8c31ea3a9331806f4320dad848388a4ba84028d45fd3f5e",
       "notesSha256": "2839108e8be74bdb5e0336b78a54c8d8c1de7dac95d4936af5746d781c56039e"
+    },
+    {
+      "key": "anand",
+      "count": 176,
+      "first": "sg.917.0225",
+      "last": "sg.922.CTN5",
+      "sourceSha256": "f75ba2459f37f058d1d9e3a845e4772983cffd2f373f82fe282b95e91901a9f0",
+      "notesSha256": "973bd4e18dae36732d3342d3e6d62f69f52d148e91d6937db523fee0a4a7cd97"
+    },
+    {
+      "key": "ardas",
+      "count": 27,
+      "first": "dg.S2AC",
+      "last": "ar.Z4ZP",
+      "sourceSha256": "33678a9f34e43e081c5435f21ea36272685f1d7add3af0c109ee06482fc35a40",
+      "notesSha256": "1e52a9b379a42acb9d8ad7f1e38abca1ab0a81ccd47eebcfc66f47d71eacb083"
+    },
+    {
+      "key": "shabadHazare",
+      "count": 86,
+      "first": "sg.660.TSVV",
+      "last": "sg.795.QLT4",
+      "sourceSha256": "106fd88da96945aace853c489a55cd8a3ee10d445417168a5c56ead07ae484b2",
+      "notesSha256": "190ef1a7928dca00f7bbcc5e206648466019a11fdc0a7ffb80af6598df7508a1"
+    },
+    {
+      "key": "savaiye",
+      "count": 43,
+      "first": "dg.4YJS",
+      "last": "dg.DY6J",
+      "sourceSha256": "3aa6de2c1b6bc218a017664b4fa4e6d4277d71c15b02a0082fca19e643f5a645",
+      "notesSha256": "a33599a469494011d8ec2928c09dc1f86e43c231fee27df8381b475c03b046ec"
     }
   ],
   "prayers": {
@@ -275,6 +307,114 @@
       },
       "sourceSha256": "e26303d172ba81ee9b68f873b74c81532b2ed4cc33c82f2e5076395a3d10b51a",
       "unmapped": []
+    },
+    "anand-sahib": {
+      "total": 210,
+      "original": 210,
+      "roman": 210,
+      "devanagari": 210,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 210,
+        "hi": 210,
+        "pa": 210
+      },
+      "sourceSha256": "ee3c80ccfb1b35e510914bf5da02ec32ce5c67d64dc29f54d43d63ce67870a12",
+      "unmapped": []
+    },
+    "ardas": {
+      "total": 27,
+      "original": 27,
+      "roman": 27,
+      "devanagari": 27,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 27,
+        "hi": 27,
+        "pa": 27
+      },
+      "sourceSha256": "33678a9f34e43e081c5435f21ea36272685f1d7add3af0c109ee06482fc35a40",
+      "unmapped": []
+    },
+    "chaupai-sahib": {
+      "total": 103,
+      "original": 103,
+      "roman": 103,
+      "devanagari": 103,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 103,
+        "hi": 103,
+        "pa": 103
+      },
+      "sourceSha256": "c7413c788d0cde21b500114d8d8f08cbb4f56c1d17f15f64f9ad3c1344a81de2",
+      "unmapped": []
+    },
+    "shabad-hazare": {
+      "total": 103,
+      "original": 103,
+      "roman": 103,
+      "devanagari": 103,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 103,
+        "hi": 103,
+        "pa": 103
+      },
+      "sourceSha256": "0ed56f06a3a5781c8b0f797a7436c67f6497cce2edae129bd9869740b7f19303",
+      "unmapped": []
+    },
+    "kirtan-sohila": {
+      "total": 54,
+      "original": 54,
+      "roman": 54,
+      "devanagari": 54,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 54,
+        "hi": 54,
+        "pa": 54
+      },
+      "sourceSha256": "d54524edf8e000bfdbf356e0856206916099a18bfec69a003c181b773a3c16d2",
+      "unmapped": []
+    },
+    "tav-prasad-savaiye": {
+      "total": 43,
+      "original": 43,
+      "roman": 43,
+      "devanagari": 43,
+      "translations": {
+        "en": 0,
+        "hi": 0,
+        "pa": 0
+      },
+      "meanings": {
+        "en": 43,
+        "hi": 43,
+        "pa": 43
+      },
+      "sourceSha256": "3aa6de2c1b6bc218a017664b4fa4e6d4277d71c15b02a0082fca19e643f5a645",
+      "unmapped": []
     }
   },
   "SGGS": {
@@ -288,9 +428,9 @@
       "pa": 0
     },
     "meanings": {
-      "en": 6245,
-      "hi": 6245,
-      "pa": 6245
+      "en": 6507,
+      "hi": 6507,
+      "pa": 6507
     },
     "sourceSha256": "d0e239c4aef54b0e24ada69f3e2b4869cdc5dc668246f3e3d88e7693672cbf42",
     "unmapped": [
@@ -320,15 +460,33 @@
       },
       {
         "start": 23105,
-        "end": 39263,
+        "end": 28641,
         "first": "sg.518.ZH6R",
-        "last": "sg.916.8CMM"
+        "last": "sg.659.PYTH"
       },
       {
-        "start": 39292,
-        "end": 39467,
-        "first": "sg.917.0225",
-        "last": "sg.922.CTN5"
+        "start": 28659,
+        "end": 31003,
+        "first": "sg.660.NT1A",
+        "last": "sg.721.R145"
+      },
+      {
+        "start": 31038,
+        "end": 31353,
+        "first": "sg.722.HCR9",
+        "last": "sg.730.CXST"
+      },
+      {
+        "start": 31365,
+        "end": 33905,
+        "first": "sg.731.1M47",
+        "last": "sg.794.NJTR"
+      },
+      {
+        "start": 33930,
+        "end": 39263,
+        "first": "sg.795.KCCM",
+        "last": "sg.916.8CMM"
       },
       {
         "start": 39474,
@@ -369,21 +527,39 @@
     "unmapped": []
   },
   "selectedDasam": {
-    "total": 912,
-    "original": 912,
-    "roman": 912,
-    "devanagari": 912,
+    "total": 965,
+    "original": 965,
+    "roman": 965,
+    "devanagari": 965,
     "translations": {
       "en": 0,
       "hi": 0,
       "pa": 0
     },
     "meanings": {
-      "en": 912,
-      "hi": 912,
-      "pa": 912
+      "en": 965,
+      "hi": 965,
+      "pa": 965
     },
-    "sourceSha256": "80069da6262da83336e72a1ccab65fac32ecd9ee2fae0a0778bb8c990da9349f",
+    "sourceSha256": "4bb54b0f663d2d9dcd73be56a20ea6cbb9b8638ab5d8e4e9e6748409fb6b69f0",
+    "unmapped": []
+  },
+  "panthicArdas": {
+    "total": 17,
+    "original": 17,
+    "roman": 17,
+    "devanagari": 17,
+    "translations": {
+      "en": 0,
+      "hi": 0,
+      "pa": 0
+    },
+    "meanings": {
+      "en": 17,
+      "hi": 17,
+      "pa": 17
+    },
+    "sourceSha256": "35a8cd1884de74d82e05f01c1d5ff709e1c24a88600f597223c11411e026388f",
     "unmapped": []
   }
 }

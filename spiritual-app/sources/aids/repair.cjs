@@ -10,11 +10,11 @@ assert.equal(digest(readFileSync(converter)),'7d6dcc38ca2be6329667aaa8764ab04a59
 const gu=require(converter);
 const read=name=>JSON.parse(readFileSync(resolve(__dirname,'../data/'+name+'.json'),'utf8'));
 const parse=text=>text.split('\n').map(row=>row.split('\t'));
-const family=parse(read('family').lines);
+const family=[...parse(read('family').lines),...parse(read('restored').lines)];
 const ordered=Array.from({length:29},(_,i)=>read('ang-'+(i*50+1)))
   .flatMap(block=>Object.values(block).flatMap(parse))
-  .concat(family.filter(row=>row[0].startsWith('dg.')));
-assert.equal(ordered.length,61467);
+  .concat(family.filter(row=>/^(dg|ar)\./.test(row[0])));
+assert.equal(ordered.length,61537);
 const repairs={};
 let roman=0,deva=0,ik=0;
 const digit=(c,base)=>String.fromCharCode(c.charCodeAt(0)-0x2080+base);
@@ -45,7 +45,7 @@ for(const [id,,,,,,,,original,r,d] of ordered){
   }
   repairs[id]=[original,romanAid,devanagariAid];
 }
-assert.deepEqual([roman,deva,ik,Object.keys(repairs).length],[40,137,570,141]);
+assert.deepEqual([roman,deva,ik,Object.keys(repairs).length],[40,137,572,141]);
 const target=resolve(__dirname,'repairs.json');
 const output=JSON.stringify(repairs,null,2)+'\n';
 if(process.argv.includes('--write'))writeFileSync(target,output);

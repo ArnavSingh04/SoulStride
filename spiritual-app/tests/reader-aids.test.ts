@@ -22,8 +22,10 @@ test('companion repairs match the exact occurrence and never affect originals',(
   }
   a.deepEqual([roman,deva],[40,137]);
   const dasam=corpus.lines.filter(l=>l.id.startsWith('dg.'));
-  a.equal(dasam.length,912);
-  for(const line of dasam){
+  a.equal(dasam.length,965);
+  const ardas=corpus.lines.filter(l=>l.id.startsWith('ar.'));
+  a.equal(ardas.length,17);
+  for(const line of [...dasam,...ardas]){
     const next=enrich(line);
     a.ok(next.roman&&next.devanagari);
     a.doesNotMatch(next.roman+next.devanagari,/[\u0a00-\u0a7f]/);
@@ -77,11 +79,17 @@ test('app layers agree with the pinned per-prayer and full-source coverage',asyn
   a.equal(report.SGGS.roman,60555);
   a.equal(report.SGGS.devanagari,60555);
   a.deepEqual(report.SGGS.translations,{en:1,hi:0,pa:0});
-  a.equal(report.selectedDasam.roman,912);
-  a.equal(report.selectedDasam.devanagari,912);
+  a.equal(report.selectedDasam.roman,965);
+  a.equal(report.selectedDasam.devanagari,965);
   a.deepEqual(report.firstHundred.unmapped,[]);
   a.deepEqual(report.firstHundred.meanings,{en:4040,hi:4040,pa:4040});
-  a.deepEqual(report.selectedDasam.meanings,{en:912,hi:912,pa:912});
+  a.deepEqual(report.selectedDasam.meanings,{en:965,hi:965,pa:965});
+  a.deepEqual(report.panthicArdas.meanings,{en:17,hi:17,pa:17});
+  a.equal(report.panthicArdas.roman,17);
+  a.equal(report.panthicArdas.devanagari,17);
+  for(const prayer of Object.values(report.prayers)){
+    for(const lang of locales)a.equal(prayer.meanings[lang],prayer.total);
+  }
 });
 
 test('Rehras keeps its exact selected sources including Anand 1–5 and 40',()=>{

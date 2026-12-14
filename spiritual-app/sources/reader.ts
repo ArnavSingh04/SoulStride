@@ -2,6 +2,7 @@ import type { Line, Passage } from '../shared/v1';
 import { corpus, prayerLines, sourceSections, unpack, type SourceLine } from './index';
 import { pageText, searchPreview } from './pages';
 import { sectionTitle } from './titles';
+import { prayerCatalog } from './prayers';
 
 // Hold a few expanded pages around the active reading position. The rest remain
 // compact UTF-8 source assets until first accessed.
@@ -62,7 +63,7 @@ export function getPassage(lineId:string):Passage|undefined {
     group=[];
     for(let a=first;a<=last;a++) group.push(...getAng(a).filter(sameGroup));
   }else{
-    // Only the referenced Dasam portions are present in this reader.
+    // Only the referenced Dasam and Panthic portions are in this reader.
     group=Array.from(prayerLines.values()).filter(sameGroup);
   }
   if(!group.length)return;
@@ -81,7 +82,15 @@ export function searchKey(raw:string):string {
     .replace(/ai/g,'e').replace(/ik[ou]n?kar/g,'ikoankar').replace(/vaheguru/g,'vahiguru');
 }
 
-const dasam=Array.from(prayerLines.values()).filter(l=>!l.ang);
+const aliases=new Map<string,string[]>(prayerCatalog.map(p=>[p.id,p.aliases.map(searchKey)]));
+export function nameMatches(item:Pick<Passage,'id'|'title'>,raw:string,exact=false){
+  const q=searchKey(raw);
+  if(!q)return !exact;
+  const names=[...Object.values(item.title).map(searchKey),...(aliases.get(item.id)??[])];
+  return names.some(key=>exact?key===q:key.includes(q));
+}
+
+const otherSources=Array.from(prayerLines.values()).filter(l=>!l.ang);
 function matches(line:Line,q:string):boolean {
   return [line.original,line.roman,line.devanagari].some(t=>t && searchKey(t).includes(q));
 }
@@ -106,7 +115,7 @@ export function searchLines(query:string,limit=30):Line[] {
       }
     }
   }
-  for(const line of dasam){
+  for(const line of otherSources){
     if(matches(line,q)) results.push(line);
     if(results.length>=limit) break;
   }

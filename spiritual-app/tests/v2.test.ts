@@ -47,8 +47,8 @@ test('all primary occurrences have readable alternate script and no hidden text 
   };
   for(let ang=1;ang<=1430;ang++)getAng(ang).forEach(check);
   a.equal(n,60555);
-  corpus.lines.filter(l=>l.id.startsWith('dg.')).forEach(l=>check(lineById(l.id)!));
-  a.equal(n,61467);
+  corpus.lines.filter(l=>!l.ang).forEach(l=>check(lineById(l.id)!));
+  a.equal(n,61537);
   const line=lineById('jp.292')!;
   const explicit={...en,translation:true,meaning:false,roman:false};
   a.deepEqual(resolveLayers(line,explicit).map(l=>l.kind),['translation']);

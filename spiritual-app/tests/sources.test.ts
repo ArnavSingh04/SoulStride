@@ -93,8 +93,8 @@ test('all 1430 Angs have unique ordered occurrences and known, eligible sources'
   assert.equal(getPassage('invalid'),undefined);
 });
 
-test('four complete paaths resolve by ID and retain mixed-source provenance',()=>{
-  assert.deepEqual(corpus.prayers.map(p=>p.lineIds.length),[385,801,2027,339]);
+test('ten complete paaths resolve by ID and retain mixed-source provenance',()=>{
+  assert.deepEqual(corpus.prayers.map(p=>p.lineIds.length),[385,801,2027,339,210,27,103,103,54,43]);
   for(const p of corpus.prayers){
     assert.ok(p.complete && p.lineIds.every(id=>lineById(id)));
     assert.equal(new Set(p.lineIds).size,p.lineIds.length);
@@ -114,7 +114,7 @@ test('four complete paaths resolve by ID and retain mixed-source provenance',()=
   assert.deepEqual(sukhmani.lineIds.slice(971,974),['sg.278.FF0M','sg.278.SEBD','sg.278.SC8Z']);
   assert.match(lineById(sukhmani.lineIds.at(-1)!)!.original,/੨੪॥/);
   assert.equal(rehraas.lineIds.filter(id=>id.startsWith('dg.')).length,111);
-  assert.equal(compositions.length,54);
+  assert.equal(compositions.length,60);
   for(const entry of compositions){
     assert.match(entry.title.hi,/[\u0900-\u097f]/);
     assert.match(entry.title.pa,/[\u0a00-\u0a7f]/);
