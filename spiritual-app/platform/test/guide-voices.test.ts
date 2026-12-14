@@ -86,6 +86,8 @@ test('the choice has a scope, study remains textual, and immediate application c
   const result=assess(write({}),decision,req,false);
   assert.ok('reply' in result&&result.reply.message.startsWith(values.scope+' Guru Nanak Dev Ji')&&result.reply.message.endsWith('\n\n'+values.answer));
   assert.equal(write({scope:''}).issue,'invalid_scope');
+  assert.deepEqual(assess(write({answer:'What feels right to you? Could you pause and reflect on it?'}),decision,req,false),
+    {reason:'missing_step'});
   assert.equal(write({scope:undefined}).issue,'invalid_scope');
   assert.deepEqual(assess(write({scope:'It is forbidden.'}),decision,req,false),{reason:'verdict'});
   const study:Reading={...reading,routing:{...route,task:'study'}};
@@ -132,7 +134,7 @@ test('a revision cannot request a teaching without evidence, propose a listener 
   const task=(care:Routing['care'],correction:'claim'|'attribution'|'teaching'|'motive'|'decision')=>
     modelPrompt(req,{...none,routing:{...route,care}},QWEN,{maxTokens:290,correction}).system![0].text!;
   for(const error of ['claim','attribution','teaching'] as const){
-    assert.match(task('ordinary',error),/Required revision\..+Select NONE/);
+    assert.match(task('ordinary',error),/Required revision\..+No scripture/);
     assert.doesNotMatch(task('distance',error),/Describe one precise contrast|designated subject|Start teaching/);
   }
   assert.match(task('distance','motive'),/Remove invented memories/);

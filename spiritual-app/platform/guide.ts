@@ -313,7 +313,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           outcome.reason==='motive'?'motive':
           outcome.reason==='verdict'?'decision':['uncertainty','missing_clarification','invalid_clarification'].includes(outcome.reason)?'uncertainty':
           outcome.reason==='attribution'?'attribution':outcome.reason==='quotation'?'quotation':
-          outcome.reason==='invalid_scope'?'scope':
+          outcome.reason==='invalid_scope'?'scope':outcome.reason==='missing_step'?'focus':
           ['detached_author','invalid_teaching','invalid_slot'].includes(outcome.reason)&&source.routing?'teaching':
           ['hidden_script','wrong_script'].includes(outcome.reason)?'script':
           ['invalid_json','json_wrapper','json_members'].includes(outcome.reason)?'syntax':

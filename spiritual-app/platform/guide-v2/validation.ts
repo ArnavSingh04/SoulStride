@@ -256,6 +256,9 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
     // restatement by the writer would put the user on both sides of it.
     if(scope!==undefined&&(!directed.test(scope)||!/^[^?？\r\n]+[?？]$/u.test(scope)||
        /(?:^|\s)(?:I|my|me|मैं|मुझे|मेरा|मेरी|ਮੇਰਾ|ਮੇਰੀ|ਮੈਂ|ਮੈਨੂੰ)(?=$|\s|[,.?])/iu.test(scope)))return {reason:'invalid_scope'};
+    // Scope already asks the person one question. A second round of
+    // questions cannot take the place of help with the actual decision.
+    if(scope&&(answer.match(/[?？]/gu)??[]).length>1)return {reason:'missing_step'};
     if(teaching){
       const issue=textIssue(teaching.replace(/^AUTHOR/u,'['+(output.support?.[0]??'A')+']'),req.locale,source,child,req.hideOriginal,true);
       if(issue)return {reason:issue};

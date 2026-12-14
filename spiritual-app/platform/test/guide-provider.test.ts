@@ -58,8 +58,9 @@ test('named failures, no unverified support and no private content in diagnostic
   }
   assert.deepEqual(assess(valid,empty,ask,false),{reason:'missing_support'});
   const absent=prompt(ask,empty);
-  const schema=absent.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {properties:{support:{enum:string[]}}};
-  assert.deepEqual(schema.properties.support.enum,['NONE']);
+  const schema=absent.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[];properties:object};
+  assert.ok(!Object.hasOwn(schema.properties,'support'));
+  assert.deepEqual(schema.required,['answer']);
   assert.deepEqual(JSON.parse(absent.messages![0].content![0].text!).evidence,[]);
   const rejected=(out:Output,reason:string)=>{
     assert.deepEqual(assess(out,source,ask,false),{reason});

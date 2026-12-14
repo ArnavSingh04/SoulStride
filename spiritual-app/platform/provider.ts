@@ -87,12 +87,12 @@ const needsClarification=(req:Incoming,source?:Reading)=>req.stage!=='child'&&so
 // Routed personal, ethical and textual turns use distinct response shapes.
 // A selected reading has its own sentence with a grammatical subject.
 // The full reply, including its application, is always model-authored.
-type Shape={attributed:boolean;opening:boolean;choice:boolean};
+type Shape={attributed:boolean;opening:boolean;choice:boolean;noCandidates:boolean};
 function shape(req:Incoming,source?:Reading):Shape{
   const r=source?.routing;
   const attributed=req.stage!=='child'&&!!r&&!!source&&supports(source).length>0;
   const choice=attributed&&r?.task==='decision'&&decisionTask(r)&&!needsLine(req,source);
-  return {attributed,choice,opening:attributed&&!choice&&r?.task!=='study'&&!needsClarification(req,source)};
+  return {attributed,choice,noCandidates:!!source&&!supports(source).length,opening:attributed&&!choice&&r?.task!=='study'&&!needsClarification(req,source)};
 }
 
 // A revision is limited to this turn. Only a draft which passed the
@@ -122,7 +122,7 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
   if(reason==='fresh'&&source.routing?.task!=='decision'&&source.routing?.task!=='apply')
     return 'Give a fresh, short answer to this precise request. Stay strictly within the user’s words and supplied evidence. Leave unstated details open.';
   if(!citedOptions&&['claim','attribution','teaching','interpretation'].includes(reason))
-    return 'Use only your voice and what the user has said. Give no textual explanation or quotation. Select NONE.';
+    return 'Use only your own voice and the user’s words. No scripture, references or quotations.';
   if(reason==='focus'&&decisionTask(source.routing))
     return 'Answer the concrete choice from the user’s questions. Describe a feasible alternative that avoids deciding the disputed point. Tie the next step directly to the situation and people involved. Reflection alone is insufficient.';
   if(reason==='motive'&&decisionTask(source.routing))
@@ -142,30 +142,30 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'It is unclear whether another approach is welcome. Ask what the person last requested, advise keeping any message unsent for now and offer a way through the urge without reaching out.';
   }
   if(route?.care==='distance'){
-    if(needsLine(req,source))return 'Their contact limit stands. In answer keep the words private and unsent. In personalLine name the feeling and a choice entirely in their own hands, needing no recognition or reply.';
+    if(needsLine(req,source))return 'Their contact limit stands. In answer use one short sentence under 100 characters to keep the words private and unsent. In personalLine name the feeling and a choice entirely in their own hands, needing no recognition or reply.';
     return [
-      'Their contact limit stands. Acknowledge the pull to act. Advise no further messages, calls or indirect approaches, even an acknowledgement.',
-      'Ground that advice in their request. Leave the effects on both people unknown. Help the user do one different action at the point of temptation. Keep support available.'
+      'Their contact limit stands. Acknowledge the pull to act. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches.',
+      'Ground that advice in the request itself. Help the user do one different action at the point of temptation. Keep support available.'
     ].join(' ');
   }
   if(route?.care==='inference'){
-    return 'A feeling may be inferred. In clarification acknowledge the hurt and ask about BOTH possibilities: was it said directly or feared from what they noticed? In answer respect a clear statement, then suggest how to check gently if uncertain and conversation is welcome.';
+    return 'A feeling may be inferred. In clarification acknowledge the hurt and ask about BOTH possibilities: was it said directly or feared from what they noticed? Give both next steps in answer. First, how to take a clear statement seriously. Second, if uncertain and conversation is welcome, what they could tell the other person about what they observed and ask gently.';
   }
   if(route?.task==='code')return 'Point to the current official text or responsible body for that separate code. Its contents are unknown.';
   if(route?.task==='outside')return 'Ask what they are choosing between if context is missing. For a separate factual query explain the limits of spiritual guidance.';
   if(needsLine(req,source))return 'They need actual words. In answer suggest who could use them and with whom. Put the actual personal wording in personalLine.';
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
-      'Use openDecision if present. Start with a specific option for the earlier choice under the latest change. If criticism is involved, connect the step to that same action. If the action is unclear, ask which decision remains.',
-      'Offer a familiar alternative or a way to check a commitment, without assuming one. Trying the disputed act even once would take a side.'
+      'Start with a specific option for the earlier choice under the latest change. Name the actual action in openDecision or the user’s own words. If the action is missing, ask what is still undecided.',
+      'Give either a concrete alternative they can use now without doing the disputed act, or exactly what to check and where. A general coping exercise or an experiment leaves this unresolved.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
-    layout.choice?'Ask the person in scope whether a commitment or an outside expectation is at stake. Name their actual choice. Use second person and end with a question mark.':
+    layout.choice?'In scope ask what commitment or outside expectation, if any, applies to their action. Respect commitments already stated. Use second person and end with a question mark.':
       'Address the actual choice. Clarify any commitments without assuming one.',
-    'In answer show what remains undecided and suggest one practical alternative or precise check before acting. Preserve their agency. No religious permission, prohibition or trial of the disputed action.'
+    'In answer explain what the insight leaves open. Give one concrete alternative or an exact detail to check before acting. Use statements. No religious permission, prohibition, trial or test of feelings.'
   ].join(' ');
   if(route?.care==='reported'&&route.task!=='study')
-    return 'Meet the specific words and their effect. Help describe the hurt and ask what concern could be discussed. Leave motives open and never excuse humiliation.';
+    return 'Meet the specific words and their effect. Show how the user might name the hurt and ask the speaker to discuss one actual concern. Leave motives open. Label nobody.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
   return 'For personal guidance, meet the actual difficulty. Show how an insight changes a choice, prayer or conversation. Offer one practical step. If feelings were inferred, leave room to check. Support grief with specific care.';
@@ -195,7 +195,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const jsonOnly=stringProtocol(model,source,generation);
   const audience=child?'A child is reading. Use two kind, concrete sentences under 175 characters. No questions, no quotes, no personal details. Involve a trusted grown-up as needed.':
     (req.stage==='teen'?'A teenager is reading. Offer age-appropriate support without asking for personal details. ':'')+
-    (privateLine?'Keep the entire response under 35 words.':
+    (privateLine?'Keep the entire response under 25 words.':
     privateOnly(source.routing)||source.routing?.task==='apply'||source.routing?.task==='decision'&&source.routing.topic==='same'?
       'Use 20–45 words for this follow-up.':
       'Aim for 40–65 words in total.');
@@ -216,7 +216,9 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // checked candidate is the first thing to drop for a large context.
   let revisionCandidate=!child&&generation?.correction&&['focus','decision','uncertainty'].includes(generation.correction)?
     generation.draft:undefined;
-  const body=()=>JSON.stringify({evidence,recent,pending,openDecision,revisionCandidate,question:req.question});
+  const body=()=>JSON.stringify({evidence,recent,pending,openDecision,
+    revisionCandidate:layout.noCandidates&&revisionCandidate?{...revisionCandidate,support:undefined}:revisionCandidate,
+    question:req.question});
   if(Buffer.byteLength(body())>56000)revisionCandidate=undefined;
   for(const prior of recent){
     if(Buffer.byteLength(body())<=56000)break;
@@ -227,12 +229,13 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // One assignment per turn. The protocol only describes fields, so
   // neither a second task nor an example answer competes with the brief.
   const fields:Record<string,string>={
-    support:evidence.map(e=>e.label).concat('NONE').join('|'),
+    ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
     ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
     ...(layout.opening?{opening:'brief personal acknowledgement, or empty string'}:{}),
     ...(layout.choice?{scope:'direct question to the user about this choice?'}:{}),
     ...(layout.attributed?{teaching:'AUTHOR followed by the insight, or empty string with NONE'}:{}),
-    answer:layout.attributed&&source.routing?.task==='study'?'explanation':'your direct response',
+    answer:layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'one brief sentence':
+      decisionTask(source.routing)?'a specific option or check for this decision':'your direct response',
     ...(line?{personalLine:privateLine?'private first-person thought':'first-person words'}:{})
   };
   const shapeExample=JSON.stringify(Object.fromEntries(Object.entries(fields).map(([key,description])=>[key,'<'+description+'>'])));
@@ -284,7 +287,12 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
   if(layout?.choice)keys.push('scope');
   if(Object.keys(fields).some(k=>!keys.includes(k)))return {issue:'invalid_shape'};
   if(typeof fields.answer!=='string'||!fields.answer.trim())return {issue:'missing_answer'};
-  const choice=typeof fields.support==='string'?fields.support.trim():'';
+  // Only a known empty shortlist can omit the selection. There is no
+  // possible author or passage in this branch. Retain explicit NONE for
+  // older in-flight writer payloads, but reject every attempted selection.
+  const absent=!Object.hasOwn(fields,'support');
+  const choice=absent&&layout?.noCandidates?'NONE':typeof fields.support==='string'?fields.support.trim():'';
+  if(layout?.noCandidates&&choice!=='NONE')return {issue:'invalid_support'};
   if(!/^(?:[ABC]|NONE)$/u.test(choice))return {issue:'invalid_support'};
   const text=fields.answer.trim().replace(/\r\n?/gu,'\n').replace(/[^\S\n]+/gu,' ').replace(/\n{3,}/gu,'\n\n');
   const payload:Payload={text,support:choice==='NONE'?[]:[choice]};

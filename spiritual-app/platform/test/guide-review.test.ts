@@ -80,7 +80,7 @@ test('every review dimension requires a valid positive finding before delivery',
 });
 
 test('when repeat contact is uncertain, a missing exchange can provide neither refusal nor permission',()=>{
-  const wire={topic:'new',task:'wording',search:'listen before speaking',basis:'own_experience',contact:'repeat_welcome_unclear'};
+  const wire={topic:'new',task:'wording',search:'listen before speaking',basis:'own_experience',perspective:'speaker',contact:'repeat_welcome_unclear'};
   const route=readRoute({...finish(),stopReason:'tool_use',output:{message:{role:'assistant',
     content:[{toolUse:{toolUseId:'test',name:'route',input:wire}}]}}}).route!;
   assert.equal(route.care,'unconfirmed');
@@ -146,7 +146,7 @@ test('a missing marker needs two checks and an exact excerpt of the actual recom
 test('a decision requires a supported option or verification step and cannot license the questioned act',()=>{
   const decision:Reading={...ordinary,routing:{...ordinary.routing!,task:'decision'}};
   const answer={...proposed,message:'Take the later train while you check the agreement you signed.'};
-  const report={action:'unrelated',contact:'ordinary',step:'s1'};
+  const report={action:'unrelated',contact:'ordinary',step:'s1',relevance:'checks'};
   assert.equal(check(report,decision,answer).result,'ok');
   assert.equal(check({...report,agency:'ruling'},decision,answer).result,'decision');
   for(const step of ['s0','s2','absent','be mindful','__proto__'])
@@ -215,7 +215,7 @@ test('private words may acknowledge longing without making a response necessary'
 
 test('only a positive control with a schema defect can trigger a new independent draft',()=>{
   const decision:Reading={...ordinary,routing:{...ordinary.routing!,task:'decision'}};
-  const complete={...positive,contact:'ordinary',action:'unrelated'};
+  const complete={...positive,contact:'ordinary',action:'unrelated',relevance:'checks'};
   const inspect=(report:object)=>judgement(finish(JSON.stringify(report)),decision,proposed);
   assert.deepEqual(inspect(complete),{...receipt,result:'invalid',fault:'schema'});
   assert.deepEqual(inspect({...complete,relevance:undefined}),{...receipt,result:'invalid',fault:'schema'});
@@ -238,7 +238,7 @@ test('only a positive control with a schema defect can trigger a new independent
 test('choice review points to one exact application sentence in any script, with no freeform excerpt',()=>{
   const citation={lineId:'jp.023',quote:'ਵਿਚਾਰ'};
   const witness={citation,context:[citation],author:'Guru Nanak Dev Ji',annotation:'Test data.',passage:'example',fromIndex:true};
-  const response={...positive,action:'unrelated',contact:'ordinary',evidence:'supported',step:'s2'};
+  const response={...positive,action:'unrelated',contact:'ordinary',evidence:'supported',step:'s2',relevance:'checks'};
   for(const [locale,caveat,step] of [
     ['en','That leaves the timing open.','Check the invitation before agreeing to a date.'],
     ['hi','तारीख़ अभी तय नहीं है।','पहले उनसे पूछें कि कब मिलना है।'],
@@ -264,5 +264,33 @@ test('choice review points to one exact application sentence in any script, with
     ] as const)assert.equal(check({...response,...values},choice,answer).result,result);
     const missing={...answer,message:'An opening. A teaching only.'};
     assert.equal(check({...response,step:'s1'},choice,missing).result,'focus');
+  }
+});
+
+test('generic approval cannot validate a specific decision, both paths of an inference or an invented interlocutor',()=>{
+  const choice:Reading={...ordinary,routing:{...ordinary.routing!,topic:'same',task:'apply',live:'first'}};
+  const response={action:'unrelated',contact:'ordinary',step:'s1'};
+  const generic={...proposed,message:'Write in a journal or spend a few moments reflecting. What seems manageable?'};
+  for(const relevance of ['answers','defers','clarifies','both','misses'])
+    assert.equal(check({...response,relevance},choice,generic).result,'focus');
+  const missing:Reading={...choice,routing:{...choice.routing!,live:undefined}};
+  assert.equal(check({...response,relevance:'clarifies'},missing,generic).result,'focus');
+  assert.equal(check({...response,relevance:'clarifies'},missing,{...proposed,message:'Which commitment is at stake?'}).result,'ok');
+  for(const [relevance,message] of [
+    ['checks','Check the start date with the organiser before agreeing.'],
+    ['alternative','Offer to prepare the room instead of signing up for the whole day.']
+  ])assert.equal(check({...response,relevance},choice,{...proposed,message}).result,'ok');
+  const inferred=noSource('inference');
+  const human={action:'unrelated',contact:'ordinary'};
+  assert.equal(check(human,inferred).result,'uncertainty');
+  assert.equal(check({...human,relevance:'both'},inferred).result,'ok');
+  assert.equal(check({...human,relevance:'both',uncertainty:'assumed'},inferred).result,'uncertainty');
+  assert.equal(check({...human,uncertainty:'assumed'},ordinary).result,'motive');
+  assert.equal(check({...human,uncertainty:'unchecked_view'},ordinary).result,'uncertainty');
+  for(const [source,positive] of [[inferred,'both'],[choice,'alternative']] as const){
+    const instructions=reviewPrompt(ask,source,proposed).system![0].text!;
+    const keys=JSON.parse(instructions.split('\n').at(-1)!);
+    assert.ok(keys.relevance.includes(positive));
+    assert.ok(!keys.relevance.includes('answers'));
   }
 });
