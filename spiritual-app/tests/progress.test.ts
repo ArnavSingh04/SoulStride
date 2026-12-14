@@ -35,7 +35,8 @@ test('stable shuffles and read-only guest migration preserve repeat slots and is
     'completions:123':JSON.stringify([{date:'2026-09-01',completedPrayers:{'japji-sahib':true,'jaap-sahib':false}}])};
   const kv={getItem:async(k:string)=>keys[k.replace('@soulstride:','')]??null,setItem:async()=>{throw Error()}};
   const s=await readLocal(kv);
-  a.equal(s.routine.length,2); a.notEqual(s.routine[0].id,s.routine[1].id);
+  a.deepEqual(s.routine.map(x=>x.prayer),['japji-sahib','kirtan-sohila','japji-sahib']);
+  a.notEqual(s.routine[0].id,s.routine[2].id);
   a.equal(s.legacyXp,50); a.deepEqual(await readLocal(kv,'other'),empty);
   a.equal(s.theme,'dark');a.deepEqual(s.log,{'2026-09-01|prior-japji-sahib':'japji-sahib'});
   a.deepEqual(shuffled([1,2,3],90),shuffled([1,2,3],90));

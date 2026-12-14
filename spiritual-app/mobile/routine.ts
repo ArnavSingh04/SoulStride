@@ -9,7 +9,8 @@ export function ordered(list:Occurrence[]){
 // Suggestions apply only while creating a new sitting. A time chosen by the
 // reader belongs to that sitting, even if they then choose a different prayer.
 export function suggestTime(prayer:string, list:Occurrence[]){
-  const preferred=prayer==='rehraas-sahib'?18*60+30:prayer==='sukhmani-sahib'?8*60:prayer==='jaap-sahib'?7*60:6*60+30;
+  const preferred=prayer==='kirtan-sohila'?21*60:prayer==='rehraas-sahib'?18*60+30:
+    prayer==='sukhmani-sahib'?8*60:prayer==='jaap-sahib'?7*60:6*60+30;
   const occupied=new Set(list.map(x=>x.hour*60+x.minute));
   for(let delta=0;delta<1440;delta+=30){
     const at=(preferred+delta)%1440;

@@ -115,7 +115,9 @@ function coverage(){
   assert.equal(sggs.length,60555);
   assert.equal(complete+partial+without,1430);
   const dasam=corpus.lines.filter(line=>line.id.startsWith('dg.'));
-  assert.equal(dasam.length,912);
+  const panthic=corpus.lines.filter(line=>line.id.startsWith('ar.'));
+  assert.equal(dasam.length,965);
+  assert.equal(panthic.length,17);
   const primary=new Map(corpus.lines.map(line=>[line.id,line]));
   const prayers=Object.fromEntries(corpus.prayers.map(p=>{
     const count=p.lineIds.filter(id=>primary.get(id)?.meanings).length;
@@ -133,6 +135,7 @@ function coverage(){
   for(const lang of ['en','hi','pa']){
     assert.equal(published.SGGS.meanings[lang],mapped);
     assert.equal(published.selectedDasam.meanings[lang],dasam.length);
+    assert.equal(published.panthicArdas.meanings[lang],panthic.length);
   }
   const unmapped=[];
   for(const line of sggs){
@@ -146,7 +149,7 @@ function coverage(){
     range.last=line.id;
   }
   assert.deepEqual(unmapped,published.SGGS.unmapped);
-  const layers=selections([...sggs,...dasam]);
+  const layers=selections([...sggs,...dasam,...panthic]);
   return {version:manifest.version,lessons:manifest.catalog.length,blocks,anchors,through100,
     throughGroup:tail.order,closingId:tail.id,total:sggs.length,mapped,unmappedCount:sggs.length-mapped,
     angs:{complete,partial,without},prayers,partialGroups,unmapped,layers};
@@ -171,8 +174,29 @@ async function nativeCache(){
   const api=local('./sources/pages.native.ts');
   set('./sources/pages.ts',api);
   const {initialRows,extend,openingEdges,boundary,maxRows}=local('./mobile/reader/window.ts');
-  const {occurrence,fullTarget,locate,remember,lastAng}=local('./mobile/reading.ts');
+  const {occurrence,fullTarget,locate,remember,lastAng,resume}=local('./mobile/reading.ts');
   const {getAng}=local('./sources/reader.ts');
+  const {corpus}=local('./sources/index.ts');
+  // No cached remote pages yet. The ten named prayers must each open,
+  // traverse and resume in this state, including SGGS and mixed-source rows.
+  let offlinePrayerLinks=0;
+  for(const p of corpus.prayers){
+    let rows=initialRows(occurrence(p.id,0));
+    const list=rows.map(r=>r.at.id);
+    while(!boundary(rows.at(-1),1)){
+      const prior=rows.at(-1).at.index;
+      rows=extend(rows,1);
+      assert.ok(rows.at(-1).at.index>prior,p.id);
+      list.push(...rows.filter(r=>r.at.index>prior).map(r=>r.at.id));
+    }
+    assert.deepEqual(list,p.lineIds);
+    const mid=occurrence(p.id,Math.floor(list.length/2),false,'fixture');
+    const state=remember({positions:{}},mid);
+    assert.deepEqual(fullTarget(resume(state,p.id,false,'fixture')),mid);
+    offlinePrayerLinks+=list.length;
+  }
+  assert.equal(calls,0);
+  assert.equal(offlinePrayerLinks,4092);
   assert.equal(getAng(14).length,0);
   const anchor=occurrence('ang:13',getAng(13).length-1);
   const start=initialRows(anchor);
@@ -227,7 +251,7 @@ async function nativeCache(){
   await api.ensureAng(1430);
   await turn();
   assert.equal(fullTarget(from).id,'sg.1430.CUSP');
-  return {edges,movements,bounded,calls,failures,windowWidth,requestedFixtureBlocks:requests.size};
+  return {edges,movements,bounded,calls,failures,windowWidth,offlinePrayerLinks,requestedFixtureBlocks:requests.size};
 }
 
 if(process.argv[2]==='--fixture'){

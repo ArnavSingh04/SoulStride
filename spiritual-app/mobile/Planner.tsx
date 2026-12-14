@@ -4,7 +4,7 @@ import {DateTimePickerAndroid} from '@react-native-community/datetimepicker';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {randomUUID} from 'expo-crypto';
 import {corpus} from '../sources';
-import {searchKey} from '../sources/reader';
+import {nameMatches} from '../sources/reader';
 import {Button,Chip,T,useUI} from './ui';
 import {allowReminders} from './reminders';
 import {active,clock,groupOf,key,minutesBefore,newSitting,suggestTime,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
@@ -92,7 +92,7 @@ function Editor({s,save,initial,exit}:{s:State;save:Save;initial:Slot;exit:()=>v
     <View style={{flex:fontScale>1.45?undefined:1}}><Button id="save-slot" label={saveLabel} icon="checkmark" disabled={!slot.weekdays.length||busy} action={()=>void commit()}/></View>
   </View>;
   if(panel==='prayer'){
-    const filtered=corpus.prayers.filter(prayer=>Object.values(prayer.title).some(name=>searchKey(name).includes(searchKey(query))));
+    const filtered=corpus.prayers.filter(prayer=>prayer.complete&&nameMatches(prayer,query));
     return <Sheet title={label} back close={back} expanded>
       <View style={{paddingHorizontal:16,paddingBottom:10}}><Field testID="paath-filter" value={query}
         accessibilityLabel={label} placeholder={t('Search paaths','पाठ खोजें','ਪਾਠ ਲੱਭੋ')} onChangeText={type}/></View>

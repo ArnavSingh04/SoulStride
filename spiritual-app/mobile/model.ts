@@ -1,4 +1,5 @@
 import {locales,stages,type Locale,type Objective,type Profile,type ProgressEvent,type Stage} from '../shared/v1';
+import {prayerIds} from '../sources/prayers';
 
 import {migrateReading} from './layers';
 export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number;
@@ -114,19 +115,18 @@ export async function readLocal(kv:KV,scope='guest'){
     return value?JSON.parse(value):{};
   };
   const [prefs,old,account,progress,history]=await Promise.all(['prayer-preferences','routine','user-profile','progress','completions'].map(legacy));
-  const available=new Set(['japji-sahib','jaap-sahib','sukhmani-sahib','rehraas-sahib']);
   // Legacy completion was per prayer. Preserve one entry, never credit every repeat slot.
   const log:State['log']={};
   if(Array.isArray(history))for(const item of history){
     if(!/^\d{4}-\d{2}-\d{2}$/.test(item?.date))continue;
     for(const [prayer,done] of Object.entries(item.completedPrayers??{})){
-      if(done===true&&available.has(prayer))log[item.date+'|prior-'+prayer]=prayer;
+      if(done===true&&prayerIds.has(prayer))log[item.date+'|prior-'+prayer]=prayer;
     }
   }
   const routine:Occurrence[]=[];
   for(const [i,slot] of (old.slots??[]).entries()){
     for(const [j,prayer] of (slot.prayerIds??[]).entries()){
-      if(!available.has(prayer))continue;
+      if(!prayerIds.has(prayer))continue;
       routine.push({id:'legacy-'+i+'-'+j,prayer,hour:slot.reminder?.hour??7,minute:slot.reminder?.minute??0,
         weekdays:[1,2,3,4,5,6,7],remind:!!slot.reminder?.enabled});
     }

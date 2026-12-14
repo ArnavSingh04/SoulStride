@@ -1,17 +1,18 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {ActivityIndicator,FlatList,Keyboard,View} from 'react-native';
 import {corpus} from '../../sources';
-import {compositions,getAng,lineById,searchKey} from '../../sources/reader';
+import {compositions,getAng,lineById,nameMatches} from '../../sources/reader';
 import {ensureAng,searchCorpus} from '../../sources/pages';
 import type {Line} from '../../shared/v1';
 import {resolveLayers} from '../layers';
-import {angLabel,firstAng,japjiStart,lookup,occurrence,pageOf,positionLabel,prayerTitle,ref,sectionName,type Target} from '../reading';
+import {angLabel,firstAng,japjiStart,lookup,occurrence,pageOf,positionLabel,prayerHits,prayerTitle,ref,sectionName,titleFor,type Target} from '../reading';
 import type {State} from '../model';
 import {Chip,T,useUI} from '../ui';
 import {Field,Item,Sheet,Tool} from './controls';
 import {jumpTo,numericQuery,range,type JumpMode} from './search';
 
 type Result={id:string;label:string;detail?:string;pick:()=>void};
+type Hit={line:Line;place?:Target};
 type Props={s:State;at?:Target;select:(target:Target)=>void;close:()=>void};
 const hitLimit=24;
 export function SearchSheet({s,at,select,close}:Props){
@@ -23,7 +24,7 @@ export function SearchSheet({s,at,select,close}:Props){
   const [initials,toggle]=useState(false);
   const [busy,wait]=useState(false);
   const [error,warn]=useState('');
-  const [results,show]=useState<Line[]>();
+  const [results,show]=useState<Hit[]>();
   const revision=useRef(0);
   useEffect(()=>()=>{revision.current++},[]);
   const numeric=numericQuery(query,mode);
@@ -36,11 +37,8 @@ export function SearchSheet({s,at,select,close}:Props){
   const first=t('First letters','पहले अक्षर','ਪਹਿਲੇ ਅੱਖਰ');
   const fromStart=t('From beginning','शुरू से','ਸ਼ੁਰੂ ਤੋਂ');
   const end=t('Closing salok','अंतिम सलोक','ਅੰਤਲਾ ਸਲੋਕ');
-  const names=useMemo(()=>{
-    const q=searchKey(query);
-    return compositions.filter(c=>!initials&&(!at||c.id.startsWith('section.'))&&
-      Object.values(c.title).some(name=>searchKey(name).includes(q)));
-  },[query,initials,at]);
+  const names=useMemo(()=>compositions.filter(c=>!initials&&(!at||c.id.startsWith('section.'))&&
+    nameMatches(c,query)),[query,initials,at]);
   const reset=()=>{revision.current++;wait(false);show(undefined);warn('')};
   const finish=(target?:Target)=>{
     if(!target){warn(missing);return}
@@ -78,7 +76,7 @@ export function SearchSheet({s,at,select,close}:Props){
       return finish(jump.target);
     }
     if(all&&!initials){
-      const exact=names.find(c=>Object.values(c.title).some(name=>searchKey(name)===searchKey(query)));
+      const exact=names.find(c=>nameMatches(c,query,true));
       if(exact){
         const a=firstAng(exact.id);
         if(exact.id.startsWith('section.')&&a)return goAng(a,exact.id.slice(8));
@@ -88,18 +86,31 @@ export function SearchSheet({s,at,select,close}:Props){
     void perform(async stale=>{
       if(prayer){
         const found=await lookup(query,initials,stale,hitLimit,prayer.id);
-        if(!stale())show(found);
+        if(!stale())show(found.map(line=>({line})));
         return;
       }
-      const ids=await searchCorpus(query.trim(),initials,hitLimit);
+      const local:Hit[]=at?[]:(await prayerHits(query,initials,stale,hitLimit))
+        .map(place=>({line:lineById(place.id)!,place}));
       if(stale())return;
-      const lines:Line[]=[];
-      for(const id of [...new Set(ids)]){
-        const line=lineById(id);
-        if(line)lines.push(line);
+      const lines:Hit[]=[];
+      try{
+        const ids=await searchCorpus(query.trim(),initials,hitLimit);
+        if(stale())return;
+        for(const id of [...new Set(ids)]){
+          const line=lineById(id);
+          if(line)lines.push({line});
+        }
+        if(ids.length&&!lines.length)throw Error('Source unavailable');
+      }catch(err){
+        if(stale())return;
+        if(!local.length)throw err;
+        warn(t('Showing prayers on this device. Full Granth search is unavailable.',
+          'फ़ोन पर मौजूद पाठ दिख रहे हैं। अभी पूरे ग्रंथ में खोज नहीं हो सकी।',
+          'ਫ਼ੋਨ ਉੱਤੇ ਮੌਜੂਦ ਪਾਠ ਦਿਖਾਏ ਹਨ। ਇਸ ਵੇਲੇ ਪੂਰੇ ਗ੍ਰੰਥ ਵਿੱਚ ਖੋਜ ਨਹੀਂ ਹੋ ਸਕੀ।'));
       }
-      if(ids.length&&!lines.length)throw Error('Source unavailable');
-      show(lines);
+      // Reserve room for both the full SGGS and the named prayer contexts.
+      const first=lines.slice(0,Math.max(hitLimit-local.length,hitLimit/2));
+      show([...first,...local,...lines.slice(first.length)].slice(0,hitLimit));
     });
   };
   const data:Result[]=[];
@@ -108,11 +119,13 @@ export function SearchSheet({s,at,select,close}:Props){
     const where=target?(numeric.mode==='line'?range(at,'line',lang).split(' ')[0]+' '+numeric.n:positionLabel(target,lang)):angLabel(numeric.n,lang);
     data.push({id:'go-line',label:t('Go to','यहाँ जाएँ','ਇੱਥੇ ਜਾਓ')+' · '+where,pick:run});
   }else if(!numeric&&!busy&&results){
-    for(const line of results){
+    for(const {line,place} of results){
       const visible=resolveLayers(line,s).find(l=>l.kind!=='fallback');
       const n=prayer?.lineIds.indexOf(line.id);
-      const detail=n!==undefined&&n>=0?ref(line,lang)+' · '+(n+1)+' / '+prayer!.lineIds.length:ref(line,lang);
-      data.push({id:'hit-'+line.id,label:visible?.text??detail,detail:visible?detail:undefined,pick:()=>goLine(line)});
+      const detail=place?[titleFor(place,lang),positionLabel(place,lang),ref(line,lang)].join(' · '):
+        n!==undefined&&n>=0?ref(line,lang)+' · '+(n+1)+' / '+prayer!.lineIds.length:ref(line,lang);
+      data.push({id:'hit-'+(place?place.seq+'-':'')+line.id,label:visible?.text??detail,detail:visible?detail:undefined,
+        pick:()=>place?finish(place):goLine(line)});
     }
   }else if(!numeric&&!busy&&all){
     if(at&&pageOf(at.seq)&&!query)data.push({id:'from-start',label:fromStart,detail:angLabel(1,lang),pick:()=>goAng(1)});

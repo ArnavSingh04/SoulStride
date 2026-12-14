@@ -144,6 +144,7 @@ export function markedTarget(s:State,id:string):Target|undefined{
 }
 export function ref(line:Line,l:Locale){
   if(line.ang)return angLabel(line.ang,l);
+  if(line.edition==='ss-nthb-1')return text(l,'Panthic Ardas','पंथक अरदास','ਪੰਥਕ ਅਰਦਾਸ');
   const page=lineById(line.id)?.sourcePage;
   return text(l,'Dasam Granth','दसम ग्रंथ','ਦਸਮ ਗ੍ਰੰਥ')+(page?' · '+page:'');
 }
@@ -157,7 +158,7 @@ export function titleFor(at:Target,l:Locale){
   if(prayer)return prayerTitle(prayer,l);
   if(pageOf(at.seq))return granthLabel(l);
   if(at.id.startsWith('jp.'))return corpus.prayers[0].title[l];
-  if(at.id.startsWith('dg.')){
+  if(at.id.startsWith('dg.')||at.id.startsWith('ar.')){
     const owner=corpus.prayers.find(p=>p.lineIds.includes(at.id));
     return owner?prayerTitle(owner,l):text(l,'Dasam Granth','दसम ग्रंथ','ਦਸਮ ਗ੍ਰੰਥ');
   }
@@ -181,16 +182,21 @@ export function divisionStarts(seq:string){
   if(prayer)prayer.lineIds.forEach((id,i)=>{
     const line=lineById(id);
     if(!line||!i)return;
-    if(seq==='jaap-sahib'&&/॥[੦-੯]+॥$/.test(line.original)&&i+1<prayer.lineIds.length)indexes.push(i+1);
+    if(['jaap-sahib','anand-sahib','chaupai-sahib','tav-prasad-savaiye'].includes(seq)&&
+       /॥[੦-੯]+॥$/.test(line.original)&&i+1<prayer.lineIds.length)indexes.push(i+1);
     if(seq==='sukhmani-sahib'&&i>1&&line.original==='ਸਲੋਕੁ ॥')indexes.push(i);
-    if(seq==='rehraas-sahib'&&line.groupId!==lineById(prayer.lineIds[i-1])?.groupId)indexes.push(i);
+    if(['rehraas-sahib','kirtan-sohila','shabad-hazare'].includes(seq)&&
+       line.groupId!==lineById(prayer.lineIds[i-1])?.groupId)indexes.push(i);
+    if(seq==='ardas'&&line.edition!==lineById(prayer.lineIds[i-1])?.edition)indexes.push(i);
   });
   sections.set(seq,indexes);
   return indexes;
 }
 export function sectionName(seq:string,l:Locale){
   return seq==='sukhmani-sahib'?text(l,'Ashtpadi','अष्टपदी','ਅਸਟਪਦੀ'):
-    seq==='jaap-sahib'?text(l,'Stanza','छंद','ਛੰਦ'):text(l,'Part','भाग','ਭਾਗ');
+    seq==='anand-sahib'?text(l,'Pauri','पौड़ी','ਪਉੜੀ'):
+    seq==='kirtan-sohila'||seq==='shabad-hazare'?text(l,'Shabad','शबद','ਸ਼ਬਦ'):
+    seq==='jaap-sahib'||seq==='tav-prasad-savaiye'?text(l,'Stanza','छंद','ਛੰਦ'):text(l,'Part','भाग','ਭਾਗ');
 }
 export function positionLabel(at:Target,l:Locale){
   if(pageOf(at.seq))return angLabel(pageOf(at.seq)!,l);
@@ -249,4 +255,29 @@ export async function lookup(raw:string,initials:boolean,stopped:()=>boolean,lim
     if(!stopped()&&items.length<limit)for(const line of corpus.lines)if(!line.ang)consider(line);
   }
   return stopped()?[]:items.slice(0,limit);
+}
+
+// One source occurrence can belong to two named prayers. Offer both contexts
+// explicitly instead of jumping to whichever prayer appears first in the list.
+export async function prayerHits(raw:string,initials:boolean,stopped:()=>boolean,limit=24){
+  if(!searchKey(raw)||!Number.isInteger(limit)||limit<1||stopped())return [];
+  const perPrayer:Target[][]=[];
+  for(const prayer of corpus.prayers){
+    const lines=await lookup(raw,initials,stopped,limit,prayer.id);
+    if(stopped())return [];
+    perPrayer.push(lines.map(line=>occurrence(prayer.id,prayer.lineIds.indexOf(line.id))!));
+  }
+  // A frequent phrase in a long prayer should not hide the shorter ones.
+  const result:Target[]=[];
+  for(let i=0;i<limit;i++){
+    let found=false;
+    for(const list of perPrayer){
+      if(!list[i])continue;
+      result.push(list[i]);
+      if(result.length===limit)return result;
+      found=true;
+    }
+    if(!found)break;
+  }
+  return result;
 }

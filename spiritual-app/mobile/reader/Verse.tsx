@@ -3,6 +3,7 @@ import {Pressable,ScrollView,Text,View} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {corpus} from '../../sources';
 import {authorName} from '../../sources/titles';
+import {prayerCatalog} from '../../sources/prayers';
 import {availability,resolveLayers} from '../layers';
 import type {State} from '../model';
 import {lineLabel,marker,pageOf,positionLabel,ref,titleFor} from '../reading';
@@ -21,6 +22,11 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
   const reference=ref(line,lang);
   const credit=authorName(line.author,lang);
   const edition=corpus.editions.find(e=>e.id===line.edition);
+  const prayer=prayerCatalog.find(entry=>entry.id===at.seq);
+  const sequence=prayer?.key==='BNCP'?t('Benti Chaupai','बेनती चौपई','ਬੇਨਤੀ ਚੌਪਈ'):
+    prayer?.key==='TPSS'?t('Sravag Sudh','स्रावग सुध','ਸ੍ਰਾਵਗ ਸੁਧ'):
+    prayer?.key==='ANND'?t('Full Anand · 40 pauris','पूरा आनंद · 40 पौड़ियाँ','ਪੂਰਾ ਅਨੰਦ · 40 ਪਉੜੀਆਂ'):
+    prayer?.key==='ARDS'?t('Dasam opening and Panthic prayer','दसम की आरंभिक पौड़ी और पंथक अरदास','ਦਸਮ ਦੀ ਪਹਿਲੀ ਪਉੜੀ ਤੇ ਪੰਥਕ ਅਰਦਾਸ'):'';
   const titles={
     original:t('Original','मूल पाठ','ਮੂਲ ਪਾਠ'),roman:t('Roman pronunciation','रोमन उच्चारण','ਰੋਮਨ ਉਚਾਰਨ'),
     devanagari:t('Devanagari pronunciation','देवनागरी उच्चारण','ਦੇਵਨਾਗਰੀ ਉਚਾਰਨ'),
@@ -40,7 +46,7 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
       {info.noNote&&<T size={14} color={p.soft}>{t('There’s no reading note for this line yet.','इस पंक्ति का सरल भाव अभी नहीं है।','ਇਸ ਪੰਕਤੀ ਦਾ ਸੌਖਾ ਭਾਵ ਹਾਲੇ ਨਹੀਂ ਹੈ।')}</T>}
       {info.noTranslation&&<T size={14} color={p.soft}>{t('No historical translation is available for this line in your selected language.','चुनी भाषा में इस पंक्ति का ऐतिहासिक अनुवाद उपलब्ध नहीं है।','ਚੁਣੀ ਭਾਸ਼ਾ ਵਿਚ ਇਸ ਪੰਕਤੀ ਦਾ ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ ਨਹੀਂ ਮਿਲਿਆ।')}</T>}
       {credit?<T heavy>{credit}</T>:null}
-      {edition&&<T color={p.soft} size={14}>{edition.source}</T>}
+      {edition&&<T color={p.soft} size={14}>{[edition.source,prayer?.key,sequence].filter(Boolean).join(' · ')}</T>}
       {at.seq==='rehraas-sahib'&&<T size={14} color={p.soft}>{t('Shabad OS Rehras Sahib (S.). Your family’s order may differ.',
         'Shabad OS रहरास साहिब (स.)। आपके परिवार का क्रम अलग हो सकता है।',
         'Shabad OS ਰਹਰਾਸਿ ਸਾਹਿਬ (ਸ.)। ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਦਾ ਕ੍ਰਮ ਵੱਖਰਾ ਹੋ ਸਕਦਾ ਹੈ।')}</T>}

@@ -16,6 +16,7 @@ type Props={s:State;open:Open;openAa:()=>void;onLive:()=>void};
 export function Library({s,open,openAa,onLive}:Props){
   const {lang,t,p,read}=useUI();
   const [panel,show]=useState<'search'|'bookmarks'>();
+  const [expanded,expand]=useState(false);
   const {fontScale,width}=useWindowDimensions();
   const start=t('From beginning','शुरू से','ਸ਼ੁਰੂ ਤੋਂ');
   const again=t('Resume','आगे पढ़ें','ਅੱਗੇ ਪੜ੍ਹੋ');
@@ -24,6 +25,10 @@ export function Library({s,open,openAa,onLive}:Props){
   const search=t('Find a passage','अंश खोजें','ਅੰਸ਼ ਲੱਭੋ');
   const options=t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ');
   const saved=lastTarget(s),ang=lastAng(s);
+  const prayers=corpus.prayers.filter(prayer=>prayer.complete);
+  const extra=prayers.length-4;
+  const toggle=expanded?t('Show fewer','कम दिखाएँ','ਘੱਟ ਦਿਖਾਓ'):
+    t('More prayers','और पाठ','ਹੋਰ ਪਾਠ')+' · '+extra;
   const select=(target:Target)=>{show(undefined);open(target)};
   const stacked=width/fontScale<282;
   return <View style={{flex:1}}>
@@ -40,7 +45,7 @@ export function Library({s,open,openAa,onLive}:Props){
       <View style={{paddingHorizontal:16,paddingTop:10,paddingBottom:4}}>
         <T size={14} heavy color={p.action}>{t('Daily prayers','नित्य पाठ','ਨਿੱਤ ਦੇ ਪਾਠ')}</T>
       </View>
-      {corpus.prayers.filter(prayer=>prayer.complete).map(prayer=>{
+      {prayers.slice(0,expanded?prayers.length:4).map(prayer=>{
         const savedPrayer=s.positions[prayer.id]&&resume(s,prayer.id);
         const more=savedPrayer&&(savedPrayer.index||savedPrayer.offset)?savedPrayer:undefined;
         const title=prayerTitle(prayer,lang);
@@ -65,6 +70,13 @@ export function Library({s,open,openAa,onLive}:Props){
           <Divider/>
         </View>;
       })}
+      {extra>0&&<Pressable testID="more-prayers" onPress={()=>expand(!expanded)}
+        accessibilityRole="button" accessibilityLabel={toggle} accessibilityState={{expanded}}
+        style={({pressed})=>({minHeight:48,paddingHorizontal:16,paddingVertical:8,flexDirection:'row',gap:6,
+          alignItems:'center',backgroundColor:pressed?p.mint:'transparent'})}>
+        <T size={15} heavy color={p.action} style={{flexShrink:1}}>{toggle}</T>
+        <Ionicons name={expanded?'chevron-up':'chevron-down'} size={18} color={p.action}/>
+      </Pressable>}
       <View style={{height:8}}/>
       <Item id="granth" icon="library-outline" label={granthLabel(lang)} detail={ang?again+' · '+positionLabel(ang,lang):
         t('1,430 Angs','1,430 अंग','1,430 ਅੰਗ')} onPress={()=>open(ang??occurrence('ang:1',0))}/>

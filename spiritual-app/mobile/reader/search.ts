@@ -10,7 +10,7 @@ export function inputNumber(raw:string){
 export function numericQuery(raw:string,mode:JumpMode){
   const q=inputNumber(raw).toLowerCase();
   if(/^\d+$/.test(q))return {mode,n:Number(q)};
-  const found=/^(ang|अंग|ਅੰਗ|line|पंक्ति|ਪੰਕਤੀ|pauri|पौड़ी|ਪਉੜੀ|part|भाग|ਭਾਗ|ashtpadi|ਅਸਟਪਦੀ|अष्टपदी|stanza|छंद|ਛੰਦ)\s*(\d+)$/u.exec(q);
+  const found=/^(ang|अंग|ਅੰਗ|line|पंक्ति|ਪੰਕਤੀ|pauri|पौड़ी|ਪਉੜੀ|shabad|शबद|ਸ਼ਬਦ|ਸ਼ਬਦ|part|भाग|ਭਾਗ|ashtpadi|ਅਸਟਪਦੀ|अष्टपदी|stanza|छंद|ਛੰਦ)\s*(\d+)$/u.exec(q);
   if(!found)return;
   const kind:JumpMode=['ang','अंग','ਅੰਗ'].includes(found[1])?'ang':
     ['line','पंक्ति','ਪੰਕਤੀ'].includes(found[1])?'line':'division';
