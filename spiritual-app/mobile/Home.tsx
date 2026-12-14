@@ -16,7 +16,7 @@ import {Divider,Tool} from './reader/controls';
 import {T,useUI,type Icon} from './ui';
 
 export type Tab='home'|'learn'|'reader'|'routine'|'guide';
-export type HomeProps={s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;readToday:(lineId:string)=>void;
+export type HomeProps={revision?:string;s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;readToday:(lineId:string)=>void;
   jump:(tab:Tab)=>void;study:(plan:Plan)=>void;live:()=>void};
 function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;detail:string;id:string;action:()=>void;hint?:string}){
   const {p}=useUI();
@@ -33,7 +33,7 @@ function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;det
     <Ionicons name="chevron-forward" size={17} color={p.soft}/>
   </Pressable>;
 }
-export function Home({s,entries,now,settings,open,readToday,jump,study,live}:HomeProps){
+export function Home({s,entries,now,settings,open,readToday,jump,study,live,revision}:HomeProps){
   const {p,t,lang,next,settings:config}=useUI();
   const {width,height,fontScale}=useWindowDimensions();
   const short=height/fontScale<528;
@@ -62,7 +62,7 @@ export function Home({s,entries,now,settings,open,readToday,jump,study,live}:Hom
   const section=plan.review?t('Time to revisit','दोहराएँ','ਦੁਹਰਾਓ'):first?t('Your first story','आपकी पहली कहानी','ਤੁਹਾਡੀ ਪਹਿਲੀ ਕਹਾਣੀ'):
     plan.again?t('Read again','फिर पढ़ें','ਫੇਰ ਪੜ੍ਹੋ'):t('Continue learning','सीखना जारी रखें','ਅੱਗੇ ਸਿੱਖੋ');
   const action=plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):first?t('Start lesson','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):next;
-  const number=resumeNumber(s,plan);
+  const number=resumeNumber(s,plan,revision);
   const detail=number?t('Step ','चरण ','ਕਦਮ ')+number:e.chapter[lang];
   const lesson=<Pressable accessibilityRole="button" testID="continue" accessibilityLabel={[section,title,detail,action].join('. ')}
     onPress={()=>study(plan)} style={({pressed})=>({padding:short?12:15,borderRadius:22,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>

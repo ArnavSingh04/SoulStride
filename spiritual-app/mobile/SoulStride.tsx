@@ -21,6 +21,7 @@ import {Learn} from './Learn';
 import {startStory,type Plan} from './learning';
 import {AaSheet} from './Controls';
 import {Home,type Tab} from './Home';
+import {dailyTarget} from './daily';
 import {Live} from './live/Live';
 import {audio} from './live/native';
 import {linkEntry} from './pathProbe';
@@ -76,7 +77,7 @@ function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
   </View>;
   return bar;
 }
-type Route={kind:'line';target:Target}|{kind:'lesson';entry:Entry}|{kind:'settings'|'live'};
+type Route={kind:'line';target:Target;temporary?:boolean}|{kind:'lesson';entry:Entry}|{kind:'settings'|'live'};
 function Screen({visible,children}:{visible:boolean;children:ReactNode}){
   const {p}=useUI();
   return <View style={[StyleSheet.absoluteFill,{backgroundColor:p.paper,opacity:visible?1:0}]}
@@ -146,6 +147,11 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     if(await save(remember(s,target)))push({kind:'line',target});
     entering.current=false;
   };
+  const readToday=(lineId:string)=>{
+    const target=dailyTarget(lineId);
+    if(!target){error(true);return}
+    push({kind:'line',target,temporary:true});
+  };
   reminder.current=id=>{
     const slot=s.routine.find(o=>o.id===id);
     if(slot){sheet(false);open(resume(s,slot.prayer,false,slot.id))}
@@ -162,7 +168,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
   const openAa=()=>sheet(true);
   const body=(key:Tab,visible:boolean)=>{
     switch(key){
-      case 'home':return <Home s={s} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
+      case 'home':return <Home s={s} readToday={readToday} revision={course.version} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
       case 'reader':return <Library s={s} open={open} openAa={openAa} onLive={live}/>;
       case 'routine':return <Routine s={s} save={save} open={open} denied={denied}/>;
       case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>open(locate(e.lineIds[0]))}/>;
@@ -172,7 +178,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
   const overlay=(page:Route,active:boolean)=>{
     switch(page.kind){
       case 'settings':return <Settings device={device} back={pop} openAa={openAa} routine={()=>jump('routine')} live={live}/>;
-      case 'line':return <Reading s={s} save={save} open={open} at={page.target} correct={pop} openAa={openAa}/>;
+      case 'line':return <Reading temporary={page.temporary} s={s} save={save} open={open} at={page.target} correct={pop} openAa={openAa}/>;
       case 'lesson':return <Lesson s={s} entry={page.entry} course={course} save={save} close={pop} complete={()=>jump('learn')}
         read={id=>open(locate(id))} openAa={openAa}/>;
       case 'live':return <Live s={s} save={save} open={open} openAa={openAa} close={pop} active={active}/>;

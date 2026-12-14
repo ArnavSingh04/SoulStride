@@ -16,7 +16,7 @@ import {LineDetails} from './Verse';
 import {SearchSheet} from './SearchSheet';
 import {rowKey,type ReadRow} from './window';
 
-type Props={s:State;save:(s:State)=>Promise<boolean>;open:Open;at:Target;correct:()=>void;openAa:()=>void};
+type Props={temporary?:boolean;s:State;save:(s:State)=>Promise<boolean>;open:Open;at:Target;correct:()=>void;openAa:()=>void};
 function targetAng(at:Target){
   if(corpus.prayers.some(p=>p.id===at.seq))return;
   return pageOf(at.seq)??angOf(at.id);
@@ -25,7 +25,7 @@ function targetAng(at:Target){
 // Capture the current measured row independently of React's screen state.
 // Persist progress at rest or on background. Never replace a newer preference,
 // navigation or bookmark write with a stale timer's snapshot.
-function useAnchor(s:State,save:Props['save'],start:Target){
+function useAnchor(s:State,save:Props['save'],start:Target,temporary=false){
   const current=useRef(start);
   const latest=useRef({s,save});
   latest.current={s,save};
@@ -63,10 +63,10 @@ function useAnchor(s:State,save:Props['save'],start:Target){
         (pageOf(old.seq)&&lineById(old.id)?.sectionId!==lineById(next.id)?.sectionId))refreshHeader();
     }else if(Math.abs((old.offset??0)-(next.offset??0))<0.001)return;
     current.current=next;
-    if(completed.current)return;
+    if(completed.current||temporary)return;
     pending.current=next;
     if(timer.current===undefined)timer.current=setTimeout(flush,300);
-  },[flush]);
+  },[flush,temporary]);
   useEffect(()=>{
     mounted.current=true;
     const sub=AppState.addEventListener('change',state=>{if(state!=='active')flush()});
@@ -74,10 +74,10 @@ function useAnchor(s:State,save:Props['save'],start:Target){
   },[flush]);
   return {current,visible:current.current,move,flush,cancel,completed};
 }
-function Loaded({s,save,at,correct,openAa,select,highlight}:Props&{select:(target:Target)=>void;highlight:boolean}){
+function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{select:(target:Target)=>void;highlight:boolean}){
   const {t,p,lang,back}=useUI();
   const {width,fontScale}=useWindowDimensions();
-  const {current,visible,move,flush,cancel,completed}=useAnchor(s,save,at);
+  const {current,visible,move,flush,cancel,completed}=useAnchor(s,save,at,temporary);
   const [search,find]=useState(false);
   const [detail,show]=useState<ReadRow>();
   const [feedback,warn]=useState(false);
@@ -96,13 +96,13 @@ function Loaded({s,save,at,correct,openAa,select,highlight}:Props&{select:(targe
   const options=t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ');
   const book=saved?t('Remove bookmark','बुकमार्क हटाएँ','ਨਿਸ਼ਾਨ ਹਟਾਓ'):t('Bookmark this line','पंक्ति सहेजें','ਪੰਕਤੀ ਸੰਭਾਲੋ');
   const searchLabel=t('Search or jump','खोजें या जाएँ','ਖੋਜੋ ਜਾਂ ਅੱਗੇ ਜਾਓ');
-  const slot=s.routine.find(x=>x.id===at.occurrence&&x.prayer===at.seq);
+  const slot=temporary?undefined:s.routine.find(x=>x.id===at.occurrence&&x.prayer===at.seq);
   const now=new Date();
   const done=!!slot&&!!s.log[key(slot.id,now)];
   const mark=async(target:Target)=>{
     const removing=s.bookmarks.includes(target.id);
     cancel();
-    const state=completed.current?s:remember(s,current.current);
+    const state=completed.current||temporary?s:remember(s,current.current);
     const ok=await save(bookmark(state,target));
     warn(!ok);
     if(ok){
@@ -186,14 +186,14 @@ function Session(props:Props){
     return ()=>{stale=true};
   },[a,destination,revision,target]);
   const select=async(next:Target)=>{
-    if(await save(remember(s,next))){
+    if(props.temporary||await save(remember(s,next))){
       fail(false);
       find(false);
       setRoute({target:next,serial:serial+1,destination:loaded(next)});
     }
   };
   if(destination)return <Loaded {...props} key={serial} at={destination} select={select}
-    highlight={!!target.live||target.seq.startsWith('source:')||!!serial}/>;
+    highlight={!!props.temporary||!!target.live||target.seq.startsWith('source:')||!!serial}/>;
   return <View style={{flex:1}}>
     <View style={{alignItems:'flex-start',paddingHorizontal:6}}><Tool icon="arrow-back" label={back} onPress={correct}/></View>
     <View style={{padding:20,gap:12,flex:1,justifyContent:'center'}}>
