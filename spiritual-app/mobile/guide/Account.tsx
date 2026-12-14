@@ -17,6 +17,8 @@ export function Notice({code}:{code:Fault}){
     blocked:t('Online questions are off for this profile.','इस प्रोफ़ाइल के लिए ऑनलाइन सवाल बंद हैं।','ਇਸ ਪ੍ਰੋਫ਼ਾਈਲ ਲਈ ਆਨਲਾਈਨ ਸਵਾਲ ਬੰਦ ਹਨ।'),
     conflict:t('That session has changed. Start a new conversation.','यह सत्र बदल गया है। नई बातचीत शुरू करें।','ਇਹ ਸੈਸ਼ਨ ਬਦਲ ਗਿਆ ਹੈ। ਨਵੀਂ ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ।'),
     storage:t('Couldn’t save on this device. Please try again.','सहेज नहीं पाए। फिर कोशिश करें।','ਸੰਭਾਲ ਨਹੀਂ ਸਕੇ। ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।'),
+    reference:t('The reference didn’t load. Check your connection and try opening it again. Your question won’t be sent again.','संदर्भ नहीं खुला। इंटरनेट जाँचकर इसे फिर खोलें। सवाल दोबारा नहीं भेजा जाएगा।','ਹਵਾਲਾ ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ। ਇੰਟਰਨੈੱਟ ਵੇਖ ਕੇ ਫੇਰ ਖੋਲ੍ਹੋ। ਸਵਾਲ ਦੁਬਾਰਾ ਨਹੀਂ ਭੇਜਿਆ ਜਾਵੇਗਾ।'),
+    question:t('This exchange couldn’t be checked. Please try a new question.','बातचीत की जाँच नहीं हो पाई। नया सवाल पूछें।','ਗੱਲਬਾਤ ਦੀ ਪੜਤਾਲ ਨਹੀਂ ਹੋ ਸਕੀ। ਨਵਾਂ ਸਵਾਲ ਪੁੱਛੋ।'),
     mismatch:t('I couldn’t verify the passage, so I’ve held back that answer.','अंश की जाँच नहीं हो पाई। जवाब रोक दिया गया है।','ਅੰਸ਼ ਦੀ ਪੜਤਾਲ ਨਹੀਂ ਹੋਈ। ਜਵਾਬ ਰੋਕ ਦਿੱਤਾ ਹੈ।'),
     timeout:t('The reply took too long. You can try again.','जवाब में देर हो गई। फिर कोशिश करें।','ਦੇਰ ਹੋ ਗਈ। ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।'),
     rate:t('Please wait a minute before trying again.','एक मिनट बाद कोशिश करें।','ਇੱਕ ਮਿੰਟ ਬਾਅਦ ਕੋਸ਼ਿਸ਼ ਕਰੋ।')

@@ -1,6 +1,7 @@
 import { eligible, type Budget, type GuideRequest, type Line, type ProgressEvent } from '../../shared/v1';
 import type {Repeat} from '../model';
 import {ensureAng} from '../../sources/pages';
+import {active} from './conversation';
 import {apiBase,baseAddress} from '../endpoint';
 import { corpus } from '../../sources';
 import { lineById, searchKey, searchLines } from '../../sources/reader';
@@ -8,7 +9,7 @@ import { lineById, searchKey, searchLines } from '../../sources/reader';
 export type Session = {subject:string; token:string; expiresAt:string; managed:boolean; cloud:boolean};
 export type Scope = 'sggs' | 'japji';
 export type Turn = {question:string; message:string; lines:Line[]; uncertain:boolean};
-export type Fault = 'offline'|'unavailable'|'timeout'|'expired'|'rate'|'limit'|'conflict'|'invalid'|'blocked'|'mismatch'|'storage';
+export type Fault = 'offline'|'unavailable'|'timeout'|'expired'|'rate'|'limit'|'conflict'|'invalid'|'blocked'|'mismatch'|'storage'|'reference'|'question';
 
 export class GuideError extends Error {
   constructor(readonly code:Fault){super(code)}
@@ -72,7 +73,9 @@ export function reply(v:unknown,question:string,scope:Scope) {
   return {turn:{question,message:v.message,lines,uncertain:v.status==='uncertain'},budget:usage} as const;
 }
 
-export function makeClient(base:string,transport:typeof fetch) {
+export type ReferenceRetry={verify:(owner:Session,abort:AbortSignal)=>Promise<ReturnType<typeof reply>>};
+export type Answer=ReturnType<typeof reply>|{turn?:undefined;failure:'reference';budget?:undefined;reference:ReferenceRetry};
+export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng) {
   const endpoint=baseAddress(base);
   async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string,abort?:AbortSignal) {
     check(endpoint,'offline');
@@ -94,7 +97,7 @@ export function makeClient(base:string,transport:typeof fetch) {
       const status=response.status;
       if(!response.ok){
         throw new GuideError(status===401?(session?'expired':'invalid'):status===403?'blocked':
-          status===409?'conflict':status===429?'rate':status===402?'limit':status===400?'invalid':'unavailable');
+          status===409?'conflict':status===429?'rate':status===402?'limit':status===400?(path==='/v2/guide'?'question':'invalid'):'unavailable');
       }
       check(!response.redirected&&(!response.url||response.url===endpoint+path)&&response.headers.get('content-type')?.includes('application/json'),'unavailable');
       return await response.json() as unknown;
@@ -136,23 +139,60 @@ export function makeClient(base:string,transport:typeof fetch) {
       check(object(v)&&typeof v.allow==='boolean'&&v.version===2);
       return v.allow;
     },
-    async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal){
+    async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal,checking?:()=>void):Promise<Answer>{
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
-      check(id(req.threadId)&&id(req.requestId)&&text(req.question));
+      check(id(req.threadId)&&id(req.requestId)&&text(req.question),'question');
       const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined}:req;
+      const since=Date.now();
       const v=await call('/v2/guide','POST',s,safe,undefined,signal);
-      if(object(v)){
-        if(req.hideOriginal&&req.locale!=='pa'&&typeof v.message==='string')check(!/[\u0a00-\u0a7f]/.test(v.message),'mismatch');
-        if(Array.isArray(v.citations)){
-          check(v.citations.length<=8);
-          await Promise.all(v.citations.map(async c=>{
-            check(object(c)&&id(c.lineId),'mismatch');
-            const page=/^sg\.(\d{1,4})\./.exec(c.lineId);
-            if(page)await ensureAng(Number(page[1]));
-          }));
+      check(!signal.aborted,'timeout');
+      check(!expired(s),'expired');
+      check(object(v),'question');
+      if(req.hideOriginal&&req.locale!=='pa'&&typeof v.message==='string')check(!/[\u0a00-\u0a7f]/.test(v.message),'mismatch');
+      const pages=new Set<number>();
+      if((v.status==='ok'||v.status==='uncertain')&&Array.isArray(v.citations)){
+        check(v.citations.length<=8,'mismatch');
+        for(const citation of v.citations){
+          check(object(citation)&&id(citation.lineId)&&typeof citation.quote==='string','mismatch');
+          if(/^jp\.\d{3}$/u.test(citation.lineId))continue;
+          const page=Number(/^sg\.(\d{1,4})\.[A-Z0-9]+$/u.exec(citation.lineId)?.[1]);
+          check(req.scope==='sggs'&&page>=1&&page<=1430,'mismatch');
+          pages.add(page);
         }
       }
-      return reply(v,req.question,req.scope);
+      const checked=()=>{
+        try{return reply(v,req.question,req.scope)}
+        catch(e){throw e instanceof GuideError&&e.code==='mismatch'?e:new GuideError('question')}
+      };
+      if(!pages.size)return checked();
+      checking?.();
+      const valid=(owner:Session,abort:AbortSignal)=>{
+        check(!abort.aborted,'timeout');
+        check(owner===s&&owner.cloud,'blocked');
+        check(!expired(owner),'expired');
+        check(active({id:req.threadId,since},Date.now()),'conflict');
+      };
+      const load=async(owner:Session,abort:AbortSignal)=>{
+        valid(owner,abort);
+        try{await Promise.all([...pages].map(page=>loadPage(page)))}
+        catch{valid(owner,abort);throw new GuideError('reference')}
+        valid(owner,abort);
+      };
+      try{await load(s,signal)}
+      catch(e){
+        if(!(e instanceof GuideError)||e.code!=='reference')throw e;
+        // This volatile capability can only recheck the same response.
+        // Never expose the unverified wording, persist it or resubmit.
+        const reference:ReferenceRetry={verify:async(owner,abort)=>{
+          await load(owner,abort);
+          const consent=await call('/v2/consent','GET',owner,undefined,undefined,abort);
+          valid(owner,abort);
+          check(object(consent)&&consent.version===2&&consent.allow===true,'blocked');
+          return checked();
+        }};
+        return {failure:'reference',reference};
+      }
+      return checked();
     },
     async cancel(s:Session,thread:string,request:string){
       check(id(thread)&&id(request));
