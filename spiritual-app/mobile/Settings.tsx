@@ -34,7 +34,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
       close();
     }catch{problem(true)}
   };
-  const current=Object.keys(s.done).length;
+  const current=course.catalog.filter(e=>s.done[e.id]).length;
   const context=t('Story setting','कहानी का परिवेश','ਕਹਾਣੀ ਦਾ ਮਾਹੌਲ');
   const credits=t('Sources and credits','स्रोत और श्रेय','ਸਰੋਤ ਤੇ ਸਿਹਰਾ');
   const fonts=t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ');
@@ -62,7 +62,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
     <ScrollView contentContainerStyle={{paddingBottom:32}}>
       <View style={{marginHorizontal:16,padding:16,borderRadius:16,backgroundColor:p.mint,gap:4}}>
         <T size={17} heavy>{session?.managed||s.stage==='child'?managed:session?t('Family profile','परिवार प्रोफ़ाइल','ਪਰਿਵਾਰ ਪ੍ਰੋਫ਼ਾਈਲ'):anon}</T>
-        <T color={p.soft}>{current} / {course.catalog.length} {complete} · {current*25} XP</T>
+        <T color={p.soft}>{current} / {course.catalog.length} {complete} · {Object.keys(s.done).length*25} XP</T>
         {!!s.legacyXp&&<T color={p.soft}>{t('Earlier activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
       </View>
       <Group label={t('Reading and lessons','पढ़ना और सीखना','ਪਾਠ ਤੇ ਸਿੱਖਿਆ')}>

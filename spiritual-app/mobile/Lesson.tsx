@@ -14,21 +14,22 @@ import {StoryMark} from './Art';
 import {starter} from '../shared/v2';
 import {loadVariant} from './segments';
 import {finish,miss,profile,shuffled,type State,type Step} from './model';
-import {nextStep,practiceTask} from './learning';
+import {alignStep,advanceStory,sceneNumber,nextStep,practiceTask} from './learning';
 
 type Props={s:State;save:Save;course:CourseManifest;entry:Entry;close:()=>void;complete:()=>void;read:(id:string)=>void;openAa:()=>void};
 function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'];all?:boolean}){
   const {lang,t,p,ang}=useUI();
   const [expanded,expand]=useState(false);
-  const lines=entry.lineIds.map(id=>lineById(id)!);
+  const lines=(all&&entry.focus?entry.focus.context:entry.lineIds).map(id=>lineById(id)!);
   const last=lines[lines.length-1]?.ang;
   const long=lines.length>2;
   const lastShown=expanded||all||!long?lines.length:2;
-  const reference=ang+' '+entry.ang+(last&&last!==entry.ang?'–'+last:'');
+  const first=lines[0]?.ang??entry.ang;
+  const reference=ang+' '+first+(last&&last!==first?'–'+last:'');
   const source=t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ');
   const location=entry.chapter[lang]+' · '+reference;
   return <View style={{gap:all?8:4}}>
-    {all?<T size={14} color={p.action} heavy>{location}</T>:
+    {all?<T size={14} color={p.action} heavy>{authorName(entry.author,lang)} · {location}</T>:
       <Pressable testID="open-source" onPress={()=>read(entry.lineIds[0])} accessibilityRole="button"
         accessibilityLabel={source+' · '+location} style={({pressed})=>({flexDirection:'row',gap:6,minHeight:48,
           alignItems:'center',borderRadius:10,backgroundColor:pressed?p.mint:'transparent'})}>
@@ -37,8 +38,7 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
       </Pressable>}
     <View style={{paddingLeft:12,borderLeftWidth:3,borderColor:p.action,gap:6}}>
       {lines.slice(0,lastShown).map(line=>line&&<Layers key={line.id} line={line} s={s}/>)}
-      <T size={13} color={p.soft}>{authorName(entry.author,lang)}{s.meaning&&lines.some(l=>l?.meanings?.[s.language])?
-        t(' · Provisional notes',' · आरंभिक भाव',' · ਮੁੱਢਲੇ ਭਾਵ'):''}</T>
+      {s.meaning&&lines.some(l=>l?.meanings?.[s.language])&&<T size={13} color={p.soft}>{t('Provisional reading notes','समझ के लिए आरंभिक भाव','ਸਮਝ ਲਈ ਮੁੱਢਲੇ ਭਾਵ')}</T>}
     </View>
     {long&&!expanded&&!all&&<Link id="show-lines" icon="chevron-down" label={t('Show all ','सभी पंक्तियाँ दिखाएँ · ','ਸਾਰੀਆਂ ਪੰਕਤੀਆਂ ਵੇਖੋ · ')+lines.length+t(' lines','','')} action={()=>expand(true)}/>}
     {all&&<View style={{alignItems:'flex-start'}}>
@@ -48,7 +48,8 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
 }
 function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&Props){
   const {p,lang,t,next}=useUI();
-  const step=s.step!;
+  const step=alignStep(v,s.step!,course.version);
+  const [thought,consider]=useState<number>();
   const [sheet,panel]=useState<'glossary'|'source'>();
   const [busy,wait]=useState(false);
   const scroll=useRef<ScrollView>(null);
@@ -64,8 +65,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
   const choice=q?.options.find(o=>o.id===step.choice);
   const checked=!!step.checked&&!!choice;
   const right=checked&&choice?.id===q?.correctId;
-  const total=review?1:count+3;
-  const current=review?1:recap?total:recall?total-1:scene?1:explain?2:index+2;
+  const {current,total}=sceneNumber(v,step);
   const first=entry.id===starter;
   const prompt={
     child:t('What do you want to say before the photo?','फ़ोटो से पहले क्या कहना चाहोगे?','ਫ਼ੋਟੋ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕਹਿਣਾ ਚਾਹੇਂਗੀ?'),
@@ -73,11 +73,11 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
     young:t('What would you say while he’s still on the line?','फ़ोन रखने से पहले आप क्या कहेंगे?','ਫ਼ੋਨ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?'),
     adult:t('Whose needs are on your mind in that moment?','उस पल आपको किस-किस की चिंता होगी?','ਉਸ ਪਲ ਤੁਹਾਨੂੰ ਕਿਸ ਕਿਸ ਦਾ ਫ਼ਿਕਰ ਹੋਵੇਗਾ?')
   }[v.stage];
-  const title=t('Words in context','शब्दों का अर्थ','ਸ਼ਬਦਾਂ ਦਾ ਭਾਵ');
+  const title=t('Go deeper','और समझें','ਹੋਰ ਜਾਣੋ');
   const refLabel=t('Read the source','मूल अंश पढ़ें','ਸਰੋਤ ਪੜ੍ਹੋ');
   const tight=width/fontScale<285;
   const questionId=q?.id;
-  const store=async(mod:Partial<Step>,base=s)=>{
+  const store=async(mod:Partial<Step>,base:State={...s,step})=>{
     if(busy)return false;
     wait(true);
     const ok=await save({...base,step:{...base.step!,questionId,revision:course.version,...mod}});
@@ -92,20 +92,17 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       else wait(false);
       return;
     }
-    if(scene){await store({insight:true});return}
+    if(scene||explain){await store(advanceStory(v,step));return}
     if(q&&!checked){
       if(!choice)return;
-      await store({checked:true},choice.id===q.correctId?s:miss(s,q.id));
+      await store({checked:true},choice.id===q.correctId?{...s,step}:miss({...s,step},q.id));
       return;
     }
     if(q&&!right){await store({choice:undefined,checked:false});return}
-    const again=!recall&&index===count&&step.missed.length>0;
-    const dest=recall?count+1:index+1;
-    await store({choice:undefined,checked:false,index:dest,revisit:again,recap:!again&&dest===count+1,
-      questionId:again?v.recall.id:v.exercises[dest-1]?.id,insight:false});
+    await store(advanceStory(v,step));
   };
   const action=recap||review&&right?t('Finish','पूरा करें','ਪੂਰਾ ਕਰੋ'):
-    scene?t('Read the line','पंक्ति पढ़ें','ਪੰਕਤੀ ਪੜ੍ਹੋ'):explain?t('Try it','आज़माएँ','ਅਜ਼ਮਾਓ'):
+    scene&&v.beforeReading?next:scene||v.beforeReading&&index===1&&right?t('Read the line','पंक्ति पढ़ें','ਪੰਕਤੀ ਪੜ੍ਹੋ'):explain?t('Try it','आज़माएँ','ਅਜ਼ਮਾਓ'):
     checked?right?next:t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ'):t('Check','जाँचें','ਜਾਂਚੋ');
   const heading=review?t('A little later','कुछ समय बाद','ਕੁਝ ਸਮੇਂ ਬਾਅਦ'):recall?t('One more try','एक और मौका','ਇੱਕ ਹੋਰ ਵਾਰ'):
     q?.kind==='application'?t('A choice to make','एक फ़ैसला','ਇੱਕ ਫ਼ੈਸਲਾ'):
@@ -136,22 +133,34 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
         {first&&fontScale<=1.3&&height>520&&<StoryMark stage={v.stage}/>}
         <T heading size={22}>{v.title}</T>
         <T size={18} linespace={1.56}>{v.scene}</T>
-        {first?<View style={{borderLeftWidth:3,borderColor:p.amber,paddingLeft:12}}>
+        {v.pause?<View style={{gap:8}}>
+          <T size={14} heavy color={p.action}>{t('Just for you · optional','सिर्फ़ आपके लिए · चाहें तो','ਸਿਰਫ਼ ਤੁਹਾਡੇ ਲਈ · ਜੇ ਚਾਹੋ')}</T>
+          <T size={17} heavy>{v.pause.prompt}</T>
+          {v.pause.choices.map((o,i)=><Pressable testID={'reflect-'+i} accessibilityRole="button" key={o.text}
+            accessibilityState={{expanded:thought===i}} onPress={()=>consider(thought===i?undefined:i)}
+            style={{padding:13,minHeight:48,borderRadius:14,gap:7,borderWidth:1,borderColor:thought===i?p.action:p.edge,
+              backgroundColor:thought===i?p.mint:p.card}}>
+            <T heavy color={p.action} size={16}>{o.text}</T>
+            {thought===i&&<T live size={16}>{o.response}</T>}
+          </Pressable>)}
+        </View>:first&&!entry.focus?<View style={{borderLeftWidth:3,borderColor:p.amber,paddingLeft:12}}>
           <T size={16} heavy color={p.deep}>{prompt}</T>
-        </View>:<View style={{gap:8,paddingTop:10}}>
+        </View>:!entry.focus&&<View style={{gap:8,paddingTop:10}}>
           <Divider inset={0}/>
           <T size={14} heavy color={p.action}>{t('As you read','पढ़ते हुए','ਪੜ੍ਹਦਿਆਂ')}</T>
           <T size={16} color={p.soft}>{v.goal}</T>
         </View>}
       </>}
       {explain&&<>
+        <T color={p.action} size={15} heavy>{authorName(entry.author,lang)}</T>
         <Context entry={entry} s={s} read={read}/>
         <T heading size={19}>{t('One way to read it','समझने का एक नज़रिया','ਸਮਝਣ ਦਾ ਇੱਕ ਤਰੀਕਾ')}</T>
         <T size={16} linespace={1.5}>{v.explanation}</T>
       </>}
       {!!q&&<>
         <T color={p.action} size={14} heavy>{heading}</T>
-        {review&&(q.id==='decision'||q.id==='application')&&<T size={16} linespace={1.5}>{v.scene}</T>}
+        {(review||recall)&&q.kind!=='recall'&&<T size={16} linespace={1.5}>{v.scene}</T>}
+        {!!q.situation&&<T size={17} linespace={1.5}>{q.situation}</T>}
         <T size={20} heading>{q.prompt}</T>
         <View style={{gap:9}}>
           {shuffled(q.options,step.seed+index*7919+(step.repeat??0)*139).map((option,i)=>{
@@ -172,7 +181,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
             </Pressable>;
           })}
         </View>
-        {!checked&&<View style={{alignItems:'flex-start'}}><Link id="need-clue" icon="book-outline" label={t('Look back at the passage','अंश फिर देखें','ਅੰਸ਼ ਫੇਰ ਵੇਖੋ')} action={()=>panel('source')}/></View>}
+        {!checked&&!(v.beforeReading&&index===1)&&<View style={{alignItems:'flex-start'}}><Link id="need-clue" icon="book-outline" label={t('Look back at the passage','अंश फिर देखें','ਅੰਸ਼ ਫੇਰ ਵੇਖੋ')} action={()=>panel('source')}/></View>}
       </>}
       {recap&&<>
         <View style={{alignSelf:'flex-start',backgroundColor:p.mint,borderRadius:20,padding:12}}>
@@ -226,9 +235,10 @@ export function Lesson(props:Props){
   useEffect(()=>{
     let alive=true;
     const open=async()=>{
-      const pages=new Set(entry.lineIds.map(angOf).filter((n):n is number=>!!n));
+      const refs=entry.focus?.context??entry.lineIds;
+      const pages=new Set(refs.map(angOf).filter((n):n is number=>!!n));
       const [v]=await Promise.all([loadVariant(course,entry,{locale,stage}),...Array.from(pages,ensureAng)]);
-      if(!entry.lineIds.every(id=>!!lineById(id)))throw Error('Missing reference');
+      if(!refs.every(id=>!!lineById(id)))throw Error('Missing reference');
       if(alive)set({key,v});
     };
     open().catch(()=>{if(alive)set({key})});

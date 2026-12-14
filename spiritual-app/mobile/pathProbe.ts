@@ -17,5 +17,5 @@ export function pathProbe(catalog:Entry[],focus=347){
 
 export function linkEntry(query:unknown,entries:Entry[]){
   if(typeof query!=='string'||!/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$/.test(query))return;
-  return entries.find(e=>e.id===query);
+  return entries.find(e=>e.id===query||e.focus?.origins.includes(query));
 }

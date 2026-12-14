@@ -6,7 +6,7 @@ import {StatusBar} from 'expo-status-bar';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {useFonts} from 'expo-font';
 import {type Entry} from '../shared/v2';
-import {localDay,start} from './model';
+import {localDay} from './model';
 import {Button,T,UI,palette,useUI,type Icon} from './ui';
 import {useDevice,type Device} from './device';
 import {Guide} from './guide';
@@ -18,7 +18,7 @@ import {reconcile,listenReminders} from './reminders';
 import {Welcome} from './Welcome';
 import {Settings} from './Settings';
 import {Learn} from './Learn';
-import {type Plan} from './learning';
+import {startStory,type Plan} from './learning';
 import {AaSheet} from './Controls';
 import {Home,type Tab} from './Home';
 import {Live} from './live/Live';
@@ -150,10 +150,11 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     const slot=s.routine.find(o=>o.id===id);
     if(slot){sheet(false);open(resume(s,slot.prayer,false,slot.id))}
   };
-  const study=async({entry,review,again}:Plan)=>{
+  const study=async(plan:Plan)=>{
+    const {entry}=plan;
     if(entering.current)return;
     entering.current=true;
-    if(await save(start(s,entry,review,again)))push({kind:'lesson',entry});
+    if(await save(startStory(s,plan)))push({kind:'lesson',entry});
     entering.current=false;
   };
   const settings=()=>push({kind:'settings'});

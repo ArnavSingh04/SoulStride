@@ -3,7 +3,7 @@ import {locales,stages,type Locale,type Objective,type Profile,type ProgressEven
 import {migrateReading} from './layers';
 export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number;
   questionId?:string; choice?:string; checked?:boolean; recap?:boolean; practice?:boolean;
-  repeat?:number; revisit?:boolean; revision?:string; insight?:boolean};
+  screen?:number; repeat?:number; revisit?:boolean; revision?:string; insight?:boolean};
 export type Repeat={objectiveId:string; round:number; at:string; score:number};
 export type Completion={at:string; score:number; due:string; reviewed?:string; round?:number; level?:number};
 export type Occurrence={id:string; prayer:string; hour:number; minute:number; weekdays:number[]; remind:boolean; offset?:number};
@@ -95,7 +95,7 @@ export function finish(s:State,count:number,now=new Date()):State{
 export function changeProfile(s:State,changes:Partial<Profile>):State{
   const changed=(changes.locale&&changes.locale!==s.locale)||(changes.stage&&changes.stage!==s.stage);
   const stageChanged=!!changes.stage&&changes.stage!==s.stage;
-  const resume=(step:Step)=>({...step,choice:undefined,checked:false,...(stageChanged?{missed:[]}:{} )});
+  const resume=(step:Step)=>({...step,choice:undefined,checked:false,...(stageChanged?{missed:[],revision:undefined,screen:undefined}:{} )});
   const parked=s.parked&&changed?Object.fromEntries(Object.entries(s.parked).map(([id,step])=>[id,resume(step)])):s.parked;
   return {...s,...changes,parked,step:s.step&&changed?resume(s.step):s.step};
 }
