@@ -209,6 +209,9 @@ test('an acknowledgement cannot grant permission, conceal a second verdict or pr
   }
   for(const text of [
     'It will only make things harder for them.',
+    'If he wants to get back in touch, he will.',
+    'They’ll respond when they have time.',
+    'She will call again when she’s ready.',
     'Doing so will certainly leave her upset.',
     'Talking again will make it easier for both of you.'
   ])assert.deepEqual(assess(raw(text),context,req,false),{reason:'overpromise'});

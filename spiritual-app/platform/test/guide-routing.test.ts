@@ -719,3 +719,22 @@ test('an explicit switch of decision, pending question and unrelated new situati
     {...task,live:'latest'});
   assert.equal(plain.routing?.live,'first');
 });
+
+test('a simple report preserves their words without treating an interpretation as a fact or lifting a limit',()=>{
+  const mode=(question:string,r:Route=route)=>applyRoute({...plan,question},r).routing?.care;
+  for(const text of [
+    'My supervisor says I am impatient.', 'They told me that I rushed a decision.',
+    'My project lead said I was late.', 'She says we missed a deadline.',
+    'मेरी सहेली कहती है कि मैं बात नहीं सुनती।', 'उसने कहा मैं देर से पहुँचा।',
+    'ਮੇਰਾ ਸਾਥੀ ਕਹਿੰਦਾ ਹੈ ਕਿ ਮੈਂ ਕਾਹਲੀ ਕਰਦਾਂ।', 'ਉਨ੍ਹਾਂ ਨੇ ਕਿਹਾ ਮੈਂ ਬਹੁਤ ਉੱਚਾ ਬੋਲਿਆ।'
+  ]){
+    assert.equal(mode(text),'reported',text);
+    assert.equal(mode(text,{...route,care:'unconfirmed'}),'unconfirmed');
+    assert.equal(mode(text,{...route,care:'distance'}),'distance');
+  }
+  for(const text of [
+    'My project lead might say I am late.', 'If they say I am slow, what then?', 'They say I was late, but do they resent me?',
+    'She never says I did well.', 'They must feel disappointed.', 'ਉਹ ਸ਼ਾਇਦ ਕਹਿਣ ਕਿ ਮੈਂ ਹੌਲੀ ਹਾਂ।',
+    'उन्होंने कहा मैं देर से पहुँचा। क्या उन्हें ग़ुस्सा आया होगा?'
+  ])assert.equal(mode(text),'inference',text);
+});

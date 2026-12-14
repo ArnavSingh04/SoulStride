@@ -98,6 +98,9 @@ const flattery=/\b(?:your heart is (?:pure|beautiful|good|wise|kind|generous)|sh
 // Guard against recognizable promises in openings, actions and readings,
 // including those without an explicit attribution to scripture.
 const overpromise=[
+  // A conditional promise of reciprocation still claims to know what
+  // someone else will do. An open possibility ("might") is different.
+  /(?:^|[,.:!?\n]\s*|\b(?:because|then|otherwise|and) )(?:she|he|they)(?:['’]ll| will) (?:also |eventually |soon |probably |surely |definitely |certainly )?(?:reach out|respond|answer|call|reply|contact|send|reconnect|write back|get in touch|come round|come back|forgive|decide)\b|\bif (?:she|he|they) (?:wants?|chooses?|decides?) to [^,.\n!?]{1,48}, (?:she|he|they) will[.!]/iu,
   // A confident forecast about another person is still a forecast when
   // the writer uses it as a reason to respect their stated wishes.
   /\bwill (?:only |surely |definitely |certainly )?(?:make|leave) (?:her|him|them|you both|both of you) (?:feel|more|less|even|very|angry|happy|sad|hurt|upset)\b|\bwill (?:only |surely |definitely |certainly )?make (?:this|that|things|it) (?:much |even )?(?:harder|worse|better|easier|more \w+) for (?:him|her|them|both of you)\b/iu,

@@ -126,32 +126,32 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'It is unclear whether another approach is welcome. Ask what the person last requested, advise keeping any message unsent for now and offer a way through the urge without reaching out.';
   }
   if(route?.care==='distance'){
-    if(needsLine(req,source))return 'Their contact limit stands. In answer, address the user directly and introduce the following words as private and unsent, under 100 characters. In personalLine give a plain thought they can say to themselves, naming this urge and a choice entirely in their own hands.';
+    if(needsLine(req,source))return 'Their contact limit stands. This is self-talk only. In answer, clearly advise no messages or calls and introduce the following words as private and unsent. Keep this under 100 characters. In personalLine voice the user’s feeling in the first person and a choice entirely in their own hands. Leave the other person and any future response out of that thought.';
     const urge=route.task==='decision'||route.task==='apply';
     return [
-      'Their contact limit stands. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches.',
+      'Their contact limit stands. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches. Leave all future contact and reactions unknown. Never predict what the other person will do.',
       urge?'Meet the urge at the instant they might act. Suggest one different action that puts a practical obstacle in the way of reaching out.':
-        'Acknowledge what it can cost to hear that request. Explain how respecting it changes the choice, then offer one different action that leaves support available.'
+        'Acknowledge what it can cost to hear that request. Explain why listening means doing something different now. Suggest one different action they could take for support away from their device.'
     ].join(' ');
   }
   if(route?.care==='inference'){
-    return 'A feeling may be inferred. In clarification meet the hurt and ask about BOTH possibilities: direct words or a fear based on what they noticed. In answer give two paths. If conversation is welcome and they are unsure, what could they ask the other person to share? If the person has already spoken, how could they respect it? Leave fault open.';
+    return 'A feeling may be inferred. In clarification, acknowledge how this could feel in a short sentence. Then ask about BOTH possibilities. Have they said this, or is the user interpreting something they noticed? In answer, give a specific, gentle way to check if welcome, leaving room to hear a painful answer. Say how to respect an explicit answer if one was already given. Leave fault open.';
   }
   if(route?.task==='code')return 'Point to the current official text or responsible body for that separate code. Its contents are unknown.';
   if(route?.task==='outside')return 'Ask what they are choosing between if context is missing. For a separate factual query explain the limits of spiritual guidance.';
   if(needsLine(req,source))return 'They need actual words. In answer suggest who could use them and with whom. Put the actual personal wording in personalLine.';
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
-      'Offer a specific option for the earlier choice under the latest change. Name the action in openDecision or their own words. Give a substitute that serves the same practical need. Ask what is undecided only if the action is missing.',
-      'For a variation, check whether any commitment they chose covers this precise case. Keep both the commitment and the classification open unless they told you.'
+      'Offer a specific option for the earlier choice under the latest change. Begin with one concrete example of what the user could do now instead of the disputed action in openDecision. Name a real substitute that serves the same need. If the original action is unclear, ask which choice they face.',
+      'For a variation, consider whether any commitment they chose covers this precise case. Identify a detail they can verify and where. Do not define the category, report what people believe, or repeat the question as advice.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
-    layout.choice?'In scope use second person to ask WHETHER they follow a practice or are weighing someone else’s expectation. They may have neither.':
+    layout.choice?'In scope ask one specific second person question contrasting a personal commitment with another reason they might be unsure. Leave both possibilities open.':
       'Address the actual choice. Clarify any commitments without assuming one.',
-    'Say what remains undecided. Offer a specific alternative that meets the same practical need and honours any commitment. No religious permission, prohibition or experiment.'
+    'In answer explain the limit of what the principle can settle. Name one realistic and specific substitute action or item for right now, conditional on their commitments. What could they choose instead while they decide? Checking intentions alone is too vague. No religious permission, prohibition or experiment.'
   ].join(' ');
   if(route?.care==='reported'&&route.task!=='study')
-    return 'Meet the specific words and their effect. Offer a concrete question about the action behind the judgement, if safe to ask. Give the user a way to decline a label while still hearing a concern.';
+    return 'They reported actual words. Address those specific words and their effect without guessing motives. Offer a gentle way to respond to a specific concern while declining a hurtful label. Do not put their identity to a vote.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
   return 'For personal guidance start with the actual difficulty. If they inferred another person’s feelings, ask what was said and show how to check gently. Connect the insight to one practical choice or question. Support grief with specific care.';
@@ -183,7 +183,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     (req.stage==='teen'?'A teenager is reading. Offer age-appropriate support without asking for personal details. ':'')+
     (privateLine?'Keep the entire response under 25 words.':
     privateOnly(source.routing)||source.routing?.task==='apply'||source.routing?.task==='decision'&&source.routing.topic==='same'?
-      'Use 20–45 words for this follow-up.':
+      'Use 25–55 words for this follow-up.':
       (clarify||layout.choice)&&req.locale==='en'?'Aim for 55–85 words in total.':'Aim for 40–65 words in total.');
   const compact=!child&&!!source.routing&&['guidance','decision','wording','apply'].includes(source.routing.task);
   const evidence=supports(source).map((s,i)=>frame(s,i,req.locale,compact,layout.attributed,req.question));
@@ -214,18 +214,18 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // One assignment per turn. The protocol only describes fields, so
   // neither a second task nor an example answer competes with the brief.
   const applyFirst=layout.attributed&&(layout.choice||clarify||source.routing?.care==='reported');
-  const replyField=layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'introduce the private words to the user':
+  const replyField=layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
     clarify?'how to check gently and how to honour a clear answer':
-    decisionTask(source.routing)?'a concrete option for this action or a specific way to check':'your direct response';
+    decisionTask(source.routing)?'a specific alternative by name and how to check the commitment, in two or three sentences':'your direct response';
   const fields:Record<string,string>={
     ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
     ...(layout.opening?{opening:'meet the specific concern in a sentence or question, or leave empty'}:{}),
-    ...(layout.choice?{scope:'direct question to the user about this choice?'}:{}),
+    ...(layout.choice?{scope:'direct question about two possible reasons for the user’s dilemma?'}:{}),
     ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
     ...(layout.attributed?{teaching:'AUTHOR followed by the insight, or empty string with NONE'}:{}),
     ...(!applyFirst?{answer:replyField}:{}),
-    ...(line?{personalLine:privateLine?'private first-person thought':'first-person words'}:{})
+    ...(line?{personalLine:privateLine?'private first person feeling and next step, no listener':'first-person words'}:{})
   };
   const shapeExample=JSON.stringify(Object.fromEntries(Object.entries(fields).map(([key,description])=>[key,'<'+description+'>'])));
   const system=[
@@ -236,7 +236,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     recent.length?'Notice what changed. Earlier replies are fallible. Never assume a suggestion was followed or repeat the advice.':'',
     pending?'Pending is the user’s unanswered question. It supplies no previous advice, source, permission or release from a boundary.':'',
     curated?
-      'If a reading helps here, explain just its insight in teaching. Preserve its key terms. It appears before your own practical answer. Select NONE if nothing fits.':
+      'In teaching paraphrase a single supported insight in one clause. Keep its actual subject and contrast. Only the separate answer applies it. The teaching appears first. Select NONE if nothing fits.':
     evidence.length?
       'Choose one helpful reading or NONE. Explain the actual contrast or image. Advice is your own, never an instruction or command from the Guru.':
       'Use your own voice only. No claims about scripture or religious rules.',
