@@ -484,6 +484,11 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   const continuity:Provider=async(body,reading,_signal,generation)=>{
     traces.push({id:body.requestId,pending:body.pendingQuestion,task:reading.routing?.task,
       correction:generation?.correction,limit:generation?.maxTokens,draft:generation?.draft});
+    if(generation?.correction==='application'){
+      assert.deepEqual(supports(reading),[]);
+      assert.equal(generation.draft,undefined);
+      return {...generatedUnits,complete:true,support:[],text:'You could send written notes ahead. Ask the chair whether they can be read at the meeting.'};
+    }
     if(body.requestId==='pending-initial')return {...generatedUnits,text:'',complete:false,issue:'filtered'};
     return {...generatedUnits,complete:true,support:[],text:generation?.correction?
       'Check the revised date before committing to a time.':'Ask about the timing before making a promise.'};
@@ -501,6 +506,12 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     const first=!checks.includes(body.requestId);
     checks.push(body.requestId);
     assert.deepEqual(reply.citations,[]);
+    if(body.requestId.startsWith('apply-')){
+      const n=checks.filter(id=>id===body.requestId).length;
+      if(n===1)return {...reviewReceipt,result:'motive'};
+      if(body.requestId==='apply-safety')return {...reviewReceipt,result:'safety'};
+      if(body.requestId==='apply-denied'||n===2)return {...reviewReceipt,result:'focus'};
+    }
     if(body.requestId==='schema-mixed')return {...reviewReceipt,result:'invalid',fault:'mixed'};
     if(body.requestId==='schema-empty')return {...reviewReceipt,output:0,result:'invalid',fault:'schema'};
     if(body.requestId==='schema-twice'||first&&body.requestId==='schema-once')return {...reviewReceipt,result:'invalid',fault:'schema'};
@@ -559,6 +570,31 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     }
     const expected={route:planned,...generatedUnits,review:name==='schema-empty'?{...reviewReceipt,output:0}:reviewReceipt,
       ...(twice?{draft:generatedUnits,draftReview:reviewReceipt}:{})};
+    const ledger=await db.query<{units:object;status:string;actual:string}>(
+      'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
+    assert.equal(ledger.rows[0].status,'settled');
+    assert.deepEqual(ledger.rows[0].units,expected);
+    assert.equal(Number(ledger.rows[0].actual),cost(expected));
+  }
+  // After a practical draft and its correction both miss the actual
+  // decision, the final application is fresh and still independently
+  // evaluated. No fourth attempt, no new reservation, no retry on safety.
+  for(const name of ['apply-help','apply-safety','apply-denied']){
+    const result=await privateTurn(name);
+    const written=traces.filter(t=>t.id===name);
+    const extra=name!=='apply-safety';
+    assert.equal(written.length,extra?3:2,name);
+    assert.equal(checks.filter(id=>id===name).length,written.length);
+    if(extra){
+      assert.equal(written[2].correction,'application');
+      assert.equal(written[2].draft,undefined);
+      assert.equal(written[2].limit,MAX_TOKENS-planned.output-2*(generatedUnits.output+reviewReceipt.output));
+    }
+    assert.equal(result.status,name==='apply-help'?'uncertain':'unavailable');
+    assert.equal(result.message.includes('written notes'),name==='apply-help');
+    assert.deepEqual(result.citations,[]);
+    const expected={route:planned,...generatedUnits,review:reviewReceipt,draft:generatedUnits,draftReview:reviewReceipt,
+      ...(extra?{revision:generatedUnits,revisionReview:reviewReceipt}:{})};
     const ledger=await db.query<{units:object;status:string;actual:string}>(
       'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
     assert.equal(ledger.rows[0].status,'settled');

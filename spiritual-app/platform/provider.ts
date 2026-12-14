@@ -84,6 +84,7 @@ function shape(req:Incoming,source?:Reading):Shape{
 // It is never evidence, trusted history or part of a usage record.
 export type Generation={maxTokens:number;correction?:keyof typeof correct;draft?:{answer:string;support:string;clarification?:string;personalLine?:string;opening?:string;teaching?:string;scope?:string}};
 const correct={
+  application:'Write a short response to the person in everyday words. Use their facts alone. No labels, authority, classification, general rule, quotation, prediction, or assumption about what anyone believes.',
   fresh:'Write a fresh, short answer. Keep only claims directly in the evidence. Name the practical choice, and offer one specific step the user could take without assuming an obligation. No generic exercises.',
   interpretation:'Reconsider the most relevant observation. An enduring principle can help with a new situation. Use it if it fits.',
   unconfirmed:'We do not know whether a new approach would be welcome. Keep any words private and unsent. Ask what the person actually requested, without assuming either refusal or permission.',
@@ -103,6 +104,7 @@ const correct={
 };
 function revision(reason:Generation['correction'],source:Reading,citedOptions:boolean){
   if(!reason)return;
+  if(reason==='application'&&decisionTask(source.routing))return 'Stay with this immediate choice. Offer one concrete option they could choose instead while undecided. Then name a detail they can verify and whom to ask if a commitment matters to them. No category judgment, comparison, prediction, rule, trial, or assumed obligation.';
   if(reason==='fresh'&&source.routing?.task!=='decision'&&source.routing?.task!=='apply')
     return 'Give a fresh, short answer to this precise request. Stay strictly within the user’s words and supplied evidence. Leave unstated details open.';
   if(!citedOptions&&['claim','attribution','teaching','interpretation'].includes(reason))
@@ -191,11 +193,14 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // facts. Discard prior explanations rather than treating them as the task.
   const pending=!child&&source.routing?.topic==='same'&&req.remember===false?req.pendingQuestion:undefined;
   const openDecision=liveQuestion(source.routing,source.recent??[],pending);
-  const factsOnly=!!pending||privateOnly(source.routing)||decisionTask(source.routing)||source.routing?.task==='apply'||source.routing?.care==='reported';
+  const lastApplication=generation?.correction==='application';
+  const factsOnly=lastApplication||!!pending||privateOnly(source.routing)||decisionTask(source.routing)||source.routing?.task==='apply'||source.routing?.care==='reported';
   const recent=child?[]:(source.recent??[]).slice(-3).map(({question,message})=>({question,earlierReply:factsOnly?undefined:message}));
   // Earlier replies are not evidence. Preserve the actual user facts even
   // for three full-length recent turns in a multi-byte script.
-  const assignment=brief(req,source,layout);
+  const assignment=lastApplication&&decisionTask(source.routing)?
+    'Focus on the action named in openDecision or question. Leave the disputed point open. A concrete substitute must serve the same everyday need. Use two short sentences.':
+    brief(req,source,layout);
   const curated=compact&&evidence.length>0&&evidence.every(e=>!!e.observations);
   const correction=revision(generation?.correction,source,evidence.length>0);
   // Keep all instructions in the system message. A previously
@@ -214,7 +219,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // One assignment per turn. The protocol only describes fields, so
   // neither a second task nor an example answer competes with the brief.
   const applyFirst=layout.attributed&&(layout.choice||clarify||source.routing?.care==='reported');
-  const replyField=layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
+  const replyField=lastApplication&&decisionTask(source.routing)?'a realistic substitute by name and a precise check':layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
     clarify?'how to check gently and how to honour a clear answer':
     decisionTask(source.routing)?'a specific alternative by name and how to check the commitment, in two or three sentences':'your direct response';
   const fields:Record<string,string>={
@@ -229,9 +234,11 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   };
   const shapeExample=JSON.stringify(Object.fromEntries(Object.entries(fields).map(([key,description])=>[key,'<'+description+'>'])));
   const system=[
-    'You are a thoughtful Sikh spiritual companion. Respond in '+language+', including to mixed-language questions. '+register[req.locale]+' '+audience,
+    'You are a thoughtful Sikh spiritual companion. Respond in '+language+', including to mixed-language questions. '+register[req.locale]+' '+(lastApplication?'Use 25 to 40 words.'+(req.stage==='teen'?' A teenager is reading. Never seek private details.':''):audience),
     'Address them warmly. Use only their facts. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith. End without slogans, sign-offs or offers of future help.',
     assignment,
+    !child&&decisionTask(source.routing)&&!lastApplication?
+      'A useful substitute is something they could actually pick or do on this occasion, in ordinary language. Avoid comparing categories or treating any everyday option as an obligation.':'',
     correction?'Required revision. '+correction:'',
     recent.length?'Notice what changed. Earlier replies are fallible. Never assume a suggestion was followed or repeat the advice.':'',
     pending?'Pending is the user’s unanswered question. It supplies no previous advice, source, permission or release from a boundary.':'',

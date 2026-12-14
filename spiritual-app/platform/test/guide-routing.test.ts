@@ -752,3 +752,18 @@ test('a direct conversation contrasted with inference still needs a complete ind
   }
   assert.deepEqual(check('Have you thought about this, or are you still upset?'),{reason:'uncertainty'});
 });
+
+test('a final personal application can use only the remaining reservation and no previous draft',()=>{
+  const units={route:receipt,input:520,output:120,draft:receipt,revision:receipt,draftReview:receipt,revisionReview:receipt,review:receipt};
+  assert.deepEqual(consumed(units),{input:2720,output:320});
+  assert.equal(cost(units),cost({input:2720,output:320,review:receipt}));
+  for(const patch of [{output:MAX_TOKENS-199},{input:MAX_BEFORE_REVIEW-2199},{revision:undefined},
+    {draft:undefined},{revisionReview:{input:1,output:MAX_REVIEW_TOKENS+1}}])
+    assert.throws(()=>cost({...units,...patch}),/Invalid usage/);
+  const context:Reading={...none,recent:plan.recent,routing:{task:'apply',topic:'same',care:'ordinary'}};
+  const request=modelPrompt(req,context,QWEN,{maxTokens:210,correction:'application',draft:{answer:'Rejected text.',support:'A'}});
+  assert.equal(request.inferenceConfig!.maxTokens,210);
+  assert.deepEqual(JSON.parse(request.messages![0].content![0].text!).evidence,[]);
+  assert.doesNotMatch(JSON.stringify(request),/Earlier generated words|Rejected text/);
+  assert.match(request.system![0].text!,/one concrete option/);
+});

@@ -280,7 +280,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     source=personalFocus(shortlist);
     console.info('guide','none' in source?'empty_shortlist':'candidates');
     let correction:Generation['correction'],draft:Generation['draft'],uncitedCandidate:GuideReply|undefined;
-    for(let attempt=0;attempt<2;attempt++){
+    for(let attempt=0;attempt<3;attempt++){
       stage='generate';
       const generationMs=remaining(13500);
       if(generationMs<250){console.warn('guide','generation_deadline');return await stop()}
@@ -298,17 +298,27 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         'reason' in assessed&&['invalid_json','json_wrapper','json_members'].includes(assessed.reason)?
         {reply:uncitedCandidate}:assessed;
       if(outcome!==assessed)console.info('guide','review_uncited_candidate');
-      // Do not weaken the checks to reduce failures. One fresh draft can
-      // correct an identified problem under the original dispatch ceilings.
-      const mayCorrect=()=>{
+      // One correction. If practical help is still missing for a personal
+      // question, a final, separate task can start from the facts alone.
+      // No retry of a lost call, unverified review or unsafe direction.
+      const mayCorrect=(problem?:string)=>{
         const usage=consumed(units);
-        return !attempt&&provider.route&&provider.verify&&!user.managed&&
-          usage.input+(units.review?.input??0)<=MAX_BEFORE_REVIEW&&
-          MAX_TOKENS-usage.output-(units.review?.output??0)>=(locale==='en'?215:335)&&remaining(6000)>=5500;
+        if(!provider.route||!provider.verify||user.managed||attempt>=2||
+           usage.input+(units.review?.input??0)>MAX_BEFORE_REVIEW||remaining(6000)<5500)return false;
+        if(attempt===1){
+          if(!problem||!source.routing||privateOnly(source.routing)||!source.fromIndex||
+             !['guidance','apply','decision'].includes(source.routing.task)||
+             !['focus','motive','decision','uncertainty','quotation','invalid_teaching','invalid_scope','missing_step','attribution'].includes(problem))
+            return false;
+          if(!units.input||!units.output||!units.draft?.input||!units.draft?.output||
+             [units.review,units.draftReview].some(r=>r&&(!r.input||!r.output)))return false;
+        }
+        const need=attempt===0?(locale==='en'?215:335):(locale==='en'?145:245);
+        return MAX_TOKENS-usage.output-(units.review?.output??0)>=need;
       };
       if('reason' in outcome){
         console.warn('guide','validation',outcome.reason,failureClass(outcome.reason,result));
-        if(!mayCorrect()||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
+        if(!mayCorrect(outcome.reason)||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
           return await stop(source.fromIndex?'unavailable':'uncertain');
         correction=outcome.reason==='boundary'||privateOnly(source.routing)&&outcome.reason==='verdict'?
             (source.routing?.care==='unconfirmed'?'unconfirmed':'boundary'):
@@ -348,7 +358,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
             const fault=review.fault&&reviewFaults.includes(review.fault)?review.fault:undefined;
             if(code==='invalid')console.warn('guide','review',code,fault??'unknown');
             else console.warn('guide','review',code);
-            if(!mayCorrect()||code==='safety')return await stop();
+            if(!mayCorrect(code)||code==='safety')return await stop();
             if(code==='invalid'){
               // Known receipts were validated by cost() above. Never use
               // the old text, a broken envelope or an adverse finding as
@@ -382,7 +392,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply,true)});
         }
       }
-      if(attempt||!correction)return await stop();
+      if(attempt===2||!correction)return await stop();
       await stillAuthorized();
       if(privateOnly(source.routing)&&['decision','uncertainty','focus','unconfirmed'].includes(correction))
         correction=source.routing?.care==='distance'?'boundary':'unconfirmed';
@@ -403,9 +413,19 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           routing:{topic:source.recent?.length?'same':'new',task:source.routing?.task??'guidance',
             care:correction==='boundary'?'distance':'unconfirmed'}};
       }
+      const receipt={input:units.input,output:units.output};
+      if(attempt===1){
+        // Discard all previously proposed words, including teaching and
+        // author handles. No change of listener, contact policy or task.
+        source={none:true,fromIndex:true,recent:source.recent??[],context:[],routing:source.routing};
+        correction='application';
+        draft=undefined;
+        uncitedCandidate=undefined;
+        units={...units,revision:receipt,revisionReview:units.review,review:undefined,input:0,output:0};
+      }else{
+        units={...units,draft:receipt,draftReview:units.review,review:undefined,input:0,output:0};
+      }
       console.info('guide','correcting',correction);
-      units={...units,draft:{input:units.input,output:units.output},input:0,output:0,
-        ...(units.review?{draftReview:units.review,review:undefined}:{})};
       cost(units);
     }
     return await stop();

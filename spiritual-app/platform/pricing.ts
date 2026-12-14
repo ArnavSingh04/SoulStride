@@ -40,15 +40,15 @@ export const MAX_BEFORE_REVIEW=32000;
 export const MAX_EMBED=8192;
 export const MAX_SEC=15;
 export type Tokens={input:number;output:number};
-export type GuideUnits=Tokens & {embedding?:number;route?:Tokens;draft?:Tokens;draftReview?:Tokens;review?:Tokens};
+export type GuideUnits=Tokens & {embedding?:number;route?:Tokens;draft?:Tokens;draftReview?:Tokens;revision?:Tokens;revisionReview?:Tokens;review?:Tokens};
 export type Units=GuideUnits|{seconds:number};
-// One Titan query. Routing, the reply and at most one corrected draft share
-// the original output budget. A rejected review also comes from that budget.
+// One Titan query. The route, drafts and their rejected reviews all use
+// one output allowance. A last personal application uses only the remainder.
 // The last verification has its own allowance. Never retry a lost receipt.
 export const maximum={guide:{input:MAX_BEFORE_REVIEW,output:MAX_TOKENS,embedding:MAX_EMBED,
   review:{input:MAX_CONTEXT,output:MAX_REVIEW_TOKENS}},live:{seconds:MAX_SEC}};
 export function consumed(units:GuideUnits){
-  const extra=[units.route,units.draft,units.draftReview];
+  const extra=[units.route,units.draft,units.draftReview,units.revision,units.revisionReview];
   return {input:extra.reduce((n,r)=>n+(r?.input??0),units.input),
     output:extra.reduce((n,r)=>n+(r?.output??0),units.output)};
 }
@@ -65,6 +65,8 @@ export function cost(units:Units){
     if(!receipt(units,MAX_TOKENS)||!valid(units.embedding??0,MAX_EMBED)||
        !receipt(units.route,MAX_ROUTING_TOKENS)||!receipt(units.draft,MAX_TOKENS)||
        !receipt(units.review,MAX_REVIEW_TOKENS)||!receipt(units.draftReview,MAX_REVIEW_TOKENS)||
+       !receipt(units.revision,MAX_TOKENS)||!receipt(units.revisionReview,MAX_REVIEW_TOKENS)||
+       units.revision&&!units.draft||units.revisionReview&&!units.revision||
        units.draftReview&&!units.draft||usage.output>MAX_TOKENS||
        usage.input-(units.review?0:units.input)>MAX_BEFORE_REVIEW)throw Error('Invalid usage');
     usdNano=(usage.input+(units.review?.input??0))*CARD.input+
