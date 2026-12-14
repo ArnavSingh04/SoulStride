@@ -21,35 +21,35 @@ scene You promised to check the lease. Your flatmate waited all evening and miss
 read Guru Nanak Dev Ji asks how we become truthful. The Pauri opens with an image people read as washing or as thinking. Even immense repetition, silence, possessions and cleverness fall short. What breaks the wall of falsehood? The Pauri turns us towards walking in Hukam, the divine order within which we live. I can’t polish my way into truthfulness. Where could I begin to live it here?
 ? lease | The agent’s office opens at nine. You can call then. | What can you send now that owns what it cost her and offers a repair you control?
 - result | “I’m sorry you waited. I’ll get that clause changed tomorrow, whatever it takes.” | A guarantee would be comforting tonight. Tomorrow she could be waiting on another promise you can’t keep.
-+ call | “I forgot. I’m sorry I kept you waiting. I’ll call at nine and let you know.” | She hears what happened and when she can expect news. She can decide whether that will help.
++ call | “I forgot. You missed your chance to ask. I’m sorry. I’ll call at nine and let you know.” | She hears what happened and when she can expect news. She can decide whether that will help.
 - rushed | “I’m sorry. Things got hectic and we missed the agent. I’ll call first thing.” | Calling is useful. Somewhere between the first draft and this one, a promise you broke became something you both missed.
 ? reply | “I needed that yesterday.” You start typing a list of everything that went wrong at work. | What changes if telling the truth no longer has to earn forgiveness tonight?
-+ wait | “You did. I’ll still call at nine.” | That leaves her room to be upset. The call still matters even if she says nothing more tonight.
++ wait | “You needed it yesterday. I’m sorry I let you down. I’ll still call at nine.” | That leaves her room to be upset. The call still matters even if she says nothing more tonight.
 - explain | “Could you hear me out now? You’d understand if you knew what my shift was like.” | Your shift might matter to her. Right now this gives her another job before she’s had an answer from the agent.
 take I can stop trying to sound dependable long enough to do one thing I said I’d do.
 today Try reading a draft from the other end. Can the person waiting tell what happened and what they can count on next?
 @ rent | You spent part of the moving fund without asking. Your flatmate wants it all back by Friday. You can return half then, the rest on payday. | How do you stay truthful when agreeing would end the row?
-- agree | “You’re right, it’s your money. Friday, I promise.” | You acknowledge what you owe. Agreeing to something you can’t do puts her plans at risk again.
-+ dates | “I used it without asking. I have half for Friday. I can return the rest on payday.” | You can owe her a full repair and still tell her the limits of what you can do. She needs the real dates.
+- agree | “I shouldn’t have spent it. You’ll have every bit back by Friday, I promise.” | You acknowledge what you owe. Agreeing to something you can’t do puts her plans at risk again.
++ dates | “I spent it without asking. I can return half on Friday, the rest on payday.” | You can owe her a full repair and still tell her the limits of what you can do. She needs the real dates.
 `,`
 # छह बार लिखा। माफ़ी अब भी बाक़ी।
-scene आपने किराए का काग़ज़ पढ़ने का वादा किया था। साथ रहने वाली दोस्त सारी शाम इंतज़ार करती रही। एजेंट से सवाल पूछने का मौक़ा निकल गया। आपने छह बार माफ़ी लिखी। पहली बार में था “मैं भूल गया।” छठी बार में रह गया “ज़रा भागदौड़ हो गई थी।” भेजा कुछ भी नहीं।
+scene आपने किरायानामा पढ़ने का वादा किया था। साथ रहने वाली दोस्त सारी शाम इंतज़ार करती रही। एजेंट से सवाल पूछने का मौक़ा निकल गया। आपने छह बार माफ़ी लिखी। पहली बार में था “मैं भूल गया।” छठी बार में रह गया “ज़रा भागदौड़ हो गई थी।” भेजा कुछ भी नहीं।
 ~ एक बार और लिखने से क्या मिलने की उम्मीद है?
 = ऐसे शब्द जो उसे कम चुभें। | आपको उसकी फ़िक्र है। पर उसे एक चीज़ अब तक नहीं मिली। आपका जवाब।
 = उसे लगे कि अब भी मुझ पर भरोसा कर सकती है। | आप उसका भरोसा वापस चाहते हैं। ग़ौर करें, “भूल गया” कहाँ गया?
 read गुरु नानक देव जी पूछते हैं हम सच के साथ जीने वाले कैसे बनें। पहली पंक्ति में धोने का भाव लें या सोचने का, लाख बार दोहराना भी काफ़ी नहीं। न चुप्पी, न ढेर सारा धन, न चतुराई। फिर झूठ की दीवार कैसे टूटे? पौड़ी हमें हुकम में चलने की ओर मोड़ती है। हुकम उस एक की रज़ा है जिसमें हम जीते हैं। शब्द चमकाते रहने से मेरे जीने में सच कैसे आएगा? यहाँ कहाँ से शुरू करूँ?
 ? lease | एजेंट का दफ़्तर नौ बजे खुलेगा। उस वक़्त आप फ़ोन कर सकते हैं। | क्या लिखें कि उसके नुक़सान में अपना हिस्सा मानें और ऐसा कुछ करने को कहें जो आपके हाथ में है?
 - result | “माफ़ करना, तुम्हें इंतज़ार करना पड़ा। कल जैसे भी हो वो शर्त बदलवा दूँगा।” | पक्की बात सुनकर शायद आज रात उसे चैन मिले। कल फिर एक ऐसे वादे पर इंतज़ार करना पड़ेगा जिसे निभाना आपके बस में नहीं।
-+ call | “मैं भूल गया। तुम राह देखती रहीं। माफ़ करना। नौ बजे फ़ोन करके बताऊँगा।” | अब उसे पता है क्या हुआ और कब ख़बर मिलेगी। वो तय कर सकेगी कि इससे उसे मदद मिलेगी या नहीं।
++ call | “मैं भूल गया। तुम सवाल नहीं पूछ पाईं। माफ़ करना। नौ बजे फ़ोन करके बताऊँगा।” | अब उसे पता है क्या हुआ और कब ख़बर मिलेगी। वो तय कर सकेगी कि इससे उसे मदद मिलेगी या नहीं।
 - rushed | “माफ़ करना। भागदौड़ में हम एजेंट से बात नहीं कर पाए। सुबह सबसे पहले फ़ोन करूँगा।” | फ़ोन करना काम आएगा। पर पहले जो वादा आपने तोड़ा था वो अब ऐसी बात हो गई जो आप दोनों से छूट गई।
 ? reply | “मुझे ये कल चाहिए था।” अब आप लिखने लगे कि काम पर क्या क्या बिगड़ा। | अगर आज ही माफ़ी मिलना ज़रूरी न हो तो क्या कह पाएँगे?
-+ wait | “हाँ, कल चाहिए था। मैं फिर भी नौ बजे फ़ोन करूँगा।” | वो अब भी नाराज़ हो सकती है। आज रात वो और कुछ न भी कहे तो भी सुबह फ़ोन करना ज़रूरी है।
++ wait | “हाँ, तुम्हें कल चाहिए था। मुझसे ग़लती हुई। मैं फिर भी नौ बजे फ़ोन करूँगा।” | वो अब भी नाराज़ हो सकती है। आज रात वो और कुछ न भी कहे तो भी सुबह फ़ोन करना ज़रूरी है।
 - explain | “अभी मेरी बात सुनोगी? पता चलेगा काम पर क्या हुआ तो तुम समझोगी।” | शायद उसे आपके काम की भी फ़िक्र हो। पर अभी तो एजेंट से जवाब मिलने से पहले उसे एक और काम दे दिया।
 take मैं भरोसेमंद लगने की कोशिश थोड़ी देर छोड़कर अपना एक वादा निभा सकता हूँ।
 today कोई संदेश सामने वाले की नज़र से पढ़कर देखें। क्या उसे पता चलेगा कि क्या हुआ और अब वो किस बात पर भरोसा कर सकता है?
 @ rent | घर बदलने के लिए रखे कुछ पैसे आपने बिना पूछे ख़र्च कर दिए। दोस्त शुक्रवार तक सारे पैसे वापस चाहती है। आप तब तक आधे लौटा सकते हैं। बाक़ी तनख़्वाह के दिन। | हाँ कहने से बहस रुक सकती है। फिर भी सच कैसे कहेंगे?
-- agree | “तुम ठीक कहती हो। पैसे तुम्हारे हैं। शुक्रवार पक्का।” | आपने माना कि पैसे लौटाने हैं। जो आप कर नहीं सकते उसका वादा किया तो फिर उसकी योजना बिगड़ सकती है।
-+ dates | “मैंने बिना पूछे ख़र्च किए। शुक्रवार को आधे दे सकता हूँ। बाक़ी तनख़्वाह के दिन।” | पूरे पैसे लौटाने की ज़िम्मेदारी और अपनी हद दोनों बता सकते हैं। उसे असली तारीख़ें चाहिए।
+- agree | “बिना पूछे ख़र्च नहीं करना चाहिए था। शुक्रवार तक सारे वापस, पक्का।” | आपने माना कि पैसे लौटाने हैं। जो आप कर नहीं सकते उसका वादा किया तो फिर उसकी योजना बिगड़ सकती है।
++ dates | “मैंने बिना पूछे ख़र्च किए। शुक्रवार को आधे लौटा दूँ? बाक़ी तनख़्वाह के दिन।” | पूरे पैसे लौटाने की ज़िम्मेदारी और अपनी हद दोनों बता सकते हैं। उसे असली तारीख़ें चाहिए।
 `,`
 # ਛੇ ਵਾਰ ਲਿਖਿਆ। ਮਾਫ਼ੀ ਅਜੇ ਵੀ ਰਹਿੰਦੀ ਹੈ।
 scene ਤੁਸੀਂ ਕਿਰਾਏਨਾਮਾ ਪੜ੍ਹਨ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਸੀ। ਨਾਲ ਰਹਿੰਦੀ ਸਹੇਲੀ ਸਾਰੀ ਸ਼ਾਮ ਉਡੀਕਦੀ ਰਹੀ। ਏਜੰਟ ਨੂੰ ਸਵਾਲ ਪੁੱਛਣ ਦਾ ਮੌਕਾ ਲੰਘ ਗਿਆ। ਤੁਸੀਂ ਛੇ ਵਾਰ ਮਾਫ਼ੀ ਲਿਖੀ। ਪਹਿਲੀ ਵਾਰ ਲਿਖਿਆ “ਮੈਂ ਭੁੱਲ ਗਿਆ।” ਛੇਵੀਂ ਵਾਰ ਰਹਿ ਗਿਆ “ਰਤਾ ਨੱਠ ਭੱਜ ਹੋ ਗਈ ਸੀ।” ਭੇਜਿਆ ਕੁਝ ਵੀ ਨਹੀਂ।
@@ -59,24 +59,24 @@ scene ਤੁਸੀਂ ਕਿਰਾਏਨਾਮਾ ਪੜ੍ਹਨ ਦਾ ਵਾ�
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਅਸੀਂ ਸਚਿਆਰੇ ਕਿਵੇਂ ਬਣੀਏ। ਪਹਿਲੀ ਸਤਰ ਵਿਚ ਧੋਣ ਦਾ ਭਾਵ ਲਈਏ ਜਾਂ ਸੋਚਣ ਦਾ, ਲੱਖ ਵਾਰ ਦੁਹਰਾਉਣਾ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ। ਨਾ ਚੁੱਪ, ਨਾ ਢੇਰ ਸਾਰਾ ਧਨ, ਨਾ ਸਿਆਣਪਾਂ। ਫੇਰ ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ? ਪਉੜੀ ਸਾਨੂੰ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਮੋੜਦੀ ਹੈ। ਹੁਕਮ ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਹੈ ਜਿਸ ਵਿਚ ਅਸੀਂ ਜੀਉਂਦੇ ਹਾਂ। ਸ਼ਬਦ ਲਿਸ਼ਕਾਉਂਦੇ ਰਹਿਣ ਨਾਲ ਮੇਰੇ ਜੀਣ ਵਿਚ ਸੱਚ ਕਿਵੇਂ ਆਊ? ਇੱਥੇ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਾਂ?
 ? lease | ਏਜੰਟ ਦਾ ਦਫ਼ਤਰ ਨੌਂ ਵਜੇ ਖੁੱਲ੍ਹੂ। ਉਦੋਂ ਤੁਸੀਂ ਫ਼ੋਨ ਕਰ ਸਕਦੇ ਹੋ। | ਕੀ ਲਿਖੀਏ ਕਿ ਉਹਦੇ ਨੁਕਸਾਨ ਵਿਚ ਆਪਣਾ ਹਿੱਸਾ ਮੰਨੀਏ ਤੇ ਅਜਿਹਾ ਕੁਝ ਕਰਨ ਨੂੰ ਆਖੀਏ ਜੋ ਆਪਣੇ ਹੱਥ ਹੈ?
 - result | “ਮਾਫ਼ ਕਰੀਂ, ਤੈਨੂੰ ਉਡੀਕਣਾ ਪਿਆ। ਕੱਲ੍ਹ ਜਿਵੇਂ ਵੀ ਹੋਇਆ ਉਹ ਸ਼ਰਤ ਬਦਲਵਾ ਦਿਆਂਗਾ।” | ਪੱਕੀ ਗੱਲ ਸੁਣ ਕੇ ਸ਼ਾਇਦ ਅੱਜ ਰਾਤ ਉਹਨੂੰ ਚੈਨ ਮਿਲੇ। ਕੱਲ੍ਹ ਫੇਰ ਇਕ ਅਜਿਹੇ ਵਾਅਦੇ ’ਤੇ ਉਡੀਕਣਾ ਪੈ ਸਕਦਾ ਹੈ ਜੋ ਨਿਭਾਉਣਾ ਤੁਹਾਡੇ ਵੱਸ ਨਹੀਂ।
-+ call | “ਮੈਂ ਭੁੱਲ ਗਿਆ। ਤੂੰ ਉਡੀਕਦੀ ਰਹੀ। ਮਾਫ਼ ਕਰੀਂ। ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰ ਕੇ ਦੱਸਾਂਗਾ।” | ਹੁਣ ਉਹਨੂੰ ਪਤਾ ਹੈ ਕੀ ਹੋਇਆ ਤੇ ਕਦੋਂ ਖ਼ਬਰ ਮਿਲੂ। ਉਹ ਤੈਅ ਕਰ ਸਕੇਗੀ ਕਿ ਇਸ ਨਾਲ ਉਹਨੂੰ ਮਦਦ ਮਿਲੂ ਜਾਂ ਨਹੀਂ।
-- rushed | “ਮਾਫ਼ ਕਰੀਂ। ਨੱਠ ਭੱਜ ਵਿਚ ਅਸੀਂ ਏਜੰਟ ਨਾਲ ਗੱਲ ਨਾ ਕਰ ਸਕੇ। ਸਵੇਰੇ ਉੱਠਦਿਆਂ ਹੀ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਫ਼ੋਨ ਕਰਨਾ ਕੰਮ ਆਊ। ਪਰ ਪਹਿਲਾਂ ਜਿਹੜਾ ਵਾਅਦਾ ਤੁਸੀਂ ਤੋੜਿਆ ਸੀ ਉਹ ਹੁਣ ਅਜਿਹੀ ਗੱਲ ਬਣ ਗਈ ਜੋ ਦੋਵਾਂ ਤੋਂ ਰਹਿ ਗਈ।
++ call | “ਮੈਂ ਭੁੱਲ ਗਿਆ। ਤੂੰ ਸਵਾਲ ਨਾ ਪੁੱਛ ਸਕੀ। ਮਾਫ਼ ਕਰੀਂ। ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰ ਕੇ ਦੱਸਾਂਗਾ।” | ਹੁਣ ਉਹਨੂੰ ਪਤਾ ਹੈ ਕੀ ਹੋਇਆ ਤੇ ਕਦੋਂ ਖ਼ਬਰ ਮਿਲੂ। ਉਹ ਤੈਅ ਕਰ ਸਕੇਗੀ ਕਿ ਇਸ ਨਾਲ ਉਹਨੂੰ ਮਦਦ ਮਿਲੂ ਜਾਂ ਨਹੀਂ।
+- rushed | “ਮਾਫ਼ ਕਰੀਂ। ਨੱਠ ਭੱਜ ਵਿਚ ਅਸੀਂ ਏਜੰਟ ਨਾਲ ਗੱਲ ਨਾ ਕਰ ਸਕੇ। ਦਫ਼ਤਰ ਖੁੱਲ੍ਹਦੇ ਹੀ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਫ਼ੋਨ ਕਰਨਾ ਕੰਮ ਆਊ। ਪਰ ਪਹਿਲਾਂ ਜਿਹੜਾ ਵਾਅਦਾ ਤੁਸੀਂ ਤੋੜਿਆ ਸੀ ਉਹ ਹੁਣ ਅਜਿਹੀ ਗੱਲ ਬਣ ਗਈ ਜੋ ਦੋਵਾਂ ਤੋਂ ਰਹਿ ਗਈ।
 ? reply | “ਮੈਨੂੰ ਇਹ ਕੱਲ੍ਹ ਚਾਹੀਦਾ ਸੀ।” ਹੁਣ ਤੁਸੀਂ ਲਿਖਣ ਲੱਗੇ ਕਿ ਕੰਮ ’ਤੇ ਕੀ ਕੀ ਵਿਗੜਿਆ। | ਜੇ ਅੱਜ ਹੀ ਮਾਫ਼ੀ ਮਿਲਣੀ ਜ਼ਰੂਰੀ ਨਾ ਹੋਵੇ ਤਾਂ ਕੀ ਕਹਿ ਸਕੋਗੇ?
-+ wait | “ਹਾਂ, ਕੱਲ੍ਹ ਚਾਹੀਦਾ ਸੀ। ਮੈਂ ਫੇਰ ਵੀ ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਉਹ ਅਜੇ ਵੀ ਨਾਰਾਜ਼ ਹੋ ਸਕਦੀ ਹੈ। ਅੱਜ ਰਾਤ ਉਹ ਹੋਰ ਕੁਝ ਨਾ ਵੀ ਆਖੇ ਤਾਂ ਵੀ ਸਵੇਰੇ ਫ਼ੋਨ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।
++ wait | “ਹਾਂ, ਤੈਨੂੰ ਕੱਲ੍ਹ ਚਾਹੀਦਾ ਸੀ। ਮੈਥੋਂ ਗ਼ਲਤੀ ਹੋਈ। ਮੈਂ ਫੇਰ ਵੀ ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਉਹ ਅਜੇ ਵੀ ਨਾਰਾਜ਼ ਹੋ ਸਕਦੀ ਹੈ। ਅੱਜ ਰਾਤ ਉਹ ਹੋਰ ਕੁਝ ਨਾ ਵੀ ਆਖੇ ਤਾਂ ਵੀ ਸਵੇਰੇ ਫ਼ੋਨ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।
 - explain | “ਹੁਣੇ ਮੇਰੀ ਗੱਲ ਸੁਣੇਂਗੀ? ਪਤਾ ਲੱਗੂ ਕੰਮ ’ਤੇ ਕੀ ਹੋਇਆ ਤਾਂ ਤੂੰ ਸਮਝੇਂਗੀ।” | ਸ਼ਾਇਦ ਉਹਨੂੰ ਤੁਹਾਡੇ ਕੰਮ ਦਾ ਵੀ ਫ਼ਿਕਰ ਹੋਵੇ। ਪਰ ਅਜੇ ਤਾਂ ਏਜੰਟ ਤੋਂ ਜਵਾਬ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਉਹਨੂੰ ਇਕ ਹੋਰ ਕੰਮ ਦੇ ਦਿੱਤਾ।
 take ਮੈਂ ਭਰੋਸੇਯੋਗ ਦਿੱਸਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਰਤਾ ਛੱਡ ਕੇ ਆਪਣਾ ਇਕ ਵਾਅਦਾ ਨਿਭਾ ਸਕਦਾ ਹਾਂ।
 today ਕੋਈ ਸੁਨੇਹਾ ਅਗਲੇ ਦੇ ਪਾਸਿਓਂ ਪੜ੍ਹ ਕੇ ਵੇਖੋ। ਕੀ ਉਹਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਕੀ ਹੋਇਆ ਤੇ ਹੁਣ ਕੀਹਦਾ ਭਰੋਸਾ ਕਰ ਸਕਦਾ ਹੈ?
 @ rent | ਘਰ ਬਦਲਣ ਲਈ ਰੱਖੇ ਕੁਝ ਪੈਸੇ ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਖ਼ਰਚ ਲਏ। ਸਹੇਲੀ ਸ਼ੁੱਕਰਵਾਰ ਤੱਕ ਸਾਰੇ ਪੈਸੇ ਵਾਪਸ ਚਾਹੁੰਦੀ ਹੈ। ਤੁਸੀਂ ਉਦੋਂ ਤੱਕ ਅੱਧੇ ਮੋੜ ਸਕਦੇ ਹੋ। ਬਾਕੀ ਤਨਖ਼ਾਹ ਵਾਲੇ ਦਿਨ। | ਹਾਂ ਕਹਿਣ ਨਾਲ ਬਹਿਸ ਮੁੱਕ ਸਕਦੀ ਹੈ। ਫੇਰ ਵੀ ਸੱਚ ਕਿਵੇਂ ਦੱਸੋਗੇ?
-- agree | “ਤੂੰ ਠੀਕ ਆਖਦੀ ਏਂ। ਪੈਸੇ ਤੇਰੇ ਨੇ। ਸ਼ੁੱਕਰਵਾਰ ਪੱਕਾ।” | ਤੁਸੀਂ ਮੰਨਿਆ ਕਿ ਪੈਸੇ ਮੋੜਨੇ ਹਨ। ਜੋ ਤੁਸੀਂ ਕਰ ਨਹੀਂ ਸਕਦੇ ਉਹਦਾ ਵਾਅਦਾ ਕੀਤਾ ਤਾਂ ਫੇਰ ਉਹਦਾ ਪ੍ਰੋਗਰਾਮ ਵਿਗੜ ਸਕਦਾ ਹੈ।
-+ dates | “ਮੈਂ ਬਿਨਾਂ ਪੁੱਛੇ ਖ਼ਰਚ ਲਏ। ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਅੱਧੇ ਦੇ ਸਕਦਾ ਹਾਂ। ਬਾਕੀ ਤਨਖ਼ਾਹ ਵਾਲੇ ਦਿਨ।” | ਪੂਰੇ ਪੈਸੇ ਮੋੜਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਤੇ ਆਪਣੀ ਹੱਦ ਦੋਵੇਂ ਦੱਸ ਸਕਦੇ ਹੋ। ਉਹਨੂੰ ਅਸਲੀ ਤਰੀਕਾਂ ਚਾਹੀਦੀਆਂ ਨੇ।
+- agree | “ਬਿਨਾਂ ਪੁੱਛੇ ਖ਼ਰਚ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ ਸੀ। ਸ਼ੁੱਕਰਵਾਰ ਤੱਕ ਸਾਰੇ ਮੋੜ ਦਿਆਂਗਾ, ਪੱਕਾ।” | ਤੁਸੀਂ ਮੰਨਿਆ ਕਿ ਪੈਸੇ ਮੋੜਨੇ ਹਨ। ਜੋ ਤੁਸੀਂ ਕਰ ਨਹੀਂ ਸਕਦੇ ਉਹਦਾ ਵਾਅਦਾ ਕੀਤਾ ਤਾਂ ਫੇਰ ਉਹਦਾ ਪ੍ਰੋਗਰਾਮ ਵਿਗੜ ਸਕਦਾ ਹੈ।
++ dates | “ਮੈਂ ਬਿਨਾਂ ਪੁੱਛੇ ਖ਼ਰਚ ਲਏ। ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਅੱਧੇ ਮੋੜ ਦਿਆਂ? ਬਾਕੀ ਤਨਖ਼ਾਹ ਵਾਲੇ ਦਿਨ।” | ਪੂਰੇ ਪੈਸੇ ਮੋੜਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਤੇ ਆਪਣੀ ਹੱਦ ਦੋਵੇਂ ਦੱਸ ਸਕਦੇ ਹੋ। ਉਹਨੂੰ ਅਸਲੀ ਤਰੀਕਾਂ ਚਾਹੀਦੀਆਂ ਨੇ।
 `),
     child:story(`
 # A very tidy shelf
 scene You borrowed your sister’s purple pen. It rolled under the bus seat and you left it there. She needs it for her poster. You’ve lined up her pencils, sorted her books and tidied her shelf. She’s still looking for the pen.
-? shelf | Why might she go on looking even after all that work?
-+ missing | Nobody has told her where the pen went. | You know the one thing she needs to hear. It might be hard to say.
-- tidy | Her things might need tidying one more time. | You want to help her find it. Could any amount of tidying bring it off the bus?
-read When I want to feel good again, I can do the same thing over and over. Guru Nanak Dev Ji asks a bigger question. How do we become truthful? Even lots of clever ideas can’t get us there. Guru Ji points us towards walking in Hukam, the way of the One we all live in.
+? shelf | What do you know about the pen that she doesn’t?
++ missing | I saw it roll under the bus seat. | You know the one thing she needs to hear. It might be hard to say.
+- tidy | Maybe she hasn’t looked behind the books yet. | That’s a good place to look for a lost pen. Where did you last see this one?
+read When I want to feel good again, I can do the same thing over and over. Guru Nanak Dev Ji asks a bigger question. How do we become truthful? Even lots of clever ideas can’t get us there. Guru Ji points to living in Hukam. That’s the One’s order, in which we all live.
 ? bus | “Have you seen it?” she asks. | How can you answer her and help her finish the poster?
 - quiet | Hand her your blue pen and quietly go on sorting. | Blue might work. She could still spend all afternoon looking for the purple one.
 + blue | “I left it on the bus. I’m sorry. Would my blue one work?” | Now she knows where it went. She can choose another colour. You can ask a grown-up about the lost pen.
@@ -88,9 +88,9 @@ today If a hard thing gets stuck, try asking a grown-up, “Will you help me tel
 `,`
 # कितनी साफ़ अलमारी!
 scene तुमने दीदी की बैंगनी कलम ली थी। वो बस की सीट के नीचे लुढ़क गई और वहीं छूट गई। दीदी को पोस्टर बनाना है। तुमने उनकी पेंसिलें सीधी कर दीं, किताबें लगा दीं, अलमारी साफ़ कर दी। वो अब भी कलम ढूँढ़ रही हैं।
-? shelf | इतनी मेहनत के बाद भी दीदी क्यों ढूँढ़ती रहेंगी?
-+ missing | किसी ने उन्हें बताया ही नहीं कि कलम कहाँ गई। | जो बात उन्हें पता होनी चाहिए वो तुम्हें पता है। कहना मुश्किल लग सकता है।
-- tidy | शायद उनका सामान एक बार फिर ठीक से लगाना पड़े। | तुम ढूँढ़ने में मदद करना चाहते हो। कितनी भी सफ़ाई कर लो, क्या बस से कलम आ जाएगी?
+? shelf | कलम के बारे में तुम क्या जानते हो जो दीदी को नहीं पता?
++ missing | मैंने उसे बस की सीट के नीचे लुढ़कते देखा था। | जो बात उन्हें पता होनी चाहिए वो तुम्हें पता है। कहना मुश्किल लग सकता है।
+- tidy | शायद दीदी ने किताबों के पीछे नहीं देखा। | खोई हुई कलम वहाँ ढूँढ़ना अच्छा ख़याल है। पर ये वाली कलम तुमने आख़िरी बार कहाँ देखी थी?
 read फिर से अच्छा लगने के लिए मैं एक ही काम बार बार करता रह सकता हूँ। गुरु नानक देव जी इससे बड़ा सवाल पूछते हैं। हम सच के साथ जीना कैसे सीखें? ढेर सारी चतुराई भी काफ़ी नहीं। गुरु जी हुकम में चलने की ओर इशारा करते हैं। हुकम उस एक की रज़ा है जिसमें हम सब जीते हैं।
 ? bus | “तुमने देखी है?” दीदी ने पूछा। | उन्हें जवाब भी कैसे दोगे और पोस्टर पूरा करने में मदद भी कैसे करोगे?
 - quiet | अपनी नीली कलम दे दो और चुपचाप सामान लगाते रहो। | हो सकता है नीली काम आ जाए। पर बैंगनी वाली ढूँढ़ते ढूँढ़ते उनकी पूरी दोपहर निकल सकती है।
@@ -103,9 +103,9 @@ today कोई मुश्किल बात गले में अटक �
 `,`
 # ਕਿੰਨੀ ਸਾਫ਼ ਅਲਮਾਰੀ!
 scene ਤੂੰ ਦੀਦੀ ਦੀ ਜਾਮਣੀ ਕਲਮ ਲਈ ਸੀ। ਉਹ ਬੱਸ ਦੀ ਸੀਟ ਹੇਠ ਰੁੜ੍ਹ ਗਈ ਤੇ ਉੱਥੇ ਹੀ ਰਹਿ ਗਈ। ਦੀਦੀ ਨੇ ਪੋਸਟਰ ਬਣਾਉਣਾ ਹੈ। ਤੂੰ ਉਹਨਾਂ ਦੀਆਂ ਪੈਨਸਿਲਾਂ ਸਿੱਧੀਆਂ ਕਰ ਦਿੱਤੀਆਂ, ਕਿਤਾਬਾਂ ਟਿਕਾ ਦਿੱਤੀਆਂ, ਅਲਮਾਰੀ ਸਾਫ਼ ਕਰ ਦਿੱਤੀ। ਉਹ ਅਜੇ ਵੀ ਕਲਮ ਲੱਭ ਰਹੇ ਨੇ।
-? shelf | ਐਨੀ ਮਿਹਨਤ ਪਿੱਛੋਂ ਵੀ ਦੀਦੀ ਕਿਉਂ ਲੱਭਦੇ ਰਹਿਣਗੇ?
-+ missing | ਕਿਸੇ ਨੇ ਉਹਨਾਂ ਨੂੰ ਦੱਸਿਆ ਹੀ ਨਹੀਂ ਕਿ ਕਲਮ ਕਿੱਥੇ ਗਈ। | ਜਿਹੜੀ ਗੱਲ ਉਹਨਾਂ ਨੂੰ ਪਤਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ ਉਹ ਤੈਨੂੰ ਪਤਾ ਹੈ। ਕਹਿਣੀ ਔਖੀ ਲੱਗ ਸਕਦੀ ਹੈ।
-- tidy | ਸ਼ਾਇਦ ਉਹਨਾਂ ਦਾ ਸਾਮਾਨ ਇਕ ਵਾਰ ਫੇਰ ਟਿਕਾਉਣਾ ਪਊ। | ਤੂੰ ਲੱਭਣ ਵਿਚ ਮਦਦ ਕਰਨੀ ਚਾਹੁੰਦਾ ਹੈਂ। ਜਿੰਨੀ ਮਰਜ਼ੀ ਸਫ਼ਾਈ ਕਰ ਲੈ, ਕੀ ਬੱਸ ਤੋਂ ਕਲਮ ਆ ਜਾਊ?
+? shelf | ਕਲਮ ਬਾਰੇ ਤੈਨੂੰ ਕੀ ਪਤਾ ਹੈ ਜੋ ਦੀਦੀ ਨੂੰ ਨਹੀਂ ਪਤਾ?
++ missing | ਮੈਂ ਉਹਨੂੰ ਬੱਸ ਦੀ ਸੀਟ ਹੇਠ ਰੁੜ੍ਹਦੇ ਵੇਖਿਆ ਸੀ। | ਜਿਹੜੀ ਗੱਲ ਉਹਨਾਂ ਨੂੰ ਪਤਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ ਉਹ ਤੈਨੂੰ ਪਤਾ ਹੈ। ਕਹਿਣੀ ਔਖੀ ਲੱਗ ਸਕਦੀ ਹੈ।
+- tidy | ਸ਼ਾਇਦ ਦੀਦੀ ਨੇ ਕਿਤਾਬਾਂ ਪਿੱਛੇ ਨਹੀਂ ਵੇਖਿਆ। | ਗੁਆਚੀ ਕਲਮ ਉੱਥੇ ਲੱਭਣ ਦਾ ਖ਼ਿਆਲ ਚੰਗਾ ਹੈ। ਪਰ ਇਹ ਵਾਲੀ ਕਲਮ ਤੂੰ ਅਖ਼ੀਰਲੀ ਵਾਰ ਕਿੱਥੇ ਵੇਖੀ ਸੀ?
 read ਫੇਰ ਚੰਗਾ ਮਹਿਸੂਸ ਕਰਨ ਲਈ ਮੈਂ ਇਕੋ ਕੰਮ ਵਾਰ ਵਾਰ ਕਰਦਾ ਰਹਿ ਸਕਦਾ ਹਾਂ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਇਸ ਤੋਂ ਵੱਡਾ ਸਵਾਲ ਪੁੱਛਦੇ ਹਨ। ਅਸੀਂ ਸਚਿਆਰੇ ਕਿਵੇਂ ਬਣੀਏ? ਢੇਰ ਸਾਰੀਆਂ ਸਿਆਣਪਾਂ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ। ਗੁਰੂ ਜੀ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੇ ਹਨ। ਹੁਕਮ ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਹੈ ਜਿਸ ਵਿਚ ਅਸੀਂ ਸਾਰੇ ਜੀਉਂਦੇ ਹਾਂ।
 ? bus | “ਤੂੰ ਵੇਖੀ ਹੈ?” ਦੀਦੀ ਨੇ ਪੁੱਛਿਆ। | ਉਹਨਾਂ ਨੂੰ ਜਵਾਬ ਵੀ ਕਿਵੇਂ ਦੇਵੇਂਗਾ ਤੇ ਪੋਸਟਰ ਪੂਰਾ ਕਰਨ ਵਿਚ ਮਦਦ ਵੀ ਕਿਵੇਂ ਕਰੇਂਗਾ?
 - quiet | ਆਪਣੀ ਨੀਲੀ ਕਲਮ ਦੇ ਦੇ ਤੇ ਚੁੱਪ ਕਰ ਕੇ ਸਾਮਾਨ ਟਿਕਾਉਂਦਾ ਰਹਿ। | ਹੋ ਸਕਦਾ ਹੈ ਨੀਲੀ ਕੰਮ ਆ ਜਾਵੇ। ਪਰ ਜਾਮਣੀ ਵਾਲੀ ਲੱਭਦਿਆਂ ਉਹਨਾਂ ਦੀ ਪੂਰੀ ਦੁਪਹਿਰ ਲੰਘ ਸਕਦੀ ਹੈ।
@@ -119,7 +119,7 @@ today ਕੋਈ ਔਖੀ ਗੱਲ ਗਲ਼ ਵਿਚ ਫਸ ਜਾਵੇ ਤ�
     teen:story(`
 # Twenty minutes of being quiet
 scene You told one friend why Simran was away. You’d promised to keep it between you. At lunch you sit beside Simran in total silence. For twenty minutes you haven’t said a thing wrong. Then she shows you a message. “How does he know?”
-read Guru Nanak Dev Ji asks what breaks the wall between me and living truthfully. Even deep silence can leave something unsettled inside. I can sit here without a word and still be working out how to look innocent. Guru Ji turns us towards walking in Hukam, the divine order that holds us both. What could that loosen in me at this table?
+read Guru Nanak Dev Ji asks what breaks the wall between me and living truthfully. Even deep silence can leave something unsettled inside. I can sit here without a word and still be working out how to look innocent. Guru Ji turns us towards walking in Hukam, the divine order that holds us both. What am I still trying to prove about myself?
 ? table | People are still eating around you. | Which reply owns the breach without giving away her story again?
 + own | “I told him. Sorry. Can we talk in private?” | She knows who told him. She can choose where to talk, or whether she wants to talk to you yet.
 - hush | “I think it’s best we keep quiet about this from now on.” | That might limit the gossip. It leaves her guessing who she can trust.
@@ -136,7 +136,7 @@ read गुरु नानक देव जी पूछते हैं कि
 ? table | आसपास और लोग खाना खा रहे हैं। | क्या कहोगे कि भरोसा तोड़ने की बात मानो और उसका राज़ दोबारा न खुले?
 + own | “मैंने बताया। माफ़ करना। अकेले में बात करें?” | उसे पता चल गया किसने बताया। अब वो तय कर सकती है कहाँ बात करे और अभी तुमसे बात करना चाहती भी है या नहीं।
 - hush | “मुझे लगता है आगे से इस पर चुप रहें तो अच्छा है।” | इससे शायद बात कम फैले। वो अब भी सोचती रहेगी कि किस पर भरोसा करे।
-- repeat | यहीं उसे एक एक शब्द बता दो कि तुमने उससे क्या कहा था। | तुम सच बताने को तैयार हो। साथ वाली मेज़ पर बैठे लोग भी उसका राज़ सुन लेंगे।
+- repeat | सबके सामने सिमरन को हूबहू बता दो कि दोस्त से क्या कहा था। | तुम सच बताने को तैयार हो। साथ वाली मेज़ पर बैठे लोग भी उसका राज़ सुन लेंगे।
 take चुप रहकर भी मैं अपनी सफ़ाई देने में लगा रह सकता हूँ।
 today भीड़ में किसी का जवाब देना हो तो सोचकर देखो, क्या अभी मान सकता हूँ और किस बात के लिए अकेला होना ज़रूरी है?
 @ post | तुमने आपस के मज़ाक का स्क्रीनशॉट एक दोस्त को भेजा। अब वो ऐसी जगह लगा है जहाँ सब देख सकते हैं। तुमसे पूछा गया कि वहाँ कैसे पहुँचा। | तुम कहाँ तक जानते हो और कहाँ से अंदाज़ा लगा रहे हो?
@@ -146,7 +146,7 @@ today भीड़ में किसी का जवाब देना ह�
 # ਵੀਹ ਮਿੰਟ ਦੀ ਚੁੱਪ
 scene ਤੂੰ ਇਕ ਦੋਸਤ ਨੂੰ ਦੱਸ ਦਿੱਤਾ ਕਿ ਸਿਮਰਨ ਸਕੂਲ ਕਿਉਂ ਨਹੀਂ ਆਈ ਸੀ। ਉਹਦੇ ਨਾਲ ਵਾਅਦਾ ਕੀਤਾ ਸੀ ਕਿ ਗੱਲ ਤੁਹਾਡੇ ਦੋਵਾਂ ਵਿਚ ਰਹੂ। ਅੱਜ ਦੁਪਹਿਰ ਤੂੰ ਉਹਦੇ ਕੋਲ ਚੁੱਪ ਕਰ ਕੇ ਬੈਠਾ ਹੈਂ। ਵੀਹ ਮਿੰਟ ਵਿਚ ਇਕ ਵੀ ਗ਼ਲਤ ਗੱਲ ਨਹੀਂ ਆਖੀ। ਓਦੋਂ ਹੀ ਉਹਨੇ ਇਕ ਸੁਨੇਹਾ ਵਿਖਾਇਆ। “ਇਹਨੂੰ ਕਿਵੇਂ ਪਤਾ?”
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਸਚਿਆਰੇ ਬਣਨ ਦੇ ਰਾਹ ਵਿਚ ਖੜ੍ਹੀ ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ। ਡੂੰਘੀ ਚੁੱਪ ਵਿਚ ਵੀ ਅੰਦਰ ਹਿਲਜੁਲ ਰਹਿ ਸਕਦੀ ਹੈ। ਮੈਂ ਬਿਨਾਂ ਬੋਲੇ ਬੈਠਾ ਹਾਂ ਪਰ ਅੰਦਰ ਹਿਸਾਬ ਲਾ ਰਿਹਾ ਹਾਂ ਕਿ ਕਿਵੇਂ ਵਿਖਾਵਾਂ ਮੇਰੀ ਕੋਈ ਗ਼ਲਤੀ ਨਹੀਂ। ਗੁਰੂ ਜੀ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਮੋੜਦੇ ਹਨ। ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਵਿਚ ਅਸੀਂ ਦੋਵੇਂ ਜੀਉਂਦੇ ਹਾਂ। ਇੱਥੇ ਬੈਠਿਆਂ ਮੈਂ ਕਿਹੜੀ ਜ਼ਿੱਦ ਛੱਡ ਸਕਦਾ ਹਾਂ?
-? table | ਆਲੇ ਦੁਆਲੇ ਹੋਰ ਲੋਕ ਰੋਟੀ ਖਾ ਰਹੇ ਨੇ। | ਕੀ ਆਖੇਂਗਾ ਕਿ ਭਰੋਸਾ ਤੋੜਨ ਦੀ ਗੱਲ ਮੰਨੇ ਤੇ ਉਹਦਾ ਭੇਤ ਦੁਬਾਰਾ ਨਾ ਖੁੱਲ੍ਹੇ?
+? table | ਆਲੇ ਦੁਆਲੇ ਹੋਰ ਲੋਕ ਰੋਟੀ ਖਾ ਰਹੇ ਨੇ। | ਕੀ ਆਖੇਂਗਾ ਤਾਂ ਜੋ ਆਪਣੀ ਗ਼ਲਤੀ ਵੀ ਮੰਨ ਲਵੇਂ ਤੇ ਸਿਮਰਨ ਦਾ ਭੇਤ ਵੀ ਨਾ ਖੁੱਲ੍ਹੇ?
 + own | “ਮੈਂ ਦੱਸਿਆ ਸੀ। ਮਾਫ਼ ਕਰੀਂ। ਇਕੱਲਿਆਂ ਗੱਲ ਕਰੀਏ?” | ਉਹਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਕੀਹਨੇ ਦੱਸਿਆ। ਹੁਣ ਉਹ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ ਕਿੱਥੇ ਗੱਲ ਕਰੇ ਤੇ ਅਜੇ ਤੇਰੇ ਨਾਲ ਗੱਲ ਕਰਨੀ ਵੀ ਚਾਹੁੰਦੀ ਹੈ ਕਿ ਨਹੀਂ।
 - hush | “ਮੈਨੂੰ ਲੱਗਦਾ ਅੱਗੇ ਤੋਂ ਇਸ ਬਾਰੇ ਚੁੱਪ ਰਹੀਏ ਤਾਂ ਚੰਗਾ।” | ਇਸ ਨਾਲ ਸ਼ਾਇਦ ਗੱਲ ਘੱਟ ਫੈਲੇ। ਉਹ ਅਜੇ ਵੀ ਸੋਚਦੀ ਰਹੂ ਕਿ ਕੀਹਦੇ ’ਤੇ ਭਰੋਸਾ ਕਰੇ।
 - repeat | ਇੱਥੇ ਹੀ ਉਹਨੂੰ ਇਕ ਇਕ ਲਫ਼ਜ਼ ਦੱਸ ਦੇ ਕਿ ਤੂੰ ਕੀ ਆਖਿਆ ਸੀ। | ਤੂੰ ਸੱਚ ਦੱਸਣ ਨੂੰ ਤਿਆਰ ਹੈਂ। ਨਾਲ ਦੇ ਮੇਜ਼ ’ਤੇ ਬੈਠੇ ਵੀ ਉਹਦਾ ਭੇਤ ਸੁਣ ਲੈਣਗੇ।
@@ -165,7 +165,7 @@ read Guru Nanak Dev Ji pictures a hunger that could outlast a world of possessio
 + hearing | Admit you haven’t heard it yet. Listen, then tell her one point that stayed with you. | She gets the truth first. And when you name the point that moved you, she’ll know you were there for those four minutes.
 - buy | Order the book and add a note about how proud you are of her courage. | You can mean every word of that note and still know nothing about her argument.
 ? after | After you listen, she says, “The worst bit was seeing the empty chair.” | What would it sound like to stay with that truth?
-+ chair | “You looked for me. I said I’d be there. I’m sorry.” | The recording mattered. It couldn’t fill that chair for her. Both can be true.
++ chair | “You saw my empty chair. I’d promised to be there. I’m sorry.” | The recording mattered. It couldn’t fill that chair for her. Both can be true.
 - score | “I’ve listened twice now. Did you see the books I picked for you?” | These are real signs of care. You’re hoping they’ll settle a question she wasn’t asking.
 take When I keep adding gifts, I can ask which absence I’m trying to cover.
 today Someone may already have told you how they’d like your attention. Try going back to their actual words.
@@ -174,14 +174,14 @@ today Someone may already have told you how they’d like your attention. Try go
 - course | “I’ve signed you up for the best bookkeeping course in town.” | Generous, and maybe valuable. They could finish it without seeing how you close this shop.
 `,`
 # एक और पार्सल
-scene बेटी की पहली बहस में आने का वादा किया था। काम देर तक चला और आप नहीं जा पाए। मंच पर बोलने की दो किताबें उसे दे चुके हैं। एक और बढ़िया किताब ख़रीदने ही वाले हैं कि बेटी की आवाज़ आई। “मेरी स्पीच सुन पाए?” उसने सोमवार को रिकॉर्डिंग भेजी थी।
+scene बेटी की पहली वाद-विवाद प्रतियोगिता में आने का वादा किया था। काम देर तक चला और आप नहीं जा पाए। मंच पर बोलने की दो किताबें उसे दे चुके हैं। एक और बढ़िया किताब ख़रीदने ही वाले हैं कि फ़ोन पर बेटी का वॉइस नोट आया। “मेरी स्पीच सुन पाए?” उसने सोमवार को रिकॉर्डिंग भेजी थी।
 read गुरु नानक देव जी ऐसी भूख की बात करते हैं जो दुनिया भर का सामान जुटाकर भी रह जाए। ढेर सारी चतुराई भी कम पड़ जाती है। झूठ की दीवार कैसे टूटे, हम सच के साथ जीने वाले कैसे बनें? पौड़ी हुकम में चलने की ओर इशारा करती है। उस एक की रज़ा में ज़िंदगी चलती है। तीसरी किताब से मेरा पछतावा पल भर को शांत हो सकता है। इससे मैं किसकी भूख मिटा रहा हूँ?
 ? play | आप अभी रिकॉर्डिंग चला सकते हैं। आपके पास दस मिनट हैं। बेटी चार मिनट बोली थी। | इन मिनटों में क्या करें कि आपकी दिलचस्पी उसे सुनने में भी दिखे?
 - coaching | किताब से साँस सँभालने वाला हिस्सा भेज दें। याद है वो कितनी घबराई हुई थी। | आपको उसकी एक असली चिंता याद रही। उसे अब भी पता नहीं चलेगा कि हिम्मत करके उसने जो कहा वो आपने सुना भी या नहीं।
 + hearing | मान लें कि अभी नहीं सुनी। सुनें और बताएँ कि कौन सी बात आपके मन में रह गई। | पहले उसे सच पता लगा। जब आप उस बात का ज़िक्र करेंगे जिसने आपको छुआ, उसे पता चलेगा कि वो चार मिनट आपने उसे दिए।
 - buy | किताब मँगवा लें। साथ में लिखें कि उसकी हिम्मत पर आपको कितना नाज़ है। | आप हर शब्द दिल से लिख सकते हैं और फिर भी उसकी दलील के बारे में कुछ नहीं जानेंगे।
 ? after | सुनने के बाद बेटी ने कहा, “सबसे बुरा तब लगा जब कुर्सी ख़ाली दिखी।” | उसकी बात बीच में छोड़े बिना क्या कहेंगे?
-+ chair | “तुमने मुझे ढूँढ़ा था। मैंने आने को कहा था। मुझे माफ़ करना।” | रिकॉर्डिंग सुनना मायने रखता था। उससे उस दिन की ख़ाली कुर्सी नहीं भरी। दोनों बातें सच हैं।
++ chair | “तुमने मेरी ख़ाली कुर्सी देखी। मैंने आने का वादा किया था। मुझे माफ़ करना।” | रिकॉर्डिंग सुनना मायने रखता था। उससे उस दिन की ख़ाली कुर्सी नहीं भरी। दोनों बातें सच हैं।
 - score | “अब तो दो बार सुन ली। मैंने जो किताबें चुनीं वो देखीं?” | ये प्यार जताने के असली तरीक़े हैं। पर आप उस बात का हिसाब दे रहे हैं जो उसने पूछी ही नहीं।
 take जब तोहफ़े बढ़ते जाएँ तो मैं पूछ सकता हूँ कि कौन सी ग़ैरहाज़िरी ढकने की कोशिश कर रहा हूँ।
 today हो सकता है कोई आपको बता चुका हो कि उसे आपका ध्यान किस तरह चाहिए। उसी के शब्दों पर लौटकर देखें।
@@ -190,14 +190,14 @@ today हो सकता है कोई आपको बता चुका �
 - course | “मैंने शहर में हिसाब की सबसे अच्छी क्लास में तुम्हारा नाम लिखवा दिया है।” | ये बड़ी मदद हो सकती है। पर पूरी क्लास के बाद भी शायद उसे पता न हो कि इस दुकान को आप कैसे बंद करते हैं।
 `,`
 # ਇਕ ਹੋਰ ਪਾਰਸਲ
-scene ਧੀ ਦੇ ਪਹਿਲੇ ਬਹਿਸ ਮੁਕਾਬਲੇ ਵਿਚ ਆਉਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਸੀ। ਕੰਮ ਲੇਟ ਮੁੱਕਿਆ ਤੇ ਤੁਸੀਂ ਨਾ ਜਾ ਸਕੇ। ਸਟੇਜ ’ਤੇ ਬੋਲਣ ਦੀਆਂ ਦੋ ਕਿਤਾਬਾਂ ਉਹਨੂੰ ਦੇ ਚੁੱਕੇ ਹੋ। ਇਕ ਹੋਰ ਵਧੀਆ ਕਿਤਾਬ ਖ਼ਰੀਦਣ ਲੱਗੇ ਹੋ ਕਿ ਧੀ ਦੀ ਆਵਾਜ਼ ਆਈ। “ਮੇਰੀ ਸਪੀਚ ਸੁਣ ਲਈ?” ਉਹਨੇ ਸੋਮਵਾਰ ਨੂੰ ਰਿਕਾਰਡਿੰਗ ਭੇਜੀ ਸੀ।
+scene ਧੀ ਦੇ ਪਹਿਲੇ ਬਹਿਸ ਮੁਕਾਬਲੇ ਵਿਚ ਆਉਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਸੀ। ਕੰਮ ਲੇਟ ਮੁੱਕਿਆ ਤੇ ਤੁਸੀਂ ਨਾ ਜਾ ਸਕੇ। ਸਟੇਜ ’ਤੇ ਬੋਲਣ ਦੀਆਂ ਦੋ ਕਿਤਾਬਾਂ ਉਹਨੂੰ ਦੇ ਚੁੱਕੇ ਹੋ। ਇਕ ਹੋਰ ਵਧੀਆ ਕਿਤਾਬ ਖ਼ਰੀਦਣ ਲੱਗੇ ਸੀ ਕਿ ਫ਼ੋਨ ’ਤੇ ਧੀ ਦਾ ਸੁਨੇਹਾ ਸੁਣਿਆ। “ਮੇਰੀ ਸਪੀਚ ਸੁਣ ਲਈ?” ਉਹਨੇ ਸੋਮਵਾਰ ਨੂੰ ਰਿਕਾਰਡਿੰਗ ਭੇਜੀ ਸੀ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਜਿਹੀ ਭੁੱਖ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ ਜੋ ਦੁਨੀਆ ਭਰ ਦਾ ਸਾਮਾਨ ਇਕੱਠਾ ਕਰ ਕੇ ਵੀ ਰਹਿ ਜਾਵੇ। ਢੇਰ ਸਾਰੀਆਂ ਸਿਆਣਪਾਂ ਵੀ ਥੋੜ੍ਹੀਆਂ ਪੈ ਜਾਂਦੀਆਂ ਹਨ। ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ, ਅਸੀਂ ਸਚਿਆਰੇ ਕਿਵੇਂ ਬਣੀਏ? ਪਉੜੀ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੀ ਹੈ। ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਵਿਚ ਜ਼ਿੰਦਗੀ ਚੱਲਦੀ ਹੈ। ਤੀਜੀ ਕਿਤਾਬ ਨਾਲ ਸ਼ਾਇਦ ਮੇਰਾ ਪਛਤਾਵਾ ਪਲ ਕੁ ਲਈ ਸ਼ਾਂਤ ਹੋ ਜਾਵੇ। ਮੈਂ ਇਹਦੇ ਨਾਲ ਕੀਹਦੀ ਭੁੱਖ ਮਿਟਾ ਰਿਹਾ ਹਾਂ?
 ? play | ਤੁਸੀਂ ਹੁਣੇ ਰਿਕਾਰਡਿੰਗ ਚਲਾ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਕੋਲ ਦਸ ਮਿੰਟ ਹਨ। ਧੀ ਚਾਰ ਮਿੰਟ ਬੋਲੀ ਸੀ। | ਇਹਨਾਂ ਮਿੰਟਾਂ ਵਿਚ ਕੀ ਕਰੋ ਕਿ ਤੁਹਾਡੀ ਦਿਲਚਸਪੀ ਉਹਨੂੰ ਸੁਣਨ ਵਿਚ ਵੀ ਦਿੱਸੇ?
 - coaching | ਕਿਤਾਬ ਵਿਚੋਂ ਸਾਹ ਸਾਂਭਣ ਵਾਲਾ ਹਿੱਸਾ ਭੇਜ ਦਿਓ। ਯਾਦ ਹੈ ਉਹ ਕਿੰਨੀ ਘਬਰਾਈ ਹੋਈ ਸੀ। | ਤੁਹਾਨੂੰ ਉਹਦਾ ਇਕ ਅਸਲੀ ਫ਼ਿਕਰ ਯਾਦ ਰਿਹਾ। ਉਹਨੂੰ ਅਜੇ ਵੀ ਪਤਾ ਨਹੀਂ ਲੱਗਣਾ ਕਿ ਹਿੰਮਤ ਕਰ ਕੇ ਉਹਨੇ ਜੋ ਆਖਿਆ ਸੀ ਉਹ ਤੁਸੀਂ ਸੁਣਿਆ ਵੀ ਹੈ ਕਿ ਨਹੀਂ।
 + hearing | ਮੰਨ ਲਵੋ ਕਿ ਅਜੇ ਨਹੀਂ ਸੁਣੀ। ਸੁਣੋ ਤੇ ਦੱਸੋ ਕਿ ਕਿਹੜੀ ਗੱਲ ਤੁਹਾਡੇ ਮਨ ਵਿਚ ਰਹਿ ਗਈ। | ਪਹਿਲਾਂ ਉਹਨੂੰ ਸੱਚ ਪਤਾ ਲੱਗਿਆ। ਜਦੋਂ ਤੁਸੀਂ ਉਸ ਗੱਲ ਦਾ ਜ਼ਿਕਰ ਕਰੋਗੇ ਜੀਹਨੇ ਤੁਹਾਨੂੰ ਛੋਹਿਆ, ਉਹਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਉਹ ਚਾਰ ਮਿੰਟ ਤੁਸੀਂ ਉਹਨੂੰ ਦਿੱਤੇ।
 - buy | ਕਿਤਾਬ ਮੰਗਵਾ ਲਵੋ। ਨਾਲ ਲਿਖੋ ਕਿ ਉਹਦੀ ਹਿੰਮਤ ’ਤੇ ਤੁਹਾਨੂੰ ਕਿੰਨਾ ਮਾਣ ਹੈ। | ਤੁਸੀਂ ਹਰ ਲਫ਼ਜ਼ ਦਿਲੋਂ ਲਿਖ ਸਕਦੇ ਹੋ ਤੇ ਫੇਰ ਵੀ ਉਹਦੀ ਦਲੀਲ ਬਾਰੇ ਕੁਝ ਨਹੀਂ ਜਾਣੋਗੇ।
 ? after | ਸੁਣਨ ਪਿੱਛੋਂ ਧੀ ਨੇ ਕਿਹਾ, “ਸਭ ਤੋਂ ਭੈੜਾ ਓਦੋਂ ਲੱਗਿਆ ਜਦੋਂ ਕੁਰਸੀ ਖ਼ਾਲੀ ਦਿੱਸੀ।” | ਉਹਦੀ ਗੱਲ ਵਿਚਾਲੇ ਛੱਡੇ ਬਿਨਾਂ ਕੀ ਕਹੋਗੇ?
-+ chair | “ਤੂੰ ਮੈਨੂੰ ਲੱਭਿਆ ਸੀ। ਮੈਂ ਆਉਣ ਨੂੰ ਆਖਿਆ ਸੀ। ਮੈਨੂੰ ਮਾਫ਼ ਕਰੀਂ।” | ਰਿਕਾਰਡਿੰਗ ਸੁਣਨੀ ਮਾਇਨੇ ਰੱਖਦੀ ਸੀ। ਉਸ ਨਾਲ ਓਸ ਦਿਨ ਦੀ ਖ਼ਾਲੀ ਕੁਰਸੀ ਨਹੀਂ ਭਰੀ। ਦੋਵੇਂ ਗੱਲਾਂ ਸੱਚ ਹਨ।
++ chair | “ਤੈਨੂੰ ਮੇਰੀ ਕੁਰਸੀ ਖ਼ਾਲੀ ਦਿੱਸੀ। ਮੈਂ ਆਉਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਸੀ। ਮੈਨੂੰ ਮਾਫ਼ ਕਰੀਂ।” | ਰਿਕਾਰਡਿੰਗ ਸੁਣਨੀ ਮਾਇਨੇ ਰੱਖਦੀ ਸੀ। ਉਸ ਨਾਲ ਓਸ ਦਿਨ ਦੀ ਖ਼ਾਲੀ ਕੁਰਸੀ ਨਹੀਂ ਭਰੀ। ਦੋਵੇਂ ਗੱਲਾਂ ਸੱਚ ਹਨ।
 - score | “ਹੁਣ ਤਾਂ ਦੋ ਵਾਰ ਸੁਣ ਲਈ। ਮੈਂ ਜਿਹੜੀਆਂ ਕਿਤਾਬਾਂ ਚੁਣੀਆਂ ਉਹ ਵੇਖੀਆਂ?” | ਇਹ ਪਿਆਰ ਵਿਖਾਉਣ ਦੇ ਅਸਲੀ ਤਰੀਕੇ ਹਨ। ਪਰ ਤੁਸੀਂ ਉਸ ਗੱਲ ਦਾ ਹਿਸਾਬ ਦੇ ਰਹੇ ਹੋ ਜੋ ਉਹਨੇ ਪੁੱਛੀ ਹੀ ਨਹੀਂ।
 take ਜਦੋਂ ਸੁਗਾਤਾਂ ਵਧਦੀਆਂ ਜਾਣ ਤਾਂ ਮੈਂ ਪੁੱਛ ਸਕਦਾ ਹਾਂ ਕਿ ਕਿਹੜੀ ਗ਼ੈਰਹਾਜ਼ਰੀ ਢਕਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਿਹਾ ਹਾਂ।
 today ਹੋ ਸਕਦਾ ਹੈ ਕੋਈ ਤੁਹਾਨੂੰ ਦੱਸ ਚੁੱਕਾ ਹੋਵੇ ਕਿ ਉਹਨੂੰ ਤੁਹਾਡਾ ਧਿਆਨ ਕਿਵੇਂ ਚਾਹੀਦਾ ਹੈ। ਉਹਦੇ ਹੀ ਸ਼ਬਦਾਂ ਵੱਲ ਮੁੜ ਕੇ ਵੇਖੋ।

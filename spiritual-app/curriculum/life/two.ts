@@ -30,7 +30,7 @@ today If you hear about another opening, you could pass it on. Remember how the 
 @ launch | Two weeks later your team misses a deadline. “All my fault,” says the teammate who sent the file late. You’d given her the figures late too. | What could you say before the next handover?
 - own | “I held you up. I’ll tell everyone it was my fault instead.” | You’ve owned your delay, then moved the whole weight onto one person again.
 - comfort | “There were so many delays. Let’s leave the past behind.” | That might ease her embarrassment. The same late figures could leave her stuck next week.
-+ repair | “My figures came late too. Can we agree when you’ll need them?” | Her part stays visible. So does yours. You can repair a handover without making either person the whole explanation.
++ repair | “I sent the figures late too. When do you need them next time?” | Her part stays visible. So does yours. You can repair a handover without making either person the whole explanation.
 `,`
 # मेहनत तो मैंने भी की थी
 scene पहली नौकरी मिली है। खाने पर मौसी बोलीं, “अच्छा हुआ मेहर ने खाली जगह के बारे में बता दिया।” तीन इंटरव्यू, कितने रविवार तैयारी में गए। किसी को वो याद नहीं? बाद में मौसी के छोटे बेटे ने पूछा, “नौकरी कैसे मिली?” मुँह से निकला, “सच कहूँ, किसी ने मदद नहीं की।”
@@ -51,14 +51,14 @@ today अगली बार कहीं काम की ख़बर मि�
 @ launch | दो हफ़्ते बाद टीम से देर हो गई। फ़ाइल भेजने वाली बोली, “सारी ग़लती मेरी है।” आपने भी उसे आँकड़े देर से दिए थे। | अगली बार काम सौंपने से पहले क्या कहेंगे?
 - own | “मेरी वजह से तुम्हें देर हुई। सबको बता दूँगा कि बस मेरी ग़लती थी।” | अपनी देर मानी, फिर पूरा बोझ एक ही इंसान पर डाल दिया।
 - comfort | “कई जगह देर हुई। चलो, अब पुरानी बात छोड़ते हैं।” | उसे कुछ राहत मिलेगी। अगली बार फिर आँकड़े देर से आए तो वह फिर फँसेगी।
-+ repair | “मेरे आँकड़े भी देर से आए। तय करें तुम्हें कब तक चाहिए?” | उसका हिस्सा भी दिखा, अपना भी। अब आप दोनों मिलकर काम सौंपने का तरीक़ा बदल सकते हैं।
++ repair | “मैंने भी आँकड़े देर से दिए थे। अगली बार कब तक दूँ?” | उसका हिस्सा भी दिखा, अपना भी। अब आप दोनों मिलकर काम सौंपने का तरीक़ा बदल सकते हैं।
 `,`
 # ਮਿਹਨਤ ਤਾਂ ਮੈਂ ਵੀ ਕੀਤੀ ਸੀ
 scene ਪਹਿਲੀ ਨੌਕਰੀ ਮਿਲੀ ਹੈ। ਰੋਟੀ ਖਾਂਦਿਆਂ ਮਾਸੀ ਕਹਿੰਦੀ, “ਚੰਗਾ ਹੋਇਆ ਮੇਹਰ ਨੇ ਖਾਲੀ ਥਾਂ ਬਾਰੇ ਦੱਸ ਦਿੱਤਾ।” ਤਿੰਨ ਇੰਟਰਵਿਊ ਦਿੱਤੇ, ਕਿੰਨੇ ਐਤਵਾਰ ਤਿਆਰੀ ’ਚ ਲੰਘੇ। ਕਿਸੇ ਨੂੰ ਉਹ ਚੇਤੇ ਹੀ ਨਹੀਂ? ਪਿੱਛੋਂ ਮਾਸੀ ਦੇ ਛੋਟੇ ਮੁੰਡੇ ਨੇ ਪੁੱਛਿਆ, “ਨੌਕਰੀ ਕਿਵੇਂ ਮਿਲੀ?” ਮੂੰਹੋਂ ਨਿਕਲਿਆ, “ਸੱਚ ਦੱਸਾਂ, ਕਿਸੇ ਨੇ ਮੇਰੀ ਮਦਦ ਨਹੀਂ ਕੀਤੀ।”
 ~ ਇਸ ਜਵਾਬ ਨਾਲ ਤੁਸੀਂ ਕਿਹੜੀ ਗੱਲ ਸਾਂਭਣੀ ਚਾਹੁੰਦੇ ਹੋਵੋਗੇ?
 = ਮੇਰੀ ਮਿਹਨਤ ਦਾ ਮੁੱਲ ਪਵੇ | ਅਭਿਆਸ ਵੇਲੇ ਕਿੰਨੀ ਵਾਰ ਬੋਲਦਿਆਂ ਅਟਕੇ ਤੇ ਫੇਰ ਸੰਭਲੇ। ਜੀਅ ਕਰਦਾ ਏ ਕੋਈ ਇਹ ਵੀ ਜਾਣੇ।
 = ਆਪਣੀ ਖ਼ੁਸ਼ੀ ਦਾ ਇਕ ਪਲ | ਖ਼ਬਰ ਹੁਣੇ ਤਾਂ ਮਿਲੀ ਹੈ। ਕੋਈ ਕਾਰਨ ਗਿਣਾਉਣ ਲੱਗੇ, ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਰਤਾ ਚਾਅ ਕਰ ਲਵਾਂ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਜੀਵਨ ਹੁਕਮ ਅੰਦਰ ਰੂਪ ਲੈਂਦਾ ਹੈ। ਵਾਹਿਗੁਰੂ ਦੇ ਹੁਕਮ ਨੂੰ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਸਭ ਇਸੇ ਅੰਦਰ ਹਨ। ਇਹ ਸਮਝ ਪਵੇ ਤਾਂ ਹਉਮੈ ਦੀ ‘ਮੈਂ ਹੀ ਮੈਂ’ ਵਾਲੀ ਜ਼ਿੱਦ ਢਿੱਲੀ ਪੈਂਦੀ ਹੈ। “ਮੈਂ ਮਿਹਨਤ ਕੀਤੀ” ਕਦੋਂ “ਸਭ ਮੇਰੇ ਸਿਰ ’ਤੇ ਹੋਇਆ” ਬਣ ਗਿਆ?
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਜੀਵਨ ਹੁਕਮ ਅੰਦਰ ਰੂਪ ਲੈਂਦਾ ਹੈ। ਵਾਹਿਗੁਰੂ ਦੇ ਹੁਕਮ ਨੂੰ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਸਭ ਇਸੇ ਅੰਦਰ ਹਨ। ਇਹ ਸਮਝ ਪਵੇ ਤਾਂ ਹਉਮੈ ਦੀ ‘ਮੈਂ ਹੀ ਮੈਂ’ ਵਾਲੀ ਜ਼ਿੱਦ ਢਿੱਲੀ ਪੈਂਦੀ ਹੈ। “ਮੈਂ ਮਿਹਨਤ ਕੀਤੀ” ਕਦੋਂ “ਸਾਰਾ ਕੁਝ ਮੈਂ ਇਕੱਲੇ ਨੇ ਹੀ ਕੀਤਾ” ਬਣ ਗਿਆ?
 ? interview | ਵੀਰ ਕੁਰਸੀ ਖਿੱਚ ਕੇ ਕੋਲ ਬਹਿ ਗਿਆ। “ਫੇਰ ਕਿਵੇਂ ਮਿਲੀ ਨੌਕਰੀ?” | ਕਿਹੜੇ ਜਵਾਬ ’ਚ ਮਿਹਨਤ ਤੇ ਮਿਲਿਆ ਮੌਕਾ ਦੋਵੇਂ ਸੁਣਦੇ ਨੇ?
 - lucky | “ਮੇਹਰ ਨੇ ਲਵਾ ਦਿੱਤੀ। ਇੰਟਰਵਿਊ ਤਾਂ ਕੋਈ ਵੀ ਦੇ ਲੈਂਦਾ।” | ਮੇਹਰ ਨੇ ਖ਼ਬਰ ਦਿੱਤੀ ਸੀ। ਵੀਰ ਨੂੰ ਅਜੇ ਵੀ ਪਤਾ ਨਹੀਂ ਲੱਗਾ ਕਿ ਤਿਆਰੀ ਕਿਵੇਂ ਕੀਤੀ।
 + both | “ਕਈ ਹਫ਼ਤੇ ਅਭਿਆਸ ਕੀਤਾ। ਨੌਕਰੀ ਦਾ ਪਤਾ ਮੇਹਰ ਦੇ ਫ਼ੋਨ ਤੋਂ ਲੱਗਾ।” | ਦੋਵੇਂ ਗੱਲਾਂ ਇਕੱਠੀਆਂ ਸੱਚ ਹਨ। ਹੁਣ ਵੀਰ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਅਭਿਆਸ ਵਿਚ ਕੀ ਕੰਮ ਆਇਆ।
@@ -72,56 +72,56 @@ today ਅਗਲੀ ਵਾਰ ਕਿਤੇ ਕੰਮ ਦੀ ਖ਼ਬਰ ਮਿ�
 @ launch | ਦੋ ਹਫ਼ਤਿਆਂ ਪਿੱਛੋਂ ਟੀਮ ਤੋਂ ਦੇਰ ਹੋ ਗਈ। ਫ਼ਾਈਲ ਭੇਜਣ ਵਾਲੀ ਬੋਲੀ, “ਸਾਰੀ ਗ਼ਲਤੀ ਮੇਰੀ ਹੈ।” ਤੁਸੀਂ ਵੀ ਉਹਨੂੰ ਅੰਕੜੇ ਦੇਰ ਨਾਲ ਦਿੱਤੇ ਸਨ। | ਅਗਲੀ ਵਾਰ ਕੰਮ ਸੌਂਪਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕਹੋਗੇ?
 - own | “ਮੇਰੇ ਕਰਕੇ ਤੈਨੂੰ ਦੇਰ ਹੋਈ। ਮੈਂ ਸਭ ਨੂੰ ਦੱਸ ਦਿਆਂਗਾ ਕਿ ਕਸੂਰ ਸਿਰਫ਼ ਮੇਰਾ ਸੀ।” | ਆਪਣੀ ਦੇਰ ਮੰਨੀ ਤੇ ਫੇਰ ਸਾਰਾ ਭਾਰ ਇੱਕੋ ਜਣੇ ’ਤੇ ਪਾ ਦਿੱਤਾ।
 - comfort | “ਕਈ ਪਾਸਿਓਂ ਦੇਰ ਹੋ ਗਈ ਸੀ। ਚੱਲ, ਹੁਣ ਗੱਲ ਛੱਡ।” | ਉਹਨੂੰ ਕੁਝ ਧਰਵਾਸ ਮਿਲੇਗਾ। ਅਗਲੀ ਵਾਰ ਵੀ ਅੰਕੜੇ ਲੇਟ ਆਏ ਤਾਂ ਫੇਰ ਉਹੀ ਔਖ ਹੋਵੇਗੀ।
-+ repair | “ਮੇਰੇ ਅੰਕੜੇ ਵੀ ਲੇਟ ਸਨ। ਤੈਅ ਕਰੀਏ ਤੈਨੂੰ ਕਦੋਂ ਤੱਕ ਚਾਹੀਦੇ ਨੇ?” | ਉਹਦਾ ਹਿੱਸਾ ਵੀ ਦਿਸਿਆ ਤੇ ਆਪਣਾ ਵੀ। ਹੁਣ ਦੋਵੇਂ ਰਲ ਕੇ ਕੰਮ ਸੌਂਪਣ ਦਾ ਤਰੀਕਾ ਬਦਲ ਸਕਦੇ ਹੋ।
++ repair | “ਮੈਂ ਵੀ ਅੰਕੜੇ ਦੇਰ ਨਾਲ ਦਿੱਤੇ ਸੀ। ਅਗਲੀ ਵਾਰ ਕਦੋਂ ਤੱਕ ਦੇ ਦਿਆਂ?” | ਉਹਦਾ ਹਿੱਸਾ ਵੀ ਦਿਸਿਆ ਤੇ ਆਪਣਾ ਵੀ। ਹੁਣ ਦੋਵੇਂ ਰਲ ਕੇ ਕੰਮ ਸੌਂਪਣ ਦਾ ਤਰੀਕਾ ਬਦਲ ਸਕਦੇ ਹੋ।
 `),
     child:story(`
 # Who grew the bean?
 scene You pushed a bean into a pot and watched it every morning. After a weekend away, two leaves! “I grew it all by myself!” you say. Gran smiles. “When the soil dried out, I gave it a drink.”
 ? pot | Which words ask Gran to notice your work and still leave room for her help?
 + effort | “You watered it! Did you see me checking it every morning?” | You both watched the same pot at different times. What did Gran see while you were away?
-- own | “If you watered it, it must be your plant now.” | You spotted the help. Does a drink of water undo the day you planted the bean?
-read Guru Nanak Dev Ji tells us everyone lives in Hukam, the way Waheguru holds all of life. Even a little bean coming to life is more than we can explain. Remembering this makes the loud “all by myself” a little quieter.
+- own | “If you watered it while I was away, it’s really your plant now.” | You spotted the help. Does a drink of water undo the day you planted the bean?
+read Guru Nanak Dev Ji tells us everyone lives in Hukam, the way Waheguru holds all of life. We can plant a bean and water it. Can we tell it when to open? Remembering this makes the loud “all by myself” a little quieter.
 ? show | Your class wants to know what made the leaves come out. | Which story has room for what you did and what you couldn’t do?
 - water | “Gran’s the one to ask. She made the leaves grow.” | Gran knows when the soil needs water. Could she make a leaf come out just by deciding to?
-+ wait | “I planted it. Gran watered it. We had to wait for it to sprout.” | The class hears how you cared for it together. Even the two of you couldn’t pick the morning it would open.
++ wait | “I planted it. Gran watered it. Then we waited.” | The class hears how you cared for it together. Even the two of you couldn’t pick the morning it would open.
 - chart | “I checked it every day. That’s how I got two leaves.” | Watching meant you knew when to water it. Could looking at the pot make a seed wake up?
 take I can say “I helped it grow” and still be amazed that a seed opens.
 today Look for one tiny thing growing. What did you do for it? What happened while you were asleep?
-@ seed | Your friend’s pot still looks empty. She watered it with you. | Which thought leaves room for what you don’t know?
-+ look | “We both watered ours. Shall we see if yours has a tiny shoot yet?” | You remember her care. You can look together without deciding why the pots look different.
-- more | “I’ll show her how to care more so she gets leaves too.” | You want to help. An empty pot can’t tell you how much she cared.
+@ seed | Your friend’s pot still looks empty. She watered it with you. | What could you say while you’re still waiting to find out why?
++ look | “We both watered ours. Shall we look for a tiny shoot?” | You remember her care. You can look together without deciding why the pots look different.
+- more | “I can show you how to look after your bean better.” | You want to help. An empty pot can’t tell you how much she cared.
 `,`
 # बीज किसने उगाया?
 scene तुमने गमले में राजमा बोया। रोज़ सुबह झाँककर देखते थे। दो दिन बाहर से लौटे तो दो पत्ते निकल आए थे! “मैंने अकेले उगाया!” दादी मुस्कुराईं, “मिट्टी सूख गई थी तो मैंने पानी दिया था।”
 ? pot | दादी की मदद याद रखते हुए अपनी मेहनत की बात कैसे कहोगे?
 + effort | “आपने पानी दिया! आपने देखा मैं रोज़ सुबह कैसे झाँकता था?” | तुम दोनों ने अलग-अलग वक़्त पर उसी गमले में झाँका। जब तुम बाहर थे, दादी को क्या दिखा?
-- own | “पानी आपने दिया तो अब पौधा भी आपका होगा।” | दादी की मदद याद रही। उनके पानी देने से तुम्हारा बीज बोना मिट तो नहीं गया।
-read गुरु नानक देव जी बताते हैं कि हम सब हुकम में जीते हैं। इसी तरह वाहेगुरु सारी सृष्टि को सँभालते हैं। ज़रा से बीज में जान कैसे जागती है, इसकी भी पूरी बात कौन समझा सकता है? ये याद आए तो “अकेले मैंने ही किया” की आवाज़ थोड़ी धीमी पड़ती है।
+- own | “जब मैं घर पर नहीं था तब पानी आपने दिया तो ये पौधा भी आपका हुआ ना?” | दादी की मदद याद रही। उनके पानी देने से तुम्हारा बीज बोना मिट तो नहीं गया।
+read गुरु नानक देव जी बताते हैं कि हम सब हुकम में जीते हैं। इसी तरह वाहेगुरु सारी सृष्टि को सँभालते हैं। हम बीज बो सकते हैं, पानी दे सकते हैं। क्या हम उसे बता सकते हैं कि कब अंकुर निकाले? ये याद आए तो “अकेले मैंने ही किया” की आवाज़ थोड़ी धीमी पड़ती है।
 ? show | कक्षा में सब पूछ रहे हैं कि पत्ते कैसे निकले। | कौन सी बात बताती है कि तुमने क्या किया और क्या तुम्हारे हाथ में नहीं था?
 - water | “दादी से पूछो। पत्ते उन्होंने निकाले हैं।” | दादी जानती हैं कि पानी कब देना है। क्या उनके चाहने भर से पत्ता निकल आता?
-+ wait | “मैंने बोया। दादी ने पानी दिया। फिर कोंपल का इंतज़ार करना पड़ा।” | सबने सुना कि दोनों ने कैसे सँभाला। किस सुबह कोंपल निकलेगी, ये तो दोनों मिलकर भी तय नहीं कर सकते थे।
++ wait | “मैंने बोया। दादी ने पानी दिया। फिर इंतज़ार किया।” | सबने सुना कि दोनों ने कैसे सँभाला। किस सुबह कोंपल निकलेगी, ये तो दोनों मिलकर भी तय नहीं कर सकते थे।
 - chart | “मैं रोज़ देखता था। तभी तो दो पत्ते आए।” | देखने से पता चलता था पानी कब चाहिए। क्या देखने भर से बीज जाग जाता?
 take मैं कह सकता हूँ, “मैंने पौधा उगाने में मदद की।” फिर भी बीज का खुलना कितना अनोखा है!
 today कोई नन्हा पौधा ढूँढो। उसके लिए तुमने क्या किया? जब तुम सो रहे थे तब क्या हुआ?
-@ seed | सहेली का गमला अब भी खाली दिखता है। उसने तुम्हारे साथ ही पानी दिया था। | कौन सी बात में कुछ जानने की गुंजाइश बची है?
+@ seed | सहेली का गमला अब भी खाली दिखता है। उसने तुम्हारे साथ ही पानी दिया था। | अभी पता नहीं उसके पौधे को देर क्यों लगी। तुम उससे क्या कहोगे?
 + look | “हम दोनों ने पानी दिया था। देखें, नन्ही सी कोंपल दिखती है क्या?” | तुम्हें उसकी मेहनत याद है। गमले अलग क्यों दिखते हैं, इसका फ़ैसला किए बिना साथ देख सकते हो।
-- more | “मैं उसे ज़्यादा ध्यान रखना सिखाऊँगा ताकि उसके भी पत्ते आएँ।” | मदद करने का मन है। खाली गमला कैसे बताएगा कि उसने कितना ध्यान रखा था?
+- more | “चल, तुझे सिखाऊँ कि अपने बीज की और अच्छी देखभाल कैसे करें।” | मदद करने का मन है। खाली गमला कैसे बताएगा कि उसने कितना ध्यान रखा था?
 `,`
 # ਬੀਜ ਕੀਹਨੇ ਉਗਾਇਆ?
 scene ਤੂੰ ਗਮਲੇ ਵਿਚ ਰਾਜਮਾਂਹ ਦਾ ਦਾਣਾ ਬੀਜਿਆ। ਹਰ ਸਵੇਰ ਝਾਤੀ ਮਾਰਦਾ ਸੀ। ਦੋ ਦਿਨ ਬਾਹਰੋਂ ਮੁੜਿਆ ਤਾਂ ਦੋ ਪੱਤੇ ਨਿਕਲੇ ਹੋਏ ਸਨ! “ਮੈਂ ਕੱਲੇ ਨੇ ਉਗਾਇਆ!” ਦਾਦੀ ਹੱਸ ਕੇ ਕਹਿੰਦੀ, “ਮਿੱਟੀ ਸੁੱਕੀ ਸੀ ਤਾਂ ਮੈਂ ਪਾਣੀ ਪਾਇਆ ਸੀ।”
 ? pot | ਦਾਦੀ ਦੀ ਮਦਦ ਚੇਤੇ ਰੱਖ ਕੇ ਆਪਣੀ ਮਿਹਨਤ ਦੀ ਗੱਲ ਕਿਵੇਂ ਦੱਸੇਂਗਾ?
 + effort | “ਤੁਸੀਂ ਪਾਣੀ ਪਾਇਆ! ਤੁਸੀਂ ਵੇਖਿਆ ਮੈਂ ਹਰ ਸਵੇਰ ਕਿਵੇਂ ਝਾਤੀ ਮਾਰਦਾ ਸੀ?” | ਤੁਸੀਂ ਦੋਵਾਂ ਨੇ ਵੱਖੋ-ਵੱਖ ਵੇਲੇ ਉਸੇ ਗਮਲੇ ਵਿਚ ਝਾਤੀ ਮਾਰੀ। ਜਦੋਂ ਤੂੰ ਬਾਹਰ ਸੀ, ਦਾਦੀ ਨੂੰ ਕੀ ਦਿੱਸਿਆ?
-- own | “ਪਾਣੀ ਤੁਸੀਂ ਪਾਇਆ ਤਾਂ ਹੁਣ ਬੂਟਾ ਵੀ ਤੁਹਾਡਾ ਹੋਇਆ।” | ਦਾਦੀ ਦੀ ਮਦਦ ਚੇਤੇ ਰਹੀ। ਉਹਨਾਂ ਦੇ ਪਾਣੀ ਪਾਉਣ ਨਾਲ ਤੇਰਾ ਬੀਜਣਾ ਤਾਂ ਨਹੀਂ ਮਿਟ ਗਿਆ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਅਸੀਂ ਸਾਰੇ ਹੁਕਮ ਵਿਚ ਜਿਉਂਦੇ ਹਾਂ। ਵਾਹਿਗੁਰੂ ਇਸ ਤਰ੍ਹਾਂ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਸਾਂਭਦਾ ਹੈ। ਨਿੱਕੇ ਜਿਹੇ ਬੀਜ ਵਿਚ ਜਾਨ ਕਿਵੇਂ ਜਾਗਦੀ ਹੈ, ਇਹਦੀ ਵੀ ਪੂਰੀ ਗੱਲ ਕੌਣ ਦੱਸ ਸਕਦਾ ਹੈ? ਇਹ ਚੇਤੇ ਆਵੇ ਤਾਂ “ਮੈਂ ਕੱਲੇ ਨੇ ਕੀਤਾ” ਵਾਲੀ ਆਵਾਜ਼ ਰਤਾ ਮੱਠੀ ਪੈਂਦੀ ਹੈ।
+- own | “ਮੇਰੇ ਪਿੱਛੋਂ ਪਾਣੀ ਤੁਸੀਂ ਪਾਇਆ ਤਾਂ ਹੁਣ ਬੂਟਾ ਵੀ ਤੁਹਾਡਾ ਹੋਇਆ ਨਾ?” | ਦਾਦੀ ਦੀ ਮਦਦ ਚੇਤੇ ਰਹੀ। ਉਹਨਾਂ ਦੇ ਪਾਣੀ ਪਾਉਣ ਨਾਲ ਤੇਰਾ ਬੀਜਣਾ ਤਾਂ ਨਹੀਂ ਮਿਟ ਗਿਆ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਅਸੀਂ ਸਾਰੇ ਹੁਕਮ ਵਿਚ ਜਿਉਂਦੇ ਹਾਂ। ਵਾਹਿਗੁਰੂ ਇਸ ਤਰ੍ਹਾਂ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਸਾਂਭਦਾ ਹੈ। ਅਸੀਂ ਬੀਜ ਬੀਜ ਸਕਦੇ ਹਾਂ, ਪਾਣੀ ਪਾ ਸਕਦੇ ਹਾਂ। ਕੀ ਉਹਨੂੰ ਦੱਸ ਸਕਦੇ ਹਾਂ ਕਿ ਕਦੋਂ ਪੁੰਗਰਨਾ ਹੈ? ਇਹ ਚੇਤੇ ਆਵੇ ਤਾਂ “ਮੈਂ ਕੱਲੇ ਨੇ ਕੀਤਾ” ਵਾਲੀ ਆਵਾਜ਼ ਰਤਾ ਮੱਠੀ ਪੈਂਦੀ ਹੈ।
 ? show | ਜਮਾਤ ਵਿਚ ਸਾਰੇ ਪੁੱਛ ਰਹੇ ਨੇ ਕਿ ਪੱਤੇ ਕਿਵੇਂ ਨਿਕਲੇ। | ਕਿਹੜੀ ਗੱਲ ਦੱਸਦੀ ਹੈ ਕਿ ਤੂੰ ਕੀ ਕੀਤਾ ਤੇ ਕੀ ਤੇਰੇ ਵੱਸ ਨਹੀਂ ਸੀ?
 - water | “ਦਾਦੀ ਨੂੰ ਪੁੱਛੋ। ਪੱਤੇ ਉਹਨਾਂ ਨੇ ਕੱਢੇ ਨੇ।” | ਦਾਦੀ ਨੂੰ ਪਤਾ ਹੈ ਕਿ ਪਾਣੀ ਕਦੋਂ ਪਾਉਣਾ ਹੈ। ਕੀ ਉਹਨਾਂ ਦੇ ਚਾਹੁਣ ਨਾਲ ਹੀ ਪੱਤਾ ਨਿਕਲ ਆਉਂਦਾ?
-+ wait | “ਮੈਂ ਬੀਜਿਆ। ਦਾਦੀ ਨੇ ਪਾਣੀ ਪਾਇਆ। ਫੇਰ ਕਰੂੰਬਲ ਦੀ ਉਡੀਕ ਕਰਨੀ ਪਈ।” | ਸਭ ਨੇ ਸੁਣਿਆ ਕਿ ਦੋਵਾਂ ਨੇ ਕਿਵੇਂ ਸਾਂਭਿਆ। ਕਰੂੰਬਲ ਕਿਹੜੀ ਸਵੇਰ ਨਿਕਲੂ, ਇਹ ਤਾਂ ਦੋਵੇਂ ਰਲ ਕੇ ਵੀ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦੇ ਸੀ।
++ wait | “ਮੈਂ ਬੀਜਿਆ। ਦਾਦੀ ਨੇ ਪਾਣੀ ਪਾਇਆ। ਫੇਰ ਉਡੀਕ ਕੀਤੀ।” | ਸਭ ਨੇ ਸੁਣਿਆ ਕਿ ਦੋਵਾਂ ਨੇ ਕਿਵੇਂ ਸਾਂਭਿਆ। ਕਰੂੰਬਲ ਕਿਹੜੀ ਸਵੇਰ ਨਿਕਲੂ, ਇਹ ਤਾਂ ਦੋਵੇਂ ਰਲ ਕੇ ਵੀ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦੇ ਸੀ।
 - chart | “ਮੈਂ ਰੋਜ਼ ਵੇਖਦਾ ਸੀ। ਤਾਂ ਹੀ ਤਾਂ ਦੋ ਪੱਤੇ ਆਏ।” | ਵੇਖਣ ਨਾਲ ਪਤਾ ਲਗਦਾ ਸੀ ਕਿ ਪਾਣੀ ਕਦੋਂ ਚਾਹੀਦਾ ਹੈ। ਕੀ ਵੇਖਣ ਨਾਲ ਹੀ ਬੀਜ ਜਾਗ ਪੈਂਦਾ?
 take ਮੈਂ ਆਖ ਸਕਦਾ ਹਾਂ, “ਮੈਂ ਬੂਟਾ ਉਗਾਉਣ ਵਿਚ ਮਦਦ ਕੀਤੀ।” ਫੇਰ ਵੀ ਬੀਜ ਦਾ ਪੁੰਗਰਨਾ ਕਿੰਨੀ ਅਨੋਖੀ ਗੱਲ ਹੈ!
 today ਕੋਈ ਨਿੱਕਾ ਜਿਹਾ ਬੂਟਾ ਲੱਭ। ਉਹਦੇ ਲਈ ਤੂੰ ਕੀ ਕੀਤਾ? ਜਦੋਂ ਤੂੰ ਸੁੱਤਾ ਸੀ ਉਦੋਂ ਕੀ ਹੋਇਆ?
-@ seed | ਤੇਰੀ ਸਹੇਲੀ ਦਾ ਗਮਲਾ ਅਜੇ ਵੀ ਖਾਲੀ ਦਿਸਦਾ ਹੈ। ਉਹਨੇ ਤੇਰੇ ਨਾਲ ਹੀ ਪਾਣੀ ਪਾਇਆ ਸੀ। | ਕਿਹੜੀ ਗੱਲ ਵਿਚ ਅਜੇ ਕੁਝ ਜਾਣਨ ਦੀ ਥਾਂ ਹੈ?
+@ seed | ਤੇਰੀ ਸਹੇਲੀ ਦਾ ਗਮਲਾ ਅਜੇ ਵੀ ਖਾਲੀ ਦਿਸਦਾ ਹੈ। ਉਹਨੇ ਤੇਰੇ ਨਾਲ ਹੀ ਪਾਣੀ ਪਾਇਆ ਸੀ। | ਅਜੇ ਪਤਾ ਨਹੀਂ ਉਹਦੇ ਬੂਟੇ ਨੂੰ ਦੇਰ ਕਿਉਂ ਲੱਗੀ। ਤੂੰ ਉਹਨੂੰ ਕੀ ਆਖੇਂਗਾ?
 + look | “ਦੋਵਾਂ ਨੇ ਪਾਣੀ ਪਾਇਆ ਸੀ। ਵੇਖੀਏ, ਕੋਈ ਨਿੱਕੀ ਜਿਹੀ ਕਰੂੰਬਲ ਦਿਸਦੀ ਹੈ?” | ਤੈਨੂੰ ਉਹਦੀ ਮਿਹਨਤ ਚੇਤੇ ਹੈ। ਗਮਲੇ ਵੱਖ ਕਿਉਂ ਦਿਸਦੇ ਨੇ, ਇਹਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਰਲ ਕੇ ਵੇਖ ਸਕਦੇ ਹੋ।
-- more | “ਮੈਂ ਉਹਨੂੰ ਵੱਧ ਧਿਆਨ ਰੱਖਣਾ ਸਿਖਾਊਂਗਾ ਤਾਂ ਜੋ ਉਹਦੇ ਵੀ ਪੱਤੇ ਆ ਜਾਣ।” | ਤੂੰ ਮਦਦ ਕਰਨੀ ਚਾਹੁੰਦਾ ਹੈਂ। ਖਾਲੀ ਗਮਲਾ ਕਿਵੇਂ ਦੱਸੂ ਕਿ ਉਹਨੇ ਕਿੰਨਾ ਧਿਆਨ ਰੱਖਿਆ ਸੀ?
+- more | “ਚੱਲ, ਤੈਨੂੰ ਦੱਸਾਂ ਆਪਣੇ ਬੀਜ ਦੀ ਹੋਰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲ ਕਿਵੇਂ ਕਰੀਏ।” | ਤੂੰ ਮਦਦ ਕਰਨੀ ਚਾਹੁੰਦਾ ਹੈਂ। ਖਾਲੀ ਗਮਲਾ ਕਿਵੇਂ ਦੱਸੂ ਕਿ ਉਹਨੇ ਕਿੰਨਾ ਧਿਆਨ ਰੱਖਿਆ ਸੀ?
 `),
     teen:story(`
 # The bit nobody saw
@@ -136,7 +136,7 @@ read Guru Nanak Dev Ji says no one stands outside Hukam, the divine order. We ca
 + hear | I kept singing. Maybe that hum helped me find the next note. | Now you can hear something that might have helped. Enjoying the applause needn’t drown it out.
 take I can own the bit I did well and leave room for what I couldn’t hear from the stage.
 today When you watch a clip of a good moment, listen for someone outside the frame.
-@ race | A relay teammate drops the baton. You’d started running early and had to reach back. | What belongs in the team’s review?
+@ race | A relay teammate drops the baton. You’d started running early and had to reach back. | What can you add to the team’s review about your part in the handover?
 - train | “Let’s give her more chances to practise gripping it.” | Extra practice may help. This plan assumes her grip explains the whole exchange.
 + exchange | “I went early. Can we try that handover together?” | You can work on your start and see what she needs without deciding whose fault the whole race was.
 - fate | “We can’t know everything. Let’s skip the replay.” | You’ve left room for uncertainty. Watching together could still show you what to change.
@@ -153,7 +153,7 @@ read गुरु नानक देव जी बताते हैं कि
 + hear | मैं गाता रहा। शायद उनके गुनगुनाने से मुझे अगला सुर मिला हो। | अब कुछ सुनाई दिया जिससे तब मदद मिली हो सकती है। तालियों की खुशी में भी वो सुर सुन सकते हो।
 take अपनी मेहनत की ख़ुशी के साथ उस सुर की भी जगह है जिस पर तब मेरा ध्यान नहीं गया।
 today किसी अच्छे पल का वीडियो देखो तो ज़रा उस इंसान को सुनना जो तस्वीर में नहीं दिखता।
-@ race | रिले दौड़ में साथी के हाथ से डंडा छूट गया। तुम पहले ही दौड़ पड़े थे और हाथ पीछे बढ़ाना पड़ा था। | टीम की बातचीत में क्या कहना काम आएगा?
+@ race | रिले दौड़ में साथी के हाथ से डंडा छूट गया। तुम पहले ही दौड़ पड़े थे और हाथ पीछे बढ़ाना पड़ा था। | टीम को अपने हिस्से की कौन सी बात बताओगे?
 - train | “उसे डंडा पकड़ने का अभ्यास और कराते हैं।” | अभ्यास काम आ सकता है। इस सुझाव में सारी वजह उसकी पकड़ मान ली गई है।
 + exchange | “मैं जल्दी दौड़ पड़ा। साथ में डंडा लेने और देने का अभ्यास करें?” | पूरी दौड़ का दोष तय किए बिना अपनी शुरुआत सुधार सकते हो और उसकी बात सुन सकते हो।
 - fate | “हर बात जानना मुश्किल है। वीडियो फिर से देखने का क्या फ़ायदा?” | सारी वजहें शायद न मिलें। फिर भी साथ देखने से पता चल सकता है कि क्या बदलें।
@@ -170,7 +170,7 @@ read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ �
 + hear | ਮੈਂ ਗਾਉਂਦਾ ਰਿਹਾ। ਸ਼ਾਇਦ ਉਹਨਾਂ ਦੇ ਗੁਣਗੁਣਾਉਣ ਨਾਲ ਮੈਨੂੰ ਅਗਲਾ ਸੁਰ ਲੱਭਾ ਹੋਵੇ। | ਹੁਣ ਕੁਝ ਸੁਣਿਆ ਜਿਸ ਤੋਂ ਉਦੋਂ ਮਦਦ ਮਿਲੀ ਹੋ ਸਕਦੀ ਹੈ। ਤਾੜੀਆਂ ਦੇ ਚਾਅ ਵਿਚ ਵੀ ਉਹ ਸੁਰ ਸੁਣ ਸਕਦਾ ਹੈਂ।
 take ਆਪਣੀ ਮਿਹਨਤ ਦੇ ਚਾਅ ਨਾਲ ਉਸ ਸੁਰ ਦੀ ਵੀ ਥਾਂ ਹੈ ਜਿਹਦੇ ਵੱਲ ਉਦੋਂ ਮੇਰਾ ਧਿਆਨ ਨਹੀਂ ਗਿਆ।
 today ਕਿਸੇ ਚੰਗੇ ਪਲ ਦੀ ਵੀਡੀਓ ਵੇਖੇਂ ਤਾਂ ਜ਼ਰਾ ਉਸ ਜਣੇ ਨੂੰ ਸੁਣੀਂ ਜੋ ਤਸਵੀਰ ਵਿਚ ਨਹੀਂ ਦਿਸਦਾ।
-@ race | ਰਿਲੇ ਦੌੜ ਵਿਚ ਸਾਥਣ ਦੇ ਹੱਥੋਂ ਡੰਡਾ ਛੁੱਟ ਗਿਆ। ਤੂੰ ਪਹਿਲਾਂ ਹੀ ਦੌੜ ਪਿਆ ਸੀ ਤੇ ਤੈਨੂੰ ਹੱਥ ਪਿੱਛੇ ਕਰਨਾ ਪਿਆ ਸੀ। | ਟੀਮ ਦੀ ਗੱਲਬਾਤ ਵਿਚ ਕੀ ਆਖਣਾ ਕੰਮ ਆਵੇਗਾ?
+@ race | ਰਿਲੇ ਦੌੜ ਵਿਚ ਸਾਥਣ ਦੇ ਹੱਥੋਂ ਡੰਡਾ ਛੁੱਟ ਗਿਆ। ਤੂੰ ਪਹਿਲਾਂ ਹੀ ਦੌੜ ਪਿਆ ਸੀ ਤੇ ਤੈਨੂੰ ਹੱਥ ਪਿੱਛੇ ਕਰਨਾ ਪਿਆ ਸੀ। | ਟੀਮ ਨੂੰ ਆਪਣੀ ਵਾਰੀ ਬਾਰੇ ਕੀ ਦੱਸੇਂਗਾ?
 - train | “ਉਹਨੂੰ ਡੰਡਾ ਫੜਨ ਦਾ ਹੋਰ ਅਭਿਆਸ ਕਰਾਈਏ।” | ਅਭਿਆਸ ਕੰਮ ਆ ਸਕਦਾ ਹੈ। ਇਸ ਸੁਝਾਅ ਵਿਚ ਸਾਰਾ ਕਾਰਨ ਉਹਦੀ ਪਕੜ ਨੂੰ ਮੰਨ ਲਿਆ ਹੈ।
 + exchange | “ਮੈਂ ਛੇਤੀ ਦੌੜ ਪਿਆ ਸੀ। ਰਲ ਕੇ ਡੰਡਾ ਫੜਾਉਣ ਦਾ ਅਭਿਆਸ ਕਰੀਏ?” | ਸਾਰੀ ਦੌੜ ਦਾ ਦੋਸ਼ ਤੈਅ ਕੀਤੇ ਬਿਨਾਂ ਆਪਣੀ ਸ਼ੁਰੂਆਤ ਸੁਧਾਰ ਸਕਦਾ ਹੈਂ ਤੇ ਉਹਦੀ ਗੱਲ ਸੁਣ ਸਕਦਾ ਹੈਂ।
 - fate | “ਹਰ ਗੱਲ ਜਾਣਨੀ ਔਖੀ ਹੈ। ਵੀਡੀਓ ਫੇਰ ਵੇਖ ਕੇ ਕੀ ਲੈਣਾ?” | ਸਾਰੇ ਕਾਰਨ ਸ਼ਾਇਦ ਨਾ ਲੱਭਣ। ਤਾਂ ਵੀ ਰਲ ਕੇ ਵੇਖਣ ਨਾਲ ਪਤਾ ਲੱਗ ਸਕਦਾ ਹੈ ਕਿ ਕੀ ਬਦਲੀਏ।
@@ -192,7 +192,7 @@ today You could ask her, “What happened on those Thursdays?” Then leave her 
 - settle | “Leave it to me. I ruined the day so I’ll arrange everything this time.” | Offering to help is generous. Claiming the whole failure may shut out the people you need to hear from.
 + dates | “I left the booking late. I’ll get dates while we check who can travel.” | Your delay is yours to repair. You’ve left space for real circumstances that no early booking could control.
 `,`
-# “तुमने कैसी परवरिश की?”
+# “तुमने ऐसा क्या किया?”
 scene बेटी परिवार की पहली नर्स बनी है। जश्न में भाई पूछते हैं, “तुमने ऐसा क्या किया?” उनका बेटा अभी अस्पताल की ट्रेनिंग में पास नहीं हुआ। कितने साल सुबह अँधेरे में बेटी को स्टेशन छोड़ा। आज किसी ने तो पूछा! आप बोलने लगे, “हमने उसे कभी आसान रास्ता नहीं चुनने दिया…”
 read दूसरी पौड़ी में मान भी हुकम में मिलता है। गुरु नानक देव जी सुख और दुख में हर जीवन को वाहेगुरु की उस रज़ा में देखते हैं जिसका पूरा बयान नहीं हो सकता। हुकम की समझ से हउमै, यानी “मैं ही मैं” की पकड़ ढीली पड़ती है। बेटी की जीत कब मेरी अपनी अच्छाई का सबूत बनने लगी?
 ? table | भाई फिर पूछते हैं, “क्या काम आया?” | दोनों घरों की परवरिश का फ़ैसला किए बिना क्या बता सकते हैं?
@@ -208,7 +208,7 @@ today बेटी से पूछ सकते हैं, “गुरुव�
 - settle | “मुझ पर छोड़ दो। दिन मैंने बिगाड़ा था तो अब सारी तैयारी मेरी।” | मदद की पेशकश अच्छी है। सारा दोष अपने सिर लेने में उन्हीं लोगों की बात छूट सकती है जिन्हें सुनना ज़रूरी है।
 + dates | “बुकिंग में मुझसे देर हुई। मैं तारीख़ें लूँ, तब तक पता करें कौन आ सकेगा।” | अपनी देर आप सुधार सकते हैं। समय पर बुकिंग से भी जिन बातों पर बस नहीं चलता, उनका भी ध्यान रहा।
 `,`
-# “ਤੁਸੀਂ ਕਿਵੇਂ ਪਾਲਿਆ ਧੀ ਨੂੰ?”
+# “ਧੀ ਨੂੰ ਕਿਵੇਂ ਪਾਲਿਆ ਤੁਸੀਂ?”
 scene ਧੀ ਪਰਿਵਾਰ ਦੀ ਪਹਿਲੀ ਨਰਸ ਬਣੀ ਹੈ। ਜਸ਼ਨ ਵਿਚ ਵੀਰ ਪੁੱਛਦਾ ਹੈ, “ਤੁਸੀਂ ਅਜਿਹਾ ਕੀ ਕੀਤਾ?” ਉਹਦਾ ਮੁੰਡਾ ਹੁਣੇ ਹਸਪਤਾਲ ਦੀ ਸਿਖਲਾਈ ਵਿਚ ਪਾਸ ਨਹੀਂ ਹੋਇਆ। ਕਿੰਨੇ ਸਾਲ ਮੂੰਹ ਹਨੇਰੇ ਧੀ ਨੂੰ ਸਟੇਸ਼ਨ ਛੱਡਣ ਗਏ। ਅੱਜ ਕਿਸੇ ਨੇ ਤਾਂ ਪੁੱਛਿਆ! ਤੁਸੀਂ ਕਹਿਣ ਲੱਗੇ, “ਅਸੀਂ ਉਹਨੂੰ ਕਦੇ ਸੌਖਾ ਰਾਹ ਨਹੀਂ ਚੁਣਨ ਦਿੱਤਾ…”
 read ਦੂਜੀ ਪਉੜੀ ਵਿਚ ਵਡਿਆਈ ਵੀ ਹੁਕਮ ਵਿਚ ਮਿਲਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੁੱਖ ਸੁੱਖ ਵਿਚ ਹਰ ਜੀਵਨ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੇ ਉਸ ਹੁਕਮ ਅੰਦਰ ਵੇਖਦੇ ਹਨ ਜੋ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਹੁਕਮ ਦੀ ਸਮਝ ਨਾਲ ਹਉਮੈ, ਯਾਨੀ “ਮੈਂ ਹੀ ਮੈਂ” ਦੀ ਪਕੜ ਢਿੱਲੀ ਪੈਂਦੀ ਹੈ। ਧੀ ਦੀ ਜਿੱਤ ਕਦੋਂ ਮੇਰੀ ਆਪਣੀ ਚੰਗਿਆਈ ਦਾ ਸਬੂਤ ਬਣਨ ਲੱਗ ਪਈ?
 ? table | ਵੀਰ ਫੇਰ ਪੁੱਛਦਾ ਹੈ, “ਕੀ ਕੰਮ ਆਇਆ?” | ਦੋਵਾਂ ਘਰਾਂ ਦੀ ਪਰਵਰਿਸ਼ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਕੀ ਦੱਸ ਸਕਦੇ ਹੋ?

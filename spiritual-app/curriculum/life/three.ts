@@ -2,7 +2,7 @@ import {story,type Unit} from './author';
 
 export const three:Unit={
   id:'japji.3.voices',origins:['japji.3.voices','japji.3.giving'],topic:'praise',
-  focus:[['jp.023','jp.024','jp.025','jp.026','jp.027','jp.028','jp.029','jp.030']],
+  focus:[['jp.023','jp.024','jp.025','jp.026','jp.027','jp.028','jp.029']],
   movement:'After Pauri 2 on Hukam and haumai, many sing of power, gifts, beautiful virtues, difficult reflection, life and death, apparent distance and nearness. Their telling has no end. The Giver continues through the ages as receivers tire. Hukam directs the way and the One rejoices, free of care. Pauri 4 asks how to respond to the Giver.',
   insight:'I can sing what moves me deeply and still have more to hear. Even our voices together cannot exhaust the One whose giving sustains us.',
   tension:'A sister remembers a cup of water, a child looks past the thunder, a friend works out how far light travels and a volunteer asks to put down a kettle.',
@@ -37,7 +37,7 @@ scene हफ़्ते भर से आपको उस शबद का इ�
 ~ इस सवाल के पीछे क्या हो सकता है?
 = सोचा था, घर तक हम दोनों यही शबद गाएँगे। | कई दिन से धुन मन में थी। इंतज़ार था कि कब बहन की आवाज़ भी साथ मिलेगी।
 = मैं भी तो वहीं था। क्या-क्या छूट गया होगा मुझसे? | अजीब लगता है जब कोई आपकी आँखों के सामने की बात ऐसे सुनाए जैसे आप वहाँ थे ही नहीं।
-read गुरु नानक देव जी एक ही वाहेगुरु की महिमा गाने वाले कितने स्वर सुनाते हैं। कोई सामर्थ्य का ज़िक्र करता है, कोई दातों का, कोई सुंदर गुणों का। कहीं गहरा विचार है, कहीं जीवन और मृत्यु की बात। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें यहीं देखता है। सब मिलकर भी पूरा नहीं कह पाते। हम लेते-लेते थक जाते हैं, दाता देते जाते हैं। वही अपने हुकम से सबको राह पर चलाते हैं। जिस पल मेरा मन जुड़ा, वही बहन की परीक्षा कैसे बन गया?
+read गुरु नानक देव जी एक ही वाहेगुरु की महिमा गाने वाले कितने स्वर सुनाते हैं। कोई सामर्थ्य का ज़िक्र करता है, कोई उनकी बख़्शिशों का, कोई सुंदर गुणों का। कहीं गहरा विचार है, कहीं जीवन और मृत्यु की बात। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें यहीं देखता है। सब मिलकर भी पूरा नहीं कह पाते। हम लेते-लेते थक जाते हैं, दाता देते जाते हैं। वही अपने हुकम से सबको राह पर चलाते हैं। जिस पल मेरा मन जुड़ा, वही बहन की परीक्षा कैसे बन गया?
 ? car | “देखा था उन्हें?” बहन पूछती है। आपको पास से गुज़रती गिलासों की ट्रे याद आती है। | जानना है कि उसे वाहेगुरु कैसे याद आए। क्या कहेंगे?
 - verse | “थोड़ा सा। पर तूने आख़िरी पंक्ति सुनी थी?” | आप उसे अपनी ख़ुशी में शामिल करना चाहते हैं। उसे लग सकता है कि पहले ये बताना पड़ेगा कि उसने कितना ध्यान दिया।
 - guess | “हाँ, तुझे तो असल में सेवा ही खींच लाती है न?” | सेवा की सुंदरता आपको भी दिखी। लेकिन एक बात सुनकर आपने तय कर लिया कि बहन यहाँ क्यों आती है।
@@ -62,7 +62,7 @@ read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਇਕੋ ਵਾਹਿਗੁਰ�
 - verse | “ਮਾੜਾ ਜਿਹਾ। ਪਰ ਤੂੰ ਅਖ਼ੀਰਲੀ ਤੁਕ ਸੁਣੀ ਸੀ?” | ਤੁਹਾਨੂੰ ਚਾਅ ਏ ਉਹਦੇ ਨਾਲ ਆਪਣੀ ਗੱਲ ਸਾਂਝੀ ਕਰਨ ਦਾ। ਉਹਨੂੰ ਲੱਗ ਸਕਦਾ ਏ ਕਿ ਪਹਿਲਾਂ ਦੱਸਣਾ ਪਊ ਕਿ ਕਿੰਨੇ ਧਿਆਨ ਨਾਲ ਸੁਣਿਆ।
 - guess | “ਹਾਂ, ਤੈਨੂੰ ਤਾਂ ਅਸਲ ’ਚ ਸੇਵਾ ਈ ਖਿੱਚ ਲਿਆਉਂਦੀ ਏ ਨਾ?” | ਸੇਵਾ ਦੀ ਸੁੰਦਰਤਾ ਤੁਹਾਨੂੰ ਵੀ ਦਿਸੀ। ਪਰ ਇਕ ਗੱਲ ਸੁਣ ਕੇ ਤੁਸੀਂ ਫ਼ੈਸਲਾ ਹੀ ਕਰ ਲਿਆ ਕਿ ਉਹ ਇੱਥੇ ਕਿਉਂ ਆਉਂਦੀ ਏ।
 + water | “ਟਰੇ ਤਾਂ ਵੇਖੀ ਸੀ। ਤੂੰ ਕੀ ਵੇਖਿਆ?” | ਹੁਣ ਉਹ ਤੁਹਾਨੂੰ ਵੀ ਉਸੇ ਪਲ ਵਿਚ ਲੈ ਜਾ ਸਕਦੀ ਏ। ਸ਼ਾਇਦ ਕੋਈ ਅਜਿਹੀ ਗੱਲ ਸੁਣੋ ਜੋ ਤੁਹਾਡੇ ਚਿੱਤ ਵਿਚ ਵੀ ਨਹੀਂ ਸੀ।
-? sing | “ਬੀਜੀ ਦੇ ਹੱਥ ਕੰਬ ਰਹੇ ਸੀ। ਉਹ ਕੋਲ ਬਹਿ ਗਏ। ਅਖ਼ੀਰਲੀ ਘੁੱਟ ਤਕ ਬੀਜੀ ਨਾਲ ਗਲਾਸ ਫੜੀ ਰੱਖਿਆ।” ਫੇਰ ਭੈਣ ਨੇ ਪੁੱਛਿਆ, “ਤੇ ਤੇਰੇ ਮਨ ’ਚ ਕੀ ਰਹਿ ਗਿਆ?” | ਉਹਨੇ ਕਿੰਨੇ ਧਿਆਨ ਨਾਲ ਸੁਣਿਆ, ਇਹ ਪਰਖੇ ਬਿਨਾਂ ਸ਼ਬਦ ਕਿਵੇਂ ਸਾਂਝਾ ਕਰੋਗੇ?
+? sing | “ਬੀਜੀ ਦੇ ਹੱਥ ਕੰਬ ਰਹੇ ਸੀ। ਉਹ ਕੋਲ ਬਹਿ ਗਏ। ਅਖ਼ੀਰਲੇ ਘੁੱਟ ਤਕ ਬੀਜੀ ਨਾਲ ਗਲਾਸ ਫੜੀ ਰੱਖਿਆ।” ਫੇਰ ਭੈਣ ਨੇ ਪੁੱਛਿਆ, “ਤੇ ਤੇਰੇ ਮਨ ’ਚ ਕੀ ਰਹਿ ਗਿਆ?” | ਉਹਨੇ ਕਿੰਨੇ ਧਿਆਨ ਨਾਲ ਸੁਣਿਆ, ਇਹ ਪਰਖੇ ਬਿਨਾਂ ਸ਼ਬਦ ਕਿਵੇਂ ਸਾਂਝਾ ਕਰੋਗੇ?
 + invite | “ਉਹ ਅਖ਼ੀਰਲਾ ਸ਼ਬਦ। ਮਨ ’ਚ ਅਜੇ ਵੀ ਚੱਲੀ ਜਾਂਦਾ ਏ। ਰਲ ਕੇ ਗਾਈਏ?” | ਹੁਣ ਉਹਨੂੰ ਵੀ ਪਤਾ ਲੱਗ ਗਿਆ ਕਿ ਰਾਹ ਵਿਚ ਤੁਹਾਨੂੰ ਕੀ ਕਰਨ ਦਾ ਚਾਅ ਸੀ। ਉਹ ਬਿਨਾਂ ਸਫ਼ਾਈ ਦਿੱਤੇ ਨਾਲ ਗਾ ਸਕਦੀ ਏ।
 - lesson | “ਉਹ ਅਖ਼ੀਰਲਾ ਸ਼ਬਦ। ਉਹ ਹਿੱਸਾ ਸੁਣਾਵਾਂ ਜਿਹੜਾ ਤੈਥੋਂ ਖੁੰਝ ਗਿਆ?” | ਤੁਸੀਂ ਗਾ ਕੇ ਸੁਣਾ ਸਕੋਗੇ। ਪਰ ਕਿਵੇਂ ਪਤਾ ਕਿ ਉਧਰ ਵੇਖਦਿਆਂ ਉਹਦਾ ਧਿਆਨ ਸ਼ਬਦ ਵਿਚ ਨਹੀਂ ਸੀ?
 - hide | “ਤੇਰੀ ਗੱਲ ਸੁਣ ਕੇ ਆਪਣੀ ਤਾਂ ਨਿੱਕੀ ਲੱਗਦੀ ਏ। ਤੂੰ ਹੋਰ ਸੁਣਾ।” | ਤੁਸੀਂ ਉਹਦੀ ਗੱਲ ਲਈ ਥਾਂ ਬਣਾ ਰਹੇ ਹੋ। ਕੀ ਉਸ ਗਲਾਸ ਬਾਰੇ ਸੁਣ ਕੇ ਸ਼ਬਦ ਦੀ ਮਿਠਾਸ ਘਟ ਗਈ?
@@ -78,7 +78,7 @@ scene BOOM! The window rattles. “Waheguru!” you say. Your little brother poi
 read Guru Nanak Dev Ji tells us about people singing of Waheguru. One sings of how strong Waheguru is. Another sings of a gift. Some see the One close by. To some the One seems far away. Even all those voices can’t tell it all. Waheguru keeps giving and the world goes on in Hukam, the One’s order.
 ? bucket | Your brother says, “Was I meant to say thank you for the thunder instead?” | How can you show him you both found something to praise Waheguru for?
 - loud | “I’ll show you how. When it booms, shout with me!” | It’s fun to shout together. But he might think his little thank-you for the water was a mistake.
-+ beans | “I loved the boom. Show me which beans get a drink.” | He can point out a gift you’d missed. You can still tell him how the window shook.
++ beans | “The boom made me say Waheguru. Show me which beans get a drink.” | He can point out a gift you’d missed. You can still tell him how the window shook.
 - wrong | “Oh, you got it right. I forgot to say thank you.” | You’ve heard his thanks. Did you do anything wrong when the thunder made you think of Waheguru?
 take One storm. Two voices. Both of us remembered Waheguru.
 today When rain comes, listen for a moment. Is there anything you’d like to say to Waheguru?
@@ -87,11 +87,11 @@ today When rain comes, listen for a moment. Is there anything you’d like to sa
 - list | “Let’s ask everyone. Together we can name them all.” | Think of all the things you’d hear! Even all those voices couldn’t get to the end of what Waheguru gives.
 `,`
 # बादल गरजे, तुमने सुना ही नहीं!
-scene गड़गड़! खिड़की तक हिल गई। तुम्हारे मुँह से निकला, “वाहेगुरु!” छोटे भाई ने बाहर बाल्टी की तरफ़ इशारा किया। “देखो, मेरे सेम के पौधों के लिए पानी! शुक्रिया, वाहेगुरु!” तुम्हारा मन है उससे कहो, “सबसे मज़ेदार बात तो तुमने सुनी ही नहीं।”
+scene गड़गड़! खिड़की तक हिल गई। तुम्हारे मुँह से निकला, “वाहेगुरु!” छोटे भाई ने बाहर बाल्टी की तरफ़ इशारा किया। “देखो, मेरे सेम के पौधों के लिए पानी! शुक्रिया, वाहेगुरु!” मन करता है उससे कह दो, “सबसे मज़ेदार बात तो तुमने सुनी ही नहीं।”
 read गुरु नानक देव जी बताते हैं कि कैसे लोग वाहेगुरु की महिमा गाते हैं। कोई उनकी ताक़त की बात गाता है, कोई उनके दिए तोहफ़ों की। किसी को वाहेगुरु पास दिखते हैं, किसी को दूर लगते हैं। सब मिलकर भी पूरी बात नहीं कह पाते। वाहेगुरु देते जाते हैं और उनके हुकम से दुनिया चलती है।
 ? bucket | भाई पूछता है, “तो मुझे पानी की जगह बादल गरजने का शुक्रिया कहना था?” | उसे कैसे बताओ कि तुम दोनों को वाहेगुरु की बड़ाई करने की एक-एक वजह मिली?
 - loud | “देखो कैसे कहते हैं। अब गरजें तो मेरे साथ ज़ोर से बोलना!” | साथ में ज़ोर से बोलने में मज़ा आएगा। पर उसे लग सकता है कि पानी के लिए शुक्रिया कहकर ग़लती कर दी।
-+ beans | “मुझे गरज सुनकर मज़ा आया। दिखाओ, पानी किस पौधे को मिलेगा?” | वो तुम्हें एक ऐसा तोहफ़ा दिखा सकता है जो तुमने नहीं देखा। तुम उसे बता सकते हो कि खिड़की कैसे हिल गई थी।
++ beans | “गरज सुनकर मेरे मुँह से वाहेगुरु निकला। दिखाओ, पानी किस पौधे को मिलेगा?” | वो तुम्हें एक ऐसा तोहफ़ा दिखा सकता है जो तुमने नहीं देखा। तुम उसे बता सकते हो कि खिड़की कैसे हिल गई थी।
 - wrong | “अरे, तुमने ठीक किया। मैं तो शुक्रिया कहना ही भूल गया।” | तुमने उसका शुक्रिया सुना। तुम्हें बादल गरजने पर वाहेगुरु याद आए, इसमें कोई ग़लती हुई क्या?
 take बारिश एक थी। हम दोनों को वाहेगुरु अलग-अलग बातों से याद आए।
 today बारिश हो तो थोड़ी देर सुनना। वाहेगुरु से कुछ कहने का मन करता है?
@@ -104,7 +104,7 @@ scene ਗੜ ਗੜ! ਬਾਰੀ ਤਕ ਹਿੱਲ ਗਈ। ਤੇਰੇ ਮ
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਨੇ ਕਿ ਲੋਕ ਵਾਹਿਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਿਵੇਂ ਗਾਉਂਦੇ ਨੇ। ਕੋਈ ਉਹਦੇ ਬਲ ਦੀ ਗੱਲ ਗਾਉਂਦਾ ਏ, ਕੋਈ ਉਹਦੀਆਂ ਦਾਤਾਂ ਦੀ। ਕਿਸੇ ਨੂੰ ਵਾਹਿਗੁਰੂ ਨੇੜੇ ਦਿਸਦਾ ਏ, ਕਿਸੇ ਨੂੰ ਦੂਰ ਜਾਪਦਾ ਏ। ਸਾਰੇ ਰਲ ਕੇ ਵੀ ਪੂਰੀ ਗੱਲ ਨਹੀਂ ਕਹਿ ਸਕਦੇ। ਵਾਹਿਗੁਰੂ ਦੇਈ ਜਾਂਦਾ ਏ ਤੇ ਉਹਦੇ ਹੁਕਮ ਨਾਲ ਦੁਨੀਆ ਚੱਲਦੀ ਏ।
 ? bucket | ਵੀਰ ਪੁੱਛਦਾ, “ਤਾਂ ਮੈਂ ਪਾਣੀ ਦੀ ਥਾਂ ਬੱਦਲ ਗੱਜਣ ਦਾ ਸ਼ੁਕਰ ਕਰਨਾ ਸੀ?” | ਉਹਨੂੰ ਕਿਵੇਂ ਦੱਸੇਂ ਕਿ ਤੁਹਾਨੂੰ ਦੋਹਾਂ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਰਨ ਦਾ ਇਕ ਇਕ ਕਾਰਨ ਮਿਲਿਆ?
 - loud | “ਵੇਖ ਕਿਵੇਂ ਆਖੀਦਾ ਏ। ਹੁਣ ਗੱਜੇ ਤਾਂ ਮੇਰੇ ਨਾਲ ਉੱਚੀ ਬੋਲੀਂ!” | ਰਲ ਕੇ ਉੱਚੀ ਬੋਲਣ ਦਾ ਸੁਆਦ ਆਊ। ਪਰ ਉਹਨੂੰ ਲੱਗ ਸਕਦਾ ਏ ਕਿ ਪਾਣੀ ਦਾ ਸ਼ੁਕਰ ਕਰ ਕੇ ਭੁੱਲ ਹੋ ਗਈ।
-+ beans | “ਮੈਨੂੰ ਗੱਜ ਸੁਣ ਕੇ ਚਾਅ ਚੜ੍ਹਿਆ। ਵਿਖਾ, ਪਾਣੀ ਕਿਹੜੇ ਬੂਟੇ ਨੂੰ ਮਿਲੂ?” | ਉਹ ਤੈਨੂੰ ਅਜਿਹੀ ਦਾਤ ਵਿਖਾ ਸਕਦਾ ਏ ਜੋ ਤੂੰ ਨਹੀਂ ਵੇਖੀ। ਤੂੰ ਉਹਨੂੰ ਦੱਸ ਸਕਦਾ ਏਂ ਕਿ ਬਾਰੀ ਕਿਵੇਂ ਹਿੱਲੀ ਸੀ।
++ beans | “ਗੱਜ ਸੁਣ ਕੇ ਮੇਰੇ ਮੂੰਹੋਂ ਵਾਹਿਗੁਰੂ ਨਿਕਲਿਆ। ਵਿਖਾ, ਪਾਣੀ ਕਿਹੜੇ ਬੂਟੇ ਨੂੰ ਮਿਲੂ?” | ਉਹ ਤੈਨੂੰ ਅਜਿਹੀ ਦਾਤ ਵਿਖਾ ਸਕਦਾ ਏ ਜੋ ਤੂੰ ਨਹੀਂ ਵੇਖੀ। ਤੂੰ ਉਹਨੂੰ ਦੱਸ ਸਕਦਾ ਏਂ ਕਿ ਬਾਰੀ ਕਿਵੇਂ ਹਿੱਲੀ ਸੀ।
 - wrong | “ਓਹ, ਤੂੰ ਠੀਕ ਕੀਤਾ। ਮੈਂ ਤਾਂ ਸ਼ੁਕਰ ਕਰਨਾ ਹੀ ਭੁੱਲ ਗਿਆ।” | ਤੂੰ ਉਹਦਾ ਸ਼ੁਕਰਾਨਾ ਸੁਣਿਆ। ਤੈਨੂੰ ਬੱਦਲ ਗੱਜਣ ’ਤੇ ਵਾਹਿਗੁਰੂ ਚੇਤੇ ਆਇਆ, ਇਸ ਵਿਚ ਕੋਈ ਭੁੱਲ ਸੀ?
 take ਮੀਂਹ ਇਕੋ ਸੀ। ਸਾਨੂੰ ਦੋਹਾਂ ਨੂੰ ਵੱਖੋ ਵੱਖਰੀਆਂ ਗੱਲਾਂ ਤੋਂ ਵਾਹਿਗੁਰੂ ਚੇਤੇ ਆਇਆ।
 today ਮੀਂਹ ਪਵੇ ਤਾਂ ਥੋੜ੍ਹਾ ਚਿਰ ਸੁਣੀਂ। ਵਾਹਿਗੁਰੂ ਨੂੰ ਕੁਝ ਆਖਣ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ?
@@ -120,7 +120,7 @@ scene On the last night of camp you can see more stars than you’ve ever seen. 
 + ask | “Sorry, I didn’t listen. Give me a minute, then tell me?” | You can finish your prayer. And this time you’re asking him to finish his thought.
 - pause | “Sorry, I snapped. Try a minute without the numbers. You’ll see.” | You’re inviting him into something you love. It still sounds as though he has to put down the pen to feel any wonder.
 read In Guru Nanak Dev Ji’s Pauri, even the hard work of thinking deeply has a voice in praise of the One. Others sing of gifts and power, life and death, of the One seeming far away or right here. Together they could go on for ever. We grow tired even as we receive. Waheguru keeps giving and guides the way through Hukam, the divine order.
-? awe | A minute later he whispers, “That light might have set off before Mum was born. That’s when I started thinking of Waheguru too.” | Which thought would put you right back where you started?
+? awe | A minute later he whispers, “That light might have set off before Mum was born. That’s when I started thinking of Waheguru too.” | Which thought repeats the mistake you made about Jot?
 - surprise | I had no idea a question like that could make him think of Waheguru. | That surprise leaves room for what he’s just told you. You’ve heard another voice tonight.
 + rank | He knows so much. He must be closer to Waheguru than I am. | You’ve changed who comes first. You’re still trying to measure someone’s closeness to the One by what you saw on his arm.
 take I know what helps me remember Waheguru. I was guessing what gets in Jot’s way.
@@ -136,7 +136,7 @@ scene कैंप की आख़िरी रात है। इतने �
 - class | “माफ़ करना, थोड़ी शांति चाहिए। विज्ञान की बात क्लास में करें?” | तुमने अपनी ज़रूरत बताई। उसे फिर भी अपना सवाल क्लास के लिए बचाकर रखना होगा। जैसे इन तारों के नीचे उसकी जगह ही नहीं।
 + ask | “सॉरी, मैंने तेरी सुने बिना बोल दिया। एक मिनट बाद बताएगा?” | तुम वाहेगुरु को याद कर सकते हो। अब तुमने उसे भी अपनी बात पूरी करने के लिए कहा है।
 - pause | “सॉरी, मैं झुँझला गया। एक मिनट हिसाब छोड़ के देख, फिर पता चलेगा।” | तुम उसे वो करने को कह रहे हो जो तुम्हें अच्छा लगता है। अब भी लग रहा है कि कमाल देखने के लिए उसे क़लम रखनी ही होगी।
-read गुरु नानक देव जी की इस पौड़ी में गहरी और कठिन सोच की आवाज़ भी वाहेगुरु की महिमा में शामिल है। कोई उनकी दातों और सामर्थ्य की बात गाता है, कोई जीवन और मृत्यु की। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें यहीं देखता है। सब मिलकर भी कहते रहें तो अंत नहीं। हम लेते-लेते थक जाते हैं। वाहेगुरु देते जाते हैं और वही अपने हुकम से सबको राह पर चलाते हैं।
+read गुरु नानक देव जी की इस पौड़ी में गहरी और कठिन सोच की आवाज़ भी वाहेगुरु की महिमा में शामिल है। कोई उनकी बख़्शिशों और सामर्थ्य की बात गाता है, कोई जीवन और मृत्यु की। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें यहीं देखता है। सब मिलकर भी कहते रहें तो अंत नहीं। हम लेते-लेते थक जाते हैं। वाहेगुरु देते जाते हैं और वही अपने हुकम से सबको राह पर चलाते हैं।
 ? awe | एक मिनट बाद वो धीरे से बोला, “शायद वो रोशनी मम्मी के पैदा होने से भी पहले चली थी। यही सोचकर मुझे भी वाहेगुरु याद आए।” | अब कौन सा ख़याल तुम्हें फिर उसी ग़लती पर ले आएगा?
 - surprise | मैंने सोचा ही नहीं था कि ऐसे सवाल से उसे वाहेगुरु याद आ सकते हैं। | इस हैरानी में उसकी बात के लिए जगह है। आज रात तुमने एक और आवाज़ सुनी।
 + rank | वो मुझसे ज़्यादा समझता है। ज़रूर वाहेगुरु के ज़्यादा क़रीब होगा। | पहले कौन आया, बस ये बदला। अभी भी तुम उसकी बाँह पर लिखे अंकों से माप रहे हो कि वो वाहेगुरु के कितना क़रीब है।
@@ -166,13 +166,13 @@ today ਕੋਈ ਅਜਿਹਾ ਸਵਾਲ ਚੇਤੇ ਕਰ ਜਿਹੜਾ
 `),
     adult:story(`
 # Just the first pot of tea
-scene You organise Sunday tea at the gurdwara. For twelve years Balbir Ji has lit the stove. Tonight he asks for a month off. “I’m tired. I’d like to hear the whole kirtan with my wife.” There are already gaps on the roster. You begin, “You know what your seva means to us…”
+scene You organise Sunday tea at the gurdwara. For twelve years Balbir Ji has lit the stove. By the time he serves the first pot, the first shabad is over. Tonight he asks for a month off. “I’m tired. I’d like to hear the whole kirtan with my wife.” There are already gaps on the roster. You begin, “You know what your seva means to us…”
 ~ What’s behind those words?
 = I’ve never actually thanked him. | You’ve watched him learn how everyone takes their tea. It matters that someone has noticed.
 = I can’t see how we’ll manage without him. | On paper it’s one name. In the kitchen it’s someone who knows how to make tea for two hundred.
 read Guru Nanak Dev Ji draws many voices into praise of the One. They sing of power and gifts, life and death, seeming distance and nearness. Even together they can’t say it all. The Giver keeps giving through the ages while those who receive grow tired. Hukam, the One’s order, guides the way. Was I expecting the man by the stove to be the one who never tires?
 ? tea | Balbir Ji pauses. “I suppose I could still do the first pot.” | What would honour his years of seva and leave him free to hear the whole kirtan?
-+ team | “Thank you for all those mornings. I’ll ask the team about serving tea later.” | The team can make a plan together. Your gratitude doesn’t depend on him offering one more morning.
++ team | “Thank you for all those mornings. Take the month. We can serve tea after kirtan.” | The team can make a plan together. Your gratitude doesn’t depend on him offering one more morning.
 - sure | “Only if you’re sure. You have such a gift for bringing the sangat together.” | You’re telling him what his service means to the congregation. It may be hard to hear that praise and put the kettle down.
 - better | “You’ve spent years making tea instead of praying. Take the whole month.” | You’ve protected his time with his wife. What makes you so sure the years at the stove held no devotion for him?
 ? cup | Next Sunday you hand him a cup after kirtan. He laughs. “It feels strange to be on the receiving end.” | Which thought reaches back to all those earlier Sundays too?
@@ -186,15 +186,15 @@ today Think of someone whose seva you count on. What could you thank them for wi
 - return | “Leave the list with me. I’ll cook for them tomorrow so you can rest.” | She gets a rest tonight. But the food at the door still comes with a bill that someone has to pay.
 `,`
 # बस पहली चाय बना दूँ?
-scene गुरुद्वारे में रविवार की चाय की सेवा आप सँभालते हैं। बारह साल से चूल्हा बलबीर जी जलाते आए हैं। आज उन्होंने एक महीने की छुट्टी माँगी। “थक गया हूँ। पत्नी के साथ बैठकर पूरा कीर्तन सुनने का मन है।” लोग तो पहले ही कम हैं। आप कहना शुरू करते हैं, “आप जानते हैं न, आपकी सेवा हमारे लिए कितनी…”
+scene गुरुद्वारे में रविवार की चाय की सेवा आप सँभालते हैं। बारह साल से चूल्हा बलबीर जी जलाते आए हैं। पहली चाय बाँटते-बाँटते पहला शबद पूरा हो जाता है। आज उन्होंने एक महीने की छुट्टी माँगी। “थक गया हूँ। पत्नी के साथ बैठकर पूरा कीर्तन सुनने का मन है।” लोग तो पहले ही कम हैं। आप कहना शुरू करते हैं, “आप जानते हैं न, आपकी सेवा हमारे लिए कितनी…”
 ~ इन शब्दों के पीछे क्या है?
 = मैंने कभी उनका शुक्रिया तक नहीं किया। | किसे कैसी चाय पसंद है, उन्होंने सब याद कर लिया। ये भी क़ीमती है कि किसी ने उस बात पर ग़ौर किया।
 = समझ नहीं आता उनके बिना काम कैसे चलेगा। | काग़ज़ पर तो एक नाम है। रसोई में वो इंसान है जिसे दो सौ लोगों की चाय बनाना आता है।
-read गुरु नानक देव जी एक ही वाहेगुरु की महिमा में कितनी आवाज़ें सुनाते हैं। कहीं सामर्थ्य और दातों की बात है, कहीं जीवन और मृत्यु की। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें पास देखता है। सब मिलकर भी पूरा नहीं कह पाते। युगों से दाता देते चले आ रहे हैं, लेने वाले थक जाते हैं। वही अपने हुकम से सबको राह पर चलाते हैं। कहीं मुझे ये उम्मीद तो नहीं थी कि चूल्हे के पास खड़ा इंसान कभी थकेगा ही नहीं?
+read गुरु नानक देव जी एक ही वाहेगुरु की महिमा में कितनी आवाज़ें सुनाते हैं। कहीं सामर्थ्य और बख़्शिशों की बात है, कहीं जीवन और मृत्यु की। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें पास देखता है। सब मिलकर भी पूरा नहीं कह पाते। युगों से दाता देते चले आ रहे हैं, लेने वाले थक जाते हैं। वही अपने हुकम से सबको राह पर चलाते हैं। कहीं मुझे ये उम्मीद तो नहीं थी कि चूल्हे के पास खड़ा इंसान कभी थकेगा ही नहीं?
 ? tea | बलबीर जी रुककर कहते हैं, “अच्छा, पहली चाय तो बना ही सकता हूँ।” | उनकी बरसों की सेवा का मान भी रहे और वो पूरा कीर्तन भी सुन सकें, तो क्या कहेंगे?
-+ team | “इतनी सुबहों के लिए शुक्रिया। चाय बाद में देने की बात साथियों से कर लूँगा।” | चाय का वक़्त बाकी साथियों के साथ मिलकर तय हो सकता है। आपके शुक्रिये के लिए उन्हें एक और सुबह नहीं देनी पड़ी।
++ team | “बरसों तड़के आने का शुक्रिया। आप महीना भर छुट्टी लीजिए। चाय हम कीर्तन के बाद बाँट लेंगे।” | चाय का वक़्त बाकी साथियों के साथ मिलकर तय हो सकता है। आपके शुक्रिये के लिए उन्हें एक और सुबह नहीं देनी पड़ी।
 - sure | “बस अगर आपको ठीक लगे। आपकी ख़ूबी है कि पूरी संगत को जोड़ लेते हैं।” | आपने बताया कि उनकी सेवा संगत के लिए क्या मायने रखती है। इतनी तारीफ़ सुनकर केतली छोड़ना शायद और मुश्किल हो जाए।
-- better | “बरसों से भक्ति की जगह चाय बनाते रहे। ये पूरा महीना आप रखिए।” | पत्नी के साथ उनका वक़्त बच गया। पर आपको कैसे पता कि चूल्हे के पास बिताए सालों में उनकी भक्ति नहीं थी?
+- better | “बरसों से भक्ति की जगह चाय बनाते रहे। महीना भर छुट्टी लीजिए।” | पत्नी के साथ उनका वक़्त बच गया। पर आपको कैसे पता कि चूल्हे के पास बिताए सालों में उनकी भक्ति नहीं थी?
 ? cup | अगले रविवार कीर्तन के बाद आप उन्हें चाय पकड़ाते हैं। वो हँसते हैं। “आज लेते हुए अजीब लग रहा है।” | कौन सा ख़याल उन पिछले रविवारों तक भी पहुँचता है?
 - turn | आज बारी बदल गई। एक बार तो वो ले रहे हैं और मैं दे रहा हूँ। | चूल्हे पर जगह ज़रूर बदली। क्या आपके हाथ से ली ये पहली चाय ही वाहेगुरु की तरफ़ से मिली उनकी पहली दात थी?
 + gift | साथ खड़े होकर सेवा करने की ताक़त भी तो वाहेगुरु की दात थी। | उनकी थकान की भी जगह है। जिन सुबहों में आपको बस उनका देना दिखता था, तब भी उन्हें वाहेगुरु से मिल रहा था।
@@ -206,15 +206,15 @@ today किसी ऐसे इंसान को याद कीजिए �
 - return | “सूची मुझे दे। कल मैं उनके लिए बना दूँगा। तू आराम कर।” | उसे आज आराम मिल गया। पर दरवाज़े पर आया खाना अभी भी एक क़र्ज़ है जो किसी को चुकाना है।
 `,`
 # ਬੱਸ ਪਹਿਲੀ ਚਾਹ ਬਣਾ ਦਿਆਂ?
-scene ਗੁਰਦੁਆਰੇ ਵਿਚ ਐਤਵਾਰ ਦੀ ਚਾਹ ਦੀ ਸੇਵਾ ਤੁਸੀਂ ਸੰਭਾਲਦੇ ਹੋ। ਬਾਰਾਂ ਸਾਲਾਂ ਤੋਂ ਚੁੱਲ੍ਹਾ ਬਲਬੀਰ ਜੀ ਬਾਲਦੇ ਆਏ ਨੇ। ਅੱਜ ਉਹਨਾਂ ਨੇ ਇਕ ਮਹੀਨੇ ਦੀ ਛੁੱਟੀ ਮੰਗੀ। “ਥੱਕ ਗਿਆ ਹਾਂ। ਘਰਵਾਲੀ ਨਾਲ ਬਹਿ ਕੇ ਪੂਰਾ ਕੀਰਤਨ ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ।” ਬੰਦੇ ਤਾਂ ਪਹਿਲਾਂ ਹੀ ਘੱਟ ਨੇ। ਤੁਸੀਂ ਆਖਣ ਲੱਗਦੇ ਹੋ, “ਤੁਹਾਨੂੰ ਪਤਾ ਈ ਏ, ਤੁਹਾਡੀ ਸੇਵਾ ਸਾਡੇ ਲਈ ਕਿੰਨੀ…”
+scene ਗੁਰਦੁਆਰੇ ਵਿਚ ਐਤਵਾਰ ਦੀ ਚਾਹ ਦੀ ਸੇਵਾ ਤੁਸੀਂ ਸੰਭਾਲਦੇ ਹੋ। ਬਾਰਾਂ ਸਾਲਾਂ ਤੋਂ ਚੁੱਲ੍ਹਾ ਬਲਬੀਰ ਜੀ ਬਾਲਦੇ ਆਏ ਨੇ। ਪਹਿਲੀ ਚਾਹ ਵਰਤਾਉਂਦਿਆਂ ਹੀ ਪਹਿਲਾ ਸ਼ਬਦ ਮੁੱਕ ਜਾਂਦਾ ਏ। ਅੱਜ ਉਹਨਾਂ ਨੇ ਇਕ ਮਹੀਨੇ ਦੀ ਛੁੱਟੀ ਮੰਗੀ। “ਥੱਕ ਗਿਆ ਹਾਂ। ਘਰਵਾਲੀ ਨਾਲ ਬਹਿ ਕੇ ਪੂਰਾ ਕੀਰਤਨ ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ।” ਬੰਦੇ ਤਾਂ ਪਹਿਲਾਂ ਹੀ ਘੱਟ ਨੇ। ਤੁਸੀਂ ਆਖਣ ਲੱਗਦੇ ਹੋ, “ਤੁਹਾਨੂੰ ਪਤਾ ਈ ਏ, ਤੁਹਾਡੀ ਸੇਵਾ ਸਾਡੇ ਲਈ ਕਿੰਨੀ…”
 ~ ਇਹਨਾਂ ਲਫ਼ਜ਼ਾਂ ਪਿੱਛੇ ਕੀ ਏ?
 = ਮੈਂ ਕਦੇ ਉਹਨਾਂ ਦਾ ਧੰਨਵਾਦ ਈ ਨਹੀਂ ਕੀਤਾ। | ਕੀਹਨੂੰ ਕਿਹੋ ਜਿਹੀ ਚਾਹ ਪਸੰਦ ਏ, ਉਹਨਾਂ ਸਭ ਚੇਤੇ ਕਰ ਲਿਆ। ਇਹ ਵੀ ਬੜੀ ਗੱਲ ਏ ਕਿ ਕਿਸੇ ਦਾ ਇਸ ਪਾਸੇ ਧਿਆਨ ਗਿਆ।
 = ਸਮਝ ਨਹੀਂ ਆਉਂਦੀ ਉਹਨਾਂ ਬਿਨਾਂ ਕੰਮ ਕਿਵੇਂ ਚੱਲੂ। | ਕਾਗਜ਼ ’ਤੇ ਤਾਂ ਇਕ ਨਾਂ ਏ। ਰਸੋਈ ਵਿਚ ਉਹ ਜੀਅ ਏ ਜੀਹਨੂੰ ਦੋ ਸੌ ਜੀਆਂ ਦੀ ਚਾਹ ਬਣਾਉਣੀ ਆਉਂਦੀ ਏ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਇਕੋ ਵਾਹਿਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਵਿਚ ਕਿੰਨੀਆਂ ਅਵਾਜ਼ਾਂ ਸੁਣਾਉਂਦੇ ਹਨ। ਕਿਤੇ ਬਲ ਤੇ ਦਾਤਾਂ ਦੀ ਗੱਲ ਏ, ਕਿਤੇ ਜੰਮਣ ਮਰਨ ਦੀ। ਕਿਸੇ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੂਰ ਜਾਪਦਾ ਏ, ਕੋਈ ਨੇੜੇ ਵੇਖਦਾ ਏ। ਸਾਰੇ ਰਲ ਕੇ ਵੀ ਪੂਰਾ ਨਹੀਂ ਕਹਿ ਸਕਦੇ। ਜੁਗਾਂ ਤੋਂ ਦਾਤਾ ਦੇਈ ਜਾਂਦਾ ਏ, ਲੈਣ ਵਾਲੇ ਥੱਕ ਜਾਂਦੇ ਨੇ। ਉਹ ਆਪਣੇ ਹੁਕਮ ਵਿਚ ਸਭ ਨੂੰ ਰਾਹ ਤੋਰਦਾ ਏ। ਕਿਤੇ ਮੈਨੂੰ ਇਹ ਆਸ ਤਾਂ ਨਹੀਂ ਸੀ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਖਲੋਤਾ ਬੰਦਾ ਕਦੇ ਥੱਕੇ ਈ ਨਾ?
 ? tea | ਬਲਬੀਰ ਜੀ ਰੁਕ ਕੇ ਕਹਿੰਦੇ, “ਚਲੋ, ਪਹਿਲੀ ਚਾਹ ਤਾਂ ਬਣਾ ਈ ਸਕਦਾ ਹਾਂ।” | ਉਹਨਾਂ ਦੀ ਸਾਲਾਂ ਦੀ ਸੇਵਾ ਦਾ ਮਾਣ ਵੀ ਰਹੇ ਤੇ ਉਹ ਪੂਰਾ ਕੀਰਤਨ ਵੀ ਸੁਣ ਸਕਣ ਤਾਂ ਕੀ ਆਖੋਗੇ?
-+ team | “ਐਨੀਆਂ ਸਵੇਰਾਂ ਦਾ ਧੰਨਵਾਦ। ਚਾਹ ਪਿੱਛੋਂ ਵਰਤਾਉਣ ਦੀ ਗੱਲ ਸਾਥੀਆਂ ਨਾਲ ਕਰ ਲਵਾਂਗਾ।” | ਚਾਹ ਦਾ ਵੇਲਾ ਬਾਕੀ ਸਾਥੀਆਂ ਨਾਲ ਰਲ ਕੇ ਮਿੱਥ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਧੰਨਵਾਦ ਲਈ ਉਹਨਾਂ ਨੂੰ ਇਕ ਹੋਰ ਸਵੇਰ ਨਹੀਂ ਦੇਣੀ ਪਈ।
++ team | “ਐਨੇ ਸਾਲ ਤੜਕੇ ਆਉਣ ਦਾ ਧੰਨਵਾਦ। ਤੁਸੀਂ ਮਹੀਨਾ ਭਰ ਛੁੱਟੀ ਲਓ। ਚਾਹ ਅਸੀਂ ਕੀਰਤਨ ਪਿੱਛੋਂ ਵਰਤਾ ਲਵਾਂਗੇ।” | ਚਾਹ ਦਾ ਵੇਲਾ ਬਾਕੀ ਸਾਥੀਆਂ ਨਾਲ ਰਲ ਕੇ ਮਿੱਥ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਧੰਨਵਾਦ ਲਈ ਉਹਨਾਂ ਨੂੰ ਇਕ ਹੋਰ ਸਵੇਰ ਨਹੀਂ ਦੇਣੀ ਪਈ।
 - sure | “ਬੱਸ ਜੇ ਤੁਹਾਨੂੰ ਠੀਕ ਲੱਗੇ। ਤੁਹਾਡੀ ਖ਼ੂਬੀ ਏ ਕਿ ਸਾਰੀ ਸੰਗਤ ਨੂੰ ਜੋੜ ਲੈਂਦੇ ਹੋ।” | ਤੁਸੀਂ ਦੱਸਿਆ ਕਿ ਉਹਨਾਂ ਦੀ ਸੇਵਾ ਸੰਗਤ ਲਈ ਕੀ ਹੈ। ਐਨੀ ਵਡਿਆਈ ਸੁਣ ਕੇ ਕੇਤਲੀ ਛੱਡਣੀ ਸ਼ਾਇਦ ਹੋਰ ਔਖੀ ਹੋ ਜਾਵੇ।
-- better | “ਕਿੰਨੇ ਸਾਲ ਭਗਤੀ ਦੀ ਥਾਂ ਚਾਹ ਬਣਾਉਂਦੇ ਰਹੇ। ਐਤਕੀਂ ਪੂਰਾ ਮਹੀਨਾ ਤੁਸੀਂ ਰੱਖੋ।” | ਘਰਵਾਲੀ ਨਾਲ ਉਹਨਾਂ ਦਾ ਵੇਲਾ ਬਚ ਗਿਆ। ਪਰ ਤੁਹਾਨੂੰ ਕਿਵੇਂ ਪਤਾ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਲੰਘੇ ਸਾਲਾਂ ਵਿਚ ਉਹਨਾਂ ਦੀ ਭਗਤੀ ਨਹੀਂ ਸੀ?
+- better | “ਕਿੰਨੇ ਸਾਲ ਭਗਤੀ ਦੀ ਥਾਂ ਚਾਹ ਬਣਾਉਂਦੇ ਰਹੇ। ਮਹੀਨਾ ਭਰ ਛੁੱਟੀ ਕਰ ਲਓ।” | ਘਰਵਾਲੀ ਨਾਲ ਉਹਨਾਂ ਦਾ ਵੇਲਾ ਬਚ ਗਿਆ। ਪਰ ਤੁਹਾਨੂੰ ਕਿਵੇਂ ਪਤਾ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਲੰਘੇ ਸਾਲਾਂ ਵਿਚ ਉਹਨਾਂ ਦੀ ਭਗਤੀ ਨਹੀਂ ਸੀ?
 ? cup | ਅਗਲੇ ਐਤਵਾਰ ਕੀਰਤਨ ਪਿੱਛੋਂ ਤੁਸੀਂ ਉਹਨਾਂ ਨੂੰ ਚਾਹ ਫੜਾਉਂਦੇ ਹੋ। ਉਹ ਹੱਸਦੇ ਨੇ। “ਅੱਜ ਲੈਂਦਿਆਂ ਅਜੀਬ ਲੱਗਦਾ ਏ।” | ਕਿਹੜਾ ਖ਼ਿਆਲ ਉਹਨਾਂ ਪਿਛਲੇ ਐਤਵਾਰਾਂ ਤਕ ਵੀ ਪਹੁੰਚਦਾ ਏ?
 - turn | ਅੱਜ ਵਾਰੀ ਬਦਲ ਗਈ। ਇਕ ਵਾਰੀ ਤਾਂ ਉਹ ਲੈ ਰਹੇ ਨੇ ਤੇ ਮੈਂ ਦੇ ਰਿਹਾ ਹਾਂ। | ਚੁੱਲ੍ਹੇ ’ਤੇ ਥਾਂ ਜ਼ਰੂਰ ਬਦਲੀ। ਕੀ ਤੁਹਾਡੇ ਹੱਥੋਂ ਲਈ ਇਹ ਪਹਿਲੀ ਚਾਹ ਹੀ ਵਾਹਿਗੁਰੂ ਵੱਲੋਂ ਮਿਲੀ ਉਹਨਾਂ ਦੀ ਪਹਿਲੀ ਦਾਤ ਸੀ?
 + gift | ਰਲ ਕੇ ਖਲੋ ਕੇ ਸੇਵਾ ਕਰਨ ਦਾ ਬਲ ਵੀ ਤਾਂ ਵਾਹਿਗੁਰੂ ਦੀ ਦਾਤ ਸੀ। | ਉਹਨਾਂ ਦੀ ਥਕਾਵਟ ਵੀ ਮਾਅਨੇ ਰੱਖਦੀ ਏ। ਜਿਹਨਾਂ ਸਵੇਰਾਂ ਨੂੰ ਤੁਹਾਨੂੰ ਸਿਰਫ਼ ਉਹਨਾਂ ਦਾ ਦੇਣਾ ਦਿਸਦਾ ਸੀ, ਓਦੋਂ ਵੀ ਉਹਨਾਂ ਨੂੰ ਵਾਹਿਗੁਰੂ ਤੋਂ ਮਿਲ ਰਿਹਾ ਸੀ।
