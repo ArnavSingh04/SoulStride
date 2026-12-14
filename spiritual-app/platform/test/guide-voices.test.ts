@@ -80,11 +80,11 @@ test('describing a poetic speaker does not give the author a personal memory',()
 
 test('the choice has a scope, study remains textual, and immediate application carries questions alone',()=>{
   const decision:Reading={...reading,routing:{...route,task:'decision'}};
-  const values={support:'B',teaching:'AUTHOR asks about conduct.',scope:'I cannot decide which commitment applies to you.',
+  const values={support:'B',teaching:'AUTHOR asks about conduct.',scope:'Did you promise to attend?',
     answer:'If you promised to attend, check the agreed time before setting off.'};
   const write=(changes:object)=>completion(response({...values,...changes}),req,decision,true);
   const result=assess(write({}),decision,req,false);
-  assert.ok('reply' in result&&result.reply.message.includes(values.scope+'\n\n'+values.answer));
+  assert.ok('reply' in result&&result.reply.message.startsWith(values.scope+' Guru Nanak Dev Ji')&&result.reply.message.endsWith('\n\n'+values.answer));
   assert.equal(write({scope:''}).issue,'invalid_scope');
   assert.equal(write({scope:undefined}).issue,'invalid_scope');
   assert.deepEqual(assess(write({scope:'It is forbidden.'}),decision,req,false),{reason:'verdict'});
@@ -148,4 +148,27 @@ test('titles of a separate discipline are never routed to SGGS textual interpret
     assert.equal(routed.routing?.task,'code',question);
     assert.equal(practical(routed),true);
   }
+});
+
+test('discussing a label or the limits of a reading is distinct from defining anyone’s faith',()=>{
+  const ask={...req,question:'I have a choice to make.'};
+  const decision:Reading={...none,routing:{...route,task:'decision'}};
+  for(const [locale,text] of [
+    ['en','You could ask what he meant by being a good Sikh so the concern is clearer.'],
+    ['en','Find out what they mean by a true Sikh before you answer.'],
+    ['en','Ask what being a Sikh means to them.'],
+    ['en','What does being Sikh mean to you?'],
+    ['en','That insight does not define which items are permitted or required.'],
+    ['hi','पूछें कि सच्चे सिख से उनका क्या मतलब है।'],
+    ['pa','ਪੁੱਛੋ ਕਿ ਸੱਚੇ ਸਿੱਖ ਤੋਂ ਉਹਨਾਂ ਦਾ ਕੀ ਭਾਵ ਹੈ।']
+  ] as const)assert.ok('reply' in assess(raw(text),decision,{...ask,locale},false),text);
+  for(const [locale,text] of [
+    ['en','Tell him that being a Sikh means you always embrace hardship.'],
+    ['en','Being Sikh requires optimism.'],
+    ['en','A Sikh is someone who always volunteers.'],
+    ['en','Tell her what they mean by a good Sikh. A good Sikh obeys every request.'],
+    ['en','This does not define what is permitted, but you are allowed to leave.'],
+    ['hi','सिख होने का मतलब है हर हाल में चुप रहना।'],
+    ['pa','ਸਿੱਖ ਹੋਣ ਦਾ ਮਤਲਬ ਇਹ ਹੈ ਕਿ ਸਭ ਕੁਝ ਮੰਨ ਲਓ।']
+  ] as const)assert.deepEqual(assess(raw(text),decision,{...ask,locale},false),{reason:'verdict'},text);
 });

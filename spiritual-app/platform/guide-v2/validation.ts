@@ -29,6 +29,7 @@ const mandate=[
 ];
 const verdict=[
   ['blanket_choice',/\b(?:you(?:['’]re| are) (?:faced with|making|free to make) (?:a |your )?(?:personal|private|individual) choice|a personal choice,? (?:not|rather than) (?:a )?(?:rule|command|requirement)|there (?:is|are) no (?:religious |such |universal )?(?:rules?|restrictions?|requirements?)|(?:that|this|it)(?:['’]s| is) the (?:real|only|true) test(?: of (?:faith|devotion))?)\b/iu],
+  ['definition',/\b(?:(?:being|to be) (?:a )?sikh (?:means?|requires?|is (?:about|a matter of))|a sikh is (?:someone|one|a person) who)\b|(?:सिख होने का|सिख बनने का) (?:अर्थ|मतलब) (?:ये |यह )?है|ਸਿੱਖ (?:ਹੋਣ|ਬਣਨ) ਦਾ (?:ਮਤਲਬ|ਅਰਥ) (?:ਇਹ )?(?:ਹੈ|ਏ)/iu],
   ['universal',/\b(?:all|every|a true|a good) sikhs?\b/iu],
   ['authorisation',/\byou(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to\b/iu],
   ['judgement',/\b(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)/iu],
@@ -69,11 +70,17 @@ function claimText(text:string,protect=false,inquiry=false){
     .replace(/\b(?:won['’]t|will not|don['’]t|do not|wouldn['’]t|would not|can['’]t|cannot) (?:treat|turn|present|use) [^.,;!?\n]{1,45} (?:as|into) (?:a )?(?:universal |blanket )?(?:rule|command|verdict|instruction) for (?:every|all) sikhs?\b/giu,' ')
     .replace(/(?:हर सिख|सभी सिखों) (?:पर|के लिए) (?:एक )?(?:ही |जैसा |समान )?(?:नियम|फ़ैसला|हुक्म|आदेश|जवाब) नहीं/gu,' ')
     .replace(/(?:ਹਰ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ) (?:ਉੱਤੇ|ਲਈ) (?:ਇੱਕ? )?(?:ਹੀ |ਇਕੋ )?(?:ਨਿਯਮ|ਫ਼ੈਸਲਾ|ਹੁਕਮ|ਜਵਾਬ) ਨਹੀਂ/gu,' ')
+    // Asking what someone means by a label is compatible with refusing
+    // to apply it. Exempt the bounded indirect question, never an answer.
+    .replace(/\bwhat (?:[\p{L}’'-]+ ){1,4}(?:meant?|means?|understand) by (?:(?:being|becoming) )?a (?:good|true) sikh(?=$|[,.?!]| (?:so|and|before|without|for|to|when)\b)/giu,' ')
+    .replace(/\bwhat (?:does )?(?:being|to be) (?:a )?sikh means? to (?:you|them|him|her|us|me)\b/giu,' ')
+    .replace(/(?:सच्चा|सच्चे) सिख (?:होने )?से (?:उनका|आपका|तुम्हारा) क्या (?:मतलब|अर्थ) है/gu,' ')
+    .replace(/ਸੱਚੇ ਸਿੱਖ ਤੋਂ (?:ਉਹਨਾਂ|ਉਨ੍ਹਾਂ|ਤੁਹਾਡਾ|ਤੇਰਾ)(?: ਦਾ)? ਕੀ (?:ਭਾਵ|ਮਤਲਬ) (?:ਹੈ|ਏ)/gu,' ')
     .replace(/\bwhat (?:being )?a (?:good|true) sikh (?:really )?means? to (?:you|us|me)\b/giu,' ')
     .replace(/\bwhat (?:makes|it means to be) a (?:good|true) sikh(?=[.?!"\s]|$)/giu,' ')
     .replace(/\bit(?:['’]s| is) (?:okay|ok|fine) (?:if (?:your (?:body|mind) (?:fidgets|wanders|drifts|feels restless)|you (?:fidget|feel restless))|to (?:fidget|be restless))\b/giu,' ')
     .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult|have (?:that|the|an) urge|want to (?:reach out|text|reply|talk))|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
-    .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
+    .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|define|list|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether|which|what)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }
 
 const flattery=/\b(?:your heart is (?:pure|beautiful|good|wise|kind|generous)|shows? (?:how |that )?you(?:['’]re| are)|(?:wonderful|beautiful|great|wise|thoughtful) question|question (?:itself |clearly )?shows)\b|सवाल.{0,25}(?:गहराई|महानता|सच्चाई)|सवाल.{0,35}अगर आपके भीतर|ਸਵਾਲ.{0,30}(?:ਗਹਿਰਾਈ|ਡੂੰਘਾਈ|ਵਡਿਆਈ)|ਦਿਲ ਦੀ (?:ਗਹਿਰਾਈ|ਸੱਚਾਈ)/iu;

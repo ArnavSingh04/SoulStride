@@ -3,6 +3,7 @@
 // Keys identify note content and its exact original witness. Nothing here selects a topic or passage.
 // The second angle helps a continuing conversation avoid repeating itself.
 import {digest} from '../db';
+import {broadTerm,concept,keywords} from './terms';
 import type {Locale} from '../../shared/v1';
 import type {Context} from '../retrieve';
 
@@ -138,8 +139,8 @@ const entries:Entry[]=[
     'ਇਹ ਸ਼ਬਦ ਮਨ ਅੰਦਰ ਕੀ ਚੱਲਦਾ ਹੈ, ਉਹ ਸਮਝ ਕੇ ਸ਼ੱਕ ਨਾਲ ਜੂਝਣ ਦੀ ਥਾਂ ਦਿੰਦਾ ਹੈ।|ਇੱਥੇ ਸ਼ੱਕ ਘਟਣ ਦਾ ਨਾਤਾ ਗੁਰੂ ਨੂੰ ਮਿਲਣ ਤੇ ਮਨ ਦੀ ਸਮਝ ਨਾਲ ਹੈ।'],
   ['c42dd50dc47c845f4136a82ff31633d7b9b2f0c5e031ea597abc8ba1900d818a',
     'The speaker asks how a fish could ever find the full extent of its river. The refrain turns to remembrance in pain.|Later the speaker had thought the One far away, yet everything the speaker does is in that very presence. The distance is in the speaker’s perception.',
-    'शबद की आवाज़ पूछती है कि मछली अपने दरिया का अंत कैसे पाए। रहाउ में दुख के समय परमात्मा की याद आती है।|आगे इसी आवाज़ में जिसे दूर समझा था, उसी की हाज़िरी में हर काम होने की बात आती है। दूरी यहाँ अपनी समझ में थी।',
-    'ਸ਼ਬਦ ਵਿਚ ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਮੱਛੀ ਆਪਣੇ ਦਰਿਆ ਦਾ ਅੰਤ ਕਿਵੇਂ ਪਾਵੇ। ਰਹਾਉ ਵਿਚ ਦੁੱਖ ਵੇਲੇ ਪਰਮਾਤਮਾ ਚੇਤੇ ਆਉਂਦਾ ਹੈ।|ਅੱਗੇ ਜਿਸ ਨੂੰ ਦੂਰ ਜਾਣਿਆ ਸੀ, ਉਸੇ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ ਆਪਣਾ ਹਰ ਕੰਮ ਹੋਣ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ। ਦੂਰੀ ਇੱਥੇ ਆਪਣੀ ਸਮਝ ਵਿਚ ਸੀ।'],
+    'शबद की आवाज़ पूछती है कि मछली अपने दरिया का अंत कैसे पाए। रहाउ में दुख के समय परमात्मा की याद आती है।|आगे शबद में बोलने वाले ने परमात्मा को दूर समझा था। फिर जाना कि हर काम उसी की हाज़िरी में होता है। दूरी अपनी समझ में थी।',
+    'ਸ਼ਬਦ ਵਿਚ ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਮੱਛੀ ਆਪਣੇ ਦਰਿਆ ਦਾ ਅੰਤ ਕਿਵੇਂ ਪਾਵੇ। ਰਹਾਉ ਵਿਚ ਦੁੱਖ ਵੇਲੇ ਪਰਮਾਤਮਾ ਚੇਤੇ ਆਉਂਦਾ ਹੈ।|ਅੱਗੇ ਸ਼ਬਦ ਵਿਚ ਬੋਲਣ ਵਾਲੇ ਨੇ ਪਰਮਾਤਮਾ ਨੂੰ ਦੂਰ ਜਾਣਿਆ ਸੀ। ਫਿਰ ਸਮਝ ਆਈ ਕਿ ਹਰ ਕੰਮ ਉਸੇ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ ਹੁੰਦਾ ਹੈ। ਦੂਰੀ ਆਪਣੀ ਸਮਝ ਵਿਚ ਸੀ।'],
   ['144c58be8f98f87a48e9b11e4306f44fdaefd6b6a377ab8688cef1e4b1d512e4',
     'This shabad brings service into the middle of everyday life.|The image of a lamp connects insight with putting what we read into practice.',
     'यह शबद सेवा को रोज़मर्रा के जीवन के बीच लाता है।|दीपक की छवि समझ को पढ़ी हुई बात पर अमल करने से जोड़ती है।',
@@ -377,4 +378,27 @@ export function observation(context:Context,locale:Locale,previous=''){
   if(!row)return;
   const [main,also]=row[locale].split('|');
   return previous.includes(main)?also:main;
+}
+
+// The two observations can describe different relationships in a shabad.
+// Showing both as a single paraphrase invites a comparison the source never
+// made. Pick one angle in all three languages, using only distinctive terms
+// in the current question. Without a reason to switch, use the focus line.
+export function personalReading(context:Context,locale:Locale,question:string){
+  const first=observation(context,locale);
+  if(!first)return;
+  const second=observation(context,locale,first);
+  if(!second)return first;
+  const keys=(text:string)=>keywords(text).map(concept).filter(key=>!broadTerm(key));
+  const focus=new Set(keys(question));
+  if(!focus.size)return first;
+  const main=new Set<string>(),other=new Set<string>();
+  for(const lang of ['en','hi','pa'] as const){
+    const point=observation(context,lang);
+    if(!point)continue;
+    for(const key of keys(point))main.add(key);
+    for(const key of keys(observation(context,lang,point)??''))other.add(key);
+  }
+  const weight=(words:Set<string>)=>[...focus].filter(key=>words.has(key)).length;
+  return weight(other)>weight(main)?second:first;
 }

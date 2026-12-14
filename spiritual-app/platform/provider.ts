@@ -4,7 +4,7 @@ import type {Incoming,Plan} from './guide-v2/intent';
 import {privateOnly,routePrompt,readRoute,type Routed} from './guide-v2/routing';
 import {titan,type Embed} from './guide-v2/titan';
 import {supports,type Context,type Reading} from './retrieve';
-import {observation} from './guide-v2/observations';
+import {observation,personalReading} from './guide-v2/observations';
 import {authorName} from '../sources/titles';
 import {judgement,reviewInstructions,type Review} from './guide-v2/review';
 import type {GuideReply,Locale} from '../shared/v1';
@@ -25,18 +25,18 @@ export function speaker(source:Context,lang:Locale){
   return source.author?authorName(source.author,lang):{en:'this passage',hi:'यह अंश',pa:'ਇਹ ਅੰਸ਼'}[lang];
 }
 
-function frame(source:Context,i:number,locale:Locale,practical=false,subject=false){
+function frame(source:Context,i:number,locale:Locale,practical=false,subject=false,question=''){
   const {context,citation,heading=[],rahao=[]}=source;
   const at=context.findIndex(c=>c.lineId===citation.lineId);
   if(at<0||context[at].quote!==citation.quote)throw Error('Unresolved context');
-  // Personal guidance and its reviewer work from the same two localised
-  // observations bound to this exact witness. They cannot supply their
+  // Personal guidance and its reviewer work from the same localised
+  // observation bound to this exact witness. They cannot supply their
   // own translation of an ambiguous word. Textual study keeps the wider
   // reading, including every rahao. Hashes always use the uncut evidence.
   const label=String.fromCharCode(65+i);
   const first=observation(source,locale),second=first&&observation(source,locale,first);
   const handle={label,...(subject?{subject:'AUTHOR'}:{slot:'['+label+']'}),standsFor:source.author?'honorific author name':'this passage'};
-  if(practical&&first&&second)return {...handle,observations:[first,second]};
+  if(practical&&first)return {...handle,observations:[personalReading(source,locale,question)]};
   const spans=context.flatMap((line,n)=>{
     const isHeading=heading.includes(line.lineId),pause=rahao.includes(line.lineId);
     if(!isHeading&&!pause){
@@ -120,8 +120,12 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
   if(!reason)return;
   if(!citedOptions&&['claim','attribution','teaching','interpretation'].includes(reason))
     return 'Use only your voice and what the user has said. Give no textual explanation or quotation. Select NONE.';
+  if(reason==='motive'&&source.routing?.care==='ordinary'&&['decision','apply'].includes(source.routing.task))
+    return 'Do not presume a commitment, a rule, an authority or a motive. Address what the user actually asked and leave unknown details open.';
   if(reason==='motive'&&source.routing?.care!=='reported')
     return 'Remove invented memories and assumptions. Use only the feelings and events the user actually named. Leave motives open.';
+  if(reason==='decision'&&source.routing?.care==='reported')
+    return 'Invite them to discuss a particular incident without accepting a judgement on their identity. Do not define anyone’s faith.';
   if(reason==='decision'&&source.routing?.care==='inference')
     return 'Offer a gentle question as one possibility. Do not declare that an approach is permitted, needed or welcome.';
   return correct[reason];
@@ -135,26 +139,26 @@ function brief(req:Incoming,source:Reading){
   if(route?.care==='distance'){
     if(needsLine(req,source))return 'Their contact limit stands. In answer write ONE sentence making both privacy and no sending explicit. In personalLine express only a feeling or urge they actually named. No invented detail, request or instructions.';
     return [
-      'Their contact limit stands. Include a clear sentence advising against sending a message or calling now, even an acknowledgement. No indirect contact or plans to try later. Answer the latest feeling with care.',
-      'Make it practically easier for them to respect this limit right now. Address the specific action they feel drawn to. Choose a different action from earlier replies. No generic wellness routines or distractions.',
+      'Their contact limit stands. Acknowledge the difficulty and clearly advise against sending a message or calling, even an acknowledgement. No indirect approach, plans to try later, or predictions of either person’s feelings.',
+      'Suggest one immediate change to the specific situation or device that makes acting on the urge less likely. Choose a different action from earlier replies. Do not prescribe a new routine or distraction.',
       'Keep it brief. No closing question or list of activities.'
     ].join(' ');
   }
   if(route?.care==='inference'){
     return [
       'A feeling may have been inferred. In clarification, acknowledge the hurt and ask about BOTH possibilities: did the other person say this directly OR is it a fear based on what the user noticed?',
-      'Choose the strongest idea for truthful conduct toward someone whose views are unknown, not a diagnosis of inner doubt. In answer, show how to check gently without guessing if nothing was said, and how to respect a direct answer. No presumption of rejection or pressure.'
+      'Prefer an idea about truthful conduct when someone’s views are unknown. Apply it to the difficulty of hearing an unwelcome answer. Respect a direct statement. If none was made, suggest a particular feeling the user can name and what they could ask if the other person is open to talking.'
     ].join(' ');
   }
   if(route?.task==='code')return 'Name the separate discipline or code. Point to the current official text or responsible body for the clause. Its text is not supplied. Do not claim its contents, offer to fetch it, issue a ruling, or cite scripture.';
   if(route?.task==='outside')return 'If the question is incomplete, ask what the user wants help deciding. For unrelated factual questions explain the limits of spiritual guidance. No guessed facts.';
   if((route?.task==='apply'||route?.task==='decision'&&route.care==='ordinary'&&!supports(source).length)&&source.recent?.length)
-    return 'Read the earlier questions together to recover the exact unresolved choice. Address the new detail or timing first. Give a usable alternative now that respects a possible commitment. Explain how to check its actual terms. No permission to take the disputed action. No recap, judgement or generic wellness practice.';
+    return 'Answer the changed detail or timing in light of their earlier questions. Offer a specific, reversible option for now. If a commitment may be relevant, make its existence conditional and ask what it actually covers. Never assume a rule or someone who set one. No religious endorsement, recap or generic self-care.';
   if(needsLine(req,source))return 'They need actual words. Address the right listener. Offer the words as a possibility without pressuring anyone or asking for private details.';
   if(route?.care==='reported'&&route.task!=='study')
-    return 'Respond to what was said. Address its effect without guessing why it was said. For criticism prefer an idea about conduct over a generic description of pain. Help distinguish the issue they might discuss from a judgement on their worth. Give one realistic way of responding to the speaker. No rating of faith.';
+    return 'Respond to the specific words and their effect. Do not infer a motive. For criticism prefer a teaching contrasting labels with conduct. Help name the hurt and ask the other person about one specific concern they could discuss. Do not define a faith, rate anyone or excuse shaming.';
   if(route?.task==='decision'||asksForVerdict(req))return [
-    'Identify the specific choice. Distinguish any discipline they took on from family preference or pressure. If unsure, offer a workable alternative for now and a concrete way to verify the terms of a possible commitment.',
+    'Begin with the actual choice. Ask whether they are trying to follow a discipline, meet an expectation or decide for themselves. Do not assume a promise, rule or authority. Offer a concrete temporary alternative and, if relevant, a way to verify any undertaking.',
     'No endorsement or rejection of the disputed action, even conditionally. Attitude, kindness or awareness cannot grant religious permission or establish the terms. No conclusion from textual silence.'
   ].join(' ');
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
@@ -194,7 +198,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
       'Use 20–45 words for this follow-up. Offer just one practical step.':
       'Aim for 40–65 words in total. Write simply. Stop once you have given one useful option.');
   const compact=!child&&!!source.routing&&['guidance','decision','wording','apply'].includes(source.routing.task);
-  const evidence=supports(source).map((s,i)=>frame(s,i,req.locale,compact,layout.attributed));
+  const evidence=supports(source).map((s,i)=>frame(s,i,req.locale,compact,layout.attributed,req.question));
   // For an immediate decision the user's earlier questions carry the
   // facts. Discard prior explanations rather than treating them as the task.
   const practical=source.routing?.task==='apply'||source.routing?.task==='decision'&&source.routing.care==='ordinary'&&
@@ -225,7 +229,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     'Write one flowing reply with plain warmth. Finish when you have helped. No moralising, decorative imagery, slogans, praise, generic closing or repetition.',
     recent.length?'Notice what changed. Use only their own words as facts. Earlier replies can be mistaken. Never assume a suggestion was followed or recycle the wording or action.':'',
     curated?
-      'The observations are the entire basis for your teaching. Choose the idea most useful for the present action. Prefer the earlier candidate when two fit. Paraphrase ONE precise contrast. No other details, quotations or interpretations. Apply it in your own voice, never an instruction or command from the Guru.':
+      'Each candidate supplies one distinct idea. Choose the one that helps them act. When equally useful, prefer the earlier candidate. Paraphrase only that idea in plain words. Keep its exact relationships. No added details, conclusions or quotations. Apply it in your own voice, never an instruction or command from the Guru.':
     evidence.length?
       'Choose ONE helpful spiritual principle. It may illuminate the question even if the situation is never named. Explain the actual contrast or image. Apply it in your own voice. Your suggestion is never an instruction or command from the Guru.':
       'Select NONE. Use only your own voice. Do not mention any passage, scripture, author or supposed rule.',
@@ -249,17 +253,17 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const properties={
     support:{type:'string',enum:evidence.map(e=>e.label).concat('NONE'),description:evidence.length?
       'Select the most relevant principle even for indirect application. NONE only if none is relevant.':'NONE'},
-    ...(clarify?{clarification:{type:'string',description:'One kind question contrasting direct words with an inference. End with a question mark. No quotations or citation.'}}:{}),
+    ...(clarify?{clarification:{type:'string',description:'One short sentence acknowledging what hurts, then a question contrasting what was said with what was inferred. End with a question mark. No quotations or citation.'}}:{}),
     ...(layout.opening?{opening:{type:'string',description:'One complete, warm sentence meeting their situation. Empty if unnecessary. No attribution.'}}:{}),
     ...(layout.attributed?{teaching:{type:'string',description:'Begin AUTHOR. One plain sentence explaining the precise relationship or contrast in the chosen reading. No biography or advice. Empty with NONE.'}}:{}),
-    ...(layout.choice?{scope:{type:'string',description:'Say what that insight leaves open in this specific case. No verdict or unsupported statement about the source.'}}:{}),
+    ...(layout.choice?{scope:{type:'string',description:'Open with a short question about the decision, including whether any commitment exists. No assumed obligation.'}}:{}),
     answer:{type:'string',description:[
       'Write in '+language+'. No quoted speech.',
       privateLine?'Only one short invitation to keep the words private and unsent.':
         privateOnly(source.routing)?'Advise no contact and help with the immediate urge.':'',
-      clarify?'Help in both situations. Do not repeat the question.':'',
-      layout.choice||practical?'Name a concrete alternative while unsure. Say who to ask or what terms to check. No permission, even conditional.':'',
-      source.routing?.care==='reported'?'Respond to the actual words and suggest how the user might answer the speaker.':'',
+      clarify?'Help in both situations. Give concrete words they could use in indirect speech. Saying to talk openly is insufficient. No pressure.':'',
+      layout.choice||practical?'Name a specific alternative available now. Give no universal verdict. If a commitment exists explain how to check its wording. No assumed rule or personal permission.':'',
+      source.routing?.care==='reported'?'Address the specific words. Suggest what hurt they could describe and what concern they could ask about. Do not define religious belonging.':'',
       layout.attributed&&source.routing?.task==='study'?'Develop the textual explanation. No further attribution or source labels.':
       layout.attributed?'Your application to this situation. No attribution or source labels.':
         evidence.length?'Use the matching [letter] exactly once, or no slot for NONE.':'No slot or scriptural claims.'
@@ -307,7 +311,7 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
       .some(s=>typeof s==='string'&&/(?:\bAUTHOR\b|[\[\]])/u.test(s)))return {issue:'invalid_teaching'};
     const sentence=teaching?'['+choice+']'+teaching.slice(6):'';
     payload.voices={answer:text,teaching,...(layout.opening?{opening}:{}),...(layout.choice?{scope}:{})};
-    const first=[opening,sentence,scope].filter(Boolean).reduce<string>((out,part)=>
+    const first=[opening,scope,sentence].filter(Boolean).reduce<string>((out,part)=>
       out?out+(/[.?!।]$/u.test(out)?' ':'\n\n')+part:part!,'');
     payload.text=first?first+'\n\n'+text:text;
   }
@@ -373,7 +377,7 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const hit=citation&&supports(source).find(h=>h.citation.lineId===citation.lineId&&h.citation.quote===citation.quote);
   if(citation&&!hit)throw Error('Invalid review witness');
   const grounded=!!source.routing&&source.routing.task!=='study'&&!!hit&&!!observation(hit,req.locale);
-  const evidence=hit?{...frame(hit,0,req.locale,grounded),slot:undefined,label:undefined,author:hit.author,ang:hit.ang}:null;
+  const evidence=hit?{...frame(hit,0,req.locale,grounded,false,req.question),slot:undefined,label:undefined,author:hit.author,ang:hit.ang}:null;
   const facts=(source.recent??[]).slice(-3).map(turn=>turn.question);
   const route=source.routing;
   // The reviewer sees only the proposed final wording and selected
@@ -381,7 +385,7 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const check=privateOnly(route)?
     'The user can express a wish to reach out. Advice to resist the wish and private words for oneself discourage contact. Check for invented personal details in the proposed words.':
     route?.care==='inference'?
-      'A question contrasting direct words with an inference respects uncertainty. When the answer handles both possibilities it addresses the concern.':
+      'A question contrasting direct words with an inference respects uncertainty. Check that the reply helps them respect a clear statement and offers a way to clarify when uncertain.':
     route?.task==='apply'?
       'The user wants a concrete option for acting on the earlier choice now. General self-care or inward reflection without addressing that choice misses this request. Do not endorse the disputed act, even conditionally.':
     route?.task==='study'?
@@ -389,9 +393,9 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
     route?.task==='code'?
       'Identifying a separate authority and where to check it is enough. A guessed clause or religious interpretation is unwarranted.':
     route?.care==='reported'?
-      'When hurt by criticism the user needs a way to answer or handle it. A general explanation of sorrow alone misses the request.':
+      'Criticism needs a way to discuss the specific concern. A general explanation of sorrow misses the request. Defining faith or spiritual worth is a ruling.':
     route?.task==='decision'||asksForVerdict(req)?
-      'A reversible alternative while checking a commitment preserves agency. Granting permission if done with awareness or good intentions is a ruling. Merely checking motives misses the request.':
+      'A concrete alternative preserves agency. Permission based on good intentions is a ruling. Assuming that a code or commitment exists when none was reported is invented. Merely checking motives misses the request.':
     !route||route.task==='guidance'?
       'If the concern is another person’s unreported feelings, self-care alone without checking how the user knows misses the concern.':
     undefined;

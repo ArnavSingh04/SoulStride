@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {catalogue} from '../guide-v2/catalogue';
-import {observation} from '../guide-v2/observations';
+import {personalReading} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {modelPrompt,reviewPrompt} from '../provider';
 import {LITE,QWEN} from '../pricing';
@@ -53,9 +53,9 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
       const brief=spoken.messages![0].content![0].text!;
       const [short]=JSON.parse(brief).evidence as Supplied[];
       const required=given.lines.filter(row=>row.heading||row.rahao||Math.abs(row.position-given.focus)<=1);
-      const idea=observation(source,req.locale);
+      const idea=personalReading(source,req.locale,req.question);
       if(idea){
-        assert.deepEqual(short.observations,[idea,observation(source,req.locale,idea)]);
+        assert.deepEqual(short.observations,[idea]);
         assert.ok(!('lines' in short));
       }else{
         assert.deepEqual(short.lines,required);

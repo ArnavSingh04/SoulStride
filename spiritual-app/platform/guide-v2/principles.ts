@@ -1,5 +1,5 @@
 import type {Plan} from './intent';
-import {concept,keywords,overlap} from './terms';
+import {concept,keywords,overlap,personalLoss} from './terms';
 
 // An additional route to short, verified readings in the existing edition.
 // These are ideas to consider, not assertions about a user's situation.
@@ -37,6 +37,12 @@ export function principles(plan:Plan){
     if(plan.routing?.care==='inference'){
       scores.set('sg.62.83GC',1.12);
       scores.set('jp.073',.76);
+    }
+    // In a reported disagreement, compare the words people use with
+    // conduct and with the effect of speech. Leave grief retrieval alone.
+    if(plan.routing?.care==='reported'&&plan.routing.task==='guidance'&&!personalLoss(plan.question)){
+      scores.set('jp.179',1.12);
+      scores.set('sg.1384.0UJD',.78);
     }
   }
   return scores;

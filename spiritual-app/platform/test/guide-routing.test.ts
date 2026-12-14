@@ -326,6 +326,13 @@ test('other people’s hidden motives, editorial biographies and false universal
   ])assert.ok('reply' in assess(output(text),none,req,false));
 });
 
+test('reported judgement invites a reading on labels and actions without displacing grief or study',()=>{
+  const choose=(question:string,task:Route['task']='guidance')=>principles(applyRoute({...plan,question,keys:keywords(question)},{...route,care:'reported',topic:'new',task}));
+  assert.ok(choose('My team called me lazy.').has('jp.179'));
+  assert.ok(!choose('They said our friend passed away.').has('jp.179'));
+  assert.ok(!choose('They describe a passage about work.','study').has('jp.179'));
+});
+
 test('instructions distinguish reported speech, inferred belief, a practical action, and contact limits',()=>{
   const review={status:'uncertain' as const,message:'A test.',citations:[]};
   for(const locale of ['en','hi','pa'] as const){
@@ -340,7 +347,7 @@ test('instructions distinguish reported speech, inferred belief, a practical act
         assert.match(check,/respects uncertainty|self-care alone/);
       }else{
         assert.doesNotMatch(check,/respects uncertainty|self-care alone/);
-        assert.match(task,care==='reported'?/what was said/:/different action/);
+        assert.match(task,care==='reported'?/specific words and their effect/:/different action/);
       }
     }
     const follow:Reading={...none,routing:{topic:'same',task:'apply',care:'ordinary'},recent:plan.recent};

@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {catalogue,type Catalogue} from '../guide-v2/catalogue';
-import {observation} from '../guide-v2/observations';
+import {observation,personalReading} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {assess} from '../guide-v2/validation';
 import {prompt,reviewPrompt,speaker,unpackTool} from '../provider';
@@ -56,7 +56,8 @@ test('384 observations stay with their exact witnesses. They are evidence, never
       const offered=JSON.parse(prompt(turn,personal).messages![0].content![0].text!).evidence[1];
       const reviewed=JSON.parse(reviewPrompt(turn,personal,checked.reply).messages![0].content![0].text!).evidence;
       for(const evidence of [offered,reviewed]){
-        assert.deepEqual(evidence.observations,[point,next]);
+        assert.deepEqual(evidence.observations,[personalReading(entry,locale,turn.question)]);
+        assert.ok(!evidence.observations.includes(point)||!evidence.observations.includes(next));
         assert.ok(!('lines' in evidence||'readingNote' in evidence));
       }
       assert.equal(offered.subject,'AUTHOR');
@@ -162,5 +163,33 @@ test('unknown attribution stays neutral. Reject unsafe claims across the whole m
     const result=assess({...complete,text,support:[]},source,{...req,locale},false);
     assert.ok('reply' in result,JSON.stringify({locale,result}));
     assert.equal(result.reply.message,text);
+  }
+});
+
+test('personal guidance draws on a single verified idea, including when the query and reply use different languages',async()=>{
+  const c=await catalogue(),notes=focusFor(c);
+  const example=(id:string)=>witness(c,id,notes.find(f=>c.rows[f.first_seq-1].id===id)!.note);
+  const poem=example('sg.25.GP5G'),conduct=example('sg.62.83GC');
+  for(const lang of ['en','hi','pa'] as const){
+    for(const [source,question,second] of [
+      [conduct,'I am worried about someone. How could I ask?',false],
+      [conduct,'How can generosity increase pride?',true],
+      [conduct,'ਦਾਨ ਕਰ ਕੇ ਅਹੰਕਾਰ ਦਾ ਕੀ ਬਣਦਾ ਹੈ?',true],
+      [conduct,'दान के बाद अभिमान क्यों आता है?',true],
+      [poem,'I feel far away from the One.',true],
+      [poem,'मुझे परमात्मा दूर लगते हैं।',true],
+      [poem,'ਵਾਹਿਗੁਰੂ ਦੂਰ ਲੱਗਦੇ ਹਨ।',true],
+      [poem,'What does the fish image mean?',false]
+    ] as const){
+      const first=observation(source,lang)!;
+      const expected=second?observation(source,lang,first):first;
+      assert.equal(personalReading(source,lang,question),expected,question);
+      const turn={...req,question,locale:lang};
+      const reading={...source,routing:{task:'guidance',topic:'new',care:'ordinary'} as const};
+      const writer=JSON.parse(prompt(turn,reading).messages![0].content![0].text!);
+      const review=JSON.parse(reviewPrompt(turn,reading,{status:'ok',message:'Test',citations:[source.citation]}).messages![0].content![0].text!);
+      assert.deepEqual(writer.evidence[0].observations,[expected]);
+      assert.deepEqual(review.evidence.observations,[expected]);
+    }
   }
 });
