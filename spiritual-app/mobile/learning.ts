@@ -30,8 +30,8 @@ export function startStory(s:State,{entry,review,reviewId,again}:Plan):State{
     const id=reviewId&&matchesStory(entry,reviewId)?reviewId:entry.id;
     return start(s,{id},true,again);
   }
-  if(again)return start(s,entry,false,true);
   const old=s.step&&!s.step.review&&!s.step.practice&&matchesStory(entry,s.step.id)?s.step:waiting(s,entry);
+  if(again&&!old)return start(s,entry,false,true);
   const state=start(s,entry);
   if(!old||old.id===entry.id)return state;
   const parked={...state.parked};
@@ -45,7 +45,7 @@ export function startStory(s:State,{entry,review,reviewId,again}:Plan):State{
 export function alignStep(v:Variant,step:Step,revision:string):Step{
   const active=step.review||step.revisit?practiceTask(v,step):v.exercises[step.index-1];
   if(step.revision===revision&&(!step.questionId||step.questionId===active?.id)&&
-    (!step.choice||active?.options.some(o=>o.id===step.choice)))return step;
+    (!step.choice||step.questionId===active?.id&&active?.options.some(o=>o.id===step.choice)))return step;
   const stable=v.exercises.findIndex(q=>q.id===step.questionId);
   const safe={...step,choice:undefined,checked:false,revision,missed:step.missed.filter(id=>v.exercises.some(q=>q.id===id))};
   if(step.review)return {...safe,screen:1,questionId:practiceTask(v,step).id};
@@ -59,10 +59,11 @@ export function alignStep(v:Variant,step:Step,revision:string):Step{
 }
 // A story and the reading precede question one. A missed question prompts a
 // repeat just before the last screen. A scheduled review has a single prompt.
-export function resumeNumber(s:State,plan:Plan){
+export function resumeNumber(s:State,plan:Plan,revision?:string){
   if(!plan.resume||plan.review)return;
   const id=plan.entry.id;
   const step=s.step&&matchesStory(plan.entry,s.step.id)&&!s.step.review&&!s.step.practice?s.step:waiting(s,plan.entry);
+  if(revision&&step?.revision!==revision)return;
   if(step?.id!==id)return 1;
   if(step.screen)return step.screen;
   if(!step.index)return step.insight?2:1;
@@ -80,7 +81,7 @@ export function recommend(s:State,entries:Entry[],strand=s.strand,today?:string)
     if(due)return {entry:due,review:true,again:false,resume:!!s.parked?.[id+'/review'],
       ...(id!==due.id?{reviewId:id}:{})};
   }
-  const next=choices.find(e=>!s.done[e.id]&&available(s,entries,e));
+  const next=choices.find(e=>waiting(s,e)||!s.done[e.id]&&available(s,entries,e));
   if(next)return {entry:next,review:false,again:false,resume:!!waiting(s,next)};
   return {entry:choices.at(-1)!,review:false,again:true,resume:false};
 }
