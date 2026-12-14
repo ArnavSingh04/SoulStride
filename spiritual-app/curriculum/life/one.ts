@@ -14,11 +14,11 @@ export const one:Unit={
   stories:{
     young:story(`
 # Six drafts. Still no apology.
-scene You promised to check the lease. Your flatmate waited all evening and missed her chance to ask the agent a question. You’ve written six apologies. In the first you forgot. In the sixth, “things got a bit hectic”. You’ve sent none of them.
+scene You promised to check the lease. Your flatmate waited all evening and missed her chance to ask the agent a question. You’ve written six apologies. The first began “I forgot.” By draft six it’s “Things got a bit hectic.” You’ve sent none of them.
 ~ What does another draft offer you right now?
 = The hope of finding kinder words. | You care how it lands. There’s one thing no draft has given her yet. An answer.
 = A way to sound like someone she can rely on. | You want that trust back. Notice what’s happening to the word “forgot”.
-read Guru Nanak Dev Ji asks how we become truthful. Read the first image as washing or as thinking. Even immense repetition, silence, possessions and cleverness fall short. What breaks the wall of falsehood? The Pauri turns us towards walking in Hukam, the divine order within which we live. I can’t polish my way into truthfulness. Where could I begin to live it here?
+read Guru Nanak Dev Ji asks how we become truthful. The Pauri opens with an image people read as washing or as thinking. Even immense repetition, silence, possessions and cleverness fall short. What breaks the wall of falsehood? The Pauri turns us towards walking in Hukam, the divine order within which we live. I can’t polish my way into truthfulness. Where could I begin to live it here?
 ? lease | The agent’s office opens at nine. You can call then. | What can you send now that owns what it cost her and offers a repair you control?
 - result | “I’m sorry you waited. I’ll get that clause changed tomorrow, whatever it takes.” | A guarantee would be comforting tonight. Tomorrow she could be waiting on another promise you can’t keep.
 + call | “I forgot. I’m sorry I kept you waiting. I’ll call at nine and let you know.” | She hears what happened and when she can expect news. She can decide whether that will help.
@@ -186,7 +186,7 @@ read गुरु नानक देव जी ऐसी भूख की ब�
 take जब तोहफ़े बढ़ते जाएँ तो मैं पूछ सकता हूँ कि कौन सी ग़ैरहाज़िरी ढकने की कोशिश कर रहा हूँ।
 today हो सकता है कोई आपको बता चुका हो कि उसे आपका ध्यान किस तरह चाहिए। उसी के शब्दों पर लौटकर देखें।
 @ training | दुकान पर काम सीख रहा लड़का बार बार पूछता है कि आपको दुकान बंद करते हुए देख सकता है क्या। आप उसे तीन किताबें भेज चुके हैं। बस गुरुवार की शाम ख़ाली है। | उसकी सीख में अब भी क्या कमी है?
-+ shadow | “गुरुवार को साथ रहना। दिखाऊँगा कि हर जोड़ कहाँ मिलाता हूँ।” | वो आपके साथ रहकर क़दम देखना चाहता था। दिन तय हुआ तो आपके काम से सीख सकेगा।
++ shadow | “गुरुवार को साथ रहना। दिखाऊँगा कि हर जोड़ कहाँ मिलाता हूँ।” | वो दुकान बंद करते वक़्त आपके साथ रहकर काम सीखना चाहता था। दिन तय हुआ तो आपके काम से सीख सकेगा।
 - course | “मैंने शहर में हिसाब की सबसे अच्छी क्लास में तुम्हारा नाम लिखवा दिया है।” | ये बड़ी मदद हो सकती है। पर पूरी क्लास के बाद भी शायद उसे पता न हो कि इस दुकान को आप कैसे बंद करते हैं।
 `,`
 # ਇਕ ਹੋਰ ਪਾਰਸਲ

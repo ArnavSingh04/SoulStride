@@ -1,7 +1,7 @@
 import {story,type Unit} from './author';
 
 export const starter:Unit={
-  id:'japji.28',origins:['japji.28'],focus:[['jp.292']],topic:'belong',
+  id:'japji.28',origins:['japji.28.signs','japji.28','japji.28.salute'],focus:[['jp.292']],topic:'belong',
   movement:'After the many voices of praise in Pauri 27, Guru Nanak Dev Ji recasts the signs of a yogi. Contentment is worn as earrings and trust serves as a staff. Fellowship opens to everyone. Victory turns inward. The Pauri bows to the One through the ages. The next Pauri takes up wisdom and compassion in the imagery of serving food.',
   insight:'Read sagal jamaatee and man jeetai jag jeet together. A victory over my own mind changes whom I can still recognise as a companion. The measure of that victory is as wide as the world.',
   tension:'Someone else receives what I longed for. I can shrink my fellowship to the people on my side or make my own needs disappear to seem generous.',

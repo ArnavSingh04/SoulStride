@@ -22,7 +22,7 @@ read Guru Nanak Dev Ji speaks of life itself unfolding in Hukam, the divine orde
 + both | “I practised for weeks. Mehar’s call put me onto the job.” | Both parts can be true in the same breath. Now your cousin can ask what helped in practice.
 - earned | “I got through all three interviews myself. That’s what counted.” | You did sit through every round. Without the call, would you even have known to apply?
 ? rejected | A friend who practised with you gets a rejection. You catch yourself thinking, “Maybe he didn’t want it enough.” | What can you honestly tell from the result?
-+ limits | He missed out. I saw the work he put in. I don’t know why. | His result says which email arrived. It can’t measure his effort, his worth or how Waheguru sees him.
++ limits | I saw how hard he worked. I don’t know why he missed out. | His result says which email arrived. It can’t measure his effort, his worth or how Waheguru sees him.
 - strategy | He wanted it. Our different results show my routine worked better. | Comparing routines could help next time. The two emails alone can’t tell you what made the difference.
 - timing | His time will come. This must mean a better job is waiting. | You want him to have hope. Knowing we live in Hukam doesn’t let us read the future for him.
 take I can be proud of my work without claiming I made every part of it possible.
@@ -78,7 +78,7 @@ today ਅਗਲੀ ਵਾਰ ਕਿਤੇ ਕੰਮ ਦੀ ਖ਼ਬਰ ਮਿ�
 # Who grew the bean?
 scene You pushed a bean into a pot and watched it every morning. After a weekend away, two leaves! “I grew it all by myself!” you say. Gran smiles. “When the soil dried out, I gave it a drink.”
 ? pot | Which words ask Gran to notice your work and still leave room for her help?
-+ effort | “I want you to see how much I did too.” | You planted it and watched for the first tiny shoot. That part of your story still belongs to you.
++ effort | “You watered it! Did you see me checking it every morning?” | You both watched the same pot at different times. What did Gran see while you were away?
 - own | “If you watered it, it must be your plant now.” | You spotted the help. Does a drink of water undo the day you planted the bean?
 read Guru Nanak Dev Ji tells us everyone lives in Hukam, the way Waheguru holds all of life. Even a little bean coming to life is more than we can explain. Remembering this makes the loud “all by myself” a little quieter.
 ? show | Your class wants to know what made the leaves come out. | Which story has room for what you did and what you couldn’t do?
@@ -94,7 +94,7 @@ today Look for one tiny thing growing. What did you do for it? What happened whi
 # बीज किसने उगाया?
 scene तुमने गमले में राजमा बोया। रोज़ सुबह झाँककर देखते थे। दो दिन बाहर से लौटे तो दो पत्ते निकल आए थे! “मैंने अकेले उगाया!” दादी मुस्कुराईं, “मिट्टी सूख गई थी तो मैंने पानी दिया था।”
 ? pot | दादी की मदद याद रखते हुए अपनी मेहनत की बात कैसे कहोगे?
-+ effort | “मैंने भी कितनी मेहनत की थी, आपने देखी?” | तुमने बीज बोया। पहली कोंपल का इंतज़ार किया। ये सब तुमने ही किया।
++ effort | “आपने पानी दिया! आपने देखा मैं रोज़ सुबह कैसे झाँकता था?” | तुम दोनों ने अलग-अलग वक़्त पर उसी गमले में झाँका। जब तुम बाहर थे, दादी को क्या दिखा?
 - own | “पानी आपने दिया तो अब पौधा भी आपका होगा।” | दादी की मदद याद रही। उनके पानी देने से तुम्हारा बीज बोना मिट तो नहीं गया।
 read गुरु नानक देव जी बताते हैं कि हम सब हुकम में जीते हैं। इसी तरह वाहेगुरु सारी सृष्टि को सँभालते हैं। ज़रा से बीज में जान कैसे जागती है, इसकी भी पूरी बात कौन समझा सकता है? ये याद आए तो “अकेले मैंने ही किया” की आवाज़ थोड़ी धीमी पड़ती है।
 ? show | कक्षा में सब पूछ रहे हैं कि पत्ते कैसे निकले। | कौन सी बात बताती है कि तुमने क्या किया और क्या तुम्हारे हाथ में नहीं था?
@@ -110,7 +110,7 @@ today कोई नन्हा पौधा ढूँढो। उसके ल
 # ਬੀਜ ਕੀਹਨੇ ਉਗਾਇਆ?
 scene ਤੂੰ ਗਮਲੇ ਵਿਚ ਰਾਜਮਾਂਹ ਦਾ ਦਾਣਾ ਬੀਜਿਆ। ਹਰ ਸਵੇਰ ਝਾਤੀ ਮਾਰਦਾ ਸੀ। ਦੋ ਦਿਨ ਬਾਹਰੋਂ ਮੁੜਿਆ ਤਾਂ ਦੋ ਪੱਤੇ ਨਿਕਲੇ ਹੋਏ ਸਨ! “ਮੈਂ ਕੱਲੇ ਨੇ ਉਗਾਇਆ!” ਦਾਦੀ ਹੱਸ ਕੇ ਕਹਿੰਦੀ, “ਮਿੱਟੀ ਸੁੱਕੀ ਸੀ ਤਾਂ ਮੈਂ ਪਾਣੀ ਪਾਇਆ ਸੀ।”
 ? pot | ਦਾਦੀ ਦੀ ਮਦਦ ਚੇਤੇ ਰੱਖ ਕੇ ਆਪਣੀ ਮਿਹਨਤ ਦੀ ਗੱਲ ਕਿਵੇਂ ਦੱਸੇਂਗਾ?
-+ effort | “ਮੈਂ ਵੀ ਕਿੰਨੀ ਮਿਹਨਤ ਕੀਤੀ ਸੀ, ਤੁਸੀਂ ਵੇਖੀ?” | ਤੂੰ ਦਾਣਾ ਬੀਜਿਆ। ਪਹਿਲੀ ਕਰੂੰਬਲ ਦੀ ਉਡੀਕ ਕੀਤੀ। ਇਹ ਸਭ ਤੂੰ ਹੀ ਕੀਤਾ ਸੀ।
++ effort | “ਤੁਸੀਂ ਪਾਣੀ ਪਾਇਆ! ਤੁਸੀਂ ਵੇਖਿਆ ਮੈਂ ਹਰ ਸਵੇਰ ਕਿਵੇਂ ਝਾਤੀ ਮਾਰਦਾ ਸੀ?” | ਤੁਸੀਂ ਦੋਵਾਂ ਨੇ ਵੱਖੋ-ਵੱਖ ਵੇਲੇ ਉਸੇ ਗਮਲੇ ਵਿਚ ਝਾਤੀ ਮਾਰੀ। ਜਦੋਂ ਤੂੰ ਬਾਹਰ ਸੀ, ਦਾਦੀ ਨੂੰ ਕੀ ਦਿੱਸਿਆ?
 - own | “ਪਾਣੀ ਤੁਸੀਂ ਪਾਇਆ ਤਾਂ ਹੁਣ ਬੂਟਾ ਵੀ ਤੁਹਾਡਾ ਹੋਇਆ।” | ਦਾਦੀ ਦੀ ਮਦਦ ਚੇਤੇ ਰਹੀ। ਉਹਨਾਂ ਦੇ ਪਾਣੀ ਪਾਉਣ ਨਾਲ ਤੇਰਾ ਬੀਜਣਾ ਤਾਂ ਨਹੀਂ ਮਿਟ ਗਿਆ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਅਸੀਂ ਸਾਰੇ ਹੁਕਮ ਵਿਚ ਜਿਉਂਦੇ ਹਾਂ। ਵਾਹਿਗੁਰੂ ਇਸ ਤਰ੍ਹਾਂ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਸਾਂਭਦਾ ਹੈ। ਨਿੱਕੇ ਜਿਹੇ ਬੀਜ ਵਿਚ ਜਾਨ ਕਿਵੇਂ ਜਾਗਦੀ ਹੈ, ਇਹਦੀ ਵੀ ਪੂਰੀ ਗੱਲ ਕੌਣ ਦੱਸ ਸਕਦਾ ਹੈ? ਇਹ ਚੇਤੇ ਆਵੇ ਤਾਂ “ਮੈਂ ਕੱਲੇ ਨੇ ਕੀਤਾ” ਵਾਲੀ ਆਵਾਜ਼ ਰਤਾ ਮੱਠੀ ਪੈਂਦੀ ਹੈ।
 ? show | ਜਮਾਤ ਵਿਚ ਸਾਰੇ ਪੁੱਛ ਰਹੇ ਨੇ ਕਿ ਪੱਤੇ ਕਿਵੇਂ ਨਿਕਲੇ। | ਕਿਹੜੀ ਗੱਲ ਦੱਸਦੀ ਹੈ ਕਿ ਤੂੰ ਕੀ ਕੀਤਾ ਤੇ ਕੀ ਤੇਰੇ ਵੱਸ ਨਹੀਂ ਸੀ?
@@ -151,7 +151,7 @@ read गुरु नानक देव जी बताते हैं कि
 ? clip | नूर रिकॉर्डिंग भेजती है। तुम्हारी आवाज़ के पीछे समूह ने अगला सुर धीरे से गुनगुनाया था। | अब “मैंने अकेले ही सुर सँभाला” में क्या बदलेगा?
 - erase | समूह ने ही गाना बचाया। मैंने तो बस उनका साथ दिया। | उन्होंने सुर दिया। साँस भरकर उसे पकड़ना और गाते रहना तुम्हारे हिस्से था।
 + hear | मैं गाता रहा। शायद उनके गुनगुनाने से मुझे अगला सुर मिला हो। | अब कुछ सुनाई दिया जिससे तब मदद मिली हो सकती है। तालियों की खुशी में भी वो सुर सुन सकते हो।
-take अपनी मेहनत की ख़ुशी के साथ उस सुर की भी जगह है जो मंच से मुझे सुनाई नहीं दिया था।
+take अपनी मेहनत की ख़ुशी के साथ उस सुर की भी जगह है जिस पर तब मेरा ध्यान नहीं गया।
 today किसी अच्छे पल का वीडियो देखो तो ज़रा उस इंसान को सुनना जो तस्वीर में नहीं दिखता।
 @ race | रिले दौड़ में साथी के हाथ से डंडा छूट गया। तुम पहले ही दौड़ पड़े थे और हाथ पीछे बढ़ाना पड़ा था। | टीम की बातचीत में क्या कहना काम आएगा?
 - train | “उसे डंडा पकड़ने का अभ्यास और कराते हैं।” | अभ्यास काम आ सकता है। इस सुझाव में सारी वजह उसकी पकड़ मान ली गई है।
@@ -168,7 +168,7 @@ read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ �
 ? clip | ਨੂਰ ਰਿਕਾਰਡਿੰਗ ਭੇਜਦੀ ਹੈ। ਤੇਰੀ ਆਵਾਜ਼ ਪਿੱਛੇ ਸਾਥੀਆਂ ਨੇ ਅਗਲਾ ਸੁਰ ਹੌਲੀ ਦੇਣੀ ਗੁਣਗੁਣਾਇਆ ਸੀ। | ਹੁਣ “ਮੈਂ ਕੱਲੇ ਨੇ ਸੁਰ ਸਾਂਭਿਆ” ਵਿਚ ਕੀ ਬਦਲੇਗਾ?
 - erase | ਗਾਣਾ ਤਾਂ ਸਾਥੀਆਂ ਨੇ ਬਚਾਇਆ। ਮੈਂ ਤਾਂ ਬੱਸ ਨਾਲ ਗਾਇਆ। | ਉਹਨਾਂ ਨੇ ਸੁਰ ਦਿੱਤਾ। ਸਾਹ ਭਰ ਕੇ ਉਹਨੂੰ ਫੜਨਾ ਤੇ ਗਾਉਂਦੇ ਰਹਿਣਾ ਤੇਰੇ ਹਿੱਸੇ ਸੀ।
 + hear | ਮੈਂ ਗਾਉਂਦਾ ਰਿਹਾ। ਸ਼ਾਇਦ ਉਹਨਾਂ ਦੇ ਗੁਣਗੁਣਾਉਣ ਨਾਲ ਮੈਨੂੰ ਅਗਲਾ ਸੁਰ ਲੱਭਾ ਹੋਵੇ। | ਹੁਣ ਕੁਝ ਸੁਣਿਆ ਜਿਸ ਤੋਂ ਉਦੋਂ ਮਦਦ ਮਿਲੀ ਹੋ ਸਕਦੀ ਹੈ। ਤਾੜੀਆਂ ਦੇ ਚਾਅ ਵਿਚ ਵੀ ਉਹ ਸੁਰ ਸੁਣ ਸਕਦਾ ਹੈਂ।
-take ਆਪਣੀ ਮਿਹਨਤ ਦੇ ਚਾਅ ਨਾਲ ਉਸ ਸੁਰ ਦੀ ਵੀ ਥਾਂ ਹੈ ਜੋ ਸਟੇਜ ਤੋਂ ਮੈਨੂੰ ਨਹੀਂ ਸੀ ਸੁਣਿਆ।
+take ਆਪਣੀ ਮਿਹਨਤ ਦੇ ਚਾਅ ਨਾਲ ਉਸ ਸੁਰ ਦੀ ਵੀ ਥਾਂ ਹੈ ਜਿਹਦੇ ਵੱਲ ਉਦੋਂ ਮੇਰਾ ਧਿਆਨ ਨਹੀਂ ਗਿਆ।
 today ਕਿਸੇ ਚੰਗੇ ਪਲ ਦੀ ਵੀਡੀਓ ਵੇਖੇਂ ਤਾਂ ਜ਼ਰਾ ਉਸ ਜਣੇ ਨੂੰ ਸੁਣੀਂ ਜੋ ਤਸਵੀਰ ਵਿਚ ਨਹੀਂ ਦਿਸਦਾ।
 @ race | ਰਿਲੇ ਦੌੜ ਵਿਚ ਸਾਥਣ ਦੇ ਹੱਥੋਂ ਡੰਡਾ ਛੁੱਟ ਗਿਆ। ਤੂੰ ਪਹਿਲਾਂ ਹੀ ਦੌੜ ਪਿਆ ਸੀ ਤੇ ਤੈਨੂੰ ਹੱਥ ਪਿੱਛੇ ਕਰਨਾ ਪਿਆ ਸੀ। | ਟੀਮ ਦੀ ਗੱਲਬਾਤ ਵਿਚ ਕੀ ਆਖਣਾ ਕੰਮ ਆਵੇਗਾ?
 - train | “ਉਹਨੂੰ ਡੰਡਾ ਫੜਨ ਦਾ ਹੋਰ ਅਭਿਆਸ ਕਰਾਈਏ।” | ਅਭਿਆਸ ਕੰਮ ਆ ਸਕਦਾ ਹੈ। ਇਸ ਸੁਝਾਅ ਵਿਚ ਸਾਰਾ ਕਾਰਨ ਉਹਦੀ ਪਕੜ ਨੂੰ ਮੰਨ ਲਿਆ ਹੈ।
