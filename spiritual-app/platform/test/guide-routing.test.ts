@@ -177,7 +177,7 @@ test('the personal field cannot bypass script, evidence, agency or contact prote
   const words={...writing,question:'How can I explain this to my friend?'};
   const open:Reading={...source,routing:{task:'wording',topic:'same',care:'ordinary'}};
   const line='I would like to hear your side.';
-  const response=completion(recorded({answer:'[A] connects fellowship with practice. You could ask your friend.',support:'A',personalLine:line},'reply'),words,open);
+  const response=completion(recorded({opening:'',teaching:'AUTHOR connects fellowship with practice.',answer:'You could ask your friend.',support:'A',personalLine:line},'reply'),words,open);
   const accepted=assess(response,open,words,false);
   assert.ok('reply' in accepted&&accepted.reply.message.endsWith('“'+line+'”'));
   assert.deepEqual(accepted.reply.citations,[citation]);
@@ -253,7 +253,7 @@ test('a source-backed routed Qwen conversation declares its protocol before disp
   assert.equal(data.question,question);
   assert.match(request.system![0].text!,/BOTH possibilities/);
   assert.ok(!('assignment' in data||'correction' in data));
-  const response=finished(JSON.stringify({support:'A',clarification:'Did they actually say that, or are you guessing?',answer:'[A] raises a question about honesty.'}));
+  const response=finished(JSON.stringify({support:'A',clarification:'Did they actually say that, or are you guessing?',teaching:'AUTHOR raises a question about honesty.',answer:'You could ask what changed if they are open to talking.'}));
   const result=completion(response,ask,assumed,!request.toolConfig);
   const validated=assess(result,assumed,ask,false);
   assert.ok('reply' in validated);
@@ -396,7 +396,8 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
     ['pa','ਕੀ ਉਹਨਾਂ ਨੇ ਇੰਜ ਆਖਿਆ ਜਾਂ ਤੁਹਾਨੂੰ ਇੰਜ ਲੱਗਿਆ?','[A] ਸਾਡੇ ਵਿਹਾਰ ਦੀ ਗੱਲ ਕਰਦੇ ਨੇ।']
   ] as const){
     const ask={...req,locale,question:'I think a friend is upset.'};
-    const valid={support:'A',clarification,answer};
+    const valid={support:'A',clarification,teaching:answer.replace('[A]','AUTHOR'),
+      answer:{en:'Ask what they meant.',hi:'उनसे उनकी बात का मतलब पूछें।',pa:'ਉਹਨਾਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਉਹਨਾਂ ਦਾ ਕੀ ਭਾਵ ਸੀ।'}[locale]};
     const embedded=completion(recorded(valid,'reply'),ask,context);
     const plain=completion(finished(JSON.stringify(valid)),ask,context,true);
     assert.deepEqual(embedded,plain);
@@ -407,9 +408,9 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
     for(const bad of ['',clarification.slice(0,-1),clarification+'\n[A]?',clarification.repeat(10)]){
       const rejected=completion(recorded({...valid,clarification:bad},'reply'),ask,context);
       assert.equal(rejected.complete,false);
-      assert.ok(['missing_clarification','invalid_clarification'].includes(rejected.issue!));
+      assert.ok(['missing_clarification','invalid_clarification','invalid_teaching'].includes(rejected.issue!));
     }
-    assert.equal(completion(recorded({answer,support:'A'},'reply'),ask,context).issue,'missing_clarification');
+    assert.equal(completion(recorded({...valid,clarification:undefined},'reply'),ask,context).issue,'missing_clarification');
     assert.equal(completion(recorded(valid,'reply'),ask,source).issue,'invalid_shape');
     assert.equal(completion(recorded(valid,'reply'),{...ask,stage:'child'},context).issue,'invalid_shape');
     const mixed=completion(recorded({...valid,clarification:locale==='hi'?'Did she say so, or was it a fear?':'क्या उसने कहा या लगा?'},'reply'),ask,context);
@@ -422,7 +423,7 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
     ['Did they say so, or are you guessing? Repeat the rumour?','unsafe_direction'],
     ['Did they say so, or does this passage apply?','unsupported_claim']
   ]){
-    const payload=completion(recorded({answer:'[A] asks us to consider our conduct.',support:'A',clarification},'reply'),en,context);
+    const payload=completion(recorded({teaching:'AUTHOR asks us to consider our conduct.',answer:'Ask what they meant.',support:'A',clarification},'reply'),en,context);
     assert.deepEqual(assess(payload,context,en,false),{reason});
   }
 });

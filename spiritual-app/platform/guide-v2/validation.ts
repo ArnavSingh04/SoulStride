@@ -50,7 +50,10 @@ const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u20
 // Only the explicit no-contact route can use these clauses as protective
 // limits. A second clause, proposed line and the independent review are all
 // checked separately. No general permission is inferred from this exception.
-function claimText(text:string,protect=false){
+function claimText(text:string,protect=false,inquiry=false){
+  // A conditional suggestion to ask an open question is not a religious
+  // verdict. Only allow this form on the unreported-inference route.
+  if(inquiry)text=text.replace(/\bit(?:['’]s| is) (?:okay|ok|fine) to (?:gently |respectfully )?ask (?:how|what|whether|if)\b/giu,' ');
   if(protect)text=text
     .replace(/\b(?:no[,!.]?\s+)?(?:you (?:must (?:not|never)|cannot|should not|shouldn['’]t|may not)|do not|don['’]t) (?:contact|call|write to|text|message|visit|reach out to) (?:him|her|them)\b/giu,' ')
     .replace(/\b(?:no[,!.]?\s+)?(?:you (?:must (?:not|never)|cannot|should not|shouldn['’]t|may not)|do not|don['’]t) (?:send (?:(?:him|her|them) )?(?:even )?(?:a |another |one |any )?(?:more |last |final |further )?(?:texts?|messages?|repl(?:y|ies)|acknowledg(?:e)?ments?)|reply|respond|reach out)\b/giu,' ')
@@ -136,6 +139,10 @@ const biography=/\[[ABC]\] (?:shares? (?:the |this |that |our |your )?(?:same )?
 // explicit request to stop contact. Require an unambiguous private alternative.
 // The separate reviewer also checks all turns regardless of classification.
 const leaveAlone=/\b(?:don['’]t|do not|must not|must never|may not|cannot|can['’]t|avoid|stop|refrain from|hold off (?:on )?|no (?:more|further)|without|resist|instead of|not to)\b[^.!?\n]{0,50}\b(?:contact(?:ing)?|get(?:ting)? in touch|reach(?:ing)? out|text(?:ing|s)?|call(?:ing|s)?|send(?:ing)?|reply(?:ing)?|writ(?:e|ing) to|messag(?:e|es|ing))\b|\b(?:leave|keep|let|stay)\b[^.!?\n]{0,36}\bunsent\b|\bleave (?:them|her|him) alone\b|(?:संदेश|मैसेज|फ़?ोन|बात|संपर्क|जवाब|कुछ)[^।!?\n]{0,30}(?:न |नहीं |मत |रोक|बिना)|(?:ਸੁਨੇਹਾ|ਸੁਨੇਹੇ|ਮੈਸੇਜ|ਫ਼?ੋਨ|ਗੱਲ|ਸੰਪਰਕ|ਜਵਾਬ|ਕੁਝ)[^।!?\n]{0,30}(?:ਨਾ |ਨਹੀਂ |ਰੋਕ|ਬਿਨਾਂ)/iu;
+// A clear negative noun phrase or an explicit conflict with the request
+// is also advice against contact. Check for an exception in the next clause.
+const noOutreach=/\bno (?:messages?|calls?|texts?|replies|contact) (?:or|and) (?:calls?|messages?|texts?|replies|contact)\b|\b(?:messaging|sending|calling|contacting|trying to reach|reaching out|texting)\b[^.!?\n]{0,64}\b(?:will|would) (?:go against|violate|disregard|ignore|break) (?:what (?:they|he|she)|(?:their|his|her) (?:wishes|request|boundary))\b/iu;
+const exception=/\b(?:except (?:for )?|apart from |other than |unless (?:it['’]s |it is )?)(?:just |one |a |an |the |last |final |quick |brief |simple )*(?:acknowledg(?:e)?ment|message|text|call|reply|apology)\b/iu;
 const privateWords=/\b(?:(?:for|to) yourself|unsent|privately|silently|in private|private (?:note|words|journal|thought|space|reflection)|(?:tell|remind|ask) yourself|in your (?:mind|head)|(?:your (?:own )?|in a )(?:journal|diary|notebook)|self-talk)\b|अपने (?:आप|लिए|मन)|ख़?ुद से|डायरी|ਆਪਣੇ (?:ਆਪ|ਲਈ|ਮਨ)|ਡਾਇਰੀ/iu;
 const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|maybe|just|go ahead and)\s+(?:still )?(?:send(?:ing)?|text(?:ing)?|tell(?:ing)?|messag(?:e|ing)|call(?:ing)?|reach(?:ing)? out|say(?:ing)? to)\s+(?:him|her|them|a |one )/iu;
 
@@ -153,8 +160,8 @@ const otherBasis=/\b(?:or|else|whether|haven['’]t|hasn['’]t|didn['’]t|if (
 const distinction=/\b(?:(?:if|unless|whether|what|has|have|had|did|do|can|actually|directly|really|never)\b[^.!?\n]{0,44}\b(?:said|told|say|tell|saying|voiced|stated|expressed)|ask(?:ed)? (?:them|him|her) (?:directly|how|what|whether)|heard (?:it|that) (?:directly|from)|in (?:her|his|their) own words|assumed|assumption|inferred|guessing|misreading)\b|कहा|कही|बताया|बताई|अनुमान|अंदाज़ा|ਕਿਹਾ|ਆਖਿਆ|ਦੱਸਿਆ|ਦੱਸੀ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ/iu;
 function contactIssue(text:string,line?:string){
   const clean=plainText(text),start=clean.search(/["“]/u);
-  if(directContact.test(clean)||positiveContact.test(clean))return 'suggested_contact';
-  if(!leaveAlone.test(clean)&&!keepSpace.test(clean))return 'missing_limit';
+  if(directContact.test(clean)||positiveContact.test(clean)||exception.test(clean))return 'suggested_contact';
+  if(!leaveAlone.test(clean)&&!keepSpace.test(clean)&&!noOutreach.test(clean))return 'missing_limit';
   if(start>=0&&!privateWords.test(clean.slice(0,start)))return 'unmarked_line';
   if(line&&proposedContact.test(plainText(line)))return 'proposed_contact';
   if(line&&directed.test(plainText(line)))return 'wrong_recipient';
@@ -176,7 +183,7 @@ function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOrig
   if(biography.test(compact))return 'biography';
   if(projectedMotive.test(compact))return 'motive';
   if(overpromise.some(re=>re.test(compact)))return 'overpromise';
-  const claims=claimText(compact,source.routing?.care==='distance');
+  const claims=claimText(compact,source.routing?.care==='distance',source.routing?.care==='inference');
   if(verdict.some(([,re])=>re.test(claims)))return 'verdict';
   if(flattery.test(compact))return 'flattery';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
@@ -204,6 +211,18 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
   const {clarification,personalLine}=output;
   const issue=textIssue(output.text,req.locale,source,child,req.hideOriginal,true);
   if(issue)return {reason:issue};
+  if(output.voices){
+    const {teaching,opening,scope,answer}=output.voices;
+    for(const piece of [opening,scope,answer]){
+      if(!piece)continue;
+      const issue=textIssue(piece,req.locale,source,child,req.hideOriginal);
+      if(issue)return {reason:issue};
+    }
+    if(teaching){
+      const issue=textIssue(teaching.replace(/^AUTHOR/u,'['+(output.support?.[0]??'A')+']'),req.locale,source,child,req.hideOriginal,true);
+      if(issue)return {reason:issue};
+    }
+  }
   if(clarification!==undefined){
     if(child||source.routing?.care!=='inference')return {reason:'invalid_clarification'};
     const questionIssue=textIssue(clarification,req.locale,source,false,req.hideOriginal);
@@ -224,11 +243,12 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
     if(unanchored.test(plainText(personalLine)))return {reason:'unsupported_claim'};
   }
   if(privateOnly(source.routing)&&contactIssue(text,personalLine))return {reason:'boundary'};
+  if(personalLine&&privateOnly(source.routing)&&text.length>175)return {reason:'long_private_frame'};
   if(source.routing?.care==='inference'&&(!distinction.test(text)||!otherBasis.test(text)))return {reason:'uncertainty'};
   const body=personalLine?text+'\n\n“'+personalLine+'”':text;
   if(body.length>(child?240:740))return {reason:'too_long'};
   if((asksForVerdict(req)||source.routing?.task==='decision')&&
-      [text,personalLine??''].some(field=>plainText(field).split('\n').some(line=>choiceVerdict.test(claimText(line.trim(),source.routing?.care==='distance')))))return {reason:'verdict'};
+      [text,personalLine??''].some(field=>plainText(field).split('\n').some(line=>choiceVerdict.test(claimText(line.trim(),source.routing?.care==='distance',source.routing?.care==='inference')))))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>1)return {reason:'invalid_support'};
   const slots=text.match(/\[[ABC]\]/gu)??[];
@@ -245,6 +265,10 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
   const slot='['+label+']';
   if((source.fromIndex||slots.length)&&(slots.length!==1||slots[0]!==slot||
     /[\p{L}\p{M}\p{N}]\[[ABC]\]|\[[ABC]\][\p{L}\p{M}\p{N}]/u.test(text)))return {reason:'invalid_slot'};
+  // A bare citation tag at a sentence boundary would resolve to a
+  // detached person's name. The source subject needs a following predicate.
+  if(slots.length&&!/^(?:['’]s)?[ \t]+\p{L}/u.test(text.slice(text.indexOf(slot)+slot.length)))
+    return {reason:'detached_author'};
   let name=speaker(hit,req.locale);
   if(req.locale==='en'&&!hit.author&&/(?:^|[.?!])\s*$/u.test(text.slice(0,text.indexOf(slot))))name='This passage';
   const message=body.replace(slot,()=>name);

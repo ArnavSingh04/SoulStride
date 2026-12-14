@@ -295,6 +295,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           outcome.reason==='motive'?'motive':
           outcome.reason==='verdict'?'decision':['uncertainty','missing_clarification','invalid_clarification'].includes(outcome.reason)?'uncertainty':
           outcome.reason==='attribution'?'attribution':outcome.reason==='quotation'?'quotation':
+          outcome.reason==='invalid_scope'?'scope':
+          ['detached_author','invalid_teaching','invalid_slot'].includes(outcome.reason)&&source.routing?'teaching':
           ['hidden_script','wrong_script'].includes(outcome.reason)?'script':
           ['invalid_json','json_wrapper','json_members'].includes(outcome.reason)?'syntax':
           ['overpromise','unsupported_claim','biography','copied_line'].includes(outcome.reason)?'claim':'form';
@@ -327,7 +329,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
             // the same answer. Never re-prompt with unchecked output or
             // drafts rejected for a claim, safety, motive or contact issue.
             if(['decision','uncertainty','focus'].includes(code)&&!privateOnly(source.routing)){
-              draft={answer:result.text,support:result.support?.[0]??'NONE',personalLine:result.personalLine,
+              draft={...(result.voices??{answer:result.text}),support:result.support?.[0]??'NONE',personalLine:result.personalLine,
                 ...(result.clarification?{clarification:result.clarification}:{})};
             }
           }else correction=undefined;
