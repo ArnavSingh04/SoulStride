@@ -60,7 +60,7 @@ export function reply(v:unknown,question:string,scope:Scope) {
   check(object(v));
   const usage=v.budget?budget(v.budget):undefined;
   if(v.status==='limit'||v.status==='unavailable'||v.status==='offline')return {failure:v.status,budget:usage} as const;
-  check((v.status==='ok'||v.status==='uncertain')&&text(v.message)&&!/[<>]/.test(v.message)
+  check((v.status==='ok'||v.status==='uncertain')&&text(v.message)&&!/[<>]|\[[ABC]\]/.test(v.message)
     &&Array.isArray(v.citations)&&v.citations.length<=8);
   const lines=v.citations.map(c=>{
     check(object(c),'mismatch');
@@ -68,7 +68,7 @@ export function reply(v:unknown,question:string,scope:Scope) {
     check(line.original===c.quote,'mismatch');
     return line;
   });
-  check(v.status!=='ok'||lines.length,'mismatch');
+  check((v.status!=='ok'||lines.length)&&new Set(lines.map(line=>line.id)).size===lines.length,'mismatch');
   return {turn:{question,message:v.message,lines,uncertain:v.status==='uncertain'},budget:usage} as const;
 }
 
@@ -139,7 +139,7 @@ export function makeClient(base:string,transport:typeof fetch) {
     async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal){
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
       check(id(req.threadId)&&id(req.requestId)&&text(req.question));
-      const safe=s.managed?{...req,stage:'child',remember:false}:req;
+      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined}:req;
       const v=await call('/v2/guide','POST',s,safe,undefined,signal);
       if(object(v)){
         if(req.hideOriginal&&req.locale!=='pa'&&typeof v.message==='string')check(!/[\u0a00-\u0a7f]/.test(v.message),'mismatch');
@@ -161,7 +161,7 @@ export function makeClient(base:string,transport:typeof fetch) {
     async ask(s:Session,req:GuideRequest&{scope:Scope}){
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
       check(id(req.threadId)&&id(req.requestId)&&text(req.question));
-      const safe=s.managed?{...req,stage:'child',remember:false}:req;
+      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined}:req;
       return reply(await call('/v1/guide','POST',s,safe),req.question,req.scope);
     },
     async history(s:Session,threadId:string,scope:Scope):Promise<Turn[]>{

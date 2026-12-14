@@ -4,15 +4,16 @@ import {randomUUID} from 'expo-crypto';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type {Device} from '../device';
 import type {Open} from '../Library';
-import {allowedProse,hideOriginal,resolveLayers} from '../layers';
+import {allowedProse,hideOriginal} from '../layers';
 import {profile} from '../model';
-import {locate,ref} from '../reading';
+import {locate} from '../reading';
 import {Bar,Aa,Link} from '../Controls';
 import {Divider,Item,Sheet,Tool} from '../reader/controls';
 import {Button,T,font,useUI} from '../ui';
 import {client,expired,type Turn,type Fault} from './client';
 import {CloudChoice,Invitation,Notice,fault} from './Account';
 import {readDraft,writeDraft} from './session';
+import {guideCitation} from './citation';
 
 type Props={device:Device;open:Open;openAa:()=>void;settings:()=>void;toRead:()=>void;visible:boolean;keyboard:boolean};
 type Exchange=Turn&{id:string};
@@ -148,16 +149,19 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
         <T size={16} linespace={1.55} live>{allowedProse(exchange.message,s)?exchange.message:
           t('This earlier reply uses a hidden script.','पिछले उत्तर में छिपाई लिपि है।','ਪਿਛਲੇ ਜਵਾਬ ਵਿੱਚ ਲੁਕਾਈ ਲਿਪੀ ਹੈ।')}</T>
         {exchange.lines.map((line,i)=>{
-          const preview=resolveLayers(line,s).find(l=>l.kind!=='fallback')?.text;
+          const {reference,preview,label}=guideCitation(line,s,lang);
           return <Pressable testID={'citation-'+i} key={line.id} accessibilityRole="button"
+            accessibilityHint={t('Opens this line in context','पूरे अंश में यह पंक्ति खोलें','ਪੂਰੇ ਪ੍ਰਸੰਗ ਵਿਚ ਇਹ ਪੰਕਤੀ ਖੋਲ੍ਹੋ')}
             onPress={()=>{Keyboard.dismiss();open(locate(line.id))}} style={({pressed})=>({backgroundColor:pressed?p.mint:p.card,
               borderRadius:14,padding:12,borderWidth:1,borderColor:p.edge,gap:6})}>
             <View style={{flexDirection:'row',alignItems:'center',gap:8}}>
               <Ionicons name="book-outline" size={18} color={p.action}/>
-              <View style={{flex:1}}><T heavy size={14} color={p.action}>{ref(line,lang)}</T></View>
+              <View style={{flex:1}}><T heavy size={14} color={p.action}>{reference}</T></View>
               <Ionicons name="arrow-forward" size={16} color={p.action}/>
             </View>
-            {preview&&<T size={15}>{preview}</T>}
+            {!!label&&<T size={13} color={p.soft}>{label}</T>}
+            {preview&&<T size={Math.min(preview.size,18)} linespace={s.gap}>{preview.text}</T>}
+            {!!preview?.attribution&&<T size={13} color={p.soft}>{preview.attribution}</T>}
           </Pressable>;
         })}
       </View>)}

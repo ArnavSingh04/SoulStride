@@ -2,6 +2,10 @@ import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {baseAddress,GuideError,localMatches,makeClient,parseSession,reply,source,type Session} from '../mobile/guide/client';
 import type {ProgressEvent} from '../shared/v1';
+import {guideCitation} from '../mobile/guide/citation';
+import {empty} from '../mobile/model';
+import {preset} from '../mobile/layers';
+import {locate,sequence} from '../mobile/reading';
 
 const endpoint='https://test.invalid/staging';
 const id='10000000-0000-4000-8000-000000000001';
@@ -37,6 +41,8 @@ test('an exact occurrence is required, even for ambiguous responses and archived
   assert.throws(()=>reply({...response,citations:[]},'test','sggs'),{code:'mismatch'});
   assert.throws(()=>reply({...response,citations:[{lineId:'jp.292',quote:original.original+' '}]},'test','sggs'),{code:'mismatch'});
   assert.throws(()=>reply({...response,citations:[{lineId:'jp.004',quote:original.original}]},'test','sggs'),{code:'mismatch'});
+  assert.throws(()=>reply({...response,citations:[...response.citations,...response.citations]},'test','sggs'),{code:'mismatch'});
+  assert.throws(()=>reply({...response,message:'[A] is still unresolved.'},'test','sggs'));
   assert.throws(()=>source('sg.10.5PF1','japji'),{code:'mismatch'});
   assert.equal(source('sg.10.5PF1','sggs').ang,10);
   assert.equal(reply({...response,status:'uncertain',citations:[]},'test','sggs').turn?.uncertain,true);
@@ -46,6 +52,58 @@ test('an exact occurrence is required, even for ambiguous responses and archived
   assert.ok(repeated.some(l=>l.id==='jp.298'));
   assert.ok(localMatches('man jeetai','sggs').some(l=>l.id==='jp.292'));
   assert.ok(localMatches('मनि जीतै','sggs').some(l=>l.id==='jp.292'));
+});
+
+test('the selected layer, title, Ang and tap target come from the resolved local occurrence',()=>{
+  for(const [id,en,hi,pa] of [
+    ['jp.292','Japji Sahib · Pauri 28 · Ang 6','जपुजी साहिब · पौड़ी 28 · अंग 6','ਜਪੁਜੀ ਸਾਹਿਬ · ਪਉੜੀ 28 · ਅੰਗ 6'],
+    ['sg.62.83GC','Siree Raag · Ang 62','सिरी राग · अंग 62','ਸਿਰੀ ਰਾਗ · ਅੰਗ 62'],
+    ['sg.1289.7F9X','Raag Malaar · Ang 1289','राग मलार · अंग 1289','ਰਾਗ ਮਲਾਰ · ਅੰਗ 1289']
+  ]){
+    const line=source(id,'sggs');
+    for(const locale of ['en','hi','pa'] as const){
+      const card=guideCitation(line,{...empty,...preset(locale),locale},locale);
+      assert.equal(card.reference,{en,hi,pa}[locale]);
+      assert.equal(card.preview?.kind,{en:'roman',hi:'devanagari',pa:'original'}[locale]);
+      assert.ok(card.label);
+      if(locale!=='pa')assert.doesNotMatch(card.preview!.text,/[\u0a00-\u0a7f]/u);
+      else assert.equal(card.preview!.text,line.original);
+    }
+    const target=locate(line.id)!;
+    const ids=sequence(target.seq)!.lineIds;
+    assert.equal(ids[target.index],id);
+    if(id==='sg.1289.7F9X'){
+      assert.equal(ids.length,27);
+      assert.ok(ids.includes('sg.1289.TCL6'));
+      assert.equal(ids.at(-1),'sg.1290.TVXC');
+    }
+  }
+  const translated=guideCitation(original,{...empty,...preset('en'),roman:false,translation:true},'en');
+  assert.equal(translated.label,'Historical translation');
+  assert.equal(translated.preview?.attribution,original.translations!.en!.attribution);
+  const fallback=guideCitation(source('sg.1289.7F9X','sggs'),
+    {...empty,...preset('en'),roman:false,meaning:false,translation:true},'en');
+  assert.match(fallback.label,/pronunciation/);
+  assert.equal(fallback.preview?.kind,'roman');
+});
+
+test('an uncited reflection is a usable exchange. The managed transport omits all history',async()=>{
+  const calls:RequestInit[]=[];
+  const client=makeClient(endpoint,async(_url,init)=>{
+    calls.push(init!);
+    return ok({...response,status:'uncertain',citations:[],message:'Try writing privately for a few minutes.'});
+  });
+  const recent=[{question:'Earlier question',message:'Prior response'}];
+  const signal=new AbortController().signal;
+  const turn=await client.send(session,{...request,recent,remember:false},signal);
+  assert.equal(turn.turn?.message,'Try writing privately for a few minutes.');
+  assert.deepEqual(turn.turn?.lines,[]);
+  assert.deepEqual(JSON.parse(String(calls[0].body)).recent,recent);
+  await client.send({...session,managed:true},{...request,recent,remember:true},signal);
+  const managed=JSON.parse(String(calls[1].body));
+  assert.equal(managed.recent,undefined);
+  assert.equal(managed.remember,false);
+  assert.equal(managed.stage,'child');
 });
 
 test('only the invite goes to sign-in; managed questions cannot persist, and all other operations are scoped',async()=>{
