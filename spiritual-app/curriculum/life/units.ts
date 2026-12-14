@@ -30,9 +30,18 @@ import {j29} from './j29';
 import {j30} from './j30';
 import {j31} from './j31';
 import {j32} from './j32';
+import {j33} from './j33';
+import {j34} from './j34';
+import {j35} from './j35';
+import {j36} from './j36';
+import {j37grace} from './j37grace';
+import {j37} from './j37';
+import {j38} from './j38';
+import {j39} from './j39';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
   j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
-  j26,j27,starter,j29,j30,j31,j32
+  j26,j27,starter,j29,j30,j31,j32,j33,j34,j35,j36,j37grace,
+  j37,j38,j39
 ];
