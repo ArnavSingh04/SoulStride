@@ -51,7 +51,7 @@ export function compile(){
     const prerequisites=id===starter||!prior?[]:[prior];
     if(id==='japji.28.salute')prerequisites.push(starter);
     if(id!==starter)trail.set(strand,id);
-    const focus:Focus={spans,context,origins:unit?.origins??[id]};
+    const focus:Focus={spans,context,origins:unit?.origins??[id],...(!unit?{archived:true}:{})};
     objectives.push({id,order:objectives.length,prerequisites,author:anchor.author,ang:anchor.ang,
       passageId,lineIds,quote:lineIds.map(k=>source.get(k)!.original).join('\n'),focus,
       variants:unit?variants(unit,original.variants):original.variants});

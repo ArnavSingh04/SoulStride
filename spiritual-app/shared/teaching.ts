@@ -12,6 +12,9 @@ export type Focus={
   context:string[];
   // Old progress IDs served by this story. A split's new branch has none.
   origins:string[];
+  // Only for unaltered 2.7 stories during a staged editorial transition.
+  // Their first new teaching excerpt can be smaller than their old range.
+  archived?:true;
 };
 const id=/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$/;
 function ensure(ok:unknown):asserts ok{if(!ok)throw Error('Broken teaching map')}
@@ -40,7 +43,10 @@ export function checkTeaching(m:CourseManifest,sourceId:RegExp){
     ensure(f&&Array.isArray(f.spans)&&f.spans.length&&f.spans.length<=16&&
       Array.isArray(f.context)&&Array.isArray(f.origins)&&new Set(e.lineIds).size===e.lineIds.length);
     for(const k of f.origins)ensure(prior.delete(k));
-    if(rows.some(r=>r.id===e.id))ensure(f.origins.includes(e.id));
+    const original=rows.find(r=>r.id===e.id);
+    if(original)ensure(f.origins.includes(e.id));
+    if(f.archived!==undefined)ensure(f.archived===true&&original&&same(f.origins,[e.id])&&
+      f.spans.length===1&&same(e.lineIds,original.lineIds));
     const passages=new Set<string>();
     for(const span of f.spans){
       ensure(Array.isArray(span)&&span.length>0);
@@ -70,13 +76,15 @@ export function checkContinuity(m:CourseManifest,prior:CourseManifest,rollback:b
     ensure(r&&r.id===e.id&&r.author===e.author&&r.ang===e.ang&&r.passageId===e.passageId&&same(r.lineIds,e.lineIds));
   }
   if(prior.teaching&&!rollback)ensure(m.teaching);
-  // After the first transition, changing a primary excerpt requires an
-  // explicit new story identity. Secondary excerpts may grow in later edits.
+  // Once a story is authored its primary excerpt cannot move. A later
+  // edition may narrow an untouched archive entry, or merge it explicitly.
+  // The older identity must always have a single destination.
   if(prior.teaching&&m.teaching){
     const before=rollback?m:prior,after=rollback?prior:m;
     for(const e of before.catalog){
       const peer=after.catalog.find(r=>r.id===e.id);
-      ensure(peer?same(peer.focus!.spans[0],e.focus!.spans[0]):after.catalog.some(r=>r.focus!.origins.includes(e.id)));
+      if(!peer){ensure(after.catalog.some(r=>r.focus!.origins.includes(e.id)));continue}
+      if(!e.focus!.archived)ensure(!peer.focus!.archived&&same(peer.focus!.spans[0],e.focus!.spans[0]));
     }
   }
 }

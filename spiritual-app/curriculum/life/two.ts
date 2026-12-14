@@ -33,7 +33,7 @@ today If you hear about another opening, you could pass it on. Remember how the 
 + repair | “My figures came late too. Can we agree when you’ll need them?” | Her part stays visible. So does yours. You can repair a handover without making either person the whole explanation.
 `,`
 # मेहनत तो मैंने भी की थी
-scene पहली नौकरी मिली है। खाने पर मौसी बोलीं, “अच्छा हुआ मेहर ने खाली जगह के बारे में बता दिया।” तीन इंटरव्यू, कितने रविवार तैयारी में गए। किसी को वो याद नहीं? बाद में छोटे भाई ने पूछा, “नौकरी कैसे मिली?” मुँह से निकला, “सच कहूँ, किसी ने मदद नहीं की।”
+scene पहली नौकरी मिली है। खाने पर मौसी बोलीं, “अच्छा हुआ मेहर ने खाली जगह के बारे में बता दिया।” तीन इंटरव्यू, कितने रविवार तैयारी में गए। किसी को वो याद नहीं? बाद में मौसी के छोटे बेटे ने पूछा, “नौकरी कैसे मिली?” मुँह से निकला, “सच कहूँ, किसी ने मदद नहीं की।”
 ~ इस जवाब से आप किस बात को बचाना चाहते होंगे?
 = अपनी मेहनत की क़द्र | अभ्यास में कितनी बार बोलते हुए अटके, फिर सँभले। मन है कि कोई ये भी जाने।
 = अपनी खुशी का एक पल | अभी तो ख़बर मिली है। कोई वजहें गिनाए उससे पहले ज़रा ख़ुशी मना लेने का मन है।
@@ -54,7 +54,7 @@ today अगली बार कहीं काम की ख़बर मि�
 + repair | “मेरे आँकड़े भी देर से आए। तय करें तुम्हें कब तक चाहिए?” | उसका हिस्सा भी दिखा, अपना भी। अब आप दोनों मिलकर काम सौंपने का तरीक़ा बदल सकते हैं।
 `,`
 # ਮਿਹਨਤ ਤਾਂ ਮੈਂ ਵੀ ਕੀਤੀ ਸੀ
-scene ਪਹਿਲੀ ਨੌਕਰੀ ਮਿਲੀ ਹੈ। ਰੋਟੀ ਖਾਂਦਿਆਂ ਮਾਸੀ ਕਹਿੰਦੀ, “ਚੰਗਾ ਹੋਇਆ ਮੇਹਰ ਨੇ ਖਾਲੀ ਥਾਂ ਬਾਰੇ ਦੱਸ ਦਿੱਤਾ।” ਤਿੰਨ ਇੰਟਰਵਿਊ ਦਿੱਤੇ, ਕਿੰਨੇ ਐਤਵਾਰ ਤਿਆਰੀ ’ਚ ਲੰਘੇ। ਕਿਸੇ ਨੂੰ ਉਹ ਚੇਤੇ ਹੀ ਨਹੀਂ? ਪਿੱਛੋਂ ਛੋਟੇ ਵੀਰ ਨੇ ਪੁੱਛਿਆ, “ਨੌਕਰੀ ਕਿਵੇਂ ਮਿਲੀ?” ਮੂੰਹੋਂ ਨਿਕਲਿਆ, “ਸੱਚ ਦੱਸਾਂ, ਕਿਸੇ ਨੇ ਮੇਰੀ ਮਦਦ ਨਹੀਂ ਕੀਤੀ।”
+scene ਪਹਿਲੀ ਨੌਕਰੀ ਮਿਲੀ ਹੈ। ਰੋਟੀ ਖਾਂਦਿਆਂ ਮਾਸੀ ਕਹਿੰਦੀ, “ਚੰਗਾ ਹੋਇਆ ਮੇਹਰ ਨੇ ਖਾਲੀ ਥਾਂ ਬਾਰੇ ਦੱਸ ਦਿੱਤਾ।” ਤਿੰਨ ਇੰਟਰਵਿਊ ਦਿੱਤੇ, ਕਿੰਨੇ ਐਤਵਾਰ ਤਿਆਰੀ ’ਚ ਲੰਘੇ। ਕਿਸੇ ਨੂੰ ਉਹ ਚੇਤੇ ਹੀ ਨਹੀਂ? ਪਿੱਛੋਂ ਮਾਸੀ ਦੇ ਛੋਟੇ ਮੁੰਡੇ ਨੇ ਪੁੱਛਿਆ, “ਨੌਕਰੀ ਕਿਵੇਂ ਮਿਲੀ?” ਮੂੰਹੋਂ ਨਿਕਲਿਆ, “ਸੱਚ ਦੱਸਾਂ, ਕਿਸੇ ਨੇ ਮੇਰੀ ਮਦਦ ਨਹੀਂ ਕੀਤੀ।”
 ~ ਇਸ ਜਵਾਬ ਨਾਲ ਤੁਸੀਂ ਕਿਹੜੀ ਗੱਲ ਸਾਂਭਣੀ ਚਾਹੁੰਦੇ ਹੋਵੋਗੇ?
 = ਮੇਰੀ ਮਿਹਨਤ ਦਾ ਮੁੱਲ ਪਵੇ | ਅਭਿਆਸ ਵੇਲੇ ਕਿੰਨੀ ਵਾਰ ਬੋਲਦਿਆਂ ਅਟਕੇ ਤੇ ਫੇਰ ਸੰਭਲੇ। ਜੀਅ ਕਰਦਾ ਏ ਕੋਈ ਇਹ ਵੀ ਜਾਣੇ।
 = ਆਪਣੀ ਖ਼ੁਸ਼ੀ ਦਾ ਇਕ ਪਲ | ਖ਼ਬਰ ਹੁਣੇ ਤਾਂ ਮਿਲੀ ਹੈ। ਕੋਈ ਕਾਰਨ ਗਿਣਾਉਣ ਲੱਗੇ, ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਰਤਾ ਚਾਅ ਕਰ ਲਵਾਂ।
@@ -125,15 +125,15 @@ today ਕੋਈ ਨਿੱਕਾ ਜਿਹਾ ਬੂਟਾ ਲੱਭ। ਉਹਦ
 `),
     teen:story(`
 # The bit nobody saw
-scene Halfway through your solo, the music cut out. You kept singing. Now everyone’s cheering. In the corridor you hear the director telling Noor, “You missed the cue.” From the stage you saw Noor hit play. You also saw the laptop freeze.
+scene The backing track was meant to come in halfway through your solo. Nothing. You kept singing. Now everyone’s cheering. In the corridor you hear the director telling Noor, “You missed the cue.” From the stage you saw Noor hit play. You also saw the laptop freeze.
 read Guru Nanak Dev Ji says no one stands outside Hukam, the divine order. We can’t explain it all. Understanding even this can soften haumai, the urge to make “I” the whole story. Think about the applause you’re happy to accept and the blame someone else is about to carry alone.
 ? cue | The director turns to you. “You saved the show.” | How could you accept the praise and make sure Noor gets a fair hearing?
 + saw | “Thanks. I saw Noor press play. The screen froze. Can we check it?” | You kept the tune going. You can say that and still speak up about the part the audience missed.
 - switch | “It was all the laptop. Noor couldn’t have done anything differently.” | You saw it freeze. You didn’t see the settings or what happened before that moment.
 - private | “Thanks. I’ll tell Noor afterwards that it sounded fine out front.” | Noor might welcome that. The director would still be working with a story you know is incomplete.
-? clip | Noor sends you the recording. Under your unaccompanied voice you hear the choir quietly hum the next note. | What changes about “I held the tune on my own”?
+? clip | Noor sends you the recording. Behind your voice you hear the choir quietly hum the next note. | What changes about “I held the tune on my own”?
 - erase | It was the choir’s rescue. I just followed along. | They gave you a note to find. You still had to breathe, take it up and carry on.
-+ hear | I kept singing. I hadn’t realised where I found the next note. | You’ve heard help you didn’t even know was there. Enjoying the applause needn’t drown it out.
++ hear | I kept singing. Maybe that hum helped me find the next note. | Now you can hear something that might have helped. Enjoying the applause needn’t drown it out.
 take I can own the bit I did well and leave room for what I couldn’t hear from the stage.
 today When you watch a clip of a good moment, listen for someone outside the frame.
 @ race | A relay teammate drops the baton. You’d started running early and had to reach back. | What belongs in the team’s review?
@@ -142,7 +142,7 @@ today When you watch a clip of a good moment, listen for someone outside the fra
 - fate | “We can’t know everything. Let’s skip the replay.” | You’ve left room for uncertainty. Watching together could still show you what to change.
 `,`
 # जो किसी ने नहीं देखा
-scene तुम्हारे गाने के बीच में संगीत बंद हो गया। तुम फिर भी गाते रहे। अब सब तालियाँ बजा रहे हैं। बाहर निर्देशक नूर से कह रहे हैं, “तुमने वक़्त पर गाना नहीं चलाया।” मंच से तुमने नूर को बटन दबाते देखा था। लैपटॉप की स्क्रीन भी वहीं अटक गई थी।
+scene तुम्हारे गाने के बीच में संगीत शुरू होना था। हुआ ही नहीं। तुम फिर भी गाते रहे। अब सब तालियाँ बजा रहे हैं। बाहर निर्देशक नूर से कह रहे हैं, “तुमने वक़्त पर गाना नहीं चलाया।” मंच से तुमने नूर को बटन दबाते देखा था। लैपटॉप की स्क्रीन भी वहीं अटक गई थी।
 read गुरु नानक देव जी बताते हैं कि कोई भी हुकम के बाहर नहीं है। वाहेगुरु की इस रज़ा को हम पूरी तरह बयान नहीं कर सकते। यह समझ हउमै की पकड़ ढीली करती है, उस ज़िद की कि पूरी कहानी बस मेरी है। तालियाँ तुम्हारे लिए हैं। सारा दोष किस पर आ रहा है?
 ? cue | निर्देशक तुम्हारी ओर मुड़े। “तुमने कार्यक्रम बचा लिया।” | तारीफ़ स्वीकार करते हुए नूर का पक्ष कैसे सामने लाओगे?
 + saw | “शुक्रिया। मैंने नूर को बटन दबाते देखा। स्क्रीन अटक गई। ज़रा जाँच लें?” | तुमने सुर सँभाला। ये मानते हुए भी तुम वो बात कह सकते हो जो दर्शकों को नहीं दिखी।
@@ -150,7 +150,7 @@ read गुरु नानक देव जी बताते हैं कि
 - private | “शुक्रिया। मैं बाद में नूर को बता दूँगा कि आगे तो ठीक सुनाई दिया।” | नूर को सुनकर अच्छा लग सकता है। निर्देशक के पास फिर भी अधूरी बात ही रहेगी।
 ? clip | नूर रिकॉर्डिंग भेजती है। तुम्हारी आवाज़ के पीछे समूह ने अगला सुर धीरे से गुनगुनाया था। | अब “मैंने अकेले ही सुर सँभाला” में क्या बदलेगा?
 - erase | समूह ने ही गाना बचाया। मैंने तो बस उनका साथ दिया। | उन्होंने सुर दिया। साँस भरकर उसे पकड़ना और गाते रहना तुम्हारे हिस्से था।
-+ hear | मैं गाता रहा। तब पता ही नहीं चला कि अगला सुर कहाँ से मिला। | अब ऐसी मदद सुनाई दी जिसका तब पता भी नहीं था। तालियों की खुशी में भी वो सुर सुन सकते हो।
++ hear | मैं गाता रहा। शायद उनके गुनगुनाने से मुझे अगला सुर मिला हो। | अब कुछ सुनाई दिया जिससे तब मदद मिली हो सकती है। तालियों की खुशी में भी वो सुर सुन सकते हो।
 take अपनी मेहनत की ख़ुशी के साथ उस सुर की भी जगह है जो मंच से मुझे सुनाई नहीं दिया था।
 today किसी अच्छे पल का वीडियो देखो तो ज़रा उस इंसान को सुनना जो तस्वीर में नहीं दिखता।
 @ race | रिले दौड़ में साथी के हाथ से डंडा छूट गया। तुम पहले ही दौड़ पड़े थे और हाथ पीछे बढ़ाना पड़ा था। | टीम की बातचीत में क्या कहना काम आएगा?
@@ -159,7 +159,7 @@ today किसी अच्छे पल का वीडियो देखो
 - fate | “हर बात जानना मुश्किल है। वीडियो फिर से देखने का क्या फ़ायदा?” | सारी वजहें शायद न मिलें। फिर भी साथ देखने से पता चल सकता है कि क्या बदलें।
 `,`
 # ਜੋ ਕਿਸੇ ਨੇ ਨਹੀਂ ਵੇਖਿਆ
-scene ਤੇਰੇ ਗਾਣੇ ਵਿਚਾਲੇ ਸੰਗੀਤ ਬੰਦ ਹੋ ਗਿਆ। ਤੂੰ ਫੇਰ ਵੀ ਗਾਉਂਦਾ ਰਿਹਾ। ਹੁਣ ਸਾਰੇ ਤਾੜੀਆਂ ਮਾਰ ਰਹੇ ਨੇ। ਬਾਹਰ ਨਿਰਦੇਸ਼ਕ ਨੂਰ ਨੂੰ ਕਹਿੰਦੇ ਨੇ, “ਤੂੰ ਵੇਲੇ ਸਿਰ ਗਾਣਾ ਨਹੀਂ ਚਲਾਇਆ।” ਸਟੇਜ ਤੋਂ ਤੂੰ ਨੂਰ ਨੂੰ ਬਟਨ ਦੱਬਦਿਆਂ ਵੇਖਿਆ ਸੀ। ਲੈਪਟਾਪ ਦੀ ਸਕਰੀਨ ਵੀ ਉੱਥੇ ਹੀ ਅਟਕ ਗਈ ਸੀ।
+scene ਤੇਰੇ ਗਾਣੇ ਵਿਚਾਲੇ ਸੰਗੀਤ ਸ਼ੁਰੂ ਹੋਣਾ ਸੀ। ਹੋਇਆ ਹੀ ਨਹੀਂ। ਤੂੰ ਫੇਰ ਵੀ ਗਾਉਂਦਾ ਰਿਹਾ। ਹੁਣ ਸਾਰੇ ਤਾੜੀਆਂ ਮਾਰ ਰਹੇ ਨੇ। ਬਾਹਰ ਨਿਰਦੇਸ਼ਕ ਨੂਰ ਨੂੰ ਕਹਿੰਦੇ ਨੇ, “ਤੂੰ ਵੇਲੇ ਸਿਰ ਗਾਣਾ ਨਹੀਂ ਚਲਾਇਆ।” ਸਟੇਜ ਤੋਂ ਤੂੰ ਨੂਰ ਨੂੰ ਬਟਨ ਦੱਬਦਿਆਂ ਵੇਖਿਆ ਸੀ। ਲੈਪਟਾਪ ਦੀ ਸਕਰੀਨ ਵੀ ਉੱਥੇ ਹੀ ਅਟਕ ਗਈ ਸੀ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ ਕੋਈ ਵੀ ਹੁਕਮ ਤੋਂ ਬਾਹਰ ਨਹੀਂ। ਵਾਹਿਗੁਰੂ ਦੇ ਹੁਕਮ ਨੂੰ ਅਸੀਂ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਇਹ ਸਮਝ ਹਉਮੈ ਦੀ ਪਕੜ ਢਿੱਲੀ ਕਰਦੀ ਹੈ, ਉਸ ਜ਼ਿੱਦ ਦੀ ਕਿ ਸਾਰੀ ਕਹਾਣੀ ਮੇਰੀ ਹੀ ਹੈ। ਤਾੜੀਆਂ ਤੇਰੇ ਲਈ ਨੇ। ਸਾਰਾ ਕਸੂਰ ਕੀਹਦੇ ਸਿਰ ਆ ਰਿਹਾ ਹੈ?
 ? cue | ਨਿਰਦੇਸ਼ਕ ਤੇਰੇ ਵੱਲ ਮੁੜੇ। “ਤੂੰ ਤਾਂ ਪ੍ਰੋਗਰਾਮ ਬਚਾ ਲਿਆ।” | ਸਿਫ਼ਤ ਕਬੂਲ ਕਰਦਿਆਂ ਨੂਰ ਦਾ ਪੱਖ ਕਿਵੇਂ ਸਾਹਮਣੇ ਲਿਆਵੇਂਗਾ?
 + saw | “ਸ਼ੁਕਰੀਆ। ਮੈਂ ਨੂਰ ਨੂੰ ਬਟਨ ਦੱਬਦਿਆਂ ਵੇਖਿਆ। ਸਕਰੀਨ ਅਟਕ ਗਈ। ਜ਼ਰਾ ਵੇਖ ਲਈਏ?” | ਤੂੰ ਸੁਰ ਸਾਂਭਿਆ। ਇਹ ਮੰਨਦਿਆਂ ਵੀ ਤੂੰ ਉਹ ਗੱਲ ਦੱਸ ਸਕਦਾ ਹੈਂ ਜੋ ਸੁਣਨ ਵਾਲਿਆਂ ਨੂੰ ਨਹੀਂ ਦਿਸੀ।
@@ -167,7 +167,7 @@ read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਹਨ ਕਿ �
 - private | “ਸ਼ੁਕਰੀਆ। ਪਿੱਛੋਂ ਨੂਰ ਨੂੰ ਦੱਸ ਦਿਆਂਗਾ ਕਿ ਅੱਗੇ ਤਾਂ ਠੀਕ ਸੁਣਦਾ ਸੀ।” | ਨੂਰ ਨੂੰ ਸੁਣ ਕੇ ਚੰਗਾ ਲੱਗ ਸਕਦਾ ਹੈ। ਨਿਰਦੇਸ਼ਕ ਕੋਲ ਅਜੇ ਵੀ ਅਧੂਰੀ ਗੱਲ ਹੀ ਰਹੇਗੀ।
 ? clip | ਨੂਰ ਰਿਕਾਰਡਿੰਗ ਭੇਜਦੀ ਹੈ। ਤੇਰੀ ਆਵਾਜ਼ ਪਿੱਛੇ ਸਾਥੀਆਂ ਨੇ ਅਗਲਾ ਸੁਰ ਹੌਲੀ ਦੇਣੀ ਗੁਣਗੁਣਾਇਆ ਸੀ। | ਹੁਣ “ਮੈਂ ਕੱਲੇ ਨੇ ਸੁਰ ਸਾਂਭਿਆ” ਵਿਚ ਕੀ ਬਦਲੇਗਾ?
 - erase | ਗਾਣਾ ਤਾਂ ਸਾਥੀਆਂ ਨੇ ਬਚਾਇਆ। ਮੈਂ ਤਾਂ ਬੱਸ ਨਾਲ ਗਾਇਆ। | ਉਹਨਾਂ ਨੇ ਸੁਰ ਦਿੱਤਾ। ਸਾਹ ਭਰ ਕੇ ਉਹਨੂੰ ਫੜਨਾ ਤੇ ਗਾਉਂਦੇ ਰਹਿਣਾ ਤੇਰੇ ਹਿੱਸੇ ਸੀ।
-+ hear | ਮੈਂ ਗਾਉਂਦਾ ਰਿਹਾ। ਉਦੋਂ ਪਤਾ ਹੀ ਨਹੀਂ ਲੱਗਾ ਕਿ ਅਗਲਾ ਸੁਰ ਕਿੱਥੋਂ ਮਿਲਿਆ। | ਹੁਣ ਉਹ ਮਦਦ ਸੁਣੀ ਹੈ ਜੀਹਦਾ ਉਦੋਂ ਪਤਾ ਵੀ ਨਹੀਂ ਸੀ। ਤਾੜੀਆਂ ਦੇ ਚਾਅ ਵਿਚ ਵੀ ਉਹ ਸੁਰ ਸੁਣ ਸਕਦਾ ਹੈਂ।
++ hear | ਮੈਂ ਗਾਉਂਦਾ ਰਿਹਾ। ਸ਼ਾਇਦ ਉਹਨਾਂ ਦੇ ਗੁਣਗੁਣਾਉਣ ਨਾਲ ਮੈਨੂੰ ਅਗਲਾ ਸੁਰ ਲੱਭਾ ਹੋਵੇ। | ਹੁਣ ਕੁਝ ਸੁਣਿਆ ਜਿਸ ਤੋਂ ਉਦੋਂ ਮਦਦ ਮਿਲੀ ਹੋ ਸਕਦੀ ਹੈ। ਤਾੜੀਆਂ ਦੇ ਚਾਅ ਵਿਚ ਵੀ ਉਹ ਸੁਰ ਸੁਣ ਸਕਦਾ ਹੈਂ।
 take ਆਪਣੀ ਮਿਹਨਤ ਦੇ ਚਾਅ ਨਾਲ ਉਸ ਸੁਰ ਦੀ ਵੀ ਥਾਂ ਹੈ ਜੋ ਸਟੇਜ ਤੋਂ ਮੈਨੂੰ ਨਹੀਂ ਸੀ ਸੁਣਿਆ।
 today ਕਿਸੇ ਚੰਗੇ ਪਲ ਦੀ ਵੀਡੀਓ ਵੇਖੇਂ ਤਾਂ ਜ਼ਰਾ ਉਸ ਜਣੇ ਨੂੰ ਸੁਣੀਂ ਜੋ ਤਸਵੀਰ ਵਿਚ ਨਹੀਂ ਦਿਸਦਾ।
 @ race | ਰਿਲੇ ਦੌੜ ਵਿਚ ਸਾਥਣ ਦੇ ਹੱਥੋਂ ਡੰਡਾ ਛੁੱਟ ਗਿਆ। ਤੂੰ ਪਹਿਲਾਂ ਹੀ ਦੌੜ ਪਿਆ ਸੀ ਤੇ ਤੈਨੂੰ ਹੱਥ ਪਿੱਛੇ ਕਰਨਾ ਪਿਆ ਸੀ। | ਟੀਮ ਦੀ ਗੱਲਬਾਤ ਵਿਚ ਕੀ ਆਖਣਾ ਕੰਮ ਆਵੇਗਾ?
@@ -178,13 +178,13 @@ today ਕਿਸੇ ਚੰਗੇ ਪਲ ਦੀ ਵੀਡੀਓ ਵੇਖੇਂ �
     adult:story(`
 # “How did you raise her?”
 scene Your daughter is the first in the family to qualify as a nurse. At the celebration your brother asks, “What did you do right?” His son has just failed a placement. You’ve waited years for someone to notice all those lifts to the station before dawn. “We never let her take the easy way,” you start.
-read In Pauri 2, even honour comes within Hukam. Guru Nanak Dev Ji includes every life, in sorrow and in joy, in a divine order beyond our telling. Understanding Hukam loosens haumai. In this room, that might mean catching the moment my child’s achievement becomes proof of my own virtue.
+read In Pauri 2, even honour comes within Hukam. Guru Nanak Dev Ji includes every life, in sorrow and in joy, in a divine order beyond our telling. Understanding Hukam loosens haumai, the insistence on “I”. In this room, that might mean catching the moment my child’s achievement becomes proof of my own virtue.
 ? table | Your brother asks again. “What helped?” | What can you offer him without turning the two results into a judgement on either family?
 - hard | “We stuck to our rules, even on hard days. Consistency gets them through.” | Your routine mattered. Making it the explanation leaves him to wonder where his family failed.
 - deflect | “She did it all herself. There’s really nothing we parents can do.” | You give her the credit she deserves. You also hide a kind of practical help he could offer.
 + rides | “I drove her to early shifts. Ask her what made the hardest days bearable.” | You can name the care you gave and let her speak for the rest. His son may need a different kind of support.
 ? mentor | Later she says, “I nearly quit. My supervisor made time for me every Thursday.” | What becomes possible if you let her finish that story?
-+ hear | I might hear both what nearly stopped her and what my lifts made possible. | The car journeys still count. Now you can learn about a part of her week you never saw.
++ hear | I could hear why she nearly left and what changed on Thursdays. | All those lifts got her there. Now she’s telling you what helped her stay.
 - replace | I can finally tell my brother which one thing his son needs. | You’ve discovered an important relationship. Her experience can open a question for him without supplying the answer.
 take I know what it cost to show up for my child. I don’t know every hand that held her up.
 today You could ask her, “What happened on those Thursdays?” Then leave her the rest of the conversation.
@@ -194,13 +194,13 @@ today You could ask her, “What happened on those Thursdays?” Then leave her 
 `,`
 # “तुमने कैसी परवरिश की?”
 scene बेटी परिवार की पहली नर्स बनी है। जश्न में भाई पूछते हैं, “तुमने ऐसा क्या किया?” उनका बेटा अभी अस्पताल की ट्रेनिंग में पास नहीं हुआ। कितने साल सुबह अँधेरे में बेटी को स्टेशन छोड़ा। आज किसी ने तो पूछा! आप बोलने लगे, “हमने उसे कभी आसान रास्ता नहीं चुनने दिया…”
-read दूसरी पौड़ी में मान भी हुकम में मिलता है। गुरु नानक देव जी सुख और दुख में हर जीवन को वाहेगुरु की उस रज़ा में देखते हैं जिसका पूरा बयान नहीं हो सकता। हुकम की समझ से हउमै ढीली पड़ती है। बेटी की जीत कब मेरी अपनी अच्छाई का सबूत बनने लगी?
+read दूसरी पौड़ी में मान भी हुकम में मिलता है। गुरु नानक देव जी सुख और दुख में हर जीवन को वाहेगुरु की उस रज़ा में देखते हैं जिसका पूरा बयान नहीं हो सकता। हुकम की समझ से हउमै, यानी “मैं ही मैं” की पकड़ ढीली पड़ती है। बेटी की जीत कब मेरी अपनी अच्छाई का सबूत बनने लगी?
 ? table | भाई फिर पूछते हैं, “क्या काम आया?” | दोनों घरों की परवरिश का फ़ैसला किए बिना क्या बता सकते हैं?
 - hard | “मुश्किल दिनों में भी हमने नियम नहीं छोड़े। इसी से बच्चे पार लगते हैं।” | नियमों से मदद मिली होगी। सारी वजह यही बताएँगे तो भाई अपने घर की कमी ढूँढने लग सकते हैं।
 - deflect | “सब उसने ख़ुद किया। माँ-बाप के हाथ में तो कुछ है ही नहीं।” | बेटी को उसका श्रेय मिल गया। मगर भाई ऐसी एक मदद के बारे में नहीं जान पाए जो वो भी दे सकते हैं।
 + rides | “सुबह उसे स्टेशन छोड़ना मेरा काम था। पूछो उससे मुश्किल दिन कैसे कटे।” | आपने अपना हिस्सा बताया और बाक़ी कहने की जगह बेटी के लिए छोड़ी। उनके बेटे को शायद कोई और सहारा चाहिए।
 ? mentor | बाद में बेटी बोली, “मैं तो छोड़ने वाली थी। मेरी इंचार्ज हर गुरुवार मेरे लिए वक़्त निकालती थीं।” | उसकी पूरी बात सुनने से क्या समझ आ सकता है?
-+ hear | कहाँ उसके पाँव डगमगाए और मेरे स्टेशन छोड़ने से क्या मुमकिन हुआ, दोनों। | वे सुबहें अब भी मायने रखती हैं। अब आप उसके हफ़्ते का वो हिस्सा सुन सकते हैं जो कभी देखा नहीं।
++ hear | उसका मन क्यों टूटने लगा और गुरुवार को क्या बदला। | स्टेशन छोड़कर आपने उसे वहाँ तक पहुँचाया। अब वो बता रही है कि वहाँ टिकने में किससे मदद मिली।
 - replace | आख़िर पता चला भाई के बेटे को कौन सी एक चीज़ चाहिए। | एक अहम रिश्ता सामने आया। बेटी की बात से भाई को कोई सवाल सूझ सकता है। बेटे का जवाब अलग भी हो सकता है।
 take अपने बच्चे का साथ देने में मुझे क्या लगा, ये पता है। उसे सँभालने वाले हर हाथ को मैं नहीं जानता।
 today बेटी से पूछ सकते हैं, “गुरुवार को क्या होता था?” फिर उसे अपने ढंग से बताने दें।
@@ -210,13 +210,13 @@ today बेटी से पूछ सकते हैं, “गुरुव�
 `,`
 # “ਤੁਸੀਂ ਕਿਵੇਂ ਪਾਲਿਆ ਧੀ ਨੂੰ?”
 scene ਧੀ ਪਰਿਵਾਰ ਦੀ ਪਹਿਲੀ ਨਰਸ ਬਣੀ ਹੈ। ਜਸ਼ਨ ਵਿਚ ਵੀਰ ਪੁੱਛਦਾ ਹੈ, “ਤੁਸੀਂ ਅਜਿਹਾ ਕੀ ਕੀਤਾ?” ਉਹਦਾ ਮੁੰਡਾ ਹੁਣੇ ਹਸਪਤਾਲ ਦੀ ਸਿਖਲਾਈ ਵਿਚ ਪਾਸ ਨਹੀਂ ਹੋਇਆ। ਕਿੰਨੇ ਸਾਲ ਮੂੰਹ ਹਨੇਰੇ ਧੀ ਨੂੰ ਸਟੇਸ਼ਨ ਛੱਡਣ ਗਏ। ਅੱਜ ਕਿਸੇ ਨੇ ਤਾਂ ਪੁੱਛਿਆ! ਤੁਸੀਂ ਕਹਿਣ ਲੱਗੇ, “ਅਸੀਂ ਉਹਨੂੰ ਕਦੇ ਸੌਖਾ ਰਾਹ ਨਹੀਂ ਚੁਣਨ ਦਿੱਤਾ…”
-read ਦੂਜੀ ਪਉੜੀ ਵਿਚ ਵਡਿਆਈ ਵੀ ਹੁਕਮ ਵਿਚ ਮਿਲਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੁੱਖ ਸੁੱਖ ਵਿਚ ਹਰ ਜੀਵਨ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੇ ਉਸ ਹੁਕਮ ਅੰਦਰ ਵੇਖਦੇ ਹਨ ਜੋ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਹੁਕਮ ਦੀ ਸਮਝ ਨਾਲ ਹਉਮੈ ਢਿੱਲੀ ਪੈਂਦੀ ਹੈ। ਧੀ ਦੀ ਜਿੱਤ ਕਦੋਂ ਮੇਰੀ ਆਪਣੀ ਚੰਗਿਆਈ ਦਾ ਸਬੂਤ ਬਣਨ ਲੱਗ ਪਈ?
+read ਦੂਜੀ ਪਉੜੀ ਵਿਚ ਵਡਿਆਈ ਵੀ ਹੁਕਮ ਵਿਚ ਮਿਲਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੁੱਖ ਸੁੱਖ ਵਿਚ ਹਰ ਜੀਵਨ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੇ ਉਸ ਹੁਕਮ ਅੰਦਰ ਵੇਖਦੇ ਹਨ ਜੋ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਹੁਕਮ ਦੀ ਸਮਝ ਨਾਲ ਹਉਮੈ, ਯਾਨੀ “ਮੈਂ ਹੀ ਮੈਂ” ਦੀ ਪਕੜ ਢਿੱਲੀ ਪੈਂਦੀ ਹੈ। ਧੀ ਦੀ ਜਿੱਤ ਕਦੋਂ ਮੇਰੀ ਆਪਣੀ ਚੰਗਿਆਈ ਦਾ ਸਬੂਤ ਬਣਨ ਲੱਗ ਪਈ?
 ? table | ਵੀਰ ਫੇਰ ਪੁੱਛਦਾ ਹੈ, “ਕੀ ਕੰਮ ਆਇਆ?” | ਦੋਵਾਂ ਘਰਾਂ ਦੀ ਪਰਵਰਿਸ਼ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਕੀ ਦੱਸ ਸਕਦੇ ਹੋ?
 - hard | “ਔਖੇ ਦਿਨਾਂ ਵਿਚ ਵੀ ਅਸੀਂ ਨੇਮ ਨਹੀਂ ਛੱਡੇ। ਇਸੇ ਨਾਲ ਬੱਚੇ ਪਾਰ ਲੱਗਦੇ ਨੇ।” | ਨੇਮਾਂ ਨਾਲ ਮਦਦ ਮਿਲੀ ਹੋਵੇਗੀ। ਸਾਰਾ ਕਾਰਨ ਇਹੀ ਦੱਸੋਗੇ ਤਾਂ ਵੀਰ ਆਪਣੇ ਘਰ ਦੀ ਕਮੀ ਲੱਭਣ ਲੱਗ ਸਕਦਾ ਹੈ।
 - deflect | “ਸਭ ਉਹਨੇ ਆਪ ਕੀਤਾ। ਮਾਪਿਆਂ ਦੇ ਹੱਥ ਤਾਂ ਕੁਝ ਹੈ ਹੀ ਨਹੀਂ।” | ਧੀ ਦੀ ਮਿਹਨਤ ਦਾ ਮੁੱਲ ਪੈ ਗਿਆ। ਪਰ ਵੀਰ ਨੂੰ ਇਕ ਅਜਿਹੀ ਮਦਦ ਦਾ ਪਤਾ ਨਾ ਲੱਗਾ ਜੋ ਉਹ ਵੀ ਕਰ ਸਕਦਾ ਹੈ।
 + rides | “ਸਵੇਰੇ ਸਟੇਸ਼ਨ ਛੱਡਣਾ ਮੇਰਾ ਕੰਮ ਸੀ। ਉਹਨੂੰ ਪੁੱਛ ਕਿਵੇਂ ਲੰਘੇ ਔਖੇ ਦਿਨ।” | ਤੁਸੀਂ ਆਪਣਾ ਹਿੱਸਾ ਦੱਸਿਆ ਤੇ ਬਾਕੀ ਗੱਲ ਧੀ ਨੂੰ ਦੱਸਣ ਦਿੱਤੀ। ਵੀਰ ਦੇ ਪੁੱਤ ਨੂੰ ਸ਼ਾਇਦ ਕੋਈ ਹੋਰ ਸਹਾਰਾ ਚਾਹੀਦਾ ਹੋਵੇ।
 ? mentor | ਪਿੱਛੋਂ ਧੀ ਆਖਦੀ, “ਮੈਂ ਤਾਂ ਛੱਡ ਦੇਣਾ ਸੀ। ਮੇਰੀ ਇੰਚਾਰਜ ਹਰ ਵੀਰਵਾਰ ਮੇਰੇ ਲਈ ਵੇਲਾ ਕੱਢਦੇ ਸੀ।” | ਉਹਦੀ ਪੂਰੀ ਗੱਲ ਸੁਣ ਕੇ ਕੀ ਸਮਝ ਆ ਸਕਦੀ ਹੈ?
-+ hear | ਕਿੱਥੇ ਉਹਦਾ ਹੌਸਲਾ ਟੁੱਟਣ ਲੱਗਾ ਤੇ ਮੇਰੇ ਸਟੇਸ਼ਨ ਛੱਡਣ ਨਾਲ ਕੀ ਹੋ ਸਕਿਆ, ਦੋਵੇਂ ਗੱਲਾਂ। | ਉਹਨਾਂ ਸਵੇਰਾਂ ਦਾ ਅਜੇ ਵੀ ਮੁੱਲ ਹੈ। ਹੁਣ ਉਹਦੇ ਹਫ਼ਤੇ ਦਾ ਉਹ ਹਿੱਸਾ ਸੁਣ ਸਕਦੇ ਹੋ ਜੋ ਕਦੇ ਵੇਖਿਆ ਨਹੀਂ ਸੀ।
++ hear | ਉਹਦਾ ਹੌਸਲਾ ਕਿਉਂ ਟੁੱਟਣ ਲੱਗਾ ਤੇ ਵੀਰਵਾਰ ਨੂੰ ਕੀ ਬਦਲਿਆ। | ਸਟੇਸ਼ਨ ਛੱਡ ਕੇ ਤੁਸੀਂ ਉਹਨੂੰ ਉੱਥੇ ਪਹੁੰਚਾਇਆ। ਹੁਣ ਉਹ ਦੱਸ ਰਹੀ ਹੈ ਕਿ ਉੱਥੇ ਟਿਕਣ ਵਿਚ ਕੀਹਤੋਂ ਮਦਦ ਮਿਲੀ।
 - replace | ਆਖ਼ਰ ਪਤਾ ਲੱਗਾ ਵੀਰ ਦੇ ਮੁੰਡੇ ਨੂੰ ਕਿਹੜੀ ਇਕ ਚੀਜ਼ ਚਾਹੀਦੀ ਹੈ। | ਅਹਿਮ ਰਿਸ਼ਤੇ ਦਾ ਪਤਾ ਲੱਗਾ। ਧੀ ਦੀ ਗੱਲ ਤੋਂ ਵੀਰ ਨੂੰ ਕੋਈ ਸਵਾਲ ਸੁੱਝ ਸਕਦਾ ਹੈ। ਮੁੰਡੇ ਦਾ ਜਵਾਬ ਵੱਖ ਵੀ ਹੋ ਸਕਦਾ ਹੈ।
 take ਆਪਣੇ ਬੱਚੇ ਦਾ ਸਾਥ ਦੇਣ ਲਈ ਮੈਨੂੰ ਕੀ ਕਰਨਾ ਪਿਆ, ਮੈਂ ਜਾਣਦਾ ਹਾਂ। ਉਹਨੂੰ ਸਾਂਭਣ ਵਾਲੇ ਹਰ ਹੱਥ ਨੂੰ ਮੈਂ ਨਹੀਂ ਜਾਣਦਾ।
 today ਧੀ ਨੂੰ ਪੁੱਛ ਸਕਦੇ ਹੋ, “ਵੀਰਵਾਰ ਨੂੰ ਕੀ ਹੁੰਦਾ ਸੀ?” ਫੇਰ ਉਹਨੂੰ ਆਪਣੇ ਢੰਗ ਨਾਲ ਦੱਸਣ ਦਿਓ।
