@@ -33,8 +33,8 @@ export class Alignment {
     this.sequence=tokens.join('');
     this.labels=tokens.flatMap((key,i)=>new Array(key.length).fill(i));
   }
-  reset(index=-1){
-    this.last=index;this.previous=-1;this.stable=0;this.atMs=-1;this.seen=-1;this.supported=-1;
+  reset(index=-1,atMs=0){
+    this.last=index;this.previous=-1;this.stable=0;this.atMs=index<0?-1:atMs;this.seen=-1;this.supported=-1;
   }
   match(text:string,endMs:number):Match{
     if(endMs<=this.seen)return missing();

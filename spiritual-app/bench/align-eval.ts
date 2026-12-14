@@ -5,7 +5,10 @@ import {Alignment} from '../mobile/live/alignment';
 import {corpus} from '../sources';
 import {lineById} from '../sources/reader';
 
-const sets=corpus.prayers.map(p=>p.lineIds.map(id=>lineById(id)!.original));
+// Preserve the original four-prayer offline diagnostic. Reader additions
+// are neither microphone targets nor extra fields in the historic scores.
+const sets=['japji-sahib','jaap-sahib','sukhmani-sahib','rehraas-sahib'].map(key=>
+  corpus.prayers.find(p=>p.id===key)!.lineIds.map(id=>lineById(id)!.original));
 const all=process.argv.includes('--other-prayers');
 const aligners=(all?sets:sets.slice(0,1)).map(rows=>new Alignment(rows));
 const unknown=all?new Alignment(sets.flat()):undefined;

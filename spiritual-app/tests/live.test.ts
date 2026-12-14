@@ -4,7 +4,8 @@ import {Alignment,shape} from '../mobile/live/alignment';
 import {corpus} from '../sources';
 import {lineById} from '../sources/reader';
 
-const prayers=corpus.prayers.map(p=>p.lineIds.map(id=>lineById(id)!.original));
+const prayers=['japji-sahib','jaap-sahib','sukhmani-sahib','rehraas-sahib'].map(key=>
+  corpus.prayers.find(p=>p.id===key)!.lineIds.map(id=>lineById(id)!.original));
 const verses=prayers[0];
 
 test('Live requires consistent local evidence, never advances on a duplicate timestamp, and reacquires after a skip',()=>{

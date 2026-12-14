@@ -1,0 +1,62 @@
+import React,{useRef,type ReactNode} from 'react';
+import {Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import {lineById} from '../../sources/reader';
+import {Layers} from '../Controls';
+import {occurrence,type Target} from '../reading';
+import type {State} from '../model';
+import {T,useUI} from '../ui';
+import type {LiveView} from './follow';
+
+type Props={
+  s:State;current:Target;display:LiveView['display'];focus:number;browse:()=>void;
+  choose:(at:Target)=>void;children:ReactNode;
+};
+
+// Scroll for a new occurrence or an explicit rejoin. Confidence changes,
+// silence and repeated hits do not move the mounted reading surface.
+export function ReadingWindow({s,current,display,focus,browse,choose,children}:Props){
+  const {t,p}=useUI();
+  const {height}=useWindowDimensions();
+  const scroll=useRef<ScrollView>(null);
+  const viewport=useRef(0);
+  const focused=useRef('');
+  const key=current.seq+'-'+current.index+'-'+focus;
+  const line=lineById(current.id);
+  const muted=display==='held'||display==='manual'||display==='browsing';
+  const id=display==='match'?'matched-line':display==='held'?'previous-suggestion':
+    display==='pinned'?'pinned-line':display==='browsing'?'browsing-line':'manual-line';
+  const neighbour=(direction:1|-1)=>{
+    const at=occurrence(current.seq,current.index+direction,true);
+    const adjacent=at&&lineById(at.id);
+    if(!at||!adjacent)return null;
+    const label=direction<0?t('Previous line','पिछली पंक्ति','ਪਿਛਲੀ ਪੰਕਤੀ'):t('Next line','अगली पंक्ति','ਅਗਲੀ ਪੰਕਤੀ');
+    return <Pressable testID={direction<0?'pin-previous':'pin-next'} accessibilityRole="button"
+      accessibilityHint={t('Pin this line','पंक्ति पिन करें','ਪੰਕਤੀ ਪਿੰਨ ਕਰੋ')} onPress={()=>choose(at)}
+      style={({pressed})=>({minHeight:48,gap:4,paddingHorizontal:6,paddingVertical:4,borderRadius:12,backgroundColor:pressed?p.mint:'transparent'})}>
+      <View style={{flexDirection:'row',alignItems:'center',gap:6}}>
+        <T size={13} color={p.soft} heavy>{label}</T>
+        <Ionicons accessible={false} name="pin-outline" color={p.soft} size={15}/>
+      </View>
+      <Layers s={s} line={adjacent}/>
+    </Pressable>;
+  };
+  return <ScrollView ref={scroll} testID="live-reading" onScrollBeginDrag={browse}
+    onLayout={event=>{viewport.current=event.nativeEvent.layout.height}}
+    contentContainerStyle={{paddingHorizontal:16,paddingVertical:6,gap:10}}>
+    {neighbour(-1)}
+    {line&&<View key={key} testID={id} onLayout={event=>{
+      if(focused.current===key||display==='browsing')return;
+      focused.current=key;
+      const box=event.nativeEvent.layout;
+      const room=(viewport.current||height-230)-box.height;
+      const before=Math.max(6,room*.45);
+      const y=Math.max(0,box.y-before);
+      scroll.current?.scrollTo({y,animated:false});
+    }} style={{padding:12,borderRadius:14,borderColor:muted?p.edge:p.mint,borderWidth:1,backgroundColor:muted?p.card:p.mint}}>
+      <Layers s={s} line={line}/>
+    </View>}
+    {neighbour(1)}
+    {children}
+  </ScrollView>;
+}
