@@ -1,7 +1,8 @@
 'use strict';
 // node scripts/teaching-review.cjs [--release]
 // Read the hash-checked device projection. A staged run names any unchanged
-// 2.7 lessons. A release run also fails if any of them are still on the path.
+// 2.7 lessons. For this edition use --release --through-sohila to require
+// every early story rewritten and all 108 Siree objectives unchanged.
 // These diagnostics supplement the existing source, choice and ledger audits.
 // They cannot judge spiritual fidelity, natural speech or two defensible answers.
 const fs=require('node:fs');
@@ -319,7 +320,7 @@ function lengthAudit(rows,fresh,fail,warn){
   return {slices:results,biggestGaps:examples.slice(0,12)};
 }
 
-function audit(data,archive,{release=false}={}){
+function audit(data,archive,{release=false,throughSohila=false}={}){
   const {pack,manifest,digest,reviewDigest}=data;
   validateManifest(manifest);
   // inspect enforces the existing key, hidden script and distinct option checks
@@ -355,11 +356,16 @@ function audit(data,archive,{release=false}={}){
     if(!archivedIds.has(v.ref.split('/')[0]))warn('similar.'+v.kind,v.ref,
       {other:v.other,pair:v.pair,score:round(v.score)});
   }
-  if(release&&legacy.length)fail('unfinishedArchive',pack.version,{remaining:legacy.length});
+  let scope;
+  if(throughSohila){
+    scope=require('../curriculum/life/scope.ts').throughSohila(archive.objectives,pack.objectives);
+    if(coverage.occurrences!==2035||context.size+scope.deferredOccurrences!==coverage.occurrences)
+      fail('scopeDrift',pack.version,{size:context.size});
+  }else if(release&&legacy.length)fail('unfinishedArchive',pack.version,{remaining:legacy.length});
   for(const issues of [failures,flags])issues.answerLengthCue?.examples.sort((a,b)=>b.gain-a.gain);
   const passed=!Object.keys(failures).length;
   return {version:pack.version,digest,reviewDigest,release,passed,
-    remainingArchive:legacy.length,allRewritten:!legacy.length,coverage,
+    remainingArchive:legacy.length,allRewritten:!legacy.length,coverage,scope,
     shufflesPerQuestion:rounds,shufflesChecked:rounds*rows.length,nearPairs:near.length,
     baseline,archived,rewritten,failures,flags,
     notes:[
@@ -377,7 +383,7 @@ function main(){
   const locked=(data.manifest.teaching?ledger.courseTeaching:ledger.courseV2)?.published?.find(e=>e.version===data.pack.version);
   if(locked&&(locked.sha256!==data.digest||locked.reviewDigest!==data.reviewDigest))throw Error('Published edition changed');
   const archive=data.manifest.teaching?JSON.parse(fs.readFileSync('dist/archive-2.7.json','utf8')):data.pack;
-  const result=audit(data,archive,{release});
+  const result=audit(data,archive,{release,throughSohila:process.argv.includes('--through-sohila')});
   fs.writeFileSync('dist/teaching-review.json',JSON.stringify(result,null,2)+'\n');
   const count=issues=>sum(Object.values(issues).map(x=>x.count));
   const {rewritten:r,remainingArchive,version,flags,failures}=result;

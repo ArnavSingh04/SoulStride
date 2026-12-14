@@ -51,11 +51,17 @@ import {sp2} from './sp2';
 import {sp2river} from './sp2river';
 import {sp3} from './sp3';
 import {sp4} from './sp4';
+import {so1} from './so1';
+import {so2} from './so2';
+import {so3} from './so3';
+import {so3light} from './so3light';
+import {so4} from './so4';
+import {so5} from './so5';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
   j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
   j26,j27,starter,j29,j30,j31,j32,j33,j34,j35,j36,j37grace,
   j37,j38,j39,sd1,sd2,sd3,sd3b,sd4,sd5,sp1,sp1fear,sp1praise,
-  sp2,sp2river,sp3,sp4
+  sp2,sp2river,sp3,sp4,so1,so2,so3,so3light,so4,so5
 ];

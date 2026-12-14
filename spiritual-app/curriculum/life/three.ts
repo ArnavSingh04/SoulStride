@@ -172,16 +172,16 @@ scene You organise Sunday tea at the gurdwara. For twelve years Balbir Ji has li
 = I can’t see how we’ll manage without him. | On paper it’s one name. In the kitchen it’s someone who knows how to make tea for two hundred.
 read Guru Nanak Dev Ji draws many voices into praise of the One. They sing of power and gifts, life and death, seeming distance and nearness. Even together they can’t say it all. The Giver keeps giving through the ages while those who receive grow tired. The One guides through Hukam, the divine order, and rejoices, needing nothing in return. Was I expecting the man by the stove to be the one who never tires?
 ? tea | Balbir Ji pauses. “I suppose I could still do the first pot.” | What would honour his years of seva and leave him free to hear the whole kirtan?
-+ team | “Thank you for all those mornings. Take the month. We can serve tea after kirtan.” | The team can make a plan together. Your gratitude doesn’t depend on him offering one more morning.
-- sure | “Only if you’re sure. You have such a gift for bringing the sangat together.” | You’re telling him what his service means to the congregation. It may be hard to hear that praise and put the kettle down.
-- better | “You’ve spent years making tea instead of praying. Take the whole month.” | You’ve protected his time with his wife. What makes you so sure the years at the stove held no devotion for him?
++ team | “Thanks for twelve years of tea. Take the month. We’ll serve after kirtan.” | The team can make a plan together. Your gratitude doesn’t depend on him offering one more morning.
+- sure | “Only if you’re sure. You bring the whole sangat together over that first cup.” | You’re telling him what his service means to the congregation. It may be hard to hear that praise and put the kettle down.
+- better | “Take the whole month. After all those years making tea it’s time you got back to prayer.” | You’ve protected his time with his wife. What makes you so sure the years at the stove held no devotion for him?
 ? cup | Next Sunday you hand him a cup after kirtan. He laughs. “It feels strange to be on the receiving end.” | Which thought reaches back to all those earlier Sundays too?
 - turn | We’ve swapped places. For once he gets to receive and I get to give. | You did swap places at the stove. Was the first cup you handed him the first gift he ever received from Waheguru?
 + gift | Even the strength to stand here together and serve was a gift. | His tiredness can matter. He was receiving from the One even on the mornings when you only saw how much he gave.
 take The one who serves is also receiving. I forget that when I need someone to keep giving.
 today Think of someone whose seva you count on. What could you thank them for without asking them for anything else?
 @ meal | Your sister has cooked for half the street. Now, with a new baby, she has neighbours bringing dinner. She’s already making a list of meals she owes. “I can’t just sit here and eat,” she says. | What might let her enjoy this evening’s gift and keep the joy she takes in giving?
-- earned | “Think of all the dinners you’ve made them. They owe you quite a few.” | You remember how generous she’s been. You’ve also kept her list going, only now it’s the neighbours who owe.
+- earned | “Think of all the dinners you’ve made them. They still owe you a fair few.” | You remember how generous she’s been. You’ve also kept her list going, only now it’s the neighbours who owe.
 + thanks | “We thanked Waheguru over your cooking. Shall we do that over theirs?” | The neighbours’ food can be received with the same gratitude as hers. There’ll be time to cook again if she wants to.
 - return | “Leave the list with me. I’ll cook for them tomorrow so you can rest.” | She gets a rest tonight. But the food at the door still comes with a bill that someone has to pay.
 `,`
@@ -192,9 +192,9 @@ scene गुरुद्वारे में रविवार की चा�
 = समझ नहीं आता उनके बिना काम कैसे चलेगा। | काग़ज़ पर तो एक नाम है। रसोई में वो इंसान है जिसे दो सौ लोगों की चाय बनाना आता है।
 read गुरु नानक देव जी एक ही वाहेगुरु की महिमा में कितनी आवाज़ें सुनाते हैं। कहीं सामर्थ्य और बख़्शिशों की बात है, कहीं जीवन और मृत्यु की। किसी को वाहेगुरु दूर लगते हैं, कोई उन्हें पास देखता है। सब मिलकर भी पूरा नहीं कह पाते। युगों से दाता देते चले आ रहे हैं, लेने वाले थक जाते हैं। वही अपने हुकम से सबको राह पर चलाते हैं। ख़ुद आनंद में हैं, किसी चीज़ के मोहताज नहीं। कहीं मुझे ये उम्मीद तो नहीं थी कि चूल्हे के पास खड़ा इंसान कभी थकेगा ही नहीं?
 ? tea | बलबीर जी रुककर कहते हैं, “अच्छा, पहली चाय तो बना ही सकता हूँ।” | उनकी बरसों की सेवा का मान भी रहे और वो पूरा कीर्तन भी सुन सकें, तो क्या कहेंगे?
-+ team | “बरसों तड़के आने का शुक्रिया। आप महीना भर छुट्टी लीजिए। चाय हम कीर्तन के बाद बाँट लेंगे।” | चाय का वक़्त बाकी साथियों के साथ मिलकर तय हो सकता है। आपके शुक्रिये के लिए उन्हें एक और सुबह नहीं देनी पड़ी।
-- sure | “बस अगर आपको ठीक लगे। आपकी ख़ूबी है कि पूरी संगत को जोड़ लेते हैं।” | आपने बताया कि उनकी सेवा संगत के लिए क्या मायने रखती है। इतनी तारीफ़ सुनकर केतली छोड़ना शायद और मुश्किल हो जाए।
-- better | “बरसों से भक्ति की जगह चाय बनाते रहे। महीना भर छुट्टी लीजिए।” | पत्नी के साथ उनका वक़्त बच गया। पर आपको कैसे पता कि चूल्हे के पास बिताए सालों में उनकी भक्ति नहीं थी?
++ team | “बरसों की सेवा का शुक्रिया। महीना भर चाय कीर्तन के बाद हम बाँटेंगे।” | चाय का वक़्त बाकी साथियों के साथ मिलकर तय हो सकता है। आपके शुक्रिये के लिए उन्हें एक और सुबह नहीं देनी पड़ी।
+- sure | “बस अगर आपको ठीक लगे। पहली चाय पर आप तो सारी संगत को एक साथ ले आते हैं।” | आपने बताया कि उनकी सेवा संगत के लिए क्या मायने रखती है। इतनी तारीफ़ सुनकर केतली छोड़ना शायद और मुश्किल हो जाए।
+- better | “महीना भर छुट्टी लीजिए। बरसों चाय बनाई। अब फिर भक्ति में मन लगाने का वक़्त है।” | पत्नी के साथ उनका वक़्त बच गया। पर आपको कैसे पता कि चूल्हे के पास बिताए सालों में उनकी भक्ति नहीं थी?
 ? cup | अगले रविवार कीर्तन के बाद आप उन्हें चाय पकड़ाते हैं। वो हँसते हैं। “आज लेते हुए अजीब लग रहा है।” | कौन सा ख़याल उन पिछले रविवारों तक भी पहुँचता है?
 - turn | आज बारी बदल गई। एक बार तो वो ले रहे हैं और मैं दे रहा हूँ। | चूल्हे पर जगह ज़रूर बदली। क्या आपके हाथ से ली ये पहली चाय ही वाहेगुरु की तरफ़ से मिली उनकी पहली दात थी?
 + gift | साथ खड़े होकर सेवा करने की ताक़त भी तो वाहेगुरु की दात थी। | उनकी थकान की भी जगह है। जिन सुबहों में आपको बस उनका देना दिखता था, तब भी उन्हें वाहेगुरु से मिल रहा था।
@@ -203,7 +203,7 @@ today किसी ऐसे इंसान को याद कीजिए �
 @ meal | आपकी बहन ने आधे मोहल्ले को खाना खिलाया है। अब उसके घर बच्चा हुआ है तो पड़ोसी खाना ला रहे हैं। वो अभी से लिख रही है कि बदले में किस-किस के लिए बनाना है। “बस बैठकर खाती रहूँ?” | देने का उसका चाव भी बना रहे और आज का खाना भी ख़ुशी से खा सके, तो क्या कहेंगे?
 - earned | “तूने उन्हें कितनी बार खिलाया है। अभी तो उनकी कई बारियाँ बाक़ी हैं।” | आपको उसका खुला दिल याद है। हिसाब की सूची अभी भी है, बस अब उधार पड़ोसियों पर है।
 + thanks | “तेरे हाथ के खाने पर वाहेगुरु का शुक्रिया करते थे। आज इनके खाने पर करें?” | पड़ोसियों का खाना भी उसी शुक्र से ले सकते हैं जैसे उसके हाथ का। जब उसका मन होगा तो बनाने के मौक़े भी आएँगे।
-- return | “सूची मुझे दे। कल मैं उनके लिए बना दूँगा। तू आराम कर।” | उसे आज आराम मिल गया। पर दरवाज़े पर आया खाना अभी भी एक क़र्ज़ है जो किसी को चुकाना है।
+- return | “सूची मुझे दे। कल मैं उनके लिए बना दूँगा। आज तो तू आराम से बैठकर खा।” | उसे आज आराम मिल गया। पर दरवाज़े पर आया खाना अभी भी एक क़र्ज़ है जो किसी को चुकाना है।
 `,`
 # ਬੱਸ ਪਹਿਲੀ ਚਾਹ ਬਣਾ ਦਿਆਂ?
 scene ਗੁਰਦੁਆਰੇ ਵਿਚ ਐਤਵਾਰ ਦੀ ਚਾਹ ਦੀ ਸੇਵਾ ਤੁਸੀਂ ਸੰਭਾਲਦੇ ਹੋ। ਬਾਰਾਂ ਸਾਲਾਂ ਤੋਂ ਚੁੱਲ੍ਹਾ ਬਲਬੀਰ ਜੀ ਬਾਲਦੇ ਆਏ ਨੇ। ਪਹਿਲੀ ਚਾਹ ਵਰਤਾਉਂਦਿਆਂ ਹੀ ਪਹਿਲਾ ਸ਼ਬਦ ਮੁੱਕ ਜਾਂਦਾ ਏ। ਅੱਜ ਉਹਨਾਂ ਨੇ ਇਕ ਮਹੀਨੇ ਦੀ ਛੁੱਟੀ ਮੰਗੀ। “ਥੱਕ ਗਿਆ ਹਾਂ। ਘਰਵਾਲੀ ਨਾਲ ਬਹਿ ਕੇ ਪੂਰਾ ਕੀਰਤਨ ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ।” ਬੰਦੇ ਤਾਂ ਪਹਿਲਾਂ ਹੀ ਘੱਟ ਨੇ। ਤੁਸੀਂ ਆਖਣ ਲੱਗਦੇ ਹੋ, “ਤੁਹਾਨੂੰ ਪਤਾ ਈ ਏ, ਤੁਹਾਡੀ ਸੇਵਾ ਸਾਡੇ ਲਈ ਕਿੰਨੀ…”
@@ -212,9 +212,9 @@ scene ਗੁਰਦੁਆਰੇ ਵਿਚ ਐਤਵਾਰ ਦੀ ਚਾਹ ਦੀ
 = ਸਮਝ ਨਹੀਂ ਆਉਂਦੀ ਉਹਨਾਂ ਬਿਨਾਂ ਕੰਮ ਕਿਵੇਂ ਚੱਲੂ। | ਕਾਗਜ਼ ’ਤੇ ਤਾਂ ਇਕ ਨਾਂ ਏ। ਰਸੋਈ ਵਿਚ ਉਹ ਜੀਅ ਏ ਜੀਹਨੂੰ ਦੋ ਸੌ ਜੀਆਂ ਦੀ ਚਾਹ ਬਣਾਉਣੀ ਆਉਂਦੀ ਏ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਇਕੋ ਵਾਹਿਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਵਿਚ ਕਿੰਨੀਆਂ ਅਵਾਜ਼ਾਂ ਸੁਣਾਉਂਦੇ ਹਨ। ਕਿਤੇ ਬਲ ਤੇ ਦਾਤਾਂ ਦੀ ਗੱਲ ਏ, ਕਿਤੇ ਜੰਮਣ ਮਰਨ ਦੀ। ਕਿਸੇ ਨੂੰ ਵਾਹਿਗੁਰੂ ਦੂਰ ਜਾਪਦਾ ਏ, ਕੋਈ ਨੇੜੇ ਵੇਖਦਾ ਏ। ਸਾਰੇ ਰਲ ਕੇ ਵੀ ਪੂਰਾ ਨਹੀਂ ਕਹਿ ਸਕਦੇ। ਜੁਗਾਂ ਤੋਂ ਦਾਤਾ ਦੇਈ ਜਾਂਦਾ ਏ, ਲੈਣ ਵਾਲੇ ਥੱਕ ਜਾਂਦੇ ਨੇ। ਉਹ ਆਪਣੇ ਹੁਕਮ ਵਿਚ ਸਭ ਨੂੰ ਰਾਹ ਤੋਰਦਾ ਏ। ਆਪ ਅਨੰਦ ਵਿਚ ਏ, ਕਿਸੇ ਦਾ ਮੁਥਾਜ ਨਹੀਂ। ਕਿਤੇ ਮੈਨੂੰ ਇਹ ਆਸ ਤਾਂ ਨਹੀਂ ਸੀ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਖਲੋਤਾ ਬੰਦਾ ਕਦੇ ਥੱਕੇ ਈ ਨਾ?
 ? tea | ਬਲਬੀਰ ਜੀ ਰੁਕ ਕੇ ਕਹਿੰਦੇ, “ਚਲੋ, ਪਹਿਲੀ ਚਾਹ ਤਾਂ ਬਣਾ ਈ ਸਕਦਾ ਹਾਂ।” | ਉਹਨਾਂ ਦੀ ਸਾਲਾਂ ਦੀ ਸੇਵਾ ਦਾ ਮਾਣ ਵੀ ਰਹੇ ਤੇ ਉਹ ਪੂਰਾ ਕੀਰਤਨ ਵੀ ਸੁਣ ਸਕਣ ਤਾਂ ਕੀ ਆਖੋਗੇ?
-+ team | “ਐਨੇ ਸਾਲ ਤੜਕੇ ਆਉਣ ਦਾ ਧੰਨਵਾਦ। ਤੁਸੀਂ ਮਹੀਨਾ ਭਰ ਛੁੱਟੀ ਲਓ। ਚਾਹ ਅਸੀਂ ਕੀਰਤਨ ਪਿੱਛੋਂ ਵਰਤਾ ਲਵਾਂਗੇ।” | ਚਾਹ ਦਾ ਵੇਲਾ ਬਾਕੀ ਸਾਥੀਆਂ ਨਾਲ ਰਲ ਕੇ ਮਿੱਥ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਧੰਨਵਾਦ ਲਈ ਉਹਨਾਂ ਨੂੰ ਇਕ ਹੋਰ ਸਵੇਰ ਨਹੀਂ ਦੇਣੀ ਪਈ।
-- sure | “ਬੱਸ ਜੇ ਤੁਹਾਨੂੰ ਠੀਕ ਲੱਗੇ। ਤੁਹਾਡੀ ਖ਼ੂਬੀ ਏ ਕਿ ਸਾਰੀ ਸੰਗਤ ਨੂੰ ਜੋੜ ਲੈਂਦੇ ਹੋ।” | ਤੁਸੀਂ ਦੱਸਿਆ ਕਿ ਉਹਨਾਂ ਦੀ ਸੇਵਾ ਸੰਗਤ ਲਈ ਕੀ ਹੈ। ਐਨੀ ਵਡਿਆਈ ਸੁਣ ਕੇ ਕੇਤਲੀ ਛੱਡਣੀ ਸ਼ਾਇਦ ਹੋਰ ਔਖੀ ਹੋ ਜਾਵੇ।
-- better | “ਕਿੰਨੇ ਸਾਲ ਭਗਤੀ ਦੀ ਥਾਂ ਚਾਹ ਬਣਾਉਂਦੇ ਰਹੇ। ਮਹੀਨਾ ਭਰ ਛੁੱਟੀ ਕਰ ਲਓ।” | ਘਰਵਾਲੀ ਨਾਲ ਉਹਨਾਂ ਦਾ ਵੇਲਾ ਬਚ ਗਿਆ। ਪਰ ਤੁਹਾਨੂੰ ਕਿਵੇਂ ਪਤਾ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਲੰਘੇ ਸਾਲਾਂ ਵਿਚ ਉਹਨਾਂ ਦੀ ਭਗਤੀ ਨਹੀਂ ਸੀ?
++ team | “ਐਨੇ ਸਾਲਾਂ ਦੀ ਸੇਵਾ ਲਈ ਧੰਨਵਾਦ। ਮਹੀਨਾ ਭਰ ਚਾਹ ਕੀਰਤਨ ਪਿੱਛੋਂ ਅਸੀਂ ਵਰਤਾਵਾਂਗੇ।” | ਚਾਹ ਦਾ ਵੇਲਾ ਬਾਕੀ ਸਾਥੀਆਂ ਨਾਲ ਰਲ ਕੇ ਮਿੱਥ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਧੰਨਵਾਦ ਲਈ ਉਹਨਾਂ ਨੂੰ ਇਕ ਹੋਰ ਸਵੇਰ ਨਹੀਂ ਦੇਣੀ ਪਈ।
+- sure | “ਬੱਸ ਜੇ ਤੁਹਾਨੂੰ ਠੀਕ ਲੱਗੇ। ਪਹਿਲੀ ਚਾਹ ਵੇਲੇ ਤੁਸੀਂ ਤਾਂ ਸਾਰੀ ਸੰਗਤ ਨੂੰ ਇਕੱਠੀ ਕਰ ਲੈਂਦੇ ਓ।” | ਤੁਸੀਂ ਦੱਸਿਆ ਕਿ ਉਹਨਾਂ ਦੀ ਸੇਵਾ ਸੰਗਤ ਲਈ ਕੀ ਹੈ। ਐਨੀ ਵਡਿਆਈ ਸੁਣ ਕੇ ਕੇਤਲੀ ਛੱਡਣੀ ਸ਼ਾਇਦ ਹੋਰ ਔਖੀ ਹੋ ਜਾਵੇ।
+- better | “ਮਹੀਨਾ ਭਰ ਛੁੱਟੀ ਕਰ ਲਓ। ਕਿੰਨੇ ਸਾਲ ਚਾਹ ਬਣਾਈ। ਹੁਣ ਫੇਰ ਭਗਤੀ ਵਿਚ ਮਨ ਲਾਉਣ ਦਾ ਵੇਲਾ ਏ।” | ਘਰਵਾਲੀ ਨਾਲ ਉਹਨਾਂ ਦਾ ਵੇਲਾ ਬਚ ਗਿਆ। ਪਰ ਤੁਹਾਨੂੰ ਕਿਵੇਂ ਪਤਾ ਕਿ ਚੁੱਲ੍ਹੇ ਕੋਲ ਲੰਘੇ ਸਾਲਾਂ ਵਿਚ ਉਹਨਾਂ ਦੀ ਭਗਤੀ ਨਹੀਂ ਸੀ?
 ? cup | ਅਗਲੇ ਐਤਵਾਰ ਕੀਰਤਨ ਪਿੱਛੋਂ ਤੁਸੀਂ ਉਹਨਾਂ ਨੂੰ ਚਾਹ ਫੜਾਉਂਦੇ ਹੋ। ਉਹ ਹੱਸਦੇ ਨੇ। “ਅੱਜ ਲੈਂਦਿਆਂ ਅਜੀਬ ਲੱਗਦਾ ਏ।” | ਕਿਹੜਾ ਖ਼ਿਆਲ ਉਹਨਾਂ ਪਿਛਲੇ ਐਤਵਾਰਾਂ ਤਕ ਵੀ ਪਹੁੰਚਦਾ ਏ?
 - turn | ਅੱਜ ਵਾਰੀ ਬਦਲ ਗਈ। ਇਕ ਵਾਰੀ ਤਾਂ ਉਹ ਲੈ ਰਹੇ ਨੇ ਤੇ ਮੈਂ ਦੇ ਰਿਹਾ ਹਾਂ। | ਚੁੱਲ੍ਹੇ ’ਤੇ ਥਾਂ ਜ਼ਰੂਰ ਬਦਲੀ। ਕੀ ਤੁਹਾਡੇ ਹੱਥੋਂ ਲਈ ਇਹ ਪਹਿਲੀ ਚਾਹ ਹੀ ਵਾਹਿਗੁਰੂ ਵੱਲੋਂ ਮਿਲੀ ਉਹਨਾਂ ਦੀ ਪਹਿਲੀ ਦਾਤ ਸੀ?
 + gift | ਰਲ ਕੇ ਖਲੋ ਕੇ ਸੇਵਾ ਕਰਨ ਦਾ ਬਲ ਵੀ ਤਾਂ ਵਾਹਿਗੁਰੂ ਦੀ ਦਾਤ ਸੀ। | ਉਹਨਾਂ ਦੀ ਥਕਾਵਟ ਵੀ ਮਾਅਨੇ ਰੱਖਦੀ ਏ। ਜਿਹਨਾਂ ਸਵੇਰਾਂ ਨੂੰ ਤੁਹਾਨੂੰ ਸਿਰਫ਼ ਉਹਨਾਂ ਦਾ ਦੇਣਾ ਦਿਸਦਾ ਸੀ, ਓਦੋਂ ਵੀ ਉਹਨਾਂ ਨੂੰ ਵਾਹਿਗੁਰੂ ਤੋਂ ਮਿਲ ਰਿਹਾ ਸੀ।
@@ -223,7 +223,7 @@ today ਕਿਸੇ ਅਜਿਹੇ ਜੀਅ ਨੂੰ ਚੇਤੇ ਕਰੋ �
 @ meal | ਤੁਹਾਡੀ ਭੈਣ ਨੇ ਅੱਧੇ ਮੁਹੱਲੇ ਨੂੰ ਰੋਟੀ ਖੁਆਈ ਏ। ਹੁਣ ਉਹਦੇ ਘਰ ਬੱਚਾ ਹੋਇਆ ਏ ਤਾਂ ਗੁਆਂਢੀ ਰੋਟੀ ਲਿਆ ਰਹੇ ਨੇ। ਉਹ ਹੁਣੇ ਤੋਂ ਲਿਖ ਰਹੀ ਏ ਕਿ ਮੋੜਵੀਂ ਰੋਟੀ ਕੀਹਨੂੰ ਕੀਹਨੂੰ ਦੇਣੀ ਏ। “ਬੱਸ ਬਹਿ ਕੇ ਖਾਈ ਜਾਵਾਂ?” | ਦੇਣ ਦਾ ਉਹਦਾ ਚਾਅ ਵੀ ਰਹੇ ਤੇ ਅੱਜ ਦੀ ਰੋਟੀ ਵੀ ਸੁਆਦ ਨਾਲ ਖਾ ਸਕੇ ਤਾਂ ਕੀ ਆਖੋਗੇ?
 - earned | “ਤੂੰ ਉਹਨਾਂ ਨੂੰ ਕਿੰਨੀ ਵਾਰ ਖੁਆਇਆ ਏ। ਅਜੇ ਤਾਂ ਉਹਨਾਂ ਦੀਆਂ ਕਈ ਵਾਰੀਆਂ ਰਹਿੰਦੀਆਂ ਨੇ।” | ਤੁਹਾਨੂੰ ਉਹਦਾ ਖੁੱਲ੍ਹਾ ਦਿਲ ਚੇਤੇ ਏ। ਹਿਸਾਬ ਵਾਲੀ ਪਰਚੀ ਅਜੇ ਵੀ ਏ, ਬੱਸ ਹੁਣ ਉਧਾਰ ਗੁਆਂਢੀਆਂ ਸਿਰ ਏ।
 + thanks | “ਤੇਰੇ ਹੱਥ ਦੀ ਰੋਟੀ ’ਤੇ ਵਾਹਿਗੁਰੂ ਦਾ ਸ਼ੁਕਰ ਕਰਦੇ ਸੀ। ਅੱਜ ਇਹਨਾਂ ਦੀ ਰੋਟੀ ’ਤੇ ਕਰੀਏ?” | ਗੁਆਂਢੀਆਂ ਦੀ ਰੋਟੀ ਵੀ ਉਸੇ ਸ਼ੁਕਰ ਨਾਲ ਲੈ ਸਕਦੇ ਹਾਂ ਜਿਵੇਂ ਉਹਦੇ ਹੱਥ ਦੀ। ਜਦੋਂ ਉਹਦਾ ਜੀਅ ਕਰੂ ਤਾਂ ਪਕਾਉਣ ਦੇ ਮੌਕੇ ਵੀ ਆਉਣਗੇ।
-- return | “ਪਰਚੀ ਮੈਨੂੰ ਦੇ। ਭਲਕੇ ਮੈਂ ਉਹਨਾਂ ਲਈ ਰੋਟੀ ਬਣਾ ਦਿਆਂਗਾ। ਤੂੰ ਆਰਾਮ ਕਰ।” | ਉਹਨੂੰ ਅੱਜ ਆਰਾਮ ਮਿਲ ਗਿਆ। ਪਰ ਬੂਹੇ ’ਤੇ ਆਈ ਰੋਟੀ ਅਜੇ ਵੀ ਇਕ ਕਰਜ਼ਾ ਏ ਜੋ ਕਿਸੇ ਨੂੰ ਲਾਹੁਣਾ ਪਊ।
+- return | “ਪਰਚੀ ਮੈਨੂੰ ਦੇ। ਭਲਕੇ ਮੈਂ ਉਹਨਾਂ ਲਈ ਰੋਟੀ ਬਣਾ ਦਿਆਂਗਾ। ਅੱਜ ਤਾਂ ਤੂੰ ਆਰਾਮ ਨਾਲ ਬਹਿ ਕੇ ਖਾ।” | ਉਹਨੂੰ ਅੱਜ ਆਰਾਮ ਮਿਲ ਗਿਆ। ਪਰ ਬੂਹੇ ’ਤੇ ਆਈ ਰੋਟੀ ਅਜੇ ਵੀ ਇਕ ਕਰਜ਼ਾ ਏ ਜੋ ਕਿਸੇ ਨੂੰ ਲਾਹੁਣਾ ਪਊ।
 `)
   }
 };

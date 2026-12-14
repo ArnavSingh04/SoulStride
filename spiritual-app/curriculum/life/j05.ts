@@ -174,10 +174,10 @@ scene Your son moved overseas last week. It’s the first Sunday you’ve come h
 = To play the shabad he used to ask for. | It might be good to hear his favourite again. Perhaps she’d like to be asked first.
 = To say I don’t want to go inside either. | There are two of you facing that quiet kitchen. She might welcome hearing that.
 read Guru Nanak Dev Ji brings singing, listening and love together, then speaks of sorrow lifting and taking peace home. There’s real hope in that image. The Pauri closes with a prayer to the Guru to remember the one Giver of all beings. How much can the tears on this particular drive tell us about her listening?
-? keys | “Maybe I wasn’t listening properly,” she says. | What could you say about the peace she hoped for?
+? keys | Your wife wipes her eyes. “I still miss him. Maybe I wasn’t listening properly.” | What could you say about the peace she hoped for?
 - repeat | “We could listen again in here. We’ll know it’s sunk in when the tears stop.” | Staying together might help. You’ve given her a reason to hide the tears before she goes inside.
 - just | “I think it just means we feel calmer while the singing lasts.” | A calm moment during kirtan can be precious. The image of carrying peace home reaches beyond the last note.
-+ miss | “I’m holding on to that hope too. I don’t think missing him tells us how you listened.” | She can speak about what she heard without having to sound any happier for you.
++ miss | “I hope for that peace too. Missing him doesn’t mean you didn’t listen.” | She can speak about what she heard without having to sound any happier for you.
 ? home | “When we sang about the Giver,” she says, “for a minute I could picture him sitting down to eat over there.” | What would let her finish that thought in her own time?
 + more | “Tell me about that minute. What could you see?” | She might tell you about the tiny kitchen he showed her on the phone. You can listen with love here too.
 - proof | “There you are. That minute proves you did bring peace home.” | You’re keen to reassure her. The picture was hers. She may have more to say about what it meant.
@@ -193,10 +193,10 @@ scene बेटा पिछले हफ़्ते विदेश चला 
 = बेटे का पसंदीदा शबद चला दूँ। | उसे फिर से सुनना अच्छा लग सकता है। पहले उनसे पूछकर देख सकते हैं।
 = कह दूँ कि मेरा भी अंदर जाने का मन नहीं है। | आज उस सूनी रसोई में आप दोनों को जाना है। शायद उन्हें ये सुनकर अच्छा लगे।
 read गुरु नानक देव जी गाने, सुनने और मन में प्रेम रखने को एक साथ लाते हैं। फिर दुख दूर होने और सुख घर ले जाने की बात आती है। कितनी आस है इसमें। आख़िर में गुरु से विनती है कि सभी जीवों का एक दाता मुझे याद रहे। आज लौटते वक़्त के आँसू क्या बता सकते हैं कि उन्होंने कितने मन से सुना?
-? keys | “शायद मैंने ठीक से सुना ही नहीं,” वो कहती हैं। | जिस सुख की उन्हें आस थी, उसके बारे में क्या कहेंगे?
+? keys | पत्नी आँसू पोंछती हैं। “बेटे की याद आ रही है। शायद मैंने ठीक से सुना ही नहीं।” | जिस सुख की उन्हें आस थी, उसके बारे में क्या कहेंगे?
 - repeat | “यहीं बैठकर फिर सुन लें। आँसू रुकेंगे तो पता चलेगा कि बात मन में उतर गई।” | साथ बैठे रहना अच्छा लग सकता है। अब शायद उन्हें घर जाने से पहले आपसे आँसू छिपाने पड़ें।
 - just | “मेरे ख़याल से इसका बस इतना मतलब है कि जब तक कीर्तन हो, मन को चैन मिले।” | कीर्तन में चैन का एक पल भी बहुत क़ीमती है। सुख घर ले जाने की बात आख़िरी सुर के आगे तक जाती है।
-+ miss | “मुझे भी उसी सुख की आस है। बेटे की याद से कैसे तय होगा कि तुमने कितने मन से सुना?” | अब वो बता सकती हैं कि क्या सुना। आपके सामने ख़ुश दिखने के लिए आवाज़ बदलने की ज़रूरत नहीं।
++ miss | “मुझे भी वही आस है। उसकी याद आने से ये कहाँ हुआ कि तुमने मन से नहीं सुना?” | अब वो बता सकती हैं कि क्या सुना। आपके सामने ख़ुश दिखने के लिए आवाज़ बदलने की ज़रूरत नहीं।
 ? home | “जब हम दाता की बात गा रहे थे,” वो कहती हैं, “पल भर को लगा कि वहाँ उसे खाना खाने बैठते देख रही हूँ।” | उन्हें अपनी बात पूरी करने का वक़्त कैसे देंगे?
 + more | “उस पल के बारे में बताओ ना। क्या दिख रहा था तुम्हें?” | शायद उस छोटी सी रसोई का ज़िक्र करें जो बेटे ने फ़ोन पर दिखाई थी। आप यहाँ भी प्यार से सुन सकते हैं।
 - proof | “देखा! उस एक पल से ही पता चल गया कि तुम सुख घर ले आई हो।” | आप उन्हें तसल्ली देना चाहते हैं। ये तस्वीर उनके मन में आई थी। शायद उसके बारे में कुछ और कहना चाहती हों।
@@ -212,10 +212,10 @@ scene ਪੁੱਤ ਪਿਛਲੇ ਹਫ਼ਤੇ ਪਰਦੇਸ ਚਲਾ ਗ
 = ਪੁੱਤ ਦਾ ਮਨਪਸੰਦ ਸ਼ਬਦ ਲਾ ਦਿਆਂ। | ਫੇਰ ਸੁਣ ਕੇ ਚੰਗਾ ਲੱਗ ਸਕਦਾ ਏ। ਪਹਿਲਾਂ ਉਹਨਾਂ ਨੂੰ ਪੁੱਛ ਕੇ ਵੇਖ ਸਕਦੇ ਹੋ।
 = ਆਖ ਦਿਆਂ ਕਿ ਮੇਰਾ ਵੀ ਅੰਦਰ ਜਾਣ ਨੂੰ ਜੀਅ ਨਹੀਂ ਕਰਦਾ। | ਅੱਜ ਉਸ ਸੁੰਨੀ ਰਸੋਈ ਵਿਚ ਤੁਸੀਂ ਦੋਹਾਂ ਨੇ ਜਾਣਾ ਏ। ਸ਼ਾਇਦ ਉਹਨਾਂ ਨੂੰ ਇਹ ਸੁਣ ਕੇ ਚੰਗਾ ਲੱਗੇ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਗਾਉਣ, ਸੁਣਨ ਤੇ ਮਨ ਵਿਚ ਪਿਆਰ ਰੱਖਣ ਦੀ ਗੱਲ ਇਕੱਠੀ ਕਰਦੇ ਨੇ। ਫੇਰ ਦੁੱਖ ਦੂਰ ਹੋਣ ਤੇ ਸੁੱਖ ਘਰ ਲੈ ਜਾਣ ਦੀ ਗੱਲ ਆਉਂਦੀ ਏ। ਕਿੰਨੀ ਆਸ ਏ ਇਸ ਵਿਚ। ਅਖ਼ੀਰ ’ਤੇ ਗੁਰੂ ਅੱਗੇ ਬੇਨਤੀ ਹੈ ਕਿ ਸਾਰੇ ਜੀਆਂ ਦਾ ਇਕ ਦਾਤਾ ਮੈਨੂੰ ਚੇਤੇ ਰਹੇ। ਅੱਜ ਦੇ ਹੰਝੂਆਂ ਤੋਂ ਕਿਵੇਂ ਪਤਾ ਲੱਗੇ ਕਿ ਉਹਨਾਂ ਨੇ ਕਿੰਨੇ ਮਨ ਨਾਲ ਸੁਣਿਆ?
-? keys | “ਸ਼ਾਇਦ ਮੈਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੁਣਿਆ ਹੀ ਨਹੀਂ,” ਉਹ ਆਖਦੇ ਨੇ। | ਜਿਸ ਸੁੱਖ ਦੀ ਉਹਨਾਂ ਨੂੰ ਆਸ ਸੀ, ਉਹਦੇ ਬਾਰੇ ਕੀ ਆਖੋਗੇ?
+? keys | ਪਤਨੀ ਹੰਝੂ ਪੂੰਝਦੇ ਨੇ। “ਪੁੱਤ ਚੇਤੇ ਆ ਰਿਹਾ ਏ। ਸ਼ਾਇਦ ਮੈਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੁਣਿਆ ਹੀ ਨਹੀਂ।” | ਜਿਸ ਸੁੱਖ ਦੀ ਉਹਨਾਂ ਨੂੰ ਆਸ ਸੀ, ਉਹਦੇ ਬਾਰੇ ਕੀ ਆਖੋਗੇ?
 - repeat | “ਇੱਥੇ ਬਹਿ ਕੇ ਫੇਰ ਸੁਣ ਲਈਏ। ਹੰਝੂ ਰੁਕਣਗੇ ਤਾਂ ਪਤਾ ਲੱਗੂ ਕਿ ਗੱਲ ਮਨ ਵਿਚ ਲਹਿ ਗਈ।” | ਨਾਲ ਬੈਠਿਆਂ ਚੰਗਾ ਲੱਗ ਸਕਦਾ ਏ। ਹੁਣ ਸ਼ਾਇਦ ਘਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਥੋਂ ਹੰਝੂ ਲੁਕਾਉਣੇ ਪੈਣ।
 - just | “ਮੇਰੇ ਖ਼ਿਆਲ ’ਚ ਇਹਦਾ ਬਸ ਏਨਾ ਮਤਲਬ ਏ ਕਿ ਜਦ ਤਕ ਕੀਰਤਨ ਹੋਵੇ, ਮਨ ਨੂੰ ਚੈਨ ਮਿਲੇ।” | ਕੀਰਤਨ ਵਿਚ ਚੈਨ ਦਾ ਇਕ ਪਲ ਵੀ ਬੜਾ ਕੀਮਤੀ ਏ। ਸੁੱਖ ਘਰ ਲੈ ਜਾਣ ਦੀ ਗੱਲ ਅਖ਼ੀਰਲੀ ਸੁਰ ਤੋਂ ਅੱਗੇ ਤਕ ਜਾਂਦੀ ਏ।
-+ miss | “ਮੈਨੂੰ ਵੀ ਓਸੇ ਸੁੱਖ ਦੀ ਆਸ ਏ। ਪੁੱਤ ਦੀ ਯਾਦ ਤੋਂ ਕਿਵੇਂ ਪਤਾ ਲੱਗੂ ਕਿ ਤੂੰ ਕਿੰਨੇ ਮਨ ਨਾਲ ਸੁਣਿਆ?” | ਹੁਣ ਉਹ ਦੱਸ ਸਕਦੇ ਨੇ ਕਿ ਕੀ ਸੁਣਿਆ। ਤੁਹਾਡੇ ਅੱਗੇ ਖ਼ੁਸ਼ ਦਿੱਸਣ ਲਈ ਆਵਾਜ਼ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ।
++ miss | “ਮੈਨੂੰ ਵੀ ਓਹੀ ਆਸ ਏ। ਪੁੱਤ ਦਾ ਚੇਤਾ ਆਇਆ ਤਾਂ ਕਿਹੜਾ ਤੂੰ ਘੱਟ ਮਨ ਲਾ ਕੇ ਸੁਣਿਆ?” | ਹੁਣ ਉਹ ਦੱਸ ਸਕਦੇ ਨੇ ਕਿ ਕੀ ਸੁਣਿਆ। ਤੁਹਾਡੇ ਅੱਗੇ ਖ਼ੁਸ਼ ਦਿੱਸਣ ਲਈ ਆਵਾਜ਼ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ।
 ? home | “ਜਦੋਂ ਅਸੀਂ ਦਾਤੇ ਦੀ ਗੱਲ ਗਾ ਰਹੇ ਸੀ,” ਉਹ ਆਖਦੇ ਨੇ, “ਪਲ ਭਰ ਲਈ ਲੱਗਾ ਜਿਵੇਂ ਉੱਥੇ ਉਹਨੂੰ ਰੋਟੀ ਖਾਣ ਬਹਿੰਦਿਆਂ ਵੇਖ ਰਹੀ ਹਾਂ।” | ਉਹਨਾਂ ਨੂੰ ਆਪਣੀ ਗੱਲ ਮੁਕਾਉਣ ਦਾ ਵੇਲਾ ਕਿਵੇਂ ਦਿਓਗੇ?
 + more | “ਜੇ ਜੀਅ ਕਰੇ ਤਾਂ ਦੱਸੀਂ, ਓਦੋਂ ਕੀ ਦਿੱਸ ਰਿਹਾ ਸੀ?” | ਸ਼ਾਇਦ ਉਸ ਨਿੱਕੀ ਜਿਹੀ ਰਸੋਈ ਦੀ ਗੱਲ ਕਰਨ ਜੋ ਪੁੱਤ ਨੇ ਫ਼ੋਨ ’ਤੇ ਵਿਖਾਈ ਸੀ। ਤੁਸੀਂ ਇੱਥੇ ਵੀ ਪਿਆਰ ਨਾਲ ਸੁਣ ਸਕਦੇ ਹੋ।
 - proof | “ਵੇਖਿਆ! ਉਸ ਇਕ ਪਲ ਤੋਂ ਹੀ ਪਤਾ ਲੱਗ ਗਿਆ ਕਿ ਤੂੰ ਸੁੱਖ ਘਰ ਲੈ ਆਈ ਏਂ।” | ਤੁਹਾਡਾ ਜੀਅ ਕਰਦਾ ਏ ਉਹਨਾਂ ਨੂੰ ਧਰਵਾਸ ਦਿਓ। ਤਸਵੀਰ ਉਹਨਾਂ ਦੇ ਮਨ ਵਿਚ ਆਈ ਸੀ। ਸ਼ਾਇਦ ਉਸ ਬਾਰੇ ਕੁਝ ਹੋਰ ਆਖਣਾ ਚਾਹੁਣ।

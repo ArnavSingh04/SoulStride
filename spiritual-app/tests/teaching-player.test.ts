@@ -3,6 +3,7 @@ import {test} from 'node:test';
 
 import {compile} from '../curriculum/life/compile';
 import {editorial} from '../curriculum/life/editorial';
+import {throughSohila} from '../curriculum/life/scope';
 import {courseCorpus} from '../curriculum/v2/extended';
 import {advanceStory,alignStep,available,matchesStory,nextStep,pathway,practiceTask,recommend,
   resumeNumber,sceneNumber,startStory,studyKey,theme,titleForLesson,unmet,type Plan} from '../mobile/learning';
@@ -485,4 +486,19 @@ test('editorial decisions distinguish inherited credit, archive, excerpts and su
   }
   assert.throws(()=>editorial(archive,objectives.slice(1)),/Missing source context/);
   assert.throws(()=>editorial(archive,[...objectives,objectives[0]]),/Invalid editorial claim/);
+});
+
+test('the Sohila edition preserves every deferred question and credit under its original identity',()=>{
+  const report=throughSohila(archive,objectives);
+  assert.deepEqual(report,{rewritten:77,deferred:108,deferredVariants:1296,deferredOccurrences:1448});
+  const copy=objectives.slice();
+  const i=copy.findIndex(o=>o.id==='siree.9');
+  assert.ok(i>0);
+  copy[i]=structuredClone(copy[i]);
+  copy[i].variants.at(-1)!.recall.options[0].feedback+='!';
+  assert.throws(()=>throughSohila(archive,copy),/Changed deferred story siree.9/);
+  copy[i]=objectives[i];
+  assert.throws(()=>throughSohila(archive,copy.slice(1)),/Incomplete rewrite/);
+  copy.splice(i,1);
+  assert.throws(()=>throughSohila(archive,copy),/Siree Raag sequence/);
 });

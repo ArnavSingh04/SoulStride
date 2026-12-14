@@ -173,7 +173,7 @@ scene On Sundays your sister opens the family shop so you can go to the gurdwara
 read Guru Ram Das Ji pleads with the Guru as a friend. In Your kindness, let the light of Naam shine in me. In sangat, good qualities come to light. What a fierce warning follows. A life without the sweetness of Naam is pictured in the grip of death. Twice we hear the lament for a life away from the Guru’s shelter and company. Then gratitude. Finding this company is itself a gift. Who made room for me to receive it?
 ? open | “I know where I’d like to be on Sunday,” she says. “I’m just not sure I belong there any more.” | What could you say as you close the book?
 - explain | “I’ll tell everyone how much you do for us. Once they know, they’ll understand why you’re away.” | You want to defend her. Has anyone asked for a defence? Listen again to what she misses.
-+ offer | “Counting Sundays won’t tell me what’s in your heart. I’ve had my place because of you. Can I open this week?” | “This Sunday? I’d love to.” Then she hesitates. “What about the one after that?”
++ offer | “Who am I to count Sundays? You made mine possible. Can I open the shop this week?” | “This Sunday? I’d love to.” Then she hesitates. “What about the one after that?”
 - shop | “You do so much for us. You have plenty of seva right here. Let’s keep Sundays the way they are.” | She may well see her work as service. Does anybody else get to decide that’s all the company she needs?
 ? following | Sunday’s the one day you can sit with your oldest friend. You don’t want to lose that. | What could you tell your sister?
 + talk | “I’d miss my time there too. Shall we work out which mornings matter most to us both?” | She pulls up the calendar. Your friend’s name goes beside a date. So does the name of a woman who taught her to sing.
@@ -189,7 +189,7 @@ scene रविवार को बहन घर की दुकान खो�
 read गुरु राम दास जी मित्र मानकर गुरु से विनती करते हैं। मेहर कर, मेरे मन में नाम का उजाला कर। संगत में गुण उजागर होते हैं। फिर कितनी कड़ी चेतावनी। नाम के रस से वंचित जीवन को मृत्यु की पकड़ में दिखाया है। गुरु की शरण और संगत से दूर बीते जीवन पर दो बार धिक्कार है। आख़िर में शुक्र। ऐसी संगत मिलना ही दात है। मेरे लिए ये मौक़ा किसने बनाया?
 ? open | वो बोली, “पता है रविवार को कहाँ होने का मन है। पर अब वहाँ मेरी जगह होगी भी या नहीं?” | किताब बंद करते हुए उससे क्या कह सकते हैं?
 - explain | “मैं सबको बताऊँगा तुम हमारे लिए कितना करती हो। पता चलेगा तो समझ जाएँगे कि क्यों नहीं आती।” | आप उसके पक्ष में बोलना चाहते हैं। क्या किसी ने सफ़ाई माँगी है? फिर सुनें कि वो किसके लिए तरस रही है।
-+ offer | “रविवार गिनकर तुम्हारे जीवन का फ़ैसला कैसे करूँ? मैं तो तुम्हारे भरोसे जाता रहा। इस बार मैं खोलूँ?” | “इस रविवार? ज़रूर!” फिर वो झिझकी। “और उसके अगले रविवार?”
++ offer | “मैं कौन हूँ रविवार गिनने वाला? तुम्हारे भरोसे ही तो जाता रहा। इस बार दुकान मैं खोलूँ?” | “इस रविवार? ज़रूर!” फिर वो झिझकी। “और उसके अगले रविवार?”
 - shop | “तुम हमारे लिए कितना करती हो। यहीं इतनी सेवा है तुम्हारे पास। रविवार जैसे चल रहे हैं चलने देते हैं।” | हो सकता है उसे अपना काम सेवा लगता हो। क्या कोई और तय कर सकता है कि उसे और किसी संगत की ज़रूरत नहीं?
 ? following | रविवार को ही आपको अपने सबसे पुराने दोस्त के साथ बैठने का मौक़ा मिलता है। वो वक़्त नहीं खोना चाहते। | बहन को क्या बताएँगे?
 + talk | “मुझे भी वहाँ की याद आएगी। मिलकर तय करें कि कौन सी सुबह किसके लिए ज़्यादा ज़रूरी है?” | उसने कैलेंडर खोल लिया। एक तारीख़ के पास दोस्त का नाम लिखा। एक और के पास उन आंटी का जिन्होंने उसे गाना सिखाया था।
@@ -205,7 +205,7 @@ scene ਐਤਵਾਰ ਭੈਣ ਘਰ ਦੀ ਦੁਕਾਨ ਖੋਲ੍ਹਦ
 read ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਮਿੱਤਰ ਮੰਨ ਕੇ ਗੁਰੂ ਅੱਗੇ ਬੇਨਤੀ ਕਰਦੇ ਨੇ। ਮਿਹਰ ਕਰ, ਮੇਰੇ ਮਨ ਵਿਚ ਨਾਮ ਦਾ ਚਾਨਣ ਕਰ। ਸੰਗਤ ਵਿਚ ਗੁਣ ਉੱਘੜਦੇ ਨੇ। ਫੇਰ ਕਿੰਨੀ ਕਰੜੀ ਤਾੜਨਾ। ਨਾਮ ਦੇ ਰਸ ਤੋਂ ਸੱਖਣੇ ਜੀਵਨ ਨੂੰ ਜਮ ਦੀ ਪਕੜ ਵਿਚ ਵਿਖਾਇਆ ਏ। ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਤੇ ਸੰਗਤ ਤੋਂ ਦੂਰ ਲੰਘੇ ਜੀਵਨ ਨੂੰ ਦੋ ਵਾਰ ਧ੍ਰਿਗ ਆਖਿਆ ਏ। ਅਖ਼ੀਰ ਵਿਚ ਸ਼ੁਕਰ। ਇਹੋ ਜਿਹੀ ਸੰਗਤ ਮਿਲਣੀ ਈ ਦਾਤ ਏ। ਮੇਰੇ ਲਈ ਇਹ ਮੌਕਾ ਕੀਹਨੇ ਬਣਾਇਆ?
 ? open | ਉਹ ਆਖਦੀ ਏ, “ਪਤਾ ਏ ਐਤਵਾਰ ਨੂੰ ਕਿੱਥੇ ਹੋਣ ਨੂੰ ਜੀ ਕਰਦਾ ਏ। ਪਰ ਹੁਣ ਉੱਥੇ ਮੇਰੀ ਥਾਂ ਹੋਊ ਵੀ ਕਿ ਨਹੀਂ?” | ਕਿਤਾਬ ਬੰਦ ਕਰਦਿਆਂ ਉਹਨੂੰ ਕੀ ਆਖ ਸਕਦੇ ਓ?
 - explain | “ਮੈਂ ਸਾਰਿਆਂ ਨੂੰ ਦੱਸਾਂਗਾ ਤੂੰ ਸਾਡੇ ਲਈ ਕਿੰਨਾ ਕਰਦੀ ਏਂ। ਪਤਾ ਲੱਗੂ ਤਾਂ ਸਮਝ ਜਾਣਗੇ ਕਿ ਕਿਉਂ ਨਹੀਂ ਆਉਂਦੀ।” | ਤੁਸੀਂ ਉਹਦੇ ਹੱਕ ਵਿਚ ਬੋਲਣਾ ਚਾਹੁੰਦੇ ਓ। ਕੀ ਕਿਸੇ ਨੇ ਸਫ਼ਾਈ ਮੰਗੀ ਏ? ਫੇਰ ਸੁਣੋ ਉਹ ਕਾਹਦੇ ਲਈ ਤਰਸ ਰਹੀ ਏ।
-+ offer | “ਐਤਵਾਰ ਗਿਣ ਕੇ ਤੇਰੇ ਜੀਵਨ ਦਾ ਫ਼ੈਸਲਾ ਕਿਵੇਂ ਕਰਾਂ? ਮੈਂ ਤਾਂ ਤੇਰੇ ਆਸਰੇ ਜਾਂਦਾ ਰਿਹਾਂ। ਐਤਕੀਂ ਮੈਂ ਖੋਲ੍ਹਾਂ?” | “ਇਸ ਐਤਵਾਰ? ਜ਼ਰੂਰ!” ਫੇਰ ਉਹ ਝਿਜਕੀ। “ਤੇ ਉਹਤੋਂ ਅਗਲੇ ਐਤਵਾਰ?”
++ offer | “ਮੈਂ ਕੌਣ ਆਂ ਐਤਵਾਰ ਗਿਣਨ ਵਾਲਾ? ਤੇਰੇ ਆਸਰੇ ਈ ਤਾਂ ਜਾਂਦਾਂ। ਐਤਕੀਂ ਦੁਕਾਨ ਮੈਂ ਖੋਲ੍ਹਾਂ?” | “ਇਸ ਐਤਵਾਰ? ਜ਼ਰੂਰ!” ਫੇਰ ਉਹ ਝਿਜਕੀ। “ਤੇ ਉਹਤੋਂ ਅਗਲੇ ਐਤਵਾਰ?”
 - shop | “ਤੂੰ ਸਾਡੇ ਲਈ ਕਿੰਨਾ ਕਰਦੀ ਏਂ। ਇੱਥੇ ਈ ਐਨੀ ਸੇਵਾ ਏ ਤੇਰੇ ਕੋਲ। ਐਤਵਾਰ ਜਿਵੇਂ ਚੱਲਦੇ ਨੇ ਉਂਜ ਈ ਰਹਿਣ ਦੇਈਏ।” | ਹੋ ਸਕਦਾ ਏ ਉਹਨੂੰ ਆਪਣਾ ਕੰਮ ਸੇਵਾ ਲੱਗਦਾ ਹੋਵੇ। ਕੀ ਕੋਈ ਹੋਰ ਤੈਅ ਕਰ ਸਕਦਾ ਏ ਕਿ ਉਹਨੂੰ ਹੋਰ ਕਿਸੇ ਸੰਗਤ ਦੀ ਲੋੜ ਨਹੀਂ?
 ? following | ਐਤਵਾਰ ਈ ਤੁਹਾਨੂੰ ਆਪਣੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਦੋਸਤ ਨਾਲ ਬਹਿਣ ਦਾ ਮੌਕਾ ਮਿਲਦਾ ਏ। ਉਹ ਵੇਲਾ ਗੁਆਉਣਾ ਨਹੀਂ ਚਾਹੁੰਦੇ। | ਭੈਣ ਨੂੰ ਕੀ ਦੱਸੋਗੇ?
 + talk | “ਮੈਨੂੰ ਵੀ ਉੱਥੋਂ ਦਾ ਚੇਤਾ ਆਊ। ਰਲ ਕੇ ਤੈਅ ਕਰੀਏ ਕਿਹੜੀ ਸਵੇਰ ਕੀਹਦੇ ਲਈ ਵੱਧ ਜ਼ਰੂਰੀ ਏ?” | ਉਹਨੇ ਕੈਲੰਡਰ ਖੋਲ੍ਹ ਲਿਆ। ਇਕ ਤਾਰੀਖ਼ ਕੋਲ ਦੋਸਤ ਦਾ ਨਾਂ ਲਿਖਿਆ। ਇਕ ਹੋਰ ਕੋਲ ਉਹਨਾਂ ਆਂਟੀ ਦਾ ਜੀਹਨਾਂ ਨੇ ਉਹਨੂੰ ਗਾਉਣਾ ਸਿਖਾਇਆ ਸੀ।
