@@ -35,9 +35,41 @@ export function sectionTitle(id:string,en:string) {
 // Preserve the edition's supplied attribution when there is no local label.
 const writers = new Map<string,[string,string]>([
   ['Guru Nanak Dev Ji',['गुरु नानक देव जी','ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ']],
+  ['Guru Angad Ji',['गुरु अंगद जी','ਗੁਰੂ ਅੰਗਦ ਜੀ']],
+  ['Guru Amardas Ji',['गुरु अमर दास जी','ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ']],
   ['Guru Ramdas Ji',['गुरु राम दास जी','ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ']],
   ['Guru Arjan Ji',['गुरु अर्जन जी','ਗੁਰੂ ਅਰਜਨ ਜੀ']],
-  ['Guru Gobind Singh Ji',['गुरु गोबिंद सिंह जी','ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ']]
+  ['Guru Tegh Bahadur Ji',['गुरु तेग बहादुर जी','ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ']],
+  ['Guru Gobind Singh Ji',['गुरु गोबिंद सिंह जी','ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ']],
+  ['Baba Sundar Ji',['बाबा सुंदर जी','ਬਾਬਾ ਸੁੰਦਰ ਜੀ']],
+  ['Satta and Balwand Ji',['सत्ता जी और बलवंड जी','ਸੱਤਾ ਜੀ ਤੇ ਬਲਵੰਡ ਜੀ']],
+  ['Sheikh Farid Ji',['शेख़ फ़रीद जी','ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ']],
+  ['Bhagat Bēṇi Ji',['भगत बेणी जी','ਭਗਤ ਬੈਣੀ ਜੀ']],
+  ['Bhagat Bheekhan Ji',['भगत भीखन जी','ਭਗਤ ਭੀਖਨ ਜੀ']],
+  ['Bhagat Dhanna Ji',['भगत धन्ना जी','ਭਗਤ ਧੰਨਾ ਜੀ']],
+  ['Bhagat Jaidev Ji',['भगत जयदेव जी','ਭਗਤ ਜੈਦੇਵ ਜੀ']],
+  ['Bhagat Kabir Ji',['भगत कबीर जी','ਭਗਤ ਕਬੀਰ ਜੀ']],
+  ['Bhagat Namdev Ji',['भगत नामदेव जी','ਭਗਤ ਨਾਮਦੇਵ ਜੀ']],
+  ['Bhagat Parmanand Ji',['भगत परमानंद जी','ਭਗਤ ਪਰਮਾਨੰਦ ਜੀ']],
+  ['Bhagat Pipa Ji',['भगत पीपा जी','ਭਗਤ ਪੀਪਾ ਜੀ']],
+  ['Bhagat Ramanand Ji',['भगत रामानंद जी','ਭਗਤ ਰਾਮਾਨੰਦ ਜੀ']],
+  ['Bhagat Ravidas Ji',['भगत रविदास जी','ਭਗਤ ਰਵਿਦਾਸ ਜੀ']],
+  ['Bhagat Sadhna Ji',['भगत सधना जी','ਭਗਤ ਸਧਨਾ ਜੀ']],
+  ['Bhagat Sain Ji',['भगत सैण जी','ਭਗਤ ਸੈਣ ਜੀ']],
+  ['Bhagat Surdas Ji',['भगत सूरदास जी','ਭਗਤ ਸੂਰਦਾਸ ਜੀ']],
+  ['Bhagat Trilochan Ji',['भगत त्रिलोचन जी','ਭਗਤ ਤ੍ਰਿਲੋਚਨ ਜੀ']],
+  ['Bhatt Balh Ji',['भट्ट बल्ह जी','ਭੱਟ ਬਲ੍ਹ ਜੀ']],
+  ['Bhatt Bhalh Ji',['भट्ट भल्ह जी','ਭੱਟ ਭਲ੍ਹ ਜੀ']],
+  ['Bhatt Bhikha Ji',['भट्ट भिखा जी','ਭੱਟ ਭਿਖਾ ਜੀ']],
+  ['Bhatt Gayand Ji',['भट्ट गयंद जी','ਭੱਟ ਗਯੰਦ ਜੀ']],
+  ['Bhatt Harbans Ji',['भट्ट हरिबंस जी','ਭੱਟ ਹਰਿਬੰਸ ਜੀ']],
+  ['Bhatt Jaalap Ji',['भट्ट जालप जी','ਭੱਟ ਜਾਲਪ ਜੀ']],
+  ['Bhatt Kalh Sahar Ji',['भट्ट कलसहार जी','ਭੱਟ ਕਲਸਹਾਰ ਜੀ']],
+  ['Bhatt Keerat Ji',['भट्ट कीरत जी','ਭੱਟ ਕੀਰਤ ਜੀ']],
+  ['Bhatt Mathura Ji',['भट्ट मथुरा जी','ਭੱਟ ਮਥੁਰਾ ਜੀ']],
+  ['Bhatt Nalh Ji',['भट्ट नल्ह जी','ਭੱਟ ਨਲ੍ਹ ਜੀ']],
+  ['Bhatt Salh Ji',['भट्ट सल्ह जी','ਭੱਟ ਸਲ੍ਹ ਜੀ']],
+  ['Shiromani Gurdwara Parbandhak Committee',['शिरोमणि गुरुद्वारा प्रबंधक कमेटी','ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ']]
 ]);
 export function authorName(author:string,lang:'en'|'hi'|'pa') {
   return lang==='en'?author:writers.get(author)?.[lang==='hi'?0:1]??author;
