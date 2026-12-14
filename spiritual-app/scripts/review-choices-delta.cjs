@@ -5,7 +5,52 @@ const assert=require('node:assert/strict');
 const {isDeepStrictEqual}=require('node:util');
 const {report}=require('./review-choices-v2.cjs');
 
+function compareTeaching(previous,current){
+  const inventory=p=>p.teaching?.inventory??p.objectives.map(({id,passageId,author,ang,lineIds})=>({id,passageId,author,ang,lineIds}));
+  const source=inventory(previous),next=inventory(current);
+  assert.deepEqual(next.slice(0,source.length),source,'Historical occurrences or authors moved');
+  const byOld=new Map();
+  for(const o of current.objectives)for(const id of o.focus.origins){
+    assert.ok(!byOld.has(id),'Duplicate old progress assignment '+id);
+    byOld.set(id,o);
+  }
+  const merged={},changed={},stable=[];
+  let identical=0,sharedKeys=0,newQuestions=0;
+  for(const old of previous.objectives){
+    const o=byOld.get(old.id)??current.objectives.find(o=>o.id===old.id);
+    assert.ok(o,'Unmapped story '+old.id);
+    if(old.id!==o.id)merged[old.id]=o.id;
+    if(old.focus&&!old.focus.archived&&old.id===o.id)assert.deepEqual(o.focus.spans[0],old.focus.spans[0],'Published anchor moved '+old.id);
+    assert.equal(o.variants.length,old.variants.length);
+    const before=new Map(old.variants.map(v=>[v.stage+'.'+v.locale,v]));
+    let count=0;
+    for(const v of o.variants){
+      const prior=before.get(v.stage+'.'+v.locale);
+      assert.ok(prior);
+      if(isDeepStrictEqual(v,prior)){identical++;continue}
+      count++;
+      if(o.id!==old.id)continue;
+      const original=new Map([...prior.exercises,prior.recall].map(q=>[q.id,q]));
+      for(const q of [...v.exercises,v.recall]){
+        const previousQuestion=original.get(q.id);
+        if(!previousQuestion){newQuestions++;continue}
+        assert.equal(q.correctId,previousQuestion.correctId,'Reused key with changed answer '+o.id+'/'+q.id);
+        assert.deepEqual(q.options.map(x=>[x.id,x.conceptId]),previousQuestion.options.map(x=>[x.id,x.conceptId]),'Reused choice IDs changed meaning '+o.id+'/'+q.id);
+        sharedKeys++;
+      }
+    }
+    if(count)changed[old.id]=count;
+    else stable.push(old.id);
+    assert.ok(!o.focus.archived||!count,'Changed archive '+old.id);
+  }
+  const all=current.objectives.flatMap(o=>o.lineIds);
+  const result={previous:previous.version,current:current.version,old:previous.objectives.length,
+    stories:current.objectives.length,identicalProfiles:identical,stable,merged,changed,sharedKeys,newQuestions,
+    occurrences:next.flatMap(o=>o.lineIds).length,excerptReferences:all.length,distinctQuoted:new Set(all).size};
+  return result;
+}
 function compareEditions(previous,current){
+  if(current.teaching)return compareTeaching(previous,current);
   const changes=new Map();
   const retained={objectives:0,profiles:0,questions:0,options:0};
   for(const [i,old] of previous.objectives.entries()){
@@ -71,7 +116,13 @@ if(require.main===module){
   const [priorPath,currentPath='dist/course-v2.json']=process.argv.slice(2);
   const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
   const current=read(currentPath);
-  if(priorPath)console.log(compareEditions(read(priorPath),current));
+  if(priorPath||current.teaching){
+    const result=compareEditions(read(priorPath??'dist/archive-2.7.json'),current);
+    if(current.teaching){
+      fs.writeFileSync('dist/teaching-delta.json',JSON.stringify(result,null,2)+'\n');
+      console.log({...result,stable:result.stable.length,changed:Object.keys(result.changed).length,merged:Object.keys(result.merged).length});
+    }else console.log(result);
+  }
   console.log(describeOverlap(current));
 }
 module.exports={compareEditions,describeOverlap};
