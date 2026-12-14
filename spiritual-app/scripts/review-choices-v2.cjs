@@ -21,7 +21,7 @@ function loadEdition(root='dist'){
     const entry=manifest.catalog[i];
     if(ids.has(o.id)||o.prerequisites.some(id=>!ids.has(id)))throw Error('Invalid progression '+o.id);
     ids.add(o.id);
-    for(const key of ['id','lineIds','passageId','prerequisites','author','ang','order']){
+    for(const key of ['id','lineIds','passageId','prerequisites','author','ang','order','focus']){
       if(!isDeepStrictEqual(o[key],entry[key]))throw Error('Catalog drift '+o.id+' '+key);
     }
     const views=new Set(profiles);
@@ -52,18 +52,52 @@ function loadEdition(root='dist'){
     needed.delete(key);
   }
   if(needed.size||pages.size!==1430)throw Error('Distribution gap');
+  if(!isDeepStrictEqual(manifest.teaching,pack.teaching))throw Error('Distribution inventory differs');
+  const inventory=manifest.teaching?.inventory??manifest.catalog;
+  const canonical=new Map(),lineIds=inventory.flatMap(r=>r.lineIds);
   let ordinal=1;
+  for(let page=1;page<=1430;page++){
+    const text=pages.get(page);
+    if(!text)throw Error('Missing Ang '+page);
+    for(const line of text.split('\n')){
+      const fields=line.split('\t'),id=fields[0];
+      if(ordinal<=lineIds.length&&lineIds[ordinal-1]!==id)throw Error('Displaced inventory at '+id);
+      if(canonical.has(id)||Number(fields[5])!==ordinal++||!fields[8])throw Error('Noncontiguous reader '+id);
+      canonical.set(id,{page,original:fields[8]});
+    }
+  }
+  if(ordinal!==60556||lineIds.length>=ordinal)throw Error('Incomplete source');
+  const source=new Set(lineIds);
   for(const o of pack.objectives){
     const rows=o.lineIds.map(id=>{
-      const page=id.startsWith('jp.')?o.ang:Number(id.split('.')[1]);
-      const row=pages.get(page)?.split('\n').find(s=>s.startsWith(id+'\t'))||
-        (id.startsWith('jp.')?pages.get(page+1)?.split('\n').find(s=>s.startsWith(id+'\t')):null);
-      if(!row)throw Error('Absent line '+id);
-      const fields=row.split('\t');
-      if(Number(fields[5])!==ordinal++)throw Error('Noncontiguous course '+id);
-      return fields[8];
+      if(!source.has(id)||!canonical.has(id))throw Error('Absent line '+id);
+      return canonical.get(id).original;
     });
-    if(rows.join('\n')!==o.quote)throw Error('Changed quotation '+o.id);
+    if(rows.join('\n')!==o.quote||canonical.get(o.lineIds[0]).page!==o.ang)throw Error('Changed quotation or anchor '+o.id);
+  }
+  if(manifest.teaching){
+    const archive=fs.readFileSync(join(root,'archive-2.7.json'));
+    if(sha(archive)!=='fa13f7ef6281f8a565a0516c20ccebde75729d45234924a10396a769c397edd4')throw Error('Unverified 2.7.0 archive');
+    const prior=JSON.parse(archive).objectives;
+    const identity=prior.map(({id,passageId,author,ang,lineIds})=>({id,passageId,author,ang,lineIds}));
+    if(!isDeepStrictEqual(identity,inventory.slice(0,prior.length)))throw Error('Archive inventory changed');
+    const retired=new Set(inventory.map(o=>o.id));
+    for(const o of pack.objectives){
+      for(const id of o.focus.origins)if(!retired.delete(id))throw Error('Identity claimed twice '+id);
+      if(o.focus.archived&&!isDeepStrictEqual(o.variants,prior.find(r=>r.id===o.id)?.variants))throw Error('Mislabelled archive '+o.id);
+      if(!o.focus.context.every(k=>source.has(k))||!isDeepStrictEqual(o.lineIds,o.focus.spans.flat()))
+        throw Error('Missing or foreign source '+o.id);
+    }
+    if(retired.size)throw Error('Unmapped progress');
+    const seed=JSON.parse(fs.readFileSync(join(root,'v2','seed.json')));
+    if(seed.digest!==digest||!isDeepStrictEqual(seed.manifest,manifest))throw Error('Different device manifest');
+    for(let page=1;page<=13;page++)if(seed.pages[page]!==pages.get(page))throw Error('Changed local Ang');
+    const first=['japji.28','japji.mool','japji.time','japji.1.walk','japji.2','japji.3.voices'];
+    if(Object.keys(seed.first).length!==first.length)throw Error('Wrong offline opening');
+    for(const id of first){
+      if(!seed.first[id]||!isDeepStrictEqual(seed.first[id],pack.objectives.find(o=>o.id===id)?.variants))
+        throw Error('Changed offline story '+id);
+    }
   }
   return {pack,manifest,digest,reviewDigest};
 }
@@ -145,7 +179,7 @@ module.exports={loadEdition,measure,inspect,stats,report};
 if(require.main===module){
   const data=loadEdition();
   const book=JSON.parse(fs.readFileSync('curriculum/ledger.json'));
-  const locked=book.courseV2?.published?.find(entry=>entry.version===data.pack.version);
+  const locked=(data.manifest.teaching?book.courseTeaching:book.courseV2)?.published?.find(entry=>entry.version===data.pack.version);
   if(locked&&(locked.sha256!==data.digest||locked.reviewDigest!==data.reviewDigest))throw Error('Published edition changed');
   const audit=report(data);
   fs.writeFileSync('dist/choice-review-v2.json',JSON.stringify(audit,null,2)+'\n');
