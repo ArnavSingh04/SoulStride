@@ -3,7 +3,7 @@
 // Keys identify note content and its exact original witness. Nothing here selects a topic or passage.
 // The second angle helps a continuing conversation avoid repeating itself.
 import {digest} from '../db';
-import {broadTerm,concept,keywords} from './terms';
+import {broadTerm,concept,keywords,reviewConcept} from './terms';
 import type {Locale} from '../../shared/v1';
 import type {Context} from '../retrieve';
 
@@ -401,4 +401,16 @@ export function personalReading(context:Context,locale:Locale,question:string){
   }
   const weight=(words:Set<string>)=>[...focus].filter(key=>words.has(key)).length;
   return weight(other)>weight(main)?second:first;
+}
+
+// A term specific to another reading can slip into a fluent paraphrase.
+// Compare vocabulary only to direct the independent reviewer's attention.
+// No word match can establish a claim or block a genuine paraphrase.
+function ideas(text:string){
+  return keywords(text).map(reviewConcept).filter((key):key is string=>!!key);
+}
+export function checkVocabulary(phrase:string,observation:string){
+  const reading=new Set(ideas(observation));
+  const words=phrase.match(/[\p{L}\p{M}]+/gu)??[];
+  return [...new Set(words.filter(word=>ideas(word).some(key=>!reading.has(key))))].slice(0,5);
 }

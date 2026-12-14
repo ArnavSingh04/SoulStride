@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {catalogue,type Catalogue} from '../guide-v2/catalogue';
-import {observation,personalReading} from '../guide-v2/observations';
+import {checkVocabulary,observation,personalReading} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {assess} from '../guide-v2/validation';
 import {prompt,reviewPrompt,speaker,unpackTool} from '../provider';
@@ -35,10 +35,12 @@ test('384 observations stay with their exact witnesses. They are evidence, never
       const turn={...req,locale};
       const point=observation(entry,locale);
       assert.ok(point);
+      assert.deepEqual(checkVocabulary(point,point),[]);
       assert.equal(observation({...entry,annotation:first.annotation},locale),undefined);
       assert.equal(observation({...entry,citation:first.citation},locale),undefined);
       const next=observation(entry,locale,point);
       assert.ok(next&&point!==next);
+      assert.deepEqual(checkVocabulary(next,next),[]);
       all.add(point);all.add(next);
       const plan=prompt(turn,source);
       const evidence=JSON.parse(plan.messages![0].content![0].text!).evidence;
@@ -240,5 +242,17 @@ test('the teaching on doubt keeps the Guru central, and the resolved attribution
     assert.deepEqual(supplied.evidence.observations,[personalReading(source,locale,question)]);
     assert.match(review.system![0].text!,/extra claim about what need not be done/);
     assert.match(review.system![0].text!,/both respecting a clear statement and clarifying/);
+  }
+});
+
+test('reading review can question imported concepts without treating a synonym as a new idea',()=>{
+  for(const [witness,paraphrase,addition] of [
+    ['Pride puts even a generous act in question.','A generous act can coexist with pride.','anger'],
+    ['याद और ध्यान','चिंतन','करुणा'],
+    ['ਸੇਵਾ ਅਤੇ ਨਿਮਰਤਾ','ਨਿਮਰਤਾ ਨਾਲ ਸੇਵਾ','ਕ੍ਰੋਧ'],
+    ['The focus here is contemplation.','It asks about meditation.','compassion'],
+    ['Compassion and contentment.','A compassionate response.','forgiveness']
+  ]){
+    assert.deepEqual(checkVocabulary(paraphrase+' '+addition,witness),[addition]);
   }
 });

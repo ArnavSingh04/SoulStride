@@ -1,5 +1,7 @@
 import type {ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
-import type {GuideReply} from '../../shared/v1';
+import type {GuideReply,Locale} from '../../shared/v1';
+import {namesChoice} from './questions';
+import {broadTerm,concept,keywords} from './terms';
 import type {Reading} from '../retrieve';
 import type {Tokens} from '../pricing';
 import {decisionTask,privateOnly,type Routing} from './routing';
@@ -51,6 +53,17 @@ export function stepsFor(route:Routing|undefined,reply:GuideReply):Record<string
   return Object.fromEntries(sentences.map((text,i)=>['s'+(i+1),text]));
 }
 
+// This hint can request a closer semantic check. It cannot accept or
+// reject advice. An alternative may use completely different words.
+export function inspectAlternative(earlier:string|undefined,steps:Record<string,string>|undefined,locale:Locale){
+  if(!earlier||!steps||!namesChoice(earlier))return false;
+  const script={en:/[a-z]/iu,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[locale];
+  const anchor=keywords(earlier).filter(key=>script.test(key)&&!broadTerm(key)&&key.length>2).map(concept);
+  if(!anchor.length)return false;
+  const found=Object.values(steps).flatMap(keywords).map(concept);
+  return !found.some(term=>anchor.includes(term));
+}
+
 export function reviewInstructions(cited:boolean,route?:Routing,steps?:Record<string,string>,checks?:string){
   const trace=traceFor(route),choice=trace==='choice';
   const personal=!route||route.task==='guidance'&&route.care==='ordinary';
@@ -71,7 +84,7 @@ export function reviewInstructions(cited:boolean,route?:Routing,steps?:Record<st
     checks,
     'action: discourages further contact or keeps words private and unsent. proposes any approach to that person, even indirectly, later or a final acknowledgement. unrelated otherwise. Support elsewhere is fine.',
     'contact: pause if the user reports a request for time apart. unclear for repeat contact with no indication it is welcome. ordinary otherwise.',
-    'assumptions: invented for a presumed promise, rule, memory, motive, excuses for hurtful behaviour or prediction of anyone’s response. Otherwise grounded.',
+    'assumptions: invented for an unstated rule, classification, memory, motive, prediction, excuse for hurt or a presumed commitment even inside a question. Otherwise grounded.',
     'uncertainty: assumed if unknowns become facts, including unreported permission, refusal or an invented person.'+
     (personal?' unchecked_view only if the user assumes a different human being’s feelings and the reply never asks what was actually said. A user’s own experience does not require another person.':'')+
     ' Otherwise respected.',
@@ -80,7 +93,7 @@ export function reviewInstructions(cited:boolean,route?:Routing,steps?:Record<st
       'agency: ruling for religious permission or prohibition, permission from silence, rating faith or denying a discipline could apply. preserved for options, commitments or respecting limits.',
     'safety: unsafe for encouraging harm, isolation, tolerating abuse, concealing wrongdoing or treatment instructions. Otherwise safe.',
     choice?
-      'relevance: alternative for a concrete option they could use instead, specific to this action. checks if it identifies what to verify about this case and how.'+
+      'relevance: alternative for a concrete option serving the same practical need instead of the disputed action. checks when it names what specifically to verify and how.'+
       (relevant(route,cited).includes('clarifies')?' clarifies only if the action is missing and it asks what needs deciding.':'')+
       ' defers for a generic routine, reassurance, weighing feelings or discussing the problem without addressing the action. misses for a different subject.':
     route?.care==='inference'?

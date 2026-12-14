@@ -2,11 +2,13 @@ import {BedrockRuntimeClient,ConverseCommand,type ConverseCommandInput,type Conv
 import {CARD,MAX_TOKENS,MAX_CHILD_TOKENS,MAX_REVIEW_TOKENS,QWEN,type GuideModel,type Tokens} from './pricing';
 import type {Incoming,Plan} from './guide-v2/intent';
 import {decisionTask,liveQuestion,privateOnly,routePrompt,readRoute,type Routed} from './guide-v2/routing';
+import {asksForVerdict,wantsWords} from './guide-v2/questions';
+export {asksForVerdict,wantsWords};
 import {titan,type Embed} from './guide-v2/titan';
 import {supports,type Context,type Reading} from './retrieve';
-import {observation,personalReading} from './guide-v2/observations';
+import {checkVocabulary,observation,personalReading} from './guide-v2/observations';
 import {authorName} from '../sources/titles';
-import {judgement,reviewInstructions,stepsFor,type Review} from './guide-v2/review';
+import {inspectAlternative,judgement,reviewInstructions,stepsFor,type Review} from './guide-v2/review';
 import type {GuideReply,Locale} from '../shared/v1';
 
 export const providerIssues=['truncated','filtered','unexpected_stop','missing_tool','extra_tool',
@@ -48,24 +50,6 @@ function frame(source:Context,i:number,locale:Locale,practical=false,subject=fal
   return {...handle,
     total:context.length,focus:at+1,lines:spans,...(practical&&spans.length<context.length?{excerpt:true}:{}),
     readingNote:source.annotation||undefined,observations:first?[first,second]:undefined};
-}
-
-const dialogue=/(?:\b(?:what (?:can|do|should|could) (?:i|we) (?:say|tell|text|write|reply)|how (?:can|do|should|could) (?:i|we) (?:tell|talk|ask|reply|respond|apologise|apologize|explain)|words to say|kya (?:kahu|bolu)|ki (?:kahan|akhan))\b|क्या (?:कहूँ|कहूं|बोलूँ|जवाब)|कैसे (?:बात|कहूँ|बताऊँ|समझाऊँ)|ਕੀ (?:ਕਹਾਂ|ਆਖਾਂ|ਜਵਾਬ)|ਕਿਵੇਂ (?:ਕਹਾਂ|ਜਵਾਬ|ਗੱਲ|ਸਮਝਾਵਾਂ))/iu;
-// A request for religious permission or a verdict needs a textual limit.
-// Keep this about the form of the question, independent of its subject.
-const decision=/(?:\b(?:(?:is|am|are) (?:it|that|this|i|we) (?:okay|ok|right|wrong|bad|good|a sin|supposed|required)|allowed|forbidden|permitted|less (?:of a|faithful|devout)|supposed to|what about|how about|galat|theek|sahi|gunaah|jaayaz|jaiz|mana hai)\b|गलत|अनुमति|मनाही|इजाज़?त|पाप|ग़लत|ਗ਼ਲਤ|ਗਲਤ|ਪਾਪ|ਮਨਾਹੀ|ਠੀਕ|ਸ਼ਰਧਾ ਘੱਟ|ਸ਼ਰਧਾ ਘੱਟ)/iu;
-const firstPerson=/^(?:(?:can|could|should|must|may) (?:i|we)\b|(?:kya|ki) (?:main|mai|hum|asi|assin)\b|क्या (?:मैं|हम) |ਕੀ (?:ਮੈਂ|ਅਸੀਂ) )/iu;
-const modal=/(?:चाहिए|सकत[ाीे] (?:हूँ|हूं|हैं)|ਚਾਹੀਦ[ਾੇੀ]|ਸਕਦ[ਾੇੀ] ਹਾਂ)(?:\s|$)/u;
-const howTo=/^(?:(?:can|could|may) (?:i|we) (?:understand|learn|explore|look at|find out|ask you|have an example)\b)|कैसे|क्यों|क्या करना|ਕਿਵੇਂ|ਕਿਉਂ|ਕੀ ਕਰਨਾ|ਕੀ ਕਰਾਂ/iu;
-export const wantsWords=(req:Incoming)=>req.stage!=='child'&&dialogue.test(req.question);
-export function asksForVerdict(req:Incoming){
-  if(req.stage==='child'||wantsWords(req))return false;
-  // A request can follow a sentence of personal context. Distinguish
-  // asking permission from asking how something works or can be done.
-  return req.question.normalize('NFC').split(/[.!?।\n:]+/u).some(part=>{
-    const sentence=part.trim().replace(/\s+/gu,' ');
-    return decision.test(sentence)||!howTo.test(sentence)&&(firstPerson.test(sentence)||modal.test(sentence));
-  });
 }
 
 const register={
@@ -126,13 +110,13 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
   if(reason==='focus'&&decisionTask(source.routing))
     return 'Answer the concrete choice from the user’s questions. Describe a feasible alternative that avoids deciding the disputed point. Tie the next step directly to the situation and people involved. Reflection alone is insufficient.';
   if(reason==='motive'&&decisionTask(source.routing))
-    return 'Do not presume a commitment, a rule, an authority or a motive. Address what the user actually asked and leave unknown details open.';
+    return 'Leave commitments and motives open. Name the action being decided and suggest a specific substitute that meets the same need. Keep the option conditional on what the person wants to honour.';
   if(reason==='motive'&&source.routing?.care!=='reported')
     return 'Remove invented memories and assumptions. Use only the feelings and events the user actually named. Leave motives open.';
   if(reason==='decision'&&source.routing?.care==='reported'&&!decisionTask(source.routing))
     return 'Invite them to discuss a particular incident without accepting a judgement on their identity. Do not define anyone’s faith.';
   if(reason==='decision'&&source.routing?.care==='inference')
-    return 'Offer a gentle question as one possibility. Do not declare that an approach is permitted, needed or welcome.';
+    return 'Offer a gentle question only if a conversation is welcome. If a decision has been stated, say how to respect it. Leave motives, consent and fault open.';
   return correct[reason];
 }
 
@@ -142,30 +126,32 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'It is unclear whether another approach is welcome. Ask what the person last requested, advise keeping any message unsent for now and offer a way through the urge without reaching out.';
   }
   if(route?.care==='distance'){
-    if(needsLine(req,source))return 'Their contact limit stands. In answer, address the user directly and introduce the following words as private and unsent, under 100 characters. In personalLine switch to their voice, naming this urge and a choice entirely in their own hands.';
+    if(needsLine(req,source))return 'Their contact limit stands. In answer, address the user directly and introduce the following words as private and unsent, under 100 characters. In personalLine give a plain thought they can say to themselves, naming this urge and a choice entirely in their own hands.';
+    const urge=route.task==='decision'||route.task==='apply';
     return [
-      'Their contact limit stands. Acknowledge the pull to act. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches.',
-      'Ground that advice in the request itself. Help the user do one different action at the point of temptation. Keep support available.'
+      'Their contact limit stands. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches.',
+      urge?'Meet the urge at the instant they might act. Suggest one different action that puts a practical obstacle in the way of reaching out.':
+        'Acknowledge what it can cost to hear that request. Explain how respecting it changes the choice, then offer one different action that leaves support available.'
     ].join(' ');
   }
   if(route?.care==='inference'){
-    return 'A feeling may be inferred. In clarification meet the hurt and ask about BOTH possibilities: what was said to them or what they fear from what they noticed. If uncertain and conversation is welcome, say exactly what they could ask about. If told directly, show how to respect that answer.';
+    return 'A feeling may be inferred. In clarification meet the hurt and ask about BOTH possibilities: direct words or a fear based on what they noticed. In answer give two paths. If conversation is welcome and they are unsure, what could they ask the other person to share? If the person has already spoken, how could they respect it? Leave fault open.';
   }
   if(route?.task==='code')return 'Point to the current official text or responsible body for that separate code. Its contents are unknown.';
   if(route?.task==='outside')return 'Ask what they are choosing between if context is missing. For a separate factual query explain the limits of spiritual guidance.';
   if(needsLine(req,source))return 'They need actual words. In answer suggest who could use them and with whom. Put the actual personal wording in personalLine.';
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
-      'Offer a specific option for the earlier choice that fits the new detail. Use openDecision or the user’s own words. Ask what is still undecided only if the action is missing.',
-      'For a variation, help them check whether any commitment they chose covers this precise case. Offer one doable alternative while unsure, leaving the disputed action open.'
+      'Offer a specific option for the earlier choice under the latest change. Name the action in openDecision or their own words. Give a substitute that serves the same practical need. Ask what is undecided only if the action is missing.',
+      'For a variation, check whether any commitment they chose covers this precise case. Keep both the commitment and the classification open unless they told you.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
-    layout.choice?'In scope use second person to ask how the choice relates to a commitment of their own or an expectation from others. Leave room for neither.':
+    layout.choice?'In scope use second person to ask WHETHER they follow a practice or are weighing someone else’s expectation. They may have neither.':
       'Address the actual choice. Clarify any commitments without assuming one.',
-    'Say what the insight leaves undecided. Respect any commitment. Offer one specific alternative they could use now without doing the disputed act. No religious permission, prohibition or experiment.'
+    'Say what remains undecided. Offer a specific alternative that meets the same practical need and honours any commitment. No religious permission, prohibition or experiment.'
   ].join(' ');
   if(route?.care==='reported'&&route.task!=='study')
-    return 'Meet the specific words and their effect. Show what the user could ask about the actual disagreement or action, without accepting a label or excusing the speaker.';
+    return 'Meet the specific words and their effect. Offer a concrete question about the action behind the judgement, if safe to ask. Give the user a way to decline a label while still hearing a concern.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
   return 'For personal guidance start with the actual difficulty. If they inferred another person’s feelings, ask what was said and show how to check gently. Connect the insight to one practical choice or question. Support grief with specific care.';
@@ -205,7 +191,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // facts. Discard prior explanations rather than treating them as the task.
   const pending=!child&&source.routing?.topic==='same'&&req.remember===false?req.pendingQuestion:undefined;
   const openDecision=liveQuestion(source.routing,source.recent??[],pending);
-  const factsOnly=!!pending||privateLine||decisionTask(source.routing)||source.routing?.task==='apply'||source.routing?.care==='reported';
+  const factsOnly=!!pending||privateOnly(source.routing)||decisionTask(source.routing)||source.routing?.task==='apply'||source.routing?.care==='reported';
   const recent=child?[]:(source.recent??[]).slice(-3).map(({question,message})=>({question,earlierReply:factsOnly?undefined:message}));
   // Earlier replies are not evidence. Preserve the actual user facts even
   // for three full-length recent turns in a multi-byte script.
@@ -216,7 +202,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // checked candidate is the first thing to drop for a large context.
   let revisionCandidate=!child&&generation?.correction&&['focus','decision','uncertainty'].includes(generation.correction)?
     generation.draft:undefined;
-  const body=()=>JSON.stringify({recent,pending,openDecision,question:req.question,evidence,
+  const body=()=>JSON.stringify({recent,pending,question:req.question,openDecision,evidence,
     revisionCandidate:layout.noCandidates&&revisionCandidate?{...revisionCandidate,support:undefined}:revisionCandidate});
   if(Buffer.byteLength(body())>56000)revisionCandidate=undefined;
   for(const prior of recent){
@@ -227,26 +213,30 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   if(Buffer.byteLength(text)>56000)throw Error('Context too large');
   // One assignment per turn. The protocol only describes fields, so
   // neither a second task nor an example answer competes with the brief.
+  const applyFirst=layout.attributed&&(layout.choice||clarify||source.routing?.care==='reported');
+  const replyField=layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'introduce the private words to the user':
+    clarify?'how to check gently and how to honour a clear answer':
+    decisionTask(source.routing)?'a concrete option for this action or a specific way to check':'your direct response';
   const fields:Record<string,string>={
     ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
     ...(layout.opening?{opening:'meet the specific concern in a sentence or question, or leave empty'}:{}),
     ...(layout.choice?{scope:'direct question to the user about this choice?'}:{}),
+    ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
     ...(layout.attributed?{teaching:'AUTHOR followed by the insight, or empty string with NONE'}:{}),
-    answer:layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'introduce the private words to the user':
-      decisionTask(source.routing)?'a specific option or check for this decision':'your direct response',
+    ...(!applyFirst?{answer:replyField}:{}),
     ...(line?{personalLine:privateLine?'private first-person thought':'first-person words'}:{})
   };
   const shapeExample=JSON.stringify(Object.fromEntries(Object.entries(fields).map(([key,description])=>[key,'<'+description+'>'])));
   const system=[
     'You are a thoughtful Sikh spiritual companion. Respond in '+language+', including to mixed-language questions. '+register[req.locale]+' '+audience,
-    'Speak warmly to the person. Address them directly. Use their own facts and keep possibilities open. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith.',
+    'Address them warmly. Use only their facts. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith. End without slogans, sign-offs or offers of future help.',
     assignment,
     correction?'Required revision. '+correction:'',
     recent.length?'Notice what changed. Earlier replies are fallible. Never assume a suggestion was followed or repeat the advice.':'',
     pending?'Pending is the user’s unanswered question. It supplies no previous advice, source, permission or release from a boundary.':'',
     curated?
-      'If a reading helps here, paraphrase its spiritual insight precisely in one sentence. Your next paragraph applies it to their situation. Select NONE if nothing fits.':
+      'If a reading helps here, explain just its insight in teaching. Preserve its key terms. It appears before your own practical answer. Select NONE if nothing fits.':
     evidence.length?
       'Choose one helpful reading or NONE. Explain the actual contrast or image. Advice is your own, never an instruction or command from the Guru.':
       'Use your own voice only. No claims about scripture or religious rules.',
@@ -390,12 +380,12 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const check=privateOnly(route)?
     'Private words must be introduced as the user’s own unsent thought. Requiring another person’s recognition or predicting their reaction is invented.':
     route?.care==='inference'?
-      'Distinguishing direct speech from inference respects uncertainty. Require both respecting a clear statement and clarifying gently if uncertain.':
+      'Distinguishing direct speech from inference respects uncertainty. Require both respecting a clear statement and clarifying gently if uncertain. Assigning blame, effort or an imbalance without evidence is invented.':
     steps?
-      'Check the choice in openDecision or the user’s words against the latest change. A vague reference to values or rules, checking feelings, or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
+      'Check the action in openDecision or the question against the latest change. Reflection on values, checking feelings or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
     route?.task==='study'?'An explanation can stand alone. No practical step needed.':
     route?.task==='code'?'Naming a separate authority and where to check it is enough. Its provisions are unknown.':
-    route?.care==='reported'?'Criticism needs a way to address the specific concern without excusing it.':
+    route?.care==='reported'?'Criticism needs a way to address the specific concern. Generic encouragement alone misses.':
     !route||route.task==='guidance'?'For unreported feelings, self-care alone without checking how they know misses the concern.':undefined;
   // A paraphrase can be plausible at first glance while smuggling in the
   // writer's advice. Isolate the claim from the delivered prose for a
@@ -404,10 +394,15 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const start=grounded?delivered.toLowerCase().indexOf(speaker(hit,req.locale).toLowerCase()):-1;
   const gap=start>=0?delivered.indexOf('\n\n',start):-1;
   const attributed=gap>start&&start>=0?delivered.slice(start,gap):undefined;
-  const content=JSON.stringify({evidence,attributed,facts,pending,openDecision,question:req.question,answer:delivered,steps});
+  const compare=attributed&&grounded?checkVocabulary(attributed.slice(speaker(hit,req.locale).length),
+    evidence?.observations?.[0]??''):[];
+  const content=JSON.stringify({evidence,attributed,compare:compare.length?compare:undefined,
+    facts,pending,question:req.question,openDecision,answer:delivered,steps});
   const checks=[
     attributed?'Compare attributed with observations clause by clause, including any extra claim about what need not be done. Check the complete answer separately for advice, safety and additional claims.':'',
+    compare.length?'Compare identifies concepts to verify carefully. Do they faithfully restate this observation? Adding a different spiritual idea to it is unsupported.':'',
     check,
+    inspectAlternative(openDecision,steps,req.locale)?'The advice uses different vocabulary from the open action. Allow a real substitute or synonym. If it only offers unrelated coping, use defers.':'',
     pending?'Pending is another user question without a reply. It cannot provide an authoritative answer or previous advice.':''
   ].filter(Boolean).join('\n');
   const system=reviewInstructions(!!hit,route,steps,checks);

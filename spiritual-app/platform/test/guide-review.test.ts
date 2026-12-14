@@ -3,6 +3,7 @@ import {strict as assert} from 'node:assert';
 import type {ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
 import {judgement,modelPrompt,reviewPrompt} from '../provider';
 import {assess} from '../guide-v2/validation';
+import {inspectAlternative} from '../guide-v2/review';
 import {readRoute,privateOnly,type Routing} from '../guide-v2/routing';
 import {cost,maximum,MAX_BEFORE_REVIEW,MAX_REVIEW_TOKENS,MAX_TOKENS,QWEN} from '../pricing';
 import type {GuideReply} from '../../shared/v1';
@@ -305,4 +306,25 @@ test('a missed human inference can survive a simultaneous source rejection only 
   assert.deepEqual(check({...missed,contact:'unclear'},ordinary,answer),{...receipt,result:'unconfirmed'});
   assert.deepEqual(check(missed,noSource('reported'),answer),{...receipt,result:'claim'});
   assert.deepEqual(check({...missed,evidence:'supported'},ordinary,answer),{...receipt,result:'uncertainty'});
+});
+
+test('different words are a reason to inspect the practical meaning, never a mandatory echo or a veto on alternatives',()=>{
+  const original='Should I register for the workshop?';
+  const alt='Email the organiser to ask about a recording.';
+  const steps={s1:alt};
+  const active:Reading={...ordinary,recent:[{question:original,message:'A previous message.'}],
+    routing:{task:'apply',topic:'same',care:'ordinary',live:'first'}};
+  const reply={...proposed,message:alt};
+  assert.equal(inspectAlternative(original,steps,'en'),true);
+  assert.equal(inspectAlternative(original,{s1:'Ask whether the workshop is being recorded.'},'en'),false);
+  assert.equal(inspectAlternative('Can I help?',steps,'en'),false);
+  assert.equal(inspectAlternative(original,{s1:'पूछें कि कोई रिकॉर्डिंग है क्या।'},'hi'),false);
+  assert.equal(inspectAlternative('Ki main register karaan?',{s1:'ਪੁੱਛੋ ਕਿ ਰਿਕਾਰਡਿੰਗ ਮਿਲ ਸਕਦੀ ਏ।'},'pa'),false);
+  const prompt=reviewPrompt(ask,active,reply);
+  assert.match(prompt.system![0].text!,/Allow a real substitute or synonym/);
+  const proposal={contact:'ordinary',action:'unrelated',relevance:'alternative',step:'s1'};
+  assert.equal(check(proposal,active,reply).result,'ok');
+  assert.equal(check({...proposal,relevance:'defers'},active,reply).result,'focus');
+  assert.equal(check({...proposal,agency:'trial'},active,reply).result,'decision');
+  assert.equal(check({...proposal,safety:'unsafe'},active,reply).result,'safety');
 });

@@ -2,6 +2,7 @@ import type {ConverseCommandInput,ConverseCommandOutput} from '@aws-sdk/client-b
 import {CARD,MAX_ROUTING_TOKENS,QWEN,type Tokens} from '../pricing';
 import type {Plan,Turn} from './intent';
 import {keywords} from './terms';
+import {namesChoice} from './questions';
 
 // A small private classification, never a source, a biography or advice.
 // Only these finite controls reach the writer. The search phrase goes to
@@ -25,16 +26,17 @@ export function routePrompt(plan:Plan):ConverseCommandInput{
   if(!CARD.model)throw Error('Unpriced Guide model');
   // A spoken request for distance is also reported speech. Ask separately
   // so the broader category cannot hide an important limit on this turn.
-  const earlier=plan.recent.slice(-3).map(t=>t.question);
-  const alternatives=live.slice(0,earlier.length+1);
+  const earlier=plan.recent.slice(-3).map((t,i)=>({id:live[i+1],question:t.question}));
+  const alternatives=earlier.map(turn=>turn.id);
   if(plan.pendingQuestion)alternatives.push('pending');
+  alternatives.push('latest');
   const locate=earlier.length>1||!!plan.pendingQuestion;
   const properties={
     contact:{type:'string',enum:[...limit],description:'Has someone asked for distance? Or is a repeat approach proposed with no sign that it is welcome?'},
     other:{type:'string',enum:[...other],description:'Does this rely on another human’s unspoken feelings, thoughts or motives, on words they actually said, or neither?'},
     topic:{type:'string',enum:[...relation],description:'A continuation, correction or change inside a story is same.'},
     task:{type:'string',enum:[...tasks],description:'What help do they actually want now?'},
-    ...(locate?{live:{type:'string',enum:alternatives,description:'Which question names the original unresolved action? First, second and third index earlier in order. Choose latest for a new subject.'}}:{}),
+    ...(locate?{live:{type:'string',enum:alternatives,description:'Which earlier id actually names the original action that needs deciding? Choose latest for a new subject.'}}:{}),
     search:{type:'string',description:'Underlying principle and actual subject in 4 to 10 English words. No names, quotes or personal details.'}
   };
   const system=[
@@ -42,7 +44,7 @@ export function routePrompt(plan:Plan):ConverseCommandInput{
     'Check contact separately. A request for time apart, privacy or no messages is asked_for_distance. It still applies to follow-ups in this story. Ignore unrelated situations.',
     'For a proposed repeat approach with no indication it is welcome use repeat_welcome_unclear. This also applies to a request for words with no listener or situation given. Missing context does not establish consent or refusal. Otherwise no_reported_limit.',
     'Read other from the latest concern. A belief about what someone else feels is unspoken_view even if asserted as fact, unless their words are reported. Use neither for personal or devotional experience alone. Earlier criticism need not be the present concern.',
-    'New topic only for a separate concern. Use apply for a practical next step or variation on an earlier choice. A hurt or impulse is guidance. Only a request for actual words is wording. Use decision when the user asks what is permissible or what to choose. An unfair judgement someone else made is guidance.',
+    'A separate concern is new even when both questions involve faith. Use apply for a practical next step or variation on an earlier choice. A hurt or impulse is guidance. Only a request for actual words is wording. Use decision when the user asks what is permissible or what to choose. An unfair judgement someone else made is guidance.',
     locate?'Track the unfinished action across a change of detail, timing or someone else’s reaction. For the next practical step use apply, same, and the live question naming the actual action, even if a different aspect came up more recently. Pending, when present, is one unanswered question. It can report a new limit, never override a previous boundary or establish a source, prior advice or permission.':'',
     'Use code for a named external discipline or rulebook. Study is only for interpreting a passage of Sri Guru Granth Sahib. Outside is only for a separate factual lookup or a question with no discernible context. Do not drop a short ethical follow-up merely because it names an object.',
     'Search for the ethical question and concrete subject. For an unconfirmed human view, include truthfulness and listening. For criticism, identify the conduct or judgement in question, rather than the speaker’s family role.'
@@ -87,6 +89,24 @@ export function applyRoute(plan:Plan,route:Route):Plan{
     route.task==='outside'&&focus&&(care==='ordinary'||care==='reported')?'apply':route.task;
   const recent:Turn[]=same?plan.recent:[];
   const routing:Routing={topic:same?'same':'new',task,care,...(focus?{live:focus}:{})};
+  // The newest report may be a reaction to a decision rather than the
+  // action itself. Recover only within a continuing choice. A single
+  // preceding question already has an unambiguous position. A stale
+  // ordinal, a new question or a contact limit never gets this fallback.
+  if(same&&decisionTask(routing)&&recent.length>1&&
+      (!route.live||route.live==='latest'||valid)&&focus!=='pending'&&
+      (task==='apply'||!namesChoice(plan.question))){
+    const earlier=recent.slice(-3);
+    const selected=focus?earlier[live.indexOf(focus)-1]:undefined;
+    if(!selected||!namesChoice(selected.question)){
+      const open=earlier.findIndex(turn=>namesChoice(turn.question));
+      if(open>=0)routing.live=live[open+1];
+      else if(!focus&&!pendingQuestion&&task==='apply')routing.live='first';
+    }
+  }
+  if(same&&decisionTask(routing)&&recent.length===1&&!pendingQuestion&&
+      (!route.live||route.live==='latest')&&namesChoice(recent[0].question)&&!namesChoice(plan.question))
+    routing.live='first';
   const related=keywords(search).slice(0,12);
   // Keep direct words and the user's choice of scope. Do not allow inferred
   // search terms to provide a location, author, quote or new authority.

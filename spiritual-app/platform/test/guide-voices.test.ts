@@ -192,7 +192,7 @@ test('a decision opening is a question for the user, never a summary or their ow
     const prompt=modelPrompt(request,context,QWEN);
     const instructions=prompt.system![0].text!;
     const fields=JSON.parse(instructions.split('\n').at(-1)!);
-    assert.deepEqual(Object.keys(fields),['scope','support','teaching','answer']);
+    assert.deepEqual(Object.keys(fields),['scope','answer','support','teaching']);
     assert.ok(Object.values(fields).every(value=>typeof value==='string'&&/^<[^<>]+>$/u.test(value)));
     assert.ok(!instructions.includes(echo));
     assert.ok(!instructions.includes('additionalProperties'));

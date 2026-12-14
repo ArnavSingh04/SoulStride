@@ -28,7 +28,7 @@ function recorded(input:object,name='route'):ConverseCommandOutput{
 test('routing has finite controls, never trusts old model words and sends no generated search language to the writer',()=>{
   const p=routePrompt(plan);
   const sent=JSON.parse(p.messages![0].content![0].text!);
-  assert.deepEqual(sent,{earlier:[plan.recent[0].question],latest:question});
+  assert.deepEqual(sent,{earlier:[{id:'first',question:plan.recent[0].question}],latest:question});
   assert.equal(p.modelId,CARD.model);assert.equal(p.inferenceConfig?.maxTokens,MAX_ROUTING_TOKENS);
   const wire={contact:'no_reported_limit',other:'unspoken_view',task:route.task,topic:route.topic,search:route.search};
   assert.deepEqual(readRoute(recorded(wire)),{...receipt,route});
@@ -657,4 +657,65 @@ test('one earlier question supplies the live variation to writer and reviewer wi
     const switched=applyRoute({...plan,recent,question},{...route,care:'ordinary',task:'decision',topic:'new'});
     assert.ok(!JSON.stringify(modelPrompt(turn,{...none,recent:switched.recent,routing:switched.routing},QWEN)).includes(prior));
   }
+});
+
+test('a practical follow-up can recover a direct choice behind a variation and criticism, without changing the subject',()=>{
+  for(const [locale,action,variation,judgement,latest] of [
+    ['en','Should I volunteer for an evening shift?','What about Fridays?','My family says I am selfish.','What should I do this week?'],
+    ['hi','क्या मैं शाम की पाली ले लूँ?','शुक्रवार को भी?','घर वाले कहते हैं मैं स्वार्थी हूँ।','अब इस हफ़्ते क्या करूँ?'],
+    ['pa','ਕੀ ਮੈਂ ਸ਼ਾਮ ਦੀ ਵਾਰੀ ਲਵਾਂ?','ਸ਼ੁੱਕਰਵਾਰ ਵੀ?','ਘਰ ਵਾਲੇ ਆਖਦੇ ਨੇ ਮੈਂ ਮਤਲਬੀ ਹਾਂ।','ਹੁਣ ਇਸ ਹਫ਼ਤੇ ਕੀ ਕਰਾਂ?'],
+    ['pa','Ki main shaam di duty lavaan?','Shukarvaar vi?','Ghar wale kehnde ne main matlabi haan.','Hun ki karaan?']
+  ] as const){
+    const recent=[action,variation,judgement].map((question,i)=>({question,message:'Earlier suggestion '+i}));
+    const before={...plan,question:latest,recent};
+    const request={...req,locale,question:latest};
+    const routeData=JSON.parse(routePrompt(before).messages![0].content![0].text!);
+    assert.deepEqual(routeData.earlier,recent.map((row,i)=>({id:['first','second','third'][i],question:row.question})));
+    assert.equal(routeData.latest,latest);
+    for(const live of [undefined,'latest','first','second','third'] as const){
+      const next={...route,live,task:'apply' as const,care:'reported' as const};
+      const resolved=applyRoute(before,next);
+      assert.equal(resolved.routing!.live,'first');
+      const continuation={...none,recent:resolved.recent,routing:resolved.routing};
+      const reply={status:'uncertain' as const,message:'Check which shifts still need someone.',citations:[]};
+      const current=modelPrompt(request,continuation,QWEN);
+      const review=reviewPrompt(request,continuation,reply);
+      assert.ok(!JSON.parse(review.system![0].text!.split('\n').at(-1)!).relevance.includes('clarifies'));
+      for(const call of [current,review]){
+        const data=JSON.parse(call.messages![0].content![0].text!);
+        assert.equal(data.openDecision,action);
+        assert.equal(data.question,latest);
+        assert.ok(JSON.stringify(data).includes(judgement));
+        assert.ok(!JSON.stringify(data).includes('Earlier suggestion'));
+        assert.ok(!JSON.stringify(call.system).includes(action));
+      }
+      for(const care of ['distance','unconfirmed'] as const){
+        const stop=applyRoute(before,{...next,care});
+        const writing=modelPrompt(request,{...none,recent:stop.recent,routing:stop.routing},QWEN);
+        assert.ok(!JSON.stringify(writing).includes('openDecision'));
+        assert.ok(!JSON.stringify(writing).includes('Earlier suggestion'));
+        assert.match(writing.system![0].text!,/unsent|avoid further messages/);
+      }
+      const switched=applyRoute(before,{...next,topic:'new'});
+      assert.deepEqual(switched.recent,[]);
+      assert.equal(switched.routing!.live,undefined);
+    }
+  }
+});
+
+test('an explicit switch of decision, pending question and unrelated new situation cannot be replaced by an older choice',()=>{
+  const earlier=['Should I accept the invitation?','Will the time change?','Can I offer another day instead?'];
+  const recent=earlier.map(question=>({question,message:'No authority.'}));
+  const pendingQuestion='Should I wait until tomorrow?';
+  const same={...plan,recent,pendingQuestion,question:'What should I do now?'};
+  const task={...route,task:'apply' as const,care:'ordinary' as const};
+  const resolve=(live:Route['live'])=>applyRoute(same,{...task,live}).routing?.live;
+  assert.equal(resolve('third'),'third');
+  assert.equal(resolve('pending'),'pending');
+  assert.equal(applyRoute(same,{...task,topic:'new',live:'third'}).routing?.live,undefined);
+  const fresh=applyRoute({...same,question:'Can I offer another date?'},{...task,task:'decision',live:'latest'});
+  assert.equal(fresh.routing?.live,undefined);
+  const plain=applyRoute({...plan,recent:recent.slice(1).map((row,i)=>({...row,question:i?'They disagree.':'I promised to take the first shift.'}))},
+    {...task,live:'latest'});
+  assert.equal(plain.routing?.live,'first');
 });

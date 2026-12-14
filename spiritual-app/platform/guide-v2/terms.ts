@@ -105,6 +105,25 @@ for(const family of [
 }
 export const concept=(key:string)=>equivalent.get(key)??key;
 
+// Additional equivalents for reading a proposed paraphrase. Kept apart
+// from the query lexicon above so they cannot change search rankings.
+const reviewConcepts=new Map(equivalent);
+for(const root of equivalent.values())reviewConcepts.set(root,root);
+for(const family of [
+  'compassion mercy दया करुणा ਦਇਆ ਦਯਾ ਕਰੁਣਾ',
+  'contentment संतोष ਸਬਰ ਸੰਤੋਖ', 'forgive forgiveness क्षमा माफ़ी ਖਿਮਾ ਮਾਫ਼ੀ',
+  'gratitude कृतज्ञता शुक्र ਸ਼ੁਕਰ ਸ਼ੁਕਰਾਨਾ', 'humility नम्रता विनम्रता ਨਿਮਰਤਾ',
+  'anger क्रोध गुस्सा ਗੁੱਸਾ ਕ੍ਰੋਧ', 'pride अहंकार घमंड ਹੰਕਾਰ ਘੁਮੰਡ',
+  'praise स्तुति सिफ़त महिमा ਸਿਫ਼ਤ ਉਸਤਤ', 'service सेवा ਸੇਵਾ',
+  'meditate meditation contemplation चिंतन ध्यान मनन ਚਿੰਤਨ ਧਿਆਨ ਮਨਨ',
+  'devotion भक्ति ਭਗਤੀ', 'selfless निस्वार्थ निष्काम ਨਿਸ਼ਕਾਮ',
+  'grace blessing कृपा मेहर ਮਿਹਰ ਕਿਰਪਾ', 'generosity उदारता ਖੁੱਲ੍ਹਦਿਲੀ'
+]){
+  const [root,...aliases]=terms(family);
+  for(const term of [root,...aliases])reviewConcepts.set(term,root);
+}
+export const reviewConcept=(key:string)=>reviewConcepts.get(key);
+
 // People often describe a death indirectly. A word such as "mother" can
 // also be a metaphor or a form of address. It is not evidence of loss on
 // its own. For ambiguous partings look for sorrow, never presume a death.
