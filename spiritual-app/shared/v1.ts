@@ -26,9 +26,14 @@ export type Option = {id:string; text:string; feedback:string; conceptId?:string
 export interface Exercise {
   id:string; kind:'words'|'application'|'recall'|'reading'; prompt:string;
   options:Option[]; correctId:string;
+  // The teaching player can introduce a new fact between decisions.
+  situation?:string;
 }
 export interface Variant {
   locale:Locale; stage:Stage; title:string; scene:string; explanation:string;
+  // Private reflection lives on the story screen. It has no answer key.
+  pause?:{prompt:string;choices:{text:string;response:string}[]};
+  beforeReading?:boolean;
   glossary?:{conceptId:string;term:string;meaning:string}[];
   goal:string; misconception:string; exercises:Exercise[]; recall:Exercise; reflection:string;
 }

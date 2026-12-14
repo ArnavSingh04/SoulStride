@@ -6,7 +6,7 @@ import type { Exercise, Objective, Variant } from '../shared/v1';
 import { randomInt } from 'node:crypto';
 import { corpus as archiveSource } from '../sources';
 import { courseCorpus } from './v2/extended';
-import { revise } from './revision';
+import { compile } from './life/compile';
 import type { LessonVariant } from './v2/author';
 import { pack } from '../mobile/content';
 import { validateObjectives } from './validate';
@@ -14,8 +14,9 @@ import { validateObjectives } from './validate';
 const archive=process.argv.includes('--archive');
 const blind=process.argv.includes('--blind');
 const corpus=archive?archiveSource:courseCorpus();
-const all=archive?pack.objectives:revise(pack.objectives);
-const issues=validateObjectives(all,corpus.lines,corpus.passages);
+const current=archive?undefined:compile();
+const all=current?.objectives??pack.objectives;
+const issues=validateObjectives(all,corpus.lines,corpus.passages,current?new Map(current.objectives.map(o=>[o.id,o.focus])):undefined);
 const labels = {child:'Independent reader', teen:'Teen', young:'Young adult', adult:'Work and care'};
 const languages = {en:'English', hi:'हिन्दी', pa:'ਪੰਜਾਬੀ'};
 const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;')
@@ -23,16 +24,17 @@ const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;')
 const group=(title:string,body:string)=>'<h4 lang="en">'+title+'</h4><p>'+esc(body)+'</p>';
 
 function exercise(q:Exercise){
+  const situation=q.situation?group('What happens next',q.situation):'';
   if(blind){
     const choices=q.options.map(o=>esc(o.text));
     for(let i=choices.length-1;i>0;i--){
       const j=randomInt(i+1);
       [choices[i],choices[j]]=[choices[j],choices[i]];
     }
-    return '<h4>'+esc(q.kind)+'</h4><p><strong>'+esc(q.prompt)+'</strong></p><ol type="A">'+
+    return situation+'<h4>'+esc(q.kind)+'</h4><p><strong>'+esc(q.prompt)+'</strong></p><ol type="A">'+
       choices.map(choice=>'<li>'+choice+'</li>').join('')+'</ol>';
   }
-  return `<h4 lang="en">${esc(q.kind)} · ${esc(q.id)}</h4><p><strong>${esc(q.prompt)}</strong></p>
+  return situation+`<h4 lang="en">${esc(q.kind)} · ${esc(q.id)}</h4><p><strong>${esc(q.prompt)}</strong></p>
     <ul>${q.options.map(o=>`<li class="${q.correctId===o.id?'key':''}">
       <small lang="en">${q.correctId===o.id?'✓ Answer · ':''}${esc(o.id)}</small>
       <div>${esc(o.text)}</div><p>${esc(o.feedback)}</p>
@@ -47,15 +49,19 @@ function variant(v:Variant){
     <small lang="en">${labels[v.stage]} · ${languages[v.locale]}</small>
     <h3>${esc(v.title)}</h3>
     ${blind?'':group('Goal',v.goal)+group('Potential misunderstanding',v.misconception)}
-    ${group('Scene',v.scene)}${group('Editorial explanation',v.explanation)}${glossary}
-    ${v.exercises.map(exercise).join('')}${exercise(v.recall)}
+    ${group('Scene',v.scene)}
+    ${v.pause?group('Optional • ungraded',v.pause.prompt)+'<ul>'+v.pause.choices.map(o=>'<li>'+esc(o.text)+(blind?'':' • '+esc(o.response))+'</li>').join('')+'</ul>':''}
+    ${v.beforeReading?exercise(v.exercises[0]):''}
+    ${group('Editorial explanation',v.explanation)}${glossary}
+    ${v.exercises.slice(v.beforeReading?1:0).map(exercise).join('')}${exercise(v.recall)}
     ${group('Optional reflection · ungraded',v.reflection)}
   </article>`;
 }
 
 function objective(o:Objective){
   const passage=corpus.passages.find(p=>p.id===o.passageId);
-  const lines=passage?.lineIds.map(id=>corpus.lines.find(l=>l.id===id))??[];
+  const context=current?.objectives.find(r=>r.id===o.id)?.focus.context??passage?.lineIds??[];
+  const lines=context.map(id=>corpus.lines.find(l=>l.id===id));
   const editions=corpus.editions.filter(e=>lines.some(l=>l?.edition===e.id));
   return `<section data-objective="${esc(o.id)}">
     <h2>${esc(passage?.title.en??o.passageId)} · ${esc(o.id)}</h2>

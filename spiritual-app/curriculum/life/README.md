@@ -1,0 +1,29 @@
+# Teaching stories
+
+Read the whole shabad or Pauri in the checked reader, including its neighbours, pause and source notes. Inspect the earlier variants from the archived 2.7.0 projection. Decide what the source alone contributes. A story needs an unresolved moment and a credible cost. Use different pressures, choices, feedback, later consequences and review situations at each stage. Leave feelings ungraded. Keep spiritual terms in intelligible context and distinguish current applications from the passage.
+
+One file per reviewed unit in this directory. Import `story` and `type Unit` from `./author`. Export a named constant of type Unit. The lead registers it. Use the continuing ID and put all original IDs including that one in origins, in their earlier order. One or more focus arrays each list every consecutive exact ID in that short excerpt. Lead with the most useful anchor. Surrounding source groups open in full. Include movement, insight, tension, change, later and caution as short editorial notes in English. The likely misunderstanding goes in mistake as [English, Hindi, Punjabi]. Optional topic uses the existing themes. Retain useful glossary terms for optional study.
+
+Each of child, teen, young and adult uses story with three backtick strings, in English, Hindi and Punjabi order. Write each naturally. Match the semantic labels and order across translations. One line per field. The following describes the syntax.
+
+```
+# Title
+scene Story
+~ Optional private question
+= Possible reaction | Warm response
+= Another reaction | Response
+read Brief explanation of the actual teaching
+? shortKey | Situation or new consequence (optional) | Question
++ optionKey | Answer | Specific feedback
+- otherKey | Tempting alternative | What this protects and misses
+- thirdKey | Another credible option | Distinct response
+take What I can carry from this
+today Something I can try, remember or ask myself
+@ differentKey | New situation | Recall question
+- optionKey | Choice | Feedback
++ otherKey | Choice | Feedback
+```
+
+Omit the ~ and = rows if the scene needs no private pause. You can put one scored ? question with options before read instead. Use one or more scored ? decisions after read, with a consequence when useful. For a short question use `? key | Question` or `@ key | Question`. Use short semantic ASCII keys, distinct within a story. Two or three options can work. Vary key position, length and phrasing. No choice or feedback can be empty. Do not use the pipe character inside a field. No generated dialogue or machine translation. The whole story must work with Gurmukhi hidden for English and Hindi.
+
+Before looking at answer keys, have a different reviewer explain the teaching, choose, describe the appeal of the alternatives and challenge ambiguous or generic tasks. Inspect their feedback and improve the actual wire edition.

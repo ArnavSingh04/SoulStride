@@ -1,5 +1,7 @@
 import {locales, stages, type Locale, type Localized, type Objective, type Profile, type Stage, type Variant} from './v1';
 
+import {checkTeaching,checkContinuity,type Focus,type Teaching} from './teaching';
+
 // Distribution uses a new channel. The v1 pack and schema remain immutable.
 export const projection = '5d53634c2fb4e2d0b7785088c841217158e3d17520ce8262958f6cef4756f55f';
 export const maxSegmentBytes = 768 * 1024;
@@ -16,11 +18,13 @@ export type Entry = Omit<Objective,'variants'|'quote'> & {
   topic?: Topic; // Optional on editions published before 2.5.
   strand: string;
   batch: number;
+  focus?:Focus;
 };
 export type Descriptor = {sha256:string; bytes:number};
 export type CourseManifest = {
   schema:2; version:string; previous:string|null; sourceHash:string;
   review:'verified'; sourceIds:string[]; rights:{bundle:'allowed';offline:'allowed'};
+  teaching?:Teaching;
   catalog:Entry[]; chunks:Record<string,Descriptor>;
 };
 export type Seed = {
@@ -59,7 +63,8 @@ export function validateManifest(m:CourseManifest,prior?:CourseManifest) {
       Array.isArray(e.prerequisites)&&e.prerequisites.every(k=>seen.has(k))&&
       Array.isArray(e.lineIds)&&e.lineIds.length>0&&e.lineIds.length<=400&&e.batch===Math.floor(i/groupSize));
     insist(e.topic===undefined||topics.includes(e.topic));
-    for(const key of e.lineIds){insist(sourceId.test(key)&&!used.has(key));used.add(key);}
+    insist(Boolean(m.teaching)===Boolean(e.focus));
+    for(const key of e.lineIds){insist(sourceId.test(key)&&(m.teaching||!used.has(key)));used.add(key);}
     for(const locale of locales){
       insist(validText(e.chapter?.[locale])&&(locale==='pa'||!hidden.test(e.chapter[locale])));
       for(const stage of stages){
@@ -76,15 +81,19 @@ export function validateManifest(m:CourseManifest,prior?:CourseManifest) {
     const d=m.chunks[key];
     insist(d && digestPattern.test(d.sha256)&&Number.isSafeInteger(d.bytes)&&d.bytes>0&&d.bytes<=maxSegmentBytes);
   }
+  checkTeaching(m,sourceId);
   if(prior){
     const rollback=prior.previous===m.version;
     const rank=(s:string)=>Number(s.split('.')[1])*100000+Number(s.split('.')[2]);
     insist(rollback||rank(m.version)>=rank(prior.version));
-    const old=new Map(prior.catalog.map(e=>[e.id,e]));
-    if(!rollback)insist(prior.catalog.every(e=>seen.has(e.id)));
-    for(const entry of m.catalog){
-      const ref=old.get(entry.id);
-      if(ref)insist(ref.passageId===entry.passageId&&ref.lineIds.join('|')===entry.lineIds.join('|'));
+    if(prior.teaching||m.teaching)checkContinuity(m,prior,rollback);
+    else{
+      const old=new Map(prior.catalog.map(e=>[e.id,e]));
+      if(!rollback)insist(prior.catalog.every(e=>seen.has(e.id)));
+      for(const entry of m.catalog){
+        const ref=old.get(entry.id);
+        if(ref)insist(ref.passageId===entry.passageId&&ref.lineIds.join('|')===entry.lineIds.join('|'));
+      }
     }
     for(let a=1;a<=1430;a+=windowWidth)insist(m.chunks[angKey(a)].sha256===prior.chunks[angKey(a)].sha256);
   }
@@ -97,10 +106,17 @@ export function validateBlock(b:LessonBlock,entries:Entry[],p:Profile) {
     insist(item.id===entries[i].id&&v?.locale===p.locale&&v.stage===p.stage&&v.title===entries[i].titles[viewKey(p)]);
     insist([v.title,v.scene,v.explanation,v.goal,v.misconception,v.reflection].every(validText));
     insist(p.locale==='pa'||!hidden.test(JSON.stringify(v)));
-    insist(Array.isArray(v.exercises)&&v.exercises.length>=2&&v.exercises.length<=12);
+    insist(Array.isArray(v.exercises)&&v.exercises.length>=(entries[i].focus?1:2)&&v.exercises.length<=12);
+    insist(v.beforeReading===undefined||entries[i].focus&&v.beforeReading===true&&v.exercises.length>1);
+    insist(v.pause===undefined||entries[i].focus&&!v.beforeReading&&validText(v.pause.prompt)&&
+      Array.isArray(v.pause.choices)&&v.pause.choices.length>=2&&v.pause.choices.length<=4&&
+      v.pause.choices.every(o=>validText(o.text)&&validText(o.response))&&
+      new Set(v.pause.choices.map(o=>o.text)).size===v.pause.choices.length);
     const ids=new Set<string>();
     for(const q of [...v.exercises,v.recall]){
       insist(q&&id.test(q.id)&&!ids.has(q.id)&&validText(q.prompt)&&Array.isArray(q.options)&&q.options.length>=2&&q.options.length<=8);
+      insist(q.situation===undefined||entries[i].focus&&validText(q.situation));
+      insist(q===v.recall?q.kind==='recall':['reading','application','words'].includes(q.kind));
       ids.add(q.id);
       insist(q.options.every(o=>id.test(o.id)&&validText(o.text)&&validText(o.feedback)));
       insist(new Set(q.options.map(o=>o.id)).size===q.options.length&&q.options.some(o=>o.id===q.correctId));

@@ -1,3 +1,4 @@
+import type {Focus} from '../shared/teaching';
 import { pilotLines } from '../shared/pilot';
 import { eligible, locales, schema, stages } from '../shared/v1';
 import type { Corpus, Exercise, Line, Objective, Pack, Passage, Variant } from '../shared/v1';
@@ -48,7 +49,8 @@ function inspectExercise(q:Exercise, recall:boolean, v:Variant, quote:string, is
 }
 
 export function validateObjectives(
-  objectives:Objective[], lines:Line[]=pilotLines, passages:Reference[]=references
+  objectives:Objective[], lines:Line[]=pilotLines, passages:Reference[]=references,
+  teaching?:ReadonlyMap<string,Focus>
 ):string[] {
   if (!Array.isArray(objectives) || !objectives.length) return ['empty objectives'];
   const errors:string[]=[];
@@ -75,7 +77,13 @@ export function validateObjectives(
     orders.add(objective.order);
     const passage=lookupPassage.get(objective.passageId);
     const cited=objective.lineIds.map(key=>lookup.get(key));
-    if (!passage || !strings(passage.lineIds) || !unique(passage.lineIds)
+    const focus=teaching?.get(objective.id);
+    if(teaching){
+      if(!focus||!passage?.lineIds.includes(objective.lineIds[0])||
+        focus.spans.flat().join('|')!==objective.lineIds.join('|')||
+        focus.spans.some(span=>!span.length||span.some((key,i)=>!focus.context.includes(key)||
+          (i>0&&lookup.get(key)?.order!==(lookup.get(span[i-1])?.order??0)+1))))report('passage or line order');
+    }else if (!passage || !strings(passage.lineIds) || !unique(passage.lineIds)
       || objective.lineIds.some((key,i,all)=> !passage.lineIds.includes(key)
         || (i>0 && passage.lineIds.indexOf(key) !== passage.lineIds.indexOf(all[i-1])+1))) {
       report('passage or line order');
@@ -115,12 +123,12 @@ export function validateObjectives(
 }
 
 // Trusted corpus is supplied by the host, never by a downloaded lesson pack.
-export function validatePack(pack:Pack, corpus:Corpus):string[] {
+export function validatePack(pack:Pack, corpus:Corpus, teaching?:ReadonlyMap<string,Focus>):string[] {
   if (!pack || pack.schema!==schema || !text(pack.version) || pack.review!=='verified'
       || !(pack.previous===null || (text(pack.previous) && pack.previous!==pack.version))
       || !strings(pack.sourceIds) || !pack.sourceIds.length || !unique(pack.sourceIds)
       || pack.rights?.bundle!=='allowed' || pack.rights.offline!=='allowed') return ['pack schema, review or rights'];
-  const errors=validateObjectives(pack.objectives,corpus.lines,corpus.passages);
+  const errors=validateObjectives(pack.objectives,corpus.lines,corpus.passages,teaching);
   if (errors.length) return errors;
   const lines=new Map(corpus.lines.map(l=>[l.id,l]));
   for (const obj of pack.objectives) {
