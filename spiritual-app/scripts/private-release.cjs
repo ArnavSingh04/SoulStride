@@ -66,7 +66,7 @@ summary{font-weight:bold;cursor:pointer}strong{font-weight:650}
 <p>Scan with your Android camera or use the button on your phone. Keep this link private.</p>
 <svg role="img" aria-label="Private APK download" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path d="${d}"/></svg>
 <a href="${url.replaceAll('&','&amp;')}">Download Android APK · ${(info.bytes/1000000).toFixed(1)} MB</a>
-<p><strong>Choose Update to keep your progress.</strong> Leave Preview 108 installed. The original SoulStride app stays separate.</p>
+<p><strong>Choose Update to keep your progress.</strong> Leave your current SoulStride Preview installed. The original SoulStride app stays separate.</p>
 <p>Connect to the internet for new lessons and Angs. The optional Listen model downloads separately over Wi-Fi.</p>
 <small>Link expires ${time(expires)} in Sydney. You can keep using the installed app.</small>
 <details><summary>Verify this release</summary>

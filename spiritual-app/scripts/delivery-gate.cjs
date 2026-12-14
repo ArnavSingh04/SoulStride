@@ -2,7 +2,8 @@
 // Never print native command arguments, their stderr or temporary reader access.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {spawnSync}=require('node:child_process');
-const root=path.resolve(__dirname,'..');
+const operator=path.resolve(__dirname,'..');
+const root=process.env.SS_RELEASE_SOURCE?fs.realpathSync(process.env.SS_RELEASE_SOURCE):operator;
 const dir=path.join(process.env.LOCALAPPDATA,'SoulStride');
 const awsRegion='ap-southeast-2';
 const digest=body=>crypto.createHash('sha256').update(body).digest('hex');
@@ -18,10 +19,49 @@ const aws=(...args)=>run('aws.exe',['--profile','soulstride','--region',awsRegio
 function inspect(build){
   return JSON.parse(run('py.exe',['-3.12','-B','scripts/inspect-preview.py',String(build)]));
 }
+// A packaging fix can be applied without rebuilding or relabelling a signed
+// binary. All inspections and course checks still run on its clean original
+// commit. Reject any difference to inputs of the mobile build.
+function verifyOperator(commit){
+  if(root===operator)return;
+  const git=(here,...args)=>run('git',args,here);
+  const common=['rev-parse','--path-format=absolute','--git-common-dir'];
+  if(git(root,...common)!==git(operator,...common)||
+     git(operator,'status','--porcelain','--untracked-files=normal'))
+    throw Error('Expected a clean operator checkout in the same repository');
+  git(operator,'merge-base','--is-ancestor',commit,'HEAD');
+  const changed=git(operator,'diff','--name-only','--no-renames',commit,'HEAD');
+  if(changed&&changed.split(/\r?\n/).some(file=>
+    !/^spiritual-app\/(?:platform\/|evidence\/|scripts\/(?:delivery-gate|private-release|check-install)\.cjs$)/.test(file)))
+    throw Error('Changes beyond the service, evidence or installer tools');
+  console.log('Verified packaging tools',git(operator,'rev-parse','HEAD'),'against APK source',commit);
+}
+// The API stack completed a rollback on 14 December. Allow ONLY that
+// completed operation, with a separately qualified, single-version alias.
+// A later stack event or change to its target requires a new review.
+function verifyRecovery(name){
+  if(name!=='soulstride-staging-api')throw Error('Unexpected stack state');
+  const event=JSON.parse(aws('cloudformation','describe-stack-events','--stack-name',name,
+    '--max-items','1','--query','StackEvents[0].[LogicalResourceId,ResourceStatus,Timestamp]','--output','json'));
+  if(event[0]!==name||event[1]!=='UPDATE_ROLLBACK_COMPLETE'||event[2]!=='2026-12-14T10:41:49.831000+00:00')
+    throw Error('Unreviewed stack event');
+  const pin=process.env.SS_QUALIFIED_API;
+  if(!pin||!/^\d+:[a-f0-9]{64}$/.test(pin))throw Error('Expected a verified API version and archive hash');
+  const [version,hash]=pin.split(':');
+  const alias=JSON.parse(aws('lambda','get-alias','--function-name',name,'--name','preview','--output','json'));
+  const conf=JSON.parse(aws('lambda','get-function-configuration','--function-name',name,'--qualifier',version,
+    '--query','[FunctionName,Version,State,CodeSha256,Runtime]','--output','json'));
+  if(alias.FunctionVersion!==version||Object.keys(alias.RoutingConfig?.AdditionalVersionWeights??{}).length||
+     conf[0]!==name||conf[1]!==version||conf[2]!=='Active'||conf[4]!=='nodejs22.x'||
+     conf[3]!==Buffer.from(hash,'hex').toString('base64'))throw Error('Unverified API version');
+  return version;
+}
+let recovered;
 function stack(name){
   const stack=JSON.parse(aws('cloudformation','describe-stacks','--stack-name',name,'--query','Stacks[0]','--output','json'));
-  if(stack.StackName!==name||!stack.StackId.includes(':ap-southeast-2:056235108029:')||
-     !['CREATE_COMPLETE','UPDATE_COMPLETE'].includes(stack.StackStatus))throw Error('Unexpected staging stack');
+  if(stack.StackName!==name||!stack.StackId.includes(':ap-southeast-2:056235108029:'))throw Error('Unexpected staging stack');
+  if(stack.StackStatus==='UPDATE_ROLLBACK_COMPLETE')recovered=verifyRecovery(name);
+  else if(!['CREATE_COMPLETE','UPDATE_COMPLETE'].includes(stack.StackStatus))throw Error('Unexpected staging stack');
   return Object.fromEntries(stack.Outputs.map(x=>[x.OutputKey,x.OutputValue]));
 }
 function secure(bucket){
@@ -60,6 +100,7 @@ async function gate(build,commit){
   if(!/^[1-9]\d{2,9}$/.test(build)||!/^[a-f0-9]{40}$/.test(commit)||Number(build)<=108||
      run('git',['rev-parse','HEAD'])!==commit||run('git',['status','--porcelain','--untracked-files=normal']))
     throw Error('Release from a clean worktree at the pinned source commit');
+  verifyOperator(commit);
   const info=inspect(build);
   if(info.lab||info.build!==Number(build))throw Error('Wrong release build');
   if(aws('sts','get-caller-identity','--query','Account','--output','text')!=='056235108029')throw Error('Wrong account');
@@ -70,11 +111,12 @@ async function gate(build,commit){
     !api.PackBucket||!fs.existsSync(path.join(dir,'edge.dpapi')))throw Error('Wrong deployment target');
   for(const b of new Set([outputs.Bucket,api.PackBucket]))secure(b);
   const alias=aws('lambda','get-alias','--function-name','soulstride-staging-api','--name','preview','--query','FunctionVersion','--output','text');
-  if(!/^[1-9]\d*$/.test(alias)||Number(alias)<4)throw Error('Check staging API version');
+  if(!/^[1-9]\d*$/.test(alias)||Number(alias)<4||(recovered&&alias!==recovered))throw Error('Check staging API version');
   const env={...process.env,AWS_PROFILE:'soulstride',AWS_REGION:awsRegion,SS_PACK_BUCKET:api.PackBucket,
     SS_TARGET:'soulstride-staging',SS_STAGE_CONFIG:path.join(dir,'staging-secrets','migration.json')};
   run(process.execPath,['--import','tsx','course-admin.ts','verify',info.edition],path.join(root,'platform'),env);
   await channel(origin,info);
+  if(recovered&&verifyRecovery('soulstride-staging-api')!==alias)throw Error('API target changed');
   console.log('Signed APK, active edition and private content match',info.bytes,'bytes. API',alias);
   return {outputs,info,alias};
 }
