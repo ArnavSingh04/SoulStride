@@ -59,7 +59,7 @@ export function channel(base:string,transport:typeof fetch) {
   }
   return {
     async current():Promise<Descriptor>{
-      const d=JSON.parse(await request('current',500));
+      const d=JSON.parse(await request('teaching',500));
       valid(d,maxManifestBytes);
       return d;
     },

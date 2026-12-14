@@ -27,8 +27,8 @@ export async function reader(db:DB,bearer:string|undefined,now:Date,ip:string,se
   if(!rows.length)throw new Denied(401);
   await limited(db,search?'find':'read',ip,search?36:144,now);
 }
-export async function current(db:DB){
-  const {rows:[row]}=await db.query(`SELECT digest AS sha256,bytes FROM soul.course_channel
+export async function current(db:DB,teaching=false){
+  const {rows:[row]}=await db.query(`SELECT digest AS sha256,bytes FROM soul.${teaching?'teaching_channel':'course_channel'}
     JOIN soul.course_versions USING(version) WHERE id=1`);
   if(!row)throw new Denied(503);
   return row;
@@ -42,7 +42,7 @@ export async function lookup(db:DB,payload:unknown){
 export async function objectBytes(db:DB,store:Store|undefined,sha:string){
   if(!digestPattern.test(sha))throw new Denied(404);
   if(!store)throw new Denied(503);
-  const {rows:[row]}=await db.query(`SELECT o.bytes FROM soul.course_channel c
+  const {rows:[row]}=await db.query(`SELECT o.bytes FROM (SELECT * FROM soul.course_channel UNION ALL SELECT * FROM soul.teaching_channel) c
     JOIN soul.course_objects o ON o.version IN(c.version,c.fallback)
     WHERE c.id=1 AND o.digest=$1 LIMIT 1`,[sha]);
   if(!row)throw new Denied(404);

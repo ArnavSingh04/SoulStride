@@ -26,10 +26,10 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       try{payload=body?JSON.parse(body):undefined}catch{throw new Denied(400)}
       if(method==='POST'&&path==='/v1/session')return respond(await signIn(db,payload,ip,clock()));
       if(method==='POST'&&path==='/v2/access')return respond(await grant(db,ip,clock(),payload));
-      if((method==='GET'&&(path==='/v2/current'||path.startsWith('/v2/objects/')))||
+      if((method==='GET'&&(path==='/v2/current'||path==='/v2/teaching'||path.startsWith('/v2/objects/')))||
          (method==='POST'&&path==='/v2/search')){
         await reader(db,bearer,clock(),ip,path==='/v2/search');
-        if(path==='/v2/current')return respond(await current(db));
+        if(path==='/v2/current'||path==='/v2/teaching')return respond(await current(db,path==='/v2/teaching'));
         if(path==='/v2/search')return respond(await lookup(db,payload));
         return await objectBytes(db,store,path.slice('/v2/objects/'.length));
       }

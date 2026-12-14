@@ -42,7 +42,7 @@ class Edition:
         if method=='POST' and path=='/v2/access':return 200,dict(token=TOKEN,ttl=900)
         if token!='Bearer '+TOKEN:return 401,{}
         if method!='GET':return 405,{}
-        if path=='/v2/current':
+        if path=='/v2/teaching':
             return 200,dict(sha256='0'*64 if mode=='corrupt-manifest' else self.digest,bytes=len(self.manifest))
         m=re.fullmatch('/v2/objects/([0-9a-f]{64})',path)
         if not m:return 404,{}

@@ -9,6 +9,7 @@ import {pathFor} from './content';
 const [command,sha,target,expected]=process.argv.slice(2);
 async function main(){
   const dir=fileURLToPath(new URL('../dist/v2/',import.meta.url));
+  const activeChannel=(q:Parameters<typeof status>[0])=>status(q,true);
   if(!['plan','stage','activate','status','migrate','verify'].includes(command))throw Error('Choose command');
   if(command==='plan'){
     const c=files(dir);
@@ -18,18 +19,20 @@ async function main(){
   }
   await withStaging(async db=>{
     if(command==='migrate'){
-      await db.query(readFileSync(new URL('./003-content.sql',import.meta.url),'utf8'));
+      const before=await status(db);
+      if(before.version!=='2.7.0'||before.digest!=='5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef')throw Error('Archive changed');
+      await db.query(readFileSync(new URL('./004-teaching.sql',import.meta.url),'utf8'));
       const {rows:[caps]}=await db.query(`SELECT
         has_table_privilege('soulstride_runtime','soul.guest_access','INSERT') AS guest,
         has_table_privilege('soulstride_runtime','soul.course_objects','SELECT') AS reader,
-        has_table_privilege('soulstride_runtime','soul.course_channel','UPDATE') AS publisher,
+        has_table_privilege('soulstride_runtime','soul.teaching_channel','UPDATE') AS publisher,
         has_table_privilege('soulstride_runtime','soul.repeats','UPDATE') AS rewrite`);
       if(!caps?.guest||!caps.reader||caps.publisher||caps.rewrite)throw Error('Grant check');
       console.log(caps);
     }
     if(command==='verify'){
-      const c=files(dir),bucket=process.env.SS_PACK_BUCKET,active=await status(db);
-      if(c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
+      const c=files(dir),bucket=process.env.SS_PACK_BUCKET,active=await activeChannel(db);
+      if(!c.catalog.teaching||c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
          process.env.AWS_REGION!=='ap-southeast-2'||active.digest!==sha||active.version!==c.catalog.version||
          active.objects!==c.data.size||active.previous!==c.catalog.previous)throw Error('Unexpected active course');
       const store=contentStore(bucket),jobs=[...c.data];
@@ -40,25 +43,25 @@ async function main(){
           if(!pair[1].equals(await store.get(pathFor(pair[0]))))throw Error('Unexpected private object');
         }
       }));
-      if((await status(db)).digest!==sha)throw Error('Channel changed');
+      if((await activeChannel(db)).digest!==sha)throw Error('Channel changed');
       console.log('Verified all private course objects and registrations',c.data.size);
     }
     if(command==='stage'||command==='activate'){
       if(!digestPattern.test(sha)||process.env.SS_COURSE!=='verified')throw Error('Pin digest and opt in');
-      const active=await status(db);
+      const active=await activeChannel(db);
       console.log('Before',active);
       if(command==='stage'){
         const c=files(dir),bucket=process.env.SS_PACK_BUCKET;
-        if(c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
+        if(!c.catalog.teaching||c.sha!==sha||!bucket||!/^[a-z0-9.-]{3,63}$/.test(bucket)||process.env.AWS_PROFILE!=='soulstride'||
            process.env.AWS_REGION!=='ap-southeast-2')throw Error('Target check');
         await stageCourse(db,contentStore(bucket),c,(n,m)=>{if(n%30===0||n===m)console.log('Verified',n,m)});
-        if((await status(db)).version!==active.version)throw Error('Pointer moved');
+        if((await activeChannel(db)).version!==active.version)throw Error('Pointer moved');
         console.log('Staged',c.catalog.version,c.sha);
       }else{
-        await activateCourse(db,target,expected,sha);
+        await activateCourse(db,target,expected,sha,true);
       }
     }
-    console.log('Active',await status(db));
+    console.log('Archive',await status(db),'Teaching',await activeChannel(db));
   });
 }
 main().catch(()=>{console.error('Course operation failed. Verify TLS, deployment, schema, expected digest and active pointer.');process.exitCode=1});

@@ -41,12 +41,14 @@ async function channel(origin,info){
     if(!result.ok||!result.headers.get('content-type')?.includes('application/json'))throw Error('Content request failed');
     return Buffer.from(await result.arrayBuffer());
   };
-  const d=JSON.parse(await get('current'));
+  const classic=JSON.parse(await get('current'));
+  if(classic.sha256!=='5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef')throw Error('115 channel drift');
+  const d=JSON.parse(await get('teaching'));
   if(d.sha256!==info.edition)throw Error('Course version mismatch');
   const bytes=await get('objects/'+d.sha256);
   if(bytes.length!==d.bytes||digest(bytes)!==info.edition)throw Error('Damaged hosted manifest');
   const m=JSON.parse(bytes);
-  if(m.version!==info.course||m.schema!==2)throw Error('Unsupported edition');
+  if(m.version!==info.course||m.schema!==2||m.teaching?.schema!==1)throw Error('Unsupported edition');
   for(const key of ['ang.1','ang.1429',...['en','hi','pa'].map(x=>'lesson.0.'+x+'.young')]){
     const part=m.chunks[key];
     const raw=await get('objects/'+part.sha256);

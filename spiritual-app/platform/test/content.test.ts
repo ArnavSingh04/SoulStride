@@ -12,12 +12,16 @@ import {activateCourse,stageCourse,status,type Candidate} from '../course';
 import {type CourseManifest,projection,angKey,windowWidth,starter,lessonKey,validateManifest} from '../../shared/v2';
 import {locales,stages} from '../../shared/v1';
 
-function candidate(version:string,previous:string|null=null):Candidate{
+function candidate(version:string,previous:string|null=null,teaching=false):Candidate{
   const titles=Object.fromEntries(locales.flatMap(l=>stages.map(s=>[l+'.'+s,'Test']))) as CourseManifest['catalog'][number]['titles'];
   const entry={id:starter,chapter:{en:'Test',hi:'Test',pa:'Test'},titles,ang:6,passageId:'japji.28',author:'Test',
     order:1,batch:0,strand:'japji',prerequisites:[],lineIds:['jp.292']};
   const catalog={version,previous,schema:2,review:'verified',sourceIds:['ss-japji-1','ss-sggs-1'],
     rights:{bundle:'allowed',offline:'allowed'},sourceHash:projection,catalog:[entry],chunks:{}} as CourseManifest;
+  if(teaching){
+    catalog.teaching={schema:1,inventory:[{id:entry.id,author:entry.author,ang:entry.ang,lineIds:entry.lineIds,passageId:entry.passageId}]};
+    catalog.catalog[0].focus={origins:[entry.id],context:entry.lineIds,spans:[entry.lineIds]};
+  }
   const data=new Map<string,Buffer>();
   function segment(key:string){
     const body=Buffer.from(JSON.stringify({key,text:'ਵਾਹਿਗੁਰੂ',view:key.startsWith('lesson')?version:''}));
@@ -131,4 +135,43 @@ test('versioned consent, managed visit approval, cancellation, revoke across cli
   a.equal((await invoke(route,{reviews:[round]})).statusCode,409);
   a.equal((await invoke('/v1/progress',{events:[]})).statusCode,200);
   a.equal((await invoke(route,{reviews:[round]})).statusCode,200);
+});
+
+test('teaching and legacy pointers are independent, including fallback objects and failed promotions',async t=>{
+  const db=await fresh();
+  t.after(()=>db.close());
+  const memory=new Map<string,Buffer>();
+  const store:Store={create:async(k,b)=>{if(!memory.has(k))memory.set(k,b)},get:async k=>memory.get(k)!};
+  const old=candidate('2.7.0'),first=candidate('2.8.0','2.7.0',true),second=candidate('2.9.0','2.8.0',true);
+  await stageCourse(db,store,old);
+  await activateCourse(db,'2.7.0','none',old.sha);
+  await db.query("INSERT INTO soul.teaching_channel VALUES(1,'2.7.0',NULL)");
+  await stageCourse(db,store,first);
+  await a.rejects(activateCourse(db,'2.8.0','2.7.0',first.sha),/Wrong client channel/);
+  const handle=api(db,async()=>{throw Error('Unexpected Guide')},()=>date,store);
+  const call=(path:string,bearer?:string,body?:object)=>handle({method:body?'POST':'GET',path,ip:'test',
+    bearer,body:body&&JSON.stringify(body)});
+  const auth='Bearer '+JSON.parse((await call('/v2/access',undefined,{})).body).token;
+  const active=async(path:string)=>JSON.parse((await call('/v2/'+path,auth)).body).sha256;
+  const object=async(sha:string)=>(await call('/v2/objects/'+sha,auth)).statusCode;
+  a.equal((await call('/v2/teaching')).statusCode,401);
+  a.equal(await object(first.sha),404);
+  await activateCourse(db,'2.8.0','2.7.0',first.sha,true);
+  await stageCourse(db,store,second);
+  a.equal(await object(second.sha),404);
+  await a.rejects(activateCourse(db,'2.9.0','2.7.0',second.sha,true),/Stale/);
+  a.equal(await active('teaching'),first.sha);
+  await activateCourse(db,'2.9.0','2.8.0',second.sha,true);
+  await db.exec('SET ROLE soul_api');
+  await a.rejects(db.query("UPDATE soul.teaching_channel SET version='2.7.0'"));
+  await a.rejects(db.query('SELECT * FROM soul.teaching_versions'));
+  a.equal(await active('current'),old.sha);
+  a.equal(await active('teaching'),second.sha);
+  for(const c of [old,first,second])a.equal(await object(c.sha),200);
+  await db.exec('RESET ROLE');
+  await activateCourse(db,'2.8.0','2.9.0',first.sha,true);
+  a.equal(await active('teaching'),first.sha);
+  a.equal(await active('current'),old.sha);
+  a.equal(await object(second.sha),200);
+  await a.rejects(activateCourse(db,'2.7.0','2.8.0',old.sha,true),/Wrong client channel/);
 });
