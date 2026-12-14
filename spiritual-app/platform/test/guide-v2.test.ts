@@ -350,6 +350,71 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   await assert.rejects(send('missing-review','One more time?','absent','empty',[]),{code:409});
   assert.equal(reviewed.filter(name=>name==='missing-review').length,1);
   assert.equal(generated.filter(name=>name==='missing-review').length,1);
+  // Real workflow, synthetic provider. Check a returned planner receipt,
+  // rejection before/after verification, and a corrected answer. A transport
+  // failure retains the hold instead of dispatching a speculative second call.
+  const planned={input:525,output:56},generatedUnits={input:1140,output:139};
+  const dispatched:string[]=[],verified:string[]=[],interpreted:string[]=[];
+  const checked:Provider=async(body,reading,_signal,generation)=>{
+    dispatched.push(body.requestId);
+    const retry=!!generation?.correction;
+    assert.equal(generation!.maxTokens,768-planned.output-(retry?generatedUnits.output:0)-
+      (retry&&['first-claim','repeated'].includes(body.requestId)?review.output:0));
+    if(body.requestId==='searching'){
+      assert.ok(supports(reading).some(x=>x.citation.lineId==='sg.62.83GC'));
+      const key=supports(reading).findIndex(x=>x.citation.lineId==='sg.62.83GC');
+      const label=String.fromCharCode(65+key);
+      if(retry){
+        assert.equal(generation?.correction,'interpretation');
+        return {...generatedUnits,complete:true,text:'['+label+'] draws attention to truthful living.',support:[label]};
+      }
+      return {...generatedUnits,complete:true,text:'It might help to ask what happened.',support:[]};
+    }
+    assert.deepEqual(supports(reading),[]);
+    if(!retry&&body.requestId==='before-check')
+      return {...generatedUnits,complete:true,text:'You could tell them you will wait.',support:[]};
+    return {...generatedUnits,complete:true,text:'Do not send a message. Write in your own journal instead.',support:[]};
+  };
+  checked.embed=reviewedProvider.embed;
+  checked.route=async(plan,signal)=>{
+    assert.equal(signal.aborted,false);
+    interpreted.push(plan.question);
+    if(plan.question==='I request cancellation.')await cancelGuide(db,guest,'routed','route-cancel',clock);
+    return {...planned,route:{task:'guidance',topic:'new',care:plan.question.includes('assume')?'inference':'distance',
+      search:'truthfulness listening honest conversation'}};
+  };
+  checked.verify=async(body)=>{
+    verified.push(body.requestId);
+    return {...review,result:body.requestId==='repeated'||body.requestId==='first-claim'&&
+      verified.filter(id=>id===body.requestId).length===1?'claim':'ok'};
+  };
+  const routed=async(requestId:string,question:string)=>{
+    now=new Date(+now+61000);
+    return guide(db,guest,{...req,threadId:'routed',requestId,question,remember:false},checked,clock);
+  };
+  for(const name of ['before-check','first-claim','repeated','searching']){
+    const searched=name==='searching';
+    const result=await routed(name,searched?'I assume my manager is upset.':'I was asked to leave someone alone.');
+    assert.equal(result.status,name==='repeated'?'unavailable':searched?'ok':'uncertain');
+    assert.equal(dispatched.filter(id=>id===name).length,2);
+    const twice=name==='first-claim'||name==='repeated';
+    assert.equal(verified.filter(id=>id===name).length,twice?2:1);
+    const expected={...generatedUnits,route:planned,draft:generatedUnits,review,
+      ...(twice?{draftReview:review}:{}),...(searched?{embedding:units.embedding}:{})};
+    const billed=await db.query<{units:object;status:string;actual:string}>(
+      'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
+    assert.equal(billed.rows[0].status,'settled');
+    assert.deepEqual(billed.rows[0].units,expected);
+    assert.equal(Number(billed.rows[0].actual),cost(expected));
+  }
+  await assert.rejects(routed('route-cancel','I request cancellation.'),{code:409});
+  assert.ok(!dispatched.includes('route-cancel'));
+  const cancelled=await db.query('SELECT units,status FROM soul.usage WHERE request_id=$1',['route-cancel']);
+  assert.deepEqual(cancelled.rows,[{status:'settled',units:{input:0,output:0,route:planned}}]);
+  const count=interpreted.length;
+  assert.equal((await routed('literal-pass','“ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ”')).status,'ok');
+  assert.equal((await routed('unsafe-pass','I am in immediate danger.')).status,'uncertain');
+  assert.equal(interpreted.length,count);
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

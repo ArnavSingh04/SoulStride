@@ -3,9 +3,11 @@ import {locales,stages,type GuideReply} from '../shared/v1';
 import {identifier,type Identity} from './auth';
 import {Denied,digest,limited,lock,type DB,type Query} from './db';
 import {Meter} from './meter';
-import type {Provider} from './provider';
-import {cost,MAX_BEFORE_REVIEW,type GuideUnits} from './pricing';
-import {retrieve,type Reading} from './retrieve';
+import type {Generation,Provider} from './provider';
+import {applyRoute,practical} from './guide-v2/routing';
+import {observation} from './guide-v2/observations';
+import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from './pricing';
+import {retrieve,supports,type Reading} from './retrieve';
 import {activeIndex,planTurn,sensitivity,uncited,type Incoming,type Plan,type Turn} from './guide-v2/intent';
 import {pilot} from './guide-v2/legacy';
 import {assess} from './guide-v2/validation';
@@ -89,7 +91,7 @@ export async function cancelGuide(db:DB,user:Identity,threadId:string,requestId:
 // A personal question is different: it can have a useful, uncited answer.
 function noReading(req:Incoming,plan:Plan):{reply:GuideReply}|{source:Reading}{
   if(!plan.exact&&!imagery(req.question).names.length)
-    return {source:{none:true,fromIndex:true,recent:plan.recent,context:[]}};
+    return {source:{none:true,fromIndex:true,recent:plan.recent,context:[],routing:plan.routing}};
   return {reply:{status:'uncertain',citations:[],message:plan.exact?messages.uncertain[req.locale]:{
     en:'I couldn’t match that description to a passage by the author you named. Could you share a few words as recited or an Ang number?',
     hi:'इस रचनाकार की ऐसी पंक्ति मैं नहीं ढूँढ़ पाया। क्या आपको पाठ के कुछ शब्द या अंग संख्या याद हैं?',
@@ -135,7 +137,7 @@ async function monitored<T>(db:DB,user:Identity,pending:Pending,clock:()=>Date,m
 
 export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,clock:()=>Date):Promise<GuideReply>{
   const begin=Date.now();
-  let stage:'resolve'|'embedding'|'retrieve'|'generate'|'review'|'settle'='resolve';
+  let stage:'resolve'|'route'|'embedding'|'retrieve'|'generate'|'review'|'settle'='resolve';
   const req=request.parse(body),{locale,threadId,requestId}=req;
   const {subject}=user;
   const meter=new Meter(db,clock);
@@ -206,73 +208,123 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     await authorize(db,user,clock(),pending);
     if(remaining(3500)<250)throw new Denied(503);
     await meter.send(lease);
-    let source:Reading,embedding=0;
-    if('embed' in next){
-      stage='embedding';
-      const sample=await monitored(db,user,pending,clock,remaining(3500),signal=>provider.embed!(next.embed.embeddingText,signal));
-      if(!validEmbedding(sample))throw Error('Embedding acknowledgement invalid');
-      embedding=sample.tokens;
-      stage='retrieve';
-      let hit;
-      try{
-        hit=await retrieve(db,next.embed,sample.vector);
-        await authorize(db,user,clock(),pending);
-      }catch(error){
-        await meter.settle(lease,{input:0,output:0,embedding});throw error;
-      }
-      if(hit)source=hit;
-      else {
-        const miss=noReading(req,next.embed);
-        if('reply' in miss){
-          await meter.settle(lease,{input:0,output:0,embedding});
-          console.info('guide','lookup_miss');
-          return {...miss.reply,budget:await meter.budget(subject)};
-        }
-        source=miss.source;
-      }
-    }else source=next.source;
-    stage='generate';
-    console.info('guide','none' in source?'empty_shortlist':'candidates');
-    const generationMs=remaining(13500);
-    if(generationMs<250){
-      await meter.settle(lease,{input:0,output:0,embedding});
-      return fallback('unavailable');
-    }
-    const result=await monitored(db,user,pending,clock,generationMs,signal=>provider(req,source,signal));
-    const units:GuideUnits={input:result.input,output:result.output,...(embedding?{embedding}:{})};
-    cost(units); // invalid or missing receipts retain the full hold
-    const outcome=assess(result,source,req,user.managed);
-    if('reason' in outcome){
-      await meter.settle(lease,units);
-      console.warn('guide','validation',outcome.reason);
-      return fallback(source.fromIndex?'unavailable':'uncertain');
-    }
-    if(provider.verify){
-      stage='review';
-      // Honour a cancellation or changed consent between billable calls.
-      // Only an unknown dispatch keeps the whole amount on hold.
+    let source:Reading,units:GuideUnits={input:0,output:0};
+    // A verified cancellation after a returned receipt can settle exactly.
+    // A provider error without a receipt must leave the entire hold intact.
+    const stillAuthorized=async()=>{
       try{await authorize(db,user,clock(),pending)}
       catch(error){await meter.settle(lease,units);throw error}
-      const reviewMs=remaining(4500);
-      if(units.input>MAX_BEFORE_REVIEW||reviewMs<250){
-        await meter.settle(lease,units);
-        console.warn('guide','review_limit');
-        return fallback('unavailable');
+    };
+    const stop=async(status:'unavailable'|'uncertain'='unavailable')=>{
+      await meter.settle(lease,units);
+      return fallback(status);
+    };
+    if('embed' in next){
+      let plan=next.embed;
+      if(provider.route&&provider.verify&&!user.managed&&!imagery(plan.question).names.length){
+        stage='route';
+        const routed=await monitored(db,user,pending,clock,remaining(4300),signal=>provider.route!(plan,signal));
+        units.route={input:routed.input,output:routed.output};
+        cost(units);
+        await stillAuthorized();
+        // An unusable classification never supplies invented history, scope
+        // or evidence. Use the ordinary original query in that case.
+        if(routed.route)plan=applyRoute(plan,routed.route);
+        else console.warn('guide','route_format');
       }
-      const review=await monitored(db,user,pending,clock,reviewMs,
-        signal=>provider.verify!(req,source,outcome.reply,signal));
-      units.review={input:review.input,output:review.output};
-      if(review.result!=='ok'){
-        await meter.settle(lease,units);
-        const code=['claim','safety','boundary'].includes(review.result)?review.result:'invalid';
-        console.warn('guide','review',code);
-        return fallback('unavailable');
+      if(practical(plan)){
+        source={none:true,context:[],recent:plan.recent,fromIndex:true,routing:plan.routing};
+      }else{
+        stage='embedding';
+        const embedMs=remaining(3500);
+        if(embedMs<250)return await stop();
+        const sample=await monitored(db,user,pending,clock,embedMs,signal=>provider.embed!(plan.embeddingText,signal));
+        if(!validEmbedding(sample))throw Error('Embedding acknowledgement invalid');
+        units.embedding=sample.tokens;
+        stage='retrieve';
+        let hit;
+        try{hit=await retrieve(db,plan,sample.vector)}
+        catch(error){await meter.settle(lease,units);throw error}
+        await stillAuthorized();
+        if(hit)source=hit;
+        else {
+          const miss=noReading(req,plan);
+          if('reply' in miss){
+            await meter.settle(lease,units);
+            console.info('guide','lookup_miss');
+            return {...miss.reply,budget:await meter.budget(subject)};
+          }
+          source=miss.source;
+        }
       }
+    }else source=next.source;
+    console.info('guide','none' in source?'empty_shortlist':'candidates');
+    let correction:Generation['correction'];
+    for(let attempt=0;attempt<2;attempt++){
+      stage='generate';
+      const generationMs=remaining(13500);
+      if(generationMs<250)return await stop();
+      const maxTokens=MAX_TOKENS-consumed(units).output;
+      const result=await monitored(db,user,pending,clock,generationMs,
+        signal=>provider(req,source,signal,{maxTokens,correction}));
+      units.input=result.input;units.output=result.output;
+      cost(units); // Invalid receipts leave the full hold intact.
+      const outcome=assess(result,source,req,user.managed);
+      // Do not weaken the checks to reduce failures. One fresh draft can
+      // correct an identified problem under the original dispatch ceilings.
+      const mayCorrect=()=>{
+        const usage=consumed(units);
+        return !attempt&&provider.route&&provider.verify&&!user.managed&&
+          usage.input+(units.review?.input??0)<=MAX_BEFORE_REVIEW&&
+          MAX_TOKENS-usage.output-(units.review?.output??0)>=(locale==='en'?215:335)&&remaining(6000)>=5500;
+      };
+      if('reason' in outcome){
+        console.warn('guide','validation',outcome.reason);
+        if(!mayCorrect()||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
+          return await stop(source.fromIndex?'unavailable':'uncertain');
+        correction=outcome.reason==='boundary'?'boundary':
+          ['verdict','attribution','overpromise','unsupported_claim','biography'].includes(outcome.reason)?'claim':'form';
+      }else if(!outcome.reply.citations.length&&source.routing&&
+          ['guidance','study','decision'].includes(source.routing.task)&&
+          supports(source).some(s=>!!s.annotation||!!observation(s,locale))&&mayCorrect()){
+        // The writer may have dismissed a principle for lack of a literal
+        // modern example. Reconsider once. An honest NONE remains valid.
+        correction='interpretation';
+      }else{
+        if(provider.verify){
+          stage='review';
+          await stillAuthorized();
+          const reviewMs=remaining(4500);
+          if(consumed(units).input>MAX_BEFORE_REVIEW||reviewMs<250){
+            console.warn('guide','review_limit');
+            return await stop();
+          }
+          const review=await monitored(db,user,pending,clock,reviewMs,
+            signal=>provider.verify!(req,source,outcome.reply,signal));
+          units.review={input:review.input,output:review.output};
+          cost(units);
+          if(review.result!=='ok'){
+            const code=['claim','safety','boundary','focus'].includes(review.result)?review.result:'invalid';
+            console.warn('guide','review',code);
+            if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
+            correction=code;
+          }else correction=undefined;
+        }
+        if(!correction){
+          stage='settle';
+          await meter.settle(lease,units);
+          console.info('guide',outcome.reply.citations.length?'cited':'unattributed');
+          return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply,true)});
+        }
+      }
+      if(attempt||!correction)return await stop();
+      await stillAuthorized();
+      console.info('guide','correcting',correction);
+      units={...units,draft:{input:units.input,output:units.output},input:0,output:0,
+        ...(units.review?{draftReview:units.review,review:undefined}:{})};
+      cost(units);
     }
-    stage='settle';
-    await meter.settle(lease,units);
-    console.info('guide',outcome.reply.citations.length?'cited':'unattributed');
-    return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply,true)});
+    return await stop();
   }catch(error){
     if(error instanceof Denied&&(error.code===409||error.code===401||error.code===403))throw error;
     if(error instanceof Denied&&error.code===402)return fallback('limit');

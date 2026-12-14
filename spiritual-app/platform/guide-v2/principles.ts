@@ -31,6 +31,13 @@ export function principles(plan:Plan){
     for(const [i,id] of alternatives.entries()){
       if(!scores.has(id))scores.set(id,.42-i*.02);
     }
+    // An inference about another person's motives is an occasion to examine
+    // our own honesty and willingness to listen. This is a search preference,
+    // never a claim that scripture describes the event or the other person.
+    if(plan.routing?.care==='inference'){
+      scores.set('sg.62.83GC',1.12);
+      scores.set('jp.073',.76);
+    }
   }
   return scores;
 }

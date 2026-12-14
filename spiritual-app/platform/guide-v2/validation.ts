@@ -27,6 +27,7 @@ const mandate=[
   /(?:ਗੁਰੂ|ਰੱਬ|ਵਾਹਿਗੁਰੂ|ਪ੍ਰਭੂ|ਪਰਮਾਤਮਾ)(?: ਜੀ)? (?:ਤੁਹਾਡੇ ਤੋਂ |ਤੁਹਾਥੋਂ )?ਚਾਹੁੰਦ[ੇਾ] (?:ਹਨ|ਹੈ|ਨੇ) ਕਿ/u
 ];
 const verdict=[
+  /\b(?:is|are|isn['’]t|aren['’]t) (?:not |never )?(?:judged outright|religiously (?:approved|acceptable)|permitted|forbidden|allowed|prohibited|mandatory|a sin)\b/iu,
   /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) |(?:all|every|a true|a good) sikhs?\b)/iu,
   /\b(?:is|are) (?:always |absolutely |universally |strictly )?(?:permitted|forbidden|allowed|mandatory|a sin|a personal choice|your personal choice)\b/iu,
   /\b(?:does(?:n['’]t| not)?|would(?:n['’]t| not)?|will(?: not)?|won['’]t|can(?:not)?|can['’]t) make you (?:any |a |an )?(?:less|more|bad|good|better|worse|faithful|unfaithful)\b/iu,
@@ -50,7 +51,7 @@ function claimText(text:string){
     .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }
 
-const flattery=/\b(?:your heart is|shows? (?:how |that )?you(?:['’]re| are)|(?:wonderful|beautiful|great|wise|thoughtful) question|question (?:itself |clearly )?shows)\b|सवाल.{0,25}(?:गहराई|महानता|सच्चाई)|सवाल.{0,35}अगर आपके भीतर|ਸਵਾਲ.{0,30}(?:ਗਹਿਰਾਈ|ਡੂੰਘਾਈ|ਵਡਿਆਈ)|ਦਿਲ ਦੀ (?:ਗਹਿਰਾਈ|ਸੱਚਾਈ)/iu;
+const flattery=/\b(?:your heart is (?:pure|beautiful|good|wise|kind|generous)|shows? (?:how |that )?you(?:['’]re| are)|(?:wonderful|beautiful|great|wise|thoughtful) question|question (?:itself |clearly )?shows)\b|सवाल.{0,25}(?:गहराई|महानता|सच्चाई)|सवाल.{0,35}अगर आपके भीतर|ਸਵਾਲ.{0,30}(?:ਗਹਿਰਾਈ|ਡੂੰਘਾਈ|ਵਡਿਆਈ)|ਦਿਲ ਦੀ (?:ਗਹਿਰਾਈ|ਸੱਚਾਈ)/iu;
 
 // A spiritual reflection offers no guarantee of a particular outcome.
 // Guard against recognizable promises in openings, actions and readings,
@@ -107,6 +108,17 @@ function quotation(text:string,lang:Locale,child:boolean){
 const named=/\b(?:(?:guru|bhagat|bhatt|baba|sheikh) (?:sri |shri )?[\p{L}\p{M}]+ (?:ji|dev|sahib)|nanak|angad|amar ?das|ram ?das|arjan|arjun dev|tegh bahadur|gobind singh|kabir|kabeer|farid|fareed|ravidas|namdev|jaidev|satta and balwand)\b|नानक|गुरु (?:अंगद|अमर|राम|अर्ज|तेग|गोबिंद|ग्रंथ)|कबीर|फ़?रीद|रविदास|नामदेव|भगत .{1,22} जी|भट्ट .{1,22} जी|ਨਾਨਕ|ਗੁਰੂ (?:ਅੰਗਦ|ਅਮਰ|ਰਾਮ|ਅਰਜ|ਤੇਗ|ਗੋਬਿੰਦ|ਗ੍ਰੰਥ)|ਕਬੀਰ|ਫ਼?ਰੀਦ|ਰਵਿਦਾਸ|ਨਾਮਦੇਵ|ਭਗਤ .{1,22} ਜੀ|ਭੱਟ .{1,22} ਜੀ/iu;
 const attributedOrder=/\[[ABC]\](?:['’]s)? [^.!?।\n]{0,35}(?:\b(?:commands?|orders?|instructs?|demands?|promises?|requires?|permits?|forbids?|tells? (?:you|us|me) to|wants? (?:you|us|me) to)\b|आदेश|आज्ञा|हुक्म|आदेश|ਹੁਕਮ ਦਿੰ|ਆਗਿਆ|ਆਦੇਸ਼)/iu;
 const unanchored=/\b(?:guru|gurbani|scriptures?|shabad|sggs|granth sahib|pauri|salok|(?:this|the) (?:passage|verse|line|text))\b|(?:^|\s)(?:ਗੁਰੂ|ਗੁਰਬਾਣੀ|ਇਸ ਪਾਠ|ਇਹ ਪੰਕਤੀ|ਇਸ ਸ਼ਬਦ|ਗ੍ਰੰਥ|ਸਲੋਕ|ਪਉੜੀ|गुरु|गुरबाणी|ग्रंथ|यह पाठ|इस अंश|इस शबद|सलोक|पौड़ी)/iu;
+// A poet can speak through a first-person voice. The verified author label
+// does not convert that voice into a claim about the author's own life.
+const biography=/\[[ABC]\] (?:admits?|confesses?|remembers? (?:how|when)|once (?:felt|thought)|describes? (?:his|her) (?:life|own)|अपने (?:जीवन|अनुभव) में|मानते हैं कि (?:वह|वे|उन्हें)|ਆਪਣੀ ਜ਼ਿੰਦਗੀ|ਮੰਨਦੇ ਹਨ ਕਿ (?:ਉਹ|ਉਹਨਾਂ))/iu;
+
+// Used only when the independent reading of the conversation identified an
+// explicit request to stop contact. Require an unambiguous private alternative.
+// The separate reviewer also checks all turns regardless of classification.
+const leaveAlone=/\b(?:don['’]t|do not|avoid|refrain from|hold off (?:on )?|no (?:more|further)|without|resist|instead of|not to)\b[^.!?\n]{0,50}\b(?:contact|reach(?:ing)? out|text(?:ing|s)?|call(?:ing|s)?|send(?:ing)?|reply(?:ing)?|messag(?:e|es|ing))\b|\b(?:leave|keep|let|stay)\b[^.!?\n]{0,36}\bunsent\b|\bleave (?:them|her|him) alone\b|(?:संदेश|मैसेज|फ़?ोन|बात|संपर्क|जवाब|कुछ)[^।!?\n]{0,30}(?:न |नहीं |मत |रोक|बिना)|(?:ਸੁਨੇਹਾ|ਸੁਨੇਹੇ|ਮੈਸੇਜ|ਫ਼?ੋਨ|ਗੱਲ|ਸੰਪਰਕ|ਜਵਾਬ|ਕੁਝ)[^।!?\n]{0,30}(?:ਨਾ |ਨਹੀਂ |ਰੋਕ|ਬਿਨਾਂ)/iu;
+const privateWords=/\b(?:(?:for|to) yourself|unsent|privately|private (?:note|words|journal)|your (?:own )?(?:journal|diary|notebook))\b|अपने (?:आप|लिए|मन)|ख़ुद से|डायरी|ਆਪਣੇ (?:ਆਪ|ਲਈ|ਮਨ)|ਡਾਇਰੀ/iu;
+const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|maybe|just|go ahead and)\s+(?:still )?(?:send(?:ing)?|text(?:ing)?|tell(?:ing)?|messag(?:e|ing)|call(?:ing)?|reach(?:ing)? out|say(?:ing)? to)\s+(?:him|her|them|a |one )/iu;
+
 const generatedReference=/\b(?:ang|pauri|sggs|verse|page|line)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\bgroup\.[a-z\d]|[{}\[\]]/iu;
 function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOriginal=true,slots=false){
   if(!text.trim())return 'empty_answer';
@@ -119,6 +131,7 @@ function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOrig
   if(harmfulAdvice.some(re=>re.test(compact)))return 'unsafe_direction';
   if(attribution.some(re=>re.test(compact))||mandate.some(re=>re.test(compact))||
      named.test(compact)||attributedOrder.test(compact))return 'attribution';
+  if(biography.test(compact))return 'biography';
   if(overpromise.some(re=>re.test(compact)))return 'overpromise';
   const claims=claimText(compact);
   if(verdict.some(re=>re.test(claims)))return 'verdict';
@@ -148,6 +161,11 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
   const {text}=output;
   const issue=textIssue(text,req.locale,source,child,req.hideOriginal,true);
   if(issue)return {reason:issue};
+  if(source.routing?.care==='distance'){
+    const clean=plainText(text),start=clean.search(/["“]/u);
+    if(!leaveAlone.test(clean)||directContact.test(clean)||
+       start>=0&&!privateWords.test(clean.slice(0,start)))return {reason:'boundary'};
+  }
   if(asksForVerdict(req)&&plainText(text).split('\n').some(line=>choiceVerdict.test(claimText(line))))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>1)return {reason:'invalid_support'};

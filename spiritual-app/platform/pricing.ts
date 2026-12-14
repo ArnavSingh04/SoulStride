@@ -29,34 +29,46 @@ export const CARD=Object.freeze({
 } as const);
 export const CAP=10_000_000;
 export const MAX_TOKENS=768;
+export const MAX_ROUTING_TOKENS=128;
 export const MAX_CHILD_TOKENS=384;
 export const MAX_REVIEW_TOKENS=16;
 export const MAX_CONTEXT=300000;
-// A complete paid answer must have a receipt at or below this threshold
-// before a second dispatch. If that threshold is exceeded, settle the
-// single receipt and do not dispatch the review or release the answer.
+// All receipts preceding a new language-model dispatch share this input
+// ceiling. Only the final dispatch can consume the full model context.
 export const MAX_BEFORE_REVIEW=32000;
 export const MAX_EMBED=8192;
 export const MAX_SEC=15;
 export type Tokens={input:number;output:number};
-export type GuideUnits=Tokens & {embedding?:number;review?:Tokens};
+export type GuideUnits=Tokens & {embedding?:number;route?:Tokens;draft?:Tokens;draftReview?:Tokens;review?:Tokens};
 export type Units=GuideUnits|{seconds:number};
-// The largest possible bill is one Titan query plus a receipted answer
-// and a full-context review. Even a lost second receipt stays covered.
-// Both calls use the same selected model. Neither is ever auto-retried.
+// One Titan query. Routing, the reply and at most one corrected draft share
+// the original output budget. A rejected review also comes from that budget.
+// The last verification has its own allowance. Never retry a lost receipt.
 export const maximum={guide:{input:MAX_BEFORE_REVIEW,output:MAX_TOKENS,embedding:MAX_EMBED,
   review:{input:MAX_CONTEXT,output:MAX_REVIEW_TOKENS}},live:{seconds:MAX_SEC}};
+export function consumed(units:GuideUnits){
+  const extra=[units.route,units.draft,units.draftReview];
+  return {input:extra.reduce((n,r)=>n+(r?.input??0),units.input),
+    output:extra.reduce((n,r)=>n+(r?.output??0),units.output)};
+}
 export function cost(units:Units){
   if(!selected&&'input' in units)throw Error('Unpriced Guide model');
   const valid=(n:number,max:number)=>Number.isSafeInteger(n)&&n>=0&&n<=max;
-  if('seconds' in units?!valid(units.seconds,MAX_SEC):
-    !valid(units.input,units.review?MAX_BEFORE_REVIEW:MAX_CONTEXT)||
-    !valid(units.output,MAX_TOKENS)||!valid(units.embedding??0,MAX_EMBED)||
-    units.review!==undefined&&(!units.review||!valid(units.review.input,MAX_CONTEXT)||
-      !valid(units.review.output,MAX_REVIEW_TOKENS)))throw Error('Invalid usage');
-  const usdNano='seconds' in units?units.seconds*CARD.second:
-    (units.input+(units.review?.input??0))*CARD.input+
-    (units.output+(units.review?.output??0))*CARD.output+(units.embedding??0)*CARD.embedding;
+  const receipt=(r:Tokens|undefined,cap:number)=>r===undefined||!!r&&valid(r.input,MAX_CONTEXT)&&valid(r.output,cap);
+  let usdNano;
+  if('seconds' in units){
+    if(!valid(units.seconds,MAX_SEC))throw Error('Invalid usage');
+    usdNano=units.seconds*CARD.second;
+  }else{
+    const usage=consumed(units);
+    if(!receipt(units,MAX_TOKENS)||!valid(units.embedding??0,MAX_EMBED)||
+       !receipt(units.route,MAX_ROUTING_TOKENS)||!receipt(units.draft,MAX_TOKENS)||
+       !receipt(units.review,MAX_REVIEW_TOKENS)||!receipt(units.draftReview,MAX_REVIEW_TOKENS)||
+       units.draftReview&&!units.draft||usage.output>MAX_TOKENS||
+       usage.input-(units.review?0:units.input)>MAX_BEFORE_REVIEW)throw Error('Invalid usage');
+    usdNano=(usage.input+(units.review?.input??0))*CARD.input+
+      (usage.output+(units.review?.output??0))*CARD.output+(units.embedding??0)*CARD.embedding;
+  }
   return Math.ceil(usdNano*(10000+CARD.fxBasisPoints)/(1000*CARD.usdPer10000Aud));
 }
 export function current(now:Date) {

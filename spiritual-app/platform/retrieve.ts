@@ -1,7 +1,8 @@
 import type {Citation} from '../shared/v1';
 import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
-import {broadTerm,concept,terms,overlap,personalLoss} from './guide-v2/terms';
+import {broadTerm,concept,terms,overlap,personalLoss,keywords} from './guide-v2/terms';
+import type {Routing} from './guide-v2/routing';
 import {imageMatches,imageScore,imagery} from './guide-v2/vocabulary';
 import {principles} from './guide-v2/principles';
 import {observation} from './guide-v2/observations';
@@ -10,10 +11,10 @@ export type Context={
   citation:Citation;passage:string;context:Citation[];annotation:string;
   author?:string;ang?:number;rahao?:string[];heading?:string[];
 };
-export type Evidence=Context & {also?:Context[];recent?:Turn[];fromIndex?:boolean};
+export type Evidence=Context & {also?:Context[];recent?:Turn[];fromIndex?:boolean;routing?:Routing};
 // An empty shortlist is a real state. Never invent a citation to get
 // the question into the conversation model.
-export type Reading=Evidence|{none:true;fromIndex:true;recent:Turn[];context:[]};
+export type Reading=Evidence|{none:true;fromIndex:true;recent:Turn[];context:[];routing?:Routing};
 export const supports=(source:Reading):Context[]=>'none' in source?[]:[source,...source.also??[]];
 
 type Candidate={
@@ -75,6 +76,7 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const pa=/[\u0a00-\u0a7f]/u.test(plan.question);
   const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const length=Math.max(new Set(plan.keys.map(concept)).size,1);
+  const direct=plan.related?new Set(keywords(plan.question).map(concept)):undefined;
   const need=personalLoss(plan.question)?new Set(terms('grief sorrow')):undefined;
   const wider=principles(plan);
   const focusHits=candidates.filter(h=>h.kind==='focus'&&h.similarity!==null);
@@ -120,7 +122,11 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
     // Personal requests need evidence about the experience. A match
     // solely on a family relationship is weaker than the sorrow itself.
     const support=need&&focus&&matched.some(k=>need.has(k)) ? 0.55 : 0;
-    result.push({...hit,score:lexical+semantic+support});
+    // A broad moral concept should not crowd out a directly relevant salok.
+    // Prefer an interpretive focus matching both the person's actual subject
+    // and the short semantic search over a hit on the generated terms alone.
+    const target=direct&&focus?Math.min(2,matched.filter(k=>direct.has(k)&&!broadTerm(k)).length)*.17:0;
+    result.push({...hit,score:lexical+semantic+support+target});
   }
   result.sort((a,b)=>b.score-a.score||a.first_seq-b.first_seq);
   const groups=new Set<string>();
@@ -167,5 +173,5 @@ export async function retrieve(db:Query,plan:Plan,vector?:number[]):Promise<Evid
     return count>=required;
   });
   if(!first)return;
-  return {...first,also:rest,recent:plan.recent,fromIndex:true};
+  return {...first,also:rest,recent:plan.recent,fromIndex:true,...(plan.routing?{routing:plan.routing}:{})};
 }

@@ -3,6 +3,7 @@ import type {Query} from '../db';
 import {CARD} from '../pricing';
 import {dimensions} from './titan';
 import {keywords,literalAlternatives} from './terms';
+import type {Routing} from './routing';
 
 export type Turn={question:string;message:string};
 export type Incoming=GuideRequest & {recent?:Turn[];hideOriginal?:boolean};
@@ -11,6 +12,7 @@ export type Thread={anchor:string;history:Turn[]|null};
 export type Plan={
   index:Index;scope:string;question:string;keys:string[];
   recent:Turn[];previous?:string;exact?:string;embeddingText:string;lived?:boolean;
+  routing?:Routing;related?:string[];
 };
 // No text is retained for default private chat. This distinguishes an
 // established uncited conversation from a forged recent turn on a new ID.
