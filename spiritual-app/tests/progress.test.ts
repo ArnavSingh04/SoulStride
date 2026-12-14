@@ -41,3 +41,31 @@ test('stable shuffles and read-only guest migration preserve repeat slots and is
   a.equal(s.theme,'dark');a.deepEqual(s.log,{'2026-09-01|prior-japji-sahib':'japji-sahib'});
   a.deepEqual(shuffled([1,2,3],90),shuffled([1,2,3],90));
 });
+
+test('adjacent two-choice questions and review offsets do not reveal the author order',()=>{
+  const options=[0,1],counts=[0,0,0],offsets=[139,7919,2*7919];
+  const trials=20000;
+  let first=0;
+  for(let i=0;i<trials;i++){
+    const seed=Math.imul(i,2654435761)>>>1;
+    const shown=shuffled(options,seed)[0];
+    first+=shown;
+    for(let j=0;j<offsets.length;j++)counts[j]+=Number(shown===shuffled(options,seed+offsets[j])[0]);
+  }
+  for(const n of [first,...counts])a.ok(Math.abs(n/trials-0.5)<0.02);
+  a.deepEqual(options,[0,1]);
+});
+test('old and new interrupted lessons retain their display order',()=>{
+  const saved={...empty,ready:true,locale:'en',stage:'adult',step:{id:o.id,index:1,review:false,seed:90,missed:[]}};
+  const prior=start(parseState(JSON.stringify(saved)),o);
+  a.equal(prior.step!.shuffle,undefined);
+  a.deepEqual(shuffled([0,1,2],prior.step!.seed,prior.step!.shuffle??1),[1,2,0]);
+  const next=start(prior,{id:'japji.2'});
+  a.equal(next.step!.shuffle,2);
+  const reopened=start(parseState(JSON.stringify(next)),{id:'japji.2'});
+  a.equal(reopened.step!.shuffle,2);
+  a.equal(reopened.step!.seed,next.step!.seed);
+  const resumed=start(reopened,o);
+  a.equal(resumed.step!.shuffle,undefined);
+  a.equal(resumed.step!.seed,90);
+});

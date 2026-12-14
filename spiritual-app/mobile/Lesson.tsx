@@ -194,7 +194,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
         {!!q.situation&&<T size={17} linespace={1.5}>{q.situation}</T>}
         <T size={20} heading>{q.prompt}</T>
         <View style={{gap:9}}>
-          {shuffled(q.options,step.seed+index*7919+(step.repeat??0)*139).map((option,i)=>{
+          {shuffled(q.options,step.seed+index*7919+(step.repeat??0)*139,step.shuffle??1).map((option,i)=>{
             const here=choice?.id===option.id;
             const ink=here?(checked&&!right?p.error:p.action):p.ink;
             const selected=checked&&here;

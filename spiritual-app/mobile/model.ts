@@ -3,7 +3,7 @@ import {wallClock} from './calendar';
 import {prayerIds} from '../sources/prayers';
 
 import {migrateReading} from './layers';
-export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number;
+export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number; shuffle?:2;
   questionId?:string; choice?:string; checked?:boolean; recap?:boolean; practice?:boolean;
   screen?:number; repeat?:number; reviewTurn?:number; revisit?:boolean; revision?:string; insight?:boolean};
 export type Repeat={objectiveId:string; round:number; at:string; score:number};
@@ -45,9 +45,17 @@ export function localDay(d:Date){
 export function reviewQueue(s:State,today=localDay(wallClock())){
   return Object.keys(s.done).filter(id=>s.done[id].due<=today).sort((a,b)=>s.done[a].due.localeCompare(s.done[b].due));
 }
-export function shuffled<T>(list:T[],seed:number){
+export function shuffled<T>(list:T[],seed:number,version:1|2=2){
   const out=list.slice();
   let n=seed|0;
+  if(version===2){
+    // Scramble nearby question and review seeds before the first draw.
+    // A linear generator alone repeats a two-option order on 86% of
+    // neighbouring questions. MurmurHash3's 32-bit finalizer mixes all bits.
+    n=Math.imul(n^(n>>>16),0x85ebca6b);
+    n=Math.imul(n^(n>>>13),0xc2b2ae35);
+    n^=n>>>16;
+  }
   for(let i=out.length-1;i>0;i--){
     n=(Math.imul(n,1664525)+1013904223)>>>0;
     const j=Math.floor((n/4294967296)*(i+1));
@@ -63,7 +71,7 @@ export function start(s:State,lesson:Pick<Objective,'id'>,review=false,practice=
   const prior=parked[key(lesson.id,review)];
   if(!practice)delete parked[key(lesson.id,review)];
   return {...s,parked,step:prior&&!practice?prior:{id:lesson.id,index:0,review,missed:[],practice,
-    repeat:s.done[lesson.id]?.round??0,seed:Math.floor(Math.random()*2147483647)}};
+    repeat:s.done[lesson.id]?.round??0,shuffle:2,seed:Math.floor(Math.random()*2147483647)}};
 }
 export function miss(s:State,exerciseId:string):State{
   const step=s.step;
