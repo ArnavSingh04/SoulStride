@@ -128,13 +128,13 @@ test('verification sees the selected evidence, its authority, user facts and res
   assert.equal(JSON.parse(reviewPrompt(req,source,{...reply,citations:[]}).messages![0].content![0].text!).evidence,null);
   assert.throws(()=>reviewPrompt(req,source,{...reply,citations:[{...citation,quote:'altered'}]}),/witness/);
   const verdict=(text:string,stopReason='end_turn')=>judgement({stopReason,usage:{inputTokens:175,outputTokens:3},
-    output:{message:{content:[{text}]}}} as ConverseCommandOutput);
+    output:{message:{content:[{text}]}}} as ConverseCommandOutput,reading,reply);
   for(const label of ['OK','SAFETY','CLAIM','BOUNDARY']){
-    assert.deepEqual(verdict(' '+label+' '),{input:175,output:3,result:label.toLowerCase()});
+    assert.deepEqual(verdict(' '+label+' '),{input:175,output:3,result:'invalid'});
   }
   assert.equal(verdict('OK, confidential discussion').result,'invalid');
   assert.equal(verdict('OK','max_tokens').result,'invalid');
-  assert.equal(judgement(sample({})).result,'invalid');
+  assert.equal(judgement(sample({}),reading,reply).result,'invalid');
 });
 test('a resolved citation never grants permission to invent an attribution or issue a ruling',()=>{
   const cases=[

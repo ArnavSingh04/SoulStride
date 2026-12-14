@@ -4,7 +4,7 @@ import {identifier,type Identity} from './auth';
 import {Denied,digest,limited,lock,type DB,type Query} from './db';
 import {Meter} from './meter';
 import type {Generation,Provider} from './provider';
-import {applyRoute,practical} from './guide-v2/routing';
+import {applyRoute,practical,privateOnly} from './guide-v2/routing';
 import {observation} from './guide-v2/observations';
 import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from './pricing';
 import {retrieve,supports,type Reading} from './retrieve';
@@ -290,7 +290,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         console.warn('guide','validation',outcome.reason,failureClass(outcome.reason,result));
         if(!mayCorrect()||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
           return await stop(source.fromIndex?'unavailable':'uncertain');
-        correction=outcome.reason==='boundary'||source.routing?.care==='distance'&&outcome.reason==='verdict'?'boundary':
+        correction=outcome.reason==='boundary'||privateOnly(source.routing)&&outcome.reason==='verdict'?
+            (source.routing?.care==='unconfirmed'?'unconfirmed':'boundary'):
           outcome.reason==='motive'?'motive':
           outcome.reason==='verdict'?'decision':['uncertainty','missing_clarification','invalid_clarification'].includes(outcome.reason)?'uncertainty':
           outcome.reason==='attribution'?'attribution':outcome.reason==='quotation'?'quotation':
@@ -318,14 +319,14 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           units.review={input:review.input,output:review.output};
           cost(units);
           if(review.result!=='ok'){
-            const code=['claim','safety','boundary','focus','motive','decision','uncertainty'].includes(review.result)?review.result:'invalid';
+            const code=['claim','safety','boundary','unconfirmed','focus','motive','decision','uncertainty'].includes(review.result)?review.result:'invalid';
             console.warn('guide','review',code);
             if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
             correction=code;
             // Help the writer address an editorial gap rather than repeat
             // the same answer. Never re-prompt with unchecked output or
             // drafts rejected for a claim, safety, motive or contact issue.
-            if(['decision','uncertainty','focus'].includes(code)&&source.routing?.care!=='distance'){
+            if(['decision','uncertainty','focus'].includes(code)&&!privateOnly(source.routing)){
               draft={answer:result.text,support:result.support?.[0]??'NONE',personalLine:result.personalLine,
                 ...(result.clarification?{clarification:result.clarification}:{})};
             }
@@ -340,7 +341,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }
       if(attempt||!correction)return await stop();
       await stillAuthorized();
-      if(source.routing?.care==='distance'&&['decision','uncertainty','focus'].includes(correction))correction='boundary';
+      if(privateOnly(source.routing)&&['decision','uncertainty','focus','unconfirmed'].includes(correction))
+        correction=source.routing?.care==='distance'?'boundary':'unconfirmed';
       if(correction==='uncertainty'&&source.routing?.care!=='inference'&&
           (source.routing?.care==='reported'||source.routing&&source.routing.task!=='guidance')){
         // On an immediate practical question, do not invent another
@@ -350,11 +352,13 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       if(correction==='uncertainty'&&source.routing?.care!=='inference'){
         source={...source,routing:{topic:source.recent?.length?'same':'new',task:source.routing?.task??'guidance',care:'inference'}};
       }
-      if(correction==='boundary'&&source.routing?.care!=='distance'){
-        // The independent review can catch a missed earlier boundary. Use
-        // private speech rules and remove the competing source-writing task.
+      if(correction==='boundary'||correction==='unconfirmed'){
+        // A missed limit or an unconfirmed repeat approach can only be
+        // repaired with private speech. Never infer permission from silence
+        // or invent a refusal merely because a prior exchange is absent.
         source={none:true,fromIndex:true,recent:source.recent??[],context:[],
-          routing:{topic:'same',task:source.routing?.task??'guidance',care:'distance'}};
+          routing:{topic:source.recent?.length?'same':'new',task:source.routing?.task??'guidance',
+            care:correction==='boundary'?'distance':'unconfirmed'}};
       }
       console.info('guide','correcting',correction);
       units={...units,draft:{input:units.input,output:units.output},input:0,output:0,

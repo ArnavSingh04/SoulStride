@@ -27,7 +27,7 @@ test('Sydney provider and price are selected together, no shadow fallback or cro
     assert.ok(MAX_CHILD_TOKENS<MAX_TOKENS);
   }
   // A fresh module load mirrors a new Lambda version. No network or credentials.
-  for(const [name,cap] of [[LITE,36139],[QWEN,129237],['unrecognized',0]] as const){
+  for(const [name,cap] of [[LITE,36187],[QWEN,129409],['unrecognized',0]] as const){
     const check=[
       "import {cost,maximum,current,CARD} from './pricing.ts';",
       "const valid=current(new Date('2026-12-15T00:00:00Z'));",

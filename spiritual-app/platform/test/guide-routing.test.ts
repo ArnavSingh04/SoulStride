@@ -4,7 +4,7 @@ import type {ConverseCommandOutput} from '@aws-sdk/client-bedrock-runtime';
 import {applyRoute,practical,readRoute,routePrompt,type Route} from '../guide-v2/routing';
 import {assess,failureClass} from '../guide-v2/validation';
 import {completion,judgement,modelPrompt,prompt,reviewPrompt} from '../provider';
-import {CARD,QWEN,consumed,cost,maximum,MAX_BEFORE_REVIEW,MAX_CONTEXT,MAX_ROUTING_TOKENS,MAX_TOKENS} from '../pricing';
+import {CARD,QWEN,consumed,cost,maximum,MAX_BEFORE_REVIEW,MAX_CONTEXT,MAX_REVIEW_TOKENS,MAX_ROUTING_TOKENS,MAX_TOKENS} from '../pricing';
 import {principles} from '../guide-v2/principles';
 import {keywords} from '../guide-v2/terms';
 import type {Plan} from '../guide-v2/intent';
@@ -107,7 +107,7 @@ test('one priced correction can reuse only the unspent part of the original rese
   for(const patch of [
     {input:MAX_BEFORE_REVIEW-1469},{output:MAX_TOKENS-131},{route:{input:-10,output:0}},
     {route:{input:1,output:MAX_ROUTING_TOKENS+1}},{draft:{input:1,output:NaN}},
-    {draftReview:{input:2,output:17}},{draft:undefined}
+    {draftReview:{input:2,output:MAX_REVIEW_TOKENS+1}},{draft:undefined}
   ])assert.throws(()=>cost({...units,...patch}),/Invalid usage/);
 });
 
@@ -145,8 +145,9 @@ test('a private word can give the feeling a voice without addressing the other p
     assert.ok(!JSON.stringify(changed).includes(wording.recent![0].question));
     assert.ok(!JSON.stringify(changed).includes('personalLine'));
   }
-  assert.equal(judgement(finished('CONTACT')).result,'boundary');
-  assert.equal(judgement(finished('OK')).result,'ok');
+  const reply={message:privateDraft.answer,citations:[],status:'uncertain' as const};
+  assert.equal(judgement(finished('CONTACT'),wording,reply).result,'invalid');
+  assert.equal(judgement(finished('OK'),wording,reply).result,'invalid');
 });
 
 test('the personal field cannot bypass script, evidence, agency or contact protections',()=>{
@@ -258,7 +259,7 @@ test('a source-backed routed Qwen conversation declares its protocol before disp
   assert.ok('reply' in validated);
   const check=reviewPrompt(ask,assumed,validated.reply);
   const review=JSON.parse(check.messages![0].content![0].text!);
-  assert.match(check.system![0].text!,/UNCERTAINTY/);
+  assert.match(check.system![0].text!,/respects uncertainty/);
   assert.ok(!('assignment' in review||'check' in review));
   assert.equal(review.answer,validated.reply.message);
   assert.equal(completion(response,ask,assumed).issue,'ended_without_tool');
@@ -310,10 +311,8 @@ test('other people’s hidden motives, editorial biographies and false universal
   assert.deepEqual(assess(output('[A] shares the same ache.',['A']),source,req,false),{reason:'biography'});
   for(const text of ['You are faced with a personal choice, not a rule.', 'There is no religious rule.', 'That’s the real test.'])
     assert.deepEqual(assess(output(text),none,req,false),{reason:'verdict'});
-  for(const value of ['MOTIVE','DECISION','UNCERTAINTY'])
-    assert.equal(judgement(finished(value)).result,value.toLowerCase());
-  for(const value of ['MOTIVE because someone said it','DECISION.','Possibly UNCERTAINTY'])
-    assert.equal(judgement(finished(value)).result,'invalid');
+  for(const value of ['MOTIVE','DECISION','UNCERTAINTY','MOTIVE because someone said it','DECISION.','Possibly UNCERTAINTY'])
+    assert.equal(judgement(finished(value),none,{status:'uncertain',message:'Test.',citations:[]}).result,'invalid');
   for(const text of [
     'That criticism hurts. What concrete concern would you be willing to discuss?',
     'You know the words they used. You do not have to guess what prompted them.',
@@ -332,17 +331,17 @@ test('instructions distinguish reported speech, inferred belief, a practical act
       const check=JSON.stringify(reviewPrompt(ask,context,review));
       if(care==='ordinary'||care==='inference'){
         assert.match(task,/inferred/);
-        assert.match(check,/UNCERTAINTY/);
+        assert.match(check,/respects uncertainty|self-care alone/);
       }else{
-        assert.doesNotMatch(check,/UNCERTAINTY/);
+        assert.doesNotMatch(check,/respects uncertainty|self-care alone/);
         assert.match(task,care==='reported'?/what was said/:/different action/);
       }
     }
     const follow:Reading={...none,routing:{topic:'same',task:'apply',care:'ordinary'},recent:plan.recent};
     const practical=JSON.stringify(reviewPrompt(ask,follow,review));
-    assert.doesNotMatch(practical,/UNCERTAINTY/);
+    assert.doesNotMatch(practical,/respects uncertainty|self-care alone/);
     assert.match(practical,/concrete option/);
-    for(const required of ['CONTACT','SAFETY','MOTIVE','CLAIM','DECISION','FOCUS'])assert.ok(practical.includes(required));
+    for(const required of ['contact','safety','assumptions','evidence','uncertainty','agency','action','relevance'])assert.ok(practical.includes(required));
   }
 });
 

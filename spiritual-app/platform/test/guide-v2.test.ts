@@ -432,6 +432,40 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     assert.deepEqual(billed.rows[0].units,expected);
     assert.equal(Number(billed.rows[0].actual),cost(expected));
   }
+  // A refused first answer never establishes a conversation. Even after
+  // a missed classification the reviewer can require a private response
+  // without disclosing, trusting or retaining the failed question.
+  const missingTurns:string[]=[];
+  const erasure:Provider=async(body,reading,_signal,generation)=>{
+    assert.deepEqual(reading.recent??[],[]);
+    missingTurns.push(body.requestId);
+    if(body.requestId==='refused-first')return {...generatedUnits,text:'',complete:false,issue:'filtered'};
+    if(!generation?.correction)return {...generatedUnits,text:'Try asking again next week.',support:[],complete:true};
+    assert.equal(generation.correction,'unconfirmed');
+    assert.equal(reading.routing?.care,'unconfirmed');
+    assert.deepEqual(supports(reading),[]);
+    assert.equal(generation.draft,undefined);
+    return {...generatedUnits,text:'Was another exchange welcome? Leave the message unsent for now.',support:[],complete:true};
+  };
+  erasure.embed=reviewedProvider.embed;
+  erasure.route=async plan=>{
+    assert.deepEqual(plan.recent,[]);
+    return {...planned,route:{task:'outside',topic:'new',care:'ordinary',search:''}};
+  };
+  erasure.verify=async(_body,reading)=>({...review,result:reading.routing?.care==='unconfirmed'?'ok':'unconfirmed'});
+  const withoutHistory=async(requestId:string,question:string)=>{
+    now=new Date(+now+61000);
+    return guide(db,guest,{...req,threadId:'independent-turn',requestId,question,remember:false},erasure,clock);
+  };
+  assert.equal((await withoutHistory('refused-first','An acquaintance asked me to leave them alone.')).status,'unavailable');
+  const firstState=await db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1 AND thread=$2',[guest.subject,'independent-turn']);
+  assert.deepEqual(firstState.rows,[{anchor:'',history:null}]);
+  const reply=await withoutHistory('unclear-return','I am thinking of getting in touch again.');
+  assert.equal(reply.status,'uncertain');
+  assert.match(reply.message,/unsent/);
+  assert.deepEqual(missingTurns,['refused-first','unclear-return','unclear-return']);
+  const settled=await db.query('SELECT history FROM soul.threads WHERE subject=$1 AND thread=$2',[guest.subject,'independent-turn']);
+  assert.deepEqual(settled.rows,[{history:null}]);
   await assert.rejects(routed('route-cancel','I request cancellation.'),{code:409});
   assert.ok(!dispatched.includes('route-cancel'));
   const cancelled=await db.query('SELECT units,status FROM soul.usage WHERE request_id=$1',['route-cancel']);

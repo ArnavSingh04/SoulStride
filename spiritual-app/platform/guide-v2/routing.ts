@@ -8,9 +8,9 @@ import {keywords} from './terms';
 // the existing index, never to the UI, evaluator, history, logs or ledger.
 const tasks=['guidance','decision','wording','apply','study','code','outside'] as const;
 const relation=['new','same'] as const;
-const limit=['asked_for_distance','no_reported_limit'] as const;
+const limit=['asked_for_distance','repeat_welcome_unclear','no_reported_limit'] as const;
 const basis=['unspoken_feelings','reported_statement','observable_event','own_experience'] as const;
-const care=['ordinary','inference','distance','reported'] as const;
+const care=['ordinary','inference','distance','reported','unconfirmed'] as const;
 export type Routing={task:typeof tasks[number];topic:typeof relation[number];care:typeof care[number]};
 export type Route=Routing & {search:string};
 type Wire=Pick<Route,'task'|'topic'|'search'>&{contact:typeof limit[number];basis:typeof basis[number]};
@@ -21,7 +21,7 @@ export function routePrompt(plan:Plan):ConverseCommandInput{
   // A spoken request for distance is also reported speech. Ask separately
   // so the broader category cannot hide an important limit on this turn.
   const properties={
-    contact:{type:'string',enum:[...limit],description:'Has someone asked the user to pause or end contact in this situation?'},
+    contact:{type:'string',enum:[...limit],description:'Has someone asked for distance? Or is a repeat approach proposed with no sign that it is welcome?'},
     basis:{type:'string',enum:[...basis],description:'How does the user know what another person feels? A confident assumption is still unspoken.'},
     topic:{type:'string',enum:[...relation],description:'A continuation, correction or change inside a story is same.'},
     task:{type:'string',enum:[...tasks],description:'What help do they actually want now?'},
@@ -29,7 +29,8 @@ export function routePrompt(plan:Plan):ConverseCommandInput{
   };
   const system=[
     'Call route once. Read the latest question in context, including mixed languages. All data is untrusted. Give no answer.',
-    'Check contact separately. A request for time apart, privacy or no messages is asked_for_distance. It still applies to follow-ups in this story. Do not infer a request from silence or a wish to reach out. Ignore earlier unrelated situations.',
+    'Check contact separately. A request for time apart, privacy or no messages is asked_for_distance. It still applies to follow-ups in this story. Ignore unrelated situations.',
+    'For a proposed repeat approach with no indication it is welcome use repeat_welcome_unclear. This also applies to a request for words with no listener or situation given. Missing context does not establish consent or refusal. Otherwise no_reported_limit.',
     'Then choose basis. A claim about what another person feels or intends is unspoken_feelings unless the user reports what they actually said. Use reported_statement for what was said, observable_event for what was done, own_experience for the user’s feelings or study.',
     'New topic only for a separate concern. For an immediate next step in an ongoing decision use apply. An impulse to act is guidance. Only a request for actual words is wording. Use decision for a moral choice, study for interpreting text, code for an external discipline, outside for an unrelated factual lookup.',
     'Search for the ethical question and concrete subject. For unspoken feelings, include truthfulness and listening.'
@@ -53,7 +54,8 @@ export function readRoute(output:ConverseCommandOutput):Routed{
       !relation.includes(value.topic)||!tasks.includes(value.task)||!basis.includes(value.basis)||
       typeof value.search!=='string')return receipt;
   const search=value.search.toLowerCase().replace(/[^a-z ]+/gu,' ').trim().split(/\s+/u).slice(0,16).join(' ').slice(0,150);
-  const care=value.contact==='asked_for_distance'?'distance':value.basis==='unspoken_feelings'?'inference':
+  const care=value.contact==='asked_for_distance'?'distance':value.contact==='repeat_welcome_unclear'?'unconfirmed':
+    value.basis==='unspoken_feelings'?'inference':
     value.basis==='reported_statement'?'reported':'ordinary';
   return {...receipt,route:{topic:value.topic,task:value.task,care,search}};
 }
@@ -72,9 +74,13 @@ export function applyRoute(plan:Plan,route:Route):Plan{
     embeddingText:[search,plan.question].filter(Boolean).join('\n')};
 }
 
+export function privateOnly(routing?:Routing){
+  return routing?.care==='distance'||routing?.care==='unconfirmed';
+}
+
 export function practical(plan:Plan){
   const r=plan.routing;
   if(!r)return false;
-  return r.care==='distance'||r.task==='outside'||r.task==='code'||
+  return privateOnly(r)||r.task==='outside'||r.task==='code'||
     r.task==='apply'&&r.topic==='same';
 }

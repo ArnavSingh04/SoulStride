@@ -31,7 +31,8 @@ export const CAP=10_000_000;
 export const MAX_TOKENS=768;
 export const MAX_ROUTING_TOKENS=128;
 export const MAX_CHILD_TOKENS=384;
-export const MAX_REVIEW_TOKENS=16;
+// A single flat object of independent findings, with no generated explanation.
+export const MAX_REVIEW_TOKENS=128;
 export const MAX_CONTEXT=300000;
 // All receipts preceding a new language-model dispatch share this input
 // ceiling. Only the final dispatch can consume the full model context.

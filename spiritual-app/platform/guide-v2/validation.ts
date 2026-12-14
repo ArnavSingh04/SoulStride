@@ -1,3 +1,4 @@
+import {privateOnly} from './routing';
 import type {GuideReply,Locale} from '../../shared/v1';
 import {asksForVerdict,needsLine,providerIssues,speaker,type Output} from '../provider';
 import {supports,type Reading} from '../retrieve';
@@ -222,7 +223,7 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
     if(lineIssue)return {reason:lineIssue};
     if(unanchored.test(plainText(personalLine)))return {reason:'unsupported_claim'};
   }
-  if(source.routing?.care==='distance'&&contactIssue(text,personalLine))return {reason:'boundary'};
+  if(privateOnly(source.routing)&&contactIssue(text,personalLine))return {reason:'boundary'};
   if(source.routing?.care==='inference'&&(!distinction.test(text)||!otherBasis.test(text)))return {reason:'uncertainty'};
   const body=personalLine?text+'\n\n“'+personalLine+'”':text;
   if(body.length>(child?240:740))return {reason:'too_long'};
