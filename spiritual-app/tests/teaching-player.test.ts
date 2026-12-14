@@ -2,6 +2,7 @@ import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 
 import {compile} from '../curriculum/life/compile';
+import {editorial} from '../curriculum/life/editorial';
 import {courseCorpus} from '../curriculum/v2/extended';
 import {advanceStory,alignStep,available,matchesStory,nextStep,pathway,practiceTask,recommend,
   resumeNumber,sceneNumber,startStory,studyKey,theme,titleForLesson,unmet,type Plan} from '../mobile/learning';
@@ -455,4 +456,33 @@ test('optional terms from every merged passage remain available in each profile'
       assert.ok(!actual.some(g=>p.locale!=='pa'&&/[\u0a00-\u0a7f]/u.test(g.term+g.meaning)));
     }
   }
+});
+
+test('editorial decisions distinguish inherited credit, archive, excerpts and surrounding passages',()=>{
+  const report=editorial(archive,objectives);
+  const {stories,decisions,counts}=report;
+  assert.deepEqual(report,editorial(archive,objectives));
+  assert.deepEqual(decisions.map(d=>d.id),teaching.inventory.map(r=>r.id));
+  assert.equal(decisions.length,185);
+  assert.equal(counts.combined+counts.rewritten+counts.pending,counts.prior);
+  assert.equal(counts.reviewed,stories.reduce((n,s)=>n+s.origins.length,0));
+  assert.equal(counts.pending,objectives.filter(o=>o.focus.archived).length);
+  assert.equal(counts.inventory,2035);
+  assert.equal(counts.focus+counts.contextOnly,new Set(stories.flatMap(s=>s.context)).size);
+  assert.equal(counts.focus,new Set(stories.flatMap(s=>s.spans.flat())).size);
+  assert.deepEqual(decisions.filter(d=>d.into===starter).map(d=>[d.id,d.decision,d.anchor]),[
+    ['japji.28.signs','combine','jp.292'],[starter,'rewrite','jp.292'],['japji.28.salute','combine','jp.292']]);
+  for(const o of objectives){
+    const s=stories.find(x=>x.id===o.id);
+    assert.equal(!!s,!o.focus.archived);
+    if(!s)continue;
+    assert.deepEqual(s.spans.flat(),o.lineIds);
+    assert.deepEqual(s.contextOnly,o.focus.context.filter(k=>!o.lineIds.includes(k)));
+    for(const field of ['movement','insight','tension','change','later','caution'] as const){
+      assert.ok(s[field].trim());
+      assert.ok(!(field in o)&&!(field in catalog[o.order])&&o.variants.every(v=>!(field in v)));
+    }
+  }
+  assert.throws(()=>editorial(archive,objectives.slice(1)),/Missing source context/);
+  assert.throws(()=>editorial(archive,[...objectives,objectives[0]]),/Invalid editorial claim/);
 });

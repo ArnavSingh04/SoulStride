@@ -27,3 +27,9 @@ today Something I can try, remember or ask myself
 Omit the ~ and = rows if the scene needs no private pause. You can put one scored ? question with options before read instead. Use one or more scored ? decisions after read, with a consequence when useful. For a short question use `? key | Question` or `@ key | Question`. Use short semantic ASCII keys, distinct within a story. Two or three options can work. Vary key position, length and phrasing. No choice or feedback can be empty. Do not use the pipe character inside a field. No generated dialogue or machine translation. The whole story must work with Gurmukhi hidden for English and Hindi.
 
 Before looking at answer keys, have a different reviewer explain the teaching, choose, describe the appeal of the alternatives and challenge ambiguous or generic tasks. Inspect their feedback and improve the actual wire edition.
+
+## Trace an earlier lesson
+
+After `npm run pack:build`, use `node scripts/decisions.cjs`. The local `dist/decisions.md` follows each old ID to its current story. `dist/editorial.json` stores the exact focus and surrounding IDs, optional terminology and author’s notes, separately from the signed content objects. The build checks every old occurrence is still reachable. It counts a passage as excerpted only for the lines explicitly selected. Neither an unchanged archive row nor a lesson with the same title proves editorial review.
+
+Use `node scripts/decisions.cjs --write` to record the release table here and `node scripts/decisions.cjs --check` after the final build. The check rejects stale tables and any remaining archive lessons. A table describes a candidate. The publication ledger and the live manifest establish which version is active.

@@ -5,6 +5,7 @@ import {gzipSync} from 'node:zlib';
 import {pack} from '../mobile/content';
 import {chapterFor} from '../shared/chapters';
 import {compile} from '../curriculum/life/compile';
+import {editorial} from '../curriculum/life/editorial';
 import {courseCorpus} from '../curriculum/v2/extended';
 import {pageText} from '../sources/pages';
 import {locales,stages,variantFor} from '../shared/v1';
@@ -63,6 +64,8 @@ export function buildCourse(version='2.9.0',previous:string|null='2.8.0',out='di
   writeFileSync(join(out,'../archive-2.7.json'),archived);
   const review=JSON.stringify({...pack,schema:2,version,previous,objectives,teaching});
   writeFileSync(join(out,'../course-v2.json'),review);
+  const notes={version,digest,...editorial(archive,objectives)};
+  writeFileSync(join(out,'../editorial.json'),JSON.stringify(notes,null,2));
   console.log({version,digest,reviewDigest:hash(review),lessons:catalog.length,profiles:objectives.reduce((a,o)=>a+o.variants.length,0),
     segments:Object.keys(chunks).length,raw,wire,manifestBytes:Buffer.byteLength(body),seedBytes:Buffer.byteLength(JSON.stringify(seed))});
   return seed;
