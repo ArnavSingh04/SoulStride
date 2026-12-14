@@ -62,11 +62,14 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
   // and an explicit reference to a previous reply. The byte bound is
   // separate from the model context bound used for reservations.
   const follow={...req,locale:'pa' as const,question:'ਹੋਰ ਸਮਝਾਓ '.padEnd(750,'ਡ')};
-  for(const model of [QWEN,LITE] as const){
-    const payload=modelPrompt(follow,{...first,also,recent},model).messages![0].content![0].text!;
+  for(const model of [QWEN,LITE] as const)for(const routed of [false,true]){
+    const request=routed?modelPrompt(follow,{...first,also,recent,routing:{topic:'same',task:'guidance',care:'inference'}},
+      model,{maxTokens:355,correction:'uncertainty'}):modelPrompt(follow,{...first,also,recent},model);
+    const payload=request.messages![0].content![0].text!;
     const sent=JSON.parse(payload);
     assert.ok(Buffer.byteLength(payload)<56000);
     assert.equal(sent.question.length,750);
+    if(routed)assert.ok(sent.assignment&&sent.correction);
     assert.deepEqual(sent.evidence.map((e:Supplied)=>e.label),['A','B','C']);
     assert.equal(sent.recent.length,3);
     for(const prior of sent.recent){

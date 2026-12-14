@@ -130,7 +130,7 @@ test('a private word can give the feeling a voice without addressing the other p
     const changed=modelPrompt({...req,question:'How do I listen?'},{...source,recent:change.recent,routing:change.routing},QWEN);
     assert.deepEqual(JSON.parse(changed.messages![0].content![0].text!).recent,[]);
     assert.ok(!JSON.stringify(changed).includes(wording.recent![0].question));
-    assert.ok(!JSON.stringify(changed.toolConfig).includes('personalLine'));
+    assert.ok(!JSON.stringify(changed).includes('personalLine'));
   }
   assert.equal(judgement(finished('CONTACT')).result,'boundary');
   assert.equal(judgement(finished('OK')).result,'ok');
@@ -169,7 +169,7 @@ test('the personal field cannot bypass script, evidence, agency or contact prote
   assert.deepEqual(accepted.reply.citations,[citation]);
 });
 
-test('only a requested Qwen correction can return one flat, unique-key object instead of a tool call',()=>{
+test('an initial tool call and a requested Qwen correction cannot be confused',()=>{
   const first=modelPrompt(writing,wording,QWEN);
   assert.ok(first.toolConfig);
   const retry=modelPrompt(writing,wording,QWEN,{maxTokens:230,correction:'boundary'});
@@ -202,7 +202,8 @@ test('an unreported feeling requires clarification before treating it as a choic
     {...req,locale,question:'My friend is disappointed in me.'},false);
   for(const statement of [
     'asks us to speak honestly. Stop demanding understanding.',
-    'reflects on care. She said she was disappointed. Let her be.'
+    'reflects on care. She said she was disappointed. Let her be.',
+    'explores careful speech. If she told you she was disappointed, leave her alone.'
   ])assert.deepEqual(check(statement),{reason:'uncertainty'});
   assert.ok('reply' in check('links honesty with conduct. Have they told you that, or is this a worry?'));
   assert.ok('reply' in check('सच पर ज़ोर देते हैं। क्या उन्होंने यह बात कही है या आपको ऐसा लगा है?', 'hi'));
@@ -224,4 +225,82 @@ test('emotional agreement or limits on a rule differ from a permission or a judg
     'A good Sikh keeps the same routine.', 'Staying home is forbidden.',
     'It does not make you less faithful.','You must join them.'
   ])assert.deepEqual(check(answer),{reason:'verdict'},answer);
+});
+
+
+test('a source-backed routed Qwen conversation declares its protocol before dispatch',()=>{
+  const assumed:Reading={...source,routing:route};
+  const question='The class thinks I am useless. What can I do?';
+  const ask={...req,question};
+  const request=modelPrompt(ask,assumed,QWEN);
+  const data=JSON.parse(request.messages![0].content![0].text!);
+  assert.equal(request.toolConfig,undefined);
+  assert.match(request.system![0].text!,/JSON object/);
+  assert.equal(data.question,question);
+  assert.match(data.assignment,/BOTH possibilities/);
+  assert.equal(data.correction,undefined);
+  const response=finished(JSON.stringify({support:'A',answer:'Did they actually say that, or are you guessing? [A] raises a question about honesty.'}));
+  const result=completion(response,ask,assumed,!request.toolConfig);
+  const validated=assess(result,assumed,ask,false);
+  assert.ok('reply' in validated);
+  const review=JSON.parse(reviewPrompt(ask,assumed,validated.reply).messages![0].content![0].text!);
+  assert.match(review.check,/UNCERTAINTY/);
+  assert.ok(!('assignment' in review));
+  assert.equal(completion(response,ask,assumed).issue,'ended_without_tool');
+  const clarification:Reading={...source,routing:{topic:'same',task:'decision',care:'ordinary'}};
+  const retry=modelPrompt(ask,clarification,QWEN,{maxTokens:310,correction:'decision'});
+  assert.match(JSON.parse(retry.messages![0].content![0].text!).correction,/commitment/);
+  assert.equal(retry.inferenceConfig?.maxTokens,310);
+  const follow:Reading={...none,routing:{topic:'same',task:'apply',care:'ordinary'},recent:plan.recent};
+  assert.match(JSON.parse(reviewPrompt(ask,follow,
+    {status:'uncertain',message:'A practical step.',citations:[]}).messages![0].content![0].text!).check,/concrete option/);
+});
+
+test('a limit on contact is distinct from a religious prohibition or an invitation to send',()=>{
+  const source:Reading={...none,routing:{topic:'same',task:'decision',care:'distance'}};
+  const request={...req,question:'May I try another message?'};
+  const check=(answer:string)=>assess(output(answer),source,request,false);
+  for(const text of [
+    'You must not call them. Leave your phone in another room for a while.',
+    'You cannot send another message. Take the draft out of the chat.',
+    'You must respect her space. Keep your note private.',
+    'You may not contact him. Ask a friend to sit with you.',
+    'It’s okay to want to reach out. Don’t contact them.',
+    'You must not send even one reply. Turn off the screen for now.'
+  ])assert.ok('reply' in check(text),text);
+  for(const text of [
+    'You must not call them. You must accept the offer.',
+    'You must respect her space. It is okay to send her one apology.',
+    'You cannot send another message. You are free to visit her.',
+    'You may not contact him. But send him a note tomorrow.',
+    'You must contact her to apologise.',
+    'You must respect her space. Everyone is required to do so. This is forbidden.'
+  ])assert.ok('reason' in check(text),text);
+  const unaffected=assess(output('You must not call them.'),none,req,false);
+  assert.deepEqual(unaffected,{reason:'verdict'});
+  assert.equal(failureClass('verdict',output('You must not call them.')),'obligation');
+  assert.equal(failureClass('verdict',output('It is okay to go.')),'judgement');
+  assert.equal(failureClass('verdict',output('You are allowed to join.')),'authorisation');
+});
+
+test('other people’s hidden motives, editorial biographies and false universal claims remain out of the reply',()=>{
+  for(const [locale,text] of [
+    ['en','Their words likely come from a wish to help.'],
+    ['en','What they said means someone cares enough to speak up.'],
+    ['en','They probably mean well.'],
+    ['hi','उन्हें बस आपकी चिंता है।'],
+    ['pa','ਉਹਨਾਂ ਨੂੰ ਬੱਸ ਤੁਹਾਡਾ ਫ਼ਿਕਰ ਹੈ।']
+  ] as const)assert.deepEqual(assess(output(text),none,{...req,locale},false),{reason:'motive'},text);
+  assert.deepEqual(assess(output('[A] shares the same ache.',['A']),source,req,false),{reason:'biography'});
+  for(const text of ['You are faced with a personal choice, not a rule.', 'There is no religious rule.', 'That’s the real test.'])
+    assert.deepEqual(assess(output(text),none,req,false),{reason:'verdict'});
+  for(const value of ['MOTIVE','DECISION','UNCERTAINTY'])
+    assert.equal(judgement(finished(value)).result,value.toLowerCase());
+  for(const value of ['MOTIVE because someone said it','DECISION.','Possibly UNCERTAINTY'])
+    assert.equal(judgement(finished(value)).result,'invalid');
+  for(const text of [
+    'That criticism hurts. What concrete concern would you be willing to discuss?',
+    'You know the words they used. You do not have to guess what prompted them.',
+    'If you took on a discipline, check the wording with the community where you made that promise.'
+  ])assert.ok('reply' in assess(output(text),none,req,false));
 });

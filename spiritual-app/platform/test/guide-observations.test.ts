@@ -82,6 +82,17 @@ test('current supplementary observations check the entire passage, author and oc
 
 test('truthful conduct and the dispute over meat are distinct, with full source groups and verified multilingual names',async()=>{
   const c=await catalogue(),notes=focusFor(c);
+  const poem=witness(c,'sg.25.GP5G',notes.find(f=>c.rows[f.first_seq-1].id==='sg.25.GP5G')!.note);
+  assert.equal(poem.context.length,16);
+  assert.equal(poem.passage,'group.A4F');
+  const fish=poem.context.findIndex(q=>q.lineId==='sg.25.C0AV');
+  const distance=poem.context.findIndex(q=>q.lineId==='sg.25.X5PY');
+  assert.ok(fish>=0&&distance>fish);
+  assert.match(poem.context[fish].quote,/ਕੈਸੇ ਅੰਤੁ/u);
+  assert.match(poem.context[distance].quote,/ਜਾਨਿਆ ਮੈ ਦੂਰਿ/u);
+  const detail=observation(poem,'en')!;
+  assert.match(detail,/extent of its river/);
+  assert.match(observation(poem,'en',detail)!,/speaker.*distance/);
   for(const [id,group,ang] of [['sg.62.83GC','group.8EC',62],['sg.1289.7F9X','group.HH3',1289]] as const){
     const note=notes.find(f=>f.passage===group&&c.rows[f.first_seq-1].id===id)!;
     assert.ok(note);
@@ -98,6 +109,10 @@ test('truthful conduct and the dispute over meat are distinct, with full source 
     assert.equal(evidence.lines[evidence.focus-1].text,source.citation.quote);
     if(id==='sg.1289.7F9X'){
       assert.ok(source.context.some(l=>l.lineId==='sg.1289.TCL6'));
+      assert.ok(source.context.some(l=>l.lineId==='sg.1290.QZS2'));
+      const dispute=observation(source,'en')!;
+      assert.match(dispute,/understanding and contemplation/);
+      assert.match(observation(source,'en',dispute)!,/does not by itself decide/);
       assert.equal(source.context.at(-1)?.lineId,'sg.1290.TVXC');
     }
   }

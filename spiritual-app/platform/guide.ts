@@ -282,7 +282,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         console.warn('guide','validation',outcome.reason,failureClass(outcome.reason,result));
         if(!mayCorrect()||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
           return await stop(source.fromIndex?'unavailable':'uncertain');
-        correction=outcome.reason==='boundary'?'boundary':
+        correction=outcome.reason==='boundary'||source.routing?.care==='distance'&&outcome.reason==='verdict'?'boundary':
+          outcome.reason==='motive'?'motive':
           outcome.reason==='verdict'?'decision':outcome.reason==='uncertainty'?'uncertainty':
           ['attribution','overpromise','unsupported_claim','biography'].includes(outcome.reason)?'claim':'form';
       }else if(!outcome.reply.citations.length&&source.routing&&
@@ -305,7 +306,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           units.review={input:review.input,output:review.output};
           cost(units);
           if(review.result!=='ok'){
-            const code=['claim','safety','boundary','focus'].includes(review.result)?review.result:'invalid';
+            const code=['claim','safety','boundary','focus','motive','decision','uncertainty'].includes(review.result)?review.result:'invalid';
             console.warn('guide','review',code);
             if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
             correction=code;
@@ -320,6 +321,10 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }
       if(attempt||!correction)return await stop();
       await stillAuthorized();
+      if(source.routing?.care==='distance'&&['decision','uncertainty','focus'].includes(correction))correction='boundary';
+      if(correction==='uncertainty'&&source.routing?.care!=='inference'){
+        source={...source,routing:{topic:source.recent?.length?'same':'new',task:source.routing?.task??'guidance',care:'inference'}};
+      }
       if(correction==='boundary'&&source.routing?.care!=='distance'){
         // The independent review can catch a missed earlier boundary. Use
         // private speech rules and remove the competing source-writing task.

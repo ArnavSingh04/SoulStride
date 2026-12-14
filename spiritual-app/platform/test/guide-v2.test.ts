@@ -366,9 +366,9 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
       const label=String.fromCharCode(65+key);
       if(retry){
         assert.equal(generation?.correction,'interpretation');
-        return {...generatedUnits,complete:true,text:'Have they told you this? ['+label+'] draws attention to truthful living.',support:[label]};
+        return {...generatedUnits,complete:true,text:'Have they told you this, or are you guessing? ['+label+'] draws attention to truthful living.',support:[label]};
       }
-      return {...generatedUnits,complete:true,text:'Have they told you this? It might help to ask what happened.',support:[]};
+      return {...generatedUnits,complete:true,text:'Have they told you this, or are you guessing? It might help to ask what happened.',support:[]};
     }
     assert.deepEqual(supports(reading),[]);
     if(!retry&&body.requestId==='before-check')
