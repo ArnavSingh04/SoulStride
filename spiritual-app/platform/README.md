@@ -1,6 +1,14 @@
-# SoulStride staging API · family preview 115
+# SoulStride staging API · family preview 120
 
-## Verified 14 December 2026
+## Verified 15 December 2026 · Preview 120
+
+The dedicated Sydney API’s `preview` alias is on published version **37**. Mobile and service source are pinned to `9d955f10cbe2000967c6cc7b1765ea597d222183`. The two compiled server bundles agreed. The qualified Lambda archive SHA-256 is `c42bdee709a851da156588c85c164b2146fe3edcbbb1a1227d73602ba6f0da16`. Compare the decoded AWS CodeSha256 against the archive, never against a source tree or the unpacked file. Both the qualified function and the live API passed 35 requests including guest isolation, sign-in, consent, cancellation, logout, prior content access, continuity, reader windows, Roman search and rejection of an unknown digest. [Actual responses and limitations](../evidence/120/GUIDE.md).
+
+The release stack is healthy. An earlier API stack update failed and completed rollback at 2026-12-14T10:41:49.831Z. The last stack template still specifies 18. The active alias was updated directly from 24 to 37 after comparing configuration and code and checking for concurrent changes. **Do not redeploy that old template as-is.** Reconcile its version and review the change set before the next infrastructure update. A changed stack event invalidates the installer exception. To recover the service, check the account, region, version 24 configuration and current alias revision. Move only the staging alias from 37 back to 24 with the current revision condition and repeat the gateway checks. Keep the database, prior versions and encrypted recovery export.
+
+Teaching 2.9.0 serves 166 stories. Its 185 progress identities are preserved. 2.8.0 remains available for a separately verified, transactional content rollback. 2.7.0 remains pinned for earlier clients and the legacy channel is untouched. Check the [ledger](../curriculum/ledger.json) and [operations guide](../OPERATIONS.md) before a pointer change.
+
+## Historical verification · Preview 115 · 14 December 2026
 
 The dedicated Sydney stack `soulstride-staging-api` uses preview alias **18**. The deployed backend was built at `ae6e996713c60c3f91ea8784f00ede639e35b6e2`. Alias version **16** remains available for rollback. The [Android binary](../OPERATIONS.md) and [course manifest](../curriculum/ledger.json) are pinned separately. The release stack is `soulstride-staging-releases`. Keep the family download private and retain every older release. No production, main-branch or legacy Supabase changes are part of this deployment.
 

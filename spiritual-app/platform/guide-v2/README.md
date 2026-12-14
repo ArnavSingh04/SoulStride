@@ -1,5 +1,11 @@
 # Spiritual Guide in staging
 
+## Preview 120 · 15 December 2026
+
+See [the released and previous answers](../../evidence/120/GUIDE.md) and [staging state](../README.md). Version 37 uses staged retrieval and a bounded, metered interpretation of the current question and recent turns. A user’s explicit request for space follows the conversation. A cited reading is assembled against the indexed occurrence and checked independently from the personal application. The response may decline a source. Exact wording of an external code requires that external text. Managed accounts, consent, script selection, source identity and the no-contact checks remain server enforced.
+
+The 10-turn gateway check returned all 10 answers with three matching references and one missing expected attribution. The earlier wider exercise covers 38 positions in two builds, including Roman Punjabi. It is regression evidence, not a 38-case run against version 37. A financial suggestion from an unfamiliar Hindi case was caught in review. Concrete payment and indirect offer wording from those runs is blocked in validation tests. No claim of comprehensive financial safety or a separate live success on that case. Keep this trial private.
+
 Run these commands in `spiritual-app/platform` after `npm.cmd ci`. This guide covers the dedicated staging index, retrieval evaluation and operator-only tests. Keep the database secret, private reports, credentials, invitations, vector cache and all request logs outside the repository and the APK. The mobile app calls the authenticated API for conversations and the public Reader route for search.
 
 ## Preview 115 deployment history · 14 December 2026

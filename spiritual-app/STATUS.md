@@ -1,4 +1,15 @@
-# SoulStride · private family preview 115
+# SoulStride · private family preview 120
+
+**15 December 2026, Sydney** · [Install or recover](OPERATIONS.md) · [Release checks and screenshots](evidence/120/README.md) · [Twelve complete lesson comparisons](evidence/120/LESSONS.md) · [Actual Guide replies](evidence/120/GUIDE.md)
+
+Use the versioned installer and APK under `%LOCALAPPDATA%\SoulStride`. Choose **Update** on an existing preview. The private download expires **22 December 2026 at 1:56:35 am AEDT**. Earlier copies are retained. Use 120 for this test.
+
+- The signed binary, installer tools and API source are pinned at `9d955f10cbe2000967c6cc7b1765ea597d222183`. SHA-256 of the APK is `40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00`. The [course journal](curriculum/ledger.json) was recorded separately at `72772f9`.
+- Teaching 2.9.0 is active. The team reviewed 77 objectives through Sohila, rewrote 58, merged 19 with credit preserved and left 108 published Siree Raag entries unchanged. There are 166 published stories with 1,992 variants. The legacy v2 channel remains at 2.7.0. Do not advance the [curriculum cursor](NEXT-LEDGER.md) without a new request.
+- The Reader and Routine offer ten paaths. Home includes a rotating daily reading. Live holds the last match through a pause and separates manual pinning from recognition. Test actual room acoustics on a phone. The study notes, pronunciation aids and family prayer variants need human review.
+- Sydney staging serves API version 37. It returned all ten turns in the two reported conversations. One missed the expected attribution. The three returned references matched the edition. The Guide still gives occasional generic advice and the wider test had two unavailable replies. Review the [rollback and monitoring note](platform/README.md) before any new infrastructure deployment.
+
+## Historical release · Preview 115
 
 **14 December 2026, Sydney.** [Android comparisons and test limits](evidence/115/README.md) · [Install and recover](OPERATIONS.md) · [Course ledger](curriculum/ledger.json) · [Guide](platform/guide-v2/README.md) · [Live](bench/README.md)
 
@@ -13,7 +24,7 @@ The signed build was published privately after the guest, hosted and 108 replace
 | Guide | Invited, revocable and member-metered. Version 2 consent and server-side managed limits. All 60,555 SGGS occurrences indexed, 5,731 vectors, 64 interpretive focus notes. Three-turn food conversation passed. Three unavailable replies stopped a wider check after 18 of 38 cases. A peak of 11.33 seconds tripped the staging alert. No outstanding metering holds. |
 | Live | Optional, foreground spoken Japji suggestions on-device. The one-hour prerecorded lab test ended automatically. Signed permission-denial and model removal passed. No cloud audio, automatic lock, singing support or microphone accuracy claim. |
 
-## Handoff
+## Historical handoff · Preview 115
 
 - Started at 23:08 AEDT on 13 December from `1922578233fddb28b03cdc0e571ef7a25df1138e`. Four workstation suspensions added around 6 hours 15 minutes. The five productive hours targeted about 10:25 AEDT, with final release verification continuing through the local Android job. The integration lead managed releases and deployment. Three workers contributed Reader, curriculum and Guide work and independent reviews. Branch `codex/soulstride-overnight-20261213-a` carries the implementation, later server changes, CI checks and evidence. No main or production changes.
 - Signed 115 passed on separate new and seeded headless emulators. Replacing 108 retained two completed lessons, 50 XP, the Japji anchor and bookmark, two Jaap slots and distinct reminder states. The signed app also restored So Purakh step 3 across Hindi and Punjabi. Local checks included 145 app tests, nine script tests, five importer tests, eleven benchmark tests and 36 platform tests. The workflow runs on PR or dispatch and was absent on the default branch. See the [acceptance record](evidence/115/README.md) for the loopback check, live-service results and scope of testing.

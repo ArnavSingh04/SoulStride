@@ -2,15 +2,15 @@
 
 ## Install or update
 
-On the release PC use `%LOCALAPPDATA%\SoulStride\Install-SoulStride-115.html`. Scan its QR on the Android phone or transfer `SoulStride-115.apk` from that same folder. The owner’s older root files and the previous release are preserved. Use the versioned file above. A link is usable by anyone who receives it until **21 December 2026 at 10:10:57 am AEDT**. The expiry only affects the download. Never paste the URL, the QR, the HTML or an invitation into public issues, Git or CI.
+On the release PC use `%LOCALAPPDATA%\SoulStride\Install-SoulStride-120.html`. Scan its QR on the Android phone or transfer `SoulStride-120.apk` from that same folder. The owner’s older root files and the previous release are preserved. Use the versioned file above. A link is usable by anyone who receives it until **22 December 2026 at 1:56:35 am AEDT**. The expiry only affects the download. Never paste the URL, the QR, the HTML or an invitation into public issues, Git or CI.
 
-Android 7 or later, arm64 or x86_64. If Android requires it, temporarily allow this file manager to install apps and restore the setting afterwards. The button for an existing **SoulStride Preview** must offer an update. Stop if it asks to uninstall. Guest data belongs to the installed app. The original SoulStride uses a separate Android sandbox. Start online for the latest lessons and full Granth access. The four selected complete paaths, Angs 1–13 and the two starting lessons have a local path.
+Android 7 or later, arm64 or x86_64. If Android requires it, temporarily allow this file manager to install apps and restore the setting afterwards. The button for an existing **SoulStride Preview** must offer an update. Stop if it asks to uninstall. Guest data belongs to the installed app. The original SoulStride uses a separate Android sandbox. Start online for the latest lessons and full Granth access. The ten selected paaths, Angs 1–13 and the two starting lessons have a local path.
 
-[Screen comparisons](evidence/115/README.md) · [verification and recovery](STATUS.md) · [content ledger](curriculum/ledger.json) · [staging](platform/README.md) · [Live evidence](bench/README.md)
+[Release evidence](evidence/120/README.md) · [verification and recovery](STATUS.md) · [content ledger](curriculum/ledger.json) · [staging](platform/README.md) · [Live evidence](bench/README.md)
 
 ## Release records
 
-The Android package is `com.soulstride.spiritualapp.preview`. Preview 115 is app version 2.0.0 with bundled Hermes code. OTA is disabled. The signing certificate fingerprint is `d559166e86694c8224e5f557aee32206aa98211cb4226d08186cb0f542d9f3da`. QA versions 109–111 have a separate audio input. Build 112 measured arm64 only and 113–114 tested earlier editorial passes. Only 115 is for distribution.
+The Android package is `com.soulstride.spiritualapp.preview`. Preview 120 is app version 2.0.0 with bundled Hermes code. OTA is disabled. The signing certificate fingerprint is `d559166e86694c8224e5f557aee32206aa98211cb4226d08186cb0f542d9f3da`. QA versions 109–111 have a separate audio input. Build 112 measured arm64 only and 113–114 tested earlier editorial passes. 116 was a lab build. 117–119 were verification builds. Only 120 is for this distribution.
 
 | Build | Git commit | Pack | APK SHA-256 |
 |---|---|---|---|
@@ -22,9 +22,10 @@ The Android package is `com.soulstride.spiritualapp.preview`. Preview 115 is app
 | 106 | `5a0aad96f7b77ebc61ac38d1d693d1106d146f02` | 1.7.0 | `b785edc9f0fee5e8e03dbde6c2289783edac4ef36ca8be805ba7709bebc18ee7` |
 | 107 · review | `88472ddb9d5a5cd58457ace4005abced450f94b7` | 1.8.0 | `d7a28026502b01e8de9f87ed86a05b9628a3c14529454b6e4c16a1929d90bb99` |
 | 108 | `c3994033d0a0aa99cd32256b4febd88b2c12a561` | 1.8.0 | `968f2698572f9fb9e261a50172113b2a1b36481d877ab94edf90f62f6da99f39` |
-| **115** | `83e4533daef56aa81d99fdbcebe2e67ee48ec0fd` | 2.7.0 | `7a5058835980bab24b18e43a87b021eb644a8f8acbc3056fbfd3499df47a9d31` |
+| 115 | `83e4533daef56aa81d99fdbcebe2e67ee48ec0fd` | 2.7.0 | `7a5058835980bab24b18e43a87b021eb644a8f8acbc3056fbfd3499df47a9d31` |
+| **120** | `9d955f10cbe2000967c6cc7b1765ea597d222183` | 2.9.0 | `40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00` |
 
-Preview 115 is 61,893,768 bytes. Its seed manifest has SHA-256 `5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef`. The v2 channel updates compatible lessons independently of Android. V1 1.8.0 stays at `e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40`, with 1.7.0 retained. Keep those old objects, the encrypted staging recovery point, previous binaries, the protected signing files and the current manifests. The public repository never carries a new release binary.
+Preview 120 is 62,564,376 bytes. Its seed manifest has SHA-256 `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`. The Teaching channel updates compatible lessons independently of Android. The earlier v2 channel remains at 2.7.0. V1 1.8.0 stays at `e3531a13019a168d2208d0c214a6c89f207be8a68f75a9a71da46c22cc27cf40`, with 1.7.0 retained. Keep those old objects, the encrypted staging recovery point, previous binaries, the protected signing files and the current manifests. The public repository never carries a new release binary.
 
 ## Reproduce and test
 
@@ -101,7 +102,7 @@ py -3.12 -B -X utf8 scripts/android-smoke.py --serial $serial --avd $avd --famil
 Confirm-SoulStrideExit
 ```
 
-Repeat the guarded replacement install on a **different** AVD seeded on 108 with two completions, 50 XP, Japji line 292 and a bookmark, plus two Jaap sittings including line 7. Use `--upgrade` instead of `--family all` on that instance. Never clear data or uninstall for this check. Capture reminder state before and after. Use separate output folders with `--out`. The optional `--timings` mode requires the separate observer from `scripts/android-metrics`. Neither the fixture nor that observer ships in the family APK.
+Repeat the guarded replacement install on a **different** AVD seeded on 115 with two completions, 50 XP, Japji line 292 and a bookmark, plus two Jaap sittings including line 7. Use `--upgrade` instead of `--family all` on that instance. Never clear data or uninstall for this check. Capture reminder state before and after. Use separate output folders with `--out`. The optional `--timings` mode requires the separate observer from `scripts/android-metrics`. Neither the fixture nor that observer ships in the family APK.
 
 
 ## Private accounts and guest data
@@ -116,6 +117,9 @@ The experimental Live option downloads a checked model on demand. It uses the An
 
 1. Use only the dedicated [staging service](platform/README.md) and profile `soulstride` in `ap-southeast-2`. Confirm the account, stack IDs, release store, Railway service and recovery snapshot. Keep the v1 channel immutable. For v2 use `course-admin.ts` in the platform directory with the environment below. Verify the caller and review the current write target before any changes. Stage and verify every immutable object before changing a pointer. Activation takes the expected prior version under a transaction lock.
 2. From the clean signed source worktree, with the same SDK environment, run `node scripts/private-release.cjs $build $sha --check`. It inspects package identity and bytecode, protected origins, SQL registration, encrypted storage and the active manifest. Run `node scripts/private-release.cjs $build $sha` only for a tested binary matching the active edition. Then run `node scripts/check-install.cjs $build $sha`. The second helper rasterises the actual inline SVG, decodes it, checks the button, certificate, version and expiry, tests anonymous denial and hashes the entire signed response. Do not run the publish helper simply to inspect an existing page. It issues a new expiring link and replaces the local page.
+
+   For 120 the mobile, installer and API code are in the same clean source commit. Use build `120` at the source above, with the active 2.9.0 manifest. Check the [staging recovery note](platform/README.md) first. Confirm the release stack is complete, the reviewed API rollback event is still the latest event, and the live alias has no weighted routing. Verify the current archive and alias before setting `$env:SS_QUALIFIED_API="37:c42bdee709a851da156588c85c164b2146fe3edcbbb1a1227d73602ba6f0da16"` for this release. Leave `SS_RELEASE_SOURCE` unset when operating directly at that commit. A separate operator checkout can point it at the clean pinned source in the same repository only when the intervening changes are restricted to service, installer or evidence. Use a new verification after any infrastructure change.
+
 3. After a compatible content-only release, recheck the existing installer with `check-install.cjs` at the original binary commit, and recheck content separately from the new course tree. The publication helper intentionally requires the current active manifest to match the binary. It never mutates an edition. Restore an expired link via a fresh validated release against the then-current content. Do not downgrade the family’s content simply to pass an installer check.
 4. Preserve each encrypted APK and compiled pack in its own location. Rebuild the prior known-good application code under a higher, unused versionCode if a binary needs to be replaced. Preserve the signing key and recheck migration with real data on a dedicated synthetic device. Avoid downgrades, clearing data or using an unrelated signing identity.
 
@@ -146,6 +150,6 @@ For the API, preserve the additive schema and encrypted recovery export. Inspect
 
 ## Cost and observability
 
-Run `powershell.exe -NoProfile -NonInteractive -File scripts/staging-report.ps1` with the current card selected by setting `$env:SS_GUIDE_MODEL` to `qwen.qwen3-235b-a22b-2507-v1:0`. Inspect every Lambda error, throttle, HTTP 5xx, duration of at least 9 seconds, open hold, unknown dispatch, expired thread, high connection count, 80% budget warning, missing index or near-expiry price card. The script reads the last hour. Its legacy index count is for v1. Use the separate Guide verification command above for full-corpus coverage. Review the [recorded timing warning](evidence/115/README.md) before any wider rollout. Use the staging operator’s `npm.cmd run admin -- prune` for expired records after review. No new automation, persistent service or alert subscription was installed.
+Run `powershell.exe -NoProfile -NonInteractive -File scripts/staging-report.ps1` with the current card selected by setting `$env:SS_GUIDE_MODEL` to `qwen.qwen3-235b-a22b-2507-v1:0`. Inspect every Lambda error, throttle, HTTP 5xx, duration of at least 9 seconds, open hold, unknown dispatch, expired thread, high connection count, 80% budget warning, missing index or near-expiry price card. The script reads the last hour. Its legacy index count is for v1. Use the separate Guide verification command above for full-corpus coverage. Review the [recorded timing warning](evidence/120/README.md) before any wider rollout. Use the staging operator’s `npm.cmd run admin -- prune` for expired records after review. No new automation, persistent service or alert subscription was installed.
 
 The shared A$10 per member per UTC month applies to variable Guide and Live usage. Refresh and verify the [price card](platform/pricing.ts) before 10 January 2027 UTC. Paid calls fail closed on expiry. The on-device experimental listener adds no inference charge to the meter. Account separately for the model download, Railway, private object storage, logs, requests, distribution and other hosting. See [observed Guide usage](platform/guide-v2/README.md) and [Live assumptions](bench/README.md). Never retry an uncertain billed request automatically.
