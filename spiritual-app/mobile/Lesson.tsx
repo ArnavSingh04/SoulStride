@@ -17,16 +17,22 @@ import {finish,miss,profile,shuffled,type State,type Step} from './model';
 import {alignStep,advanceStory,sceneNumber,nextStep,practiceTask} from './learning';
 
 type Props={s:State;save:Save;course:CourseManifest;entry:Entry;close:()=>void;complete:()=>void;read:(id:string)=>void;openAa:()=>void};
-function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'];all?:boolean}){
+function Context({s,entry,read,full,all=false}:{s:State;entry:Entry;read:Props['read'];full?:()=>void;all?:boolean}){
   const {lang,t,p,ang}=useUI();
   const [expanded,expand]=useState(false);
   const lines=(all&&entry.focus?entry.focus.context:entry.lineIds).map(id=>lineById(id)!);
   const last=lines[lines.length-1]?.ang;
   const long=lines.length>2;
-  const lastShown=expanded||all||!long?lines.length:2;
+  const moreSpans=!all&&entry.focus&&entry.focus.spans.length>1;
+  const starts=new Set(all?[]:entry.focus?.spans.slice(1).map(span=>span[0]));
+  const lastShown=expanded||all||!long&&!moreSpans?lines.length:Math.min(2,entry.focus?.spans[0].length??2);
   const first=lines[0]?.ang??entry.ang;
   const reference=ang+' '+first+(last&&last!==first?'–'+last:'');
-  const source=t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ');
+  const source=t('Open in Read','पाठ में खोलें','ਪਾਠ ਵਿਚ ਖੋਲ੍ਹੋ');
+  const n=entry.focus?.context.length??entry.lineIds.length;
+  const hasMore=!all&&full&&n>lines.length;
+  const fullLabel=t('Whole passage · '+n+' lines','पूरा अंश · '+n+' पंक्तियाँ','ਪੂਰਾ ਅੰਸ਼ · '+n+' ਸਤਰਾਂ');
+  const extra=t('Read the rest of this selection','बाक़ी चुनी हुई पंक्तियाँ','ਬਾਕੀ ਚੁਣੀਆਂ ਸਤਰਾਂ ਪੜ੍ਹੋ');
   const location=entry.chapter[lang]+' · '+reference;
   return <View style={{gap:all?8:4}}>
     {all?<T size={14} color={p.action} heavy>{authorName(entry.author,lang)} · {location}</T>:
@@ -37,12 +43,16 @@ function Context({s,entry,read,all=false}:{s:State;entry:Entry;read:Props['read'
         <Ionicons name="open-outline" size={16} color={p.action}/>
       </Pressable>}
     <View style={{paddingLeft:12,borderLeftWidth:3,borderColor:p.action,gap:6}}>
-      {lines.slice(0,lastShown).map(line=>line&&<Layers key={line.id} line={line} s={s}/>)}
+      {lines.slice(0,lastShown).map(line=>line&&<React.Fragment key={line.id}>
+        {starts.has(line.id)&&<T color={p.action} size={13} heavy>{t('Another excerpt','एक और अंश','ਇਕ ਹੋਰ ਅੰਸ਼')} · {ang} {line.ang}</T>}
+        <Layers line={line} s={s}/>
+      </React.Fragment>)}
       {s.meaning&&lines.some(l=>l?.meanings?.[s.language])&&<T size={13} color={p.soft}>{t('Provisional reading notes','समझ के लिए आरंभिक भाव','ਸਮਝ ਲਈ ਮੁੱਢਲੇ ਭਾਵ')}</T>}
     </View>
-    {long&&!expanded&&!all&&<Link id="show-lines" icon="chevron-down" label={t('Show all ','सभी पंक्तियाँ दिखाएँ · ','ਸਾਰੀਆਂ ਪੰਕਤੀਆਂ ਵੇਖੋ · ')+lines.length+t(' lines','','')} action={()=>expand(true)}/>}
+    {lastShown<lines.length&&<Link id="show-lines" icon="chevron-down" label={hasMore?extra:fullLabel} action={()=>expand(true)}/>}
+    {hasMore&&<Link id="full-context" icon="book-outline" label={fullLabel} action={full}/>}
     {all&&<View style={{alignItems:'flex-start'}}>
-      <Link id="open-source" icon="book-outline" label={t('Open full passage','पूरा अंश पढ़ें','ਪੂਰਾ ਅੰਸ਼ ਪੜ੍ਹੋ')} action={()=>read(entry.lineIds[0])}/>
+      <Link id="open-source" icon="book-outline" label={t('Open the selected line in Read','चुनी पंक्ति पाठ में खोलें','ਚੁਣੀ ਸਤਰ ਪਾਠ ਵਿਚ ਖੋਲ੍ਹੋ')} action={()=>read(entry.lineIds[0])}/>
     </View>}
   </View>;
 }
@@ -153,7 +163,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       </>}
       {explain&&<>
         <T color={p.action} size={15} heavy>{authorName(entry.author,lang)}</T>
-        <Context entry={entry} s={s} read={read}/>
+        <Context entry={entry} s={s} read={read} full={()=>panel('source')}/>
         <T heading size={19}>{t('One way to read it','समझने का एक नज़रिया','ਸਮਝਣ ਦਾ ਇੱਕ ਤਰੀਕਾ')}</T>
         <T size={16} linespace={1.5}>{v.explanation}</T>
       </>}

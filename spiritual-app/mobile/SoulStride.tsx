@@ -147,11 +147,13 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     if(await save(remember(s,target)))push({kind:'line',target});
     entering.current=false;
   };
-  const readToday=(lineId:string)=>{
-    const target=dailyTarget(lineId);
+  // Lookups return to the question or conversation. Only intentional
+  // reading from the library or a reminder replaces the saved location.
+  const inspect:Open=target=>{
     if(!target){error(true);return}
     push({kind:'line',target,temporary:true});
   };
+  const readToday=(lineId:string)=>inspect(dailyTarget(lineId));
   reminder.current=id=>{
     const slot=s.routine.find(o=>o.id===id);
     if(slot){sheet(false);open(resume(s,slot.prayer,false,slot.id))}
@@ -171,8 +173,8 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
       case 'home':return <Home s={s} readToday={readToday} revision={course.version} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
       case 'reader':return <Library s={s} open={open} openAa={openAa} onLive={live}/>;
       case 'routine':return <Routine s={s} save={save} open={open} denied={denied}/>;
-      case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>open(locate(e.lineIds[0]))}/>;
-      case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={open} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible} keyboard={keyboard}/>;
+      case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>inspect(locate(e.lineIds[0]))}/>;
+      case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={inspect} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible} keyboard={keyboard}/>;
     }
   };
   const overlay=(page:Route,active:boolean)=>{
@@ -180,7 +182,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
       case 'settings':return <Settings device={device} back={pop} openAa={openAa} routine={()=>jump('routine')} live={live}/>;
       case 'line':return <Reading temporary={page.temporary} s={s} save={save} open={open} at={page.target} correct={pop} openAa={openAa}/>;
       case 'lesson':return <Lesson s={s} entry={page.entry} course={course} save={save} close={pop} complete={()=>jump('learn')}
-        read={id=>open(locate(id))} openAa={openAa}/>;
+        read={id=>inspect(locate(id))} openAa={openAa}/>;
       case 'live':return <Live s={s} save={save} open={open} openAa={openAa} close={pop} active={active}/>;
     }
   };

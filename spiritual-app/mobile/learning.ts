@@ -1,6 +1,6 @@
 import type {Locale,Variant} from '../shared/v1';
 import {starter,viewKey,type Entry,type Topic} from '../shared/v2';
-import {profile,reviewQueue,start,type State,type Step} from './model';
+import {localDay,profile,reviewQueue,start,type State,type Step} from './model';
 
 export const titleForLesson=(entry:Entry,s:State)=>entry.titles[viewKey(profile(s))];
 export const strandTitle=(entry:Entry,lang:Locale)=>entry.chapter[lang].split(' · ')[0];
@@ -17,7 +17,7 @@ export function unmet(s:State,entries:Entry[],e:Entry){
 export function available(s:State,entries:Entry[],e:Entry){
   return !!s.done[e.id]||!unmet(s,entries,e).length;
 }
-export type Plan={entry:Entry;review:boolean;again:boolean;resume:boolean;reviewId?:string};
+export type Plan={entry:Entry;review:boolean;again:boolean;resume:boolean;reviewId?:string;reviewTurn?:number};
 export const matchesStory=(e:Entry,id:string)=>e.id===id||!!e.focus?.origins.includes(id);
 const waiting=(s:State,e:Entry)=>[e.id,...(e.focus?.origins??[]).filter(k=>k!==e.id)]
   .map(k=>s.parked?.[k+'/study']).find(Boolean);
@@ -25,10 +25,12 @@ const waiting=(s:State,e:Entry)=>[e.id,...(e.focus?.origins??[]).filter(k=>k!==e
 // Keep real completions and all old review clocks under their original IDs.
 // A partial predecessor can open the combined story. It never confers
 // automatic mastery of that story. Never emit a synthetic completion.
-export function startStory(s:State,{entry,review,reviewId,again}:Plan):State{
+export function startStory(s:State,{entry,review,reviewId,again,reviewTurn}:Plan):State{
   if(review){
     const id=reviewId&&matchesStory(entry,reviewId)?reviewId:entry.id;
-    return start(s,{id},true,again);
+    const state=start(s,{id},true,again);
+    if(reviewTurn===undefined||state===s||s.parked?.[id+'/review']||!state.step)return state;
+    return {...state,step:{...state.step,reviewTurn}};
   }
   const old=s.step&&!s.step.review&&!s.step.practice&&matchesStory(entry,s.step.id)?s.step:waiting(s,entry);
   if(again&&!old)return start(s,entry,false,true);
@@ -69,18 +71,29 @@ export function resumeNumber(s:State,plan:Plan,revision?:string){
   if(!step.index)return step.insight?2:1;
   return step.index+(step.revisit?1:2);
 }
-export function recommend(s:State,entries:Entry[],strand=s.strand,today?:string):Plan{
+export function recommend(s:State,entries:Entry[],strand=s.strand,today=localDay(new Date())):Plan{
   const ordered=pathway(entries,strand);
   const choices=ordered.length?ordered:pathway(entries);
   const step=s.step;
   const open=step&&!step.practice&&choices.find(e=>matchesStory(e,step.id));
   if(open)return {entry:open,review:step.review,again:false,resume:true,
     ...(step.review&&step.id!==open.id?{reviewId:step.id}:{})};
+  // Two older clocks can now point to one story. Offer other due
+  // stories in between, then rotate its prompts starting from today's
+  // first round. This changes the question only, never the saved clock.
+  let other:Plan|undefined;
   for(const id of reviewQueue(s,today)){
     const due=choices.find(e=>matchesStory(e,id));
-    if(due)return {entry:due,review:true,again:false,resume:!!s.parked?.[id+'/review'],
+    if(!due)continue;
+    const plan={entry:due,review:true,again:false,resume:!!s.parked?.[id+'/review'],
       ...(id!==due.id?{reviewId:id}:{})};
+    const recent=(due.focus?.origins??[]).filter(k=>k!==id).map(k=>s.done[k])
+      .filter(x=>x?.reviewed&&localDay(new Date(x.reviewed))===today)
+      .sort((a,b)=>a.reviewed!.localeCompare(b.reviewed!));
+    if(!recent.length||plan.resume)return plan;
+    other??={...plan,reviewTurn:(recent[0].round??1)-1+recent.length};
   }
+  if(other)return other;
   const next=choices.find(e=>waiting(s,e)||!s.done[e.id]&&available(s,entries,e));
   if(next)return {entry:next,review:false,again:false,resume:!!waiting(s,next)};
   return {entry:choices.at(-1)!,review:false,again:true,resume:false};
@@ -111,7 +124,7 @@ export function nextStep(v:Variant,step:Step){
 }
 export function practiceTask(v:Variant,step:Step){
   if(step.revisit)return v.exercises.find(q=>step.missed.includes(q.id))??v.recall;
-  const round=step.repeat??0;
+  const round=step.reviewTurn??step.repeat??0;
   return round%2===0?v.recall:v.exercises[Math.floor(round/2)%v.exercises.length];
 }
 

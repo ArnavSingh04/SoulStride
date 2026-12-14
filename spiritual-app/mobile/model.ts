@@ -4,7 +4,7 @@ import {prayerIds} from '../sources/prayers';
 import {migrateReading} from './layers';
 export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number;
   questionId?:string; choice?:string; checked?:boolean; recap?:boolean; practice?:boolean;
-  screen?:number; repeat?:number; revisit?:boolean; revision?:string; insight?:boolean};
+  screen?:number; repeat?:number; reviewTurn?:number; revisit?:boolean; revision?:string; insight?:boolean};
 export type Repeat={objectiveId:string; round:number; at:string; score:number};
 export type Completion={at:string; score:number; due:string; reviewed?:string; round?:number; level?:number};
 export type Occurrence={id:string; prayer:string; hour:number; minute:number; weekdays:number[]; remind:boolean; offset?:number};
