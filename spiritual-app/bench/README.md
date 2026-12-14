@@ -1,6 +1,39 @@
 # Follow Live • private Android preview
 
-An adult can open **Live**, opt in, download an approximately 184 MB Punjabi model and then choose **Listen**. Android asks for microphone permission at that point. With spoken Japji Sahib selected, a repeated match can show a **possible** line in the learner’s reading layers. Check it, pin it or find a different line by hand. Release the pin to start matching again. The device keeps the screen on during listening. The timer runs for at most one hour. Stop, leaving the view, backgrounding and changing profiles end the session. Settings can withdraw the preference and remove the model. Managed profiles have manual navigation only.
+An adult can open **Live**, opt in, download an approximately 184 MB Punjabi model and then choose **Listen**. Android asks for microphone permission at that point. With spoken Japji Sahib selected, a repeated match can show a **possible** line in the learner’s reading layers. **Last matched** keeps that place in view during pauses. A quieter highlight means there is no fresh suggestion. The microphone indicator and Stop timer show whether listening continues.
+
+Scroll to read at your own pace. Pin the current line or tap an adjacent one to correct it. **Follow again** returns to a fresh suggestion if one exists, otherwise the text stays as it is until the next confirmed match. **Stop and search** ends listening before opening manual search. Other prayers always use manual navigation. An interruption or Stop leaves the readable place on screen. Choose **Resume** to start a new session.
+
+The device keeps the screen on during listening. The timer runs for at most one hour. Stop, leaving the view, backgrounding and changing profiles end the session. Settings can withdraw the preference and remove the model. Managed profiles have manual navigation only.
+
+### Continuity regression
+
+The [session tests](../tests/live-session.test.ts) replay Preview 115’s display rule with matches through 5 seconds. On the third weak cue at 8 seconds it discards the sole target while the same capture session continues. That is a reproducible software path. It cannot identify a specific interruption on a physical phone.
+
+The [current session](../mobile/live/follow.ts) keeps the reading location independent of fresh recognition. A weak window immediately softens the suggestion. With no callbacks the highlight expires two seconds after capture. Android provides a monotonic timestamp so a delayed decode cannot appear fresh. Expiry never advances text. The matcher still needs repeated evidence. Its temporary proximity hint expires independently. Session IDs protect a new start from old events and cancellation. A native watchdog also closes the input at the one-hour limit.
+
+For a private lab replay, use the dedicated headless AVD and SDK setup in [operations](../OPERATIONS.md). Set `$source` to a private folder containing the hash-checked Hari Singh `jp.ogg` below. Use new private folders outside Git for `$fixture` and `$out`. Choose a new lab build number above every previous APK. Check each native exit before proceeding.
+
+```powershell
+py -3.12 -B -X utf8 bench/pause_fixture.py --source $source --out $fixture
+$env:SS_AUDIO_LAB_DIR = $fixture
+try {
+  powershell.exe -NoProfile -NonInteractive -File scripts/local-preview.ps1 -Build $build -AudioFixture
+} finally { Remove-Item Env:SS_AUDIO_LAB_DIR }
+py -3.12 -B scripts/inspect-preview.py $build --lab
+```
+
+Install that LAB APK only on the verified test serial. Set up a synthetic English guest with Gurmukhi hidden, opt in and download the model. Keep the Android mic permission denied. Install the separate numeric observer and run the offline check.
+
+```powershell
+powershell.exe -NoProfile -NonInteractive -File scripts/android-metrics/build.ps1 -Serial $serial -Avd $avd
+py -3.12 -B -X utf8 bench/pause.py --serial $serial --avd $avd --build $build --out $out
+py -3.12 -B -X utf8 bench/pause_score.py "$out/pause-trace.json"
+```
+
+The [private edit](pause_fixture.py) converts seconds 90–150 to mono 16 kHz PCM and inserts 30 seconds of silence at the annotated start of jp.046, 20.82 seconds into the excerpt. At the end, the lab input returns a negative read to exercise the native interruption path. The separate endurance fixture omits `pause.once` and continues looping. Neither fixture belongs in the distribution APK.
+
+The [scorer](pause_score.py) compares two numeric traces. Only accepted recognition indices earn credit. It checks every window with a fully silent final second, the earlier line still shown, reacquisition after speech returns and the time the former rule would have cleared the view. Exact comparisons use the existing provisional annotations for this speaker. The first partial window, the mixed pause boundary and the final incomplete decode are outside the scored voiced intervals. Inspect the screenshots as well. The second session exercises a pin as speech moves on, release, Stop and deliberate resume. Background return must be stopped and reopening the route starts blank. None of these checks measures room acoustics, phone microphone quality or automatic lock accuracy.
 
 ### How the experimental mode works
 
