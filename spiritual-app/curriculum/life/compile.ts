@@ -54,7 +54,7 @@ export function compile(){
     const focus:Focus={spans,context,origins:unit?.origins??[id],...(!unit?{archived:true}:{})};
     objectives.push({id,order:objectives.length,prerequisites,author:anchor.author,ang:anchor.ang,
       passageId,lineIds,quote:lineIds.map(k=>source.get(k)!.original).join('\n'),focus,
-      variants:unit?variants(unit,original.variants):original.variants});
+      variants:unit?variants(unit,unit.origins.flatMap(k=>byId.get(k)!.variants)):original.variants});
     topics.set(id,unit?.topic??topicFor(id));
   }
   const checks=validatePack({...pack,objectives},corpus,new Map(objectives.map(o=>[o.id,o.focus])));

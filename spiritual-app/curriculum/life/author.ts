@@ -83,9 +83,12 @@ function parse(id:string,stage:Stage,n:number,copy:string,misconception:string):
 export function variants(unit:Unit,prior:Variant[]){
   return stages.flatMap(stage=>{
     const views=locales.map((locale,n)=>{
-      const old=prior.find(v=>v.locale===locale&&v.stage===stage)!;
+      // Every contributing passage can bring terms to the optional sheet.
+      // Never inherit practice prompts from the previous edition.
+      const glossary=prior.filter(v=>v.locale===locale&&v.stage===stage).flatMap(v=>v.glossary??[]);
+      if(new Set(glossary.map(g=>g.conceptId)).size!==glossary.length)throw Error('Repeated term ID '+unit.id);
       const v=parse(unit.id,stage,n,unit.stories[stage][n],unit.mistake[n]);
-      if(old.glossary?.length)v.glossary=old.glossary;
+      if(glossary.length)v.glossary=glossary;
       return v;
     });
     const structure=views.map(v=>JSON.stringify([v.pause?.choices.length,v.beforeReading,

@@ -3,6 +3,7 @@ import {Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {lineById} from '../../sources/reader';
 import {Layers} from '../Controls';
+import {resolveLayers} from '../layers';
 import {occurrence,type Target} from '../reading';
 import type {State} from '../model';
 import {T,useUI} from '../ui';
@@ -31,7 +32,11 @@ export function ReadingWindow({s,current,display,focus,browse,choose,children}:P
     const adjacent=at&&lineById(at.id);
     if(!at||!adjacent)return null;
     const label=direction<0?t('Previous line','पिछली पंक्ति','ਪਿਛਲੀ ਪੰਕਤੀ'):t('Next line','अगली पंक्ति','ਅਗਲੀ ਪੰਕਤੀ');
-    return <Pressable testID={direction<0?'pin-previous':'pin-next'} accessibilityRole="button"
+    // A decorative Ionicons glyph can be included in Android’s merged label
+    // even when marked inaccessible. Speak only what the reader selected.
+    const spoken=[label,...resolveLayers(adjacent,s).flatMap(layer=>layer.kind==='translation'&&layer.attribution?
+      [layer.text,layer.attribution]:[layer.text])].join(' · ');
+    return <Pressable testID={direction<0?'pin-previous':'pin-next'} accessibilityRole="button" accessibilityLabel={spoken}
       accessibilityHint={t('Pin this line','पंक्ति पिन करें','ਪੰਕਤੀ ਪਿੰਨ ਕਰੋ')} onPress={()=>choose(at)}
       style={({pressed})=>({minHeight:48,gap:4,paddingHorizontal:6,paddingVertical:4,borderRadius:12,backgroundColor:pressed?p.mint:'transparent'})}>
       <View style={{flexDirection:'row',alignItems:'center',gap:6}}>

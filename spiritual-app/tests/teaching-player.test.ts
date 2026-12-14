@@ -444,3 +444,15 @@ test('every passage in a combined lesson can be found and is labelled separately
   assert.throws(()=>chapterFor('japji.10',[a,passages.get('group.SPX')!]));
 });
 
+
+test('optional terms from every merged passage remain available in each profile',()=>{
+  for(const entry of catalog.filter(e=>e.focus!.origins.length>1)){
+    for(const p of profiles){
+      const words=entry.focus!.origins.flatMap(id=>variantFor(archive.find(o=>o.id===id)!,p)?.glossary??[]);
+      const actual=variant(entry,p).glossary??[];
+      assert.deepEqual(actual,words,entry.id+' '+viewKey(p));
+      assert.equal(new Set(actual.map(g=>g.conceptId)).size,words.length);
+      assert.ok(!actual.some(g=>p.locale!=='pa'&&/[\u0a00-\u0a7f]/u.test(g.term+g.meaning)));
+    }
+  }
+});
