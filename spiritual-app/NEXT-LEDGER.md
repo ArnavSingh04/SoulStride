@@ -12,3 +12,11 @@ Branch `codex/soulstride-next-20261214` starts at the fetched family tip `d89b20
 ## Next
 
 Build a versioned teaching layer, author opening through Pauri 3, inspect on Android with independent blind review, then review all remaining groups in batches. Integrate and test Guide, Live, ten prayers and a local daily reading. Validate a clean and a 115 replacement install before publication. No new content or binary has been distributed yet.
+
+## 14 December · integration checkpoint
+
+- Pushed teaching compiler and first full Pauri 2 manuscript in `d7a1b0d`. The canonical inventory remains independent of the excerpts. Mool Mantar, time, Pauris 1 and 3, and the internship starter are in writing. Review all six blind and on the compact phone before proceeding. A separate additive channel migration passed candidate, stale promotion and rollback tests locally. It has not run on staging.
+- Live `06da8f1`, `ea2c47c`, `ccebb1c` reproduces the old loss at the next weak window, retains readable position independently of freshness and adds the pause replay. Lab 116 from isolated `95c0779` is compiling. No family preview signed yet. `c1356b8` shares verified author names.
+- Alias 18 synthetic conversation baseline repeated the same dead end on three turns about distance and boundaries. The answer about meat started its interpretation without explaining the source. One unavailable turn in ten. Median 4,514 ms and p95 5,911 ms, A$0.007918. Disposable membership revoked and no funds held. Guide candidate `cd648a9` and cards `b450187` need staged conversation, frozen unseen and full regression checks.
+- Still active on staging are course 2.7.0, family build 115 and service 18. Next finish the six manuscripts, integrate the player and verify lab 116 with the approved fixture. Use a separate family build number above all lab, hosted and local numbers.
+

@@ -136,7 +136,7 @@ IDs accept 1–96 alphanumeric characters plus underscore, period and hyphen. Re
 
 ## Cost controls and rollback
 
-The meter uses an advisory transaction lock per member. It holds up to 8,192 embedding tokens, 300,000 input tokens and 640 output tokens for one Guide attempt (actual managed generation is limited to 384 output tokens), or a maximum of 15 seconds for a future relay window. The single A$10 monthly pool resets at UTC month boundaries. Unknown outcomes stay held, including a lost network reply after possible dispatch. An unused reservation expires and a late confirmed actual can be reconciled. No automatic stream endpoint is enabled. A future relay must close both ends on abort, meter each interval separately and validate actual billing granularity. Do not keep an hour-long microphone session in an HTTP Lambda.
+The meter uses an advisory transaction lock per member. A Guide attempt holds up to 8,192 embedding tokens, 332,000 combined input tokens, 768 answer tokens (384 for managed profiles) and 16 tokens for one semantic check of a selected source. Each generation call admits at most 300,000 input tokens. Only an answer receipt showing at most 32,000 input tokens allows that second call. A future relay window holds at most 15 seconds. The single A$10 monthly pool resets at UTC month boundaries. Unknown outcomes stay held, including a lost network reply after possible dispatch. An unused reservation expires and a late confirmed actual can be reconciled. No automatic stream endpoint is enabled. A future relay must close both ends on abort, meter each interval separately and validate actual billing granularity. Do not keep an hour-long microphone session in an HTTP Lambda.
 
 | Input | Sydney basis |
 | --- | --- |
