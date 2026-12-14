@@ -161,7 +161,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'They reported actual words. Address those specific words and their effect without guessing motives. Paraphrase the hurt without echoing any label, even a single word. If safe, suggest how they could ask which particular action is at issue. Describe the question indirectly. Keep the concern separate from any judgement on them.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
-  return 'For personal guidance, reflect the tension in their own facts. Never judge whether a feeling is okay, good or bad. Offer one concrete action in the present connected to the reading. Leave unknowns open, including what happened, what others feel, and what will happen. If they miss someone, offer a way to share the feeling without supplying a memory or assuming a death.';
+  return 'Reflect the actual difficulty in their own facts. Never judge whether a feeling is okay, good or bad. Offer one concrete practical choice for the present connected to the reading. If someone else’s feelings are inferred, ask what they said. Leave the future open. Support grief or longing by suggesting a way to share the feeling without supplying a memory or assuming a death.';
 }
 
 // A tool-capable model may still finish without a tool. Choose the protocol
