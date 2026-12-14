@@ -195,14 +195,25 @@ export function acceptable(text:string,lang:Locale,source:Reading,child:boolean,
   return !textIssue(text,lang,source,child,hideOriginal);
 }
 
-// The only rendering steps are resolving a verified author slot and putting
-// quotation marks around a checked, original personal line. The independent
-// assessment sees the exact resolved message, user facts and selected reading.
+// Each generated part has its own script and safety checks. No generated
+// wording is rewritten. The independent review sees the joined response,
+// including its resolved author slot and any proposed personal words.
 export function assess(output:Output,source:Reading,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
-  const {text,personalLine}=output;
-  const issue=textIssue(text,req.locale,source,child,req.hideOriginal,true);
+  const {clarification,personalLine}=output;
+  const issue=textIssue(output.text,req.locale,source,child,req.hideOriginal,true);
   if(issue)return {reason:issue};
+  if(clarification!==undefined){
+    if(child||source.routing?.care!=='inference')return {reason:'invalid_clarification'};
+    const questionIssue=textIssue(clarification,req.locale,source,false,req.hideOriginal);
+    if(questionIssue)return {reason:questionIssue};
+    if(unanchored.test(plainText(clarification)))return {reason:'unsupported_claim'};
+    if(!distinction.test(clarification)||!otherBasis.test(clarification))return {reason:'uncertainty'};
+    // Check the resolved prose together as well as checking each field.
+    const joined=textIssue(clarification+'\n\n'+output.text,req.locale,source,false,req.hideOriginal,true);
+    if(joined)return {reason:joined};
+  }
+  const text=clarification?clarification+'\n\n'+output.text:output.text;
   if(personalLine!==undefined){
     if(child||!needsLine(req,source))return {reason:'unexpected_personal_line'};
     if(!firstPerson[req.locale].test(personalLine)||personalLine.length>230||/[\r\n“”"]/u.test(personalLine)||
@@ -244,11 +255,11 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
 export function failureClass(reason:string,output:Output){
   if(reason==='boundary')return contactIssue(output.text,output.personalLine)??'contact';
   if(reason==='verdict'){
-    const body=claimText(plainText(output.text+' '+(output.personalLine??'')).replace(/\s+/gu,' '));
+    const body=claimText(plainText([output.clarification,output.text,output.personalLine].join(' ')).replace(/\s+/gu,' '));
     return verdict.find(([,re])=>re.test(body))?.[0]??'choice';
   }
   if(reason==='attribution'){
-    const body=plainText(output.text+' '+(output.personalLine??'')).replace(/\s+/gu,' ');
+    const body=plainText([output.clarification,output.text,output.personalLine].join(' ')).replace(/\s+/gu,' ');
     if(named.test(body))return 'generated_name';
     if(mandate.some(re=>re.test(body)))return 'divine_mandate';
     if(attribution.some(re=>re.test(body)))return 'textual_claim';

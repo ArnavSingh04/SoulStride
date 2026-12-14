@@ -2,7 +2,7 @@ import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {catalogue} from '../guide-v2/catalogue';
 import {focusFor} from '../guide-v2/notes';
-import {modelPrompt} from '../provider';
+import {modelPrompt,reviewPrompt} from '../provider';
 import {LITE,QWEN} from '../pricing';
 import type {Evidence} from '../retrieve';
 
@@ -20,7 +20,7 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
   const req={requestId:'synthetic',threadId:'context',locale:'en' as const,stage:'adult' as const,
     question:'Explain this idea.'};
   const largest:{bytes:number;source:Evidence}[]=[];
-  let count=0;
+  let count=0,fullBytes=0,compactBytes=0;
   for(const [passage,rows] of c.groups){
     const context=rows.map(r=>({lineId:r.id,quote:r.original}));
     const heading=rows.filter(r=>r.heading).map(r=>r.id);
@@ -48,7 +48,14 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
         const required=rows.length<=36||j===0||j===rows.length-1||line.heading||line.rahao||Math.abs(i-j)<=9;
         if(required)assert.ok(present.has(j+1));
       }
+      const spoken=modelPrompt(req,{...source,routing:{task:'guidance',care:'ordinary',topic:'new'}},QWEN);
+      const brief=spoken.messages![0].content![0].text!;
+      const [short]=JSON.parse(brief).evidence as Supplied[];
+      const required=given.lines.filter(row=>row.heading||row.rahao||Math.abs(row.position-given.focus)<=1);
+      assert.deepEqual(short.lines,required);
+      assert.equal(short.focus,given.focus);assert.equal(short.total,given.total);
       const bytes=Buffer.byteLength(payload);
+      fullBytes+=bytes;compactBytes+=Buffer.byteLength(brief);
       if(bytes>peak){peak=bytes;chosen=source}
       count++;
     }
@@ -56,7 +63,21 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
     largest.push({bytes:peak,source:chosen});
   }
   assert.equal(count,60555);
+  assert.ok(compactBytes<fullBytes);
+  console.info('Guide witness bytes, study and personal',fullBytes,compactBytes);
   const [first,...also]=largest.sort((a,b)=>b.bytes-a.bytes).slice(0,3).map(item=>item.source);
+  // Review of a personal answer gets exactly the study context of the
+  // selected witness, including its neighbouring lines beyond the excerpt.
+  for(const source of [first,...also]){
+    const study=modelPrompt(req,{...source,routing:{task:'study',care:'ordinary',topic:'new'}},QWEN);
+    const check=reviewPrompt(req,{...source,routing:{task:'guidance',care:'ordinary',topic:'new'}},
+      {message:'A personal reflection.',status:'ok',citations:[source.citation]});
+    const frame=JSON.parse(study.messages![0].content![0].text!).evidence[0];
+    const reviewed=JSON.parse(check.messages![0].content![0].text!).evidence;
+    assert.deepEqual(reviewed.lines,frame.lines);
+    assert.equal(reviewed.focus,frame.focus);
+    assert.equal(reviewed.total,frame.total);
+  }
   const recent=Array.from({length:3},()=>({question:'ਡ'.repeat(750),message:'ਡ'.repeat(740)}));
   // All three distinct large groups fit even with three prior questions
   // and an explicit reference to a previous reply. The byte bound is
@@ -69,7 +90,8 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
     const sent=JSON.parse(payload);
     assert.ok(Buffer.byteLength(payload)<56000);
     assert.equal(sent.question.length,750);
-    if(routed)assert.ok(sent.assignment&&sent.correction);
+    assert.ok(!('assignment' in sent||'correction' in sent));
+    if(routed)assert.match(request.system![0].text!,/Required revision/);
     assert.deepEqual(sent.evidence.map((e:Supplied)=>e.label),['A','B','C']);
     assert.equal(sent.recent.length,3);
     for(const prior of sent.recent){

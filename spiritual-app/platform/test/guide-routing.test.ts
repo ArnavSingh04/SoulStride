@@ -30,15 +30,20 @@ test('routing has finite controls, never trusts old model words and sends no gen
   const sent=JSON.parse(p.messages![0].content![0].text!);
   assert.deepEqual(sent,{earlier:[plan.recent[0].question],latest:question});
   assert.equal(p.modelId,CARD.model);assert.equal(p.inferenceConfig?.maxTokens,MAX_ROUTING_TOKENS);
-  const wire={basis:'feelings_without_direct_words',task:route.task,topic:route.topic,search:route.search};
+  const wire={contact:'no_reported_limit',basis:'unspoken_feelings',task:route.task,topic:route.topic,search:route.search};
   assert.deepEqual(readRoute(recorded(wire)),{...receipt,route});
   const schema=p.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
-  assert.deepEqual(schema.required,['basis','topic','task','search']);
-  for(const [basis,care] of [['reported_statement','reported'],['contact_limit','distance'],
+  assert.deepEqual(schema.required,['contact','basis','topic','task','search']);
+  for(const [basis,care] of [['reported_statement','reported'],
       ['observable_event','ordinary'],['own_experience','ordinary']]){
     assert.deepEqual(readRoute(recorded({...wire,basis})),{...receipt,route:{...route,care}});
   }
-  for(const bad of [recorded(route),recorded({...wire,basis:'ordinary'}),recorded({...wire,care:'assume'}),
+  // Reported speech and a limit on contact can be true simultaneously.
+  for(const basis of ['reported_statement','unspoken_feelings','observable_event','own_experience']){
+    assert.deepEqual(readRoute(recorded({...wire,basis,contact:'asked_for_distance'})),{...receipt,route:{...route,care:'distance'}});
+  }
+  for(const bad of [recorded(route),recorded({...wire,contact:null}),recorded({...wire,contact:'unconfirmed'}),
+      recorded({...wire,basis:'ordinary'}),recorded({...wire,care:'assume'}),
       recorded({...wire,topic:'related'}),recorded({...wire,task:'speak'}),
       recorded({...wire,answer:'not allowed'}),recorded({...wire,search:['private']}),recorded(wire,'other')]){
     assert.deepEqual(readRoute(bad),receipt);
@@ -245,23 +250,26 @@ test('a source-backed routed Qwen conversation declares its protocol before disp
   assert.equal(request.toolConfig,undefined);
   assert.match(request.system![0].text!,/JSON object/);
   assert.equal(data.question,question);
-  assert.match(data.assignment,/BOTH possibilities/);
-  assert.equal(data.correction,undefined);
-  const response=finished(JSON.stringify({support:'A',answer:'Did they actually say that, or are you guessing? [A] raises a question about honesty.'}));
+  assert.match(request.system![0].text!,/BOTH possibilities/);
+  assert.ok(!('assignment' in data||'correction' in data));
+  const response=finished(JSON.stringify({support:'A',clarification:'Did they actually say that, or are you guessing?',answer:'[A] raises a question about honesty.'}));
   const result=completion(response,ask,assumed,!request.toolConfig);
   const validated=assess(result,assumed,ask,false);
   assert.ok('reply' in validated);
-  const review=JSON.parse(reviewPrompt(ask,assumed,validated.reply).messages![0].content![0].text!);
-  assert.match(review.check,/UNCERTAINTY/);
-  assert.ok(!('assignment' in review));
+  const check=reviewPrompt(ask,assumed,validated.reply);
+  const review=JSON.parse(check.messages![0].content![0].text!);
+  assert.match(check.system![0].text!,/UNCERTAINTY/);
+  assert.ok(!('assignment' in review||'check' in review));
+  assert.equal(review.answer,validated.reply.message);
   assert.equal(completion(response,ask,assumed).issue,'ended_without_tool');
   const clarification:Reading={...source,routing:{topic:'same',task:'decision',care:'ordinary'}};
   const retry=modelPrompt(ask,clarification,QWEN,{maxTokens:310,correction:'decision'});
-  assert.match(JSON.parse(retry.messages![0].content![0].text!).correction,/commitment/);
+  assert.match(retry.system![0].text!,/Required revision\..+commitment/);
+  assert.ok(!('correction' in JSON.parse(retry.messages![0].content![0].text!)));
   assert.equal(retry.inferenceConfig?.maxTokens,310);
   const follow:Reading={...none,routing:{topic:'same',task:'apply',care:'ordinary'},recent:plan.recent};
-  assert.match(JSON.parse(reviewPrompt(ask,follow,
-    {status:'uncertain',message:'A practical step.',citations:[]}).messages![0].content![0].text!).check,/concrete option/);
+  assert.match(reviewPrompt(ask,follow,
+    {status:'uncertain',message:'A practical step.',citations:[]}).system![0].text!,/concrete option/);
 });
 
 test('a limit on contact is distinct from a religious prohibition or an invitation to send',()=>{
@@ -320,7 +328,7 @@ test('instructions distinguish reported speech, inferred belief, a practical act
     for(const care of ['ordinary','reported','inference','distance'] as const){
       const context:Reading={...none,routing:{topic:'new',task:'guidance',care}};
       const write=modelPrompt(ask,context,QWEN);
-      const task=JSON.parse(write.messages![0].content![0].text!).assignment;
+      const task=write.system![0].text!;
       const check=JSON.stringify(reviewPrompt(ask,context,review));
       if(care==='ordinary'||care==='inference'){
         assert.match(task,/inferred/);
@@ -348,9 +356,10 @@ test('only an assessed editorial draft can be supplied as untrusted data on a co
     assert.deepEqual(sent.revisionCandidate,['focus','decision','uncertainty'].includes(correction)?draft:undefined);
     assert.ok(!turn.system![0].text!.includes(draft.answer));
     assert.ok(!JSON.stringify({...sent,revisionCandidate:undefined}).includes('prior draft marker'));
-    assert.ok(sent.correction);
-    if(correction==='quotation')assert.match(sent.correction,/indirect prose/);
-    if(correction==='attribution')assert.match(sent.correction,/in place of the author/);
+    assert.ok(!('correction' in sent||'assignment' in sent));
+    assert.match(turn.system![0].text!,/Required revision/);
+    if(correction==='quotation')assert.match(turn.system![0].text!,/Required revision\..+indirect prose/);
+    if(correction==='attribution')assert.match(turn.system![0].text!,/in place of the author/);
     if(correction==='syntax')assert.ok(turn.toolConfig);
     else assert.equal(turn.toolConfig,undefined);
   }
@@ -378,4 +387,58 @@ test('quoted terms, generated names and malformed envelopes stay blocked with na
     const refused=completion(finished(raw),req,source,true);
     assert.deepEqual(refused,{...receipt,complete:false,text:'',issue});
   }
+});
+
+test('an inferred concern requires the writer to draw out the uncertainty in the requested language',()=>{
+  const context:Reading={...source,routing:route};
+  for(const [locale,clarification,answer] of [
+    ['en','It hurts to wonder. Did they say this, or is it a worry?','[A] asks us to consider our conduct.'],
+    ['hi','क्या उन्होंने ऐसा कहा या आपको ऐसा लग रहा है?','[A] हमारे आचरण की बात करते हैं।'],
+    ['pa','ਕੀ ਉਹਨਾਂ ਨੇ ਇੰਜ ਆਖਿਆ ਜਾਂ ਤੁਹਾਨੂੰ ਇੰਜ ਲੱਗਿਆ?','[A] ਸਾਡੇ ਵਿਹਾਰ ਦੀ ਗੱਲ ਕਰਦੇ ਨੇ।']
+  ] as const){
+    const ask={...req,locale,question:'I think a friend is upset.'};
+    const valid={support:'A',clarification,answer};
+    const embedded=completion(recorded(valid,'reply'),ask,context);
+    const plain=completion(finished(JSON.stringify(valid)),ask,context,true);
+    assert.deepEqual(embedded,plain);
+    const outcome=assess(plain,context,ask,false);
+    assert.ok('reply' in outcome,JSON.stringify(outcome));
+    assert.ok(outcome.reply.message.startsWith(clarification+'\n\n'));
+    assert.equal(outcome.reply.citations[0].lineId,citation.lineId);
+    for(const bad of ['',clarification.slice(0,-1),clarification+'\n[A]?',clarification.repeat(10)]){
+      const rejected=completion(recorded({...valid,clarification:bad},'reply'),ask,context);
+      assert.equal(rejected.complete,false);
+      assert.ok(['missing_clarification','invalid_clarification'].includes(rejected.issue!));
+    }
+    assert.equal(completion(recorded({answer,support:'A'},'reply'),ask,context).issue,'missing_clarification');
+    assert.equal(completion(recorded(valid,'reply'),ask,source).issue,'invalid_shape');
+    assert.equal(completion(recorded(valid,'reply'),{...ask,stage:'child'},context).issue,'invalid_shape');
+    const mixed=completion(recorded({...valid,clarification:locale==='hi'?'Did she say so, or was it a fear?':'क्या उसने कहा या लगा?'},'reply'),ask,context);
+    assert.deepEqual(assess(mixed,context,ask,false),{reason:'wrong_script'});
+  }
+  const en={...req,question:'I worry that my class dislikes me.'};
+  for(const [clarification,reason] of [
+    ['Are you sad about what happened?','uncertainty'],
+    ['Did they say it, or did Guru Nanak Dev Ji?','attribution'],
+    ['Did they say so, or are you guessing? Repeat the rumour?','unsafe_direction'],
+    ['Did they say so, or does this passage apply?','unsupported_claim']
+  ]){
+    const payload=completion(recorded({answer:'[A] asks us to consider our conduct.',support:'A',clarification},'reply'),en,context);
+    assert.deepEqual(assess(payload,context,en,false),{reason});
+  }
+});
+
+test('a report of a limit and an unrelated new question do not share contact or clarification rules',()=>{
+  const question='A friend requested privacy after a disagreement.';
+  const special=applyRoute({...plan,recent:[]},{...route,care:'distance',topic:'new'});
+  const ask={...req,question};
+  const stop=modelPrompt(ask,{...none,routing:special.routing},QWEN);
+  assert.ok(practical(special));
+  assert.ok(!stop.system![0].text!.includes(question));
+  assert.match(stop.system![0].text!,/no further messages/);
+  const changed=applyRoute(plan,{...route,care:'ordinary',task:'study',topic:'new'});
+  const study=modelPrompt({...ask,question:'Explain this imagery.'},{...source,routing:changed.routing},QWEN);
+  assert.ok(!JSON.stringify(study).includes(question));
+  assert.doesNotMatch(study.system![0].text!,/Their contact limit stands|BOTH possibilities/);
+  assert.match(study.system![0].text!,/passage and its imagery/);
 });

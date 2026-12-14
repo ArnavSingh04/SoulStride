@@ -292,7 +292,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           return await stop(source.fromIndex?'unavailable':'uncertain');
         correction=outcome.reason==='boundary'||source.routing?.care==='distance'&&outcome.reason==='verdict'?'boundary':
           outcome.reason==='motive'?'motive':
-          outcome.reason==='verdict'?'decision':outcome.reason==='uncertainty'?'uncertainty':
+          outcome.reason==='verdict'?'decision':['uncertainty','missing_clarification','invalid_clarification'].includes(outcome.reason)?'uncertainty':
           outcome.reason==='attribution'?'attribution':outcome.reason==='quotation'?'quotation':
           ['hidden_script','wrong_script'].includes(outcome.reason)?'script':
           ['invalid_json','json_wrapper','json_members'].includes(outcome.reason)?'syntax':
@@ -326,7 +326,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
             // the same answer. Never re-prompt with unchecked output or
             // drafts rejected for a claim, safety, motive or contact issue.
             if(['decision','uncertainty','focus'].includes(code)&&source.routing?.care!=='distance'){
-              draft={answer:result.text,support:result.support?.[0]??'NONE',personalLine:result.personalLine};
+              draft={answer:result.text,support:result.support?.[0]??'NONE',personalLine:result.personalLine,
+                ...(result.clarification?{clarification:result.clarification}:{})};
             }
           }else correction=undefined;
         }
