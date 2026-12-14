@@ -7456,10 +7456,10 @@
   },
   "courseTeaching": {
     "schema": 1,
-    "version": "2.8.0",
-    "sha256": "8147798aacd068c570b4323922963a958072f37b817d772c07cf88d354e74f6d",
-    "reviewDigest": "d6b3fc3562182caba83c6dfb477eb49fa2ab9074787dc1339e833964750bf794",
-    "previous": "2.7.0",
+    "version": "2.9.0",
+    "sha256": "5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a",
+    "reviewDigest": "32b97e39d5401490e56bbee56cbb14984eaddc182f1cb9003eb53d22755f0e15",
+    "previous": "2.8.0",
     "inventory": "5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef",
     "next": "sg.50.KKS0",
     "claims": [],
@@ -7472,54 +7472,63 @@
         "build": 117,
         "objectives": 183,
         "variants": 2196
+      },
+      {
+        "version": "2.9.0",
+        "sha256": "5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a",
+        "reviewDigest": "32b97e39d5401490e56bbee56cbb14984eaddc182f1cb9003eb53d22755f0e15",
+        "commit": "9d955f10cbe2000967c6cc7b1765ea597d222183",
+        "build": 120,
+        "objectives": 166,
+        "variants": 1992
       }
     ],
     "occurrences": 2035,
-    "distinctExcerptLines": 2020,
-    "excerptReferences": 2020,
-    "archived": 177,
+    "distinctExcerptLines": 1808,
+    "excerptReferences": 1808,
+    "archived": 108,
     "editorial": {
       "scope": "curriculum/life/README.md",
       "all": {
-        "questions": 10860,
-        "chance": 35.17,
+        "questions": 8481,
+        "chance": 36.74,
         "positions": {
-          "1": 3626,
-          "2": 4430,
-          "3": 2804
+          "1": 2889,
+          "2": 3672,
+          "3": 1920
         },
         "chars": {
-          "longest": 32.7,
-          "shortest": 37.48,
-          "uniqueLongest": 3037
+          "longest": 34.6,
+          "shortest": 39.99,
+          "uniqueLongest": 2544
         },
         "words": {
-          "longest": 34.97,
-          "shortest": 35.51,
-          "uniqueLongest": 2115
+          "longest": 37.75,
+          "shortest": 37,
+          "uniqueLongest": 1901
         }
       },
       "application": {
-        "questions": 4047,
-        "chance": 34.59,
+        "questions": 3897,
+        "chance": 37.94,
         "positions": {
-          "1": 1336,
-          "2": 1452,
-          "3": 1259
+          "1": 1404,
+          "2": 1551,
+          "3": 942
         },
         "chars": {
-          "longest": 33.95,
-          "shortest": 36.22,
-          "uniqueLongest": 1235
+          "longest": 37.76,
+          "shortest": 40.71,
+          "uniqueLongest": 1360
         },
         "words": {
-          "longest": 36.12,
-          "shortest": 33.06,
-          "uniqueLongest": 911
+          "longest": 40.36,
+          "shortest": 36.33,
+          "uniqueLongest": 1070
         }
       },
-      "nearFlags": 629,
-      "lengthFlags": 0
+      "nearFlags": 488,
+      "lengthFlags": 3
     },
     "objectives": [
       {
@@ -7631,58 +7640,34 @@
         ],
         "spans": [
           [
-            "jp.031",
             "jp.032",
             "jp.033",
             "jp.034",
             "jp.035",
-            "jp.036",
-            "jp.037"
+            "jp.036"
           ]
         ],
         "context": [
           "jp.031",
           "jp.037"
         ],
-        "archived": true,
-        "focus": "Read the questions about gifts and speech in light of the Giver and grace.",
-        "assessed": 48,
+        "focus": "I can bring Waheguru both my thanks and my longing. I can leave out the invoice.",
+        "assessed": 21,
         "recall": 12
       },
       {
         "id": "japji.5.sing",
         "origins": [
-          "japji.5.sing"
-        ],
-        "spans": [
-          [
-            "jp.038",
-            "jp.039",
-            "jp.040",
-            "jp.041",
-            "jp.042",
-            "jp.043"
-          ]
-        ],
-        "context": [
-          "jp.038",
-          "jp.048"
-        ],
-        "archived": true,
-        "focus": "Relate the opening negatives to the turn towards service and praise.",
-        "assessed": 51,
-        "recall": 12
-      },
-      {
-        "id": "japji.5.giver",
-        "origins": [
+          "japji.5.sing",
           "japji.5.giver"
         ],
         "spans": [
           [
-            "jp.044",
-            "jp.045",
-            "jp.046",
+            "jp.041",
+            "jp.042",
+            "jp.043"
+          ],
+          [
             "jp.047",
             "jp.048"
           ]
@@ -7691,9 +7676,8 @@
           "jp.038",
           "jp.048"
         ],
-        "archived": true,
-        "focus": "Trace the movement from the Guru’s teaching to the limits of description.",
-        "assessed": 48,
+        "focus": "I needed help remembering the Giver of the person sitting inches behind me.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -7714,9 +7698,8 @@
           "jp.049",
           "jp.053"
         ],
-        "archived": true,
-        "focus": "Hear the question about pilgrimage without turning it into a rule about travel.",
-        "assessed": 48,
+        "focus": "I went hoping for an answer. I came home with a question I’d forgotten to ask Mum.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -7726,8 +7709,6 @@
         ],
         "spans": [
           [
-            "jp.054",
-            "jp.055",
             "jp.056",
             "jp.057",
             "jp.058",
@@ -7739,9 +7720,8 @@
           "jp.054",
           "jp.060"
         ],
-        "archived": true,
-        "focus": "Trace how the pauri builds up reputation, overturns it and returns to the source of virtue.",
-        "assessed": 51,
+        "focus": "The kindest things anyone’s written about me can still be the things I most need to ask Waheguru for.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -7751,8 +7731,6 @@
         ],
         "spans": [
           [
-            "jp.061",
-            "jp.062",
             "jp.063",
             "jp.064",
             "jp.065",
@@ -7763,9 +7741,8 @@
           "jp.061",
           "jp.066"
         ],
-        "archived": true,
-        "focus": "Follow the change from the vastness of creation to the hold of death.",
-        "assessed": 48,
+        "focus": "I can listen for Waheguru even here, where fifty years feels far too short.",
+        "assessed": 18,
         "recall": 12
       },
       {
@@ -7778,114 +7755,69 @@
             "jp.067",
             "jp.068",
             "jp.069",
-            "jp.070",
-            "jp.071",
-            "jp.072"
+            "jp.070"
           ]
         ],
         "context": [
           "jp.067",
           "jp.072"
         ],
-        "archived": true,
-        "focus": "Trace the link between embodied practice and sacred learning.",
-        "assessed": 51,
+        "focus": "I can leave room for his voice to change. I know who still needs to hear the truth from him.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.10",
         "origins": [
-          "japji.10"
-        ],
-        "spans": [
-          [
-            "jp.073",
-            "jp.074",
-            "jp.075",
-            "jp.076",
-            "jp.077",
-            "jp.078"
-          ]
-        ],
-        "context": [
-          "jp.073",
-          "jp.078"
-        ],
-        "archived": true,
-        "focus": "Read the bathing image alongside listening.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.11",
-        "origins": [
+          "japji.10",
           "japji.11"
         ],
         "spans": [
           [
+            "jp.073"
+          ],
+          [
+            "jp.075",
+            "jp.076"
+          ],
+          [
             "jp.079",
             "jp.080",
-            "jp.081",
-            "jp.082",
-            "jp.083",
-            "jp.084"
+            "jp.081"
           ]
         ],
         "context": [
-          "jp.079",
+          "jp.073",
           "jp.084"
         ],
-        "archived": true,
-        "focus": "Notice who appears on either side of a single line.",
-        "assessed": 48,
+        "focus": "I nearly hid the very question the words had stirred in me.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.12",
         "origins": [
-          "japji.12"
-        ],
-        "spans": [
-          [
-            "jp.085",
-            "jp.086",
-            "jp.087",
-            "jp.088",
-            "jp.089",
-            "jp.090"
-          ]
-        ],
-        "context": [
-          "jp.085",
-          "jp.090"
-        ],
-        "archived": true,
-        "focus": "Distinguish taking Naam to heart from where it is known.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.13",
-        "origins": [
+          "japji.12",
           "japji.13"
         ],
         "spans": [
           [
+            "jp.089",
+            "jp.090"
+          ],
+          [
             "jp.091",
             "jp.092",
             "jp.093",
-            "jp.094",
-            "jp.095",
-            "jp.096"
+            "jp.094"
           ]
         ],
         "context": [
-          "jp.091",
+          "jp.085",
           "jp.096"
         ],
-        "archived": true,
-        "focus": "Trace the shift in scale without claiming every fact.",
-        "assessed": 51,
+        "focus": "I had words for all the worlds. I hadn’t heard Mum in the same room.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -7907,9 +7839,8 @@
           "jp.097",
           "jp.102"
         ],
-        "archived": true,
-        "focus": "Trace path words to the relationship in the fourth line.",
-        "assessed": 51,
+        "focus": "I mistook an easy booking for an open path. I understood more about dharam as we moved the chairs.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -7931,117 +7862,57 @@
           "jp.103",
           "jp.108"
         ],
-        "archived": true,
-        "focus": "Identify this return of the refrain and its place after liberation.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.16.honour",
-        "origins": [
-          "japji.16.honour"
-        ],
-        "spans": [
-          [
-            "jp.109",
-            "jp.110",
-            "jp.111",
-            "jp.112",
-            "jp.113",
-            "jp.114"
-          ]
-        ],
-        "context": [
-          "jp.109",
-          "jp.132"
-        ],
-        "archived": true,
-        "focus": "Hear where the subject changes to the Creator’s works.",
-        "assessed": 48,
+        "focus": "I used to wake up the whole house. Next Sunday I’m looking forward to the call that wakes me.",
+        "assessed": 21,
         "recall": 12
       },
       {
         "id": "japji.16.support",
         "origins": [
+          "japji.16.honour",
           "japji.16.support"
         ],
         "spans": [
           [
             "jp.115",
             "jp.116",
-            "jp.117",
-            "jp.118",
-            "jp.119",
-            "jp.120"
+            "jp.117"
           ]
         ],
         "context": [
           "jp.109",
           "jp.132"
         ],
-        "archived": true,
-        "focus": "Trace the question about support.",
-        "assessed": 48,
+        "focus": "If I call a rule fair, I can ask whose experience would put that claim to the test.",
+        "assessed": 21,
         "recall": 12
       },
       {
         "id": "japji.16",
         "origins": [
-          "japji.16"
-        ],
-        "spans": [
-          [
-            "jp.121",
-            "jp.122",
-            "jp.123",
-            "jp.124",
-            "jp.125",
-            "jp.126",
-            "jp.127",
-            "jp.128",
-            "jp.129",
-            "jp.130",
-            "jp.131",
-            "jp.132"
-          ]
-        ],
-        "context": [
-          "jp.109",
-          "jp.132"
-        ],
-        "archived": true,
-        "focus": "Distinguish the Pen from the person attempting an account.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.17",
-        "origins": [
+          "japji.16",
           "japji.17"
         ],
         "spans": [
           [
-            "jp.133",
-            "jp.134",
-            "jp.135",
-            "jp.136",
-            "jp.137",
-            "jp.138",
-            "jp.139",
-            "jp.140",
-            "jp.141",
-            "jp.142",
-            "jp.143",
-            "jp.144"
+            "jp.129",
+            "jp.130",
+            "jp.131",
+            "jp.132"
+          ],
+          [
+            "jp.133"
+          ],
+          [
+            "jp.140"
           ]
         ],
         "context": [
-          "jp.133",
+          "jp.109",
           "jp.144"
         ],
-        "archived": true,
-        "focus": "Follow a pattern across an Ang boundary.",
-        "assessed": 48,
+        "focus": "I thought my part in the prayer ended when I ran out of words. It could begin there.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -8051,16 +7922,10 @@
         ],
         "spans": [
           [
-            "jp.145",
-            "jp.146",
-            "jp.147",
-            "jp.148",
-            "jp.149",
-            "jp.150",
-            "jp.151",
             "jp.152",
-            "jp.153",
-            "jp.154",
+            "jp.153"
+          ],
+          [
             "jp.155",
             "jp.156"
           ]
@@ -8069,60 +7934,34 @@
           "jp.145",
           "jp.156"
         ],
-        "archived": true,
-        "focus": "Locate a change in the refrain.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.19.words",
-        "origins": [
-          "japji.19.words"
-        ],
-        "spans": [
-          [
-            "jp.157",
-            "jp.158",
-            "jp.159",
-            "jp.160",
-            "jp.161",
-            "jp.162",
-            "jp.163",
-            "jp.164",
-            "jp.165"
-          ]
-        ],
-        "context": [
-          "jp.157",
-          "jp.171"
-        ],
-        "archived": true,
-        "focus": "Track the change from asankh to akharee.",
-        "assessed": 48,
+        "focus": "I warned my aunt in my own voice. Why did I want to do his?",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.19",
         "origins": [
+          "japji.19.words",
           "japji.19"
         ],
         "spans": [
           [
             "jp.166",
             "jp.167",
-            "jp.168",
-            "jp.169",
-            "jp.170",
-            "jp.171"
+            "jp.168"
+          ],
+          [
+            "jp.160",
+            "jp.161",
+            "jp.162"
           ]
         ],
         "context": [
           "jp.157",
           "jp.171"
         ],
-        "archived": true,
-        "focus": "Connect the reach of Naam with a limit on speech.",
-        "assessed": 48,
+        "focus": "I still want that kitchen back. I remembered Waheguru on platform two.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -8132,10 +7971,6 @@
         ],
         "spans": [
           [
-            "jp.172",
-            "jp.173",
-            "jp.174",
-            "jp.175",
             "jp.176",
             "jp.177",
             "jp.178",
@@ -8148,54 +7983,23 @@
           "jp.172",
           "jp.181"
         ],
-        "archived": true,
-        "focus": "Follow the turn from a garment to the mind.",
-        "assessed": 48,
+        "focus": "I heard what I’d been asking Kiran to do every week. I could stop putting that job back on her.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.21",
         "origins": [
-          "japji.21"
-        ],
-        "spans": [
-          [
-            "jp.182",
-            "jp.183",
-            "jp.184",
-            "jp.185",
-            "jp.186",
-            "jp.187",
-            "jp.188",
-            "jp.189",
-            "jp.190",
-            "jp.191",
-            "jp.192",
-            "jp.193",
-            "jp.194",
-            "jp.195",
-            "jp.196",
-            "jp.197",
-            "jp.198",
-            "jp.199"
-          ]
-        ],
-        "context": [
-          "jp.182",
-          "jp.199"
-        ],
-        "archived": true,
-        "focus": "Follow the questions about creation to the one who knows.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.22",
-        "origins": [
+          "japji.21",
           "japji.22"
         ],
         "spans": [
           [
+            "jp.195",
+            "jp.196",
+            "jp.197",
+            "jp.198",
+            "jp.199",
             "jp.200",
             "jp.201",
             "jp.202",
@@ -8204,12 +8008,11 @@
           ]
         ],
         "context": [
-          "jp.200",
+          "jp.182",
           "jp.204"
         ],
-        "archived": true,
-        "focus": "Read the condition that comes before writing a complete account.",
-        "assessed": 51,
+        "focus": "I nearly won a contest in humility. I’d like to go back and hear what the others said.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -8219,19 +8022,20 @@
         ],
         "spans": [
           [
-            "jp.205",
-            "jp.206",
             "jp.207",
             "jp.208"
+          ],
+          [
+            "jp.205",
+            "jp.206"
           ]
         ],
         "context": [
           "jp.205",
           "jp.208"
         ],
-        "archived": true,
-        "focus": "Trace the change in scale across the last two lines.",
-        "assessed": 48,
+        "focus": "I wanted a whole table of cousins to notice how little I needed.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -8241,16 +8045,6 @@
         ],
         "spans": [
           [
-            "jp.209",
-            "jp.210",
-            "jp.211",
-            "jp.212",
-            "jp.213",
-            "jp.214",
-            "jp.215",
-            "jp.216",
-            "jp.217",
-            "jp.218",
             "jp.219",
             "jp.220",
             "jp.221",
@@ -8263,9 +8057,8 @@
           "jp.209",
           "jp.224"
         ],
-        "archived": true,
-        "focus": "Trace the search for an outer limit.",
-        "assessed": 48,
+        "focus": "Mum rubbed out the last dot. We turned back to a line she still wonders about.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8277,19 +8070,18 @@
           [
             "jp.225",
             "jp.226",
-            "jp.227",
-            "jp.228",
-            "jp.229",
-            "jp.230",
-            "jp.231",
+            "jp.227"
+          ],
+          [
+            "jp.230"
+          ],
+          [
             "jp.232",
             "jp.233",
             "jp.234",
-            "jp.235",
-            "jp.236",
-            "jp.237",
-            "jp.238",
-            "jp.239",
+            "jp.235"
+          ],
+          [
             "jp.240",
             "jp.241"
           ]
@@ -8298,117 +8090,61 @@
           "jp.225",
           "jp.241"
         ],
-        "archived": true,
-        "focus": "Read the difficult turn from hunger to gift in its own voice.",
-        "assessed": 48,
+        "focus": "I can bring my question about hunger to Waheguru. I can ask Meena how she’d like us to share a meal.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.26.trade",
         "origins": [
-          "japji.26.trade"
-        ],
-        "spans": [
-          [
-            "jp.242",
-            "jp.243",
-            "jp.244",
-            "jp.245",
-            "jp.246",
-            "jp.247",
-            "jp.248",
-            "jp.249",
-            "jp.250",
-            "jp.251"
-          ]
-        ],
-        "context": [
-          "jp.242",
-          "jp.267"
-        ],
-        "archived": true,
-        "focus": "Find the turn from a market to a court.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.26",
-        "origins": [
+          "japji.26.trade",
           "japji.26"
         ],
         "spans": [
           [
-            "jp.252",
-            "jp.253",
-            "jp.254",
-            "jp.255",
-            "jp.256",
-            "jp.257",
-            "jp.258",
-            "jp.259",
-            "jp.260",
-            "jp.261",
+            "jp.242",
+            "jp.243"
+          ],
+          [
+            "jp.246",
+            "jp.247",
+            "jp.248",
+            "jp.249"
+          ],
+          [
             "jp.262",
             "jp.263",
             "jp.264",
-            "jp.265",
-            "jp.266",
-            "jp.267"
+            "jp.265"
           ]
         ],
         "context": [
           "jp.242",
           "jp.267"
         ],
-        "archived": true,
-        "focus": "Trace the move from named voices to countless possible speakers.",
-        "assessed": 48,
+        "focus": "I could work out her refund to the cent. I wanted a receipt from Waheguru too.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.27.song",
         "origins": [
-          "japji.27.song"
+          "japji.27.song",
+          "japji.27"
         ],
         "spans": [
           [
             "jp.268",
             "jp.269",
             "jp.270",
-            "jp.271",
-            "jp.272",
-            "jp.273",
-            "jp.274",
-            "jp.275",
-            "jp.276",
-            "jp.277",
-            "jp.278",
-            "jp.279",
-            "jp.280",
+            "jp.271"
+          ],
+          [
             "jp.281",
             "jp.282",
             "jp.283"
-          ]
-        ],
-        "context": [
-          "jp.268",
-          "jp.289"
-        ],
-        "archived": true,
-        "focus": "Trace the widening scale of the song.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.27",
-        "origins": [
-          "japji.27"
-        ],
-        "spans": [
+          ],
           [
-            "jp.284",
-            "jp.285",
-            "jp.286",
             "jp.287",
             "jp.288",
             "jp.289"
@@ -8418,35 +8154,16 @@
           "jp.268",
           "jp.289"
         ],
-        "archived": true,
-        "focus": "Recognise who cannot be commanded.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.28.signs",
-        "origins": [
-          "japji.28.signs"
-        ],
-        "spans": [
-          [
-            "jp.290",
-            "jp.291"
-          ]
-        ],
-        "context": [
-          "jp.290",
-          "jp.294"
-        ],
-        "archived": true,
-        "focus": "Read the staff and trust as a pair.",
-        "assessed": 48,
+        "focus": "I meant every word of the prayer. It was the promise I made afterwards that I needed to take back.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.28",
         "origins": [
-          "japji.28"
+          "japji.28.signs",
+          "japji.28",
+          "japji.28.salute"
         ],
         "spans": [
           [
@@ -8459,26 +8176,6 @@
         ],
         "focus": "I can feel the sting and still hear my friend on the other end of the call.",
         "assessed": 27,
-        "recall": 12
-      },
-      {
-        "id": "japji.28.salute",
-        "origins": [
-          "japji.28.salute"
-        ],
-        "spans": [
-          [
-            "jp.293",
-            "jp.294"
-          ]
-        ],
-        "context": [
-          "jp.290",
-          "jp.294"
-        ],
-        "archived": true,
-        "focus": "Distinguish Aad and anaad in the closing line.",
-        "assessed": 48,
         "recall": 12
       },
       {
@@ -8499,9 +8196,8 @@
           "jp.295",
           "jp.299"
         ],
-        "archived": true,
-        "focus": "Read the reach of the sound beside the mention of powers.",
-        "assessed": 48,
+        "focus": "One note meant a great deal to me. It gave me no way to rank our two hearts.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8523,9 +8219,8 @@
           "jp.300",
           "jp.305"
         ],
-        "archived": true,
-        "focus": "Follow who sees whom and why this evokes wonder.",
-        "assessed": 48,
+        "focus": "I’m glad she saw me dance. When I pray, I bow to the One who sees us both.",
+        "assessed": 18,
         "recall": 12
       },
       {
@@ -8538,18 +8233,15 @@
             "jp.306",
             "jp.307",
             "jp.308",
-            "jp.309",
-            "jp.310",
-            "jp.311"
+            "jp.309"
           ]
         ],
         "context": [
           "jp.306",
           "jp.311"
         ],
-        "archived": true,
-        "focus": "Read the words about giving once alongside the Creator’s watching.",
-        "assessed": 48,
+        "focus": "That first Friday I was full of thanks. How much has carried on since then that I’ve stopped seeing?",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -8570,9 +8262,8 @@
           "jp.312",
           "jp.316"
         ],
-        "archived": true,
-        "focus": "Trace a change of scale without turning the images into a formula.",
-        "assessed": 48,
+        "focus": "I came up here to repeat the Name. Somewhere along the way I started trying to repeat a morning.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8584,10 +8275,9 @@
           [
             "jp.317",
             "jp.318",
-            "jp.319",
-            "jp.320",
-            "jp.321",
-            "jp.322",
+            "jp.319"
+          ],
+          [
             "jp.323",
             "jp.324"
           ]
@@ -8596,56 +8286,34 @@
           "jp.317",
           "jp.324"
         ],
-        "archived": true,
-        "focus": "Follow jor from knowledge to the source of power.",
-        "assessed": 48,
+        "focus": "I thought only the person who needed the camera depended on Waheguru.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "japji.34.earth",
         "origins": [
-          "japji.34.earth"
-        ],
-        "spans": [
-          [
-            "jp.325",
-            "jp.326",
-            "jp.327",
-            "jp.328",
-            "jp.329"
-          ]
-        ],
-        "context": [
-          "jp.325",
-          "jp.335"
-        ],
-        "archived": true,
-        "focus": "Track the repeated tis vich as the focus narrows.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "japji.34",
-        "origins": [
+          "japji.34.earth",
           "japji.34"
         ],
         "spans": [
           [
+            "jp.327",
+            "jp.328",
+            "jp.329",
             "jp.330",
             "jp.331",
             "jp.332",
             "jp.333",
-            "jp.334",
-            "jp.335"
+            "jp.334"
           ]
         ],
         "context": [
           "jp.325",
           "jp.335"
         ],
-        "archived": true,
-        "focus": "Use neighbouring words to read karamee and karam.",
-        "assessed": 48,
+        "focus": "I can take a deed seriously. I don’t have to pass judgement on a whole life to decide where I’ll live.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8657,12 +8325,9 @@
           [
             "jp.336",
             "jp.337",
-            "jp.338",
-            "jp.339",
-            "jp.340",
-            "jp.341",
-            "jp.342",
-            "jp.343",
+            "jp.338"
+          ],
+          [
             "jp.344",
             "jp.345"
           ]
@@ -8671,9 +8336,8 @@
           "jp.336",
           "jp.345"
         ],
-        "archived": true,
-        "focus": "Read the first line back towards pauri 34 and the next one forwards.",
-        "assessed": 48,
+        "focus": "I came to see the sky. I found myself in awe of the night crew too.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8689,17 +8353,15 @@
             "jp.349",
             "jp.350",
             "jp.351",
-            "jp.352",
-            "jp.353"
+            "jp.352"
           ]
         ],
         "context": [
           "jp.346",
           "jp.353"
         ],
-        "archived": true,
-        "focus": "Read the pause about what words cannot convey.",
-        "assessed": 48,
+        "focus": "So much can change in the distance between a cup and a chair.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8712,9 +8374,9 @@
             "jp.354",
             "jp.355",
             "jp.356",
-            "jp.357",
-            "jp.358",
-            "jp.359",
+            "jp.357"
+          ],
+          [
             "jp.360",
             "jp.361",
             "jp.362",
@@ -8725,9 +8387,8 @@
           "jp.354",
           "jp.371"
         ],
-        "archived": true,
-        "focus": "Distinguish the presence described from the appearance we cannot capture.",
-        "assessed": 48,
+        "focus": "His lie was his. I nearly let it come between me and Waheguru.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8751,9 +8412,8 @@
           "jp.354",
           "jp.371"
         ],
-        "archived": true,
-        "focus": "Hear the relationship between Hukam and action.",
-        "assessed": 48,
+        "focus": "Even reaching across an ocean could be part of the work unfolding in Hukam.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8776,9 +8436,8 @@
           "jp.372",
           "jp.378"
         ],
-        "archived": true,
-        "focus": "Read the workshop as an image of inner formation.",
-        "assessed": 48,
+        "focus": "I heard where the old cook’s sentence stopped. What did I want Jas to hear next?",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8788,7 +8447,6 @@
         ],
         "spans": [
           [
-            "jp.379",
             "jp.380",
             "jp.381",
             "jp.382",
@@ -8801,129 +8459,56 @@
           "jp.379",
           "jp.385"
         ],
-        "archived": true,
-        "focus": "Read near and far alongside each person’s actions.",
-        "assessed": 51,
+        "focus": "We kept that room open together. She waited for me alone.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "sodar.1.opening",
         "origins": [
-          "sodar.1.opening"
-        ],
-        "spans": [
-          [
-            "sg.8.9ANB",
-            "sg.8.GFAU",
-            "sg.8.LH7J",
-            "sg.8.3HXF",
-            "sg.8.GBW3"
-          ]
-        ],
-        "context": [
-          "sg.8.9ANB",
-          "sg.9.K69L"
-        ],
-        "archived": true,
-        "focus": "Distinguish the heading, invocation and opening question.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "sodar.1.song",
-        "origins": [
-          "sodar.1.song"
-        ],
-        "spans": [
-          [
-            "sg.8.J190",
-            "sg.8.012K",
-            "sg.8.NWQV",
-            "sg.8.BV0B",
-            "sg.8.0458",
-            "sg.9.7AGV",
-            "sg.9.8JZZ",
-            "sg.9.M1J8",
-            "sg.9.J64E",
-            "sg.9.WSFG",
-            "sg.9.AEML"
-          ]
-        ],
-        "context": [
-          "sg.8.9ANB",
-          "sg.9.K69L"
-        ],
-        "archived": true,
-        "focus": "Use the local wording to distinguish this list from Japji pauri 27.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "sodar.1",
-        "origins": [
+          "sodar.1.opening",
+          "sodar.1.song",
           "sodar.1"
         ],
         "spans": [
           [
+            "sg.8.LH7J",
+            "sg.8.3HXF",
+            "sg.8.GBW3",
+            "sg.8.J190"
+          ],
+          [
+            "sg.9.J64E",
+            "sg.9.WSFG",
+            "sg.9.AEML",
             "sg.9.S13U",
-            "sg.9.3407",
-            "sg.9.3MUK",
-            "sg.9.DG4Z",
-            "sg.9.52A7",
-            "sg.9.F8PK",
-            "sg.9.RMED",
-            "sg.9.K69L"
+            "sg.9.3407"
           ]
         ],
         "context": [
           "sg.8.9ANB",
           "sg.9.K69L"
         ],
-        "archived": true,
-        "focus": "Follow the reordered address and distinguish the ending from Japji 27.",
-        "assessed": 48,
+        "focus": "I thought Mum knew the words. It turns out I could begin with the sound outside my window.",
+        "assessed": 21,
         "recall": 12
       },
       {
         "id": "sodar.2.opening",
         "origins": [
-          "sodar.2.opening"
+          "sodar.2.opening",
+          "sodar.2"
         ],
         "spans": [
           [
-            "sg.9.G9XC",
             "sg.9.6K1B",
             "sg.9.JP9V",
             "sg.9.H5HB",
             "sg.9.SVR1",
             "sg.9.WL9H",
-            "sg.9.AX53",
-            "sg.9.WC54",
-            "sg.9.TXLX",
-            "sg.9.YVTH",
-            "sg.9.M65L"
-          ]
-        ],
-        "context": [
-          "sg.9.G9XC",
-          "sg.9.R8CU"
-        ],
-        "archived": true,
-        "focus": "Read the two uses of mil in light of the closing line of stanza two.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "sodar.2",
-        "origins": [
-          "sodar.2"
-        ],
-        "spans": [
+            "sg.9.AX53"
+          ],
           [
-            "sg.9.F7WM",
-            "sg.9.M6TF",
-            "sg.9.T68Y",
-            "sg.9.0UHE",
             "sg.9.36YB",
             "sg.9.Q5BK",
             "sg.9.3N6N",
@@ -8934,9 +8519,8 @@
           "sg.9.G9XC",
           "sg.9.R8CU"
         ],
-        "archived": true,
-        "focus": "Recognise disciplined practice and dependence on the One in the same stanza.",
-        "assessed": 48,
+        "focus": "I thought the best thing about reading that stanza would be reaching the end without help. Then we went back.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8946,7 +8530,6 @@
         ],
         "spans": [
           [
-            "sg.9.5ZH5",
             "sg.9.W829",
             "sg.9.J2BJ",
             "sg.9.15PS",
@@ -8959,9 +8542,8 @@
           "sg.9.5ZH5",
           "sg.10.ZTUC"
         ],
-        "archived": true,
-        "focus": "Read the question to Mother and the words about the True One as a pair.",
-        "assessed": 48,
+        "focus": "I went to ask for something. I came to miss the One I was asking.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -8971,14 +8553,16 @@
         ],
         "spans": [
           [
-            "sg.9.ZMHE",
-            "sg.9.3PAD",
             "sg.9.TM30",
-            "sg.9.6VZM",
+            "sg.9.6VZM"
+          ],
+          [
             "sg.9.D3SF",
             "sg.9.JCB0",
             "sg.9.KSKR",
-            "sg.9.DEKT",
+            "sg.9.DEKT"
+          ],
+          [
             "sg.9.KAQZ",
             "sg.10.CSBR",
             "sg.10.PH3Z",
@@ -8989,9 +8573,8 @@
           "sg.9.5ZH5",
           "sg.10.ZTUC"
         ],
-        "archived": true,
-        "focus": "Trace the concern about forgetting from the refrain into the closing warning.",
-        "assessed": 48,
+        "focus": "I learnt how to mend a bicycle from Dad. I nearly turned the gift of seva into something passed down by birth.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9001,13 +8584,13 @@
         ],
         "spans": [
           [
-            "sg.10.LMBS",
-            "sg.10.2TNR",
             "sg.10.NRC0",
             "sg.10.6C6N",
             "sg.10.V7G9",
             "sg.10.QEHF",
-            "sg.10.TZFJ",
+            "sg.10.TZFJ"
+          ],
+          [
             "sg.10.J5YR",
             "sg.10.3B06",
             "sg.10.4174",
@@ -9018,9 +8601,8 @@
           "sg.10.LMBS",
           "sg.10.H5GP"
         ],
-        "archived": true,
-        "focus": "Read both lines of the refrain to distinguish the friend addressed from the companion named.",
-        "assessed": 60,
+        "focus": "Biji’s voice stopped before the bus left town. I could still ask the Guru for the light of Naam.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9030,7 +8612,6 @@
         ],
         "spans": [
           [
-            "sg.10.9P2F",
             "sg.10.5PF1",
             "sg.10.ZH72",
             "sg.10.C143",
@@ -9038,30 +8619,30 @@
             "sg.10.7L0M",
             "sg.10.HJQL",
             "sg.10.TYVV",
-            "sg.10.59FL",
-            "sg.10.F2Z9",
-            "sg.10.URFH"
+            "sg.10.59FL"
           ]
         ],
         "context": [
           "sg.10.9P2F",
           "sg.10.URFH"
         ],
-        "archived": true,
-        "focus": "Distinguish a useful next step from going over the same worry again.",
-        "assessed": 48,
+        "focus": "At midnight I wanted the receipt to tell me Friday would be all right. At nine I needed a number.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "sopurakh.1",
         "origins": [
-          "sopurakh.1"
+          "sopurakh.1",
+          "sopurakh.1.service"
         ],
         "spans": [
           [
-            "sg.10.5Z1H",
-            "sg.10.XLBA",
-            "sg.10.546S",
+            "sg.11.19B9",
+            "sg.11.L2H2",
+            "sg.11.VYNS"
+          ],
+          [
             "sg.10.7A3W",
             "sg.10.R0RP",
             "sg.10.Y4GD",
@@ -9072,32 +8653,8 @@
           "sg.10.5Z1H",
           "sg.11.GMYB"
         ],
-        "archived": true,
-        "focus": "Trace who is included when “all” returns.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "sopurakh.1.service",
-        "origins": [
-          "sopurakh.1.service"
-        ],
-        "spans": [
-          [
-            "sg.11.19B9",
-            "sg.11.L2H2",
-            "sg.11.VYNS",
-            "sg.11.RBRY",
-            "sg.11.J3TN"
-          ]
-        ],
-        "context": [
-          "sg.10.5Z1H",
-          "sg.11.GMYB"
-        ],
-        "archived": true,
-        "focus": "Read the contrast between giving and asking in light of the One in every heart.",
-        "assessed": 48,
+        "focus": "I could take the rice home without signing up to earn it.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9107,9 +8664,13 @@
         ],
         "spans": [
           [
+            "sg.11.E68A"
+          ],
+          [
             "sg.11.WA39",
-            "sg.11.WXAW",
-            "sg.11.E68A",
+            "sg.11.WXAW"
+          ],
+          [
             "sg.11.AZ2A",
             "sg.11.ZPJH"
           ]
@@ -9118,9 +8679,8 @@
           "sg.10.5Z1H",
           "sg.11.GMYB"
         ],
-        "archived": true,
-        "focus": "Follow the movement from the Fearless One to the release of fear.",
-        "assessed": 48,
+        "focus": "The very line that kept me awake gave me something to hope for.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -9130,14 +8690,15 @@
         ],
         "spans": [
           [
+            "sg.11.EG5N"
+          ],
+          [
             "sg.11.BWH4",
             "sg.11.BZ3S",
             "sg.11.20JR",
-            "sg.11.VPRV",
-            "sg.11.EG5N",
-            "sg.11.DREX",
-            "sg.11.X5GM",
-            "sg.11.XMW3",
+            "sg.11.VPRV"
+          ],
+          [
             "sg.11.Z23M",
             "sg.11.GMYB"
           ]
@@ -9146,9 +8707,8 @@
           "sg.10.5Z1H",
           "sg.11.GMYB"
         ],
-        "archived": true,
-        "focus": "Follow a long list of practices to its ending in praise.",
-        "assessed": 48,
+        "focus": "I can put our next evening of praise on the calendar. Only Waheguru knows both our hearts.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -9158,22 +8718,19 @@
         ],
         "spans": [
           [
-            "sg.11.PU4S",
             "sg.11.GWN2",
             "sg.11.J4VD",
             "sg.11.2Q5J",
             "sg.11.QNAM",
-            "sg.11.118H",
-            "sg.11.WPW0"
+            "sg.11.118H"
           ]
         ],
         "context": [
           "sg.11.PU4S",
           "sg.12.V9GC"
         ],
-        "archived": true,
-        "focus": "Hear the refrain about receiving before reading the image of a jewel.",
-        "assessed": 48,
+        "focus": "I can thank Waheguru for an offer and still ask what I’m turning towards as I answer it.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9183,27 +8740,25 @@
         ],
         "spans": [
           [
+            "sg.11.WPW0",
             "sg.11.VSZM",
             "sg.11.ZRNB",
             "sg.11.X4LD",
-            "sg.11.R647",
+            "sg.11.R647"
+          ],
+          [
             "sg.11.FPYB",
             "sg.11.7906",
             "sg.11.D9TJ",
-            "sg.11.N8TZ",
-            "sg.12.XXG7",
-            "sg.12.FB8H",
-            "sg.12.C9G1",
-            "sg.12.V9GC"
+            "sg.11.N8TZ"
           ]
         ],
         "context": [
           "sg.11.PU4S",
           "sg.12.V9GC"
         ],
-        "archived": true,
-        "focus": "Keep separation and meeting inside the picture of one river.",
-        "assessed": 48,
+        "focus": "I’d been praying for two pins to touch. I could ask to know Waheguru on either side of the map.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -9213,11 +8768,14 @@
         ],
         "spans": [
           [
-            "sg.12.QMNP",
-            "sg.12.C1M8",
-            "sg.12.3BMK",
             "sg.12.DM2A",
-            "sg.12.35VY",
+            "sg.12.35VY"
+          ],
+          [
+            "sg.12.C1M8",
+            "sg.12.3BMK"
+          ],
+          [
             "sg.12.PBVU",
             "sg.12.A1MY"
           ]
@@ -9226,9 +8784,8 @@
           "sg.12.QMNP",
           "sg.12.A1MY"
         ],
-        "archived": true,
-        "focus": "Notice how a picture of being stuck becomes a question to one’s own mind.",
-        "assessed": 48,
+        "focus": "The welcome I once needed can be the very thing I start guarding for myself.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9238,13 +8795,16 @@
         ],
         "spans": [
           [
-            "sg.12.YTAK",
             "sg.12.Y2GA",
             "sg.12.4RGG",
             "sg.12.QSEF",
-            "sg.12.6LJU",
+            "sg.12.6LJU"
+          ],
+          [
             "sg.12.RZ95",
-            "sg.12.9108",
+            "sg.12.9108"
+          ],
+          [
             "sg.12.17FB",
             "sg.12.FHZR",
             "sg.12.BMYR",
@@ -9255,46 +8815,30 @@
           "sg.12.YTAK",
           "sg.12.9B0E"
         ],
-        "archived": true,
-        "focus": "Hold together the urgency of this opportunity and the humility of the closing request.",
-        "assessed": 48,
+        "focus": "I keep asking, “How far behind am I?” I could also ask, “Who can I turn to in this very life?”",
+        "assessed": 21,
         "recall": 12
       },
       {
         "id": "sohila.1",
         "origins": [
-          "sohila.1"
+          "sohila.1",
+          "sohila.1.call"
         ],
         "spans": [
           [
-            "sg.12.EJU3",
-            "sg.12.3S3R",
+            "sg.12.SW9M",
+            "sg.12.N9S9"
+          ],
+          [
             "sg.12.ZGW1",
             "sg.12.C4LK",
             "sg.12.Q8LX",
             "sg.12.CAY7",
             "sg.12.QUH2",
             "sg.12.1051"
-          ]
-        ],
-        "context": [
-          "sg.12.EJU3",
-          "sg.12.37AH"
-        ],
-        "archived": true,
-        "focus": "Hear what makes a place a home for this song.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "sohila.1.call",
-        "origins": [
-          "sohila.1.call"
-        ],
-        "spans": [
+          ],
           [
-            "sg.12.SW9M",
-            "sg.12.N9S9",
             "sg.12.CE8B",
             "sg.12.37AH"
           ]
@@ -9303,9 +8847,8 @@
           "sg.12.EJU3",
           "sg.12.37AH"
         ],
-        "archived": true,
-        "focus": "Follow the wedding image from one gathering to a call that comes to every home.",
-        "assessed": 48,
+        "focus": "We’ve all got the jobs we prayed for. There’s still a blessing I’d like to ask of my friends.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -9315,7 +8858,6 @@
         ],
         "spans": [
           [
-            "sg.12.51N3",
             "sg.12.H9XK",
             "sg.12.ATCX",
             "sg.12.JHL9",
@@ -9328,9 +8870,8 @@
           "sg.12.51N3",
           "sg.12.8GAV"
         ],
-        "archived": true,
-        "focus": "Connect the many teachings and the one Guru with one sun and many seasons.",
-        "assessed": 48,
+        "focus": "I’d invited four people and brought one answer for all of them.",
+        "assessed": 18,
         "recall": 12
       },
       {
@@ -9340,20 +8881,20 @@
         ],
         "spans": [
           [
-            "sg.13.46PB",
-            "sg.13.DMKL",
-            "sg.13.CWTS",
             "sg.13.5L8J",
             "sg.13.83N9"
+          ],
+          [
+            "sg.13.DMKL",
+            "sg.13.CWTS"
           ]
         ],
         "context": [
           "sg.13.46PB",
           "sg.13.GA86"
         ],
-        "archived": true,
-        "focus": "See how an offering of light grows to the scale of the sky.",
-        "assessed": 48,
+        "focus": "My flower can take its time. My thank you can begin tonight.",
+        "assessed": 15,
         "recall": 12
       },
       {
@@ -9363,12 +8904,16 @@
         ],
         "spans": [
           [
-            "sg.13.77XK",
-            "sg.13.472J",
             "sg.13.215J",
             "sg.13.K7Z2",
             "sg.13.Y7QW",
-            "sg.13.P7TK",
+            "sg.13.P7TK"
+          ],
+          [
+            "sg.13.77XK",
+            "sg.13.472J"
+          ],
+          [
             "sg.13.7CLJ",
             "sg.13.GA86"
           ]
@@ -9377,9 +8922,8 @@
           "sg.13.46PB",
           "sg.13.GA86"
         ],
-        "archived": true,
-        "focus": "Hold together the many eyes and no eyes, then hear the prayer that follows the light.",
-        "assessed": 48,
+        "focus": "My camera never had the power to decide whose face held the Light.",
+        "assessed": 18,
         "recall": 12
       },
       {
@@ -9389,15 +8933,14 @@
         ],
         "spans": [
           [
-            "sg.13.1W54",
-            "sg.13.WWAF",
-            "sg.13.5T2R",
             "sg.13.LEKU",
-            "sg.13.3WRN",
+            "sg.13.3WRN"
+          ],
+          [
             "sg.13.TCHB",
-            "sg.13.170S",
-            "sg.13.SN7R",
-            "sg.13.DYDF",
+            "sg.13.170S"
+          ],
+          [
             "sg.13.6SJW",
             "sg.13.BV7S"
           ]
@@ -9406,9 +8949,8 @@
           "sg.13.1W54",
           "sg.13.BV7S"
         ],
-        "archived": true,
-        "focus": "Follow the thorn of self-importance to the closing request for support.",
-        "assessed": 48,
+        "focus": "I can open the sales book to see how the business is doing. What have I been asking its numbers to do for me?",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -9418,26 +8960,26 @@
         ],
         "spans": [
           [
-            "sg.13.BRV1",
+            "sg.13.D1VS",
+            "sg.13.VTX4"
+          ],
+          [
             "sg.13.2KKC",
             "sg.13.4DQT",
             "sg.13.XH0Q",
-            "sg.13.CN6N",
-            "sg.13.NNL6",
-            "sg.13.UHQW",
+            "sg.13.CN6N"
+          ],
+          [
             "sg.13.V3JU",
-            "sg.13.7NQ6",
-            "sg.13.D1VS",
-            "sg.13.VTX4"
+            "sg.13.7NQ6"
           ]
         ],
         "context": [
           "sg.13.BRV1",
           "sg.13.VTX4"
         ],
-        "archived": true,
-        "focus": "Read the call to use our time beside the closing prayer to be the dust at the feet of the saints.",
-        "assessed": 48,
+        "focus": "Some places are hard to leave. Even on my last evening I can serve, sit close and learn to make room for Har within.",
+        "assessed": 21,
         "recall": 12
       },
       {
@@ -12833,6 +12375,6 @@
         "recall": 12
       }
     ],
-    "contentCommit": "80365d360828568b88c92241a05f2af70115630c"
+    "contentCommit": "9d955f10cbe2000967c6cc7b1765ea597d222183"
   }
 }
