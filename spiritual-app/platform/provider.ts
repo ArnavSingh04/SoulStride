@@ -159,7 +159,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'They reported actual words. Address those specific words and their effect without guessing motives. Paraphrase the hurt without echoing any label, even a single word. If safe, suggest how they could ask which particular action is at issue. Describe the question indirectly. Keep the concern separate from any judgement on them.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
-  return 'Stay with the detail that makes this hard. If another person’s feelings are inferred, ask what was said. Connect the reading to one thing they could do at that very moment. Regret calls for a way to repair what happened. In grief or longing, offer companionship without assuming a death.';
+  return 'For personal guidance start with the actual difficulty. If another person’s feelings are inferred, ask what was said. Connect the reading to one practical choice they could make at that very moment. Regret calls for a way to repair what happened. Support grief or longing with companionship without assuming a death.';
 }
 
 // A tool-capable model may still finish without a tool. Choose the protocol
