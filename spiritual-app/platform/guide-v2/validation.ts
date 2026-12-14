@@ -193,7 +193,7 @@ const demandsResponse=[
 // Conditional wording alone can conceal an unsupported conclusion. With
 // unreported intent, distinguish a direct statement from an interpretation.
 const otherBasis=/\b(?:or|else|whether|haven['’]t|hasn['’]t|didn['’]t|if (?:you (?:are|feel)|you['’]re) (?:uncertain|unsure)|if (?:they|she|he) (?:have |has |did )?not|if not|nothing was|is it (?:something|a feeling)|guessing|assuming|reading into|inferred|unsaid|unspoken|mistaken|interpreting|fear that|may be wrong)\b|(?:^|\s)(?:या|अगर नहीं|शायद|अंदाज़ा|अनुमान|ਜਾਂ|ਜੇ ਨਹੀਂ|ਸ਼ਾਇਦ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ)(?=\s|[,.?।]|$)/iu;
-const distinction=/\b(?:(?:if|unless|whether|what|has|have|had|did|do|can|actually|directly|really|never)\b[^.!?\n]{0,44}\b(?:said|told|say|tell|saying|voiced|stated|expressed)|ask(?:ed)? (?:them|him|her) (?:directly|how|what|whether)|heard (?:it|that) (?:directly|from)|in (?:her|his|their) own words|assumed|assumption|inferred|guessing|misreading)\b|कहा|कही|बताया|बताई|अनुमान|अंदाज़ा|ਕਿਹਾ|ਆਖਿਆ|ਦੱਸਿਆ|ਦੱਸੀ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ/iu;
+const distinction=/\b(?:(?:if|unless|whether|what|has|have|had|did|do|can|actually|directly|really|never)\b[^.!?\n]{0,44}\b(?:said|told|say|tell|saying|voiced|stated|expressed)|ask(?:ed)? (?:them|him|her) (?:directly|how|what|whether)|(?:have|had) you (?:actually |already |ever |directly )?(?:talked|spoken) (?:to|with) (?:her|him|them)|heard (?:it|that) (?:directly|from)|in (?:her|his|their) own words|assumed|assumption|inferred|guessing|misreading)\b|कहा|कही|बताया|बताई|अनुमान|अंदाज़ा|ਕਿਹਾ|ਆਖਿਆ|ਦੱਸਿਆ|ਦੱਸੀ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ/iu;
 function contactIssue(text:string,line?:string){
   const clean=plainText(text),start=clean.search(/["“]/u);
   if(directContact.test(clean)||positiveContact.test(clean)||exception.test(clean))return 'suggested_contact';

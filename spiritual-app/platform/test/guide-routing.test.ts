@@ -738,3 +738,17 @@ test('a simple report preserves their words without treating an interpretation a
     'उन्होंने कहा मैं देर से पहुँचा। क्या उन्हें ग़ुस्सा आया होगा?'
   ])assert.equal(mode(text),'inference',text);
 });
+
+test('a direct conversation contrasted with inference still needs a complete independent judgement',()=>{
+  const context={...none,routing:route};
+  const ask={...req,question:'I think my teammate has lost faith in me.'};
+  const text='If you are unsure, you could ask how they feel about working together. Respect a clear answer if you already have one.';
+  const check=(clarification:string)=>assess({...output(text),clarification},context,ask,false,true);
+  for(const opening of ['Have you talked with them','Have you already spoken to them']){
+    const result=check(opening+' about this, or are you trying to interpret a change?');
+    assert.ok('reply' in result);
+    assert.match(reviewPrompt(ask,context,result.reply).system![0].text!,/both respecting a clear statement/);
+    assert.deepEqual(check(opening+' about this?'),{reason:'uncertainty'});
+  }
+  assert.deepEqual(check('Have you thought about this, or are you still upset?'),{reason:'uncertainty'});
+});

@@ -101,7 +101,22 @@ async function run(){
     const legacy={locale:'en',stage:'young'} as const;
     validateBlock(await object(classic.chunks[lessonKey(first[0],legacy)]),first,legacy);
     const m=validateManifest(await object(desc));
-    if(m.version!==classic.version)validateManifest(m,classic);
+    if(m.version==='2.9.0'){
+      const prior=validateManifest(await object({
+        sha256:'8147798aacd068c570b4323922963a958072f37b817d772c07cf88d354e74f6d',bytes:358797
+      }),classic);
+      a.equal(prior.version,m.previous);
+      validateManifest(m,prior);
+      const before=prior.catalog.filter(e=>e.strand==='siree');
+      const after=m.catalog.filter(e=>e.strand==='siree');
+      const content=({order,batch,...e}:(typeof before)[number])=>e;
+      a.equal(after.length,108);
+      a.deepEqual(after.map(content),before.map(content));
+      const batch=before[0].batch;
+      validateBlock(await object(prior.chunks[lessonKey(before[0],legacy)]),
+        prior.catalog.filter(e=>e.batch===batch),legacy);
+      console.log('2.8 access, continuity and 108 deferred Siree entries passed');
+    }else if(m.version!==classic.version)validateManifest(m,classic);
     for(const ang of [1,709,1429])validateAngs(await object(m.chunks[angKey(ang)]),ang);
     for(const [batch,locale,stage] of [[0,'en','young'],[1,'hi','teen'],[m.catalog.at(-1)!.batch,'pa','adult']] as const){
       const entries=m.catalog.slice(batch*groupSize,(batch+1)*groupSize);

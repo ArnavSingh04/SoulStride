@@ -143,7 +143,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
       'Offer a specific option for the earlier choice under the latest change. Begin with one concrete example of what the user could do now instead of the disputed action in openDecision. Name a real substitute that serves the same need. If the original action is unclear, ask which choice they face.',
-      'For a variation, consider whether any commitment they chose covers this precise case. Identify a detail they can verify and where. Do not define the category, report what people believe, or repeat the question as advice.'
+      'For a variation, consider whether any commitment they chose covers this precise case. Say exactly what they could check in that commitment, and with whom. Do not assume an existing practice. Leave all category labels and comparisons open. Previous habits cannot establish a rule.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
     layout.choice?'In scope ask one specific second person question contrasting a personal commitment with another reason they might be unsure. Leave both possibilities open.':
@@ -151,7 +151,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     'In answer explain the limit of what the principle can settle. Name one realistic and specific substitute action or item for right now, conditional on their commitments. What could they choose instead while they decide? Checking intentions alone is too vague. No religious permission, prohibition or experiment.'
   ].join(' ');
   if(route?.care==='reported'&&route.task!=='study')
-    return 'They reported actual words. Address those specific words and their effect without guessing motives. Offer a gentle way to respond to a specific concern while declining a hurtful label. Do not put their identity to a vote.';
+    return 'They reported actual words. Address those specific words and their effect without guessing motives. If safe, suggest a question they could ask to move the conversation from the label to a specific concern. Give them room to decline a hurtful label.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
   return 'For personal guidance start with the actual difficulty. If they inferred another person’s feelings, ask what was said and show how to check gently. Connect the insight to one practical choice or question. Support grief with specific care.';
@@ -181,7 +181,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const jsonOnly=stringProtocol(model,source,generation);
   const audience=child?'A child is reading. Use two kind, concrete sentences under 175 characters. No questions, no quotes, no personal details. Involve a trusted grown-up as needed.':
     (req.stage==='teen'?'A teenager is reading. Offer age-appropriate support without asking for personal details. ':'')+
-    (privateLine?'Keep the entire response under 25 words.':
+    (privateLine?'Use a complete sentence to introduce the private thought. Use normal capital letters and punctuation in each field. Keep the entire response under 30 words.':
     privateOnly(source.routing)||source.routing?.task==='apply'||source.routing?.task==='decision'&&source.routing.topic==='same'?
       'Use 25–55 words for this follow-up.':
       (clarify||layout.choice)&&req.locale==='en'?'Aim for 55–85 words in total.':'Aim for 40–65 words in total.');
@@ -380,9 +380,9 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const check=privateOnly(route)?
     'Private words must be introduced as the user’s own unsent thought. Requiring another person’s recognition or predicting their reaction is invented.':
     route?.care==='inference'?
-      'Distinguishing direct speech from inference respects uncertainty. Require both respecting a clear statement and clarifying gently if uncertain. Assigning blame, effort or an imbalance without evidence is invented.':
+      'Distinguishing direct speech from inference respects uncertainty. Require both respecting a clear statement and clarifying gently if uncertain. Conditional alternatives are not assumptions. Both can be addressed together in one sentence. Assigning blame, effort or an imbalance without evidence is invented.':
     steps?
-      'Check the action in openDecision or the question against the latest change. Reflection on values, checking feelings or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
+      'Check the action in openDecision or the question against the latest change. A category judgment, even implied by a comparison, is invented unless reported. Reflection on values, checking feelings or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
     route?.task==='study'?'An explanation can stand alone. No practical step needed.':
     route?.task==='code'?'Naming a separate authority and where to check it is enough. Its provisions are unknown.':
     route?.care==='reported'?'Criticism needs a way to address the specific concern. Generic encouragement alone misses.':
