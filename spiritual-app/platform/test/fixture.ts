@@ -19,5 +19,8 @@ export async function fresh() {
   const content=readFileSync(new URL('../003-content.sql',import.meta.url),'utf8');
   await db.exec(content);
   await db.exec(content);
+  const teaching=readFileSync(new URL('../004-teaching.sql',import.meta.url),'utf8');
+  await db.exec(teaching);
+  await db.exec(teaching);
   return db;
 }

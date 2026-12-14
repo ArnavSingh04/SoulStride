@@ -42,6 +42,7 @@ async function run(){
   const health=JSON.parse(await call('GET','/health'));
   a.ok(health.ok&&health.guideIndexed);
   await call('GET','/v2/current',undefined,undefined,401);
+  await call('GET','/v2/teaching',undefined,undefined,401);
   const grant=JSON.parse(await call('POST','/v2/access',undefined,{}));
   a.ok(grant.token.length===43&&grant.ttl===900);
   await call('GET','/v1/manifest',grant.token,undefined,401);
@@ -84,7 +85,9 @@ async function run(){
   });
   if(target!=='preflight'){
     const access=grant.token;
-    const desc=JSON.parse(await call('GET','/v2/current',access));
+    const archive=JSON.parse(await call('GET','/v2/current',access));
+    a.equal(archive.sha256,'5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef');
+    const desc=JSON.parse(await call('GET','/v2/teaching',access));
     a.equal(desc.sha256,sha);
     const object=async(d:{sha256:string;bytes:number})=>{
       const bytes=await call('GET','/v2/objects/'+d.sha256,access);
@@ -92,7 +95,13 @@ async function run(){
       a.equal(Buffer.byteLength(bytes),d.bytes);
       return JSON.parse(bytes);
     };
+    const classic=validateManifest(await object(archive));
+    a.equal(classic.version,'2.7.0');
+    const first=classic.catalog.slice(0,groupSize);
+    const legacy={locale:'en',stage:'young'} as const;
+    validateBlock(await object(classic.chunks[lessonKey(first[0],legacy)]),first,legacy);
     const m=validateManifest(await object(desc));
+    if(m.version!==classic.version)validateManifest(m,classic);
     for(const ang of [1,709,1429])validateAngs(await object(m.chunks[angKey(ang)]),ang);
     for(const [batch,locale,stage] of [[0,'en','young'],[1,'hi','teen'],[m.catalog.at(-1)!.batch,'pa','adult']] as const){
       const entries=m.catalog.slice(batch*groupSize,(batch+1)*groupSize);
