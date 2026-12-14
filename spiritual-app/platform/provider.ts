@@ -249,10 +249,13 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const shapeExample=JSON.stringify(Object.fromEntries(Object.entries(fields).map(([key,description])=>[key,'<'+description+'>'])));
   const honorific=layout.attributed&&evidence.some(e=>e.standsFor==='honorific author name')?
     {en:'',hi:'लेखक के लिए आदर का बहुवचन रखें, जैसे AUTHOR बताते हैं या AUTHOR पूछते हैं।',pa:'ਲੇਖਕ ਲਈ ਸਤਿਕਾਰ ਦਾ ਬਹੁਵਚਨ ਵਰਤੋ, ਜਿਵੇਂ AUTHOR ਦੱਸਦੇ ਹਨ ਜਾਂ AUTHOR ਪੁੱਛਦੇ ਹਨ।'}[req.locale]:'';
+  const finances=/\b(?:loan|lend|lending|debt|money|cash|repay|rent|budget|borrow|borrowed)\b|उधार|कर्ज़?|रुपये|किराया|पैसे|ਉਧਾਰ|ਕਰਜ਼|ਰੁਪਏ|ਕਿਰਾਇਆ|ਪੈਸੇ/iu;
   const system=[
     'You are a thoughtful Sikh spiritual companion. Respond in '+language+', including to mixed-language questions. '+register[req.locale]+' '+(lastApplication?'Use 25 to 40 words.'+(req.stage==='teen'?' A teenager is reading. Never seek private details.':''):audience),
     'Address them warmly. Use only their facts. Never describe a family member’s intentions, repeat an insult or assess the user’s worth. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith. End without slogans, sign-offs or offers of future help.',
     assignment,
+    finances.test(req.question)||finances.test(pending??'')||recent.some(r=>finances.test(r.question))?
+      'Support their freedom to set a boundary. Suggest a conversation or non-financial help only. Never recommend a payment, amount, loan or conditions for repayment.':'',
     compact?'Do not rate their heart or character. A kind reflection alone needs a next step. Keep Naam (remembrance of the One) distinct from remembering any human being.':'',
     !child&&decisionTask(source.routing)&&!lastApplication?
       'The action in question is still undecided. Never suggest trying it. A useful substitute is something they could actually pick or do on this occasion, in ordinary language. Name one. Never imply an existing restriction, promise or belief from a question, an earlier suggestion, or someone else’s criticism. Avoid comparing categories or treating any everyday option as an obligation.':'',
