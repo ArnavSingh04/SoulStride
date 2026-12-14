@@ -247,6 +247,19 @@ export function failureClass(reason:string,output:Output){
     const body=claimText(plainText(output.text+' '+(output.personalLine??'')).replace(/\s+/gu,' '));
     return verdict.find(([,re])=>re.test(body))?.[0]??'choice';
   }
-  if(reason==='quotation')return output.personalLine?'quoted_personal':'quoted_body';
+  if(reason==='attribution'){
+    const body=plainText(output.text+' '+(output.personalLine??'')).replace(/\s+/gu,' ');
+    if(named.test(body))return 'generated_name';
+    if(mandate.some(re=>re.test(body)))return 'divine_mandate';
+    if(attribution.some(re=>re.test(body)))return 'textual_claim';
+    return 'author_order';
+  }
+  if(reason==='quotation'){
+    if(/[“”"«»॥‘]/u.test(output.personalLine??''))return 'quoted_personal';
+    if(/॥/u.test(output.text))return 'verse_delimiter';
+    if(/(?:^|\s)[“"‘'«][\p{L}\p{M}]+[”"’'»]/u.test(output.text))return 'quoted_term';
+    if(/[“"‘'«][^\n]+[”"’'»]/u.test(output.text))return 'quoted_phrase';
+    return 'unpaired_quote';
+  }
   return 'rejected';
 }

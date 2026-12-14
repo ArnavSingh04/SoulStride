@@ -259,17 +259,25 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }
     }else source=next.source;
     console.info('guide','none' in source?'empty_shortlist':'candidates');
-    let correction:Generation['correction'];
+    let correction:Generation['correction'],draft:Generation['draft'],uncitedCandidate:GuideReply|undefined;
     for(let attempt=0;attempt<2;attempt++){
       stage='generate';
       const generationMs=remaining(13500);
       if(generationMs<250){console.warn('guide','generation_deadline');return await stop()}
       const maxTokens=MAX_TOKENS-consumed(units).output;
       const result=await monitored(db,user,pending,clock,generationMs,
-        signal=>provider(req,source,signal,{maxTokens,correction}));
+        signal=>provider(req,source,signal,{maxTokens,correction,draft}));
       units.input=result.input;units.output=result.output;
       cost(units); // Invalid receipts leave the full hold intact.
-      const outcome=assess(result,source,req,user.managed);
+      const assessed=assess(result,source,req,user.managed);
+      // A structurally acceptable uncited answer may have been set aside
+      // solely to try for a better reading. If the second envelope cannot be
+      // parsed, send the intact original for its first independent review.
+      // Never substitute for an unsafe, filtered or reviewer-rejected answer.
+      const outcome=uncitedCandidate&&correction==='interpretation'&&provider.verify&&
+        'reason' in assessed&&['invalid_json','json_wrapper','json_members'].includes(assessed.reason)?
+        {reply:uncitedCandidate}:assessed;
+      if(outcome!==assessed)console.info('guide','review_uncited_candidate');
       // Do not weaken the checks to reduce failures. One fresh draft can
       // correct an identified problem under the original dispatch ceilings.
       const mayCorrect=()=>{
@@ -285,12 +293,16 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         correction=outcome.reason==='boundary'||source.routing?.care==='distance'&&outcome.reason==='verdict'?'boundary':
           outcome.reason==='motive'?'motive':
           outcome.reason==='verdict'?'decision':outcome.reason==='uncertainty'?'uncertainty':
-          ['attribution','overpromise','unsupported_claim','biography'].includes(outcome.reason)?'claim':'form';
+          outcome.reason==='attribution'?'attribution':outcome.reason==='quotation'?'quotation':
+          ['hidden_script','wrong_script'].includes(outcome.reason)?'script':
+          ['invalid_json','json_wrapper','json_members'].includes(outcome.reason)?'syntax':
+          ['overpromise','unsupported_claim','biography','copied_line'].includes(outcome.reason)?'claim':'form';
       }else if(!outcome.reply.citations.length&&source.routing&&
           ['guidance','study','decision'].includes(source.routing.task)&&
           supports(source).some(s=>!!s.annotation||!!observation(s,locale))&&mayCorrect()){
         // The writer may have dismissed a principle for lack of a literal
         // modern example. Reconsider once. An honest NONE remains valid.
+        uncitedCandidate=outcome.reply;
         correction='interpretation';
       }else{
         if(provider.verify){
@@ -310,6 +322,12 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
             console.warn('guide','review',code);
             if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
             correction=code;
+            // Help the writer address an editorial gap rather than repeat
+            // the same answer. Never re-prompt with unchecked output or
+            // drafts rejected for a claim, safety, motive or contact issue.
+            if(['decision','uncertainty','focus'].includes(code)&&source.routing?.care!=='distance'){
+              draft={answer:result.text,support:result.support?.[0]??'NONE',personalLine:result.personalLine};
+            }
           }else correction=undefined;
         }
         if(!correction){
@@ -322,6 +340,12 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       if(attempt||!correction)return await stop();
       await stillAuthorized();
       if(source.routing?.care==='distance'&&['decision','uncertainty','focus'].includes(correction))correction='boundary';
+      if(correction==='uncertainty'&&source.routing?.care!=='inference'&&
+          (source.routing?.care==='reported'||source.routing&&source.routing.task!=='guidance')){
+        // On an immediate practical question, do not invent another
+        // person's unstated feelings. Still require a new verified answer.
+        correction='focus';
+      }
       if(correction==='uncertainty'&&source.routing?.care!=='inference'){
         source={...source,routing:{topic:source.recent?.length?'same':'new',task:source.routing?.task??'guidance',care:'inference'}};
       }

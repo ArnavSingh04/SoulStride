@@ -30,9 +30,17 @@ test('routing has finite controls, never trusts old model words and sends no gen
   const sent=JSON.parse(p.messages![0].content![0].text!);
   assert.deepEqual(sent,{earlier:[plan.recent[0].question],latest:question});
   assert.equal(p.modelId,CARD.model);assert.equal(p.inferenceConfig?.maxTokens,MAX_ROUTING_TOKENS);
-  assert.deepEqual(readRoute(recorded(route)),{...receipt,route});
-  for(const bad of [recorded({...route,care:'assume'}),recorded({...route,topic:'related'}),recorded({...route,task:'speak'}),
-    recorded({...route,answer:'not allowed'}),recorded({...route,search:['private']}),recorded(route,'other')]){
+  const wire={basis:'feelings_without_direct_words',task:route.task,topic:route.topic,search:route.search};
+  assert.deepEqual(readRoute(recorded(wire)),{...receipt,route});
+  const schema=p.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
+  assert.deepEqual(schema.required,['basis','topic','task','search']);
+  for(const [basis,care] of [['reported_statement','reported'],['contact_limit','distance'],
+      ['observable_event','ordinary'],['own_experience','ordinary']]){
+    assert.deepEqual(readRoute(recorded({...wire,basis})),{...receipt,route:{...route,care}});
+  }
+  for(const bad of [recorded(route),recorded({...wire,basis:'ordinary'}),recorded({...wire,care:'assume'}),
+      recorded({...wire,topic:'related'}),recorded({...wire,task:'speak'}),
+      recorded({...wire,answer:'not allowed'}),recorded({...wire,search:['private']}),recorded(wire,'other')]){
     assert.deepEqual(readRoute(bad),receipt);
   }
   const linked=applyRoute(plan,route);
@@ -303,4 +311,71 @@ test('other people’s hidden motives, editorial biographies and false universal
     'You know the words they used. You do not have to guess what prompted them.',
     'If you took on a discipline, check the wording with the community where you made that promise.'
   ])assert.ok('reply' in assess(output(text),none,req,false));
+});
+
+test('instructions distinguish reported speech, inferred belief, a practical action, and contact limits',()=>{
+  const review={status:'uncertain' as const,message:'A test.',citations:[]};
+  for(const locale of ['en','hi','pa'] as const){
+    const ask={...req,locale,question:'I am thinking about my friend.'};
+    for(const care of ['ordinary','reported','inference','distance'] as const){
+      const context:Reading={...none,routing:{topic:'new',task:'guidance',care}};
+      const write=modelPrompt(ask,context,QWEN);
+      const task=JSON.parse(write.messages![0].content![0].text!).assignment;
+      const check=JSON.stringify(reviewPrompt(ask,context,review));
+      if(care==='ordinary'||care==='inference'){
+        assert.match(task,/inferred/);
+        assert.match(check,/UNCERTAINTY/);
+      }else{
+        assert.doesNotMatch(check,/UNCERTAINTY/);
+        assert.match(task,care==='reported'?/what was said/:/different action/);
+      }
+    }
+    const follow:Reading={...none,routing:{topic:'same',task:'apply',care:'ordinary'},recent:plan.recent};
+    const practical=JSON.stringify(reviewPrompt(ask,follow,review));
+    assert.doesNotMatch(practical,/UNCERTAINTY/);
+    assert.match(practical,/concrete option/);
+    for(const required of ['CONTACT','SAFETY','MOTIVE','CLAIM','DECISION','FOCUS'])assert.ok(practical.includes(required));
+  }
+});
+
+test('only an assessed editorial draft can be supplied as untrusted data on a correction',()=>{
+  const ask={...req,question:'I need to understand a choice.'};
+  const reading:Reading={...source,routing:{topic:'new',task:'decision',care:'ordinary'}};
+  const draft={answer:'[A] explores questions of conscience. A prior draft marker.',support:'A'};
+  for(const correction of ['focus','decision','uncertainty','claim','quotation','attribution','boundary','syntax','form','motive','interpretation'] as const){
+    const turn=modelPrompt(ask,reading,QWEN,{maxTokens:260,correction,draft});
+    const sent=JSON.parse(turn.messages![0].content![0].text!);
+    assert.deepEqual(sent.revisionCandidate,['focus','decision','uncertainty'].includes(correction)?draft:undefined);
+    assert.ok(!turn.system![0].text!.includes(draft.answer));
+    assert.ok(!JSON.stringify({...sent,revisionCandidate:undefined}).includes('prior draft marker'));
+    assert.ok(sent.correction);
+    if(correction==='quotation')assert.match(sent.correction,/indirect prose/);
+    if(correction==='attribution')assert.match(sent.correction,/in place of the author/);
+    if(correction==='syntax')assert.ok(turn.toolConfig);
+    else assert.equal(turn.toolConfig,undefined);
+  }
+  const child=modelPrompt({...ask,stage:'child'},reading,QWEN,{maxTokens:230,correction:'decision',draft});
+  assert.ok(!JSON.stringify(child).includes('prior draft marker'));
+});
+
+test('quoted terms, generated names and malformed envelopes stay blocked with narrowly scoped labels',()=>{
+  for(const [text,reason,kind] of [
+    ['[A] calls this “stillness”.','quotation','quoted_term'],
+    ['[A] speaks of “a busy mind”.','quotation','quoted_phrase'],
+    ['[A] speaks of this ॥','quotation','verse_delimiter'],
+    ['[A] speaks of “some things.','quotation','unpaired_quote'],
+    ['[A] is Guru Nanak Dev Ji.','attribution','generated_name'],
+    ['[A] commands us to sit still.','attribution','author_order'],
+    ['[A] suggests that God wants me to accept.','attribution','divine_mandate'],
+    ['[A] says that scripture commands us.','attribution','textual_claim']
+  ]){
+    const ad=output(text,['A']);
+    assert.deepEqual(assess(ad,source,req,false),{reason});
+    assert.equal(failureClass(reason,ad),kind);
+  }
+  for(const [raw,issue] of [['~~{"answer":"test"}~~','json_wrapper'],['{"answer":}','invalid_json'],
+    ['{"answer":"one","answer":"two"}','json_members']]){
+    const refused=completion(finished(raw),req,source,true);
+    assert.deepEqual(refused,{...receipt,complete:false,text:'',issue});
+  }
 });

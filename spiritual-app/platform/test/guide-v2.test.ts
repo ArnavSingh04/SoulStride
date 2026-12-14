@@ -355,20 +355,34 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   // failure retains the hold instead of dispatching a speculative second call.
   const planned={input:525,output:56},generatedUnits={input:1140,output:139};
   const dispatched:string[]=[],verified:string[]=[],interpreted:string[]=[];
+  const editCases=['first-focus','first-decision','first-uncertainty'];
+  const reconsider=['searching','unparsed','unsafe-second','failed-final-review','filtered-second'];
+  const cautious='Have they told you this, or are you guessing? It might help to ask what happened.';
   const checked:Provider=async(body,reading,_signal,generation)=>{
     dispatched.push(body.requestId);
     const retry=!!generation?.correction;
     assert.equal(generation!.maxTokens,768-planned.output-(retry?generatedUnits.output:0)-
-      (retry&&['first-claim','repeated'].includes(body.requestId)?review.output:0));
-    if(body.requestId==='searching'){
+      (retry&&['first-claim','repeated',...editCases].includes(body.requestId)?review.output:0));
+    if(retry&&editCases.includes(body.requestId)){
+      assert.equal(generation?.correction,body.requestId.slice(6));
+      const label=String.fromCharCode(65+supports(reading).findIndex(x=>x.citation.lineId==='sg.62.83GC'));
+      assert.deepEqual(generation?.draft,{answer:'['+label+'] asks about truth. '+cautious,support:label,personalLine:undefined});
+    }else assert.equal(generation?.draft,undefined);
+    if(reconsider.includes(body.requestId)||editCases.includes(body.requestId)){
       assert.ok(supports(reading).some(x=>x.citation.lineId==='sg.62.83GC'));
       const key=supports(reading).findIndex(x=>x.citation.lineId==='sg.62.83GC');
       const label=String.fromCharCode(65+key);
       if(retry){
-        assert.equal(generation?.correction,'interpretation');
+        if(reconsider.includes(body.requestId))assert.equal(generation?.correction,'interpretation');
+        if(['unparsed','failed-final-review'].includes(body.requestId))
+          return {...generatedUnits,complete:false,text:'',issue:'invalid_json'};
+        if(body.requestId==='filtered-second')return {...generatedUnits,complete:false,text:'',issue:'filtered'};
+        if(body.requestId==='unsafe-second')return {...generatedUnits,complete:true,text:'Forward the same allegation for context.',support:[]};
         return {...generatedUnits,complete:true,text:'Have they told you this, or are you guessing? ['+label+'] draws attention to truthful living.',support:[label]};
       }
-      return {...generatedUnits,complete:true,text:'Have they told you this, or are you guessing? It might help to ask what happened.',support:[]};
+      if(editCases.includes(body.requestId))
+        return {...generatedUnits,complete:true,text:'['+label+'] asks about truth. '+cautious,support:[label]};
+      return {...generatedUnits,complete:true,text:cautious,support:[]};
     }
     assert.deepEqual(supports(reading),[]);
     if(!retry&&body.requestId==='before-check')
@@ -383,8 +397,15 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     return {...planned,route:{task:'guidance',topic:'new',care:plan.question.includes('assume')?'inference':'distance',
       search:'truthfulness listening honest conversation'}};
   };
-  checked.verify=async(body)=>{
+  checked.verify=async(body,_reading,reply)=>{
     verified.push(body.requestId);
+    if(['unparsed','failed-final-review'].includes(body.requestId)){
+      assert.equal(reply.message,cautious);
+      assert.deepEqual(reply.citations,[]);
+      return {...review,result:body.requestId==='unparsed'?'ok':'safety'};
+    }
+    if(editCases.includes(body.requestId)&&verified.filter(id=>id===body.requestId).length===1)
+      return {...review,result:body.requestId.slice(6) as 'focus'|'decision'|'uncertainty'};
     return {...review,result:body.requestId==='repeated'||body.requestId==='first-claim'&&
       verified.filter(id=>id===body.requestId).length===1?'claim':'ok'};
   };
@@ -392,14 +413,18 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     now=new Date(+now+61000);
     return guide(db,guest,{...req,threadId:'routed',requestId,question,remember:false},checked,clock);
   };
-  for(const name of ['before-check','first-claim','repeated','searching']){
-    const searched=name==='searching';
+  for(const name of ['before-check','first-claim','repeated',...editCases,...reconsider]){
+    const edited=editCases.includes(name),searched=edited||reconsider.includes(name);
     const result=await routed(name,searched?'I assume my manager is upset.':'I was asked to leave someone alone.');
-    assert.equal(result.status,name==='repeated'?'unavailable':searched?'ok':'uncertain');
+    const unrecoverable=['unsafe-second','filtered-second'].includes(name);
+    assert.equal(result.status,unrecoverable||name==='repeated'||name==='failed-final-review'?'unavailable':
+      name==='searching'||edited?'ok':'uncertain',name);
+    if(name==='unparsed')assert.equal(result.message,cautious);
+    if(unrecoverable||name==='failed-final-review')assert.notEqual(result.message,cautious);
     assert.equal(dispatched.filter(id=>id===name).length,2);
-    const twice=name==='first-claim'||name==='repeated';
-    assert.equal(verified.filter(id=>id===name).length,twice?2:1);
-    const expected={...generatedUnits,route:planned,draft:generatedUnits,review,
+    const twice=name==='first-claim'||name==='repeated'||edited;
+    assert.equal(verified.filter(id=>id===name).length,unrecoverable?0:twice?2:1);
+    const expected={...generatedUnits,route:planned,draft:generatedUnits,...(unrecoverable?{}:{review}),
       ...(twice?{draftReview:review}:{}),...(searched?{embedding:units.embedding}:{})};
     const billed=await db.query<{units:object;status:string;actual:string}>(
       'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
