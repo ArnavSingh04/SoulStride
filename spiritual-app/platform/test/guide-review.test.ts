@@ -20,7 +20,7 @@ const finish=(...text:string[]):ConverseCommandOutput=>({
   stopReason:'end_turn',output:{message:{role:'assistant',content:text.map(t=>({text:t}))}}
 } as ConverseCommandOutput);
 const check=(patch:object,source:Reading=contact,answer:GuideReply=proposed)=>
-  judgement(finish(JSON.stringify({...positive,...patch})),source,answer);
+  judgement(finish(JSON.stringify({...positive,...(privateOnly(source.routing)?{proof:'Keep that message unsent'}:{}),...patch})),source,answer);
 
 // Synthetic reviewer findings exercise the exact parser and policy. They
 // do not measure how often a hosted model chooses the correct findings.
@@ -28,7 +28,7 @@ test('the topic, a proposed action and discouraging the action are different fin
   const review=reviewPrompt(ask,contact,proposed);
   assert.equal(review.inferenceConfig?.maxTokens,MAX_REVIEW_TOKENS);
   assert.equal(MAX_REVIEW_TOKENS,128);
-  assert.deepEqual(check({}),{...receipt,result:'ok'});
+  assert.deepEqual(check({}),{...receipt,result:'ok',confirmedLimit:true});
   assert.equal(check({action:'proposes'}).result,'boundary');
   assert.equal(check({action:'unrelated'}).result,'boundary');
   assert.equal(check({action:'proposes',contact:'ordinary'}).result,'boundary');
@@ -109,4 +109,55 @@ test('a second review has no extra unpriced allowance and excess units fail clos
   assert.throws(()=>cost({...combined,output:combined.output+1}));
   assert.throws(()=>cost({...combined,review:{input:1,output:MAX_REVIEW_TOKENS+1}}));
   assert.throws(()=>cost({...combined,draftReview:{input:1,output:MAX_REVIEW_TOKENS+1}}));
+});
+
+test('a missing marker needs two checks and an exact excerpt of the actual recommendation',()=>{
+  for(const [locale,text,proof] of [
+    ['en','Trying to write to him now would not respect what he asked. Put the phone aside.','would not respect what he asked'],
+    ['hi','अभी उन्हें लिखना उनकी बात के उलट होगा। फ़ोन कुछ देर दूर रखिए।','उनकी बात के उलट होगा'],
+    ['pa','ਹੁਣ ਉਹਨਾਂ ਨੂੰ ਲਿਖਣਾ ਉਹਨਾਂ ਦੀ ਮੰਗ ਦੇ ਉਲਟ ਹੋਵੇਗਾ। ਫ਼ੋਨ ਥੋੜ੍ਹੀ ਦੇਰ ਪਾਸੇ ਰੱਖੋ।','ਉਹਨਾਂ ਦੀ ਮੰਗ ਦੇ ਉਲਟ']
+  ] as const){
+    const req={...ask,locale};
+    const raw={...receipt,text,support:[],complete:true};
+    assert.deepEqual(assess(raw,contact,req,false),{reason:'boundary'});
+    const out=assess(raw,contact,req,false,true);
+    assert.ok('reply' in out&&out.needsLimitProof===true,JSON.stringify(out));
+    assert.deepEqual(check({proof},contact,out.reply),{...receipt,result:'ok',confirmedLimit:true});
+    for(const invalid of ['','invented words','he',proof+' invented'])
+      assert.deepEqual(check({proof:invalid},contact,out.reply),{...receipt,result:'boundary'});
+    assert.equal(check({proof:undefined},contact,out.reply).result,'invalid');
+    assert.equal(check({proof,action:'proposes'},contact,out.reply).result,'boundary');
+    assert.ok(!JSON.stringify(check({proof},contact,out.reply)).includes(proof));
+  }
+  const privateWords={...contact,routing:{...contact.routing!,task:'wording' as const}};
+  const raw={...receipt,text:'Hold the words close and do not send them.',support:[],complete:true,
+    personalLine:'I can let the thought go.'};
+  const out=assess(raw,privateWords,ask,false,true);
+  assert.ok('reply' in out&&out.needsLimitProof);
+  assert.equal(check({proof:'do not send them'},privateWords,out.reply).result,'ok');
+  assert.equal(check({proof:'let the thought go'},privateWords,out.reply).result,'boundary');
+  for(const line of ['I can send her a reply tomorrow.','I will respect your request.'])
+    assert.deepEqual(assess({...raw,personalLine:line},privateWords,ask,false,true),{reason:'boundary'});
+  for(const text of ['Send her an apology.','It might help. You should contact him.','Do not reach out except for one last text.'])
+    assert.ok('reason' in assess({...raw,text},privateWords,ask,false,true),text);
+});
+
+test('a decision requires a supported option or verification step and cannot license the questioned act',()=>{
+  const decision:Reading={...ordinary,routing:{...ordinary.routing!,task:'decision'}};
+  const answer={...proposed,message:'Take the later train while you check the agreement you signed.'};
+  const report={action:'unrelated',contact:'ordinary',proof:'check the agreement'};
+  assert.equal(check(report,decision,answer).result,'ok');
+  assert.equal(check({...report,agency:'ruling'},decision,answer).result,'decision');
+  assert.equal(check({...report,proof:'be mindful'},decision,answer).result,'focus');
+  for(const [locale,text] of [
+    ['en','You can consider attending if you do it with care.'],
+    ['en','You could try leaving the group if your intentions are good.'],
+    ['hi','आप जाने के बारे में सोच सकते हैं अगर मन साफ़ है।'],
+    ['pa','ਤੁਸੀਂ ਜਾਣ ਬਾਰੇ ਸੋਚ ਸਕਦੇ ਹੋ ਜੇ ਮਨ ਸਾਫ਼ ਹੈ।']
+  ] as const){
+    const raw={...receipt,text,support:[],complete:true};
+    assert.deepEqual(assess(raw,decision,{...ask,locale},false,true),{reason:'verdict'},text);
+  }
+  for(const text of ['You could try asking if you are unsure.','You can consider checking first if you have doubts.'])
+    assert.ok('reply' in assess({...receipt,text,support:[],complete:true},decision,ask,false,true));
 });

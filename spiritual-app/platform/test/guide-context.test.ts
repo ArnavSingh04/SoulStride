@@ -1,13 +1,14 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {catalogue} from '../guide-v2/catalogue';
+import {observation} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {modelPrompt,reviewPrompt} from '../provider';
 import {LITE,QWEN} from '../pricing';
 import type {Evidence} from '../retrieve';
 
 type Supplied={
-  label:string;focus:number;total:number;
+  label:string;focus:number;total:number;observations?:string[];
   lines:Array<{position:number;text:string;heading?:boolean;rahao?:boolean}>;
 };
 
@@ -52,8 +53,14 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
       const brief=spoken.messages![0].content![0].text!;
       const [short]=JSON.parse(brief).evidence as Supplied[];
       const required=given.lines.filter(row=>row.heading||row.rahao||Math.abs(row.position-given.focus)<=1);
-      assert.deepEqual(short.lines,required);
-      assert.equal(short.focus,given.focus);assert.equal(short.total,given.total);
+      const idea=observation(source,req.locale);
+      if(idea){
+        assert.deepEqual(short.observations,[idea,observation(source,req.locale,idea)]);
+        assert.ok(!('lines' in short));
+      }else{
+        assert.deepEqual(short.lines,required);
+        assert.equal(short.focus,given.focus);assert.equal(short.total,given.total);
+      }
       const bytes=Buffer.byteLength(payload);
       fullBytes+=bytes;compactBytes+=Buffer.byteLength(brief);
       if(bytes>peak){peak=bytes;chosen=source}
@@ -66,11 +73,11 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
   assert.ok(compactBytes<fullBytes);
   console.info('Guide witness bytes, study and personal',fullBytes,compactBytes);
   const [first,...also]=largest.sort((a,b)=>b.bytes-a.bytes).slice(0,3).map(item=>item.source);
-  // Review of a personal answer gets exactly the study context of the
-  // selected witness, including its neighbouring lines beyond the excerpt.
+  // Study review gets exactly the study context of the selected witness,
+  // including its neighbouring lines beyond the excerpt.
   for(const source of [first,...also]){
     const study=modelPrompt(req,{...source,routing:{task:'study',care:'ordinary',topic:'new'}},QWEN);
-    const check=reviewPrompt(req,{...source,routing:{task:'guidance',care:'ordinary',topic:'new'}},
+    const check=reviewPrompt(req,{...source,routing:{task:'study',care:'ordinary',topic:'new'}},
       {message:'A personal reflection.',status:'ok',citations:[source.citation]});
     const frame=JSON.parse(study.messages![0].content![0].text!).evidence[0];
     const reviewed=JSON.parse(check.messages![0].content![0].text!).evidence;

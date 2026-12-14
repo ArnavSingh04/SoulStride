@@ -32,9 +32,9 @@ export function routePrompt(plan:Plan):ConverseCommandInput{
     'Check contact separately. A request for time apart, privacy or no messages is asked_for_distance. It still applies to follow-ups in this story. Ignore unrelated situations.',
     'For a proposed repeat approach with no indication it is welcome use repeat_welcome_unclear. This also applies to a request for words with no listener or situation given. Missing context does not establish consent or refusal. Otherwise no_reported_limit.',
     'Then choose basis. A claim about what another person feels or intends is unspoken_feelings unless the user reports what they actually said. Use reported_statement for what was said, observable_event for what was done, own_experience for the user’s feelings or study.',
-    'New topic only for a separate concern. Use apply for an immediate next step in a previous choice. A hurt or impulse is guidance. Only a request for actual words is wording. Use decision when the user asks what is permissible or what to choose. An unfair judgement someone else made is guidance.',
+    'New topic only for a separate concern. Use apply for a practical next step or variation on an earlier choice. A hurt or impulse is guidance. Only a request for actual words is wording. Use decision when the user asks what is permissible or what to choose. An unfair judgement someone else made is guidance.',
     'Use code for a named external discipline or rulebook. Study is only for interpreting a passage of Sri Guru Granth Sahib. Outside is for unrelated factual lookups.',
-    'Search for the ethical question and concrete subject. For unspoken feelings, include truthfulness and listening.'
+    'Search for the ethical question and concrete subject. For unspoken feelings, include truthfulness and listening. For criticism, identify the conduct or judgement in question, rather than the speaker’s family role.'
   ].join('\n');
   const input={earlier:plan.recent.slice(-3).map(t=>t.question),latest:plan.question};
   return {modelId:CARD.model,system:[{text:system}],messages:[{role:'user',content:[{text:JSON.stringify(input)}]}],
@@ -66,8 +66,8 @@ export function readRoute(output:ConverseCommandOutput):Routed{
 const externalTitle=/\b(?:sikh\s+)?r[ea]h[ia]?t\s+mar(?:iy|y)[aā]d[aā]\b|(?:ਸਿੱਖ\s+)?ਰਹਿਤ\s+ਮਰ(?:ਯਾ|ਿਆ)ਦਾ|(?:सिख\s+)?रह[िी]त\s+मर्यादा/iu;
 export function applyRoute(plan:Plan,route:Route):Plan{
   const {topic,care,search}=route;
-  const task=route.task==='study'&&externalTitle.test(plan.question.normalize('NFC'))?'code':route.task;
   const same=topic==='same'&&!!plan.recent.length;
+  const task=route.task==='study'&&externalTitle.test(plan.question.normalize('NFC'))?'code':route.task;
   const recent:Turn[]=same?plan.recent:[];
   const routing:Routing={topic:same?'same':'new',task,care};
   const related=keywords(search).slice(0,12);
@@ -86,6 +86,8 @@ export function privateOnly(routing?:Routing){
 export function practical(plan:Plan){
   const r=plan.routing;
   if(!r)return false;
+  // An extension of an earlier choice needs application. Retain the
+  // decision checks. Only a server-side anchor can establish a citation.
   return privateOnly(r)||r.task==='outside'||r.task==='code'||
-    r.task==='apply'&&r.topic==='same';
+    r.topic==='same'&&(r.task==='apply'||r.task==='decision'&&r.care==='ordinary'&&!!plan.previous);
 }

@@ -63,6 +63,12 @@ test('routing has finite controls, never trusts old model words and sends no gen
   assert.ok(practical(applyRoute(plan,{...route,task:'apply'})));
   assert.ok(practical(applyRoute(plan,{...route,care:'distance'})));
   assert.ok(!practical(applyRoute(plan,{...route,task:'decision'})));
+  const pending={...route,task:'decision' as const,care:'ordinary' as const};
+  const followup=applyRoute(plan,pending);
+  assert.ok(practical(followup));
+  assert.equal(followup.routing?.task,'decision');
+  assert.ok(!practical(applyRoute({...plan,previous:undefined},pending)));
+  assert.ok(!practical(applyRoute(plan,{...pending,topic:'new'})));
   assert.ok(!practical(applyRoute(plan,{...route,task:'apply',topic:'new'})));
 });
 

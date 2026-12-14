@@ -163,8 +163,12 @@ export async function retrieve(db:Query,plan:Plan,vector?:number[]):Promise<Evid
   const {rows}=await db.query(`SELECT seq,id,passage,original,roman,deva,author,ang,heading,rahao
     FROM soul.guide_lines WHERE build=$1 AND passage=ANY($2::text[]) ORDER BY seq`,
     [plan.index.build,keep.map(h=>h.passage)]);
+  // For a personal application, verify each proposed reading against
+  // its primary witness before allowing it to frame advice. An uncurated
+  // match remains available to study and explicit text queries.
+  const personal=!!plan.routing&&['guidance','decision','wording','apply'].includes(plan.routing.task);
   const groups=keep.map(hit=>context(hit,(rows as Located[]).filter(r=>r.passage===hit.passage),plan.keys))
-    .filter((group,i)=>keep[i].kind!=='principle'||!!observation(group,'en'));
+    .filter((group,i)=>!personal&&keep[i].kind!=='principle'||!!observation(group,'en'));
   const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const [first,...rest]=groups.filter(group=>{
     if(!images.names.length)return true;

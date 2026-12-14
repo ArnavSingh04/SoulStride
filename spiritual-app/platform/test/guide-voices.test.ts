@@ -68,6 +68,16 @@ test('a footnote cannot become a detached name, citation or apparent attribution
   assert.ok('reply' in plain&&plain.reply.status==='uncertain'&&plain.reply.message===valid.answer);
 });
 
+test('describing a poetic speaker does not give the author a personal memory',()=>{
+  for(const [locale,claim] of [
+    ['en','[A] portrays a garden and remembers being alone there.'],
+    ['en','[A] describes a thirsty bird and recalls once feeling that thirst.'],
+    ['hi','[A] एक चित्र बनाते हैं और अपने बचपन को याद करते हैं।'],
+    ['pa','[A] ਇਕ ਤਸਵੀਰ ਪੇਸ਼ ਕਰਦੇ ਹਨ ਤੇ ਆਪਣੇ ਬਚਪਨ ਨੂੰ ਯਾਦ ਕਰਦੇ ਹਨ।']
+  ] as const)assert.deepEqual(assess(raw(claim,['A']),reading,{...req,locale},false),{reason:'biography'});
+  assert.ok('reply' in assess(raw('[A] gives voice to a speaker who remembers being alone.',['A']),reading,req,false));
+});
+
 test('the choice has a scope, study remains textual, and immediate application carries questions alone',()=>{
   const decision:Reading={...reading,routing:{...route,task:'decision'}};
   const values={support:'B',teaching:'AUTHOR asks about conduct.',scope:'I cannot decide which commitment applies to you.',

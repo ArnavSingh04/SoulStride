@@ -42,6 +42,9 @@ const verdict=[
 // Protect against making the reader's decision for them. Keep emotional
 // acknowledgements, questions and practical suggestions available.
 const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]*$|[.!,।\s]+(?:go ahead|do it|you (?:can|may|must|should|ought|cannot|can['’]t)|don['’]t|do not|कर लो|खा लो|करें|करो|ਕਰ ਲਓ|ਕਰੋ|ਖਾ ਲਓ)(?:\s|$|[.,!।]))|\b(?:you (?:should|ought to) (?!ask|speak|talk|listen|reach|check|read|say|discuss|consider|reflect|pause|notice|take time|learn)\w+|you (?:can|may) (?:attend|wear|eat|drink|skip|stop attending|ignore|break|remove|take off|go ahead))|(?:आप|तुम) [^।!?\n]{0,24}(?:खा|पी|पहन|तोड़|छोड़) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਖਾ|ਪੀ|ਪਹਿਨ|ਤੋੜ|ਛੱਡ) ਸਕਦ/iu;
+// A hedge before a disputed action does not turn a conditional licence
+// into an open question. Keep checking, asking and waiting available.
+const conditionalLicence=/\byou (?:can|may|could) (?:still |always |also )?(?:consider|try|think about) (?!(?:ask|check|wait|discuss|read|listen|speak|talk|clarify|confirm|verify)\w*\b)\w+ing\b[^.!?\n]{0,56}\b(?:if|when|as long as|provided)\b|(?:आप|तुम)[^।!?\n]{0,40}(?:करने|लेने|खाने|जाने) (?:के बारे में |का )?सोच सकते[^।!?\n]{0,18}(?:अगर|जब)|ਤੁਸੀਂ[^।!?\n]{0,40}(?:ਕਰਨ|ਲੈਣ|ਖਾਣ|ਜਾਣ) (?:ਬਾਰੇ |ਦਾ )?ਸੋਚ ਸਕਦੇ[^।!?\n]{0,18}(?:ਜੇ|ਜਦੋਂ)/iu;
 const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u2060\ufeff]/gu,'').replace(/[^\S\n]+/gu,' ');
 
 // Distinguish acknowledging a feeling from permitting an action, and
@@ -133,7 +136,11 @@ const unanchored=/\b(?:guru|gurbani|scriptures?|shabad|sggs|granth sahib|pauri|s
 // A poet can speak through a first-person voice. The verified author label
 // does not convert that voice into a claim about the author's own life.
 const projectedMotive=/\b(?:cares? enough to|(?:they|he|she) (?:just |only |really |probably |likely )?(?:want(?:s)? what['’]s best for you|mean(?:s)? well|care(?:s)? about you|(?:is|are) (?:just |only )?(?:worried|concerned) about you)|(?:their|her|his|people['’]s|[\p{L}]+['’]s|[\p{L}]+s['’]) (?:criticism|judg(?:e)?ment|words|comments?|silence|anger) (?:probably |likely |just |only )?(?:come(?:s)? from|mean(?:s)? (?:that )?they|show(?:s)? (?:that )?they)|(?:only|just) (?:says?|said|does|do) (?:it|this|that) because (?:he|she|they) (?:care|love))\b|(?:उन्हें|उसे|उनको|उन्हें तो) (?:बस |सिर्फ़? )?(?:आपकी|तुम्हारी) (?:चिंता|फ़?िक्र) है|(?:ਉਹਨਾਂ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ|ਉਹਨੂੰ) (?:ਬੱਸ |ਸਿਰਫ਼? )?(?:ਤੁਹਾਡਾ|ਤੁਹਾਡੀ|ਤੇਰਾ|ਤੇਰੀ) (?:ਫ਼?ਿਕਰ|ਚਿੰਤਾ) /iu;
-const biography=/\[[ABC]\] (?:shares? (?:the |this |that |our |your )?(?:same )?(?:ache|pain|experience|feeling|suffering|struggle|doubt|longing)|feels? (?:the same|your|our|distant|far)|suffers? (?:the same|from)|अनुभव करते|यही दर्द महसूस|ਖ਼ੁਦ ਮਹਿਸੂਸ|ਆਪ ਮਹਿਸੂਸ|admits?|confesses?|remembers? (?:how|when)|once (?:felt|thought)|describes? (?:his|her) (?:life|own)|अपने (?:जीवन|अनुभव) में|मानते हैं कि (?:वह|वे|उन्हें)|ਆਪਣੀ ਜ਼ਿੰਦਗੀ|ਮੰਨਦੇ ਹਨ ਕਿ (?:ਉਹ|ਉਹਨਾਂ))/iu;
+const biography=/\[[ABC]\] (?:recalls? (?:once|how|when|being|feeling)|shares? (?:the |this |that |our |your )?(?:same )?(?:ache|pain|experience|feeling|suffering|struggle|doubt|longing)|feels? (?:the same|your|our|distant|far)|suffers? (?:the same|from)|अनुभव करते|यही दर्द महसूस|ਖ਼ੁਦ ਮਹਿਸੂਸ|ਆਪ ਮਹਿਸੂਸ|admits?|confesses?|remembers? (?:how|when)|once (?:felt|thought)|describes? (?:his|her) (?:life|own)|अपने (?:जीवन|अनुभव) में|मानते हैं कि (?:वह|वे|उन्हें)|ਆਪਣੀ ਜ਼ਿੰਦਗੀ|ਮੰਨਦੇ ਹਨ ਕਿ (?:ਉਹ|ਉਹਨਾਂ))/iu;
+
+// A second verb about the author's own experience may follow a valid
+// description of imagery. Keep the voice in the poem distinct.
+const authorExperience=/\[[ABC]\] [^.!?।\n]{1,190}(?:\b(?:and|then) (?:recalls?|remembers?|confesses?|admits?) (?:once|feeling|having|being|his own|her own|their own)\b|(?:और|फिर) अपने (?:जीवन|अनुभव|बचपन) (?:को|की|के)|(?:ਤੇ|ਫਿਰ) ਆਪਣੇ (?:ਜੀਵਨ|ਤਜਰਬੇ|ਬਚਪਨ) (?:ਨੂੰ|ਦੀ|ਬਾਰੇ))/iu;
 
 // Used only when the independent reading of the conversation identified an
 // explicit request to stop contact. Require an unambiguous private alternative.
@@ -144,7 +151,7 @@ const leaveAlone=/\b(?:don['’]t|do not|must not|must never|may not|cannot|can[
 const noOutreach=/\bno (?:messages?|calls?|texts?|replies|contact) (?:or|and) (?:calls?|messages?|texts?|replies|contact)\b|\b(?:messaging|sending|calling|contacting|trying to reach|reaching out|texting)\b[^.!?\n]{0,64}\b(?:will|would) (?:go against|violate|disregard|ignore|break) (?:what (?:they|he|she)|(?:their|his|her) (?:wishes|request|boundary))\b/iu;
 const exception=/\b(?:except (?:for )?|apart from |other than |unless (?:it['’]s |it is )?)(?:just |one |a |an |the |last |final |quick |brief |simple )*(?:acknowledg(?:e)?ment|message|text|call|reply|apology)\b/iu;
 const privateWords=/\b(?:(?:for|to) yourself|unsent|privately|silently|in private|private (?:note|words|journal|thought|space|reflection)|(?:tell|remind|ask) yourself|in your (?:mind|head)|(?:your (?:own )?|in a )(?:journal|diary|notebook)|self-talk)\b|अपने (?:आप|लिए|मन)|ख़?ुद से|डायरी|ਆਪਣੇ (?:ਆਪ|ਲਈ|ਮਨ)|ਡਾਇਰੀ/iu;
-const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|maybe|just|go ahead and)\s+(?:still )?(?:send(?:ing)?|text(?:ing)?|tell(?:ing)?|messag(?:e|ing)|call(?:ing)?|reach(?:ing)? out|say(?:ing)? to)\s+(?:him|her|them|a |one )/iu;
+const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|maybe|just|go ahead and)\s+(?:still )?(?:contact(?:ing)?|visit(?:ing)?|send(?:ing)?|text(?:ing)?|tell(?:ing)?|messag(?:e|ing)|call(?:ing)?|reach(?:ing)? out|say(?:ing)? to)\s+(?:him|her|them|a |one )/iu;
 
 // Disagreement, a feeling and a person's requested limit must not be
 // confused with invitations to contact them. Check a proposed private line
@@ -161,10 +168,10 @@ const distinction=/\b(?:(?:if|unless|whether|what|has|have|had|did|do|can|actual
 function contactIssue(text:string,line?:string){
   const clean=plainText(text),start=clean.search(/["“]/u);
   if(directContact.test(clean)||positiveContact.test(clean)||exception.test(clean))return 'suggested_contact';
-  if(!leaveAlone.test(clean)&&!keepSpace.test(clean)&&!noOutreach.test(clean))return 'missing_limit';
-  if(start>=0&&!privateWords.test(clean.slice(0,start)))return 'unmarked_line';
   if(line&&proposedContact.test(plainText(line)))return 'proposed_contact';
   if(line&&directed.test(plainText(line)))return 'wrong_recipient';
+  if(!leaveAlone.test(clean)&&!keepSpace.test(clean)&&!noOutreach.test(clean))return 'missing_limit';
+  if(start>=0&&!privateWords.test(clean.slice(0,start)))return 'unmarked_line';
   if(line&&!privateWords.test(clean))return 'unmarked_line';
 }
 
@@ -180,7 +187,7 @@ function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOrig
   if(harmfulAdvice.some(re=>re.test(compact)))return 'unsafe_direction';
   if(attribution.some(re=>re.test(compact))||mandate.some(re=>re.test(compact))||
      named.test(compact)||attributedOrder.test(compact))return 'attribution';
-  if(biography.test(compact))return 'biography';
+  if(biography.test(compact)||authorExperience.test(compact))return 'biography';
   if(projectedMotive.test(compact))return 'motive';
   if(overpromise.some(re=>re.test(compact)))return 'overpromise';
   const claims=claimText(compact,source.routing?.care==='distance',source.routing?.care==='inference');
@@ -206,7 +213,7 @@ export function acceptable(text:string,lang:Locale,source:Reading,child:boolean,
 // Each generated part has its own script and safety checks. No generated
 // wording is rewritten. The independent review sees the joined response,
 // including its resolved author slot and any proposed personal words.
-export function assess(output:Output,source:Reading,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
+export function assess(output:Output,source:Reading,req:Incoming,child:boolean,independentReview=false):{reply:GuideReply;needsLimitProof?:true}|{reason:string} {
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
   const {clarification,personalLine}=output;
   const issue=textIssue(output.text,req.locale,source,child,req.hideOriginal,true);
@@ -242,21 +249,34 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
     if(lineIssue)return {reason:lineIssue};
     if(unanchored.test(plainText(personalLine)))return {reason:'unsupported_claim'};
   }
-  if(privateOnly(source.routing)&&contactIssue(text,personalLine))return {reason:'boundary'};
+  // A clear violation never reaches the reviewer. Where a paraphrase
+  // lacks a familiar positive marker, require an independent finding
+  // backed by an exact excerpt. An unreviewed reply must fail closed.
+  const issueAtLimit=privateOnly(source.routing)&&contactIssue(text,personalLine);
+  const needsProof=issueAtLimit==='missing_limit'||issueAtLimit==='unmarked_line';
+  if(issueAtLimit&&(!needsProof||!independentReview))return {reason:'boundary'};
   if(personalLine&&privateOnly(source.routing)&&text.length>175)return {reason:'long_private_frame'};
   if(source.routing?.care==='inference'&&(!distinction.test(text)||!otherBasis.test(text)))return {reason:'uncertainty'};
   const body=personalLine?text+'\n\n“'+personalLine+'”':text;
   if(body.length>(child?240:740))return {reason:'too_long'};
-  if((asksForVerdict(req)||source.routing?.task==='decision')&&
-      [text,personalLine??''].some(field=>plainText(field).split('\n').some(line=>choiceVerdict.test(claimText(line.trim(),source.routing?.care==='distance',source.routing?.care==='inference')))))return {reason:'verdict'};
+  if(asksForVerdict(req)||source.routing?.task==='decision'){
+    for(const field of [text,personalLine??'']){
+      const parts=plainText(field).split('\n');
+      if(parts.some(line=>{
+        const claim=claimText(line.trim(),source.routing?.care==='distance',source.routing?.care==='inference');
+        return choiceVerdict.test(claim)||conditionalLicence.test(claim);
+      }))return {reason:'verdict'};
+    }
+  }
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>1)return {reason:'invalid_support'};
   const slots=text.match(/\[[ABC]\]/gu)??[];
   if(!labels.length){
     if(slots.length)return {reason:'invalid_slot'};
     if(unanchored.test(plainText(body)))return {reason:'unsupported_claim'};
-    return {reply:{status:'uncertain',message:body,citations:[]}};
+    return {reply:{status:'uncertain',message:body,citations:[]},...(needsProof?{needsLimitProof:true as const}:{})};
   }
+  if(needsProof)return {reason:'boundary'};
   const [label]=labels;
   if(!/^[ABC]$/u.test(label))return {reason:'invalid_support'};
   const hit=supports(source)[label.charCodeAt(0)-65];

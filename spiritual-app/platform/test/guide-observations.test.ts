@@ -4,7 +4,7 @@ import {catalogue,type Catalogue} from '../guide-v2/catalogue';
 import {observation} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {assess} from '../guide-v2/validation';
-import {prompt,speaker,unpackTool} from '../provider';
+import {prompt,reviewPrompt,speaker,unpackTool} from '../provider';
 import type {Evidence} from '../retrieve';
 
 const req={locale:'en' as const,question:'Must I do this?',stage:'adult' as const,requestId:'test',threadId:'test'};
@@ -52,6 +52,18 @@ test('384 observations stay with their exact witnesses. They are evidence, never
       assert.ok('reply' in checked,JSON.stringify({i,locale,checked}));
       assert.equal(checked.reply.message,data[locale].replace('[B]',speaker(entry,locale)));
       assert.deepEqual(checked.reply.citations,[entry.citation]);
+      const personal={...source,routing:{task:'decision',topic:'new',care:'ordinary'} as const};
+      const offered=JSON.parse(prompt(turn,personal).messages![0].content![0].text!).evidence[1];
+      const reviewed=JSON.parse(reviewPrompt(turn,personal,checked.reply).messages![0].content![0].text!).evidence;
+      for(const evidence of [offered,reviewed]){
+        assert.deepEqual(evidence.observations,[point,next]);
+        assert.ok(!('lines' in evidence||'readingNote' in evidence));
+      }
+      assert.equal(offered.subject,'AUTHOR');
+      assert.equal(reviewed.author,entry.author);
+      const study={...personal,routing:{...personal.routing,task:'study' as const}};
+      const wide=JSON.parse(prompt(turn,study).messages![0].content![0].text!).evidence[1];
+      assert.ok(wide.lines.some((line:{text:string})=>line.text===entry.citation.quote));
       assert.ok(!checked.reply.message.includes(point)&&!checked.reply.message.includes(next));
       assert.deepEqual(assess({...complete,support:['A']},source,turn,false),{reason:'invalid_slot'});
     }

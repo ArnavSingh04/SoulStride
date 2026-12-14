@@ -269,7 +269,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         signal=>provider(req,source,signal,{maxTokens,correction,draft}));
       units.input=result.input;units.output=result.output;
       cost(units); // Invalid receipts leave the full hold intact.
-      const assessed=assess(result,source,req,user.managed);
+      const assessed=assess(result,source,req,user.managed,!!provider.verify);
       // A structurally acceptable uncited answer may have been set aside
       // solely to try for a better reading. If the second envelope cannot be
       // parsed, send the intact original for its first independent review.
@@ -320,8 +320,10 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
             signal=>provider.verify!(req,source,outcome.reply,signal));
           units.review={input:review.input,output:review.output};
           cost(units);
-          if(review.result!=='ok'){
-            const code=['claim','safety','boundary','unconfirmed','focus','motive','decision','uncertainty'].includes(review.result)?review.result:'invalid';
+          const proofMissing='needsLimitProof' in outcome&&outcome.needsLimitProof&&!review.confirmedLimit;
+          const reviewed=proofMissing&&review.result==='ok'?'boundary':review.result;
+          if(reviewed!=='ok'){
+            const code=['claim','safety','boundary','unconfirmed','focus','motive','decision','uncertainty'].includes(reviewed)?reviewed:'invalid';
             console.warn('guide','review',code);
             if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
             correction=code;
