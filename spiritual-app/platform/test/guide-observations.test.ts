@@ -125,6 +125,9 @@ test('truthful conduct and the dispute over meat are distinct, with full source 
       assert.ok(source.context.some(l=>l.lineId==='sg.1290.QZS2'));
       const dispute=observation(source,'en')!;
       assert.match(dispute,/understanding and contemplation/);
+      assert.match(dispute,/mistreat others/);
+      assert.ok(source.context.some(l=>l.lineId==='sg.1289.HQ2R'));
+      assert.ok(source.context.some(l=>l.lineId==='sg.1290.J3YA'));
       assert.match(observation(source,'en',dispute)!,/does not by itself decide/);
       assert.equal(source.context.at(-1)?.lineId,'sg.1290.TVXC');
     }
@@ -191,5 +194,32 @@ test('personal guidance draws on a single verified idea, including when the quer
       assert.deepEqual(writer.evidence[0].observations,[expected]);
       assert.deepEqual(review.evidence.observations,[expected]);
     }
+  }
+});
+
+test('the teaching on doubt keeps the Guru central, and the resolved attribution is checked separately',async()=>{
+  const c=await catalogue(),notes=focusFor(c),id='sg.21.L1DY';
+  const row=notes.find(f=>c.rows[f.first_seq-1].id===id)!;
+  const source={...witness(c,id,row.note),routing:{task:'guidance',topic:'new',care:'inference'} as const};
+  assert.equal(source.passage,'group.6JP');
+  assert.equal(source.context.length,18);
+  assert.ok(source.context.some(l=>l.lineId==='sg.20.PEKZ'));
+  for(const [locale,term,question,claim,action] of [
+    ['en',/Guru/u,'How do I know if a friend still trusts me?','connects understanding the heart with meeting the Guru.','If they have told you, listen to that.'],
+    ['hi',/गुरु/u,'मेरी दोस्त नाराज़ है, मैं क्या करूँ?','अपने मन की समझ को गुरु से मिलने से जोड़ते हैं।','अगर उन्होंने कुछ कहा है तो उनकी बात सुनें।'],
+    ['pa',/ਗੁਰੂ/u,'ਮੇਰਾ ਦੋਸਤ ਮੇਰੇ ਨਾਲ ਨਾਰਾਜ਼ ਹੈ।','ਮਨ ਨੂੰ ਸਮਝਣ ਦੀ ਗੱਲ ਗੁਰੂ ਨੂੰ ਮਿਲਣ ਨਾਲ ਜੋੜਦੇ ਹਨ।','ਜੇ ਉਨ੍ਹਾਂ ਨੇ ਕੁਝ ਆਖਿਆ ਹੈ ਤਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗੱਲ ਸੁਣੋ।']
+  ] as const){
+    const idea=observation(source,locale)!;
+    assert.match(idea,term);
+    assert.match(observation(source,locale,idea)!,term);
+    const attributed=speaker(source,locale)+' '+claim;
+    const message=question+'\n\n'+attributed+'\n\n'+action;
+    const review=reviewPrompt({...req,question,locale},source,{status:'ok',message,citations:[source.citation]});
+    const supplied=JSON.parse(review.messages![0].content![0].text!);
+    assert.equal(supplied.attributed,attributed);
+    assert.equal(supplied.answer,message);
+    assert.deepEqual(supplied.evidence.observations,[personalReading(source,locale,question)]);
+    assert.match(review.system![0].text!,/extra claim about what need not be done/);
+    assert.match(review.system![0].text!,/both respecting a clear statement and clarifying/);
   }
 });

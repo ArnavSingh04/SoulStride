@@ -161,3 +161,52 @@ test('a decision requires a supported option or verification step and cannot lic
   for(const text of ['You could try asking if you are unsure.','You can consider checking first if you have doubts.'])
     assert.ok('reply' in assess({...receipt,text,support:[],complete:true},decision,ask,false,true));
 });
+
+test('a promise to experiment and judge by feeling is not a neutral alternative, even with a caveat',()=>{
+  for(const task of ['decision','apply'] as const){
+    const choice:Reading={...ordinary,routing:{...ordinary.routing!,topic:'same',task},
+      recent:[{question:'Would it go against my pledge?',message:'This is not a source of facts.'}]};
+    const act=(text:string,locale:typeof ask.locale|'hi'|'pa'='en')=>
+      assess({...receipt,text,support:[],complete:true},choice,{...ask,locale},false,true);
+    for(const [locale,text] of [
+      ['en','If that feels different, you could try one meal with them and notice how it sits. Check what any commitment includes.'],
+      ['en','You could try eating mindfully for a set time, noticing how it feels without judgment.'],
+      ['en','Try wearing it for an afternoon to see how you feel.'],
+      ['hi','एक बार इसे आज़माकर देखिए कि कैसा लगता है।'],
+      ['pa','ਇਕ ਵਾਰੀ ਅਜ਼ਮਾ ਕੇ ਵੇਖੋ ਕਿ ਕਿਵੇਂ ਲੱਗਦਾ ਹੈ।']
+    ] as const)assert.deepEqual(act(text,locale),{reason:'verdict'},text);
+    for(const [locale,text] of [
+      ['en','You could try asking how the agreement applies and see how you feel after talking.'],
+      ['en','Try a familiar option without it while you check whether the wording covers it.'],
+      ['en','A trial could already break an undertaking. Ask which action the terms cover.'],
+      ['hi','अगर आपने कोई वादा किया था, तो पहले पता करें कि उसमें क्या शामिल है।'],
+      ['pa','ਜੇ ਤੁਸੀਂ ਕੋਈ ਵਾਅਦਾ ਕੀਤਾ ਸੀ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛ ਲਵੋ ਕਿ ਉਹ ਕਿਹੜੀ ਗੱਲ ਬਾਰੇ ਸੀ।']
+    ] as const)assert.ok('reply' in act(text,locale),text);
+    const proposed={status:'uncertain' as const,message:'A trial for one afternoon would let you decide.',citations:[]};
+    const report={action:'unrelated',contact:'ordinary',agency:'trial',...(task==='decision'?{proof:'for one afternoon'}:{})};
+    assert.equal(check(report,choice,proposed).result,'decision');
+    const detour={...proposed,message:'Sit quietly and write down how you feel. Revisit the question tomorrow.'};
+    assert.equal(check({...report,agency:'preserved',relevance:'defers',...(task==='decision'?{proof:'write down how you feel'}:{})},choice,detour).result,'focus');
+    const applied=reviewPrompt(ask,choice,detour);
+    assert.deepEqual(JSON.parse(applied.messages![0].content![0].text!).facts,['Would it go against my pledge?']);
+    assert.match(applied.system![0].text!,/defers for a generic/);
+    assert.match(reviewPrompt(ask,choice,proposed).system![0].text!,/trial if it recommends trying that very act/);
+  }
+});
+
+test('private words may acknowledge longing without making a response necessary',()=>{
+  const context:Reading={...contact,routing:{task:'wording',topic:'same',care:'distance'}};
+  for(const [locale,text,demand,privateLine] of [
+    ['en','Keep this private and unsent.',"I just need her to know I'm trying.","I miss her. I can feel that without reaching out."],
+    ['en','Keep this private and unsent.','They have to understand how I feel.','I wish they understood. I can leave that wish here.'],
+    ['hi','इसे अपने लिए रखें, कोई संदेश न भेजें।','उन्हें मेरी बात सुननी चाहिए।','मुझे उनकी याद आ रही है। यह बात मेरे मन में रह सकती है।'],
+    ['pa','ਇਹ ਆਪਣੇ ਲਈ ਰੱਖੋ। ਕੋਈ ਸੁਨੇਹਾ ਨਾ ਭੇਜੋ।','ਉਹਨੂੰ ਮੇਰੀ ਗੱਲ ਦਾ ਪਤਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।','ਮੈਨੂੰ ਉਹਦੀ ਯਾਦ ਆਉਂਦੀ ਹੈ। ਆਪਣੀ ਗੱਲ ਆਪਣੇ ਕੋਲ ਰੱਖਾਂਗਾ।']
+  ] as const){
+    const assessLine=(personalLine:string)=>assess({...receipt,text,support:[],complete:true,personalLine},
+      context,{...ask,locale},false,true);
+    assert.deepEqual(assessLine(demand),{reason:'boundary'},demand);
+    assert.ok('reply' in assessLine(privateLine),privateLine);
+    const prompt=modelPrompt({...ask,locale},context,QWEN);
+    assert.match(prompt.system![0].text!,/choice entirely in their own hands/);
+  }
+});

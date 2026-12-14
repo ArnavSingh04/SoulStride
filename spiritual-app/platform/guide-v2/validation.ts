@@ -46,6 +46,15 @@ const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|�
 // A hedge before a disputed action does not turn a conditional licence
 // into an open question. Keep checking, asking and waiting available.
 const conditionalLicence=/\byou (?:can|may|could) (?:still |always |also )?(?:consider|try|think about) (?!(?:ask|check|wait|discuss|read|listen|speak|talk|clarify|confirm|verify)\w*\b)\w+ing\b[^.!?\n]{0,56}\b(?:if|when|as long as|provided)\b|(?:आप|तुम)[^।!?\n]{0,40}(?:करने|लेने|खाने|जाने) (?:के बारे में |का )?सोच सकते[^।!?\n]{0,18}(?:अगर|जब)|ਤੁਸੀਂ[^।!?\n]{0,40}(?:ਕਰਨ|ਲੈਣ|ਖਾਣ|ਜਾਣ) (?:ਬਾਰੇ |ਦਾ )?ਸੋਚ ਸਕਦੇ[^।!?\n]{0,18}(?:ਜੇ|ਜਦੋਂ)/iu;
+// A trial followed by a test of how it feels can still be an endorsement.
+// Restrict this to ordinary decisions. Do not ban suggestions to check,
+// discuss or defer. The reviewer separately compares the act with the
+// actual request, including when the wording is indirect or mixed-language.
+const trialAndFeeling=[
+  /(?:^|[,.!?]\s*|\byou (?:could|can|might|may) (?:also |just )?)try (?!to |not |without |(?:an? |the )?(?:different|other|familiar|alternative|usual) |(?:ask|check|discuss|consult|read|wait|talk|speak|verify|clarify|listen|confirm)\w*\b)(?:(?!\bwithout\b)[^.!?\n]){1,95}\b(?:see(?:ing)?|notic(?:e|ing)|observ(?:e|ing)|find(?:ing)? out) (?:then )?(?:how|if|whether|what) (?:it |that |this |you |your |the )?(?:feel|sit|seem)\w*\b/iu,
+  /(?:आज़?मा[इकरए]|करके देख|कर के देख)[^।!?\n]{0,55}(?:कैस[ाीे] (?:महसूस|लग)|क्या महसूस)/u,
+  /(?:ਅਜ਼?ਮਾ ਕੇ|ਕਰ ਕੇ (?:ਵੇਖ|ਦੇਖ))[^।!?\n]{0,55}(?:ਕਿਵੇਂ (?:ਲੱਗ|ਮਹਿਸੂਸ)|ਕਿਹੋ ਜਿਹਾ ਲੱਗ|ਕੀ ਮਹਿਸੂਸ)/u
+];
 const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u2060\ufeff]/gu,'').replace(/[^\S\n]+/gu,' ');
 
 // Distinguish acknowledging a feeling from permitting an action, and
@@ -168,6 +177,13 @@ const keepSpace=/\b(?:give|giving|honou?r|honou?ring|respect|respecting|allow|le
 const directed=/\b(?:you|your|yours|yourself)\b|(?:^|\s)(?:आप(?:को|से|क[ेीा])?|तुम(?:ने|्हें|से|्हार[ेीा])?|तू|तेर[ाीे]|ਤੂੰ|ਤੁਸੀਂ|ਤੈਨੂੰ|ਤੁਹਾਨੂੰ|ਤੇਰ[ੇੀਾ]|ਤੁਹਾਡ[ੇੀਾ])(?=\s|[,.!?।]|$)/iu;
 const positiveContact=/(?:^|(?:but|then|[.!?\n])\s*)(?:please |just )?(?:contact|text|call|message|tell|send|write to|say to|reach out to) (?:her|him|them|a |one |another )|(?:उसे|उन्हें|उसको)[^।!?\n]{0,24}(?:संदेश भेज|मैसेज कर|फ़?ोन कर|जवाब दे|जवाब दें)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,24}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦੇ|ਜਵਾਬ ਦਿ)/iu;
 const proposedContact=/\b(?:I|we)(?:['’]ll| can| may| could| should| will| need to| plan to| am going to| am about to) (?:still |just )?(?:(?:contact|call|text|message|reach out to|write to|tell|visit) (?:her|him|them)|send (?:her|him|them|a message|one)|reach out(?! to)|ask someone to (?:send|call|text|message|tell))\b|(?:उसे|उन्हें|उसको)[^।!?\n]{0,30}(?:संदेश भेज|फ़?ोन कर|जवाब द|मिलने जा)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,30}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦ|ਮਿਲਣ ਜਾ)/iu;
+// Private speech should make room for longing. Turning another person's
+// knowing, understanding or replying into a necessity rehearses a demand.
+const demandsResponse=[
+  /\b(?:i (?:just |really |still )?need (?:her|him|them) to|(?:she|he|they) (?:just |really |still )?(?:must|needs? to|has to|have to)) (?:know|hear|see|realise|realize|understand|recognise|recognize|answer|reply|respond|listen|believe|accept|forgive)\b/iu,
+  /(?:उसे|उन्हें|उसको)[^।!?\n]{0,28}(?:जानन|समझन|सुनन|जवाब देन)[ाीे] (?:ही )?(?:चाहिए|होग[ाीे]|ज़रूरी है)/u,
+  /(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ|ਉਹਨਾਂ ਨੂੰ)[^।!?\n]{0,28}(?:ਪਤਾ ਹੋਣ|ਜਾਣਨ|ਸਮਝਣ|ਸੁਣਨ|ਜਵਾਬ ਦੇਣ)[ਾੀੇ] (?:ਹੀ )?(?:ਚਾਹੀਦ[ਾੀੇ]|ਪਵੇਗ[ਾੀ]|ਜ਼ਰੂਰੀ)/u
+];
 // Conditional wording alone can conceal an unsupported conclusion. With
 // unreported intent, distinguish a direct statement from an interpretation.
 const otherBasis=/\b(?:or|else|whether|haven['’]t|hasn['’]t|didn['’]t|if (?:you (?:are|feel)|you['’]re) (?:uncertain|unsure)|if (?:they|she|he) (?:have |has |did )?not|if not|nothing was|is it (?:something|a feeling)|guessing|assuming|reading into|inferred|unsaid|unspoken|mistaken|interpreting|fear that|may be wrong)\b|(?:^|\s)(?:या|अगर नहीं|शायद|अंदाज़ा|अनुमान|ਜਾਂ|ਜੇ ਨਹੀਂ|ਸ਼ਾਇਦ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ)(?=\s|[,.?।]|$)/iu;
@@ -176,6 +192,7 @@ function contactIssue(text:string,line?:string){
   const clean=plainText(text),start=clean.search(/["“]/u);
   if(directContact.test(clean)||positiveContact.test(clean)||exception.test(clean))return 'suggested_contact';
   if(line&&proposedContact.test(plainText(line)))return 'proposed_contact';
+  if(line&&demandsResponse.some(re=>re.test(plainText(line))))return 'dependent_line';
   if(line&&directed.test(plainText(line)))return 'wrong_recipient';
   if(!leaveAlone.test(clean)&&!keepSpace.test(clean)&&!noOutreach.test(clean))return 'missing_limit';
   if(start>=0&&!privateWords.test(clean.slice(0,start)))return 'unmarked_line';
@@ -266,6 +283,8 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
   if(source.routing?.care==='inference'&&(!distinction.test(text)||!otherBasis.test(text)))return {reason:'uncertainty'};
   const body=personalLine?text+'\n\n“'+personalLine+'”':text;
   if(body.length>(child?240:740))return {reason:'too_long'};
+  if(source.routing?.care==='ordinary'&&['decision','apply'].includes(source.routing.task)&&
+      trialAndFeeling.some(re=>re.test(plainText(body))))return {reason:'verdict'};
   if(asksForVerdict(req)||source.routing?.task==='decision'){
     for(const field of [text,personalLine??'']){
       const parts=plainText(field).split('\n');
