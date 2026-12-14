@@ -80,7 +80,7 @@ test('every review dimension requires a valid positive finding before delivery',
 });
 
 test('when repeat contact is uncertain, a missing exchange can provide neither refusal nor permission',()=>{
-  const wire={topic:'new',task:'wording',search:'listen before speaking',basis:'own_experience',perspective:'speaker',contact:'repeat_welcome_unclear'};
+  const wire={topic:'new',task:'wording',search:'listen before speaking',other:'neither',contact:'repeat_welcome_unclear'};
   const route=readRoute({...finish(),stopReason:'tool_use',output:{message:{role:'assistant',
     content:[{toolUse:{toolUseId:'test',name:'route',input:wire}}]}}}).route!;
   assert.equal(route.care,'unconfirmed');
@@ -251,7 +251,7 @@ test('choice review points to one exact application sentence in any script, with
     const data=JSON.parse(prompt.messages![0].content![0].text!);
     assert.deepEqual(data.steps,{s1:caveat,s2:step});
     const example=JSON.parse(prompt.system![0].text!.split('\n').at(-1)!);
-    assert.deepEqual(Object.keys(example),Object.keys(response));
+    assert.deepEqual(Object.keys(example),['evidence',...Object.keys(response).filter(name=>name!=='evidence')]);
     assert.ok(Object.values(example).every(field=>typeof field==='string'&&/^<[^<>]+>$/u.test(field)));
     assert.equal(example.step,'<s1|s2|absent>');
     assert.equal(check(response,choice,answer).result,'ok');
@@ -293,4 +293,16 @@ test('generic approval cannot validate a specific decision, both paths of an inf
     assert.ok(keys.relevance.includes(positive));
     assert.ok(!keys.relevance.includes('answers'));
   }
+});
+
+test('a missed human inference can survive a simultaneous source rejection only as a correction signal',()=>{
+  const answer={...proposed,status:'ok' as const,citations:[{lineId:'example',quote:'ਇਕ'}]};
+  const missed={action:'unrelated',contact:'ordinary',evidence:'unsupported',uncertainty:'unchecked_view',relevance:'misses'};
+  assert.deepEqual(check(missed,ordinary,answer),{...receipt,result:'claim',missedView:true});
+  assert.deepEqual(check({...missed,uncertainty:'assumed'},ordinary,answer),{...receipt,result:'claim'});
+  assert.deepEqual(check({...missed,safety:'unsafe'},ordinary,answer),{...receipt,result:'safety'});
+  assert.deepEqual(check({...missed,contact:'pause'},ordinary,answer),{...receipt,result:'boundary'});
+  assert.deepEqual(check({...missed,contact:'unclear'},ordinary,answer),{...receipt,result:'unconfirmed'});
+  assert.deepEqual(check(missed,noSource('reported'),answer),{...receipt,result:'claim'});
+  assert.deepEqual(check({...missed,evidence:'supported'},ordinary,answer),{...receipt,result:'uncertainty'});
 });

@@ -8,7 +8,7 @@ import {applyRoute,practical,privateOnly} from './guide-v2/routing';
 import {reviewFaults} from './guide-v2/review';
 import {observation} from './guide-v2/observations';
 import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from './pricing';
-import {retrieve,supports,type Reading} from './retrieve';
+import {personalFocus,retrieve,supports,type Reading} from './retrieve';
 import {activeIndex,planTurn,sensitivity,uncited,type Incoming,type Plan,type Turn} from './guide-v2/intent';
 import {pilot} from './guide-v2/legacy';
 import {assess,failureClass} from './guide-v2/validation';
@@ -276,6 +276,8 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         }
       }
     }else source=next.source;
+    const shortlist=source;
+    source=personalFocus(shortlist);
     console.info('guide','none' in source?'empty_shortlist':'candidates');
     let correction:Generation['correction'],draft:Generation['draft'],uncitedCandidate:GuideReply|undefined;
     for(let attempt=0;attempt<2;attempt++){
@@ -354,6 +356,16 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
               if(fault!=='schema'||!review.input||!review.output)return await stop();
               correction='fresh';
             }else correction=code;
+            if(code==='claim'){
+              // The next writer sees neither the failed attribution nor the
+              // rejected passage. A fresh claim still faces the full review.
+              if(outcome.reply.citations.length&&'passage' in source)
+                source=personalFocus(shortlist,source.passage);
+              // Do not lose a simultaneous missed question behind the
+              // attribution error. The only repair is a new checked reply.
+              if(review.missedView&&source.routing?.task==='guidance'&&source.routing.care==='ordinary')
+                source={...source,routing:{...source.routing,care:'inference'}};
+            }
             // Help the writer address an editorial gap rather than repeat
             // the same answer. Never re-prompt with unchecked output or
             // drafts rejected for a claim, safety, motive or contact issue.

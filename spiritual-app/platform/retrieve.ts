@@ -17,6 +17,22 @@ export type Evidence=Context & {also?:Context[];recent?:Turn[];fromIndex?:boolea
 export type Reading=Evidence|{none:true;fromIndex:true;recent:Turn[];context:[];routing?:Routing};
 export const supports=(source:Reading):Context[]=>'none' in source?[]:[source,...source.also??[]];
 
+// Preserve the complete reranked shortlist on the server. In a personal
+// conversation the writer works through one verified observation at a time,
+// with the option to decline it. A rejected attribution cannot be selected
+// again through a neighbouring line of the same passage. Study, exact text,
+// named-author requests and managed accounts keep their original shortlist.
+export function personalFocus(source:Reading,rejectedPassage?:string):Reading{
+  const {routing,recent}=source;
+  if('none' in source||!routing||!['guidance','decision','apply','wording'].includes(routing.task))return source;
+  const hit=supports(source).find(s=>s.passage!==rejectedPassage&&!!observation(s,'en'));
+  if(!hit)return {none:true,context:[],recent:recent??[],fromIndex:true,routing};
+  // Reconstruct explicitly. The first element is also the original Evidence
+  // object, so spreading it without dropping also would expose all choices.
+  const {citation,context,annotation,author,passage,ang,rahao,heading}=hit;
+  return {citation,context,annotation,author,passage,ang,rahao,heading,recent,fromIndex:true,routing};
+}
+
 type Candidate={
   kind:'text'|'focus'|'prior'|'principle';first_seq:number;last_seq:number;
   passage:string;note:string;matches:string[];similarity:number|null;

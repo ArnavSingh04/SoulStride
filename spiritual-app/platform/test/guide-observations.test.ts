@@ -5,7 +5,7 @@ import {observation,personalReading} from '../guide-v2/observations';
 import {focusFor} from '../guide-v2/notes';
 import {assess} from '../guide-v2/validation';
 import {prompt,reviewPrompt,speaker,unpackTool} from '../provider';
-import type {Evidence} from '../retrieve';
+import {personalFocus,supports,type Evidence} from '../retrieve';
 
 const req={locale:'en' as const,question:'Must I do this?',stage:'adult' as const,requestId:'test',threadId:'test'};
 const data={
@@ -53,6 +53,23 @@ test('384 observations stay with their exact witnesses. They are evidence, never
       assert.equal(checked.reply.message,data[locale].replace('[B]',speaker(entry,locale)));
       assert.deepEqual(checked.reply.citations,[entry.citation]);
       const personal={...source,routing:{task:'decision',topic:'new',care:'ordinary'} as const};
+      const selected=personalFocus(personal);
+      assert.deepEqual(supports(selected).map(s=>s.citation),[first.citation]);
+      assert.equal(supports(selected)[0].context,first.context);
+      const retry=personalFocus(personal,first.passage);
+      const replacement=entry.passage===first.passage?[]:[entry.citation];
+      assert.deepEqual(supports(retry).map(s=>s.citation),replacement);
+      assert.deepEqual(supports(personalFocus(selected,first.passage)),[]);
+      assert.deepEqual(supports(personal).map(s=>s.citation),[first.citation,entry.citation]);
+      assert.equal(personalFocus(source),source);
+      const changed=prompt(turn,retry,{correction:'claim',maxTokens:260});
+      const options=JSON.parse(changed.messages![0].content![0].text!).evidence;
+      assert.equal(options.length,replacement.length);
+      if(options.length){
+        assert.equal(options[0].label,'A');
+        assert.deepEqual(options[0].observations,[personalReading(entry,locale,turn.question)]);
+        assert.deepEqual(assess(complete,retry,turn,false),{reason:'missing_support'});
+      }
       const offered=JSON.parse(prompt(turn,personal).messages![0].content![0].text!).evidence[1];
       const reviewed=JSON.parse(reviewPrompt(turn,personal,checked.reply).messages![0].content![0].text!).evidence;
       for(const evidence of [offered,reviewed]){
@@ -61,8 +78,9 @@ test('384 observations stay with their exact witnesses. They are evidence, never
         assert.ok(!('lines' in evidence||'readingNote' in evidence));
       }
       assert.equal(offered.subject,'AUTHOR');
-      assert.equal(reviewed.author,entry.author);
+      assert.equal(reviewed.author,entry.author?speaker(entry,locale):undefined);
       const study={...personal,routing:{...personal.routing,task:'study' as const}};
+      assert.equal(personalFocus(study,first.passage),study);
       const wide=JSON.parse(prompt(turn,study).messages![0].content![0].text!).evidence[1];
       assert.ok(wide.lines.some((line:{text:string})=>line.text===entry.citation.quote));
       assert.ok(!checked.reply.message.includes(point)&&!checked.reply.message.includes(next));

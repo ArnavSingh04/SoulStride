@@ -30,20 +30,20 @@ test('routing has finite controls, never trusts old model words and sends no gen
   const sent=JSON.parse(p.messages![0].content![0].text!);
   assert.deepEqual(sent,{earlier:[plan.recent[0].question],latest:question});
   assert.equal(p.modelId,CARD.model);assert.equal(p.inferenceConfig?.maxTokens,MAX_ROUTING_TOKENS);
-  const wire={contact:'no_reported_limit',perspective:'another_human',basis:'unconfirmed_human_view',task:route.task,topic:route.topic,search:route.search};
+  const wire={contact:'no_reported_limit',other:'unspoken_view',task:route.task,topic:route.topic,search:route.search};
   assert.deepEqual(readRoute(recorded(wire)),{...receipt,route});
   const schema=p.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]};
-  assert.deepEqual(schema.required,['contact','perspective','basis','topic','task','search']);
-  for(const [basis,care] of [['reported_statement','reported'],
-      ['observable_event','ordinary'],['own_experience','ordinary']]){
-    assert.deepEqual(readRoute(recorded({...wire,basis})),{...receipt,route:{...route,care}});
+  assert.deepEqual(schema.required,['contact','other','topic','task','search']);
+  for(const [other,care] of [['reported_words','reported'],['neither','ordinary']]){
+    assert.deepEqual(readRoute(recorded({...wire,other})),{...receipt,route:{...route,care}});
   }
   // Reported speech and a limit on contact can be true simultaneously.
-  for(const basis of ['reported_statement','unconfirmed_human_view','observable_event','own_experience']){
-    assert.deepEqual(readRoute(recorded({...wire,basis,contact:'asked_for_distance'})),{...receipt,route:{...route,care:'distance'}});
+  for(const other of ['reported_words','unspoken_view','neither']){
+    assert.deepEqual(readRoute(recorded({...wire,other,contact:'asked_for_distance'})),{...receipt,route:{...route,care:'distance'}});
   }
   for(const bad of [recorded(route),recorded({...wire,contact:null}),recorded({...wire,contact:'unconfirmed'}),
-      recorded({...wire,basis:'ordinary'}),recorded({...wire,perspective:'arbitrary'}),recorded({...wire,care:'assume'}),
+      recorded({...wire,other:'ordinary'}),recorded({...wire,other:undefined}),recorded({...wire,care:'assume'}),
+      recorded({...wire,other:undefined,basis:'unconfirmed_human_view',perspective:'speaker'}),
       recorded({...wire,topic:'related'}),recorded({...wire,task:'speak'}),
       recorded({...wire,answer:'not allowed'}),recorded({...wire,search:['private']}),recorded(wire,'other')]){
     assert.deepEqual(readRoute(bad),receipt);
@@ -192,6 +192,9 @@ test('the personal field cannot bypass script, evidence, agency or contact prote
 test('an initial tool call and a requested Qwen correction cannot be confused',()=>{
   const first=modelPrompt(writing,wording,QWEN);
   assert.ok(first.toolConfig);
+  assert.deepEqual(JSON.parse(first.messages![0].content![0].text!).recent,[{question:wording.recent![0].question}]);
+  assert.ok(!JSON.stringify(first).includes(wording.recent![0].message));
+  assert.match(first.system![0].text!,/introduce the following words as private and unsent/);
   const retry=modelPrompt(writing,wording,QWEN,{maxTokens:230,correction:'boundary'});
   assert.equal(retry.toolConfig,undefined);
   assert.equal(retry.inferenceConfig?.maxTokens,230);
@@ -463,7 +466,7 @@ test('an unanswered question gives a short variation context without supplying a
   const control=routePrompt(pending);
   const supplied=JSON.parse(control.messages![0].content![0].text!);
   assert.deepEqual(supplied,{earlier:[],latest:request.question,pending:pendingQuestion});
-  const wire={task:'outside',perspective:'speaker',basis:'own_experience',contact:'no_reported_limit',topic:'same',live:'pending',search:'keeping a promise'};
+  const wire={task:'outside',other:'neither',contact:'no_reported_limit',topic:'same',live:'pending',search:'keeping a promise'};
   const {route:linked}=readRoute(recorded(wire));
   assert.ok(linked);
   const resolved=applyRoute(pending,linked);
@@ -601,24 +604,24 @@ test('no reading means no support field in tools or JSON, even when a correction
   assert.equal(wrong.issue,'invalid_support');
 });
 
-test('a claim about another person’s mind requires both an external human subject and an inference',()=>{
-  const wire={topic:'new',task:'guidance',contact:'no_reported_limit',search:'awareness while remembering',
-    perspective:'speaker',basis:'unconfirmed_human_view'};
-  for(const [perspective,basis,care] of [
-    ['speaker','own_experience','ordinary'],
-    ['speaker','unconfirmed_human_view','ordinary'],
-    ['neither','unconfirmed_human_view','ordinary'],
-    ['another_human','own_experience','ordinary'],
-    ['another_human','unconfirmed_human_view','inference'],
-    ['another_human','reported_statement','reported']
+test('the same speaker can report hurt and infer someone else’s view. Personal experience alone needs no interlocutor',()=>{
+  const wire={topic:'new',task:'guidance',contact:'no_reported_limit',search:'awareness while remembering'};
+  for(const [other,care] of [
+    ['neither','ordinary'],['unspoken_view','inference'],['reported_words','reported']
   ] as const){
-    const classified=readRoute(recorded({...wire,perspective,basis})).route!;
+    const classified=readRoute(recorded({...wire,other})).route!;
     assert.equal(classified.care,care);
-    for(const [locale,question] of [
-      ['en','I pray each day but feel a distance inside.'],
-      ['hi','पाठ करते हुए मेरा मन नहीं लगता।'],
-      ['pa','ਮੈਂ ਸਿਮਰਨ ਕਰਦਿਆਂ ਵੀ ਇਕੱਲਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹਾਂ।']
+    for(const [locale,own,assumed,spoken] of [
+      ['en','I pray each day but feel a distance inside.','I feel terrible. They think I cheated.','I felt terrible when they said I cheated.'],
+      ['hi','पाठ करते हुए मेरा मन नहीं लगता।','मुझे डर लग रहा है। वे समझते हैं मैंने नकल की।','उन्होंने कहा मैंने नकल की। मुझे बुरा लगा।'],
+      ['pa','ਮੈਂ ਸਿਮਰਨ ਕਰਦਿਆਂ ਵੀ ਇਕੱਲਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹਾਂ।','ਮੈਨੂੰ ਡਰ ਲੱਗ ਰਿਹਾ ਏ। ਉਹ ਸੋਚਦੇ ਨੇ ਮੈਂ ਨਕਲ ਕੀਤੀ।','ਜਦੋਂ ਉਹਨਾਂ ਨੇ ਕਿਹਾ ਕਿ ਮੈਂ ਨਕਲ ਕੀਤੀ ਤਾਂ ਮੈਨੂੰ ਦੁੱਖ ਹੋਇਆ।']
     ] as const){
+      const question=other==='neither'?own:other==='unspoken_view'?assumed:spoken;
+      const routed=routePrompt({...plan,question});
+      const properties=(routed.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {properties:Record<string,{enum:string[]}>}).properties;
+      assert.deepEqual(properties.other.enum,['unspoken_view','reported_words','neither']);
+      assert.ok(!('perspective' in properties||'basis' in properties));
+      assert.equal(JSON.parse(routed.messages![0].content![0].text!).latest,question);
       const turn=modelPrompt({...req,locale,question},{...source,routing:classified},QWEN);
       const instructions=turn.system![0].text!;
       const keys=Object.keys(JSON.parse(instructions.split('\n').at(-1)!));
@@ -626,7 +629,32 @@ test('a claim about another person’s mind requires both an external human subj
       assert.equal(instructions.includes('BOTH possibilities'),care==='inference');
       assert.ok(!instructions.includes(question));
     }
-    assert.equal(readRoute(recorded({...wire,perspective,basis,contact:'asked_for_distance'})).route?.care,'distance');
-    assert.equal(readRoute(recorded({...wire,perspective,basis,contact:'repeat_welcome_unclear'})).route?.care,'unconfirmed');
+    assert.equal(readRoute(recorded({...wire,other,contact:'asked_for_distance'})).route?.care,'distance');
+    assert.equal(readRoute(recorded({...wire,other,contact:'repeat_welcome_unclear'})).route?.care,'unconfirmed');
+  }
+});
+
+test('one earlier question supplies the live variation to writer and reviewer without reviving earlier advice',()=>{
+  for(const [locale,prior,question] of [
+    ['en','Did my promise cover closing up?','What if I leave before the end?'],
+    ['hi','क्या मेरे वादे में दुकान बंद करना भी था?','अगर मैं पहले निकलूँ तो?'],
+    ['pa','ਕੀ ਮੇਰੇ ਵਾਅਦੇ ਵਿਚ ਦੁਕਾਨ ਬੰਦ ਕਰਨੀ ਵੀ ਸੀ?','ਜੇ ਮੈਂ ਪਹਿਲਾਂ ਤੁਰ ਜਾਵਾਂ ਤਾਂ?']
+  ] as const){
+    const recent=[{question:prior,message:'Discarded earlier advice.'}];
+    const decision=applyRoute({...plan,recent,question},{...route,care:'ordinary',task:'apply'});
+    assert.equal(decision.routing?.live,undefined);
+    const source={...none,recent:decision.recent,routing:decision.routing};
+    const turn={...req,locale,question};
+    const writer=modelPrompt(turn,source,QWEN);
+    const reader=reviewPrompt(turn,source,{status:'uncertain',message:'Ask who will be closing.',citations:[]});
+    assert.match(writer.system![0].text!,/whether any commitment they chose covers this precise case/);
+    for(const call of [writer,reader]){
+      const body=JSON.parse(call.messages![0].content![0].text!);
+      assert.equal(body.openDecision,prior);
+      assert.equal(body.question,question);
+      assert.ok(!JSON.stringify(call).includes(recent[0].message));
+    }
+    const switched=applyRoute({...plan,recent,question},{...route,care:'ordinary',task:'decision',topic:'new'});
+    assert.ok(!JSON.stringify(modelPrompt(turn,{...none,recent:switched.recent,routing:switched.routing},QWEN)).includes(prior));
   }
 });

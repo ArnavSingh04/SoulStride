@@ -565,6 +565,45 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     assert.deepEqual(ledger.rows[0].units,expected);
     assert.equal(Number(ledger.rows[0].actual),cost(expected));
   }
+  // A reviewer can reject an attribution and notice an unanswered
+  // assumption together. Exercise the real reranking and meter, with
+  // synthetic writer and reviewer receipts. Never release the first draft.
+  const offered:string[]=[],verifiedIds:string[]=[];
+  const changeReading:Provider=async(_body,reading,_signal,generation)=>{
+    const [hit,...other]=supports(reading);
+    assert.equal(other.length,0);
+    offered.push(hit.citation.lineId);
+    assert.equal(generation?.draft,undefined);
+    const retry=offered.length===2;
+    assert.equal(generation?.correction,retry?'claim':undefined);
+    assert.equal(reading.routing?.care,retry?'inference':'ordinary');
+    assert.equal(generation?.maxTokens,MAX_TOKENS-planned.output-(retry?generatedUnits.output+reviewReceipt.output:0));
+    return {...generatedUnits,complete:true,support:['A'],text:retry?
+      'Did your supervisor say that, or is it a worry? [A] pictures each heart as precious.\n\nIf they said it, take it seriously. If you are unsure, ask which shifts they have in mind.':
+      '[A] describes a river divided into three streams.\n\nTake time to reflect.'};
+  };
+  changeReading.embed=reviewedProvider.embed;
+  changeReading.route=async()=>({...planned,route:{task:'guidance',topic:'new',care:'ordinary',search:'unclear roster expectations'}});
+  changeReading.verify=async(_body,reading,reply)=>{
+    const [item]=supports(reading);
+    assert.deepEqual(reply.citations,[item.citation]);
+    verifiedIds.push(item.citation.lineId);
+    return verifiedIds.length===1?{...reviewReceipt,result:'claim',missedView:true}:{...reviewReceipt,result:'ok'};
+  };
+  now=new Date(+now+61000);
+  const swap={...req,question:'My supervisor wants me off the roster. What do I do?',threadId:'swap',requestId:'swap',remember:false};
+  const replacement=await guide(db,guest,swap,changeReading,clock);
+  assert.deepEqual(offered,['sg.62.83GC','sg.1384.0UJD']);
+  assert.deepEqual(verifiedIds,offered);
+  assert.equal(replacement.status,'ok');
+  assert.deepEqual(replacement.citations.map(item=>item.lineId),[offered[1]]);
+  assert.ok(!replacement.message.includes('streams'));
+  const correctReading=await db.query('SELECT history,anchor FROM soul.threads WHERE subject=$1 AND thread=$2',[guest.subject,swap.threadId]);
+  assert.deepEqual(correctReading.rows,[{history:null,anchor:offered[1]}]);
+  const settledSwap=await db.query('SELECT status,units FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,swap.requestId]);
+  assert.deepEqual(settledSwap.rows,[{status:'settled',units:{route:planned,embedding:units.embedding,...generatedUnits,
+    draft:generatedUnits,draftReview:reviewReceipt,review:reviewReceipt}}]);
+
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

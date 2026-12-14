@@ -42,7 +42,7 @@ test('a resolved subject opens its own sentence in each language and never leaks
     const review=reviewPrompt(ask,reading,result.reply);
     const payload=JSON.parse(review.messages![0].content![0].text!);
     assert.equal(payload.answer,result.reply.message);
-    assert.equal(payload.evidence.author,witness.author);
+    assert.equal(payload.evidence.author,subject);
     assert.equal(payload.evidence.slot,undefined);
     assert.equal(payload.evidence.lines.length,1);
     assert.equal(payload.evidence.lines[0].text,next.citation.quote);
@@ -192,7 +192,7 @@ test('a decision opening is a question for the user, never a summary or their ow
     const prompt=modelPrompt(request,context,QWEN);
     const instructions=prompt.system![0].text!;
     const fields=JSON.parse(instructions.split('\n').at(-1)!);
-    assert.deepEqual(Object.keys(fields),['support','scope','teaching','answer']);
+    assert.deepEqual(Object.keys(fields),['scope','support','teaching','answer']);
     assert.ok(Object.values(fields).every(value=>typeof value==='string'&&/^<[^<>]+>$/u.test(value)));
     assert.ok(!instructions.includes(echo));
     assert.ok(!instructions.includes('additionalProperties'));
