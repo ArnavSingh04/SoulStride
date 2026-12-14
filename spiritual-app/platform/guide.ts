@@ -4,8 +4,9 @@ import {identifier,type Identity} from './auth';
 import {Denied,digest,limited,lock,type DB,type Query} from './db';
 import {Meter} from './meter';
 import type {Provider} from './provider';
-import {retrieve,type Evidence} from './retrieve';
-import {activeIndex,planTurn,sensitivity,type Incoming,type Plan,type Turn} from './guide-v2/intent';
+import {cost,MAX_BEFORE_REVIEW,type GuideUnits} from './pricing';
+import {retrieve,type Reading} from './retrieve';
+import {activeIndex,planTurn,sensitivity,uncited,type Incoming,type Plan,type Turn} from './guide-v2/intent';
 import {pilot} from './guide-v2/legacy';
 import {assess} from './guide-v2/validation';
 export {acceptable} from './guide-v2/validation';
@@ -83,21 +84,19 @@ export async function cancelGuide(db:DB,user:Identity,threadId:string,requestId:
   });
 }
 
-const limitedEvidence={
-  en:'I haven’t found a passage that clearly addresses that. I don’t want to turn a loose connection into a rule. If there’s a choice weighing on you, tell me which part is hardest.',
-  hi:'मुझे ऐसा अंश नहीं मिला जो इस बात पर साफ़ रोशनी डाले। हल्के से मेल को नियम मानना ठीक नहीं होगा। फ़ैसले का कौन सा हिस्सा आपको सबसे कठिन लग रहा है?',
-  pa:'ਮੈਨੂੰ ਅਜਿਹਾ ਅੰਸ਼ ਨਹੀਂ ਮਿਲਿਆ ਜੋ ਇਸ ਗੱਲ ਉੱਤੇ ਸਾਫ਼ ਚਾਨਣਾ ਪਾਵੇ। ਥੋੜ੍ਹੀ ਜਿਹੀ ਸਾਂਝ ਨੂੰ ਨਿਯਮ ਮੰਨਣਾ ਠੀਕ ਨਹੀਂ ਹੋਵੇਗਾ। ਫ਼ੈਸਲੇ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਔਖਾ ਲੱਗਦਾ ਹੈ?'
-};
-
-function askForContext(req:Incoming){
-  if(!imagery(req.question).names.length)return limitedEvidence[req.locale];
-  return {
+// An explicit request for a particular author is a lookup. Do not
+// silently switch authors or free-associate from a made-up image.
+// A personal question is different: it can have a useful, uncited answer.
+function noReading(req:Incoming,plan:Plan):{reply:GuideReply}|{source:Reading}{
+  if(!plan.exact&&!imagery(req.question).names.length)
+    return {source:{none:true,fromIndex:true,recent:plan.recent,context:[]}};
+  return {reply:{status:'uncertain',citations:[],message:plan.exact?messages.uncertain[req.locale]:{
     en:'I couldn’t match that description to a passage by the author you named. Could you share a few words as recited or an Ang number?',
     hi:'इस रचनाकार की ऐसी पंक्ति मैं नहीं ढूँढ़ पाया। क्या आपको पाठ के कुछ शब्द या अंग संख्या याद हैं?',
     pa:'ਇਸ ਰਚਨਾਕਾਰ ਦੀ ਅਜਿਹੀ ਪੰਕਤੀ ਮੈਨੂੰ ਨਹੀਂ ਲੱਭੀ। ਕੀ ਤੁਹਾਨੂੰ ਪਾਠ ਦੇ ਕੁਝ ਸ਼ਬਦ ਜਾਂ ਅੰਗ ਦਾ ਨੰਬਰ ਯਾਦ ਹੈ?'
-  }[req.locale];
+  }[req.locale]}};
 }
-type Next={reply:GuideReply}|{source:Evidence}|{embed:Plan};
+type Next={reply:GuideReply}|{source:Reading}|{embed:Plan};
 async function choose(tx:Query,subject:string,req:Incoming,thread:{anchor:string;history:Turn[]|null},now:Date,provider:Provider):Promise<Next>{
   const index=await activeIndex(tx);
   if(!index){
@@ -112,7 +111,7 @@ async function choose(tx:Query,subject:string,req:Incoming,thread:{anchor:string
   const {plan}=decision;
   if(index.semantic&&!plan.exact&&provider.embed)return {embed:plan};
   const source=await retrieve(tx,plan);
-  return source?{source}:{reply:{status:'uncertain',message:askForContext(req),citations:[]}};
+  return source?{source}:noReading(req,plan);
 }
 
 // Do not keep a database transaction open while a model request is running.
@@ -136,6 +135,7 @@ async function monitored<T>(db:DB,user:Identity,pending:Pending,clock:()=>Date,m
 
 export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,clock:()=>Date):Promise<GuideReply>{
   const begin=Date.now();
+  let stage:'resolve'|'embedding'|'retrieve'|'generate'|'review'|'settle'='resolve';
   const req=request.parse(body),{locale,threadId,requestId}=req;
   const {subject}=user;
   const meter=new Meter(db,clock);
@@ -149,7 +149,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
   }
   await limited(db,'guide',subject,8,clock());
 
-  const finish=async(tx:Query,pending:Pending,reply:GuideReply):Promise<GuideReply>=>{
+  const finish=async(tx:Query,pending:Pending,reply:GuideReply,generated=false):Promise<GuideReply>=>{
     const now=clock();
     await authorize(tx,user,now,pending);
     if(reply.status==='ok'&&reply.citations.length){
@@ -163,6 +163,15 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           ELSE (coalesce(history,'[]'::jsonb)||$5::jsonb) END
         WHERE subject=$1 AND thread=$2 AND generation=$6 AND expires>$7 RETURNING generation`,
         [subject,threadId,primary.lineId,expires,history,pending.generation,now]);
+      if(!rows.length)throw new Denied(409);
+    }else if(generated&&reply.status==='uncertain'){
+      // Existing history clients require a real line ID for saved entries.
+      // Uncited prose stays on the device. Keep only a short-lived marker
+      // for accepting that device's next turn in an established thread.
+      const {rows}=await tx.query(`UPDATE soul.threads SET anchor=$3,
+          expires=CASE WHEN history IS NULL THEN $4 ELSE expires END
+        WHERE subject=$1 AND thread=$2 AND generation=$5 AND expires>$6 RETURNING generation`,
+        [subject,threadId,uncited,new Date(+now+1200000),pending.generation,now]);
       if(!rows.length)throw new Denied(409);
     }
     return {...reply,budget:await meter.budgetLocked(tx,subject)};
@@ -191,16 +200,19 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       const lease=await meter.reserveLocked(tx,subject,requestId,'guide');
       return {next,lease,pending};
     });
-    if(turn.reply)return turn.reply;
+    if(turn.reply){console.info('guide',turn.reply.status==='ok'?'resolved':'clarified');return turn.reply}
     const {next,lease,pending}=turn;
     const remaining=(maximum:number)=>Math.min(maximum,lease.deadline-clock().valueOf()-250,19000-(Date.now()-begin));
     await authorize(db,user,clock(),pending);
+    if(remaining(3500)<250)throw new Denied(503);
     await meter.send(lease);
-    let source:Evidence,embedding=0;
+    let source:Reading,embedding=0;
     if('embed' in next){
+      stage='embedding';
       const sample=await monitored(db,user,pending,clock,remaining(3500),signal=>provider.embed!(next.embed.embeddingText,signal));
       if(!validEmbedding(sample))throw Error('Embedding acknowledgement invalid');
       embedding=sample.tokens;
+      stage='retrieve';
       let hit;
       try{
         hit=await retrieve(db,next.embed,sample.vector);
@@ -208,26 +220,65 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }catch(error){
         await meter.settle(lease,{input:0,output:0,embedding});throw error;
       }
-      if(!hit){
-        await meter.settle(lease,{input:0,output:0,embedding});
-        return {status:'uncertain',message:askForContext(req),citations:[],budget:await meter.budget(subject)};
+      if(hit)source=hit;
+      else {
+        const miss=noReading(req,next.embed);
+        if('reply' in miss){
+          await meter.settle(lease,{input:0,output:0,embedding});
+          console.info('guide','lookup_miss');
+          return {...miss.reply,budget:await meter.budget(subject)};
+        }
+        source=miss.source;
       }
-      source=hit;
     }else source=next.source;
-    const result=await monitored(db,user,pending,clock,remaining(13500),signal=>provider(req,source,signal));
-    await meter.settle(lease,{input:result.input,output:result.output,...(embedding?{embedding}:{})});
+    stage='generate';
+    console.info('guide','none' in source?'empty_shortlist':'candidates');
+    const generationMs=remaining(13500);
+    if(generationMs<250){
+      await meter.settle(lease,{input:0,output:0,embedding});
+      return fallback('unavailable');
+    }
+    const result=await monitored(db,user,pending,clock,generationMs,signal=>provider(req,source,signal));
+    const units:GuideUnits={input:result.input,output:result.output,...(embedding?{embedding}:{})};
+    cost(units); // invalid or missing receipts retain the full hold
     const outcome=assess(result,source,req,user.managed);
     if('reason' in outcome){
-      console.warn('guide',outcome.reason);
+      await meter.settle(lease,units);
+      console.warn('guide','validation',outcome.reason);
       return fallback(source.fromIndex?'unavailable':'uncertain');
     }
-    return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply)});
+    if(provider.verify){
+      stage='review';
+      // Honour a cancellation or changed consent between billable calls.
+      // Only an unknown dispatch keeps the whole amount on hold.
+      try{await authorize(db,user,clock(),pending)}
+      catch(error){await meter.settle(lease,units);throw error}
+      const reviewMs=remaining(4500);
+      if(units.input>MAX_BEFORE_REVIEW||reviewMs<250){
+        await meter.settle(lease,units);
+        console.warn('guide','review_limit');
+        return fallback('unavailable');
+      }
+      const review=await monitored(db,user,pending,clock,reviewMs,
+        signal=>provider.verify!(req,source,outcome.reply,signal));
+      units.review={input:review.input,output:review.output};
+      if(review.result!=='ok'){
+        await meter.settle(lease,units);
+        const code=['claim','safety','boundary'].includes(review.result)?review.result:'invalid';
+        console.warn('guide','review',code);
+        return fallback('unavailable');
+      }
+    }
+    stage='settle';
+    await meter.settle(lease,units);
+    console.info('guide',outcome.reply.citations.length?'cited':'unattributed');
+    return await db.transaction(async tx=>{await lock(tx,subject);return finish(tx,pending,outcome.reply,true)});
   }catch(error){
     if(error instanceof Denied&&(error.code===409||error.code===401||error.code===403))throw error;
     if(error instanceof Denied&&error.code===402)return fallback('limit');
     // Never print provider messages, requests or personal text.
     const name=error instanceof Error?error.name:'Error';
-    console.warn('guide',['AccessDeniedException','ValidationException','ThrottlingException','TimeoutError','AbortError','CredentialsProviderError'].includes(name)?name:'unavailable');
+    console.warn('guide',stage,['AccessDeniedException','ValidationException','ThrottlingException','TimeoutError','AbortError','CredentialsProviderError'].includes(name)?name:'unavailable');
     return fallback('unavailable');
   }
 }

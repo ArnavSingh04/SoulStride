@@ -27,7 +27,7 @@ test('Sydney provider and price are selected together, no shadow fallback or cro
     assert.ok(MAX_CHILD_TOKENS<MAX_TOKENS);
   }
   // A fresh module load mirrors a new Lambda version. No network or credentials.
-  for(const [name,cap] of [[LITE,32663],[QWEN,116711],['unrecognized',0]] as const){
+  for(const [name,cap] of [[LITE,36139],[QWEN,129237],['unrecognized',0]] as const){
     const check=[
       "import {cost,maximum,current,CARD} from './pricing.ts';",
       "const valid=current(new Date('2026-12-15T00:00:00Z'));",
@@ -46,7 +46,7 @@ test('only the reply tool contributes prose, with the original token receipt ret
   const response=(extra:object)=>completion({
     stopReason:'tool_use',usage:{inputTokens:90,outputTokens:55,totalTokens:145},
     output:{message:{role:'assistant',content:[extra,{toolUse:{name:'reply',toolUseId:'unit-test',
-      input:{answer:'You are not alone.',support:'NONE',insight:'',tryToday:'Give yourself a quiet moment.'}}}]}}
+      input:{answer:'Give yourself a quiet moment.',support:'NONE'}}}]}}
   } as ConverseCommandOutput,turn,evidence);
   const ok=response({reasoningContent:{reasoningText:{text:'discard-fixture'}}});
   assert.equal(ok.complete,true);assert.ok(!JSON.stringify(ok).includes('discard-fixture'));

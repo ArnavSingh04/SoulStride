@@ -4,7 +4,7 @@
 import {BedrockRuntimeClient,ConverseCommand} from '@aws-sdk/client-bedrock-runtime';
 import {openSync,closeSync,fsyncSync,writeSync,realpathSync,existsSync} from 'node:fs';
 import {dirname,join,isAbsolute} from 'node:path';
-import {CARD,current,maximum,MAX_EMBED,LITE,QWEN,guideRate} from '../pricing';
+import {CARD,current,maximum,MAX_CONTEXT,MAX_EMBED,LITE,QWEN,guideRate} from '../pricing';
 import {completion,modelPrompt} from '../provider';
 import {retrieve} from '../retrieve';
 import {cachePath,readCache} from './cache';
@@ -63,12 +63,12 @@ async function main(){
   const tests=suites[suite as keyof typeof suites];
   if(tests.length>9)throw Error('Size');
   function price(input:number,output:number,embedding:number){
-    if([input,output,embedding].some(v=>!Number.isSafeInteger(v)||v<0)||input>maximum.guide.input||
+    if([input,output,embedding].some(v=>!Number.isSafeInteger(v)||v<0)||input>MAX_CONTEXT||
        output>maximum.guide.output||embedding>MAX_EMBED)throw Error('Bad receipt');
     return Math.ceil((input*rate.input+output*rate.output+embedding*CARD.embedding)*
       (10000+CARD.fxBasisPoints)/(1000*CARD.usdPer10000Aud));
   }
-  const reserve=price(maximum.guide.input,maximum.guide.output,MAX_EMBED);
+  const reserve=price(MAX_CONTEXT,maximum.guide.output,MAX_EMBED);
   const diagnostics=env.SS_GUIDE_REJECTED==='synthetic-only';
   const spec={mode:'operator-only',provider:rate.modelId,turns:tests.length,suite,diagnostics,ceilingMicroAUD:ceiling,
     reservePerTurnMicroAUD:reserve,maxAttempts:1};
@@ -127,7 +127,7 @@ async function main(){
         // Private archive only. No raw provider response or metadata. Input
         // questions are compile-time synthetic fixtures, never member text.
         const rejected=diagnostics&&which!=='oss'&&!reply&&result.complete?
-          {answer:result.text,suggestedWords:result.suggestedWords}:undefined;
+          {answer:result.text}:undefined;
         output.record({...meta,units:{input:result.input,output:result.output,embedding},answer:reply?.message,rejected});
         console.log(JSON.stringify(meta));
         if(thread&&reply?.status==='ok'){

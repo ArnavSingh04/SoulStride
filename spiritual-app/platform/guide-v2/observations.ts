@@ -276,6 +276,45 @@ const observations=new Map(entries.map(([key,en,hi,pa])=>[key,{en,hi,pa}]));
 type Reading={lines:string[];checksum:string;en:string;hi:string;pa:string};
 const readings:Reading[]=[
   {
+    // Japji, pauri 3. The two perceptions are voices in praise of the One.
+    lines:['jp.023','jp.024'],
+    checksum:'b26cca72f9ba6a892e0577979e4c1b25c94df1f3131d5016d0eccf200f8f05b6',
+    en:'Among many voices praising the One, one sings of apparent distance, another of immediate presence.|Even all those voices together cannot exhaust what may be said. The pauri goes on to the Giver and Hukam.',
+    hi:'एक परमात्मा की महिमा गाने वालों में किसी को वे दूर दिखते हैं, किसी को बिल्कुल पास।|इतनी आवाज़ें मिलकर भी उनकी महिमा का अंत नहीं पा सकतीं। आगे दाता और हुकम की बात आती है।',
+    pa:'ਇਕ ਦੀ ਸਿਫ਼ਤ ਗਾਉਂਦਿਆਂ ਕਿਸੇ ਨੂੰ ਉਹ ਦੂਰ ਜਾਪਦਾ ਹੈ ਤੇ ਕਿਸੇ ਨੂੰ ਐਨ ਹਾਜ਼ਰ।|ਸਭ ਰਲ ਕੇ ਵੀ ਸਿਫ਼ਤ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾ ਸਕਦੇ। ਅੱਗੇ ਗੱਲ ਦਾਤੇ ਤੇ ਹੁਕਮ ਵੱਲ ਮੁੜਦੀ ਹੈ।'
+  },{
+    lines:['sg.12.Y2GA','sg.12.4RGG'],
+    checksum:'81313b5b01b3ad2704ca67787d2ef3df224671a0ac8e7495bfa46f6951816aae',
+    en:'Human life is presented as an opportunity to meet the One, with Naam and the company of the devoted.|The voice urging us to prepare also admits falling short and seeks shelter.',
+    hi:'मनुष्य जीवन को प्रभु से मिलन का अवसर बताया है। साथ में नाम और साध संगत की बात आती है।|जो स्वर तैयारी के लिए पुकारता है वही अपनी कमी मानकर प्रभु की शरण माँगता है।',
+    pa:'ਮਨੁੱਖਾ ਜਨਮ ਨੂੰ ਗੋਬਿੰਦ ਨਾਲ ਮਿਲਣ ਦਾ ਮੌਕਾ ਦੱਸਿਆ ਹੈ। ਨਾਲ ਹੀ ਸਾਧ ਸੰਗਤ ਤੇ ਨਾਮ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ।|ਜਿਹੜੀ ਆਵਾਜ਼ ਤਿਆਰੀ ਲਈ ਕਹਿੰਦੀ ਹੈ, ਉਹੀ ਆਪਣੀ ਘਾਟ ਮੰਨ ਕੇ ਸ਼ਰਨ ਮੰਗਦੀ ਹੈ।'
+  },{
+    lines:['sg.268.FEQR','sg.268.UCHK'],
+    checksum:'d06235fa9ee241b35777b3aad08132d3f0df60bd49b6ff694f8fcf0a4ce229ec',
+    en:'Someone sets ten gifts aside, losing trust over one thing withheld.|This part of Sukhmani Sahib turns attention back to the Giver and to accepting Hukam.',
+    hi:'दस चीज़ें पाकर उन्हें भुला देने और एक के न मिलने से भरोसा खो देने की तस्वीर है।|सुखमनी साहिब का यह अंश ध्यान फिर दाता और उनका हुकम मानने की ओर ले जाता है।',
+    pa:'ਦਸ ਚੀਜ਼ਾਂ ਲੈ ਕੇ ਪਿੱਛੇ ਪਾ ਦਿੱਤੀਆਂ ਤੇ ਇਕ ਨਾ ਮਿਲਣ ਕਾਰਨ ਭਰੋਸਾ ਗੁਆ ਲਿਆ।|ਸੁਖਮਨੀ ਸਾਹਿਬ ਦਾ ਇਹ ਹਿੱਸਾ ਧਿਆਨ ਫੇਰ ਦਾਤੇ ਵੱਲ ਤੇ ਉਹਦਾ ਹੁਕਮ ਮੰਨਣ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ।'
+  },{
+    lines:['sg.473.04GR'],
+    checksum:'e4296174a9c2f63a43842d863983d2ccc15bc0ea09ecf1698186e50366bb665a',
+    en:'Harsh speech leaves its bitterness in the body and mind of the one who speaks.|The salok follows what happens to the speaker, even to how that person is known.',
+    hi:'रूखा बोलने से बोलने वाले का अपना तन और मन भी रूखा हो जाता है।|सलोक में आगे बात आती है कि ऐसी बोली से बोलने वाले की कैसी पहचान बनती है।',
+    pa:'ਫਿੱਕਾ ਬੋਲਿਆਂ ਆਪਣਾ ਤਨ ਤੇ ਮਨ ਵੀ ਫਿੱਕਾ ਪੈ ਜਾਂਦਾ ਹੈ।|ਅੱਗੇ ਸਲੋਕ ਵਿਚ ਗੱਲ ਤੁਰਦੀ ਹੈ ਕਿ ਅਜਿਹੀ ਬੋਲੀ ਨਾਲ ਬੋਲਣ ਵਾਲੇ ਦੀ ਕਿਹੋ ਜਿਹੀ ਪਛਾਣ ਬਣਦੀ ਹੈ।'
+  },{
+    lines:['sg.522.4CBS','sg.522.TG07'],
+    checksum:'0ac59931b390278aac0198b7a24b2704f0e7cd82a9aea398183d0f83080b1e2a',
+    en:'This salok puts effort and the joy of working alongside remembrance of the Divine.|The lifting of worry is linked to meeting the One in remembrance. No particular worldly result is guaranteed.',
+    hi:'इस सलोक में मेहनत और काम के सुख के साथ प्रभु का ध्यान जुड़ा है।|चिंता उतरने की बात प्रभु के ध्यान और मिलन से जुड़ती है। किसी ख़ास नतीजे का वादा नहीं है।',
+    pa:'ਇਸ ਸਲੋਕ ਵਿਚ ਉੱਦਮ ਤੇ ਕਿਰਤ ਦੇ ਸੁਖ ਨਾਲ ਪ੍ਰਭੂ ਦਾ ਧਿਆਨ ਜੁੜਿਆ ਹੈ।|ਚਿੰਤਾ ਲਹਿਣ ਦੀ ਗੱਲ ਪ੍ਰਭੂ ਨੂੰ ਧਿਆਉਣ ਤੇ ਮਿਲਣ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਕਿਸੇ ਖ਼ਾਸ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ।'
+  },{
+    // The paired closing saloks address the preciousness of every heart.
+    lines:['sg.1384.NX2C','sg.1384.0UJD','sg.1384.P9ZH','sg.1384.0N6X'],
+    checksum:'64f88a4d136922ce448c978cc3c40847d8ea347f11654a1b05e665c7f92c3593',
+    en:'With the true Master in everyone, every heart is pictured as a priceless jewel.|Longing for the Divine Beloved is linked to taking care not to wound another heart. This is not a promise of human affection.',
+    hi:'सबमें सच्चे मालिक की मौजूदगी के साथ हर दिल को अनमोल रत्न की तरह देखा गया है।|प्रभु से मिलन की चाह को किसी का दिल न दुखाने से जोड़ा है। यह किसी इंसान का प्रेम पाने का वादा नहीं है।',
+    pa:'ਸਭ ਵਿਚ ਸੱਚਾ ਮਾਲਕ ਹੈ ਤੇ ਹਰ ਦਿਲ ਅਣਮੁੱਲੇ ਮਾਣਕ ਵਰਗਾ ਹੈ।|ਰੱਬੀ ਪਿਆਰੇ ਦੀ ਤਾਂਘ ਨੂੰ ਕਿਸੇ ਦਾ ਦਿਲ ਨਾ ਦੁਖਾਉਣ ਨਾਲ ਜੋੜਿਆ ਹੈ। ਇਹ ਕਿਸੇ ਮਨੁੱਖ ਦਾ ਪਿਆਰ ਮਿਲਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ।'
+  },
+  {
     // The two appearances of the rainbird in one stanza.
     lines:['sg.454.4M1D','sg.454.2131'],
     checksum:'b2ee9ac0005b9b66ef3ca7e8e23281894e3ad13c78720e99b9b3b59c05708e82',

@@ -6,7 +6,7 @@ import {join} from 'node:path';
 import {catalogue} from '../guide-v2/catalogue';
 import {cachePath,estimate,fill,readCache} from '../guide-v2/cache';
 import {dimensions,inputDigest,validEmbedding} from '../guide-v2/titan';
-import {CARD,MAX_EMBED,cost,maximum} from '../pricing';
+import {CARD,MAX_EMBED,MAX_CONTEXT,MAX_BEFORE_REVIEW,MAX_REVIEW_TOKENS,MAX_TOKENS,cost,maximum} from '../pricing';
 import {holdout} from '../guide-v2/holdout';
 import {focusFor} from '../guide-v2/notes';
 import {aliases,initialsKey,searchReader} from '../guide-v2/reader';
@@ -54,9 +54,15 @@ test('every occurrence is present in contextual passage order before any paid ca
 });
 
 test('embedding and chat share one reservation and enforce separate token bounds',()=>{
-  const text={input:300000,output:640};
+  const text={input:MAX_CONTEXT,output:MAX_TOKENS};
   assert.ok(cost(maximum.guide)>cost(text));
-  assert.equal(cost({...text,embedding:MAX_EMBED}),cost(maximum.guide));
+  assert.ok(cost({...text,embedding:MAX_EMBED})<cost(maximum.guide));
+  assert.equal(cost({input:MAX_BEFORE_REVIEW,output:MAX_TOKENS,embedding:MAX_EMBED,
+    review:{input:MAX_CONTEXT,output:MAX_REVIEW_TOKENS}}),cost(maximum.guide));
+  for(const review of [{input:-1,output:2},{input:3,output:NaN},{input:2,output:-1},
+    {input:MAX_CONTEXT+1,output:5},{input:1,output:MAX_REVIEW_TOKENS+1},{input:1.5,output:0}])
+    assert.throws(()=>cost({input:20,output:30,review}));
+  assert.throws(()=>cost({input:MAX_BEFORE_REVIEW+1,output:0,review:{input:0,output:0}}));
   for(const embedding of [-1,NaN,0.5,MAX_EMBED+1])assert.throws(()=>cost({...text,embedding}));
   assert.equal(cost({input:0,output:0,embedding:MAX_EMBED}),375);
   assert.ok(!validEmbedding({vector:[NaN],tokens:3}));

@@ -69,7 +69,9 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
     assert.equal(sent.question.length,750);
     assert.deepEqual(sent.evidence.map((e:Supplied)=>e.label),['A','B','C']);
     assert.equal(sent.recent.length,3);
-    assert.equal(sent.recent[2].earlierReply.length,320);
-    assert.ok(!sent.recent[1].earlierReply);
+    for(const prior of sent.recent){
+      assert.equal(prior.question.length,750);
+      assert.ok([140,740].includes(prior.earlierReply.length));
+    }
   }
 });

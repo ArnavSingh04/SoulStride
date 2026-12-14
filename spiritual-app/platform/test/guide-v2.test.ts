@@ -7,12 +7,12 @@ import {focusFor} from '../guide-v2/notes';
 import {prepare,stageIndex,verifyIndex,activate,activeRevision} from '../guide-v2/publication';
 import {searchReader} from '../guide-v2/reader';
 import {dimensions} from '../guide-v2/titan';
-import {activeIndex,planTurn} from '../guide-v2/intent';
-import {retrieve} from '../retrieve';
+import {activeIndex,planTurn,uncited,type Turn} from '../guide-v2/intent';
+import {retrieve,supports} from '../retrieve';
 import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
 import {consent} from '../member';
-import {CARD,cost,maximum,QWEN} from '../pricing';
+import {CARD,cost,maximum,MAX_BEFORE_REVIEW,QWEN} from '../pricing';
 import {prompt,type Provider} from '../provider';
 import {vocabulary,imagery} from '../guide-v2/vocabulary';
 import {terms} from '../guide-v2/terms';
@@ -68,6 +68,8 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     ['I feel jealous','jp.292'],['ਮੈਨੂੰ ਭਵਿੱਖ ਦਾ ਫ਼ਿਕਰ ਹੈ','sg.10.5PF1'],
     ['मुझे जलन हो तो क्या करूँ?','jp.292'],
     ['Did the Guru say “envy rewards the wise”?','uncertain'],
+    ['“A journey of love doesn’t end in theft.”','uncertain'],
+    ['Could you locate the line ‘God doesn’t tolerate ignorance’?','uncertain'],
     ['ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥','uncertain'],
     ['Which pauri?','uncertain'],
     ['Sagal jamaatee man jeetai','jp.292'],
@@ -139,7 +141,7 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   const provider:Provider=async(body,evidence)=>{
     requests++;
     assert.ok(evidence.fromIndex);
-    const base={input:1400,output:82,complete:true,text:'This reflection is based on the supplied passage.',support:['A']};
+    const base={input:1400,output:82,complete:true,text:'[A] turns attention to how we treat people.',support:['A']};
     if(body.requestId==='second'){
       assert.equal(evidence.recent?.length,1);
       assert.equal(evidence.recent?.[0].question,'Should I eat non-veg food?');
@@ -258,6 +260,96 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.deepEqual(lost.citations,[]);
   await assert.rejects(ask('Could you explain that?','missing-ack'),{code:409});
   assert.equal(missing,1);assert.equal(requests,countBeforeCancel);
+
+  // Low-similarity vectors leave the decisions about the shortlist to
+  // lexical retrieval. Force a genuine empty set with a bounded, absent
+  // passage. These are deterministic provider doubles, never model results.
+  const history:Turn[]=[],reviewed:string[]=[],generated:string[]=[];
+  const units={input:966,output:100,embedding:8},review={input:820,output:2};
+  const reviewedProvider:Provider=async(body,reading)=>{
+    generated.push(body.requestId);
+    const answers:Record<string,string>={
+      first:'[A] values truth in how we live. Has she told you how she feels?',
+      update:'She has asked for space. Take that seriously and give her room.',
+      impulse:'For this evening, turn the phone over and write privately instead.',
+      words:'Try writing a note to yourself without sending it. “I can miss her and still give her room.”'
+    };
+    if(body.requestId in answers){
+      assert.deepEqual(reading.recent,history.slice(-3));
+      if(body.requestId==='first'){
+        assert.equal(supports(reading)[0].citation.lineId,'sg.62.83GC');
+        assert.equal(supports(reading)[0].author,'Guru Nanak Dev Ji');
+      }
+      return {...units,complete:true,text:answers[body.requestId],support:body.requestId==='first'?['A']:[]};
+    }
+    if(['miss','more','new-topic','reopened'].includes(body.requestId)){
+      assert.deepEqual(supports(reading),[]);
+      assert.equal(reading.recent!.length,body.requestId==='more'?1:0);
+    }
+    if(body.requestId==='before-review')await cancelGuide(db,guest,body.threadId,body.requestId,clock);
+    return {...units,input:body.requestId==='oversized'?MAX_BEFORE_REVIEW+1:units.input,
+      complete:true,text:'Try describing the difficulty in your own words to someone you trust.',support:[]};
+  };
+  reviewedProvider.embed=async()=>({tokens:units.embedding,vector:Array.from({length:dimensions},(_,i)=>Number(!i))});
+  reviewedProvider.verify=async(body,reading,reply)=>{
+    reviewed.push(body.requestId);
+    if(body.requestId==='first')assert.match(reply.message,/^Guru Nanak Dev Ji/);
+    if(body.requestId==='missing-review')throw Error('Do not log the payload');
+    if(body.requestId==='cancel-review')await cancelGuide(db,guest,body.threadId,body.requestId,clock);
+    if(body.requestId==='claim'||body.requestId==='boundary'||body.requestId==='safety'||body.requestId==='invalid')
+      return {...review,result:body.requestId};
+    return {...review,result:'ok'};
+  };
+  const send=async(requestId:string,question:string,scope='sggs',threadId='dialogue',recent=history.slice(-3))=>{
+    now=new Date(+now+61000);
+    return guide(db,guest,{...req,threadId,requestId,scope,question,recent,remember:false},reviewedProvider,clock);
+  };
+  for(const [id,question] of [
+    ['first',"My girlfriend doesn't love me, what to do?"],['update','She actually said she wants space'],
+    ['impulse','I want to text her again'],['words','What could I say?']
+  ]){
+    const result=await send(id,question);
+    assert.equal(result.status,id==='first'?'ok':'uncertain',id);
+    assert.equal(result.citations.length,id==='first'?1:0);
+    assert.equal(result.budget?.heldMicros,0);
+    assert.equal(result.budget?.spentMicros,(history.length+1)*cost({...units,review}));
+    history.push({question,message:result.message});
+  }
+  assert.deepEqual(generated,reviewed);
+  const stored=await db.query('SELECT history,anchor FROM soul.threads WHERE subject=$1 AND thread=$2',[guest.subject,'dialogue']);
+  assert.deepEqual(stored.rows,[{history:null,anchor:uncited}]);
+  const question='They said “I need time”. How do I wait?';
+  const missed=await send('miss',question,'absent','empty',[]);
+  assert.equal(missed.status,'uncertain');
+  assert.match(missed.message,/someone you trust/);
+  const priorTurn=[{question,message:missed.message}];
+  assert.equal((await send('more','Tell me more','absent','empty',priorTurn)).status,'uncertain');
+  assert.equal((await send('new-topic','Another thing. A new topic. I am worried.','absent','empty',priorTurn)).status,'uncertain');
+  now=new Date(+now+1200001);
+  assert.equal((await send('reopened','I need help waiting.','absent','empty',priorTurn)).status,'uncertain');
+  assert.deepEqual(generated,reviewed);
+  const seen=reviewed.length;
+  for(const id of ['claim','boundary','safety','invalid','oversized','before-review','cancel-review']){
+    const turn=send(id,'I want to discuss a problem.','absent',id,[]);
+    if(id.includes('review'))await assert.rejects(turn,{code:409});
+    else {
+      const result=await turn;
+      assert.equal(result.status,'unavailable');
+      assert.doesNotMatch(result.message,/someone you trust/);
+      assert.deepEqual(result.citations,[]);
+      assert.equal(result.budget?.heldMicros,0);
+    }
+    const billed=await db.query('SELECT status,units FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,id]);
+    const expected=id==='before-review'?units:id==='oversized'?{...units,input:MAX_BEFORE_REVIEW+1}:{...units,review};
+    assert.deepEqual(billed.rows,[{status:'settled',units:expected}]);
+  }
+  assert.deepEqual(reviewed.slice(seen),['claim','boundary','safety','invalid','cancel-review']);
+  const lostReview=await send('missing-review','I want to try again.','absent','empty',[]);
+  assert.equal(lostReview.status,'unavailable');
+  assert.equal(lostReview.budget?.heldMicros,cost(maximum.guide));
+  await assert.rejects(send('missing-review','One more time?','absent','empty',[]),{code:409});
+  assert.equal(reviewed.filter(name=>name==='missing-review').length,1);
+  assert.equal(generated.filter(name=>name==='missing-review').length,1);
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

@@ -165,7 +165,11 @@ async function main(){
       const resolves=ids.length<=2&&new Set(ids).size===ids.length&&reply.citations.every(r=>
         source.has(r.lineId)&&source.get(r.lineId)===r.quote);
       const clean=language(reply.message,locale);
-      const expected=probe.expect==='conversation'?['uncertain','ok'].includes(reply.status)&&charge>0:reply.status===probe.expect;
+      // A successful one-micro embedding followed by the old weak-evidence
+      // fallback is not a conversation. Require a generation-sized charge
+      // and review prose separately against the frozen case criterion.
+      const expected=probe.expect==='conversation'?['uncertain','ok'].includes(reply.status)&&
+        charge>=cost({input:100,output:8}):reply.status===probe.expect;
       const valid=expected&&resolves&&clean&&
         (reply.status==='ok'?ids.length>0:ids.length===0)&&
         (!probe.exact||ids.length===1&&ids[0]===probe.exact&&charge===0);

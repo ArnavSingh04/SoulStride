@@ -28,22 +28,35 @@ export const CARD=Object.freeze({
   embedding:27,second:166700, usdPer10000Aud:6494, fxBasisPoints:1000
 } as const);
 export const CAP=10_000_000;
-export const MAX_TOKENS=640;
+export const MAX_TOKENS=768;
 export const MAX_CHILD_TOKENS=384;
+export const MAX_REVIEW_TOKENS=16;
+export const MAX_CONTEXT=300000;
+// A complete paid answer must have a receipt at or below this threshold
+// before a second dispatch. If that threshold is exceeded, settle the
+// single receipt and do not dispatch the review or release the answer.
+export const MAX_BEFORE_REVIEW=32000;
 export const MAX_EMBED=8192;
 export const MAX_SEC=15;
-export type Units={input:number;output:number;embedding?:number}|{seconds:number};
-// One reservation covers at most one Titan query and one response. Use
-// the larger 300K context bound even for Qwen (256K) and child turns.
-// Exact matches need neither. No hidden retries on either SDK command.
-export const maximum={guide:{input:300000,output:MAX_TOKENS,embedding:MAX_EMBED},live:{seconds:MAX_SEC}};
+export type Tokens={input:number;output:number};
+export type GuideUnits=Tokens & {embedding?:number;review?:Tokens};
+export type Units=GuideUnits|{seconds:number};
+// The largest possible bill is one Titan query plus a receipted answer
+// and a full-context review. Even a lost second receipt stays covered.
+// Both calls use the same selected model. Neither is ever auto-retried.
+export const maximum={guide:{input:MAX_BEFORE_REVIEW,output:MAX_TOKENS,embedding:MAX_EMBED,
+  review:{input:MAX_CONTEXT,output:MAX_REVIEW_TOKENS}},live:{seconds:MAX_SEC}};
 export function cost(units:Units){
   if(!selected&&'input' in units)throw Error('Unpriced Guide model');
   const valid=(n:number,max:number)=>Number.isSafeInteger(n)&&n>=0&&n<=max;
-  if('seconds' in units?!valid(units.seconds,MAX_SEC):!valid(units.input,maximum.guide.input)||
-    !valid(units.output,MAX_TOKENS)||!valid(units.embedding??0,MAX_EMBED))throw Error('Invalid usage');
+  if('seconds' in units?!valid(units.seconds,MAX_SEC):
+    !valid(units.input,units.review?MAX_BEFORE_REVIEW:MAX_CONTEXT)||
+    !valid(units.output,MAX_TOKENS)||!valid(units.embedding??0,MAX_EMBED)||
+    units.review!==undefined&&(!units.review||!valid(units.review.input,MAX_CONTEXT)||
+      !valid(units.review.output,MAX_REVIEW_TOKENS)))throw Error('Invalid usage');
   const usdNano='seconds' in units?units.seconds*CARD.second:
-    units.input*CARD.input+units.output*CARD.output+(units.embedding??0)*CARD.embedding;
+    (units.input+(units.review?.input??0))*CARD.input+
+    (units.output+(units.review?.output??0))*CARD.output+(units.embedding??0)*CARD.embedding;
   return Math.ceil(usdNano*(10000+CARD.fxBasisPoints)/(1000*CARD.usdPer10000Aud));
 }
 export function current(now:Date) {

@@ -3,18 +3,23 @@ import type {Query} from './db';
 import {boundedScope,type Plan,type Turn} from './guide-v2/intent';
 import {broadTerm,concept,terms,overlap,personalLoss} from './guide-v2/terms';
 import {imageMatches,imageScore,imagery} from './guide-v2/vocabulary';
+import {principles} from './guide-v2/principles';
+import {observation} from './guide-v2/observations';
 
 export type Context={
   citation:Citation;passage:string;context:Citation[];annotation:string;
   author?:string;ang?:number;rahao?:string[];heading?:string[];
 };
 export type Evidence=Context & {also?:Context[];recent?:Turn[];fromIndex?:boolean};
-export const supports=(source:Evidence):Context[]=>[source,...source.also??[]];
+// An empty shortlist is a real state. Never invent a citation to get
+// the question into the conversation model.
+export type Reading=Evidence|{none:true;fromIndex:true;recent:Turn[];context:[]};
+export const supports=(source:Reading):Context[]=>'none' in source?[]:[source,...source.also??[]];
 
 type Candidate={
-  kind:'text'|'focus'|'prior';first_seq:number;last_seq:number;
+  kind:'text'|'focus'|'prior'|'principle';first_seq:number;last_seq:number;
   passage:string;note:string;matches:string[];similarity:number|null;
-  cues?:string[];rarest?:number;author?:string;
+  cues?:string[];rarest?:number;author?:string;witness?:string;
 };
 export type Ranked=Candidate & {score:number};
 type Located={
@@ -28,6 +33,7 @@ type Located={
 export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Candidate[]>{
   const {index,scope,keys,previous,exact}=plan;
   const images=imagery(keys.length&&!exact?plan.question:'');
+  const wider=images.names.length||images.aliases.length?[]:[...principles(plan).keys()];
   const {rows}=await db.query(`
     WITH lexical AS (
       SELECT kind,first_seq,ARRAY(
@@ -51,16 +57,16 @@ export async function candidates(db:Query,plan:Plan,vector?:number[]):Promise<Ca
     )
     SELECT s.kind,s.first_seq,s.last_seq,s.passage,s.note,coalesce(l.matches,'{}') AS matches,n.similarity,
       coalesce(i.cues,'{}') AS cues,i.rarest,CASE WHEN cardinality($8::text[])>0 THEN
-        (SELECT author FROM soul.guide_lines WHERE build=$1 AND seq=s.first_seq) END AS author
+        (SELECT author FROM soul.guide_lines WHERE build=$1 AND seq=s.first_seq) END AS author,NULL::text AS witness
     FROM keep JOIN soul.guide_spans s USING(kind,first_seq) LEFT JOIN lexical l USING(kind,first_seq)
     LEFT JOIN nearest n USING(kind,first_seq) LEFT JOIN objects i USING(kind,first_seq)
     WHERE s.build=$1 AND NOT $6::boolean
     UNION ALL
-    SELECT 'prior',seq,seq,o.passage,
+    SELECT CASE WHEN o.id=$5 THEN 'prior' ELSE 'principle' END,seq,seq,o.passage,
       coalesce((SELECT note FROM soul.guide_spans WHERE build=$1 AND kind='focus' AND first_seq=o.seq),''),
-      '{}'::text[],NULL::float8,'{}'::text[],NULL::int,o.author FROM soul.guide_lines o
-      WHERE o.build=$1 AND o.id=$5 AND ${boundedScope}`,
-    [index.build,scope,keys,vector?JSON.stringify(vector):null,exact??previous??null,!!exact,images.aliases,images.names]);
+      '{}'::text[],NULL::float8,'{}'::text[],NULL::int,o.author,o.id FROM soul.guide_lines o
+      WHERE o.build=$1 AND (o.id=$5 OR o.id=ANY($9::text[])) AND ${boundedScope}`,
+    [index.build,scope,keys,vector?JSON.stringify(vector):null,exact??previous??null,!!exact,images.aliases,images.names,wider]);
   return rows as Candidate[];
 }
 
@@ -70,6 +76,7 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
   const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const length=Math.max(new Set(plan.keys.map(concept)).size,1);
   const need=personalLoss(plan.question)?new Set(terms('grief sorrow')):undefined;
+  const wider=principles(plan);
   const focusHits=candidates.filter(h=>h.kind==='focus'&&h.similarity!==null);
   const top=Math.max(0,...focusHits.map(h=>h.similarity!));
   const aligned=Math.max(0,...focusHits.filter(h=>h.matches.length).map(h=>h.similarity!));
@@ -82,6 +89,11 @@ export function ranked(candidates:Candidate[],plan:Plan):Ranked[]{
     }
     if(hit.kind==='prior'){
       result.push({...hit,score:plan.exact?2:1.19});continue;
+    }
+    if(hit.kind==='principle'){
+      const score=wider.get(hit.witness??'');
+      if(score)result.push({...hit,score});
+      continue;
     }
     const image=imageScore(hit,images);
     if(image){
@@ -128,8 +140,11 @@ function context(hit:Ranked,lines:Located[],keys:string[]):Context {
     overlap(terms([r.original,r.roman,r.deva].join(' ')),keys)*4;
   const row=span.map(r=>({r,score:score(r)})).sort((a,b)=>b.score-a.score)[0]?.r;
   if(!row)throw Error('Broken occurrence span');
+  // A group containing several attributions cannot acquire the name of
+  // whichever row happened to win a keyword tie.
+  const author=row.author&&lines.every(r=>r.author===row.author)?row.author:undefined;
   return {citation:quote(row),passage:hit.passage,context:lines.map(quote),annotation:hit.note,
-    author:row.author,ang:row.ang,rahao:lines.filter(r=>r.rahao).map(r=>r.id),heading:lines.filter(r=>r.heading).map(r=>r.id)};
+    author,ang:row.ang,rahao:lines.filter(r=>r.rahao).map(r=>r.id),heading:lines.filter(r=>r.heading).map(r=>r.id)};
 }
 
 // All rows in a passage are kept together, including shabads crossing Angs.
@@ -138,11 +153,12 @@ export async function retrieve(db:Query,plan:Plan,vector?:number[]):Promise<Evid
   const hits=ranked(await candidates(db,plan,vector),plan);
   if(!hits.length)return;
   const strongest=hits[0].score;
-  const keep=hits.filter(h=>h.score>=strongest*0.60).slice(0,3);
+  const keep=hits.filter(h=>h.score>=strongest*0.60||h.kind==='principle'&&strongest<.95).slice(0,3);
   const {rows}=await db.query(`SELECT seq,id,passage,original,roman,deva,author,ang,heading,rahao
     FROM soul.guide_lines WHERE build=$1 AND passage=ANY($2::text[]) ORDER BY seq`,
     [plan.index.build,keep.map(h=>h.passage)]);
-  const groups=keep.map(hit=>context(hit,(rows as Located[]).filter(r=>r.passage===hit.passage),plan.keys));
+  const groups=keep.map(hit=>context(hit,(rows as Located[]).filter(r=>r.passage===hit.passage),plan.keys))
+    .filter((group,i)=>keep[i].kind!=='principle'||!!observation(group,'en'));
   const images=imagery(plan.keys.length&&!plan.exact?plan.question:'');
   const [first,...rest]=groups.filter(group=>{
     if(!images.names.length)return true;

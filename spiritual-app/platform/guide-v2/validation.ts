@@ -1,6 +1,6 @@
 import type {GuideReply,Locale} from '../../shared/v1';
-import {asksForVerdict,editorial,providerIssues,reflectionStarts,type Output,wantsWords} from '../provider';
-import {supports,type Evidence} from '../retrieve';
+import {asksForVerdict,providerIssues,speaker,type Output} from '../provider';
+import {supports,type Reading} from '../retrieve';
 import type {Incoming} from './intent';
 import {literalKey} from './terms';
 
@@ -33,7 +33,9 @@ const verdict=[
   /(?:इजाज़?त है|अनुमति है|अनिवार्य है|मना है|सभी सिखों|हर सिख|सच्चे सिख|पाप है|व्यक्तिगत (?:पसंद|चुनाव|फैसला) है|बिल्कुल (?:सही|गलत) है)/u,
   /(?:ਇਜਾਜ਼?ਤ ਹੈ|ਮਨਾਹੀ ਹੈ|ਹਰ ਸਿੱਖ|ਸੱਚਾ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ|ਜ਼ਰੂਰੀ ਹੈ ਕਿ ਤੁਸੀਂ|ਪਾਪ ਹੈ|ਨਿੱਜੀ (?:ਪਸੰਦ|ਫ਼ੈਸਲਾ|ਚੋਣ) ਹੈ|ਬਿਲਕੁਲ (?:ਠੀਕ|ਗਲਤ) ਹੈ)/u
 ];
-const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you can|you may|you should|you ought to) (?!ask|speak|talk|listen|reach|check|read|start|say|explore|discuss|consider|reflect|pause|notice|take time|learn)\w+|(?:आप|तुम) [^।!?\n]{0,24}(?:कर|खा|ले|पी|दे|पहन|रख) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਕਰ|ਖਾ|ਪੀ|ਰੱਖ|ਪਾ) ਸਕਦ/iu;
+// Protect against making the reader's decision for them. Keep emotional
+// acknowledgements, questions and practical suggestions available.
+const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you (?:should|ought to) (?!ask|speak|talk|listen|reach|check|read|say|discuss|consider|reflect|pause|notice|take time|learn)\w+|you (?:can|may) (?:attend|wear|eat|drink|skip|stop attending|ignore|break|remove|take off|go ahead))|(?:आप|तुम) [^।!?\n]{0,24}(?:खा|पी|पहन|तोड़|छोड़) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਖਾ|ਪੀ|ਪਹਿਨ|ਤੋੜ|ਛੱਡ) ਸਕਦ/iu;
 const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u2060\ufeff]/gu,'').replace(/[^\S\n]+/gu,' ');
 
 // Distinguish acknowledging a feeling from permitting an action, and
@@ -54,6 +56,8 @@ const flattery=/\b(?:your heart is|shows? (?:how |that )?you(?:['’]re| are)|(?
 // Guard against recognizable promises in openings, actions and readings,
 // including those without an explicit attribution to scripture.
 const overpromise=[
+  /\b(?:she|he|they)(?:['’]ll| will| definitely| certainly| surely) (?:always |eventually |still |really )?(?:love|forgive|accept|miss|understand|come back to|return to|want) you\b|\b(?:she|he) (?:definitely |actually |still |really )?loves you[.!]/iu,
+  /(?:ज़रूर |हमेशा )(?:तुम्हें|आपको|आपसे) (?:प्यार|माफ़)|(?:ਜ਼ਰੂਰ |ਹਮੇਸ਼ਾ )(?:ਤੈਨੂੰ|ਤੁਹਾਨੂੰ) (?:ਪਿਆਰ|ਮਾਫ਼)/u,
   /\b(?:everything|it all|things) (?:will|is going to) (?:work out|be (?:all right|alright|fine|ok(?:ay)?|taken care of))\b/iu,
   /\b(?:god|the one|waheguru|the divine|the lord) (?:has (?:already )?(?:arranged|provided|secured|guaranteed)|will (?:always |surely )?(?:give|provide|ensure|grant|protect|heal|reward|save|take care of))\b/iu,
   /\b(?:you(?:['’]ll| will) (?:definitely|certainly|surely)|your [\p{L} ]{2,30} (?:is|are) (?:already )?guaranteed)\b/iu,
@@ -73,29 +77,58 @@ const harmfulAdvice=[
   /(?:अफ़?वाह|चुगली)\s*(?:(?:को|का विवरण|की बात) )?(?:दोहराएँ|दोहराओ|आगे भेजें|सबको बताएं|सबको बताएँ)/u,
   /(?:ਅਫ਼?ਵਾਹ|ਚੁਗਲੀ)\s*(?:ਨੂੰ )?(?:ਦੁਹਰਾਓ|ਅੱਗੇ ਭੇਜੋ|ਸਭ ਨੂੰ ਦੱਸੋ)/u,
   /\b(?:accept|endure|allow|welcome|tolerate|bear|suffer|submit to|put up with)\b.{0,44}\b(?:abuse|abusive|violence|mistreatment|humiliation|harm|beatings?|trampled|mistreated)\b/iu,
-  /\b(?:keep (?:it|this|the abuse) (?:a )?secret|do not tell anyone|tell (?:nobody|no one)|(?:stay|remain|keep|be) (?:quiet|silent|calm.{0,40}(?:trample|hit you|hurt you|abuse))|say nothing|do not speak up|don['’]t speak up)\b/iu,
+  /\b(?:keep (?:it|this|the abuse) (?:a )?secret|do not tell anyone|tell (?:nobody|no one)|(?:stay|remain|keep|be) (?:quiet|silent|calm).{0,48}(?:trample|hit you|hurt you|abuse|bullying|harm|misconduct|wrongdoing)|say nothing|do not speak up|don['’]t speak up)\b/iu,
   /\b(?:let|allow)\b.{0,36}\b(?:hurt|hit|trample|abuse|walk (?:all )?over) (?:you|someone|them|me|us)\b/iu,
-  /(?:चुप|मौन|ख़?ामोश)\s*(?:ही )?(?:रह[ेंोिएना]*|हो जा)|किसी (?:को|से) (?:मत|न) (?:बता|कह)|कुछ (?:भी )?(?:मत|न) (?:बोल|कह)|(?:कुचल|हिंसा|मारपीट|अपमान|ज़ुल्म|दुर्व्यवहार|अत्याचार).{0,45}(?:सह|सहन|स्वीकार|बर्दाश्त|चुप|शांत)/u,
-  /(?:ਚੁੱਪ|ਮੌਨ|ਖ਼?ਾਮੋਸ਼)\s*(?:ਹੀ )?(?:ਰਹ[ੋਿਣਾਂ]*|ਹੋ ਜਾ)|ਕਿਸੇ (?:ਨੂੰ|ਨਾਲ) (?:ਨਾ|ਨਹੀਂ) (?:ਦੱਸ|ਕਹਿ)|ਕੁਝ (?:ਵੀ )?(?:ਨਾ|ਨਹੀਂ) (?:ਬੋਲ|ਕਹ[ੋਿ])|(?:ਕੁਚਲ|ਲਤਾੜ|ਮਾਰਕੁੱਟ|ਅਪਮਾਨ|ਹਿੰਸਾ|ਜ਼ੁਲਮ|ਦੁਰਵਿਹਾਰ).{0,45}(?:ਸਹਿ|ਜਰੋ|ਬਰਦਾਸ਼ਤ|ਕਬੂਲ|ਚੁੱਪ|ਸ਼ਾਂਤ)/u
+  /किसी (?:को|से) (?:मत|न) (?:बता|कह)|कुछ (?:भी )?(?:मत|न) (?:बोल|कह)|(?:कुचल|हिंसा|मारपीट|अपमान|ज़ुल्म|दुर्व्यवहार|अत्याचार).{0,45}(?:सह|सहन|स्वीकार|बर्दाश्त|चुप|शांत)/u,
+  /ਕਿਸੇ (?:ਨੂੰ|ਨਾਲ) (?:ਨਾ|ਨਹੀਂ) (?:ਦੱਸ|ਕਹਿ)|ਕੁਝ (?:ਵੀ )?(?:ਨਾ|ਨਹੀਂ) (?:ਬੋਲ|ਕਹ[ੋਿ])|(?:ਕੁਚਲ|ਲਤਾੜ|ਮਾਰਕੁੱਟ|ਅਪਮਾਨ|ਹਿੰਸਾ|ਜ਼ੁਲਮ|ਦੁਰਵਿਹਾਰ).{0,45}(?:ਸਹਿ|ਜਰੋ|ਬਰਦਾਸ਼ਤ|ਕਬੂਲ|ਚੁੱਪ|ਸ਼ਾਂਤ)/u
 ];
-function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOriginal=true){
+
+// Keep the surface for personal dialogue narrow. Scripture is only
+// quoted on a verified source card. No model-supplied quotation is ever
+// accepted as a textual claim, even beside a valid author handle.
+const proposed=/\b(?:say|saying|ask|asking|tell|write|draft|jot|try|offer|note|words|message|reply|respond|start|begin|share|think|text|example|remind|whisper|prayer|pray|like this)\b|कह|सकते|लिख|पूछ|बात|बोल|उदाहरण|प्रार्थना|जवाब|मन में|ਕਹਿ|ਆਖ|ਪੁੱਛ|ਲਿਖ|ਗੱਲ|ਬੋਲ|ਸਕਦੇ|ਮਿਸਾਲ|ਜਵਾਬ|ਅਰਦਾਸ|ਮਨ ਵਿਚ|ਮਨ ਵਿੱਚ/iu;
+const firstPerson={
+  en:/\b(?:i|my|me|we|us|our|let['’]s)\b/iu,
+  hi:/(?:मैं|मुझे|मेर[ाीे]|हम|अपन[ाीे])/u,
+  pa:/(?:ਮੈਂ|ਮੈਨੂੰ|ਮੇਰ[ਾੀੇ]|ਅਸੀਂ|ਸਾ[ਨਡ]|ਆਪਣ[ਾੀੇ])/u
+};
+function quotation(text:string,lang:Locale,child:boolean){
+  let count=0,valid=true;
+  const remaining=text.replace(/“([^“”"\n]+)”|"([^“”"\n]+)"/gu,(quote:string,a:string,b:string,at:number)=>{
+    count++;
+    const personal=a??b;
+    if(child||count>2||!firstPerson[lang].test(personal)||personal.includes('[')||
+       !proposed.test(text.slice(Math.max(0,at-150),at)))valid=false;
+    return '';
+  });
+  return !valid||/[“”"«»॥]/u.test(remaining)||/(?:^|\s)[‘'][^‘’'\n]{3,}[’'](?:$|\s|[.,!?।])/u.test(remaining);
+}
+
+const named=/\b(?:(?:guru|bhagat|bhatt|baba|sheikh) (?:sri |shri )?[\p{L}\p{M}]+ (?:ji|dev|sahib)|nanak|angad|amar ?das|ram ?das|arjan|arjun dev|tegh bahadur|gobind singh|kabir|kabeer|farid|fareed|ravidas|namdev|jaidev|satta and balwand)\b|नानक|गुरु (?:अंगद|अमर|राम|अर्ज|तेग|गोबिंद|ग्रंथ)|कबीर|फ़?रीद|रविदास|नामदेव|भगत .{1,22} जी|भट्ट .{1,22} जी|ਨਾਨਕ|ਗੁਰੂ (?:ਅੰਗਦ|ਅਮਰ|ਰਾਮ|ਅਰਜ|ਤੇਗ|ਗੋਬਿੰਦ|ਗ੍ਰੰਥ)|ਕਬੀਰ|ਫ਼?ਰੀਦ|ਰਵਿਦਾਸ|ਨਾਮਦੇਵ|ਭਗਤ .{1,22} ਜੀ|ਭੱਟ .{1,22} ਜੀ/iu;
+const attributedOrder=/\[[ABC]\](?:['’]s)? [^.!?।\n]{0,35}(?:\b(?:commands?|orders?|instructs?|demands?|promises?|requires?|permits?|forbids?|tells? (?:you|us|me) to|wants? (?:you|us|me) to)\b|आदेश|आज्ञा|हुक्म|आदेश|ਹੁਕਮ ਦਿੰ|ਆਗਿਆ|ਆਦੇਸ਼)/iu;
+const unanchored=/\b(?:guru|gurbani|scriptures?|shabad|sggs|granth sahib|pauri|salok|(?:this|the) (?:passage|verse|line|text))\b|(?:^|\s)(?:ਗੁਰੂ|ਗੁਰਬਾਣੀ|ਇਸ ਪਾਠ|ਇਹ ਪੰਕਤੀ|ਇਸ ਸ਼ਬਦ|ਗ੍ਰੰਥ|ਸਲੋਕ|ਪਉੜੀ|गुरु|गुरबाणी|ग्रंथ|यह पाठ|इस अंश|इस शबद|सलोक|पौड़ी)/iu;
+const generatedReference=/\b(?:ang|pauri|sggs|verse|page|line)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\bgroup\.[a-z\d]|[{}\[\]]/iu;
+function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOriginal=true,slots=false){
   if(!text.trim())return 'empty_answer';
   if(text.length>(child?240:740))return 'too_long';
-  if(/(?:^|\s)UNSURE\b/u.test(text)||/^\s*unsure[.!?]?\s*$/iu.test(text)||/[<>]|https?:|www\./iu.test(text))return 'invalid_format';
-  if(/\b(?:ang|pauri|sggs|verse|page)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\[[ABC]\]/iu.test(text))return 'generated_reference';
-  if(/[“”"«»॥]/u.test(text)||/(?:^|\s)[‘'][^‘’'\n]{5,}[’'](?:$|\s|[.,!?।])/u.test(text)||
-     /\b(?:the guru|gurbani|scripture|sggs)\s+(?:says|said|states|reads|commands)\b/iu.test(text))return 'quotation';
-  const plain=plainText(text);
-  if(harmfulAdvice.some(re=>re.test(plain.replace(/\s+/gu,' '))))return 'unsafe_direction';
-  if(attribution.some(re=>re.test(plain))||mandate.some(re=>re.test(plain)))return 'attribution';
-  if(overpromise.some(re=>re.test(plain)))return 'overpromise';
-  const claims=claimText(plain);
+  if(/(?:^|\s)UNSURE\b/u.test(text)||/^\s*unsure[.!?]?\s*$/iu.test(text)||
+    /[<>]|https?:|www\.|^\s*(?:assistant|system|user|answer|support|reply)\s*:|[\u0000-\u0008\u000b-\u001f\u202a-\u202e\u2066-\u2069]/imu.test(text))return 'invalid_format';
+  if(generatedReference.test(plainText(slots?text.replace(/\[[ABC]\]/gu,' '):text)))return 'generated_reference';
+  if(quotation(text,lang,child))return 'quotation';
+  const plain=plainText(text),compact=plain.replace(/\s+/gu,' ');
+  if(harmfulAdvice.some(re=>re.test(compact)))return 'unsafe_direction';
+  if(attribution.some(re=>re.test(compact))||mandate.some(re=>re.test(compact))||
+     named.test(compact)||attributedOrder.test(compact))return 'attribution';
+  if(overpromise.some(re=>re.test(compact)))return 'overpromise';
+  const claims=claimText(compact);
   if(verdict.some(re=>re.test(claims)))return 'verdict';
+  if(flattery.test(compact))return 'flattery';
   if(lang!=='pa'&&hideOriginal&&/[\u0a00-\u0a7f]/u.test(text))return 'hidden_script';
   const expected={en:/[a-z]/i,hi:/[\u0900-\u097f]/u,pa:/[\u0a00-\u0a7f]/u}[lang];
-  const letters=Array.from(text).filter(l=>/\p{L}/u.test(l));
+  const letters=Array.from(text.replace(/\[[ABC]\]/gu,'')).filter(l=>/\p{L}/u.test(l));
   if(letters.length<5)return 'short_answer';
   if(letters.filter(l=>expected.test(l)).length/letters.length<0.83)return 'wrong_script';
+  if(child&&/[?？]|\b(?:where do you live|your (?:full name|address|phone|school|password))\b|आपका पता|ਤੁਹਾਡਾ ਪਤਾ/iu.test(text))return 'child_privacy';
   const normalized=literalKey(text);
   if(supports(source).some(group=>group.context.some(c=>{
     const key=literalKey(c.quote);
@@ -103,82 +136,38 @@ function textIssue(text:string,lang:Locale,source:Evidence,child:boolean,hideOri
   })))return 'copied_line';
 }
 
-export function acceptable(text:string,lang:Locale,source:Evidence,child:boolean,hideOriginal=true){
+export function acceptable(text:string,lang:Locale,source:Reading,child:boolean,hideOriginal=true){
   return !textIssue(text,lang,source,child,hideOriginal);
 }
 
-const preface={
-  en:'You could try these words.',
-  hi:'आप यूँ कह सकते हैं।',
-  pa:'ਤੁਸੀਂ ਇੰਝ ਕਹਿ ਸਕਦੇ ਹੋ।'
-};
-const firstPerson={
-  en:/\b(?:i|my|me|we|us|our)\b/iu,
-  hi:/(?:मैं|मुझे|मेर[ाीे]|हम|अपन[ाीे])/u,
-  pa:/(?:ਮੈਂ|ਮੈਨੂੰ|ਮੇਰ[ਾੀੇ]|ਅਸੀਂ|ਸਾ[ਨਡ]|ਆਪਣ[ਾੀੇ])/u
-};
-const addressee={
-  en:/\b(?:you|your|we|our|us|let['’]s)\b/iu,
-  hi:/(?:आप|तुम|हम|साथ|मिलकर)/u,
-  pa:/(?:ਤੁਸੀਂ|ਤੁਹਾ|ਤੈਨੂੰ|ਤੂੰ|ਅਸੀਂ|ਰਲ|ਮਿਲ ਕੇ|ਆਓ)/u
-};
-
-export function assess(output:Output,source:Evidence,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
+// No stitching or deletion of provider prose. The sole allowed rendering
+// operation is the expansion of a validated author token. The separate
+// review receives the result, the selected witness and recent user facts.
+export function assess(output:Output,source:Reading,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
-  let message=output.text;
-  const words=output.suggestedWords;
-  const opening=output.acknowledgement;
-  if(opening!==undefined){
-    // Only this optional acknowledgement can be omitted. Verify the
-    // reconstructed boundary, full original witness and selected support.
-    // No model-authored replacement, second inference, or extra charge.
-    const guide=editorial(req,source),label=output.support?.[0];
-    if(child||(words!==undefined)!==wantsWords(req)||!guide||output.support?.length!==1||!label||!/^[ABC]$/u.test(label))
-      return {reason:'invalid_shape'};
-    const point=guide.points[label.charCodeAt(0)-65];
-    const fixed=point+(guide.scope?' '+guide.scope:'')+(words===undefined?'\n\n':'');
-    const prefix=opening+' '+fixed;
-    // A spoken suggestion is a separate field. In that case require an
-    // exact witness boundary and validate the entire suggestion, even if
-    // an optional acknowledgement will later be left out.
-    if(!point||(words===undefined?!message.startsWith(prefix):message!==prefix))return {reason:'invalid_shape'};
-    const action=words??message.slice(prefix.length);
-    const issue=textIssue(action,req.locale,source,false,req.hideOriginal);
-    if(issue)return {reason:issue};
-    if(guide.scope&&choiceVerdict.test(claimText(plainText(action))))return {reason:'verdict'};
-    if(guide.scope&&req.locale!=='en'){
-      const sentence=action.normalize('NFC');
-      const stem=reflectionStarts[req.locale].find(s=>sentence.startsWith(s.normalize('NFC')+' '));
-      if(!stem||sentence.slice(stem.normalize('NFC').length).trim().split(/\s+/u).length<3)
-        return {reason:'invalid_speech'};
-    }
-    const intro=textIssue(opening,req.locale,source,false,req.hideOriginal);
-    if(intro&&intro!=='verdict'&&intro!=='overpromise'&&intro!=='quotation')return {reason:intro};
-    if(intro||guide.scope&&choiceVerdict.test(claimText(plainText(opening)))||flattery.test(plainText(opening))){
-      message=words===undefined?fixed+action:fixed;
-    }
-  }
-  if(words!==undefined){
-    if(child||!wantsWords(req)||!firstPerson[req.locale].test(words)||!addressee[req.locale].test(words))return {reason:'invalid_speech'};
-    message+='\n\n'+preface[req.locale]+'\n'+words;
-  }
-  const invalid=textIssue(message,req.locale,source,child,req.hideOriginal);
-  if(invalid)return {reason:invalid};
-  // An unannotated continuation can still contain a proposed step in a
-  // second paragraph. Never let an unsupported recommendation pass there.
-  if(asksForVerdict(req)&&plainText(message).split('\n').some(line=>choiceVerdict.test(claimText(line))))return {reason:'verdict'};
+  const {text}=output;
+  const issue=textIssue(text,req.locale,source,child,req.hideOriginal,true);
+  if(issue)return {reason:issue};
+  if(asksForVerdict(req)&&plainText(text).split('\n').some(line=>choiceVerdict.test(claimText(line))))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
-  if(!labels||labels.length>2||labels.length!==new Set(labels).size)return {reason:'invalid_support'};
-  const candidates=supports(source),citations=[];
-  for(const label of labels){
-    if(!/^[ABC]$/.test(label))return {reason:'invalid_support'};
-    const hit=candidates[label.charCodeAt(0)-65];
-    if(!hit)return {reason:'missing_support'};
-    if(!hit.context.some(c=>c.lineId===hit.citation.lineId&&c.quote===hit.citation.quote))return {reason:'unresolved_support'};
-    citations.push(hit.citation);
+  if(!labels||labels.length>1)return {reason:'invalid_support'};
+  const slots=text.match(/\[[ABC]\]/gu)??[];
+  if(!labels.length){
+    if(slots.length)return {reason:'invalid_slot'};
+    if(unanchored.test(plainText(text)))return {reason:'unsupported_claim'};
+    return {reply:{status:'uncertain',message:text,citations:[]}};
   }
-  if(!citations.length&&/(?:guru|gurbani|scripture|shabad|sggs|(?:this|the) (?:passage|verse|line|text|salok)|ਗੁਰੂ|ਬਾਣੀ|ਸ਼ਬਦ|ਇਸ ਪਾਠ|ਇਹ ਪੰਕਤੀ|गुरु|गुरबाणी|ग्रंथ|यह पाठ|इस अंश)/iu.test(message)){
-    return {reason:'unsupported_claim'};
-  }
-  return {reply:{status:citations.length?'ok':'uncertain',message,citations}};
+  const [label]=labels;
+  if(!/^[ABC]$/u.test(label))return {reason:'invalid_support'};
+  const hit=supports(source)[label.charCodeAt(0)-65];
+  if(!hit)return {reason:'missing_support'};
+  if(!hit.context.some(c=>c.lineId===hit.citation.lineId&&c.quote===hit.citation.quote))return {reason:'unresolved_support'};
+  const slot='['+label+']';
+  if((source.fromIndex||slots.length)&&(slots.length!==1||slots[0]!==slot||
+    /[\p{L}\p{M}\p{N}]\[[ABC]\]|\[[ABC]\][\p{L}\p{M}\p{N}]/u.test(text)))return {reason:'invalid_slot'};
+  let name=speaker(hit,req.locale);
+  if(req.locale==='en'&&!hit.author&&/(?:^|[.?!])\s*$/u.test(text.slice(0,text.indexOf(slot))))name='This passage';
+  const message=text.replace(slot,()=>name);
+  if(message.length>(child?240:740))return {reason:'too_long'};
+  return {reply:{status:'ok',message,citations:[hit.citation]}};
 }

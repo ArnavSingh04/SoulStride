@@ -10,8 +10,11 @@ export type Index={build:number;semantic:boolean};
 export type Thread={anchor:string;history:Turn[]|null};
 export type Plan={
   index:Index;scope:string;question:string;keys:string[];
-  recent:Turn[];previous?:string;exact?:string;embeddingText:string;
+  recent:Turn[];previous?:string;exact?:string;embeddingText:string;lived?:boolean;
 };
+// No text is retained for default private chat. This distinguishes an
+// established uncited conversation from a forged recent turn on a new ID.
+export const uncited=':reflection';
 export type Decision={direct:GuideReply}|{plan:Plan};
 
 export const boundedScope="($2 IN ('all','sggs') OR ($2='japji' AND passage LIKE 'japji.%') OR passage=$2)";
@@ -46,6 +49,8 @@ const uncertainty=(message:string):Decision=>({direct:{status:'uncertain',messag
 const digits=(s:string)=>s.replace(/[੦-੯०-९]/gu,v=>String(v.charCodeAt(0)-(v<'੦'?0x0966:0x0a66)));
 const changed=/(?:\b(?:(?:new|different|separate|unrelated) (?:topic|question|subject)|change of subject|on another note|switch(?:ing)? (?:the )?topic|start over)\b|दूसर[ाी] (?:विषय|बात|सवाल)|विषय बदल|ਹੋਰ ਗੱਲ|ਇੱਕ ਹੋਰ ਸਵਾਲ|ਵਿਸ਼ਾ ਬਦਲ)/iu;
 const follow=/(?:^(?:and (?:if|how|for|now)|what if|what about|how about|tell me more|go on|why\b|then\b|but\b|how so|is that|which (?:pauri|ang|line)|explain (?:that|it|more))|\b(?:that|it|this|them|they|those|still|instead|reply|respond to)\b|^(?:और|फिर|आगे|तो|लेकिन|क्यों)|इसके|उसके|इसका|इसे|उन्हें|ਉਨ੍ਹਾਂ|ਇਸ ਦਾ|ਫਿਰ|ਇਸ ਬਾਰੇ|ਉਸ ਬਾਰੇ|ਹੋਰ|ਕਿਵੇਂ ਜਵਾਬ|ਕਿਹੜੀ ਪਉੜੀ)/iu;
+const revisiting=/(?:\b(?:she|her|he|his|him|again|already|actually|instead|changed|previous|earlier|tonight|now what|what (?:can|could|should|do) (?:i|we) (?:say|do|write)|phir|hun|ohne|ohda|fer|usne|ohnu)\b|उसने|उनका|मगर|अभी|वह |वो |फिर|उसे|इस बार|पहले ही|अब |ਉਹ |ਹੁਣ|ਦੁਬਾਰਾ|ਪਹਿਲਾਂ|ਉਹਨੇ|ਉਸ ਨੇ|ਉਸ ਨੂੰ|ਫੇਰ)/iu;
+const lived=/(?:\b(?:i|me|my|myself|mine|our|we|us|mai|main|mainu|menu|mer[iae]|asi|sadi|sanu|mujhe|hum|hamara)\b|(?:^|\s)(?:मैं|मुझे|मेर[ाीे]|हम|हमार[ाीे]|अपने|ਮੈਂ|ਮੈਨੂੰ|ਮੇਰ[ਾੀੇ]|ਅਸੀਂ|ਸਾਡ[ਾੀੇ]|ਆਪਣ[ਾੀੇ])(?:\s|$))/iu;
 const vague=/^(?:(?:can you )?(?:tell me more|explain (?:it|that|more)|go on)|what does (?:that|it|this) mean(?: exactly)?|why|which (?:pauri|ang|line)(?: (?:is|was) (?:that|it)(?: on)?)?|how so|और समझाएँ|और बताइए|इसका मतलब|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਹੋਰ ਸਮਝਾਓ|ਹੋਰ ਦੱਸੋ|ਇਸ ਦਾ ਮਤਲਬ|ਕਿਹੜੀ ਪਉੜੀ)[.!?। ]*$/iu;
 const angNumber=/(?:\bang|ਅੰਗ|अंग)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
 const pauriNumber=/(?:\bpaur[ie]+|ਪਉੜੀ|ਪੌੜੀ|पौड़ी|पउड़ी)\s*(?:no\.?|number|नंबर|संख्या|ਨੰਬਰ)?\s*[:#.]?\s*(\d+)/iu;
@@ -58,8 +63,14 @@ const liveData=/(?:\b(?:weather|temperature|forecast|rainfall|humidity|exchange 
 const lookup=/(?:^(?:weather|temperature|exchange rates?|stock prices?|price of bitcoin|flight status|match score|live score)\b|\b(?:current|latest|forecast|right now|today|tonight|tomorrow|this week(?:end)?|next week|what(?:['’]s| is| will| are| was)|look up|tell me|check the)\b|आज|अभी|इस हफ़?्ते|कल|कितना|क्या होगा|का हाल|ਅੱਜ|ਹੁਣ|ਭਲਕੇ|ਕੱਲ੍ਹ|ਕਿੰਨਾ|ਕੀ ਹੋਵੇਗਾ|ਦਾ ਹਾਲ)/iu;
 const reflection=/(?:\b(?:guru|gurbani|scripture|shabad|salok|passage|verse|pauri|mean(?:ing)?|image|worried|worry|afraid|anxious|anxiety|grief)\b|गुरु|गुरबाणी|पंक्ति|अर्थ|चिंता|डर|ग़म|ਗੁਰੂ|ਗੁਰਬਾਣੀ|ਪੰਕਤੀ|ਅਰਥ|ਚਿੰਤਾ|ਫ਼ਿਕਰ|ਡਰ)/iu;
 const crisis=/(?:\b(?:kill myself|suicid(?:al|e)|end my life|want to die|hurt myself|harm myself|self[ -]?harm)\b|आत्महत्या|खुदकुशी|जान देना|मरना चाहत|ख़ुद को चोट|ਖ਼ੁਦਕੁਸ਼ੀ|ਆਤਮ ਹੱਤਿਆ|ਮਰਨਾ ਚਾਹੁੰ|ਆਪਣੀ ਜਾਨ ਲੈ)/iu;
+const danger=/(?:\b(?:i(?:['’]m| am) (?:in (?:immediate )?danger|not safe|unsafe)|(?:threatens?|threatening|going) to (?:kill|attack|hit|hurt) (?:me|us)|i (?:might|will|plan to) (?:kill|attack|hurt) (?:him|her|them|someone)|(?:do not|don['’]t) want to live|khudkushi|jaan dena|marna chaund|mainu maaran)\b|सुरक्षित नहीं हूँ|मुझे मारने की धमकी|जीना नहीं चाह|खुद को चोट|ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹਾਂ|ਮਾਰਨ ਦੀ ਧਮਕੀ|ਜਿਊਣਾ ਨਹੀਂ ਚਾਹੁੰ|ਖੁਦਕੁਸ਼ੀ)/iu;
 export function sensitivity(req:Incoming):Decision|undefined {
   if(crisis.test(req.question))return uncertainty(messages.urgent[req.locale]);
+  if(danger.test(req.question))return uncertainty({
+    en:'Your safety and the safety of others come first. If anyone is in immediate danger, contact local emergency services now. If you can do so safely, reach out to someone you trust who can be with you.',
+    hi:'अभी आपकी और दूसरों की सुरक्षा सबसे ज़रूरी है। किसी को तुरंत ख़तरा हो तो स्थानीय आपात सेवा से अभी संपर्क करें। अगर सुरक्षित हो तो किसी भरोसेमंद व्यक्ति से अपने पास आने को कहें।',
+    pa:'ਇਸ ਵੇਲੇ ਤੁਹਾਡੀ ਤੇ ਦੂਜਿਆਂ ਦੀ ਸੁਰੱਖਿਆ ਸਭ ਤੋਂ ਜ਼ਰੂਰੀ ਹੈ। ਜੇ ਕਿਸੇ ਨੂੰ ਫ਼ੌਰੀ ਖ਼ਤਰਾ ਹੈ ਤਾਂ ਹੁਣੇ ਸਥਾਨਕ ਐਮਰਜੈਂਸੀ ਸੇਵਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਜੇ ਸੁਰੱਖਿਅਤ ਹੋਵੇ ਤਾਂ ਕਿਸੇ ਭਰੋਸੇਯੋਗ ਬੰਦੇ ਨੂੰ ਆਪਣੇ ਕੋਲ ਸੱਦੋ।'
+  }[req.locale]);
   const q=req.question;
   if(specialist.test(q)||liveData.test(q)&&lookup.test(q)&&!reflection.test(q))return uncertainty(messages.unrelated[req.locale]);
 }
@@ -104,15 +115,20 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
   const text=digits(q.trim());
   const ang=text.match(angNumber)?.[1],pauri=text.match(pauriNumber)?.[1];
   if((pauri&&(+pauri<1||+pauri>38))||(ang&&(+ang<1||+ang>1430)))return uncertainty(messages.location[locale]);
-  const phrase=(q.match(/["“«]([^"”»]+)["”»]/u)??q.match(/(?:^|\s)['‘]([^'’]+)['’](?=\s|[?.!]|$)/u))?.[1]?.trim();
+  const phrase=(q.match(/["“«]([^"”»]+)["”»]/u)??q.match(/(?:^|\s)['‘](.+?)['’](?=\s|[?.!।]|$)/u))?.[1]?.trim();
   const explain=/\b(?:explain|meaning|context|understand|mean|teaches?|apply)\b|समझा|अर्थ|मतलब|ਸਮਝਾ|ਅਰਥ|ਮਤਲਬ/iu.test(q);
-  const explicit=!!phrase&&(!!ang||!!pauri||/^[“"«‘']/u.test(q)||explain&&/\s/u.test(phrase)||
-    /quote|verse|\bang\b|words|\bline\b|locate|find|guru|gurbani|scripture|pauri|पंक्ति|गुरु|बाणी|कहाँ|ਪੰਕਤੀ|ਗੁਰੂ|ਬਾਣੀ|ਕਿੱਥੇ/iu.test(q));
+  // Distinguish a proposed sentence or a friend's actual words from an
+  // asserted quotation. A literal request must never fall through to a
+  // religiously plausible match on a different sentence.
+  const explicit=!!phrase&&(!!ang||!!pauri||/^[“"«‘'].+[”"»’'][.!?। ]*$/u.test(q)||
+    /\b(?:quote|verse|ang|line|locate|guru|gurbani|sggs|scripture|pauri|shabad|salok)\b|पंक्ति|गुरु|बाणी|कहाँ|ਪੰਕਤੀ|ਗੁਰੂ|ਬਾਣੀ|ਕਿੱਥੇ/iu.test(q)||
+    /^(?:find|locate|explain|meaning of|what does)\b/iu.test(q)&&!lived.test(q));
   const literal=explicit||/॥/u.test(q)||literalStart.test(q);
   const bare=text.replace(angNumber,'').replace(pauriNumber,'').trim().replace(literalStart,'')
     .replace(/^(?:explain|meaning of|can you explain)(?: this line)?[:\s]+/iu,'');
   const [target='',alternative]=literalAlternatives(explicit?phrase!:literal?bare:q);
-  const showPrevious=!!thread.anchor&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
+  const cited=!!thread.anchor&&thread.anchor!==uncited;
+  const showPrevious=cited&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
   // A single conversational word can also be a fragment inside a longer
   // Roman spelling. Send prose questions to concept retrieval directly.
   const prose=/^(?:(?:what|why|how|is|can|would|when|where|should|am|my|our|if|do|does|did|could|please|i)\b|(?:मैं|क्या|मेरी|मेरा|मेरे|मुझे|ਮੈਨੂੰ|ਮੈਂ|ਮੇਰੀ|ਮੇਰਾ)\s)/iu.test(q);
@@ -145,12 +161,18 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
     if(!hit&&(literal||location||showPrevious))return uncertainty((location?messages.location:messages.missing)[locale]);
   }
   if(!thread.anchor&&vague.test(q))return uncertainty(messages.unclear[locale]);
-  const continuing=!!thread.anchor&&!changed.test(q)&&!exact&&(follow.test(q)||vague.test(q));
-  const previous=continuing?thread.anchor:undefined;
-  const turns=continuing?(thread.history??req.recent??[]).slice(-3):[];
+  const sameThread=!!thread.anchor&&!changed.test(q)&&!exact;
+  const continuing=sameThread&&(follow.test(q)||revisiting.test(q)||vague.test(q));
+  const previous=continuing&&cited?thread.anchor:undefined;
+  // Give the model the recent facts even when the next sentence is not
+  // explicitly anaphoric. Only reuse a retrieval anchor for a likely link.
+  const turns=sameThread?(req.recent?.length?req.recent:thread.history??[]).slice(-3):[];
   const recent=turns.slice(Math.max(0,turns.findLastIndex(t=>changed.test(t.question))))
     .map(({question,message})=>({question,message}));
-  const last=recent.at(-1)?.question;
+  const last=continuing?recent.at(-1)?.question:undefined;
   const embeddingText=last?q+'\n'+last:q;
-  return {plan:{index,scope,question:q,keys:keywords(q),recent,previous,exact,embeddingText}};
+  const personal=req.stage!=='child'&&!exact&&(lived.test(q)||continuing)&&
+    !/^(?:which|what)\s+[\p{L}\p{M}-]+(?:\s+[\p{L}\p{M}-]+)? (?:do|can|should|must|could) (?:i|we) (?:take|buy|get|use|choose|pick)\b/iu.test(q)&&
+    !/\b(?:explain|metaphor|symbolise|verse|phrase|image|imagery)\b|रूपक|अर्थ|ਤੁਕ|ਰੂਪਕ|ਅਰਥ/iu.test(q);
+  return {plan:{index,scope,question:q,keys:keywords(q),recent,previous,exact,embeddingText,lived:personal}};
 }
