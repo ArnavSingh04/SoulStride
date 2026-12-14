@@ -21,7 +21,7 @@ scene You promised to check the lease. Your flatmate waited all evening and miss
 read Guru Nanak Dev Ji asks how we become truthful. Read the first image as washing or as thinking. Even immense repetition, silence, possessions and cleverness fall short. What breaks the wall of falsehood? The Pauri turns us towards walking in Hukam, the divine order within which we live. I can’t polish my way into truthfulness. Where could I begin to live it here?
 ? lease | The agent’s office opens at nine. You can call then. | What can you send now that owns what it cost her and offers a repair you control?
 - result | “I’m sorry you waited. I’ll get that clause changed tomorrow, whatever it takes.” | A guarantee would be comforting tonight. Tomorrow she could be waiting on another promise you can’t keep.
-+ call | “I said I’d check and I forgot. I know you waited. I’ll call at nine and tell you what they say.” | She hears what happened and when she can expect news. She can decide whether that will help.
++ call | “I forgot. I’m sorry I kept you waiting. I’ll call at nine and let you know.” | She hears what happened and when she can expect news. She can decide whether that will help.
 - rushed | “I’m sorry. Things got hectic and we missed the agent. I’ll call first thing.” | Calling is useful. Somewhere between the first draft and this one, a promise you broke became something you both missed.
 ? reply | “I needed that yesterday.” You start typing a list of everything that went wrong at work. | What changes if telling the truth no longer has to earn forgiveness tonight?
 + wait | “You did. I’ll still call at nine.” | That leaves her room to be upset. The call still matters even if she says nothing more tonight.
@@ -40,7 +40,7 @@ scene आपने किराए का काग़ज़ पढ़ने क
 read गुरु नानक देव जी पूछते हैं हम सच के साथ जीने वाले कैसे बनें। पहली पंक्ति में धोने का भाव लें या सोचने का, लाख बार दोहराना भी काफ़ी नहीं। न चुप्पी, न ढेर सारा धन, न चतुराई। फिर झूठ की दीवार कैसे टूटे? पौड़ी हमें हुकम में चलने की ओर मोड़ती है। हुकम उस एक की रज़ा है जिसमें हम जीते हैं। शब्द चमकाते रहने से मेरे जीने में सच कैसे आएगा? यहाँ कहाँ से शुरू करूँ?
 ? lease | एजेंट का दफ़्तर नौ बजे खुलेगा। उस वक़्त आप फ़ोन कर सकते हैं। | क्या लिखें कि उसके नुक़सान में अपना हिस्सा मानें और ऐसा कुछ करने को कहें जो आपके हाथ में है?
 - result | “माफ़ करना, तुम्हें इंतज़ार करना पड़ा। कल जैसे भी हो वो शर्त बदलवा दूँगा।” | पक्की बात सुनकर शायद आज रात उसे चैन मिले। कल फिर एक ऐसे वादे पर इंतज़ार करना पड़ेगा जिसे निभाना आपके बस में नहीं।
-+ call | “काग़ज़ जाँचने का वादा मेरा था। मुझसे भूल हुई। तुम इंतज़ार करती रहीं। नौ बजे फ़ोन करके बताऊँगा वो क्या कहते हैं।” | अब उसे पता है क्या हुआ और कब ख़बर मिलेगी। वो तय कर सकेगी कि इससे उसे मदद मिलेगी या नहीं।
++ call | “मैं भूल गया। तुम राह देखती रहीं। माफ़ करना। नौ बजे फ़ोन करके बताऊँगा।” | अब उसे पता है क्या हुआ और कब ख़बर मिलेगी। वो तय कर सकेगी कि इससे उसे मदद मिलेगी या नहीं।
 - rushed | “माफ़ करना। भागदौड़ में हम एजेंट से बात नहीं कर पाए। सुबह सबसे पहले फ़ोन करूँगा।” | फ़ोन करना काम आएगा। पर पहले जो वादा आपने तोड़ा था वो अब ऐसी बात हो गई जो आप दोनों से छूट गई।
 ? reply | “मुझे ये कल चाहिए था।” अब आप लिखने लगे कि काम पर क्या क्या बिगड़ा। | अगर आज ही माफ़ी मिलना ज़रूरी न हो तो क्या कह पाएँगे?
 + wait | “हाँ, कल चाहिए था। मैं फिर भी नौ बजे फ़ोन करूँगा।” | वो अब भी नाराज़ हो सकती है। आज रात वो और कुछ न भी कहे तो भी सुबह फ़ोन करना ज़रूरी है।
@@ -59,7 +59,7 @@ scene ਤੁਸੀਂ ਕਿਰਾਏਨਾਮਾ ਪੜ੍ਹਨ ਦਾ ਵਾ�
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਅਸੀਂ ਸਚਿਆਰੇ ਕਿਵੇਂ ਬਣੀਏ। ਪਹਿਲੀ ਸਤਰ ਵਿਚ ਧੋਣ ਦਾ ਭਾਵ ਲਈਏ ਜਾਂ ਸੋਚਣ ਦਾ, ਲੱਖ ਵਾਰ ਦੁਹਰਾਉਣਾ ਵੀ ਕਾਫ਼ੀ ਨਹੀਂ। ਨਾ ਚੁੱਪ, ਨਾ ਢੇਰ ਸਾਰਾ ਧਨ, ਨਾ ਸਿਆਣਪਾਂ। ਫੇਰ ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ? ਪਉੜੀ ਸਾਨੂੰ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਮੋੜਦੀ ਹੈ। ਹੁਕਮ ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਹੈ ਜਿਸ ਵਿਚ ਅਸੀਂ ਜੀਉਂਦੇ ਹਾਂ। ਸ਼ਬਦ ਲਿਸ਼ਕਾਉਂਦੇ ਰਹਿਣ ਨਾਲ ਮੇਰੇ ਜੀਣ ਵਿਚ ਸੱਚ ਕਿਵੇਂ ਆਊ? ਇੱਥੇ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਾਂ?
 ? lease | ਏਜੰਟ ਦਾ ਦਫ਼ਤਰ ਨੌਂ ਵਜੇ ਖੁੱਲ੍ਹੂ। ਉਦੋਂ ਤੁਸੀਂ ਫ਼ੋਨ ਕਰ ਸਕਦੇ ਹੋ। | ਕੀ ਲਿਖੀਏ ਕਿ ਉਹਦੇ ਨੁਕਸਾਨ ਵਿਚ ਆਪਣਾ ਹਿੱਸਾ ਮੰਨੀਏ ਤੇ ਅਜਿਹਾ ਕੁਝ ਕਰਨ ਨੂੰ ਆਖੀਏ ਜੋ ਆਪਣੇ ਹੱਥ ਹੈ?
 - result | “ਮਾਫ਼ ਕਰੀਂ, ਤੈਨੂੰ ਉਡੀਕਣਾ ਪਿਆ। ਕੱਲ੍ਹ ਜਿਵੇਂ ਵੀ ਹੋਇਆ ਉਹ ਸ਼ਰਤ ਬਦਲਵਾ ਦਿਆਂਗਾ।” | ਪੱਕੀ ਗੱਲ ਸੁਣ ਕੇ ਸ਼ਾਇਦ ਅੱਜ ਰਾਤ ਉਹਨੂੰ ਚੈਨ ਮਿਲੇ। ਕੱਲ੍ਹ ਫੇਰ ਇਕ ਅਜਿਹੇ ਵਾਅਦੇ ’ਤੇ ਉਡੀਕਣਾ ਪੈ ਸਕਦਾ ਹੈ ਜੋ ਨਿਭਾਉਣਾ ਤੁਹਾਡੇ ਵੱਸ ਨਹੀਂ।
-+ call | “ਕਿਰਾਏਨਾਮਾ ਪੜ੍ਹਨ ਦਾ ਵਾਅਦਾ ਮੇਰਾ ਸੀ। ਮੇਰੇ ਕੋਲੋਂ ਭੁੱਲ ਹੋਈ। ਤੂੰ ਉਡੀਕਦੀ ਰਹੀ। ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰ ਕੇ ਦੱਸਾਂਗਾ ਉਹ ਕੀ ਕਹਿੰਦੇ ਨੇ।” | ਹੁਣ ਉਹਨੂੰ ਪਤਾ ਹੈ ਕੀ ਹੋਇਆ ਤੇ ਕਦੋਂ ਖ਼ਬਰ ਮਿਲੂ। ਉਹ ਤੈਅ ਕਰ ਸਕੇਗੀ ਕਿ ਇਸ ਨਾਲ ਉਹਨੂੰ ਮਦਦ ਮਿਲੂ ਜਾਂ ਨਹੀਂ।
++ call | “ਮੈਂ ਭੁੱਲ ਗਿਆ। ਤੂੰ ਉਡੀਕਦੀ ਰਹੀ। ਮਾਫ਼ ਕਰੀਂ। ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰ ਕੇ ਦੱਸਾਂਗਾ।” | ਹੁਣ ਉਹਨੂੰ ਪਤਾ ਹੈ ਕੀ ਹੋਇਆ ਤੇ ਕਦੋਂ ਖ਼ਬਰ ਮਿਲੂ। ਉਹ ਤੈਅ ਕਰ ਸਕੇਗੀ ਕਿ ਇਸ ਨਾਲ ਉਹਨੂੰ ਮਦਦ ਮਿਲੂ ਜਾਂ ਨਹੀਂ।
 - rushed | “ਮਾਫ਼ ਕਰੀਂ। ਨੱਠ ਭੱਜ ਵਿਚ ਅਸੀਂ ਏਜੰਟ ਨਾਲ ਗੱਲ ਨਾ ਕਰ ਸਕੇ। ਸਵੇਰੇ ਉੱਠਦਿਆਂ ਹੀ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਫ਼ੋਨ ਕਰਨਾ ਕੰਮ ਆਊ। ਪਰ ਪਹਿਲਾਂ ਜਿਹੜਾ ਵਾਅਦਾ ਤੁਸੀਂ ਤੋੜਿਆ ਸੀ ਉਹ ਹੁਣ ਅਜਿਹੀ ਗੱਲ ਬਣ ਗਈ ਜੋ ਦੋਵਾਂ ਤੋਂ ਰਹਿ ਗਈ।
 ? reply | “ਮੈਨੂੰ ਇਹ ਕੱਲ੍ਹ ਚਾਹੀਦਾ ਸੀ।” ਹੁਣ ਤੁਸੀਂ ਲਿਖਣ ਲੱਗੇ ਕਿ ਕੰਮ ’ਤੇ ਕੀ ਕੀ ਵਿਗੜਿਆ। | ਜੇ ਅੱਜ ਹੀ ਮਾਫ਼ੀ ਮਿਲਣੀ ਜ਼ਰੂਰੀ ਨਾ ਹੋਵੇ ਤਾਂ ਕੀ ਕਹਿ ਸਕੋਗੇ?
 + wait | “ਹਾਂ, ਕੱਲ੍ਹ ਚਾਹੀਦਾ ਸੀ। ਮੈਂ ਫੇਰ ਵੀ ਨੌਂ ਵਜੇ ਫ਼ੋਨ ਕਰਾਂਗਾ।” | ਉਹ ਅਜੇ ਵੀ ਨਾਰਾਜ਼ ਹੋ ਸਕਦੀ ਹੈ। ਅੱਜ ਰਾਤ ਉਹ ਹੋਰ ਕੁਝ ਨਾ ਵੀ ਆਖੇ ਤਾਂ ਵੀ ਸਵੇਰੇ ਫ਼ੋਨ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।
@@ -121,7 +121,7 @@ today ਕੋਈ ਔਖੀ ਗੱਲ ਗਲ਼ ਵਿਚ ਫਸ ਜਾਵੇ ਤ�
 scene You told one friend why Simran was away. You’d promised to keep it between you. At lunch you sit beside Simran in total silence. For twenty minutes you haven’t said a thing wrong. Then she shows you a message. “How does he know?”
 read Guru Nanak Dev Ji asks what breaks the wall between me and living truthfully. Even deep silence can leave something unsettled inside. I can sit here without a word and still be working out how to look innocent. Guru Ji turns us towards walking in Hukam, the divine order that holds us both. What could that loosen in me at this table?
 ? table | People are still eating around you. | Which reply owns the breach without giving away her story again?
-+ own | “It came from me. I’m sorry. Can we talk somewhere private about what I can do?” | She knows who told him. She can choose where to talk, or whether she wants to talk to you yet.
++ own | “I told him. Sorry. Can we talk in private?” | She knows who told him. She can choose where to talk, or whether she wants to talk to you yet.
 - hush | “I think it’s best we keep quiet about this from now on.” | That might limit the gossip. It leaves her guessing who she can trust.
 - repeat | Tell her word for word, right here, what you told him. | You’re ready to be honest. The people at the next table would hear her story too.
 take Even in silence I can be busy defending myself.
@@ -134,7 +134,7 @@ today If you owe someone an answer in a crowded place, try separating what you c
 scene तुमने एक दोस्त को बता दिया कि सिमरन स्कूल क्यों नहीं आई थी। उससे वादा किया था कि बात तुम दोनों के बीच रहेगी। आज दोपहर तुम उसके पास चुपचाप बैठे हो। बीस मिनट में एक भी ग़लत बात नहीं कही। तभी उसने एक संदेश दिखाया। “इसे कैसे पता?”
 read गुरु नानक देव जी पूछते हैं कि सच के साथ जीने में आड़े आने वाली दीवार कैसे टूटे। गहरी चुप्पी में भी अंदर हलचल रह सकती है। मैं बिना बोले बैठा हूँ पर अंदर हिसाब लगा रहा हूँ कि कैसे दिखाऊँ मेरी कोई ग़लती नहीं। गुरु जी हुकम में चलने की ओर मोड़ते हैं। उस एक की रज़ा में हम दोनों जीते हैं। यहाँ बैठे बैठे मैं किस ज़िद को ढीला छोड़ सकता हूँ?
 ? table | आसपास और लोग खाना खा रहे हैं। | क्या कहोगे कि भरोसा तोड़ने की बात मानो और उसका राज़ दोबारा न खुले?
-+ own | “मैंने बताया। माफ़ करना। कहीं अकेले में बात करें कि मैं अब क्या कर सकता हूँ?” | उसे पता चल गया किसने बताया। अब वो तय कर सकती है कहाँ बात करे और अभी तुमसे बात करना चाहती भी है या नहीं।
++ own | “मैंने बताया। माफ़ करना। अकेले में बात करें?” | उसे पता चल गया किसने बताया। अब वो तय कर सकती है कहाँ बात करे और अभी तुमसे बात करना चाहती भी है या नहीं।
 - hush | “मुझे लगता है आगे से इस पर चुप रहें तो अच्छा है।” | इससे शायद बात कम फैले। वो अब भी सोचती रहेगी कि किस पर भरोसा करे।
 - repeat | यहीं उसे एक एक शब्द बता दो कि तुमने उससे क्या कहा था। | तुम सच बताने को तैयार हो। साथ वाली मेज़ पर बैठे लोग भी उसका राज़ सुन लेंगे।
 take चुप रहकर भी मैं अपनी सफ़ाई देने में लगा रह सकता हूँ।
@@ -147,7 +147,7 @@ today भीड़ में किसी का जवाब देना ह�
 scene ਤੂੰ ਇਕ ਦੋਸਤ ਨੂੰ ਦੱਸ ਦਿੱਤਾ ਕਿ ਸਿਮਰਨ ਸਕੂਲ ਕਿਉਂ ਨਹੀਂ ਆਈ ਸੀ। ਉਹਦੇ ਨਾਲ ਵਾਅਦਾ ਕੀਤਾ ਸੀ ਕਿ ਗੱਲ ਤੁਹਾਡੇ ਦੋਵਾਂ ਵਿਚ ਰਹੂ। ਅੱਜ ਦੁਪਹਿਰ ਤੂੰ ਉਹਦੇ ਕੋਲ ਚੁੱਪ ਕਰ ਕੇ ਬੈਠਾ ਹੈਂ। ਵੀਹ ਮਿੰਟ ਵਿਚ ਇਕ ਵੀ ਗ਼ਲਤ ਗੱਲ ਨਹੀਂ ਆਖੀ। ਓਦੋਂ ਹੀ ਉਹਨੇ ਇਕ ਸੁਨੇਹਾ ਵਿਖਾਇਆ। “ਇਹਨੂੰ ਕਿਵੇਂ ਪਤਾ?”
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਸਚਿਆਰੇ ਬਣਨ ਦੇ ਰਾਹ ਵਿਚ ਖੜ੍ਹੀ ਕੂੜ ਦੀ ਕੰਧ ਕਿਵੇਂ ਟੁੱਟੇ। ਡੂੰਘੀ ਚੁੱਪ ਵਿਚ ਵੀ ਅੰਦਰ ਹਿਲਜੁਲ ਰਹਿ ਸਕਦੀ ਹੈ। ਮੈਂ ਬਿਨਾਂ ਬੋਲੇ ਬੈਠਾ ਹਾਂ ਪਰ ਅੰਦਰ ਹਿਸਾਬ ਲਾ ਰਿਹਾ ਹਾਂ ਕਿ ਕਿਵੇਂ ਵਿਖਾਵਾਂ ਮੇਰੀ ਕੋਈ ਗ਼ਲਤੀ ਨਹੀਂ। ਗੁਰੂ ਜੀ ਹੁਕਮ ਵਿਚ ਚੱਲਣ ਵੱਲ ਮੋੜਦੇ ਹਨ। ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਵਿਚ ਅਸੀਂ ਦੋਵੇਂ ਜੀਉਂਦੇ ਹਾਂ। ਇੱਥੇ ਬੈਠਿਆਂ ਮੈਂ ਕਿਹੜੀ ਜ਼ਿੱਦ ਛੱਡ ਸਕਦਾ ਹਾਂ?
 ? table | ਆਲੇ ਦੁਆਲੇ ਹੋਰ ਲੋਕ ਰੋਟੀ ਖਾ ਰਹੇ ਨੇ। | ਕੀ ਆਖੇਂਗਾ ਕਿ ਭਰੋਸਾ ਤੋੜਨ ਦੀ ਗੱਲ ਮੰਨੇ ਤੇ ਉਹਦਾ ਭੇਤ ਦੁਬਾਰਾ ਨਾ ਖੁੱਲ੍ਹੇ?
-+ own | “ਮੈਂ ਦੱਸਿਆ ਸੀ। ਮਾਫ਼ ਕਰੀਂ। ਕਿਤੇ ਇਕੱਲਿਆਂ ਗੱਲ ਕਰੀਏ ਕਿ ਮੈਂ ਹੁਣ ਕੀ ਕਰ ਸਕਦਾ ਹਾਂ?” | ਉਹਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਕੀਹਨੇ ਦੱਸਿਆ। ਹੁਣ ਉਹ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ ਕਿੱਥੇ ਗੱਲ ਕਰੇ ਤੇ ਅਜੇ ਤੇਰੇ ਨਾਲ ਗੱਲ ਕਰਨੀ ਵੀ ਚਾਹੁੰਦੀ ਹੈ ਕਿ ਨਹੀਂ।
++ own | “ਮੈਂ ਦੱਸਿਆ ਸੀ। ਮਾਫ਼ ਕਰੀਂ। ਇਕੱਲਿਆਂ ਗੱਲ ਕਰੀਏ?” | ਉਹਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਕੀਹਨੇ ਦੱਸਿਆ। ਹੁਣ ਉਹ ਤੈਅ ਕਰ ਸਕਦੀ ਹੈ ਕਿੱਥੇ ਗੱਲ ਕਰੇ ਤੇ ਅਜੇ ਤੇਰੇ ਨਾਲ ਗੱਲ ਕਰਨੀ ਵੀ ਚਾਹੁੰਦੀ ਹੈ ਕਿ ਨਹੀਂ।
 - hush | “ਮੈਨੂੰ ਲੱਗਦਾ ਅੱਗੇ ਤੋਂ ਇਸ ਬਾਰੇ ਚੁੱਪ ਰਹੀਏ ਤਾਂ ਚੰਗਾ।” | ਇਸ ਨਾਲ ਸ਼ਾਇਦ ਗੱਲ ਘੱਟ ਫੈਲੇ। ਉਹ ਅਜੇ ਵੀ ਸੋਚਦੀ ਰਹੂ ਕਿ ਕੀਹਦੇ ’ਤੇ ਭਰੋਸਾ ਕਰੇ।
 - repeat | ਇੱਥੇ ਹੀ ਉਹਨੂੰ ਇਕ ਇਕ ਲਫ਼ਜ਼ ਦੱਸ ਦੇ ਕਿ ਤੂੰ ਕੀ ਆਖਿਆ ਸੀ। | ਤੂੰ ਸੱਚ ਦੱਸਣ ਨੂੰ ਤਿਆਰ ਹੈਂ। ਨਾਲ ਦੇ ਮੇਜ਼ ’ਤੇ ਬੈਠੇ ਵੀ ਉਹਦਾ ਭੇਤ ਸੁਣ ਲੈਣਗੇ।
 take ਚੁੱਪ ਰਹਿ ਕੇ ਵੀ ਮੈਂ ਆਪਣੀ ਸਫ਼ਾਈ ਦੇਣ ਵਿਚ ਲੱਗਾ ਰਹਿ ਸਕਦਾ ਹਾਂ।

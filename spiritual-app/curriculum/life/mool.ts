@@ -29,7 +29,7 @@ today Before sending, ask yourself, “If the credit were corrected tomorrow, wh
 @ warn | A new starter asks why you always get changes in writing. You want her to be safe too. | How can you show why a dated copy helps without making him the joke?
 - hint | “You’ll soon see why. Keep a copy of everything.” | There’s a useful precaution here. Without a reason, she has to guess what risk you mean.
 - laugh | “Keep copies. Let me show you the reply everyone would laugh at.” | You’ve passed on the precaution. The laugh asks her to join a feud on her first day.
-+ reason | “My work was credited elsewhere. Keeping the dated version helped me challenge it.” | She knows what happened and what helped. She can use that information without having to take sides.
++ reason | “I needed the date to show whose idea it was.” | She knows what happened and what helped. She can use that information without having to take sides.
 `,`
 # उसे भी तो वैसा ही लगे
 scene मीटिंग में आपके अफ़सर ने आपके सुझाव का श्रेय किसी और को दे दिया। नौकरी पक्की होगी या नहीं, ये भी वही तय करेंगे। रात को आपको दो स्क्रीनशॉट मिले। दोनों से साबित होता है कि सुझाव आपका था। सबको ईमेल लिखते हुए अचानक समझ आया कि दूसरा क्यों चुना। उसमें अफ़सर का जवाब पढ़कर लोग उन पर हँसेंगे।
@@ -49,7 +49,7 @@ today भेजने से पहले ख़ुद से पूछें, �
 @ warn | नई सहकर्मी पूछती है कि आप हर बदलाव लिखित में क्यों लेते हैं। आप चाहते हैं कि वह भी सँभलकर रहे। | अफ़सर का मज़ाक बनाए बिना कैसे समझाएँगे कि तारीख़ वाली कॉपी किस काम आती है?
 - hint | “जल्दी ही समझ जाओगी। हर चीज़ की कॉपी रखना।” | सावधानी तो बता दी। किस बात का ख़तरा है, इसका अंदाज़ा अब उसे ख़ुद लगाना होगा।
 - laugh | “कॉपी रखना। उनका वो जवाब दिखाऊँ जिसे पढ़कर सब हँस पड़ें?” | सावधानी के साथ पहले ही दिन उसे भी अपने झगड़े में खींच रहे हैं।
-+ reason | “मेरे काम का श्रेय किसी और को मिला था। तारीख़ वाले संदेश से आपत्ति करना आसान हुआ।” | उसे घटना और मदद का तरीक़ा दोनों पता चले। बिना किसी का पक्ष लिए वह इसका इस्तेमाल कर सकती है।
++ reason | “तारीख़ से दिखा पाया कि सुझाव मेरा था।” | उसे घटना और मदद का तरीक़ा दोनों पता चले। बिना किसी का पक्ष लिए वह इसका इस्तेमाल कर सकती है।
 `,`
 # ਉਹਨੂੰ ਵੀ ਤਾਂ ਉਵੇਂ ਲੱਗੇ
 scene ਮੀਟਿੰਗ ਵਿਚ ਤੁਹਾਡੇ ਅਫ਼ਸਰ ਨੇ ਤੁਹਾਡੇ ਸੁਝਾਅ ਦਾ ਸਿਹਰਾ ਕਿਸੇ ਹੋਰ ਦੇ ਸਿਰ ਬੰਨ੍ਹ ਦਿੱਤਾ। ਨੌਕਰੀ ਪੱਕੀ ਹੋਵੇਗੀ ਜਾਂ ਨਹੀਂ, ਇਹ ਵੀ ਉਹੀ ਤੈਅ ਕਰਨਗੇ। ਰਾਤ ਨੂੰ ਦੋ ਸਕਰੀਨਸ਼ਾਟ ਲੱਭੇ। ਦੋਵਾਂ ਤੋਂ ਸਾਬਤ ਹੁੰਦਾ ਹੈ ਕਿ ਸੁਝਾਅ ਤੁਹਾਡਾ ਸੀ। ਸਾਰਿਆਂ ਨੂੰ ਈਮੇਲ ਲਿਖਦਿਆਂ ਸਮਝ ਆਈ ਕਿ ਦੂਜਾ ਕਿਉਂ ਚੁਣਿਆ। ਉਸ ਵਿਚ ਅਫ਼ਸਰ ਦਾ ਜਵਾਬ ਪੜ੍ਹ ਕੇ ਲੋਕ ਉਹਨਾਂ ’ਤੇ ਹੱਸਣਗੇ।
@@ -69,7 +69,7 @@ today ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ ਆਪ ਨੂੰ �
 @ warn | ਨਵੀਂ ਸਾਥਣ ਪੁੱਛਦੀ ਹੈ ਕਿ ਤੁਸੀਂ ਹਰ ਬਦਲਾਅ ਲਿਖਤੀ ਕਿਉਂ ਲੈਂਦੇ ਹੋ। ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਉਹ ਵੀ ਸੰਭਲ ਕੇ ਰਹੇ। | ਅਫ਼ਸਰ ਦਾ ਮਜ਼ਾਕ ਬਣਾਏ ਬਿਨਾਂ ਕਿਵੇਂ ਸਮਝਾਓਗੇ ਕਿ ਤਰੀਕ ਵਾਲੀ ਕਾਪੀ ਕਿਸ ਕੰਮ ਆਉਂਦੀ ਹੈ?
 - hint | “ਛੇਤੀ ਸਮਝ ਜਾਵੇਂਗੀ। ਹਰ ਚੀਜ਼ ਦੀ ਕਾਪੀ ਰੱਖੀਂ।” | ਸਾਵਧਾਨੀ ਤਾਂ ਦੱਸ ਦਿੱਤੀ। ਕਿਹੜੀ ਗੱਲ ਦਾ ਖ਼ਤਰਾ ਹੈ, ਇਹਦਾ ਅੰਦਾਜ਼ਾ ਹੁਣ ਉਹਨੂੰ ਆਪ ਲਾਉਣਾ ਪਵੇਗਾ।
 - laugh | “ਕਾਪੀ ਰੱਖੀਂ। ਉਹਨਾਂ ਦਾ ਉਹ ਜਵਾਬ ਵਿਖਾਵਾਂ ਜੀਹਨੂੰ ਪੜ੍ਹ ਕੇ ਸਾਰੇ ਹੱਸ ਪੈਣ?” | ਸਾਵਧਾਨੀ ਦੇ ਨਾਲ ਪਹਿਲੇ ਹੀ ਦਿਨ ਉਹਨੂੰ ਆਪਣੇ ਝਗੜੇ ਵਿਚ ਵੀ ਖਿੱਚ ਰਹੇ ਹੋ।
-+ reason | “ਮੇਰੇ ਕੰਮ ਦਾ ਸਿਹਰਾ ਕਿਸੇ ਹੋਰ ਨੂੰ ਮਿਲਿਆ ਸੀ। ਤਰੀਕ ਵਾਲੇ ਸੁਨੇਹੇ ਨਾਲ ਇਤਰਾਜ਼ ਕਰਨਾ ਸੌਖਾ ਹੋਇਆ।” | ਉਹਨੂੰ ਘਟਨਾ ਤੇ ਮਦਦ ਦਾ ਤਰੀਕਾ ਦੋਵੇਂ ਪਤਾ ਲੱਗੇ। ਬਿਨਾਂ ਧਿਰ ਬਣਿਆਂ ਉਹ ਇਹਨੂੰ ਵਰਤ ਸਕਦੀ ਹੈ।
++ reason | “ਤਰੀਕ ਤੋਂ ਵਿਖਾ ਸਕਿਆ ਕਿ ਸੁਝਾਅ ਮੇਰਾ ਸੀ।” | ਉਹਨੂੰ ਘਟਨਾ ਤੇ ਮਦਦ ਦਾ ਤਰੀਕਾ ਦੋਵੇਂ ਪਤਾ ਲੱਗੇ। ਬਿਨਾਂ ਧਿਰ ਬਣਿਆਂ ਉਹ ਇਹਨੂੰ ਵਰਤ ਸਕਦੀ ਹੈ।
 `),
     child:story(`
 # My name is under the paint
@@ -174,7 +174,7 @@ today ਕੋਈ ਦੋਸਤ ਬਦਲਾ ਲੈਣ ਦੀ ਪੇਸ਼ਕਸ਼
 scene It’s your third Saturday driving Dad to see Mum. Your brother has cancelled his turn again. Dad puts him on speaker. “I knew you’d sort it.” You’re tired of being taken for granted. You could tell Dad where your brother spent last Saturday. You’ve been saving it up.
 read In the opening of Japji Sahib, Guru Nanak Dev Ji describes the One as Nirbhau, without fear, and Nirvair, without enmity. In their light I can notice two different reasons I want Dad to hear this call. I’m afraid nothing will change if I speak to my brother alone. I also want Dad to be as disappointed in him as I am.
 ? passenger | Dad needs to know who’s taking him next week. You’re working that day. | What can you say on speaker that gives Dad the facts he needs without asking him to take sides?
-+ rota | “I’ve done three Saturdays. I’m working next week. Can you take Dad or arrange a lift today?” | Dad hears the gap in the plan and who’s being asked to fill it. You’ve said the hard part out loud.
++ rota | “I’m on shift next Saturday. Can you take Dad?” | Dad hears the gap in the plan and who’s being asked to fill it. You’ve said the hard part out loud.
 - spare | “Don’t worry, Dad. I’ll work it out with him later.” | You want Dad to enjoy today’s visit. He still expects a lift and only you know there’s no plan.
 - reason | “Dad deserves to know what you were doing when you let him down last week.” | It matters that Dad knows the lifts have fallen through. This asks him to judge your brother’s priorities while next Saturday is still open.
 ? silence | Your brother goes quiet, then says, “So now you’ve made me look bad in front of Dad.” | Which part of the conversation still belongs to all three of you?
@@ -190,7 +190,7 @@ today Before bringing someone else into a dispute, ask what they need to know an
 scene आज लगातार तीसरे शनिवार आप पापा को माँ से मिलाने ले जा रहे हैं। भाई ने फिर अपनी बारी पर मना कर दिया। पापा ने फ़ोन स्पीकर पर रख दिया। भाई बोला, “मुझे पता था तुम सँभाल लोगे।” हर बार आप ही क्यों? आज पापा को बता दें कि पिछले शनिवार भाई कहाँ गया था? मन में ये बात कब से दबा रखी है।
 read जपुजी साहिब की शुरुआत में गुरु नानक देव जी उस एक को निरभउ, निरवैर कहते हैं। जिसे न डर है, न किसी से बैर। दोनों बातों की रोशनी में मुझे दो वजहें दिखती हैं कि मैं क्यों चाहता हूँ पापा ये बात सुनें। डर है कि भाई से अकेले में कहा तो फिर कुछ नहीं बदलेगा। और मन है कि पापा भी उससे उतने ही निराश हों जितना मैं हूँ।
 ? passenger | पापा को पता होना चाहिए कि अगले हफ़्ते उनके साथ कौन जाएगा। उस दिन आपकी ड्यूटी है। | स्पीकर पर क्या कहें कि पापा को ज़रूरी बात पता चले और उन्हें किसी का पक्ष न लेना पड़े?
-+ rota | “तीन शनिवार मैं ले गया। अगले हफ़्ते मेरी ड्यूटी है। तुम ले जाओगे या आज ही किसी और से पूछ लोगे?” | पापा ने सुन लिया कि इंतज़ाम बाक़ी है और किससे पूछा जा रहा है। जो कहना मुश्किल था वो आपने कह दिया।
++ rota | “अगले शनिवार मेरी ड्यूटी है। तुम पापा को ले जाओगे?” | पापा ने सुन लिया कि इंतज़ाम बाक़ी है और किससे पूछा जा रहा है। जो कहना मुश्किल था वो आपने कह दिया।
 - spare | “पापा, आप फ़िक्र मत करो। मैं बाद में भाई से बात करके देख लूँगा।” | आप चाहते हैं आज पापा माँ से ख़ुशी से मिलें। उन्हें अब भी लगता है कि सब तय है। बस आप जानते हैं कि ऐसा नहीं है।
 - reason | “पापा को भी तो पता चले पिछले हफ़्ते उन्हें छोड़कर तुम कहाँ गए थे।” | पापा को पता होना चाहिए कि भाई ने कई बार मना किया। यहाँ उनसे भाई के फ़ैसलों पर राय माँगी जा रही है। अगला शनिवार अब भी ख़ाली है।
 ? silence | भाई चुप हो गया। फिर बोला, “तो अब पापा के सामने मुझे बुरा बना दिया।” | कौन सी बात अभी भी आप तीनों की है?
@@ -206,7 +206,7 @@ today झगड़े में किसी तीसरे को शामि
 scene ਅੱਜ ਲਗਾਤਾਰ ਤੀਜੇ ਸ਼ਨਿੱਚਰਵਾਰ ਤੁਸੀਂ ਪਾਪਾ ਨੂੰ ਮਾਂ ਨਾਲ ਮਿਲਾਉਣ ਲੈ ਕੇ ਜਾ ਰਹੇ ਹੋ। ਭਰਾ ਨੇ ਆਪਣੀ ਵਾਰੀ ਫੇਰ ਨਾਂਹ ਕਰ ਦਿੱਤੀ। ਪਾਪਾ ਨੇ ਫ਼ੋਨ ਸਪੀਕਰ ’ਤੇ ਲਾ ਲਿਆ। ਭਰਾ ਆਖਦਾ, “ਮੈਨੂੰ ਪਤਾ ਸੀ ਤੂੰ ਸਾਂਭ ਲਏਂਗਾ।” ਹਰ ਵਾਰ ਤੁਸੀਂ ਹੀ ਕਿਉਂ? ਅੱਜ ਪਾਪਾ ਨੂੰ ਦੱਸ ਦਿਓ ਕਿ ਪਿਛਲੇ ਸ਼ਨਿੱਚਰਵਾਰ ਭਰਾ ਕਿੱਥੇ ਗਿਆ ਸੀ? ਮਨ ਵਿਚ ਕਦੋਂ ਦੀ ਗੱਲ ਦੱਬੀ ਪਈ ਹੈ।
 read ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਸ਼ੁਰੂ ਵਿਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਇਕ ਨੂੰ ਨਿਰਭਉ, ਨਿਰਵੈਰੁ ਆਖਦੇ ਹਨ। ਜਿਸ ਨੂੰ ਨਾ ਡਰ ਹੈ, ਨਾ ਕਿਸੇ ਨਾਲ ਵੈਰ। ਦੋਵੇਂ ਗੱਲਾਂ ਦੀ ਰੌਸ਼ਨੀ ਵਿਚ ਮੈਨੂੰ ਦੋ ਕਾਰਨ ਦਿੱਸਦੇ ਨੇ ਕਿ ਮੈਂ ਕਿਉਂ ਚਾਹੁੰਦਾ ਹਾਂ ਪਾਪਾ ਇਹ ਗੱਲ ਸੁਣਨ। ਡਰ ਹੈ ਕਿ ਇਕੱਲੇ ਭਰਾ ਨੂੰ ਆਖਿਆਂ ਫੇਰ ਕੁਝ ਨਹੀਂ ਬਦਲਣਾ। ਤੇ ਜੀਅ ਕਰਦਾ ਹੈ ਕਿ ਪਾਪਾ ਵੀ ਉਹਤੋਂ ਓਨੇ ਹੀ ਨਿਰਾਸ਼ ਹੋਣ ਜਿੰਨਾ ਮੈਂ ਹਾਂ।
 ? passenger | ਪਾਪਾ ਨੂੰ ਪਤਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ਕਿ ਅਗਲੇ ਹਫ਼ਤੇ ਉਹਨਾਂ ਨਾਲ ਕੌਣ ਜਾਊ। ਓਦਣ ਤੁਹਾਡੀ ਡਿਊਟੀ ਹੈ। | ਸਪੀਕਰ ’ਤੇ ਕੀ ਕਹੋਗੇ ਕਿ ਪਾਪਾ ਨੂੰ ਜ਼ਰੂਰੀ ਗੱਲ ਪਤਾ ਲੱਗੇ ਤੇ ਕਿਸੇ ਦਾ ਪੱਖ ਨਾ ਲੈਣਾ ਪਵੇ?
-+ rota | “ਤਿੰਨ ਸ਼ਨਿੱਚਰਵਾਰ ਮੈਂ ਲੈ ਕੇ ਗਿਆ। ਅਗਲੇ ਹਫ਼ਤੇ ਮੇਰੀ ਡਿਊਟੀ ਹੈ। ਤੂੰ ਲੈ ਜਾਏਂਗਾ ਜਾਂ ਅੱਜ ਹੀ ਕਿਸੇ ਹੋਰ ਨੂੰ ਪੁੱਛ ਲਏਂਗਾ?” | ਪਾਪਾ ਨੇ ਸੁਣ ਲਿਆ ਕਿ ਇੰਤਜ਼ਾਮ ਰਹਿੰਦਾ ਹੈ ਤੇ ਕੀਹਨੂੰ ਪੁੱਛਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਜਿਹੜੀ ਗੱਲ ਕਹਿਣੀ ਔਖੀ ਸੀ ਉਹ ਕਹਿ ਦਿੱਤੀ।
++ rota | “ਅਗਲੇ ਸ਼ਨਿੱਚਰਵਾਰ ਮੇਰੀ ਡਿਊਟੀ ਹੈ। ਤੂੰ ਪਾਪਾ ਨੂੰ ਲੈ ਜਾਏਂਗਾ?” | ਪਾਪਾ ਨੇ ਸੁਣ ਲਿਆ ਕਿ ਇੰਤਜ਼ਾਮ ਰਹਿੰਦਾ ਹੈ ਤੇ ਕੀਹਨੂੰ ਪੁੱਛਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਜਿਹੜੀ ਗੱਲ ਕਹਿਣੀ ਔਖੀ ਸੀ ਉਹ ਕਹਿ ਦਿੱਤੀ।
 - spare | “ਪਾਪਾ ਤੁਸੀਂ ਫ਼ਿਕਰ ਨਾ ਕਰੋ। ਮੈਂ ਮਗਰੋਂ ਭਰਾ ਨਾਲ ਗੱਲ ਕਰ ਕੇ ਵੇਖ ਲਊਂ।” | ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਅੱਜ ਪਾਪਾ ਮਾਂ ਨੂੰ ਚਾਅ ਨਾਲ ਮਿਲਣ। ਉਹਨਾਂ ਨੂੰ ਅਜੇ ਵੀ ਲੱਗਦਾ ਸਾਰਾ ਕੁਝ ਤੈਅ ਹੈ। ਬੱਸ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਨਹੀਂ ਹੈ।
 - reason | “ਪਾਪਾ ਨੂੰ ਵੀ ਪਤਾ ਲੱਗੇ ਪਿਛਲੇ ਹਫ਼ਤੇ ਉਹਨਾਂ ਨੂੰ ਛੱਡ ਕੇ ਤੂੰ ਕਿੱਥੇ ਗਿਆ ਸੈਂ।” | ਪਾਪਾ ਨੂੰ ਪਤਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ਕਿ ਭਰਾ ਨੇ ਕਈ ਵਾਰ ਨਾਂਹ ਕੀਤੀ। ਇੱਥੇ ਉਹਨਾਂ ਤੋਂ ਭਰਾ ਦੇ ਫ਼ੈਸਲਿਆਂ ’ਤੇ ਰਾਏ ਮੰਗੀ ਜਾ ਰਹੀ ਹੈ। ਅਗਲਾ ਸ਼ਨਿੱਚਰਵਾਰ ਅਜੇ ਵੀ ਖ਼ਾਲੀ ਹੈ।
 ? silence | ਭਰਾ ਚੁੱਪ ਹੋ ਗਿਆ। ਫੇਰ ਕਹਿੰਦਾ, “ਲੈ ਹੁਣ ਪਾਪਾ ਅੱਗੇ ਮੈਨੂੰ ਭੈੜਾ ਬਣਾ ਦਿੱਤਾ।” | ਕਿਹੜੀ ਗੱਲ ਅਜੇ ਵੀ ਤੁਹਾਡੇ ਤਿੰਨਾਂ ਦੀ ਹੈ?

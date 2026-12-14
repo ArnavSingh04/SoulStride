@@ -197,7 +197,7 @@ read In Guru Nanak Dev Ji’s image of a yogi, trust becomes the staff to lean o
 ? lunch | You do need help with the next booking. | How could you help Dad see what each of you does and ask Simran to share the calls?
 - hand | “Dad, you’re right. Simran’s the one to go to. Can you book this one too?” | That might free up a lunch break. No one at the table has heard yet what a booking takes.
 - count | “I made all those calls. Simran, you just drove. Could you take the calls this time?” | The time on hold comes into view. Listen to what the word “just” does to her Friday.
-+ name | “Simran, you’ve done all those drives. I’m losing whole lunch breaks on the phone. Can we share the calls?” | Dad can see how the two jobs fit together. Simran has a real request to answer.
++ name | “Simran, you drive. I book. Could we take turns on the phone?” | Dad can see how the two jobs fit together. Simran has a real request to answer.
 ? swap | Simran says, “Friday’s my day off. They only take bookings from twelve to one. That’s when I’m driving Dad.” You could drive this Friday. | What could you try so neither of you has to keep losing the same time?
 + trade | “Could you ring this Friday if I drive? Let’s see how that works.” | Once you hear what fills her Friday, a swap becomes possible. Both of you get to say how it went.
 - usual | “Keep your Fridays as they are. I’ll make it work over lunch.” | That protects her from another task. Your own limit has slipped out of the conversation again.
@@ -218,7 +218,7 @@ read गुरु नानक देव जी जोगी की लाठी
 ? lunch | इस बार आपको सचमुच किसी का हाथ चाहिए। | पापा को दोनों का काम कैसे दिखे और सिमरन से फ़ोन बाँटने की बात भी हो?
 - hand | “पापा, आपने ठीक कहा। सिमरन है न। अगली बार का समय भी तुम ही ले लोगी?” | शायद दोपहर में फ़ुरसत मिल जाए। लेकिन एक बार समय लेने में क्या लगता है, यह अभी किसी को पता नहीं चला।
 - count | “इतने फ़ोन मैंने किए। सिमरन, तुमने तो बस गाड़ी चलाई। इस बार फ़ोन भी कर लोगी?” | फ़ोन पर बिताया समय तो दिख गया। ज़रा सुनिए, उस “बस” ने सिमरन के शुक्रवार को कितना छोटा कर दिया।
-+ name | “सिमरन, हर बार गाड़ी तुम चलाती हो। मेरे खाने का पूरा वक़्त फ़ोन पर निकल जाता है। क्या फ़ोन बारी-बारी से कर लें?” | पापा को दिख सकता है कि दोनों काम कैसे जुड़े हैं। सिमरन को भी पता है आप उससे क्या मदद माँग रहे हैं।
++ name | “सिमरन, तुम ले जाती हो, मैं समय लेता हूँ। फ़ोन बारी से करें?” | पापा को दिख सकता है कि दोनों काम कैसे जुड़े हैं। सिमरन को भी पता है आप उससे क्या मदद माँग रहे हैं।
 ? swap | सिमरन बोली, “शुक्रवार को ही मेरी छुट्टी होती है। बुकिंग के लिए बारह से एक के बीच फ़ोन करना होता है। तब मैं पापा को ले जा रही होती हूँ।” इस शुक्रवार आप गाड़ी ले जा सकते हैं। | क्या आज़माएँ कि हर बार एक ही तरह से दोनों का वक़्त न फँसे?
 + trade | “इस शुक्रवार पापा को मैं ले जाऊँ तो तुम फ़ोन कर लोगी? एक बार करके देखें?” | उसकी बात सुनने से काम बदलकर देखने की सूरत निकली। बाद में दोनों बता पाएँगे कि कैसा रहा।
 - usual | “शुक्रवार का काम तुम ही रखो। फ़ोन का काम मेरे लंच में हो जाएगा।” | बहन पर एक और काम नहीं आया। आपकी अपनी मुश्किल फिर बात से बाहर रह गई।
@@ -239,7 +239,7 @@ read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀ ਦੇ ਡੰਡੇ
 ? lunch | ਐਤਕੀਂ ਤੁਹਾਨੂੰ ਸੱਚਮੁੱਚ ਕਿਸੇ ਦੇ ਹੱਥ ਵਟਾਉਣ ਦੀ ਲੋੜ ਹੈ। | ਪਾਪਾ ਨੂੰ ਦੋਵਾਂ ਦਾ ਕੰਮ ਕਿਵੇਂ ਦਿਸੇ ਤੇ ਸਿਮਰਨ ਨਾਲ ਫ਼ੋਨ ਵੰਡਣ ਦੀ ਗੱਲ ਵੀ ਹੋਵੇ?
 - hand | “ਪਾਪਾ, ਤੁਸੀਂ ਠੀਕ ਆਖਿਆ। ਸਿਮਰਨ ਹੈ ਤਾਂ ਸਹੀ। ਅਗਲੀ ਵਾਰ ਲਈ ਸਮਾਂ ਵੀ ਤੂੰ ਈ ਲੈ ਲਵੇਂਗੀ?” | ਸ਼ਾਇਦ ਦੁਪਹਿਰੇ ਵਿਹਲ ਮਿਲ ਜਾਵੇ। ਪਰ ਇਕ ਵਾਰੀ ਸਮਾਂ ਲੈਣ ਵਿਚ ਕੀ ਕੁਝ ਲੱਗਦਾ ਹੈ, ਹਾਲੇ ਕਿਸੇ ਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਾ।
 - count | “ਏਨੇ ਫ਼ੋਨ ਮੈਂ ਕੀਤੇ। ਸਿਮਰਨ, ਤੂੰ ਤਾਂ ਬੱਸ ਗੱਡੀ ਚਲਾਈ। ਐਤਕੀਂ ਫ਼ੋਨ ਵੀ ਕਰ ਲਵੇਂਗੀ?” | ਫ਼ੋਨ ਉੱਤੇ ਲੱਗਾ ਸਮਾਂ ਤਾਂ ਦਿੱਸ ਪਿਆ। ਜ਼ਰਾ ਸੁਣੋ, ਉਸ “ਬੱਸ” ਨੇ ਸਿਮਰਨ ਦਾ ਸ਼ੁੱਕਰਵਾਰ ਕਿੰਨਾ ਛੋਟਾ ਕਰ ਦਿੱਤਾ।
-+ name | “ਸਿਮਰਨ, ਹਰ ਵਾਰ ਗੱਡੀ ਤੂੰ ਚਲਾਉਂਦੀ ਏਂ। ਮੇਰਾ ਰੋਟੀ ਖਾਣ ਦਾ ਸਾਰਾ ਵੇਲਾ ਫ਼ੋਨ ਉੱਤੇ ਲੰਘ ਜਾਂਦਾ ਹੈ। ਆਪਾਂ ਵਾਰੋ-ਵਾਰੀ ਫ਼ੋਨ ਕਰ ਲਈਏ?” | ਪਾਪਾ ਨੂੰ ਦਿੱਸ ਸਕਦਾ ਹੈ ਕਿ ਦੋਵੇਂ ਕੰਮ ਕਿਵੇਂ ਜੁੜੇ ਹਨ। ਸਿਮਰਨ ਨੂੰ ਵੀ ਪਤਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀ ਮਦਦ ਮੰਗਦੇ ਹੋ।
++ name | “ਸਿਮਰਨ, ਤੂੰ ਲੈ ਜਾਂਦੀ ਏਂ, ਮੈਂ ਸਮਾਂ ਲੈਂਦਾ ਹਾਂ। ਫ਼ੋਨ ਵਾਰੀ ਸਿਰ ਕਰੀਏ?” | ਪਾਪਾ ਨੂੰ ਦਿੱਸ ਸਕਦਾ ਹੈ ਕਿ ਦੋਵੇਂ ਕੰਮ ਕਿਵੇਂ ਜੁੜੇ ਹਨ। ਸਿਮਰਨ ਨੂੰ ਵੀ ਪਤਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀ ਮਦਦ ਮੰਗਦੇ ਹੋ।
 ? swap | ਸਿਮਰਨ ਕਹਿੰਦੀ ਹੈ, “ਮੈਨੂੰ ਛੁੱਟੀ ਸਿਰਫ਼ ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਮਿਲਦੀ ਏ। ਬੁਕਿੰਗ ਲਈ ਬਾਰਾਂ ਤੋਂ ਇਕ ਵਜੇ ਤਕ ਫ਼ੋਨ ਕਰਨਾ ਪੈਂਦਾ ਏ। ਉਦੋਂ ਤਾਂ ਮੈਂ ਪਾਪਾ ਨੂੰ ਲੈ ਕੇ ਜਾ ਰਹੀ ਹੁੰਦੀ ਹਾਂ।” ਇਸ ਸ਼ੁੱਕਰਵਾਰ ਤੁਸੀਂ ਗੱਡੀ ਲੈ ਜਾ ਸਕਦੇ ਹੋ। | ਕੀ ਅਜ਼ਮਾਈਏ ਕਿ ਹਰ ਵਾਰ ਦੋਵਾਂ ਦਾ ਸਮਾਂ ਇਕੋ ਤਰ੍ਹਾਂ ਨਾ ਫਸੇ?
 + trade | “ਇਸ ਸ਼ੁੱਕਰਵਾਰ ਪਾਪਾ ਨੂੰ ਮੈਂ ਲੈ ਜਾਵਾਂ ਤਾਂ ਤੂੰ ਫ਼ੋਨ ਕਰ ਲਵੇਂਗੀ? ਇਕ ਵਾਰੀ ਕਰ ਕੇ ਵੇਖੀਏ?” | ਉਹਦੀ ਗੱਲ ਸੁਣ ਕੇ ਕੰਮ ਬਦਲ ਕੇ ਵੇਖਣ ਦਾ ਰਾਹ ਨਿਕਲਿਆ। ਮਗਰੋਂ ਦੋਵੇਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਿਵੇਂ ਰਿਹਾ।
 - usual | “ਸ਼ੁੱਕਰਵਾਰ ਦਾ ਕੰਮ ਤੂੰ ਹੀ ਰੱਖ। ਫ਼ੋਨ ਦਾ ਕੰਮ ਮੇਰੀ ਰੋਟੀ ਦੀ ਛੁੱਟੀ ਵਿਚ ਹੋ ਜਾਊ।” | ਭੈਣ ਸਿਰ ਇਕ ਹੋਰ ਕੰਮ ਨਹੀਂ ਪਿਆ। ਤੁਹਾਡੀ ਆਪਣੀ ਔਖ ਫੇਰ ਗੱਲ ਤੋਂ ਬਾਹਰ ਰਹਿ ਗਈ।
