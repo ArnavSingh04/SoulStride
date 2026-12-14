@@ -1,0 +1,274 @@
+{
+  "12": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=12",
+    "projectionSha256": "dd1a711896c769f5dafa531e417330faa05c6945ed13c230e9319bb81b2c7cba",
+    "referenceCount": 41,
+    "ourCount": 41,
+    "agreed": 39,
+    "exceptions": [
+      [
+        23,
+        23,
+        [
+          "sg.12.EJU3"
+        ],
+        "replace"
+      ],
+      [
+        41,
+        41,
+        [
+          "sg.12.8GAV"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "13": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=13",
+    "projectionSha256": "89aa24b62a41e828f29ee3f0fc766e8fa5e3a0727967e6fac60559ffa83e85f2",
+    "referenceCount": 37,
+    "ourCount": 35,
+    "agreed": 34,
+    "exceptions": [
+      [
+        1,
+        1,
+        [],
+        "delete"
+      ],
+      [
+        5,
+        6,
+        [
+          "sg.13.5L8J"
+        ],
+        "resegmented"
+      ]
+    ]
+  },
+  "96": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+    "projectionSha256": "c3eb05f4dc77bd508666177e3655d576976d4e506d8eafcfbb8bcf9d5384157d",
+    "referenceCount": 34,
+    "ourCount": 34,
+    "agreed": 34,
+    "exceptions": []
+  },
+  "97": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+    "projectionSha256": "fac0866b2d05e68acd043b7062f2d1263cc84b8351e6d22223560021e8702c28",
+    "referenceCount": 44,
+    "ourCount": 44,
+    "agreed": 44,
+    "exceptions": []
+  },
+  "109": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=109",
+    "projectionSha256": "13adced7ad2a4fa1c8d49732a7e0c308ef47c9a01cf4ae9bd9a01ca94ffade36",
+    "referenceCount": 43,
+    "ourCount": 43,
+    "agreed": 42,
+    "exceptions": [
+      [
+        14,
+        14,
+        [
+          "sg.109.PA81"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "660": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=660",
+    "projectionSha256": "21e20f293a705d803b91a1164cbab173c543449236763ee77acd7b8487efed5b",
+    "referenceCount": 27,
+    "ourCount": 27,
+    "agreed": 26,
+    "exceptions": [
+      [
+        1,
+        1,
+        [
+          "sg.660.TSVV"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "661": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=661",
+    "projectionSha256": "0c83ecfb65bef1eca71b576a738f10dc8567c74ad09d7eab8fbc2d384cec7906",
+    "referenceCount": 54,
+    "ourCount": 54,
+    "agreed": 53,
+    "exceptions": [
+      [
+        3,
+        3,
+        [
+          "sg.661.MSSL"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "721": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=721",
+    "projectionSha256": "15ab0ad0f48d52ae034aa46b15c2ab78c2244aa157e27a23d93f4bda26f6e98c",
+    "referenceCount": 29,
+    "ourCount": 29,
+    "agreed": 25,
+    "exceptions": [
+      [
+        1,
+        1,
+        [
+          "sg.721.MZ28"
+        ],
+        "replace"
+      ],
+      [
+        10,
+        10,
+        [
+          "sg.721.T1RV"
+        ],
+        "replace"
+      ],
+      [
+        13,
+        13,
+        [
+          "sg.721.SEHP"
+        ],
+        "replace"
+      ],
+      [
+        27,
+        27,
+        [
+          "sg.721.VCLJ"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "722": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=722",
+    "projectionSha256": "006c6ca2487075ea89da80bfb2866c84cef42bc2589232f3f0d6ec006e9643d8",
+    "referenceCount": 38,
+    "ourCount": 38,
+    "agreed": 38,
+    "exceptions": []
+  },
+  "730": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=730",
+    "projectionSha256": "364b4674d5b18facfb2855c0cc1d33c7c8da79c3ff5e3ef636168fb7ef47d60b",
+    "referenceCount": 41,
+    "ourCount": 41,
+    "agreed": 40,
+    "exceptions": [
+      [
+        23,
+        23,
+        [
+          "sg.730.4B86"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "731": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=731",
+    "projectionSha256": "67c27ad243c7d74da3bf4bc832f79128aba9a724836b00a51ade9ede4ed7f6f4",
+    "referenceCount": 34,
+    "ourCount": 34,
+    "agreed": 33,
+    "exceptions": [
+      [
+        9,
+        9,
+        [
+          "sg.731.1M47"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "795": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=795",
+    "projectionSha256": "9b45b1259ba2bd60ebed025d61fbf403e28825b972d5eaa7a0ccd8abd8562477",
+    "referenceCount": 29,
+    "ourCount": 29,
+    "agreed": 29,
+    "exceptions": []
+  },
+  "917": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=917",
+    "projectionSha256": "9a1410d2874ce7778ec786a88f40954491d067165d4a58915df603a3c7113530",
+    "referenceCount": 38,
+    "ourCount": 38,
+    "agreed": 37,
+    "exceptions": [
+      [
+        1,
+        1,
+        [
+          "sg.917.LTKA"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "918": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=918",
+    "projectionSha256": "0b145df2ec3d9c2c811d1b67be2f62e3f92e42bb10343fed5ec85e757d96a2a8",
+    "referenceCount": 36,
+    "ourCount": 36,
+    "agreed": 36,
+    "exceptions": []
+  },
+  "919": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=919",
+    "projectionSha256": "d9c418209e24adee2408b3e426cc78c17733d9a8cab3ac82718c6ac8e17d7dba",
+    "referenceCount": 36,
+    "ourCount": 36,
+    "agreed": 36,
+    "exceptions": []
+  },
+  "920": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=920",
+    "projectionSha256": "cb5f22f45b179e37b2d8f5486aedf496e7f4ec3993ffce9e087f3241d0ebfc6b",
+    "referenceCount": 35,
+    "ourCount": 35,
+    "agreed": 34,
+    "exceptions": [
+      [
+        14,
+        14,
+        [
+          "sg.920.EF4C"
+        ],
+        "replace"
+      ]
+    ]
+  },
+  "921": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=921",
+    "projectionSha256": "a1e7439ac95e294b1bda681451914898d2e645e36eaddc7a048c3ff98aa07ecf",
+    "referenceCount": 33,
+    "ourCount": 33,
+    "agreed": 33,
+    "exceptions": []
+  },
+  "922": {
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=922",
+    "projectionSha256": "d43e8fda9a828e7fdce694c193aceeb455b38eacdaf1e25ef203c734bb2fcaf7",
+    "referenceCount": 32,
+    "ourCount": 32,
+    "agreed": 32,
+    "exceptions": []
+  }
+}

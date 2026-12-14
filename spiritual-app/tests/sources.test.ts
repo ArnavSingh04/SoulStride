@@ -59,6 +59,8 @@ test('published source files are exactly the reviewed projection',()=>{
     hash.update(readFileSync('sources/data/'+name+'.json','utf8').replace(/\r\n/g,'\n'));
   }
   assert.equal(hash.digest('hex'),'5d53634c2fb4e2d0b7785088c841217158e3d17520ce8262958f6cef4756f55f');
+  const extra=readFileSync('sources/data/restored.json','utf8').replace(/\r\n/g,'\n');
+  assert.equal(createHash('sha256').update(extra).digest('hex'),'1397f8976522b2a3046a73276438a35affa04d3f0996301f5dc61b68fd8bd819');
 });
 
 test('all 1430 Angs have unique ordered occurrences and known, eligible sources',()=>{
@@ -124,7 +126,10 @@ test('four complete paaths resolve by ID and retain mixed-source provenance',()=
 test('the public output excludes pending sources and carries the measured coverage gaps',()=>{
   const publishable=rights.assets.filter(a=>a.review==='verified'
     && a.status.slice(0,5).every(x=>x==='allowed'));
-  assert.deepEqual(publishable.map(a=>a.id),['SSA2','DGDG','gurmukhi-utils-3.2.2-output','macauliffe-1909-1']);
+  assert.deepEqual(publishable.map(a=>a.id),['SSA2','DGDG','NTHB','gurmukhi-utils-3.2.2-output','macauliffe-1909-1']);
+  const nthb=publishable.find(asset=>asset.id==='NTHB')!;
+  assert.match(nthb.credit,/ARDS positions 11–27/);
+  assert.equal(nthb.status[5],'unknown');
   const report=JSON.parse(readFileSync('sources/coverage.json','utf8'));
   assert.equal(Object.keys(report.angs).length,1430);
   assert.deepEqual(report.totals,[60555,60515,60425,1,0,0,55141,7989]);
@@ -133,6 +138,15 @@ test('the public output excludes pending sources and carries the measured covera
     assert.equal(witness[n].ourCount,getAng(n).length);
     assert.equal(witness[n].referenceCount,witness[n].agreed+witness[n].exceptions.length);
   }
+  const prayerWitness=JSON.parse(readFileSync('sources/prayer-witness.json','utf8'));
+  const counts=[0,0,0];
+  for(const n of [12,13,96,97,109,660,661,721,722,730,731,795,917,918,919,920,921,922]){
+    const {ourCount,referenceCount,exceptions,agreed}=prayerWitness[n];
+    assert.equal(ourCount,getAng(n).length,n.toString());
+    assert.equal(referenceCount,agreed+exceptions.reduce((sum:number,[a,b]:number[])=>sum+b-a+1,0));
+    counts[0]+=agreed;counts[1]+=referenceCount;counts[2]+=ourCount;
+  }
+  assert.deepEqual(counts,[645,661,659]);
 });
 
 test('reader opens the exact occurrence across Angs, scripts and common Roman spellings',()=>{

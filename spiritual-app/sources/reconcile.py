@@ -5,6 +5,7 @@ from collections import Counter
 import difflib
 from html.parser import HTMLParser
 import json
+from pathlib import Path
 import re
 import urllib.request
 
@@ -12,7 +13,10 @@ from import_reader import INPUT, ROOT, TARGET, compact, digest, validate
 
 LEGACY = ROOT.parent / 'data'
 SAMPLES = [1, 6, 7, 10, 100, 219, 262, 278, 495, 1336, 1337, 1377, 1378, 1430]
-TITLES = {'JAPJ':'japji', 'JAAP':'jaap', 'SKMI':'sukhmani', 'RHRS':'rehraas'}
+PRAYER_SAMPLES = [12, 13, 96, 97, 109, 660, 661, 721, 722, 730, 731, 795, 917, 918, 919, 920, 921, 922]
+TITLES = {'JAPJ':'japji sahib', 'JAAP':'jaap sahib', 'SKMI':'sukhmani sahib', 'RHRS':'rehraas sahib',
+          'ANND':'anand sahib', 'ARDS':'ardaas', 'BNCP':'chaupai sahib', 'SHZR':'shabad hazare',
+          'SHLA':'sohila sahib', 'TPSS':'tav prasad savaiye'}
 
 
 def read(path: Path):
@@ -86,7 +90,7 @@ def compare_prayers(family):
     summary={}
     mapping={}
     for key, title in TITLES.items():
-        old=files[title+' sahib.html']
+        old=files[title+'.html']
         new=[corpus[i] for i in family['sequences'][key]]
         by_raw={row[1]:(i+1,row) for i,row in enumerate(new)}
         checks=[]
@@ -109,6 +113,8 @@ def compare_prayers(family):
 
 
 def run(args):
+    pages=PRAYER_SAMPLES if args.prayer_witness else SAMPLES
+    witness=ROOT/('prayer-witness.json' if args.prayer_witness else 'witness.json')
     old=read(LEGACY/'sggs.json')
     validate([a['pageNumber'] for a in old]==list(range(1,1431)), 'Legacy Ang set changed')
     coverage={}
@@ -125,9 +131,12 @@ def run(args):
             agreed=sum(b-a+1 for a,b,_,state in anchors if state in ('match','resegmented'))
             coverage[ang]=[len(lines),sum(bool(r[9]) for r in lines),sum(bool(r[10]) for r in lines),
                            int(ang==6),0,0,len(legacy),agreed]
-            if ang in SAMPLES and (args.fetch or args.cached):
+            if ang in pages and (args.fetch or args.cached):
                 samples[ang]=compare_sample(ang,lines,args.fetch)
     family=read(TARGET/'family.json')
+    extra=read(TARGET/'restored.json')
+    family['lines']+='\n'+extra['lines']
+    family['sequences'].update(extra['sequences'])
     prayer_summary,prayer_refs=compare_prayers(family)
     totals=[sum(col) for col in zip(*coverage.values())]
     validate(totals[:3]==[60555,60515,60425] and len(coverage)==1430,'Reader coverage changed')
@@ -142,19 +151,21 @@ def run(args):
         # Only anonymous coverage, locations and digests are committed.
         (ROOT/'coverage.json').write_bytes((compact(report)+'\n').encode())
         if samples:
-            (ROOT/'witness.json').write_bytes((json.dumps(samples,indent=2)+'\n').encode())
+            witness.write_bytes((json.dumps(samples,indent=2)+'\n').encode())
         target=ROOT/'.reports'
         target.mkdir(exist_ok=True)
         (target/'legacy-map.json').write_text(compact({'angs':legacy_refs,'prayers':prayer_refs}),encoding='utf8')
     else:
         validate(compact(report)==(ROOT/'coverage.json').read_text('utf-8').strip(),'Coverage changed')
         if samples:
-            validate(compact(samples)==compact(read(ROOT/'witness.json')), 'Recheck changed witness')
+            validate(compact(samples)==compact(read(witness)), 'Recheck changed witness')
 
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--write',action='store_true',help='Write summary and detailed private maps')
+    cli.add_argument('--prayer-witness',action='store_true',
+                     help='For --fetch or --cached use the separate restored-prayer Ang sample')
     group=cli.add_mutually_exclusive_group()
     group.add_argument('--fetch',action='store_true',help='Compare selected live SriGranth references')
     group.add_argument('--cached',action='store_true',help='Compare local reference snapshots')

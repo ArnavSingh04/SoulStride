@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "use": "Free private SoulStride preview and the separate public code repository. No paid release presumed.",
   "columns": [
     "comparison",
@@ -29,6 +29,22 @@
       "id": "DGDG",
       "credit": "Historical Gurmukhi and factual locations, Sri Dasam Granth via Shabad OS, source label Das Granthi",
       "evidence": "https://github.com/shabados/database#sri-dasam-granth",
+      "status": [
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "allowed",
+        "unknown"
+      ],
+      "review": "verified"
+    },
+    {
+      "id": "NTHB",
+      "credit": "Traditional Panthic Ardas, ARDS positions 11–27 only. Shabad OS 5.0.0-next.0 primary asset NTHB, Nitnem Te Hor Baniaa(n), SGPC, Sri Amritsar, May 2017.",
+      "evidence": "https://github.com/shabados/database#gurbani-and-panthic-compositions",
+      "bibliography": "https://github.com/shabados/database#sri-dasam-granth",
+      "scope": "Historical prayer text under the Shabad OS primary text notice. No edition layout, scans, modern annotations, translations or blanket rights to the 2017 book. Preserve petition space and source wording.",
       "status": [
         "allowed",
         "allowed",

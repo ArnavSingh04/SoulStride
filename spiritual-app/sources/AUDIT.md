@@ -1,6 +1,31 @@
-# Reader audit · 13 December 2026
+# Reader audit · 14 December 2026
 
-## Release decision
+## Six restored prayer sequences
+
+The archive in `data/prayers.json` contains ten named files. The old migration mapped nine and omitted Sukhmani. Book selection and the hosted catalogue could affect what any one reader saw. No migration or database write was used. The offline importer reads the pinned SQLite database in read-only mode. The SHA-256 of the npm archive, SQLite file and converter are checked before use. The upstream [text notice](https://github.com/shabados/database#gurbani-and-panthic-compositions) is also present in the pinned npm README, SHA-256 `cacf8c7e24899b1202170b6fceedd4547fe4b09c78711f016cc7c4ee8613f795`.
+
+The original family and 29 page assets retain the digest below. [The supplement](data/restored.json) has SHA-256 `1397f8976522b2a3046a73276438a35affa04d3f0996301f5dc61b68fd8bd819`. It adds 540 ordered links, reuses 137 Rehras rows and supplies 403 additional offline occurrences. The aggregate digest in importer output now covers family, supplement and the 29 pages, in that order. It is `017900c8f7a4511bc08dc64d18fdca2d9c3cdee9db94a1c58c4c27b234040e61` with LF endings. The hashes and scope of SGGS content served to old clients and the Guide remain unchanged.
+
+Every sequence has an ordered ID digest, including distinct occurrences with the same words. Every ID resolves to a single checked primary asset. [Reconciliation](coverage.json) compares the old raw ID and exact Gurmukhi per occurrence. Differences include spelling, punctuation and script encoding. They are recorded without changing the source.
+
+| Named sequence | Old / new | Identical | Variant | Outside | Moved |
+|---|---:|---:|---:|---:|---:|
+| Full Anand, ANND | 210 / 210 | 208 | 2 | 0 | 2 |
+| Ardas, ARDS | 27 / 27 | 20 | 7 | 0 | 0 |
+| Benti Chaupai, BNCP | 103 / 103 | 65 | 38 | 0 | 0 |
+| Shabad Hazare, SHZR | 104 / 103 | 102 | 1 | 1 | 101 |
+| Kirtan Sohila, SHLA | 54 / 54 | 51 | 3 | 0 | 2 |
+| Tav Prasad Savaiye, TPSS | 43 / 43 | 13 | 30 | 0 | 0 |
+
+* Anand and Sohila each follow their full contiguous SGGS order, title then invocation. The legacy opening pair was reversed in both. ANN6 has 41 rows, of which only 34 coincide with Anand. The app retains all 40 pauris in ANND.
+* Ardas opens with 10 DGDG rows in section VJB5 on Dasam page 119. The first pauri ends at 5RGE. The remaining 17, starting at 2HY4, are Panthic prayer text from a distinct ARDS/NTHB source. No Ang or page is supplied for those 17. Metadata credits the Shiromani Gurdwara Parbandhak Committee. The [Shabad OS bibliography](https://github.com/shabados/database#sri-dasam-granth) cites SGPC’s May 2017 *Nitnem Te Hor Baniaa(n)*. The SQLite asset record independently identifies NTHB by that title, date and publisher. The public text notice is general and does not give a separate contractual grant for NTHB. The [rights decision](rights.json) applies to the historical prayer text and factual references alone. It excludes modern translations, page design, scans and commentary. Paid use remains unreviewed.
+* [SGPC’s Punjabi Rehat Maryada, pp. 10–11](https://publication.sgpc.net/assets/publication_pdf/sewa_sargarmiyan_pdf/2026/12/__________________________________________________________________.pdf#page=11) places the occasion of the prayer before the request for forgiveness. ARDS line 23, TQAC, uses three dots here. These are preserved in all three scripts, unlike optional pause annotations. The prayer ends with Z4ZP. The app asks for no personal input.
+* Chaupai has two introductory rows from Dasam page 809 and 101 rows from 1386–88, ending at DM0Z, stanza 401. The [SGPC sequence](https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21) corroborates this ending. The importer resolves BNCP independently before confirming all links coincide with RHRS 161–263. The next Savaiya and Dohira belong to the longer reading. TPSS uses Sravag Sudh, all 43 legacy IDs in order. TPDK shares the first two only.
+* Shabad Hazare begins at [Ang 96](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96), KM4R, Mahala 5. The legacy prefixed invocation sEYVJ belongs to group 2YH, Mahala 1 on Ang 109. The edition places headings TSVV and VCLJ before their invocations AH1X and G30W on Angs 660 and 721. The repeated full invocations AH1X and S97P each retain their own ID. At URWL on Ang 795, the comparator agrees with the pinned wording over the legacy variant.
+
+The [additional comparison](prayer-witness.json) covers 18 complete Angs including adjacent material, 645 exact row matches among 661 comparator rows and 659 projected rows after ignoring whitespace. Within these prayer spans four title endings differ by a double danda, SGGS 12–13 splits 8GAV across a page break and 5L8J across a row break, and the comparator uses a private-use glyph at EF4C. The primary text retains its joiner there and its variation selector at Chaupai FZV8. Only occurrence-bound pronunciation aids are repaired. To recheck the additional witness after the pinned importer, run `py -3.12 -B sources/reconcile.py --fetch --prayer-witness`. No comparator words or modern translations are stored in the witness file.
+
+## Preview 115 release decision
 
 The preview reproduces the pinned digital edition in [README](README.md), with three documented reference corrections. Verification means an occurrence is resolved to the ordered primary source, with digest, structural checks and sample comparisons. It does not mean every word has been compared manually with a printed volume. Original text, generated script aids and the single historical English translation are distinct layers. No translation or author is inferred from an adjacent row. The reader leaves the author of Raagmala unspecified.
 
