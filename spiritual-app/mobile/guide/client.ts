@@ -142,7 +142,8 @@ export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng
     async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal,checking?:()=>void):Promise<Answer>{
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
       check(id(req.threadId)&&id(req.requestId)&&text(req.question),'question');
-      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined}:req;
+      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined,pendingQuestion:undefined}:
+        req.remember===false?req:{...req,pendingQuestion:undefined};
       const since=Date.now();
       const v=await call('/v2/guide','POST',s,safe,undefined,signal);
       check(!signal.aborted,'timeout');
@@ -201,7 +202,8 @@ export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng
     async ask(s:Session,req:GuideRequest&{scope:Scope}){
       check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
       check(id(req.threadId)&&id(req.requestId)&&text(req.question));
-      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined}:req;
+      const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined,pendingQuestion:undefined}:
+        {...req,pendingQuestion:undefined};
       return reply(await call('/v1/guide','POST',s,safe),req.question,req.scope);
     },
     async history(s:Session,threadId:string,scope:Scope):Promise<Turn[]>{

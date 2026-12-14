@@ -1,7 +1,7 @@
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {makeClient,source,type Answer,type Session} from '../mobile/guide/client';
-import {active,canDeliver,continuation,conversation,expiresIn,received,recent,starters,type Exchange} from '../mobile/guide/conversation';
+import {active,answerContext,canDeliver,continuation,conversation,expiresIn,offerFollowUp,received,recent,starters,withoutQuestion,type Exchange} from '../mobile/guide/conversation';
 
 const account:Session={subject:'10000000-0000-4000-8000-000000000001',token:'s'.repeat(43),
   expiresAt:'2100-01-01T00:00:00Z',managed:false,cloud:true};
@@ -130,4 +130,47 @@ test('a late reply needs the same visit, approval, active thread and live reques
   assert.ok(!ok(account,'first',cancelled.signal));
   const ended={...account,expiresAt:new Date(1000).toISOString()};
   assert.ok(!canDeliver(ended,ended,window,'first',signal(),1200));
+});
+
+test('a prior unanswered question is ephemeral, explicit, distinct and consumable only once',()=>{
+  const offered=offerFollowUp(conversation('one'),1234,' A difficult first question ',false);
+  const question='Could you help me with that?';
+  assert.deepEqual(answerContext(offered,question,false,1235),{});
+  assert.deepEqual(answerContext(offered,question,true,1235),{});
+  const chosen={...offered,unanswered:{...offered.unanswered!,include:true}};
+  assert.deepEqual(answerContext(chosen,question,false,1235),{pendingQuestion:'A difficult first question'});
+  for(const context of [conversation('new'),withoutQuestion(chosen),received(chosen,1250,{...exchange,uncertain:true,lines:[]})]){
+    assert.deepEqual(answerContext(context,question,false,1252),{});
+  }
+  assert.deepEqual(answerContext(chosen,question,true,1250),{});
+  assert.deepEqual(answerContext(chosen,'  A difficult first question ',false,1250),{});
+  assert.deepEqual(answerContext(chosen,question,false,1233),{});
+  assert.deepEqual(answerContext(chosen,question,false,1171234),{});
+  const again=offerFollowUp(chosen,10000,'new',false);
+  assert.equal(again.since,1234);
+  assert.equal(again.unanswered?.include,false);
+  assert.equal(offerFollowUp(chosen,10000,'new',true).unanswered,undefined);
+  assert.equal(offerFollowUp(chosen,10000,'x'.repeat(751),false).unanswered,undefined);
+  assert.equal(offerFollowUp(chosen,1171234,'new',false).unanswered,undefined);
+});
+
+test('failed answers never become personal history and a managed client strips pending text',async()=>{
+  const posts:Record<string,unknown>[]=[];
+  const client=makeClient(endpoint,async (_path,init)=>{
+    posts.push(JSON.parse(String(init?.body)));
+    return Response.json({status:'unavailable',message:'Service temporarily unavailable.',citations:[]});
+  });
+  const follow={...request,remember:false,pendingQuestion:'Previous question with no answer',recent:[]};
+  const answer=await client.send(account,follow,signal());
+  assert.ok(!answer.turn&&answer.failure==='unavailable');
+  assert.equal(posts[0].pendingQuestion,follow.pendingQuestion);
+  assert.deepEqual(posts[0].recent,[]);
+  await client.send({...account,managed:true},follow,signal());
+  assert.equal('pendingQuestion' in posts[1],false);
+  assert.equal('recent' in posts[1],false);
+  await client.send(account,{...follow,remember:true},signal());
+  await client.ask(account,follow);
+  assert.equal('pendingQuestion' in posts[2],false);
+  assert.equal('pendingQuestion' in posts[3],false);
+  assert.equal(posts.length,4);
 });

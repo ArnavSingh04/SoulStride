@@ -5,7 +5,7 @@ import type {Session,Turn} from './client';
 // Count from dispatch. An uncited control can never renew an earlier anchor.
 const lifespan=20*60*1000;
 const beforeSend=lifespan-30000;
-export type Conversation={id:string;since?:number};
+export type Conversation={id:string;since?:number;unanswered?:{question:string;include:boolean}};
 export type Exchange=Turn&{id:string;thread:string};
 export const conversation=(id:string):Conversation=>({id});
 
@@ -18,7 +18,25 @@ export function expiresIn(context:Conversation,now:number){
   if(context.since===undefined)return;
   return active(context,now)?lifespan-(now-context.since):0;
 }
+// Only the Guide's explicit unavailable result is eligible. Never use a
+// transport failure, an unverified citation, or a failed assistant message.
+// A user may choose to include the question in one new message in this visit.
+export function offerFollowUp(context:Conversation,started:number,question:string,managed:boolean):Conversation{
+  if(managed||!question.trim()||question.length>750||!active(context,started,true))return withoutQuestion(context);
+  return {id:context.id,since:context.since??started,unanswered:{question:question.trim(),include:false}};
+}
+export function withoutQuestion(context:Conversation):Conversation{
+  return context.unanswered?{id:context.id,since:context.since}:context;
+}
+export function answerContext(context:Conversation,question:string,managed:boolean,now:number){
+  const prior=context.unanswered;
+  if(!managed&&prior?.include&&active(context,now,true)&&prior.question!==question.trim()){
+    return {pendingQuestion:prior.question};
+  }
+  return {};
+}
 export function received(context:Conversation,started:number,turn:Turn):Conversation{
+  context=withoutQuestion(context);
   return context.since===undefined||!turn.uncertain&&turn.lines.length?{id:context.id,since:started}:context;
 }
 export function recent(items:Exchange[],context:Conversation,managed:boolean,now:number){

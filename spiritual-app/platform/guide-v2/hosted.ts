@@ -117,7 +117,8 @@ async function main(){
   ensure(/^[a-zA-Z0-9_-]{43}$/.test(invite),'Expected a disposable invitation file');
   const report=archive();
   const source=new Map(c.rows.map(row=>[row.id,row.original]));
-  const threads=new Map<string,{threadId:string;recent:Turn[]}>();
+  type Thread={threadId:string;recent:Turn[];pendingQuestion?:string};
+  const threads=new Map<string,Thread>();
   const started:number[]=[],allTimes:number[]=[],paidTimes:number[]=[];
   let token='',startedConsent=false,spent=0,failed=0,controlFailures=0,unresolved=0,wrongLanguage=0,abstained=0;
   async function call<T>(method:string,path:string,payload?:object){
@@ -148,9 +149,11 @@ async function main(){
       }
       ensure(current(new Date())&&spent+reserve<=ceiling,'Bounded test allowance exhausted');
       const {name,locale,question,thread}=probe;
-      const turn=(thread&&threads.get(thread))||{threadId:randomUUID(),recent:[]};
+      const turn:Thread=(thread&&threads.get(thread))||{threadId:randomUUID(),recent:[]};
       const body={requestId:randomUUID(),threadId:turn.threadId,question,locale,stage:'adult',
-        scope:'sggs',remember:false,hideOriginal:true,recent:turn.recent.slice(-3)};
+        scope:'sggs',remember:false,hideOriginal:true,recent:turn.recent.slice(-3),
+        ...(turn.pendingQuestion&&turn.pendingQuestion!==question?{pendingQuestion:turn.pendingQuestion}:{})};
+      delete turn.pendingQuestion;
       report.add({kind:'dispatch',name,at:new Date()});
       const begin=Date.now();started.push(begin);
       const reply=await call<GuideReply>('POST','/v2/guide',body);
@@ -191,6 +194,10 @@ async function main(){
       ensure(failed<3,'Three operational failures. Stop before further metered tests.');
       if(thread&&(reply.status==='ok'||reply.status==='uncertain')){
         turn.recent.push({question,message:reply.message});threads.set(thread,turn);
+      }else if(thread&&reply.status==='unavailable'){
+        // In the synthetic thread choose the explicit follow-up option on
+        // mobile. Count the failed turn as usual. No automatic retry.
+        turn.pendingQuestion=question;threads.set(thread,turn);
       }
     }
     const final=await call<Budget>('GET','/v1/budget');

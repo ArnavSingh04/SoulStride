@@ -11,7 +11,7 @@ import {Bar,Aa,Link} from '../Controls';
 import {Divider,Item,Sheet,Tool} from '../reader/controls';
 import {Button,T,font,useUI} from '../ui';
 import {client,expired,type Session,type ReferenceRetry,type Fault} from './client';
-import {active,canDeliver,continuation,conversation,expiresIn,received,recent,starters,type Conversation,type Exchange} from './conversation';
+import {active,answerContext,canDeliver,continuation,conversation,expiresIn,offerFollowUp,received,recent,starters,withoutQuestion,type Conversation,type Exchange} from './conversation';
 import {CloudChoice,Invitation,Notice,fault} from './Account';
 import {readDraft,writeDraft} from './session';
 import {guideCitation} from './citation';
@@ -113,6 +113,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
     // A keyboard can re-submit the same trimmed value on focus or blur.
     // Never turn a reference retry into a second paid question that way.
     if(sourceCheck.current?.question===text.trim()){write(text);return}
+    if(thread.current.unanswered&&!thread.current.unanswered.include)change(withoutQuestion(thread.current));
     update(text);warn(undefined);retry(undefined);
   }
   const ask=async(raw:string,more=false)=>{
@@ -120,10 +121,12 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
     if(!question||busy||current.current||loading)return;
     if(!session||expired(session)||blocked===session){set('invitation');return}
     if(!allowed||gate.current!==session){set('cloud');return}
-    const context=thread.current;
+    const context=withoutQuestion(thread.current);
     const now=Date.now();
     if(!active(context,now,true)){reset(true);return}
     if(more&&!continuation(turns,context,now))return;
+    const extra=answerContext(thread.current,question,managed,now);
+    if(thread.current!==context)change(context);
     const pending=sourceCheck.current;
     const saved=pending&&pending.thread===context.id&&pending.question===question?pending:undefined;
     const request=saved?.request??randomUUID(),started=saved?.started??now;
@@ -139,7 +142,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
     try{
       const response=saved?await saved.reference.verify(session,controller.signal):
         await client.send(session,{...profile(s),dailyMinutes:undefined,hideOriginal:hideOriginal(s),
-          requestId:request,threadId:context.id,question,remember:false,scope:'sggs',
+          requestId:request,threadId:context.id,question,remember:false,scope:'sggs',...extra,
           recent:recent(turns,context,managed,now)},controller.signal,()=>{
           work.posted=false;
           if(ready())verify(true);
@@ -159,6 +162,9 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
         if('reference' in response){
           sourceCheck.current={thread:context.id,request,question,started,reference:response.reference};
           if(context.since===undefined)change({...context,since:started});
+        }
+        if(response.failure==='unavailable'&&!managed&&!saved){
+          change(offerFollowUp(context,started,question,managed));
         }
         warn(response.failure);
       }
@@ -219,7 +225,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   return <View style={{flex:1}}>
     <Bar title={t('Guide','मार्गदर्शन','ਸੇਧ')}>
       <Aa onPress={openAa}/>
-      {(!!turns.length||!!draft||!!issue)&&<Tool id="clear-chat" label={clearLabel} icon="trash-outline" onPress={()=>set('clear')}/>}
+      {(!!turns.length||!!draft||!!issue||!!window.unanswered)&&<Tool id="clear-chat" label={clearLabel} icon="trash-outline" onPress={()=>set('clear')}/>}
       <Tool id="guide-settings" label={t('Settings','सेटिंग्स','ਸੈਟਿੰਗਾਂ')} icon="settings-outline" onPress={settings}/>
     </Bar>
     <Divider inset={0}/>
@@ -228,7 +234,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
       {expiredChat&&allowed&&<T live size={14} color={p.soft}>{t('The previous conversation has ended. Start a new one here.','पिछली बातचीत पूरी हुई। यहाँ नई बातचीत शुरू करें।','ਪਿਛਲੀ ਗੱਲਬਾਤ ਮੁੱਕ ਗਈ ਹੈ। ਇੱਥੇ ਨਵੀਂ ਸ਼ੁਰੂ ਕਰੋ।')}</T>}
-      {!turns.length&&!busy&&(!failed||managed)&&<View style={{gap:compact?6:14,paddingVertical:compact?2:8}}>
+      {!turns.length&&!busy&&!window.unanswered&&(!failed||managed)&&<View style={{gap:compact?6:14,paddingVertical:compact?2:8}}>
         {!compact&&<View style={{width:56,height:56,alignItems:'center',justifyContent:'center',borderRadius:22,backgroundColor:p.warm}}>
           <Ionicons name="sunny-outline" size={30} color={p.deep}/>
         </View>}
@@ -267,12 +273,26 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
           </Pressable>;
         })}
       </View>)}
+      {allowed&&!managed&&window.unanswered?.include&&<View style={{gap:6}}>
+        {bubble(window.unanswered.question)}
+        <T size={14} live color={p.soft}>{t('This question will go with your next message.','अगले संदेश के साथ यह सवाल भी जाएगा।','ਅਗਲੇ ਸੁਨੇਹੇ ਨਾਲ ਇਹ ਸਵਾਲ ਵੀ ਜਾਵੇਗਾ।')}</T>
+        <Link id="omit-question" label={t('Leave it out','इसे साथ न भेजें','ਇਹ ਨਾਲ ਨਾ ਭੇਜੋ')} action={()=>change(withoutQuestion(thread.current))}/>
+      </View>}
       {busy&&failed&&<>{bubble(failed)}<View style={{flexDirection:'row',alignItems:'center',gap:10}}>
         <ActivityIndicator color={p.action}/><T live color={p.soft}>{checking?t('Checking the reference…','संदर्भ जाँच रहे हैं…','ਹਵਾਲਾ ਵੇਖ ਰਹੇ ਹਾਂ…'):t('Reading the context…','संदर्भ देख रहे हैं…','ਪ੍ਰਸੰਗ ਵੇਖ ਰਹੇ ਹਾਂ…')}</T>
       </View></>}
       {issue&&<View style={{gap:6}}>
         <Notice code={issue}/>
         {failed&&!['limit','expired','blocked','conflict','mismatch','question'].includes(issue)&&<Link id="retry" label={issue==='reference'?checkLabel:t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ')} icon="refresh" action={()=>void ask(failed)}/>}
+        {allowed&&!managed&&issue==='unavailable'&&window.unanswered&&<Link id="follow-unanswered"
+          label={t('Keep this question for a follow-up','अगले सवाल के साथ यह भी भेजें','ਅਗਲੇ ਸਵਾਲ ਨਾਲ ਇਹ ਵੀ ਭੇਜੋ')}
+          action={()=>{
+            const context=thread.current;
+            if(!context.unanswered||context.unanswered.question!==draft.trim())return;
+            if(!active(context,Date.now(),true)){reset(true);return}
+            change({...context,unanswered:{...context.unanswered,include:true}});
+            update('');warn(undefined);retry(undefined);
+          }}/>}
         <Link id="chat-read" label={t('Go to Read','पाठ खोलें','ਪਾਠ ਖੋਲ੍ਹੋ')} action={toRead}/>
       </View>}
       {allowed&&managed&&turns.length>0&&!busy&&<>{aiNotice}{suggest}</>}
