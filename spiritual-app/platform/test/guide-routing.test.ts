@@ -455,3 +455,66 @@ test('a report of a limit and an unrelated new question do not share contact or 
   assert.doesNotMatch(study.system![0].text!,/Their contact limit stands|BOTH possibilities/);
   assert.match(study.system![0].text!,/passage and its imagery/);
 });
+
+test('an unanswered question gives a short variation context without supplying a prior answer or source',()=>{
+  const pendingQuestion='What would it mean to keep my original promise?';
+  const request={...req,question:'And my colleague?',remember:false,pendingQuestion};
+  const pending:Plan={...plan,question:request.question,pendingQuestion,recent:[]};
+  const control=routePrompt(pending);
+  const supplied=JSON.parse(control.messages![0].content![0].text!);
+  assert.deepEqual(supplied,{earlier:[],latest:request.question,pending:pendingQuestion});
+  const wire={task:'outside',basis:'own_experience',contact:'no_reported_limit',topic:'same',live:'pending',search:'keeping a promise'};
+  const {route:linked}=readRoute(recorded(wire));
+  assert.ok(linked);
+  const resolved=applyRoute(pending,linked);
+  assert.equal(resolved.previous,undefined);
+  assert.deepEqual(resolved.recent,[]);
+  assert.equal(resolved.routing?.task,'apply');
+  assert.equal(practical(resolved),true);
+  const reply={status:'uncertain' as const,message:'Ask what they agreed to.',citations:[]};
+  const prompts=(source:Reading,remember=false)=>[
+    modelPrompt({...request,remember},source,QWEN),reviewPrompt({...request,remember},source,reply)
+  ].map(p=>JSON.parse(p.messages![0].content![0].text!));
+  const source={...none,routing:resolved.routing};
+  for(const data of prompts(source)){
+    assert.equal(data.pending,pendingQuestion);
+    assert.equal(data.openDecision,pendingQuestion);
+    assert.equal(data.question,request.question);
+    assert.deepEqual(data.recent??data.facts,[]);
+    assert.ok(!JSON.stringify(data).includes(plan.previous!));
+  }
+  for(const data of prompts(source,true))assert.ok(!JSON.stringify(data).includes(pendingQuestion));
+  const other=applyRoute(pending,{...linked,topic:'new'});
+  assert.equal(other.routing?.task,'outside');
+  assert.equal(other.pendingQuestion,undefined);
+  for(const data of prompts({...none,routing:other.routing}))assert.ok(!JSON.stringify(data).includes(pendingQuestion));
+  assert.equal(applyRoute({...pending,pendingQuestion:undefined},linked).routing?.live,undefined);
+  assert.equal(applyRoute(pending,{...linked,live:'third'}).routing?.live,undefined);
+  for(const live of ['first.quoted','Each of them',9,null])assert.deepEqual(readRoute(recorded({...wire,live})),receipt);
+});
+
+test('a live decision can precede a report of criticism, even across scripts',()=>{
+  const recent=[
+    {question:'क्या मैं अपना वादा बदल सकता हूँ?',message:'One old generated suggestion.'},
+    {question:'What if my hours change?',message:'Do not rely on me.'},
+    {question:'ਉਹ ਕਹਿੰਦੇ ਨੇ ਕਿ ਮੈਂ ਆਪਣੀ ਗੱਲ ਤੋਂ ਮੁੱਕਰ ਗਿਆ।',message:'A possible reply.'}
+  ];
+  const ask={...req,question:'What can I do tonight?'};
+  const before={...plan,question:ask.question,recent};
+  const next=applyRoute(before,{...route,task:'decision',care:'ordinary',live:'first'});
+  const source={...none,routing:next.routing,recent:next.recent};
+  const reply={status:'uncertain' as const,message:'Discuss the terms you agreed.',citations:[]};
+  for(const sent of [modelPrompt(ask,source,QWEN),reviewPrompt(ask,source,reply)]){
+    const body=JSON.parse(sent.messages![0].content![0].text!);
+    assert.equal(body.openDecision,recent[0].question);
+    assert.ok(!JSON.stringify(body).includes(route.search));
+    for(const item of recent){
+      assert.ok(JSON.stringify(body).includes(item.question));
+      assert.ok(!JSON.stringify(body).includes(item.message));
+    }
+  }
+  const pause=applyRoute(before,{...route,task:'decision',care:'distance',live:'first'});
+  const privateReply=modelPrompt(ask,{...none,routing:pause.routing,recent:pause.recent},QWEN);
+  assert.match(privateReply.system![0].text!,/contact limit stands/);
+  assert.ok(!JSON.stringify(privateReply).includes('openDecision'));
+});

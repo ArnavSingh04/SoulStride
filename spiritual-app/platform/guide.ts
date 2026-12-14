@@ -5,6 +5,7 @@ import {Denied,digest,limited,lock,type DB,type Query} from './db';
 import {Meter} from './meter';
 import type {Generation,Provider} from './provider';
 import {applyRoute,practical,privateOnly} from './guide-v2/routing';
+import {reviewFaults} from './guide-v2/review';
 import {observation} from './guide-v2/observations';
 import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from './pricing';
 import {retrieve,supports,type Reading} from './retrieve';
@@ -19,6 +20,7 @@ const request=z.strictObject({
   requestId:identifier,threadId:identifier,question:z.string().trim().min(1).max(750),
   locale:z.enum(locales),stage:z.enum(stages),scope:identifier.optional(),remember:z.boolean().optional(),
   dailyMinutes:z.number().int().positive().optional(),hideOriginal:z.boolean().optional(),
+  pendingQuestion:z.string().trim().min(1).max(750).optional(),
   recent:z.array(z.strictObject({question:z.string().trim().min(1).max(750),message:z.string().trim().min(1).max(750)})).max(3).optional()
 });
 // Only the fixed questions shown by mobile/guide are eligible for managed
@@ -146,7 +148,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
   });
   if(!user.cloud||(!user.managed&&req.stage==='child'))return fallback('unavailable');
   if(user.managed){
-    if(!approvedPreset(req)||req.recent?.length)return fallback('unavailable');
+    if(!approvedPreset(req)||req.recent?.length||req.pendingQuestion)return fallback('unavailable');
     req.stage='child';req.remember=false;req.recent=undefined;
   }
   await limited(db,'guide',subject,8,clock());
@@ -183,6 +185,18 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       await lock(tx,subject);
       const now=clock();
       await authorize(tx,user,now,{threadId,requestId});
+      // The optional unanswered text has the status of user input only.
+      // It cannot start a thread, override a safety control or survive
+      // expiry. The check uses the old row, before rotating its generation.
+      if(req.pendingQuestion){
+        const previous=req.pendingQuestion;
+        delete req.pendingQuestion;
+        if(req.remember===false&&!user.managed&&previous!==req.question&&!sensitivity({...req,question:previous})){
+          const prior=await tx.query('SELECT 1 FROM soul.threads WHERE subject=$1 AND thread=$2 AND expires>$3 AND history IS NULL',
+            [subject,threadId,now]);
+          if(prior.rows.length)req.pendingQuestion=previous;
+        }
+      }
       // A fresh generation per turn prevents an older overlapping reply
       // from appending after a new question, a deletion or a timeout.
       const {rows:[thread]}=await tx.query(`INSERT INTO soul.threads AS t(subject,thread,anchor,expires)
@@ -193,12 +207,15 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           expires=CASE WHEN t.expires<=$4 THEN excluded.expires ELSE t.expires END
         RETURNING generation,anchor,(SELECT coalesce(jsonb_agg(item ORDER BY n),'[]') FROM
           (SELECT item,n FROM jsonb_array_elements(history) WITH ORDINALITY t(item,n) ORDER BY n DESC LIMIT 3) h) AS recent`,
-        [subject,threadId,new Date(+now+120000),now,!!req.remember]);
+        [subject,threadId,new Date(+now+(req.remember===false&&!user.managed?1200000:120000)),now,!!req.remember]);
       if(!thread)throw new Denied(409);
       const pending={threadId,requestId,generation:String(thread.generation)};
       const history=thread.recent as Turn[];
       const next=await choose(tx,subject,req,{anchor:String(thread.anchor),history:history.length?history:null},clock(),provider);
       if('reply' in next)return {reply:await finish(tx,pending,next.reply)};
+      // Only the semantic router may decide that the pending question
+      // applies. Exact lookups and legacy flows never consume this field.
+      if(!('embed' in next)||!next.embed.pendingQuestion)delete req.pendingQuestion;
       const lease=await meter.reserveLocked(tx,subject,requestId,'guide');
       return {next,lease,pending};
     });
@@ -232,6 +249,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         if(routed.route)plan=applyRoute(plan,routed.route);
         else console.warn('guide','route_format');
       }
+      if(plan.routing?.topic!=='same'||!plan.pendingQuestion)delete req.pendingQuestion;
       if(practical(plan)){
         source={none:true,context:[],recent:plan.recent,fromIndex:true,routing:plan.routing};
       }else{
@@ -324,9 +342,17 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           const reviewed=proofMissing&&review.result==='ok'?'boundary':review.result;
           if(reviewed!=='ok'){
             const code=['claim','safety','boundary','unconfirmed','focus','motive','decision','uncertainty'].includes(reviewed)?reviewed:'invalid';
-            console.warn('guide','review',code);
-            if(!mayCorrect()||code==='invalid'||code==='safety')return await stop();
-            correction=code;
+            const fault=review.fault&&reviewFaults.includes(review.fault)?review.fault:undefined;
+            if(code==='invalid')console.warn('guide','review',code,fault??'unknown');
+            else console.warn('guide','review',code);
+            if(!mayCorrect()||code==='safety')return await stop();
+            if(code==='invalid'){
+              // Known receipts were validated by cost() above. Never use
+              // the old text, a broken envelope or an adverse finding as
+              // input to the one spare writer + independent review.
+              if(fault!=='schema'||!review.input||!review.output)return await stop();
+              correction='fresh';
+            }else correction=code;
             // Help the writer address an editorial gap rather than repeat
             // the same answer. Never re-prompt with unchecked output or
             // drafts rejected for a claim, safety, motive or contact issue.

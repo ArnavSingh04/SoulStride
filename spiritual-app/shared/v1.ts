@@ -58,6 +58,8 @@ export interface Budget {spentMicros:number; heldMicros:number; limitMicros:numb
 export interface Citation {lineId:string; quote:string}
 export interface GuideRequest extends Profile {requestId:string; question:string; threadId:string; scope?:string; remember?:boolean;
   hideOriginal?:boolean; recent?:{question:string;message:string}[];
+  /** Unanswered text supplied for this turn only. Never an answer, source or history entry. */
+  pendingQuestion?:string;
 }
 export interface GuideReply {
   status:'ok'|'uncertain'|'limit'|'offline'|'unavailable'; message:string;

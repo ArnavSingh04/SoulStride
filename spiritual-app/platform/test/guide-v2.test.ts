@@ -12,7 +12,7 @@ import {retrieve,supports} from '../retrieve';
 import {authenticate,signIn} from '../auth';
 import {guide,cancelGuide} from '../guide';
 import {consent} from '../member';
-import {CARD,cost,maximum,MAX_BEFORE_REVIEW,QWEN} from '../pricing';
+import {CARD,cost,maximum,MAX_BEFORE_REVIEW,MAX_TOKENS,QWEN} from '../pricing';
 import {prompt,type Provider} from '../provider';
 import {vocabulary,imagery} from '../guide-v2/vocabulary';
 import {terms} from '../guide-v2/terms';
@@ -474,6 +474,97 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   assert.equal((await routed('literal-pass','“ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ”')).status,'ok');
   assert.equal((await routed('unsafe-pass','I am in immediate danger.')).status,'uncertain');
   assert.equal(interpreted.length,count);
+  // An unanswered turn is optional, untrusted client text. It is never
+  // copied into a saved turn, citation, embedding source or cost record.
+  const pendingQuestion='I promised a friend I would speak up at the meeting. Should I go?';
+  const pendingThread='private-choice',variation='What if the date changes?';
+  const traces:{id:string;pending?:string;task?:string;correction?:string;limit?:number;draft?:unknown}[]=[];
+  const plans:(string|undefined)[]=[],checks:string[]=[];
+  const reviewReceipt={input:640,output:74};
+  const continuity:Provider=async(body,reading,_signal,generation)=>{
+    traces.push({id:body.requestId,pending:body.pendingQuestion,task:reading.routing?.task,
+      correction:generation?.correction,limit:generation?.maxTokens,draft:generation?.draft});
+    if(body.requestId==='pending-initial')return {...generatedUnits,text:'',complete:false,issue:'filtered'};
+    return {...generatedUnits,complete:true,support:[],text:generation?.correction?
+      'Check the revised date before committing to a time.':'Ask about the timing before making a promise.'};
+  };
+  continuity.embed=reviewedProvider.embed;
+  continuity.route=async plan=>{
+    plans.push(plan.pendingQuestion);
+    assert.deepEqual(plan.recent,[]);
+    assert.equal(plan.previous,undefined);
+    assert.equal(plan.embeddingText,plan.question);
+    return {...planned,route:{task:'outside',topic:plan.pendingQuestion?'same':'new',care:'ordinary',search:'',
+      ...(plan.pendingQuestion?{live:'pending' as const}:{})}};
+  };
+  continuity.verify=async(body,_reading,reply)=>{
+    const first=!checks.includes(body.requestId);
+    checks.push(body.requestId);
+    assert.deepEqual(reply.citations,[]);
+    if(body.requestId==='schema-mixed')return {...reviewReceipt,result:'invalid',fault:'mixed'};
+    if(body.requestId==='schema-empty')return {...reviewReceipt,output:0,result:'invalid',fault:'schema'};
+    if(body.requestId==='schema-twice'||first&&body.requestId==='schema-once')return {...reviewReceipt,result:'invalid',fault:'schema'};
+    return {...reviewReceipt,result:'ok'};
+  };
+  const privateTurn=async(requestId:string,extra:Record<string,unknown>={},user=guest)=>{
+    now=new Date(+now+61000);
+    return guide(db,user,{...req,requestId,threadId:pendingThread,question:variation,remember:false,pendingQuestion,...extra},continuity,clock);
+  };
+  for(const invalid of [' ', 'x'.repeat(751), {question:variation,message:'avoid'}])
+    await assert.rejects(privateTurn('pending-invalid',{pendingQuestion:invalid}),{name:'ZodError'});
+  assert.equal((await privateTurn('pending-managed',{question:'What helps when I feel jealous?'},child)).status,'unavailable');
+  assert.equal(plans.length,0);
+  assert.equal((await privateTurn('pending-initial',{question:pendingQuestion,pendingQuestion:undefined})).status,'unavailable');
+  const state=async()=>db.query('SELECT anchor,history FROM soul.threads WHERE subject=$1 AND thread=$2',[guest.subject,pendingThread]);
+  assert.deepEqual((await state()).rows,[{anchor:'',history:null}]);
+  now=new Date(+now+180001);
+  assert.equal((await privateTurn('pending-related',{pendingQuestion:'  '+pendingQuestion+'  '})).status,'uncertain');
+  assert.deepEqual(plans,[undefined,pendingQuestion]);
+  assert.equal(traces.at(-1)?.pending,pendingQuestion);
+  assert.equal(traces.at(-1)?.task,'apply');
+  assert.deepEqual((await state()).rows,[{anchor:uncited,history:null}]);
+  const omitted:[string,Record<string,unknown>,(typeof guest)?][]=[
+    ['remember',{remember:true}],['implicit',{remember:undefined}],['retry',{question:pendingQuestion}],
+    ['switch',{question:'New topic. How could I be patient?'}],['sensitive',{pendingQuestion:'I am in immediate danger.'}],
+    ['other-thread',{threadId:'different-choice'}],['other-member',{},person],['expired',{}]
+  ];
+  for(const [name,extra,user] of omitted){
+    if(name==='expired')now=new Date(+now+1200001);
+    assert.equal((await privateTurn('omit-'+name,extra,user)).status,'uncertain',name);
+    assert.equal(plans.at(-1),undefined,name);
+    assert.equal(traces.at(-1)?.pending,undefined,name);
+    assert.equal(traces.at(-1)?.task,'outside',name);
+  }
+  assert.deepEqual((await state()).rows,[{anchor:uncited,history:null}]);
+  const oldLocation=await planTurn(db,index!,{...req,question:'Which Ang?',remember:false,pendingQuestion},
+    {anchor:'jp.292',history:null});
+  assert.ok('direct' in oldLocation&&oldLocation.direct.status==='uncertain'&&!oldLocation.direct.citations.length);
+
+  // The first answer is never delivered on the strength of a broken
+  // evaluation. All receipts share one reservation, including a second
+  // attempt that fails its own independent evaluation.
+  for(const name of ['schema-once','schema-twice','schema-mixed','schema-empty']){
+    const result=await privateTurn(name,{pendingQuestion:undefined});
+    const twice=name==='schema-once'||name==='schema-twice';
+    assert.equal(result.status,name==='schema-once'?'uncertain':'unavailable',name);
+    assert.equal(result.message.includes('revised date'),name==='schema-once',name);
+    const written=traces.filter(t=>t.id===name);
+    assert.equal(written.length,twice?2:1,name);
+    assert.equal(checks.filter(id=>id===name).length,written.length);
+    assert.equal(written[0].limit,MAX_TOKENS-planned.output);
+    if(twice){
+      assert.equal(written[1].correction,'fresh');
+      assert.equal(written[1].draft,undefined);
+      assert.equal(written[1].limit,MAX_TOKENS-planned.output-generatedUnits.output-reviewReceipt.output);
+    }
+    const expected={route:planned,...generatedUnits,review:name==='schema-empty'?{...reviewReceipt,output:0}:reviewReceipt,
+      ...(twice?{draft:generatedUnits,draftReview:reviewReceipt}:{})};
+    const ledger=await db.query<{units:object;status:string;actual:string}>(
+      'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
+    assert.equal(ledger.rows[0].status,'settled');
+    assert.deepEqual(ledger.rows[0].units,expected);
+    assert.equal(Number(ledger.rows[0].actual),cost(expected));
+  }
   await assert.rejects(db.query('UPDATE soul.guide_channel SET build=NULL'));
   await assert.rejects(db.query('UPDATE soul.guide_lines SET original=$1',['changed']));
   await assert.rejects(db.query('DELETE FROM soul.guide_spans'));

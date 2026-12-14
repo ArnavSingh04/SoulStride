@@ -90,6 +90,18 @@ test('all 60,555 potential Guide witnesses retain their original and context in 
   // and an explicit reference to a previous reply. The byte bound is
   // separate from the model context bound used for reservations.
   const follow={...req,locale:'pa' as const,question:'ਹੋਰ ਸਮਝਾਓ '.padEnd(750,'ਡ')};
+  for(const model of [QWEN,LITE] as const){
+    const pendingQuestion='ਚ'.repeat(750);
+    const request=modelPrompt({...follow,pendingQuestion,remember:false},
+      {...first,also,recent,routing:{topic:'same',task:'decision',care:'ordinary',live:'pending'}},model,
+      {maxTokens:355,correction:'decision',draft:{support:'A',answer:'[A] '+'ਡ'.repeat(736)}});
+    const payload=request.messages![0].content![0].text!;
+    const {pending,openDecision,recent:questions}=JSON.parse(payload);
+    assert.ok(Buffer.byteLength(payload)<56000);
+    assert.equal(pending,pendingQuestion);
+    assert.equal(openDecision,pendingQuestion);
+    assert.deepEqual(questions,recent.map(({question})=>({question})));
+  }
   for(const model of [QWEN,LITE] as const)for(const routed of [false,true]){
     const request=routed?modelPrompt(follow,{...first,also,recent,routing:{topic:'same',task:'guidance',care:'inference'}},
       model,{maxTokens:355,correction:'uncertainty',draft:{support:'A',answer:'[A] '+'ਡ'.repeat(736)}}):modelPrompt(follow,{...first,also,recent},model);

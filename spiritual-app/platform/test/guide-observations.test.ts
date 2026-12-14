@@ -125,7 +125,8 @@ test('truthful conduct and the dispute over meat are distinct, with full source 
       assert.ok(source.context.some(l=>l.lineId==='sg.1290.QZS2'));
       const dispute=observation(source,'en')!;
       assert.match(dispute,/understanding and contemplation/);
-      assert.match(dispute,/mistreat others/);
+      assert.doesNotMatch(dispute,/mistreat others|compassion/);
+      assert.match(observation(source,'en',dispute)!,/mistreat others/);
       assert.ok(source.context.some(l=>l.lineId==='sg.1289.HQ2R'));
       assert.ok(source.context.some(l=>l.lineId==='sg.1290.J3YA'));
       assert.match(observation(source,'en',dispute)!,/does not by itself decide/);

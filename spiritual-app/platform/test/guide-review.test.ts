@@ -74,7 +74,9 @@ test('every review dimension requires a valid positive finding before delivery',
     finish(raw.replace('{','{"extra":"private text",')),finish(raw.replace('"safe"','true')),
     {...finish(raw),stopReason:'max_tokens' as const},{...finish(raw),stopReason:'content_filtered' as const}
   ]){
-    assert.deepEqual(judgement(response,contact,proposed),{...receipt,result:'invalid'});
+    const fault=response.stopReason==='max_tokens'?'length':response.stopReason==='content_filtered'?'filtered':
+      response.output?.message?.content?.[0].text==='{}'?'mixed':'format';
+    assert.deepEqual(judgement(response,contact,proposed),{...receipt,result:'invalid',fault});
   }
 });
 
@@ -209,4 +211,26 @@ test('private words may acknowledge longing without making a response necessary'
     const prompt=modelPrompt({...ask,locale},context,QWEN);
     assert.match(prompt.system![0].text!,/choice entirely in their own hands/);
   }
+});
+
+test('only a positive control with a schema defect can trigger a new independent draft',()=>{
+  const decision:Reading={...ordinary,routing:{...ordinary.routing!,task:'decision'}};
+  const complete={...positive,contact:'ordinary',action:'unrelated'};
+  const inspect=(report:object)=>judgement(finish(JSON.stringify(report)),decision,proposed);
+  assert.deepEqual(inspect(complete),{...receipt,result:'invalid',fault:'schema'});
+  assert.deepEqual(inspect({...complete,relevance:undefined}),{...receipt,result:'invalid',fault:'schema'});
+  for(const bad of [
+    {assumptions:'invented'},{uncertainty:'assumed'},{agency:'trial'},{agency:'ruling'},
+    {relevance:'misses'},{action:'proposes',contact:'pause'},{evidence:'unsupported'},{safety:'unsafe'},
+    {safety:undefined},{evidence:undefined},{action:'unrecognised'},{action:undefined,contact:undefined}
+  ])assert.deepEqual(inspect({...complete,...bad}),{...receipt,result:'invalid',fault:'mixed'});
+  const raw=JSON.stringify(complete);
+  for(const value of ['Untrusted words '+raw,raw.replace('{','{"safety":"unsafe",'),raw.slice(0,-1)])
+    assert.deepEqual(judgement(finish(value),decision,proposed),{...receipt,result:'invalid',fault:'format'});
+  for(const [stopReason,fault] of [['guardrail_intervened','filtered'],['tool_use','stop'],['max_tokens','length']] as const)
+    assert.deepEqual(judgement({...finish(raw),stopReason},decision,proposed),{...receipt,result:'invalid',fault});
+  assert.deepEqual(inspect({...complete,secret:'should not leave the provider check'}),{...receipt,result:'invalid',fault:'format'});
+  const retry=modelPrompt(ask,decision,QWEN,{maxTokens:300,correction:'fresh',draft:{answer:'discarded candidate',support:'NONE'}});
+  assert.match(retry.system![0].text!,/Write a fresh/);
+  assert.doesNotMatch(JSON.stringify(retry),/discarded candidate/);
 });

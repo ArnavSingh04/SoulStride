@@ -12,7 +12,7 @@ export type Thread={anchor:string;history:Turn[]|null};
 export type Plan={
   index:Index;scope:string;question:string;keys:string[];
   recent:Turn[];previous?:string;exact?:string;embeddingText:string;lived?:boolean;
-  routing?:Routing;related?:string[];
+  routing?:Routing;related?:string[];pendingQuestion?:string;
 };
 // No text is retained for default private chat. This distinguishes an
 // established uncited conversation from a forged recent turn on a new ID.
@@ -130,7 +130,14 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
     .replace(/^(?:explain|meaning of|can you explain)(?: this line)?[:\s]+/iu,'');
   const [target='',alternative]=literalAlternatives(explicit?phrase!:literal?bare:q);
   const cited=!!thread.anchor&&thread.anchor!==uncited;
-  const showPrevious=cited&&vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
+  // An unanswered question is solely a possible conversational reference.
+  // It never establishes a passage or a prior response, even on a thread
+  // where an older question did have a citation.
+  const pendingQuestion=!changed.test(q)&&!literal&&!ang&&!pauri&&req.remember===false&&req.stage!=='child'&&
+    req.pendingQuestion!==q?req.pendingQuestion:undefined;
+  const reference=vague.test(q)&&/which (?:pauri|ang|line)|कौन सी पौड़ी|ਕਿਹੜਾ ਅੰਗ|ਕਿਹੜੀ ਪਉੜੀ/iu.test(q);
+  if(pendingQuestion&&reference)return uncertainty(messages.unclear[locale]);
+  const showPrevious=cited&&reference;
   // A single conversational word can also be a fragment inside a longer
   // Roman spelling. Send prose questions to concept retrieval directly.
   const prose=/^(?:(?:what|why|how|is|can|would|when|where|should|am|my|our|if|do|does|did|could|please|i)\b|(?:मैं|क्या|मेरी|मेरा|मेरे|मुझे|ਮੈਨੂੰ|ਮੈਂ|ਮੇਰੀ|ਮੇਰਾ)\s)/iu.test(q);
@@ -162,19 +169,19 @@ export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):
     }
     if(!hit&&(literal||location||showPrevious))return uncertainty((location?messages.location:messages.missing)[locale]);
   }
-  if(!thread.anchor&&vague.test(q))return uncertainty(messages.unclear[locale]);
+  if(!thread.anchor&&!pendingQuestion&&vague.test(q))return uncertainty(messages.unclear[locale]);
   const sameThread=!!thread.anchor&&!changed.test(q)&&!exact;
   const continuing=sameThread&&(follow.test(q)||revisiting.test(q)||vague.test(q));
-  const previous=continuing&&cited?thread.anchor:undefined;
+  const previous=!pendingQuestion&&continuing&&cited?thread.anchor:undefined;
   // Give the model the recent facts even when the next sentence is not
   // explicitly anaphoric. Only reuse a retrieval anchor for a likely link.
   const turns=sameThread?(req.recent?.length?req.recent:thread.history??[]).slice(-3):[];
   const recent=turns.slice(Math.max(0,turns.findLastIndex(t=>changed.test(t.question))))
     .map(({question,message})=>({question,message}));
-  const last=continuing?recent.at(-1)?.question:undefined;
+  const last=continuing&&!pendingQuestion?recent.at(-1)?.question:undefined;
   const embeddingText=last?q+'\n'+last:q;
   const personal=req.stage!=='child'&&!exact&&(lived.test(q)||continuing)&&
     !/^(?:which|what)\s+[\p{L}\p{M}-]+(?:\s+[\p{L}\p{M}-]+)? (?:do|can|should|must|could) (?:i|we) (?:take|buy|get|use|choose|pick)\b/iu.test(q)&&
     !/\b(?:explain|metaphor|symbolise|verse|phrase|image|imagery)\b|रूपक|अर्थ|ਤੁਕ|ਰੂਪਕ|ਅਰਥ/iu.test(q);
-  return {plan:{index,scope,question:q,keys:keywords(q),recent,previous,exact,embeddingText,lived:personal}};
+  return {plan:{index,scope,question:q,keys:keywords(q),recent,previous,exact,embeddingText,lived:personal,...(!exact&&pendingQuestion?{pendingQuestion}:{})}};
 }
