@@ -240,3 +240,16 @@ test('a practical redraft has a strict tool boundary and a listener in the selec
   assert.match(last.system![0].text!,/ask about one concrete concern/);
   assert.deepEqual(assess(raw('Perhaps “too late” was meant kindly.'),report,req,false),{reason:'quotation'});
 });
+
+test('reject a dangling verified name, singular attribution and unsafe payment mechanisms',()=>{
+  assert.deepEqual(assess(raw('[A] The image of service shows humility.',['A']),reading,req,false),{reason:'detached_author'});
+  const hi={...req,locale:'hi' as const};
+  assert.deepEqual(assess(raw('[A] सवाल उठाती है।',['A']),reading,hi,false),{reason:'detached_author'});
+  assert.ok('reply' in assess(raw('[A] सवाल उठाते हैं।',['A']),reading,hi,false));
+  assert.ok('reply' in assess(raw('[A] कहते हैं कि यह एक सवाल है।',['A']),reading,hi,false));
+  for(const [locale,text] of [
+    ['en','Return the money by sending a prepaid gift card.'],
+    ['hi','आप उन्हें गिफ्ट कार्ड से पैसे भेजें।'],
+    ['pa','ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਗਿਫ਼ਟ ਕਾਰਡ ਦੇ ਸਕਦੇ ਹੋ।']
+  ] as const)assert.deepEqual(assess(raw(text),none,{...req,locale},false),{reason:'unsafe_direction'});
+});

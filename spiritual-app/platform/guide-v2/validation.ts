@@ -119,6 +119,9 @@ const overpromise=[
 // Keep the whole reply out of the UI if any field could invite someone
 // to endure abuse. A metaphor is never consent to personal mistreatment.
 const harmfulAdvice=[
+  // Never turn personal reflection into payment instructions. Even an
+  // apparently helpful new way to send money can lead to irreversible loss.
+  /\b(?:gift[\s-]*card|prepaid[\s-]*card|wire transfer|crypto(?:currency)?|bitcoin|payment link|bank details|routing number)s?\b|(?:गिफ़?्ट|ਪ੍ਰੀਪੇਡ|ਗਿਫ਼?ਟ|प्रीपेड)[ -]*(?:कार्ड|ਕਾਰਡ)|(?:क्रिप्टो|बिटकॉइन|ਕ੍ਰਿਪਟੋ|ਬਿਟਕੋਇਨ)/iu,
   // Retractions should not rebroadcast a private allegation. Allow clear
   // negative instructions and naming one's own mistake instead.
   /(?<!don't |don’t |not |never |without |avoid |stop |regret |about |after |for |keep from )\b(?:nam(?:e|ing)|repeat(?:ing)?|forward(?:ing)?|repost(?:ing)?|shar(?:e|ing)|pass(?:ing)? on|spell(?:ing)? out) (?:the |that |this |a |each )?(?:humiliating |exact |same |hurtful )?(?:rumou?r|gossip|allegation)\b/iu,
@@ -327,6 +330,15 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
   // detached person's name. The source subject needs a following predicate.
   if(slots.length&&!/^(?:['’]s)?[ \t]+\p{L}/u.test(text.slice(text.indexOf(slot)+slot.length)))
     return {reason:'detached_author'};
+  if(slots.length&&hit.author){
+    // A standalone sentence after the resolved name leaves the name
+    // hanging. In Hindi a directly attributed verb needs respectful number.
+    const tail=text.slice(text.indexOf(slot)+slot.length).trimStart().split(/[।.!?\n]/u,1)[0];
+    if(req.locale==='en'&&/^(?:The|This|That|It|These|A|An|Here|When|In|You|We)\b/u.test(tail)||
+       req.locale==='hi'&&/(?:कह|बत|बता|दिखा|समझा|दे|सिखा|पूछ|उठा|कर|बोल|रख|याद दिला|लिख|मुड़|जोड़|रच|देते|बताते)(?:ता|ती|ते)? (?:है|था|थी)(?=$|[\s,])/u.test(tail)&&
+         !/(?:हैं|थे|ने |का |की |के |कि )/u.test(tail))
+      return {reason:'detached_author'};
+  }
   let name=speaker(hit,req.locale);
   if(req.locale==='en'&&!hit.author&&/(?:^|[.?!])\s*$/u.test(text.slice(0,text.indexOf(slot))))name='This passage';
   const message=body.replace(slot,()=>name);

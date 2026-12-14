@@ -214,10 +214,10 @@ test('personal suggestions cannot claim divine authority, including in an action
   const script=completion(sample({...action,answer:'You could ask, “Will you treat my proposal as the Guru’s will?”'}),req);
   assert.deepEqual(assess(script,source,req,false),{reason:'attribution'});
   for(const [locale,text] of [
-    ['en','The first pauri describes hukam as the divine order.'],
-    ['en','Ask your friend which part of the work they would like to share.'],
-    ['hi','अगली बार मदद करने से पहले पूछें कि किस काम की ज़रूरत है।'],
-    ['pa','ਹੱਥ ਵਟਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਕੰਮ ਕਰਨਾ ਹੈ।']
+    ['en','asks how we can live truthfully. The first pauri describes hukam as the divine order.'],
+    ['en','describes sharing. Ask your friend which part of the work they would like to share.'],
+    ['hi','सेवा की बात करते हैं। अगली बार मदद करने से पहले पूछें कि किस काम की ज़रूरत है।'],
+    ['pa','ਸੇਵਾ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਹੱਥ ਵਟਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਕੰਮ ਕਰਨਾ ਹੈ।']
   ] as const){
     const payload={text:'[A] '+text,input:80,output:16,complete:true,support:['A']};
     assert.ok('reply' in assess(payload,source,{...request,locale},false),text);
