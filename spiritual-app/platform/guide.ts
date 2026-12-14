@@ -10,7 +10,7 @@ import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from './pric
 import {retrieve,supports,type Reading} from './retrieve';
 import {activeIndex,planTurn,sensitivity,uncited,type Incoming,type Plan,type Turn} from './guide-v2/intent';
 import {pilot} from './guide-v2/legacy';
-import {assess} from './guide-v2/validation';
+import {assess,failureClass} from './guide-v2/validation';
 export {acceptable} from './guide-v2/validation';
 import {imagery} from './guide-v2/vocabulary';
 import {validEmbedding} from './guide-v2/titan';
@@ -237,7 +237,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }else{
         stage='embedding';
         const embedMs=remaining(3500);
-        if(embedMs<250)return await stop();
+        if(embedMs<250){console.warn('guide','embedding_deadline');return await stop()}
         const sample=await monitored(db,user,pending,clock,embedMs,signal=>provider.embed!(plan.embeddingText,signal));
         if(!validEmbedding(sample))throw Error('Embedding acknowledgement invalid');
         units.embedding=sample.tokens;
@@ -263,7 +263,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     for(let attempt=0;attempt<2;attempt++){
       stage='generate';
       const generationMs=remaining(13500);
-      if(generationMs<250)return await stop();
+      if(generationMs<250){console.warn('guide','generation_deadline');return await stop()}
       const maxTokens=MAX_TOKENS-consumed(units).output;
       const result=await monitored(db,user,pending,clock,generationMs,
         signal=>provider(req,source,signal,{maxTokens,correction}));
@@ -279,11 +279,12 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           MAX_TOKENS-usage.output-(units.review?.output??0)>=(locale==='en'?215:335)&&remaining(6000)>=5500;
       };
       if('reason' in outcome){
-        console.warn('guide','validation',outcome.reason);
+        console.warn('guide','validation',outcome.reason,failureClass(outcome.reason,result));
         if(!mayCorrect()||['filtered','truncated','incomplete','unresolved_support','unsafe_direction'].includes(outcome.reason))
           return await stop(source.fromIndex?'unavailable':'uncertain');
         correction=outcome.reason==='boundary'?'boundary':
-          ['verdict','attribution','overpromise','unsupported_claim','biography'].includes(outcome.reason)?'claim':'form';
+          outcome.reason==='verdict'?'decision':outcome.reason==='uncertainty'?'uncertainty':
+          ['attribution','overpromise','unsupported_claim','biography'].includes(outcome.reason)?'claim':'form';
       }else if(!outcome.reply.citations.length&&source.routing&&
           ['guidance','study','decision'].includes(source.routing.task)&&
           supports(source).some(s=>!!s.annotation||!!observation(s,locale))&&mayCorrect()){
@@ -296,7 +297,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           await stillAuthorized();
           const reviewMs=remaining(4500);
           if(consumed(units).input>MAX_BEFORE_REVIEW||reviewMs<250){
-            console.warn('guide','review_limit');
+            console.warn('guide',reviewMs<250?'review_deadline':'review_limit');
             return await stop();
           }
           const review=await monitored(db,user,pending,clock,reviewMs,
@@ -319,6 +320,12 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       }
       if(attempt||!correction)return await stop();
       await stillAuthorized();
+      if(correction==='boundary'&&source.routing?.care!=='distance'){
+        // The independent review can catch a missed earlier boundary. Use
+        // private speech rules and remove the competing source-writing task.
+        source={none:true,fromIndex:true,recent:source.recent??[],context:[],
+          routing:{topic:'same',task:source.routing?.task??'guidance',care:'distance'}};
+      }
       console.info('guide','correcting',correction);
       units={...units,draft:{input:units.input,output:units.output},input:0,output:0,
         ...(units.review?{draftReview:units.review,review:undefined}:{})};

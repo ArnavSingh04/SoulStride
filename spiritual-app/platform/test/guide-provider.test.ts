@@ -25,7 +25,7 @@ test('the whole message is original except for the one verified author slot',()=
   assert.equal(data.recent[0].question,source.recent![0].question);
   assert.equal(data.recent[0].earlierReply,source.recent![0].message);
   assert.deepEqual((turn.toolConfig!.tools![0].toolSpec!.inputSchema!.json as {required:string[]}).required,
-    ['support','answer']);
+    ['support','answer','personalLine']);
   assert.match(turn.system![0].text!,/actual words/);
   const out=completion(sample(action),req);
   assert.equal(out.text,action.answer);

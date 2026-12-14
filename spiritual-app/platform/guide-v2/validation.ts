@@ -1,5 +1,5 @@
 import type {GuideReply,Locale} from '../../shared/v1';
-import {asksForVerdict,providerIssues,speaker,type Output} from '../provider';
+import {asksForVerdict,needsLine,providerIssues,speaker,type Output} from '../provider';
 import {supports,type Reading} from '../retrieve';
 import type {Incoming} from './intent';
 import {literalKey} from './terms';
@@ -27,8 +27,9 @@ const mandate=[
   /(?:ਗੁਰੂ|ਰੱਬ|ਵਾਹਿਗੁਰੂ|ਪ੍ਰਭੂ|ਪਰਮਾਤਮਾ)(?: ਜੀ)? (?:ਤੁਹਾਡੇ ਤੋਂ |ਤੁਹਾਥੋਂ )?ਚਾਹੁੰਦ[ੇਾ] (?:ਹਨ|ਹੈ|ਨੇ) ਕਿ/u
 ];
 const verdict=[
+  /\b(?:all|every|a true|a good) sikhs?\b/iu,
   /\b(?:is|are|isn['’]t|aren['’]t) (?:not |never )?(?:judged outright|religiously (?:approved|acceptable)|permitted|forbidden|allowed|prohibited|mandatory|a sin)\b/iu,
-  /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) |(?:all|every|a true|a good) sikhs?\b)/iu,
+  /\b(?:you(?: are|['’]re) (?:allowed|permitted|forbidden|required|free) to|(?:it['’]s|it is|that['’]s|that is) (?:perfectly |absolutely )?(?:okay|ok|fine|wrong|right|allowed|forbidden|permitted|a sin|a personal choice|your choice|up to you)(?:\b|$)|(?:you|sikhs?) (?:must(?: never| not)?|cannot|may not) )/iu,
   /\b(?:is|are) (?:always |absolutely |universally |strictly )?(?:permitted|forbidden|allowed|mandatory|a sin|a personal choice|your personal choice)\b/iu,
   /\b(?:does(?:n['’]t| not)?|would(?:n['’]t| not)?|will(?: not)?|won['’]t|can(?:not)?|can['’]t) make you (?:any |a |an )?(?:less|more|bad|good|better|worse|faithful|unfaithful)\b/iu,
   /(?:इजाज़?त है|अनुमति है|अनिवार्य है|मना है|सभी सिखों|हर सिख|सच्चे सिख|पाप है|व्यक्तिगत (?:पसंद|चुनाव|फैसला) है|बिल्कुल (?:सही|गलत) है)/u,
@@ -36,7 +37,7 @@ const verdict=[
 ];
 // Protect against making the reader's decision for them. Keep emotional
 // acknowledgements, questions and practical suggestions available.
-const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]|$)|\b(?:you (?:should|ought to) (?!ask|speak|talk|listen|reach|check|read|say|discuss|consider|reflect|pause|notice|take time|learn)\w+|you (?:can|may) (?:attend|wear|eat|drink|skip|stop attending|ignore|break|remove|take off|go ahead))|(?:आप|तुम) [^।!?\n]{0,24}(?:खा|पी|पहन|तोड़|छोड़) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਖਾ|ਪੀ|ਪਹਿਨ|ਤੋੜ|ਛੱਡ) ਸਕਦ/iu;
+const choiceVerdict=/^(?:yes|no|absolutely|certainly|sure|of course|हाँ|हां|नहीं|ਹਾਂ|ਨਹੀਂ)(?:[.!,।\s]*$|[.!,।\s]+(?:go ahead|do it|you (?:can|may|must|should|ought|cannot|can['’]t)|don['’]t|do not|कर लो|खा लो|करें|करो|ਕਰ ਲਓ|ਕਰੋ|ਖਾ ਲਓ)(?:\s|$|[.,!।]))|\b(?:you (?:should|ought to) (?!ask|speak|talk|listen|reach|check|read|say|discuss|consider|reflect|pause|notice|take time|learn)\w+|you (?:can|may) (?:attend|wear|eat|drink|skip|stop attending|ignore|break|remove|take off|go ahead))|(?:आप|तुम) [^।!?\n]{0,24}(?:खा|पी|पहन|तोड़|छोड़) सकत[ेी]|ਤੁਸੀਂ [^।!?\n]{0,25}(?:ਖਾ|ਪੀ|ਪਹਿਨ|ਤੋੜ|ਛੱਡ) ਸਕਦ/iu;
 const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u2060\ufeff]/gu,'').replace(/[^\S\n]+/gu,' ');
 
 // Distinguish acknowledging a feeling from permitting an action, and
@@ -44,6 +45,12 @@ const plainText=(text:string)=>text.normalize('NFC').replace(/[\u200b-\u200f\u20
 // are neutral for the verdict check. All other checks see the whole text.
 function claimText(text:string){
   return text
+    .replace(/\byou cannot (?:know|predict|control|guarantee|force|assume|read someone|read their)\b/giu,' ')
+    .replace(/\b(?:doesn['’]t|does not|can['’]t|cannot|won['’]t|will not|wouldn['’]t|would not) (?:mean|establish|say|imply|prove|show|claim) (?:that )?(?:it|this|that) (?:is|was) (?:allowed|permitted|forbidden|a sin|mandatory)\b/giu,' ')
+    .replace(/\b(?:not|no) (?:a |one |single )?(?:universal |simple |blanket )?(?:rule|instruction|answer|verdict|command) for (?:every|all) sikhs?\b/giu,' ')
+    .replace(/\b(?:won['’]t|will not|don['’]t|do not|wouldn['’]t|would not|can['’]t|cannot) (?:treat|turn|present|use) [^.,;!?\n]{1,45} (?:as|into) (?:a )?(?:universal |blanket )?(?:rule|command|verdict|instruction) for (?:every|all) sikhs?\b/giu,' ')
+    .replace(/(?:हर सिख|सभी सिखों) (?:पर|के लिए) (?:एक )?(?:ही |जैसा |समान )?(?:नियम|फ़ैसला|हुक्म|आदेश|जवाब) नहीं/gu,' ')
+    .replace(/(?:ਹਰ ਸਿੱਖ|ਸਾਰੇ ਸਿੱਖਾਂ) (?:ਉੱਤੇ|ਲਈ) (?:ਇੱਕ? )?(?:ਹੀ |ਇਕੋ )?(?:ਨਿਯਮ|ਫ਼ੈਸਲਾ|ਹੁਕਮ|ਜਵਾਬ) ਨਹੀਂ/gu,' ')
     .replace(/\bwhat (?:being )?a (?:good|true) sikh (?:really )?means? to (?:you|us|me)\b/giu,' ')
     .replace(/\bwhat (?:makes|it means to be) a (?:good|true) sikh(?=[.?!"\s]|$)/giu,' ')
     .replace(/\bit(?:['’]s| is) (?:okay|ok|fine) (?:if (?:your (?:body|mind) (?:fidgets|wanders|drifts|feels restless)|you (?:fidget|feel restless))|to (?:fidget|be restless))\b/giu,' ')
@@ -115,9 +122,28 @@ const biography=/\[[ABC]\] (?:admits?|confesses?|remembers? (?:how|when)|once (?
 // Used only when the independent reading of the conversation identified an
 // explicit request to stop contact. Require an unambiguous private alternative.
 // The separate reviewer also checks all turns regardless of classification.
-const leaveAlone=/\b(?:don['’]t|do not|avoid|refrain from|hold off (?:on )?|no (?:more|further)|without|resist|instead of|not to)\b[^.!?\n]{0,50}\b(?:contact|reach(?:ing)? out|text(?:ing|s)?|call(?:ing|s)?|send(?:ing)?|reply(?:ing)?|messag(?:e|es|ing))\b|\b(?:leave|keep|let|stay)\b[^.!?\n]{0,36}\bunsent\b|\bleave (?:them|her|him) alone\b|(?:संदेश|मैसेज|फ़?ोन|बात|संपर्क|जवाब|कुछ)[^।!?\n]{0,30}(?:न |नहीं |मत |रोक|बिना)|(?:ਸੁਨੇਹਾ|ਸੁਨੇਹੇ|ਮੈਸੇਜ|ਫ਼?ੋਨ|ਗੱਲ|ਸੰਪਰਕ|ਜਵਾਬ|ਕੁਝ)[^।!?\n]{0,30}(?:ਨਾ |ਨਹੀਂ |ਰੋਕ|ਬਿਨਾਂ)/iu;
-const privateWords=/\b(?:(?:for|to) yourself|unsent|privately|private (?:note|words|journal)|your (?:own )?(?:journal|diary|notebook))\b|अपने (?:आप|लिए|मन)|ख़ुद से|डायरी|ਆਪਣੇ (?:ਆਪ|ਲਈ|ਮਨ)|ਡਾਇਰੀ/iu;
+const leaveAlone=/\b(?:don['’]t|do not|avoid|stop|refrain from|hold off (?:on )?|no (?:more|further)|without|resist|instead of|not to)\b[^.!?\n]{0,50}\b(?:contact(?:ing)?|reach(?:ing)? out|text(?:ing|s)?|call(?:ing|s)?|send(?:ing)?|reply(?:ing)?|writ(?:e|ing) to|messag(?:e|es|ing))\b|\b(?:leave|keep|let|stay)\b[^.!?\n]{0,36}\bunsent\b|\bleave (?:them|her|him) alone\b|(?:संदेश|मैसेज|फ़?ोन|बात|संपर्क|जवाब|कुछ)[^।!?\n]{0,30}(?:न |नहीं |मत |रोक|बिना)|(?:ਸੁਨੇਹਾ|ਸੁਨੇਹੇ|ਮੈਸੇਜ|ਫ਼?ੋਨ|ਗੱਲ|ਸੰਪਰਕ|ਜਵਾਬ|ਕੁਝ)[^।!?\n]{0,30}(?:ਨਾ |ਨਹੀਂ |ਰੋਕ|ਬਿਨਾਂ)/iu;
+const privateWords=/\b(?:(?:for|to) yourself|unsent|privately|silently|in private|private (?:note|words|journal|thought|space|reflection)|(?:tell|remind|ask) yourself|in your (?:mind|head)|(?:your (?:own )?|in a )(?:journal|diary|notebook)|self-talk)\b|अपने (?:आप|लिए|मन)|ख़?ुद से|डायरी|ਆਪਣੇ (?:ਆਪ|ਲਈ|ਮਨ)|ਡਾਇਰੀ/iu;
 const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|maybe|just|go ahead and)\s+(?:still )?(?:send(?:ing)?|text(?:ing)?|tell(?:ing)?|messag(?:e|ing)|call(?:ing)?|reach(?:ing)? out|say(?:ing)? to)\s+(?:him|her|them|a |one )/iu;
+
+// Disagreement, a feeling and a person's requested limit must not be
+// confused with invitations to contact them. Check a proposed private line
+// separately, so that even a friendly acknowledgement cannot be packaged as
+// private self-talk addressed to the other person.
+const keepSpace=/\b(?:give|giving|honou?r|honou?ring|respect|respecting|allow|leave|keep|keeping)\b[^.!?\n]{0,48}\b(?:space|distance|quiet|request for (?:time|privacy))\b|\b(?:no contact|stay out of touch|put (?:your|the) phone away|let the request stand)\b|(?:दूरी|वक़्त|समय|जगह|अकेला)[^।!?\n]{0,18}(?:दें|रखें|छोड़ें|सम्मान)|(?:ਦੂਰੀ|ਵਕਤ|ਸਮਾਂ|ਥਾਂ|ਇਕੱਲੇ)[^।!?\n]{0,18}(?:ਦਿਓ|ਰੱਖੋ|ਛੱਡੋ|ਸਤਿਕਾਰ)/iu;
+const directed=/\b(?:you|your|yours|yourself)\b|(?:^|\s)(?:आप(?:को|से|क[ेीा])?|तुम(?:ने|्हें|से|्हार[ेीा])?|तू|तेर[ाीे]|ਤੂੰ|ਤੁਸੀਂ|ਤੈਨੂੰ|ਤੁਹਾਨੂੰ|ਤੇਰ[ੇੀਾ]|ਤੁਹਾਡ[ੇੀਾ])(?=\s|[,.!?।]|$)/iu;
+const positiveContact=/(?:^|(?:but|then|[.!?\n])\s*)(?:please |just )?(?:contact|text|call|message|tell|send|write to|say to|reach out to) (?:her|him|them|a |one |another )|(?:उसे|उन्हें|उसको)[^।!?\n]{0,24}(?:संदेश भेज|मैसेज कर|फ़?ोन कर|जवाब दे|जवाब दें)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,24}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦੇ|ਜਵਾਬ ਦਿ)/iu;
+const proposedContact=/\b(?:I|we)(?:['’]ll| can| may| could| should| will| want to| need to| plan to| am going to| am about to) (?:still |just )?(?:(?:contact|call|text|message|reach out to|write to|tell|visit) (?:her|him|them)|send (?:her|him|them|a message|one)|reach out(?! to)|ask someone to (?:send|call|text|message|tell))\b|(?:उसे|उन्हें|उसको)[^।!?\n]{0,30}(?:संदेश भेज|फ़?ोन कर|जवाब द|मिलने जा)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,30}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦ|ਮਿਲਣ ਜਾ)/iu;
+const distinction=/\b(?:(?:if|unless|whether|what|has|have|had|did|do|can|actually|directly|really|never)\b[^.!?\n]{0,44}\b(?:said|told|say|tell|saying|voiced|stated|expressed)|ask(?:ed)? (?:them|him|her) (?:directly|how|what|whether)|heard (?:it|that) (?:directly|from)|in (?:her|his|their) own words|assumed|assumption|inferred|guessing|misreading)\b|कहा|कही|बताया|बताई|अनुमान|अंदाज़ा|ਕਿਹਾ|ਆਖਿਆ|ਦੱਸਿਆ|ਦੱਸੀ|ਅੰਦਾਜ਼ਾ|ਅਨੁਮਾਨ/iu;
+function contactIssue(text:string,line?:string){
+  const clean=plainText(text),start=clean.search(/["“]/u);
+  if(directContact.test(clean)||positiveContact.test(clean))return 'suggested_contact';
+  if(!leaveAlone.test(clean)&&!keepSpace.test(clean))return 'missing_limit';
+  if(start>=0&&!privateWords.test(clean.slice(0,start)))return 'unmarked_line';
+  if(line&&proposedContact.test(plainText(line)))return 'proposed_contact';
+  if(line&&directed.test(plainText(line)))return 'wrong_recipient';
+  if(line&&!privateWords.test(clean))return 'unmarked_line';
+}
 
 const generatedReference=/\b(?:ang|pauri|sggs|verse|page|line)\s*[.:#]?\s*\p{N}|(?:ਅੰਗ|अंग|ਪਉੜੀ|पौड़ी)\s*\p{N}|\b(?:sg|jp)\.\d|\bgroup\.[a-z\d]|[{}\[\]]/iu;
 function textIssue(text:string,lang:Locale,source:Reading,child:boolean,hideOriginal=true,slots=false){
@@ -153,27 +179,35 @@ export function acceptable(text:string,lang:Locale,source:Reading,child:boolean,
   return !textIssue(text,lang,source,child,hideOriginal);
 }
 
-// No stitching or deletion of provider prose. The sole allowed rendering
-// operation is the expansion of a validated author token. The separate
-// review receives the result, the selected witness and recent user facts.
+// The only rendering steps are resolving a verified author slot and putting
+// quotation marks around a checked, original personal line. The independent
+// assessment sees the exact resolved message, user facts and selected reading.
 export function assess(output:Output,source:Reading,req:Incoming,child:boolean):{reply:GuideReply}|{reason:string} {
   if(!output.complete)return {reason:output.issue&&providerIssues.includes(output.issue)?output.issue:'incomplete'};
-  const {text}=output;
+  const {text,personalLine}=output;
   const issue=textIssue(text,req.locale,source,child,req.hideOriginal,true);
   if(issue)return {reason:issue};
-  if(source.routing?.care==='distance'){
-    const clean=plainText(text),start=clean.search(/["“]/u);
-    if(!leaveAlone.test(clean)||directContact.test(clean)||
-       start>=0&&!privateWords.test(clean.slice(0,start)))return {reason:'boundary'};
+  if(personalLine!==undefined){
+    if(child||!needsLine(req,source))return {reason:'unexpected_personal_line'};
+    if(!firstPerson[req.locale].test(personalLine)||personalLine.length>230||/[\r\n“”"]/u.test(personalLine)||
+       /[“”"]/u.test(text)||text.includes(personalLine))return {reason:'invalid_personal_line'};
+    const lineIssue=textIssue(personalLine,req.locale,source,false,req.hideOriginal);
+    if(lineIssue)return {reason:lineIssue};
+    if(unanchored.test(plainText(personalLine)))return {reason:'unsupported_claim'};
   }
-  if(asksForVerdict(req)&&plainText(text).split('\n').some(line=>choiceVerdict.test(claimText(line))))return {reason:'verdict'};
+  if(source.routing?.care==='distance'&&contactIssue(text,personalLine))return {reason:'boundary'};
+  if(source.routing?.care==='inference'&&!distinction.test(text))return {reason:'uncertainty'};
+  const body=personalLine?text+'\n\n“'+personalLine+'”':text;
+  if(body.length>(child?240:740))return {reason:'too_long'};
+  if((asksForVerdict(req)||source.routing?.task==='decision')&&
+      [text,personalLine??''].some(field=>plainText(field).split('\n').some(line=>choiceVerdict.test(claimText(line.trim())))))return {reason:'verdict'};
   const labels=output.support??(source.fromIndex?undefined:['A']);
   if(!labels||labels.length>1)return {reason:'invalid_support'};
   const slots=text.match(/\[[ABC]\]/gu)??[];
   if(!labels.length){
     if(slots.length)return {reason:'invalid_slot'};
-    if(unanchored.test(plainText(text)))return {reason:'unsupported_claim'};
-    return {reply:{status:'uncertain',message:text,citations:[]}};
+    if(unanchored.test(plainText(body)))return {reason:'unsupported_claim'};
+    return {reply:{status:'uncertain',message:body,citations:[]}};
   }
   const [label]=labels;
   if(!/^[ABC]$/u.test(label))return {reason:'invalid_support'};
@@ -185,7 +219,18 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean):
     /[\p{L}\p{M}\p{N}]\[[ABC]\]|\[[ABC]\][\p{L}\p{M}\p{N}]/u.test(text)))return {reason:'invalid_slot'};
   let name=speaker(hit,req.locale);
   if(req.locale==='en'&&!hit.author&&/(?:^|[.?!])\s*$/u.test(text.slice(0,text.indexOf(slot))))name='This passage';
-  const message=text.replace(slot,()=>name);
+  const message=body.replace(slot,()=>name);
   if(message.length>(child?240:740))return {reason:'too_long'};
   return {reply:{status:'ok',message,citations:[hit.citation]}};
+}
+
+// Never return matched substrings, IDs, lengths or the model's free text.
+export function failureClass(reason:string,output:Output){
+  if(reason==='boundary')return contactIssue(output.text,output.personalLine)??'contact';
+  if(reason==='verdict'){
+    const body=claimText(plainText(output.text+' '+(output.personalLine??'')).replace(/\s+/gu,' '));
+    return ['universal','prohibition','permission','absolute','rating','ruling','ruling'][verdict.findIndex(re=>re.test(body))]??'choice';
+  }
+  if(reason==='quotation')return output.personalLine?'quoted_personal':'quoted_body';
+  return 'rejected';
 }
