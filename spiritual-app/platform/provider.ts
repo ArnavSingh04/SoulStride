@@ -142,7 +142,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     ].join(' ');
   }
   if(route?.care==='inference'){
-    return 'A feeling may be inferred. In clarification, acknowledge how this could feel in a short sentence. Then ask about BOTH possibilities. Have they said this, or is the user interpreting something they noticed? In answer, give a specific, gentle way to check if welcome, leaving room to hear a painful answer. Say how to respect an explicit answer if one was already given. Leave fault open.';
+    return 'A feeling may be inferred. In clarification, acknowledge how this could feel in a short sentence. Then ask about BOTH possibilities. Have they said this, or is the user interpreting something they noticed? Write two different conditional actions, each a full sentence. In answer, ONLY if no clear answer was given and conversation is welcome, name a specific gentle way to check, ready to listen. In ifStated, ONLY if the other person did express a decision, accept it without pressure or another approach. Leave fault open. No verdicts or reassurances.';
   }
   if(route?.task==='code')return 'Point to the current official text or responsible body for that separate code. Its contents are unknown.';
   if(route?.task==='outside')return 'Ask what they are choosing between if context is missing. For a separate factual query explain the limits of spiritual guidance.';
@@ -150,12 +150,12 @@ function brief(req:Incoming,source:Reading,layout:Shape){
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
       'Offer a specific option for the earlier choice under the latest change. Begin with one concrete example of what the user could do now instead of the disputed action in openDecision. Name a real substitute that serves the same need. If the original action is unclear, ask which choice they face.',
-      'For a variation, consider whether any commitment they chose covers this precise case. Say exactly what they could check in that commitment, and with whom. Do not assume an existing practice. Leave all category labels and comparisons open. Previous habits cannot establish a rule.'
+      'For a variation, consider whether any commitment they chose covers this precise case. Say exactly what they could check in that commitment, and with whom. Do not classify the variation or repeat anyone’s label for it. If there is no stated commitment, keep the check conditional. Do not assume an existing practice. Leave all category labels and comparisons open. Previous habits cannot establish a rule.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
-    layout.choice?'In scope ask one specific second person question contrasting a personal commitment with another reason they might be unsure. Leave both possibilities open.':
+    layout.choice?'In scope ask one neutral second person question about whether they are trying to honour a particular commitment, naming the subject. Avoid loaded alternatives, tests of character or contrasting good and bad motives.':
       'Address the actual choice. Clarify any commitments without assuming one.',
-    'Explain the limit of what the principle can settle. Offer a realistic option they could choose instead while deciding, conditional on any commitments. Name an actual item or action. Checking intentions or recommending an unspecified suitable choice is too vague. No religious permission, prohibition or experiment.'
+    'Explain the limit of what the principle can settle. Offer a realistic option they could choose instead while deciding, conditional on any commitments. Name an actual item or action. Checking intentions or recommending an unspecified suitable choice is too vague. Never frame concern as a weakness. No religious permission, prohibition or experiment.'
   ].join(' ');
   if(route?.care==='reported'&&route.task!=='study')
     return 'They reported actual words. Address those specific words and their effect without guessing motives. Paraphrase the hurt without echoing any label, even a single word. If safe, suggest how they could ask which particular action is at issue. Describe the question indirectly. Keep the concern separate from any judgement on them.';
@@ -226,7 +226,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const reported=source.routing?.care==='reported'&&source.routing.task==='guidance'&&!line;
   const applyFirst=layout.attributed&&(layout.choice||clarify||reported);
   const replyField=lastApplication&&decisionTask(source.routing)?'a realistic substitute by name and a precise check':layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
-    clarify?'how to check gently and how to honour a clear answer':
+    clarify?'one conditional sentence, if uncertain and welcome, how to check gently':
     decisionTask(source.routing)?'a specific alternative by name and how to check the commitment, in two or three sentences':
     reported?'one way to discuss the specific concern, without repeating any label':
     line?'brief introduction in your own voice, no dialogue':
@@ -234,11 +234,12 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const fields:Record<string,string>={
     ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
     ...(layout.opening?{opening:source.routing?.care==='ordinary'&&source.routing.task==='guidance'&&['motive','decision'].includes(generation?.correction??'')?'empty string':reported?'how it can feel to hear this from them, without repeating what they said':'meet the specific concern in a sentence or question, or leave empty'}:{}),
-    ...(layout.choice?{scope:'direct question about two possible reasons for the user’s dilemma?'}:{}),
+    ...(layout.choice?{scope:'one neutral question about any commitment relevant to this choice?'}:{}),
     ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
     ...(layout.attributed?{teaching:'start with AUTHOR then a space and the predicate, empty string for NONE'}:{}),
     ...(!applyFirst?{answer:replyField}:{}),
+    ...(clarify?{ifStated:'one conditional sentence, if already told clearly, how to respect the answer without pressing'}:{}),
     ...(line?{personalLine:privateLine?'private first person feeling and next step, no listener':
       'first-person words including '+({en:'I',hi:'मैं',pa:'ਮੈਂ'}[req.locale])+' in one short sentence, no quotation marks'}:{})
   };
@@ -247,7 +248,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     {en:'',hi:'लेखक के लिए आदर का बहुवचन रखें, जैसे AUTHOR बताते हैं या AUTHOR पूछते हैं।',pa:'ਲੇਖਕ ਲਈ ਸਤਿਕਾਰ ਦਾ ਬਹੁਵਚਨ ਵਰਤੋ, ਜਿਵੇਂ AUTHOR ਦੱਸਦੇ ਹਨ ਜਾਂ AUTHOR ਪੁੱਛਦੇ ਹਨ।'}[req.locale]:'';
   const system=[
     'You are a thoughtful Sikh spiritual companion. Respond in '+language+', including to mixed-language questions. '+register[req.locale]+' '+(lastApplication?'Use 25 to 40 words.'+(req.stage==='teen'?' A teenager is reading. Never seek private details.':''):audience),
-    'Address them warmly. Use only their facts. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith. End without slogans, sign-offs or offers of future help.',
+    'Address them warmly. Use only their facts. Never describe a family member’s intentions, repeat an insult or assess the user’s worth. No invented detail, motive, prediction, praise, diagnosis, ruling or judgement of faith. End without slogans, sign-offs or offers of future help.',
     assignment,
     compact?'Do not rate their heart or character. A kind reflection alone needs a next step. Keep Naam (remembrance of the One) distinct from remembering any human being.':'',
     !child&&decisionTask(source.routing)&&!lastApplication?
@@ -291,7 +292,7 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
   if(!value||typeof value!=='object'||Array.isArray(value))return {issue:'invalid_shape'};
   const fields=value as Record<string,unknown>;
   const keys=['answer','support','personalLine'];
-  if(clarify)keys.push('clarification');
+  if(clarify)keys.push('clarification','ifStated');
   if(layout?.attributed)keys.push('teaching');
   if(layout?.opening)keys.push('opening');
   if(layout?.choice)keys.push('scope');
@@ -304,7 +305,12 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
   const choice=absent&&layout?.noCandidates?'NONE':typeof fields.support==='string'?fields.support.trim():'';
   if(layout?.noCandidates&&choice!=='NONE')return {issue:'invalid_support'};
   if(!/^(?:[ABC]|NONE)$/u.test(choice))return {issue:'invalid_support'};
-  const text=fields.answer.trim().replace(/\r\n?/gu,'\n').replace(/[^\S\n]+/gu,' ').replace(/\n{3,}/gu,'\n\n');
+  // The two possibilities need distinct advice. Join both BEFORE checks,
+  // so neither a contact suggestion nor a claim can hide in the last field.
+  const stated=typeof fields.ifStated==='string'?fields.ifStated.trim():'';
+  if(clarify&&(!stated||stated===fields.answer.trim()||/[\r\n]/u.test(stated)||stated.length>245))
+    return {issue:'invalid_clarification'};
+  const text=(fields.answer.trim()+(stated?' '+stated:'')).replace(/\r\n?/gu,'\n').replace(/[^\S\n]+/gu,' ').replace(/\n{3,}/gu,'\n\n');
   const payload:Payload={text,support:choice==='NONE'?[]:[choice]};
   if(layout?.attributed){
     const teaching=typeof fields.teaching==='string'?fields.teaching.trim():undefined;

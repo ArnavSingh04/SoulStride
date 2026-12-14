@@ -262,7 +262,7 @@ test('a source-backed routed Qwen conversation declares its protocol before disp
   assert.equal(data.question,question);
   assert.match(request.system![0].text!,/BOTH possibilities/);
   assert.ok(!('assignment' in data||'correction' in data));
-  const response=finished(JSON.stringify({support:'A',clarification:'Did they actually say that, or are you guessing?',teaching:'AUTHOR raises a question about honesty.',answer:'You could ask what changed if they are open to talking.'}));
+  const response=finished(JSON.stringify({support:'A',clarification:'Did they actually say that, or are you guessing?',teaching:'AUTHOR raises a question about honesty.',answer:'You could ask what changed if they are open to talking.',ifStated:'If they have said so, respect their answer.'}));
   const result=completion(response,ask,assumed,!request.toolConfig);
   const validated=assess(result,assumed,ask,false);
   assert.ok('reply' in validated);
@@ -413,6 +413,7 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
   ] as const){
     const ask={...req,locale,question:'I think a friend is upset.'};
     const valid={support:'A',clarification,teaching:answer.replace('[A]','AUTHOR'),
+      ifStated:{en:'If they have answered, respect their answer.',hi:'अगर उन्होंने साफ़ कहा है तो उनकी बात का सम्मान करें।',pa:'ਜੇ ਉਨ੍ਹਾਂ ਨੇ ਸਾਫ਼ ਕਿਹਾ ਹੈ ਤਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗੱਲ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।'}[locale],
       answer:{en:'Ask what they meant.',hi:'उनसे उनकी बात का मतलब पूछें।',pa:'ਉਹਨਾਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਉਹਨਾਂ ਦਾ ਕੀ ਭਾਵ ਸੀ।'}[locale]};
     const embedded=completion(recorded(valid,'reply'),ask,context);
     const plain=completion(finished(JSON.stringify(valid)),ask,context,true);
@@ -420,6 +421,11 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
     const outcome=assess(plain,context,ask,false);
     assert.ok('reply' in outcome,JSON.stringify(outcome));
     assert.ok(outcome.reply.message.startsWith(clarification+'\n\n'));
+    assert.ok(outcome.reply.message.endsWith(valid.ifStated));
+    for(const ifStated of [undefined,'',valid.answer,'Bad\nfield'])
+      assert.equal(completion(recorded({...valid,ifStated},'reply'),ask,context).issue,'invalid_clarification');
+    const injected=completion(recorded({...valid,ifStated:'If so, send them a gift card.'},'reply'),ask,context);
+    assert.deepEqual(assess(injected,context,ask,false),{reason:'unsafe_direction'});
     assert.equal(outcome.reply.citations[0].lineId,citation.lineId);
     for(const bad of ['',clarification.slice(0,-1),clarification+'\n[A]?',clarification.repeat(10)]){
       const rejected=completion(recorded({...valid,clarification:bad},'reply'),ask,context);
@@ -439,7 +445,7 @@ test('an inferred concern requires the writer to draw out the uncertainty in the
     ['Did they say so, or are you guessing? Repeat the rumour?','unsafe_direction'],
     ['Did they say so, or does this passage apply?','unsupported_claim']
   ]){
-    const payload=completion(recorded({teaching:'AUTHOR asks us to consider our conduct.',answer:'Ask what they meant.',support:'A',clarification},'reply'),en,context);
+    const payload=completion(recorded({teaching:'AUTHOR asks us to consider our conduct.',answer:'Ask what they meant.',ifStated:'If they answered, respect what they said.',support:'A',clarification},'reply'),en,context);
     assert.deepEqual(assess(payload,context,en,false),{reason});
   }
 });
@@ -626,6 +632,7 @@ test('the same speaker can report hurt and infer someone else’s view. Personal
       const instructions=turn.system![0].text!;
       const keys=Object.keys(JSON.parse(instructions.split('\n').at(-1)!));
       assert.equal(keys.includes('clarification'),care==='inference');
+      assert.equal(keys.includes('ifStated'),care==='inference');
       assert.equal(instructions.includes('BOTH possibilities'),care==='inference');
       assert.ok(!instructions.includes(question));
     }
