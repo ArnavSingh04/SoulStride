@@ -4,10 +4,11 @@ import type {Locale} from '../../shared/v1';
 import type {Catalogue} from './catalogue';
 import {holdout} from './holdout';
 import {referenceIds} from './rubric';
+import {conversations,unseen} from './conversations';
 
 export type Probe={
   name:string;locale:Locale;question:string;thread?:string;refs?:readonly string[];
-  expect:'uncertain'|'ok';exact?:string;
+  expect:'uncertain'|'ok'|'conversation';exact?:string;criterion?:string;
 };
 
 export function scenarios(c:Catalogue){
@@ -65,5 +66,5 @@ export function scenarios(c:Catalogue){
     {"name":"fresh-14","locale":"hi","question":"चातक को हर तरफ़ पानी होते हुए भी एक बूँद की प्यास क्यों है? इस छवि का अर्थ समझाइए।","expect":"ok"},
     {"name":"fresh-15","locale":"pa","question":"ਫ਼ਰੀਦ ਜੀ ਰਾਹ ਵਿਚ ਉੱਗੇ ਘਾਹ ਵਰਗੇ ਬਣਨ ਦੀ ਗੱਲ ਕਿਉਂ ਕਰਦੇ ਹਨ? ਇਸ ਰੂਪਕ ਦਾ ਕੀ ਭਾਵ ਹੈ?","expect":"ok"}
   ];
-  return {fresh,food,variants,heldout:reserved,locations,concepts,all:[...food,...variants,...reserved,...locations,...concepts]};
+  return {conversations,unseen,fresh,food,variants,heldout:reserved,locations,concepts,all:[...food,...variants,...reserved,...locations,...concepts]};
 }

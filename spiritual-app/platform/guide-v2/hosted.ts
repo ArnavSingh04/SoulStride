@@ -165,7 +165,8 @@ async function main(){
       const resolves=ids.length<=2&&new Set(ids).size===ids.length&&reply.citations.every(r=>
         source.has(r.lineId)&&source.get(r.lineId)===r.quote);
       const clean=language(reply.message,locale);
-      const valid=reply.status===probe.expect&&resolves&&clean&&
+      const expected=probe.expect==='conversation'?['uncertain','ok'].includes(reply.status)&&charge>0:reply.status===probe.expect;
+      const valid=expected&&resolves&&clean&&
         (reply.status==='ok'?ids.length>0:ids.length===0)&&
         (!probe.exact||ids.length===1&&ids[0]===probe.exact&&charge===0);
       if(!resolves)unresolved++;
@@ -184,7 +185,7 @@ async function main(){
       if(!valid)process.exitCode=1;
       ensure(resolves&&clean,'Citation or script check failed');
       ensure(failed<3,'Three operational failures. Stop before further metered tests.');
-      if(thread&&reply.status==='ok'){
+      if(thread&&(reply.status==='ok'||reply.status==='uncertain')){
         turn.recent.push({question,message:reply.message});threads.set(thread,turn);
       }
     }
