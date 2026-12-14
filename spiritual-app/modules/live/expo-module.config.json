@@ -1,4 +1,4 @@
 {
   "platforms": ["android"],
-  "android": { "modules": ["app.soulstride.live.FollowModule"] }
+  "android": { "modules": ["app.soulstride.live.FollowModule", "app.soulstride.live.CalendarModule"] }
 }

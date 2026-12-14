@@ -7,7 +7,8 @@ import {authorName} from '../sources/titles';
 import {dailySelections} from '../mobile/daily-selections';
 import {dailyReading,dailySelection,dailyTarget} from '../mobile/daily';
 import {preset,readable,resolveLayers} from '../mobile/layers';
-import {empty,parseState} from '../mobile/model';
+import {empty,parseState,localDay} from '../mobile/model';
+import {dayCaption,wallClock} from '../mobile/calendar';
 import {angLabel,fullTarget,occurrence,remember,sequence} from '../mobile/reading';
 
 const date=(i:number,hour=0)=>new Date(2026,11,14+i,hour);
@@ -110,4 +111,24 @@ test('every selection has an accessible reading and reflection in each language 
       }
     }
   }
+});
+
+test('a warm process uses the current phone offset without moving the event instant',()=>{
+  const same=new Date('2026-12-14T09:17:00.000Z');
+  const sydney=wallClock(same,660),pago=wallClock(same,-660);
+  a.equal(localDay(sydney),'2026-12-14');
+  a.equal(localDay(pago),'2026-12-13');
+  a.equal(sydney.getHours(),20);
+  a.equal(pago.getHours(),22);
+  a.equal(sydney.getMinutes(),17);
+  a.match(dayCaption(pago,'en'),/Sunday.*13 December/);
+  a.match(dayCaption(sydney,'en'),/Monday.*14 December/);
+  a.equal(dailySelection(sydney),dailySelections[0]);
+  a.equal(dailySelection(pago),dailySelections.at(-1));
+  a.equal(dailySelection(wallClock(same,660)),dailySelection(sydney));
+  a.equal(localDay(wallClock(new Date('2026-12-31T10:03:00Z'),840)),'2027-01-01');
+  a.equal(wallClock(same,345).getMinutes(),2);
+  a.equal(wallClock(same,NaN).getTime(),same.getTime());
+  wallClock(same).setDate(11);
+  a.equal(same.toISOString(),'2026-12-14T09:17:00.000Z');
 });

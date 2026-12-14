@@ -4,7 +4,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import {corpus} from '../sources';
 import type {Entry} from '../shared/v2';
 import {starter} from '../shared/v2';
-import type {State} from './model';
+import {localDay,type State} from './model';
 import {clock,nextSlot} from './routine';
 import {lastTarget,resume,occurrence,prayerTitle,titleFor,positionLabel} from './reading';
 import {dayCaption,fullDays} from './calendar';
@@ -55,7 +55,7 @@ export function Home({s,entries,now,settings,open,readToday,jump,study,live,revi
     action={()=>slot?open(resume(s,slot.prayer,false,slot.id)):jump('routine')}/>;
   const saved=lastTarget(s);
   const reading=saved??occurrence('japji-sahib',0)!;
-  const plan=recommend(s,entries);
+  const plan=recommend(s,entries,s.strand,localDay(now));
   const e=plan.entry;
   const first=e.id===starter&&!s.done[starter]&&!plan.resume;
   const title=titleForLesson(e,s);

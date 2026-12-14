@@ -3,6 +3,7 @@ import {Platform} from 'react-native';
 import type {State} from './model';
 import {corpus} from '../sources';
 import {diffReminders,reminderRouter} from './routine';
+import {offsetMinutes} from './zone';
 import {prayerTitle} from './reading';
 const channelId='paath-quiet-v1';
 N.setNotificationHandler({handleNotification:async()=>({shouldShowBanner:true,shouldShowList:true,shouldPlaySound:false,shouldSetBadge:false})});
@@ -32,7 +33,7 @@ export function reconcile(s:Pick<State,'routine'|'locale'>,scope:string){
     const permission=await N.getPermissionsAsync();
     const enabled=permission.granted&&await channelEnabled();
     const wanted=enabled?s.routine.filter(x=>corpus.prayers.some(p=>p.id===x.prayer)):[];
-    const zone=[Intl.DateTimeFormat().resolvedOptions().timeZone,new Date().getTimezoneOffset(),locale].join('/');
+    const zone=[Intl.DateTimeFormat().resolvedOptions().timeZone,-offsetMinutes(new Date()),locale].join('/');
     const {cancel,schedule}=diffReminders(wanted,scope,old,zone);
     for(const id of cancel)await N.cancelScheduledNotificationAsync(id);
     if(!enabled&&s.routine.some(x=>x.remind))throw Error('Reminders disabled');

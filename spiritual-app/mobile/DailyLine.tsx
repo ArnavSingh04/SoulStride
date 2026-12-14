@@ -27,7 +27,8 @@ export function DailyLine({s,now,readToday}:Props){
     translation:t('Historical translation','ऐतिहासिक अनुवाद','ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ'),
     meaning:note,fallback:''
   };
-  const spoken=[fallback,type[lead.kind],lead.text,lead.attribution,meaning&&note,meaning,credit].filter(Boolean).join('. ');
+  const spoken=[fallback,type[lead.kind],lead.text,lead.attribution,meaning&&note,meaning,credit].filter(Boolean)
+    .map(v=>String(v).replace(/[.]+$/u,'')).join('. ');
   const stacked=width/fontScale<350;
   return <View style={{paddingHorizontal:4,marginTop:5}}>
     <Divider inset={0}/>

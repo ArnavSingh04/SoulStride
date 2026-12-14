@@ -8,7 +8,7 @@ import {nameMatches} from '../sources/reader';
 import {Button,Chip,T,useUI} from './ui';
 import {allowReminders} from './reminders';
 import {active,clock,groupOf,key,minutesBefore,newSitting,suggestTime,ordered,record,reminderOffsets,undo,updateSlot} from './routine';
-import {fullDays} from './calendar';
+import {fullDays,wallClock} from './calendar';
 import type {Occurrence,State} from './model';
 import {prayerTitle,resume} from './reading';
 import type {Open} from './Library';
@@ -170,11 +170,11 @@ export function Routine({s,save,open,denied}:{s:State;save:Save;open:Open;denied
   const {fontScale,width}=useWindowDimensions();
   const [edit,start]=useState<Slot>();
   const [history,showHistory]=useState(false);
-  const [now,refresh]=useState(()=>new Date());
+  const [now,refresh]=useState(()=>wallClock());
   const [settingsError,setError]=useState(false);
   const [busy,toggleBusy]=useState(false);
   useEffect(()=>{
-    const reload=()=>refresh(new Date());
+    const reload=()=>refresh(wallClock());
     const timer=setInterval(reload,30000);
     const sub=AppState.addEventListener('change',state=>{if(state==='active')reload()});
     return ()=>{clearInterval(timer);sub.remove()};
@@ -191,7 +191,7 @@ export function Routine({s,save,open,denied}:{s:State;save:Save;open:Open;denied
   };
   const toggle=async(slot:Slot)=>{
     if(busy)return;
-    const date=new Date();
+    const date=wallClock();
     refresh(date);
     if(!active(slot,date))return;
     toggleBusy(true);

@@ -1,10 +1,11 @@
 import type {ProgressEvent} from '../shared/v1';
+import {wallClock} from './calendar';
 import {localDay,schedule,type Repeat,type State} from './model';
 export function mergeProgress(state:State,remote:ProgressEvent[],repeats:Repeat[]=[]):State {
   const done={...state.done};
   for(const e of remote){
     if(e.kind!=='complete'||e.objectiveId in done)continue;
-    const due=new Date(e.at);
+    const due=wallClock(new Date(e.at));
     due.setDate(due.getDate()+(e.score<50?1:2));
     done[e.objectiveId]={at:e.at,due:localDay(due),score:e.score};
   }

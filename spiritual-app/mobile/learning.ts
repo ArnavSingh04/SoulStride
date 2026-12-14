@@ -1,5 +1,6 @@
 import type {Locale,Variant} from '../shared/v1';
 import {starter,viewKey,type Entry,type Topic} from '../shared/v2';
+import {wallClock} from './calendar';
 import {localDay,profile,reviewQueue,start,type State,type Step} from './model';
 
 export const titleForLesson=(entry:Entry,s:State)=>entry.titles[viewKey(profile(s))];
@@ -71,7 +72,7 @@ export function resumeNumber(s:State,plan:Plan,revision?:string){
   if(!step.index)return step.insight?2:1;
   return step.index+(step.revisit?1:2);
 }
-export function recommend(s:State,entries:Entry[],strand=s.strand,today=localDay(new Date())):Plan{
+export function recommend(s:State,entries:Entry[],strand=s.strand,today=localDay(wallClock())):Plan{
   const ordered=pathway(entries,strand);
   const choices=ordered.length?ordered:pathway(entries);
   const step=s.step;
@@ -88,7 +89,7 @@ export function recommend(s:State,entries:Entry[],strand=s.strand,today=localDay
     const plan={entry:due,review:true,again:false,resume:!!s.parked?.[id+'/review'],
       ...(id!==due.id?{reviewId:id}:{})};
     const recent=(due.focus?.origins??[]).filter(k=>k!==id).map(k=>s.done[k])
-      .filter(x=>x?.reviewed&&localDay(new Date(x.reviewed))===today)
+      .filter(x=>x?.reviewed&&localDay(wallClock(new Date(x.reviewed)))===today)
       .sort((a,b)=>a.reviewed!.localeCompare(b.reviewed!));
     if(!recent.length||plan.resume)return plan;
     other??={...plan,reviewTurn:(recent[0].round??1)-1+recent.length};

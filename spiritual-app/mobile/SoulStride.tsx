@@ -7,6 +7,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import {useFonts} from 'expo-font';
 import {type Entry} from '../shared/v2';
 import {localDay} from './model';
+import {wallClock} from './calendar';
 import {Button,T,UI,palette,useUI,type Icon} from './ui';
 import {useDevice,type Device} from './device';
 import {Guide} from './guide';
@@ -98,13 +99,13 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
   const [stack,navigate]=useState<Route[]>([]);
   const [aa,sheet]=useState(false);
   const [denied,setDenied]=useState(false);
-  const [now,setNow]=useState(()=>new Date());
+  const [now,setNow]=useState(()=>wallClock());
   const [missing,error]=useState(false);
   const [keyboard,setKeyboard]=useState(false);
   const reminder=useRef<(id:string)=>void>(()=>{});
   const {routine,locale}=s;
   useEffect(()=>{
-    const update=()=>setNow(new Date());
+    const update=()=>setNow(wallClock());
     const timer=setInterval(update,30000);
     const refresh=()=>reconcile({routine,locale},scope).then(()=>setDenied(false),()=>setDenied(true));
     refresh();
@@ -119,7 +120,7 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     navigate(value=>[...value,route]);
   };
   const jump=useCallback((to:Tab)=>{
-    Keyboard.dismiss();ref.current=to;select(to);setNow(new Date());error(false);sheet(false);navigate([]);
+    Keyboard.dismiss();ref.current=to;select(to);setNow(wallClock());error(false);sheet(false);navigate([]);
     mount(old=>old.includes(to)?old:[...old,to]);
   },[ref]);
   useEffect(()=>{

@@ -1,4 +1,5 @@
 import {locales,stages,type Locale,type Objective,type Profile,type ProgressEvent,type Stage} from '../shared/v1';
+import {wallClock} from './calendar';
 import {prayerIds} from '../sources/prayers';
 
 import {migrateReading} from './layers';
@@ -41,7 +42,7 @@ export function profile(s:State):Profile{return {locale:s.locale??'en',stage:s.s
 export function localDay(d:Date){
   return [d.getFullYear(), String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
 }
-export function reviewQueue(s:State,today=localDay(new Date())){
+export function reviewQueue(s:State,today=localDay(wallClock())){
   return Object.keys(s.done).filter(id=>s.done[id].due<=today).sort((a,b)=>s.done[a].due.localeCompare(s.done[b].due));
 }
 export function shuffled<T>(list:T[],seed:number){
@@ -72,7 +73,7 @@ export function miss(s:State,exerciseId:string):State{
 export function schedule(old:Completion,e:Repeat):Completion{
   if((old.round??0)>=e.round)return old;
   const level=e.score<100?0:Math.min(6,(old.level??0)+1);
-  const date=new Date(e.at);
+  const date=wallClock(new Date(e.at));
   date.setDate(date.getDate()+[1,4,9,18,35,70,120][level]);
   return {...old,due:localDay(date),reviewed:e.at,level,round:e.round};
 }
@@ -82,9 +83,9 @@ export function finish(s:State,count:number,now=new Date()):State{
   const {id,review,missed}=step;
   const old=s.done[id];
   const next={...s,step:undefined};
-  if(step.practice||(review?(!old||old.due>localDay(now)||(step.repeat??0)!==(old.round??0)):!!old))return next;
+  if(step.practice||(review?(!old||old.due>localDay(wallClock(now))||(step.repeat??0)!==(old.round??0)):!!old))return next;
   const score=Math.max(0,Math.round((1-missed.length/count)*100));
-  const at=now.toISOString(), due=new Date(now);
+  const at=now.toISOString(), due=wallClock(now);
   due.setDate(due.getDate()+(score<50?1:2));
   const event={objectiveId:id,round:(old?.round??0)+1,score,at};
   const completion=review?schedule(old,event):{at,score,due:localDay(due)};

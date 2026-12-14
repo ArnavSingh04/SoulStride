@@ -6,6 +6,7 @@ import {ensureAng} from '../../sources/pages';
 import {sectionTitle} from '../../sources/titles';
 import type {Open} from '../Library';
 import type {State} from '../model';
+import {wallClock} from '../calendar';
 import {availability,resolveLayers} from '../layers';
 import {active,key,record,undo} from '../routine';
 import {angOf,bookmark,fullTarget,pageOf,positionLabel,remember,titleFor,type Target} from '../reading';
@@ -97,7 +98,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
   const book=saved?t('Remove bookmark','बुकमार्क हटाएँ','ਨਿਸ਼ਾਨ ਹਟਾਓ'):t('Bookmark this line','पंक्ति सहेजें','ਪੰਕਤੀ ਸੰਭਾਲੋ');
   const searchLabel=t('Search or jump','खोजें या जाएँ','ਖੋਜੋ ਜਾਂ ਅੱਗੇ ਜਾਓ');
   const slot=temporary?undefined:s.routine.find(x=>x.id===at.occurrence&&x.prayer===at.seq);
-  const now=new Date();
+  const now=wallClock();
   const done=!!slot&&!!s.log[key(slot.id,now)];
   const mark=async(target:Target)=>{
     const removing=s.bookmarks.includes(target.id);
@@ -113,7 +114,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
   };
   const toggleDone=async()=>{
     if(!slot)return;
-    const date=new Date();
+    const date=wallClock();
     if(!active(slot,date))return;
     cancel();
     const checked=!!s.log[key(slot.id,date)];
