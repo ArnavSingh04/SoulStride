@@ -6,6 +6,10 @@ The baseline and its historical [rights inventory](../rights.json) remain intact
 
 SoulStride reading aids were written with Codex against the project's checked Gurmukhi. They offer one possible reading. They have no scholarly, community or native-speaker sign-off. The words in these arrays belong to the editorial layer alone. The source, the pronunciation aids and the historical English rendering at `jp.292` retain their own fields. No paid generation service was used.
 
+### Japji Sahib, Pauri 6
+
+At `jp.049` the first-person voice considering a pilgrimage bath asks what it could yield apart from being pleasing to the One. Compare the [parallel readings on Ang 2](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=&k=1&p=1&r=1&t=0) and the [GNNSJ reading](https://gnnsj.org/sikh-dharam/gurbani/jap-ji-sahib/). Some readings emphasise the person, others the act in relation to divine will. Read with the question across creation, the jewels disclosed by hearing the Guru and the prayer to remember the one Giver. Leave room for the range of readings of *karamā*. Neither a pilgrimage nor an inability to make one establishes anyone’s spiritual worth. Only the explanatory note has changed in the reading layers.
+
 ## Six restored paaths
 
 The [source audit](../AUDIT.md) records sequence and edition differences. The six readings add 540 links and 332 newly authored trilingual notes. The remaining 208 links resolve to previously annotated occurrences, including all of Benti Chaupai within Rehras (S.), all of Kirtan Sohila in SGGS and the opening 17 lines of Shabad Hazare. Only proven shared IDs reuse an entry.
