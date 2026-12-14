@@ -38,10 +38,16 @@ import {j37grace} from './j37grace';
 import {j37} from './j37';
 import {j38} from './j38';
 import {j39} from './j39';
+import {sd1} from './sd1';
+import {sd2} from './sd2';
+import {sd3} from './sd3';
+import {sd3b} from './sd3b';
+import {sd4} from './sd4';
+import {sd5} from './sd5';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
   j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
   j26,j27,starter,j29,j30,j31,j32,j33,j34,j35,j36,j37grace,
-  j37,j38,j39
+  j37,j38,j39,sd1,sd2,sd3,sd3b,sd4,sd5
 ];
