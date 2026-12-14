@@ -7,6 +7,7 @@ import { randomInt } from 'node:crypto';
 import { corpus as archiveSource } from '../sources';
 import { courseCorpus } from './v2/extended';
 import { compile } from './life/compile';
+import { chapterFor } from '../shared/chapters';
 import type { LessonVariant } from './v2/author';
 import { pack } from '../mobile/content';
 import { validateObjectives } from './validate';
@@ -61,10 +62,14 @@ function variant(v:Variant){
 function objective(o:Objective){
   const passage=corpus.passages.find(p=>p.id===o.passageId);
   const context=current?.objectives.find(r=>r.id===o.id)?.focus.context??passage?.lineIds??[];
+  const ids=new Set(context);
+  const parts=[...new Set(current?.teaching.inventory.filter(r=>ids.has(r.lineIds[0])).map(r=>r.passageId))];
+  const chapter=parts.length?chapterFor(o.id,parts.map(id=>corpus.passages.find(p=>p.id===id)!.title)).en:
+    passage?.title.en??o.passageId;
   const lines=context.map(id=>corpus.lines.find(l=>l.id===id));
   const editions=corpus.editions.filter(e=>lines.some(l=>l?.edition===e.id));
   return `<section data-objective="${esc(o.id)}">
-    <h2>${esc(passage?.title.en??o.passageId)} · ${esc(o.id)}</h2>
+    <h2>${esc(chapter)} · ${esc(o.id)}</h2>
     <p>${esc(o.author)} · SGGS Ang ${o.ang} · Requires ${esc(o.prerequisites.join(', ')||'no prior lesson')}</p>
     <details open><summary>Passage context · highlighted lines are taught</summary>
       ${lines.map(line=>line?`<div class="line ${o.lineIds.includes(line.id)?'quoted':''}">

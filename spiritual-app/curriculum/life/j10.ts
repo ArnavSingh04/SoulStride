@@ -115,7 +115,7 @@ today ਕਿਸੇ ਹੋਰ ਦੀ ਚੀਜ਼ ਵੇਖ ਕੇ ਆਪਣੀ �
     teen:story(`
 # Twice down the page
 scene You’ve read the same page of Japji twice. Ask what you just heard and you draw a blank. Your phone lights up again. It’s Mehak. You’ve shown her the turn in the dance routine four times. “Can we try it again tomorrow?” Even as you were reading you were working out how to say no.
-read In Pauri 10 Guru Nanak Dev Ji speaks of the honour of study and of attention coming to rest in sahaj, a natural steadiness, as we listen to Naam, Waheguru’s Name. Then Pauri 11 takes us deep into pools of virtue. Imagine knowing how to say “patience” and wondering how far into that pool you’ve been.
+read In Pauri 10 Guru Nanak Dev Ji speaks of the honour of study. As we listen to Naam, Waheguru’s Name, our attention comes to rest in sahaj, a natural steadiness. Then Pauri 11 takes us deep into pools of virtue. Imagine knowing how to say “patience” and wondering how far into that pool you’ve been.
 ? phone | You put the phone down. You’d like to listen again, but you’re still annoyed. | What can you try while that feeling is there?
 - ready | Wait till I feel patient. Then I’ll be in the right state to listen to Naam. | A break might help. If you have to be patient before you listen, how will listening ever teach you patience?
 + return | Go back to the line about the pools. Hear it again with Mehak still on my mind. | You can turn to Waheguru with the very thing that was taking up all that space. See what you hear this time.

@@ -12,9 +12,21 @@ import {eight} from './j08';
 import {nine} from './j09';
 import {j10} from './j10';
 import {j12} from './j12';
+import {j14} from './j14';
+import {j15} from './j15';
+import {j16a} from './j16a';
+import {j16b} from './j16b';
+import {j18} from './j18';
+import {j19} from './j19';
+import {j20} from './j20';
+import {j21} from './j21';
+import {j23} from './j23';
+import {j24} from './j24';
+import {j25} from './j25';
 import {starter} from './starter';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
-  j12,starter
+  j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
+  starter
 ];

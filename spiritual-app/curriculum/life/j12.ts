@@ -75,7 +75,7 @@ scene On the phone you tell your cousin about his first mango, waiting for him a
 ~ What could you tell him about sitting with Biji?
 = How softly she says Waheguru. | He might hear that for himself over the phone.
 = How it feels when she holds my hand. | He might want to sit on her other side when he comes.
-read You can tell someone about a taste. They still have to try it. Guru Nanak Dev Ji tells us that even the best writer can’t describe all that happens when we take Naam, Waheguru’s Name, to heart. We know it inside. Our understanding can grow to take in all the worlds.
+read You can tell someone about a taste. They still have to try it. Guru Nanak Dev Ji speaks of taking Naam, Waheguru’s Name, to heart. Even the best writer can’t describe all that happens. We know it inside. Our understanding can grow to take in all the worlds.
 ? visit | Your cousin comes over. “You said it feels lovely and warm. What if I don’t feel warm?” | How could you invite him to discover what it’s like for him?
 + sit | “That’s how it feels to me sometimes. Want to sit with Biji and me?” | He sits down beside you. You can say Waheguru together and let him discover what it’s like for him.
 - same | “Sit with us. I’ll tell you exactly how it should feel.” | You want him to know what to expect. He can remember Waheguru even if he feels something quite different.
