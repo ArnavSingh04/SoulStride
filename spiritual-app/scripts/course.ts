@@ -3,6 +3,7 @@ import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {gzipSync} from 'node:zlib';
 import {pack} from '../mobile/content';
+import {chapterFor} from '../shared/chapters';
 import {compile} from '../curriculum/life/compile';
 import {courseCorpus} from '../curriculum/v2/extended';
 import {pageText} from '../sources/pages';
@@ -11,13 +12,15 @@ import {type CourseManifest,type Entry,type Seed,groupSize,starter,angKey,lesson
   windowWidth,projection,validateManifest,validateBlock,validateAngs,maxManifestBytes} from '../shared/v2';
 
 const hash=(s:string)=>createHash('sha256').update(s,'utf8').digest('hex');
-export function buildCourse(version='2.8.0',previous:string|null='2.7.0',out='dist/v2'){
+export function buildCourse(version='2.9.0',previous:string|null='2.8.0',out='dist/v2'){
   const corpus=courseCorpus();
   const {objectives,teaching,topics,archive}=compile();
   const catalog:Entry[]=objectives.map(({quote,variants,...o},i)=>{
-    const passage=corpus.passages.find(p=>p.id===o.passageId)!;
+    const context=new Set(o.focus.context);
+    const parts=[...new Set(teaching.inventory.filter(row=>context.has(row.lineIds[0])).map(r=>r.passageId))];
+    const chapter=chapterFor(o.id,parts.map(id=>corpus.passages.find(p=>p.id===id)!.title));
     const titles=Object.fromEntries(variants.map(v=>[viewKey(v),v.title])) as Entry['titles'];
-    return {...o,titles,topic:topics.get(o.id)!,chapter:passage.title,strand:o.id.split('.')[0],batch:Math.floor(i/groupSize)};
+    return {...o,titles,topic:topics.get(o.id)!,chapter,strand:o.id.split('.')[0],batch:Math.floor(i/groupSize)};
   });
   const chunks:CourseManifest['chunks']={};
   const manifest:CourseManifest={schema:2,version,previous,sourceHash:projection,review:'verified',

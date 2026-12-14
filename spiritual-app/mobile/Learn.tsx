@@ -8,6 +8,7 @@ import {profile,type State} from './model';
 import {geometry,riverPath,type NodeBox} from './pathGeometry';
 import {loadVariant} from './segments';
 import {linkEntry,pathProbe} from './pathProbe';
+import {chapterTitles} from '../shared/chapters';
 import {available,pathway,recommend,strandTitle,studyKey,theme,titleForLesson,unmet,type Plan} from './learning';
 import {Bar,Link,type Save} from './Controls';
 import {Divider,Field,Item,Sheet,Tool} from './reader/controls';
@@ -28,7 +29,7 @@ function Picker({entries,s,choose,focus,close,linear,change}:{entries:Entry[];s:
     truth:t('Living truthfully','सच्चा आचरण','ਸੱਚਾ ਆਚਰਨ')
   };
   const search=studyKey(query);
-  const source=entries.filter(e=>(!topic||theme(e)===topic)&&(!search||[titleForLesson(e,s),e.chapter[lang],e.chapter.en,names[theme(e)]].some(v=>studyKey(v).includes(search))));
+  const source=entries.filter(e=>(!topic||theme(e)===topic)&&(!search||[titleForLesson(e,s),...chapterTitles(e.chapter[lang]),...chapterTitles(e.chapter.en),names[theme(e)]].some(v=>studyKey(v).includes(search))));
   const list=search||topic?source:[...new Map([...source].reverse().map(e=>[by==='book'?e.strand:by==='part'?e.passageId:theme(e),e])).values()].reverse().sort((a,b)=>a.order-b.order);
   const q=t('Find a story or unit','कहानी या इकाई खोजें','ਕਹਾਣੀ ਜਾਂ ਇਕਾਈ ਲੱਭੋ');
   return <Sheet expanded title={t('Choose what to study','क्या सीखना है चुनें','ਕੀ ਸਿੱਖਣਾ ਹੈ ਚੁਣੋ')} close={close}>

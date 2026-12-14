@@ -214,6 +214,7 @@ class Opening(smoke.TestPhone):
         self.capture(key + '-reader')
         self.back()
         self.find('open-source')
+        self.read_on()
         self.expect(v['explanation'], True)
         self.capture(key + '-insight')
         self.tap('advance')

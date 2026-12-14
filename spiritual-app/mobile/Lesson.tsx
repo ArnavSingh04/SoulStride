@@ -3,6 +3,7 @@ import {ActivityIndicator,Pressable,ScrollView,View,useWindowDimensions} from 'r
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type {Variant} from '../shared/v1';
 import type {Entry,CourseManifest} from '../shared/v2';
+import {partLabels} from '../shared/chapters';
 import {ensureAng} from '../sources/pages';
 import {lineById} from '../sources/reader';
 import {authorName} from '../sources/titles';
@@ -17,10 +18,11 @@ import {finish,miss,profile,shuffled,type State,type Step} from './model';
 import {alignStep,advanceStory,sceneNumber,nextStep,practiceTask} from './learning';
 
 type Props={s:State;save:Save;course:CourseManifest;entry:Entry;close:()=>void;complete:()=>void;read:(id:string)=>void;openAa:()=>void};
-function Context({s,entry,read,full,all=false}:{s:State;entry:Entry;read:Props['read'];full?:()=>void;all?:boolean}){
+function Context({s,course,entry,read,full,all=false}:{s:State;course:CourseManifest;entry:Entry;read:Props['read'];full?:()=>void;all?:boolean}){
   const {lang,t,p,ang}=useUI();
   const [expanded,expand]=useState(false);
   const lines=(all&&entry.focus?entry.focus.context:entry.lineIds).map(id=>lineById(id)!);
+  const labels=partLabels(course.teaching,entry,lang,lines.map(l=>l.id));
   const last=lines[lines.length-1]?.ang;
   const long=lines.length>2;
   const moreSpans=!all&&entry.focus&&entry.focus.spans.length>1;
@@ -44,7 +46,9 @@ function Context({s,entry,read,full,all=false}:{s:State;entry:Entry;read:Props['
       </Pressable>}
     <View style={{paddingLeft:12,borderLeftWidth:3,borderColor:p.action,gap:6}}>
       {lines.slice(0,lastShown).map(line=>line&&<React.Fragment key={line.id}>
-        {starts.has(line.id)&&<T color={p.action} size={13} heavy>{t('Another excerpt','एक और अंश','ਇਕ ਹੋਰ ਅੰਸ਼')} · {ang} {line.ang}</T>}
+        {(starts.has(line.id)||labels.has(line.id))&&<T color={p.action} size={13} heavy>
+          {labels.get(line.id)??t('Another excerpt','एक और अंश','ਇਕ ਹੋਰ ਅੰਸ਼')} · {ang} {line.ang}
+        </T>}
         <Layers line={line} s={s}/>
       </React.Fragment>)}
       {s.meaning&&lines.some(l=>l?.meanings?.[s.language])&&<T size={13} color={p.soft}>{t('Provisional reading notes','समझ के लिए आरंभिक भाव','ਸਮਝ ਲਈ ਮੁੱਢਲੇ ਭਾਵ')}</T>}
@@ -59,6 +63,18 @@ function Context({s,entry,read,full,all=false}:{s:State;entry:Entry;read:Props['
 function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&Props){
   const {p,lang,t,next}=useUI();
   const step=alignStep(v,s.step!,course.version);
+  // Keep the interpretation in the journey. On a compact phone the
+  // passage alone can fill the viewport, especially with several layers.
+  const viewport=useRef({height:0,offset:0,content:0});
+  const [more,setMore]=useState(false);
+  const measure=(part:Partial<typeof viewport.current>)=>{
+    const m=Object.assign(viewport.current,part);
+    setMore(m.height>0&&m.content-m.offset-m.height>18);
+  };
+  const readOn=()=>{
+    const m=viewport.current;
+    scroll.current?.scrollTo({y:Math.min(m.offset+Math.max(1,m.height-30),m.content-m.height),animated:!s.reduceMotion});
+  };
   const [thought,consider]=useState<number>();
   const [sheet,panel]=useState<'glossary'|'source'>();
   const [busy,wait]=useState(false);
@@ -111,8 +127,9 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
     if(q&&!right){await store({choice:undefined,checked:false});return}
     await store(advanceStory(v,step));
   };
+  const readLabel=entry.lineIds.length===1?t('Read the line','पंक्ति पढ़ें','ਪੰਕਤੀ ਪੜ੍ਹੋ'):t('Read the passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ');
   const action=recap||review&&right?t('Finish','पूरा करें','ਪੂਰਾ ਕਰੋ'):
-    scene&&v.beforeReading?next:scene||v.beforeReading&&index===1&&right?t('Read the line','पंक्ति पढ़ें','ਪੰਕਤੀ ਪੜ੍ਹੋ'):explain?t('Try it','आज़माएँ','ਅਜ਼ਮਾਓ'):
+    scene&&v.beforeReading?next:scene||v.beforeReading&&index===1&&right?readLabel:explain?t('Try it','आज़माएँ','ਅਜ਼ਮਾਓ'):
     checked?right?next:t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ'):t('Check','जाँचें','ਜਾਂਚੋ');
   const heading=review?t('A little later','कुछ समय बाद','ਕੁਝ ਸਮੇਂ ਬਾਅਦ'):recall?t('One more try','एक और मौका','ਇੱਕ ਹੋਰ ਵਾਰ'):
     q?.kind==='application'?t('A choice to make','एक फ़ैसला','ਇੱਕ ਫ਼ੈਸਲਾ'):
@@ -137,7 +154,11 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       <Aa onPress={openAa}/>
     </View>
     <Divider inset={0}/>
-    <ScrollView key={stepKey} ref={scroll} style={{flex:1}} contentContainerStyle={{paddingHorizontal:16,paddingTop:explain?2:16,gap:explain?9:14,paddingBottom:22}}>
+    <ScrollView key={stepKey} ref={scroll} style={{flex:1}}
+      onLayout={explain?e=>measure({height:e.nativeEvent.layout.height}):undefined}
+      onContentSizeChange={explain?(_,h)=>measure({content:h}):undefined}
+      onScroll={explain?e=>measure({offset:e.nativeEvent.contentOffset.y}):undefined} scrollEventThrottle={64}
+      contentContainerStyle={{paddingHorizontal:16,paddingTop:explain?2:16,gap:explain?9:14,paddingBottom:22}}>
       {scene&&<>
         <T color={p.action} size={14} heavy>{entry.chapter[lang]}</T>
         {first&&fontScale<=1.3&&height>520&&<StoryMark stage={v.stage}/>}
@@ -163,7 +184,7 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
       </>}
       {explain&&<>
         <T color={p.action} size={15} heavy>{authorName(entry.author,lang)}</T>
-        <Context entry={entry} s={s} read={read} full={()=>panel('source')}/>
+        <Context course={course} entry={entry} s={s} read={read} full={()=>panel('source')}/>
         <T heading size={19}>{t('One way to read it','समझने का एक नज़रिया','ਸਮਝਣ ਦਾ ਇੱਕ ਤਰੀਕਾ')}</T>
         <T size={16} linespace={1.5}>{v.explanation}</T>
       </>}
@@ -217,15 +238,17 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
         </View>
         <T live size={15}>{choice.feedback}</T>
       </ScrollView>}
-      <Button id="advance" action={()=>void move()} label={action} disabled={busy||!!q&&!choice}
-        icon={recap||review&&right||q&&!checked?'checkmark':checked&&!right?'refresh':'arrow-forward'}/>
+      {explain&&more?
+        <Button id="read-on" action={readOn} label={t('Keep reading','आगे पढ़ें','ਅੱਗੇ ਪੜ੍ਹੋ')} icon="arrow-down"/>:
+        <Button id="advance" action={()=>void move()} label={action} disabled={busy||!!q&&!choice}
+          icon={recap||review&&right||q&&!checked?'checkmark':checked&&!right?'refresh':'arrow-forward'}/>}
     </View>
     {sheet&&<Sheet title={sheet==='glossary'?title:refLabel} close={()=>panel(undefined)}>
       <ScrollView contentContainerStyle={{paddingHorizontal:16,paddingBottom:20,gap:14}}>
         {sheet==='glossary'?v.glossary?.map(g=><View key={g.conceptId} style={{gap:4}}>
           <T color={p.action} size={17} heavy>{g.term}</T><T size={16}>{g.meaning}</T>
         </View>):<>
-          <Context s={s} entry={entry} read={where} all/>
+          <Context course={course} s={s} entry={entry} read={where} all/>
           <T>{v.explanation}</T>
           <Divider inset={0}/>
           <T heavy size={17} color={p.action}>{v.title}</T>

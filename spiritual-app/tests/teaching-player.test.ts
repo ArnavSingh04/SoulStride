@@ -10,14 +10,15 @@ import {changeProfile,empty,finish,miss,parseState,prefix,readLocal,reviewQueue,
   type State,type Step} from '../mobile/model';
 import {linkEntry} from '../mobile/pathProbe';
 import {locales,stages,variantFor,type Exercise,type Objective,type Profile,type Variant} from '../shared/v1';
+import {chapterFor,chapterTitles,partLabels} from '../shared/chapters';
 import {groupSize,lessonKey,starter,validateBlock,viewKey,type Entry} from '../shared/v2';
 
 // Compile the current manuscripts alongside the original 2.7.0 objectives.
 // Exercise only in-memory profile blocks, without reading or rewriting a local build.
-const {objectives,archive,topics}=compile();
+const {objectives,archive,topics,teaching}=compile();
 const passages=new Map(courseCorpus().passages.map(p=>[p.id,p.title]));
 const profiles=stages.flatMap(stage=>locales.map(locale=>({stage,locale})));
-const [oldVersion,edition]=['2.7.0','2.8.0'];
+const [oldVersion,edition]=['2.7.0','2.9.0'];
 function index(rows:Objective[],previous=false):Entry[]{
   return rows.map(({quote,variants,...o},i)=>({
     ...o,chapter:passages.get(o.passageId)!,strand:o.id.split('.')[0],batch:Math.floor(i/groupSize),
@@ -418,5 +419,28 @@ test('merged reviews retain both due clocks. Rollback, repeated sync and offline
     assert.deepEqual(guest.bookmarks,[mark]);
     assert.deepEqual(await readLocal(kv,'account-1'),empty);
   }
+});
+
+
+test('every passage in a combined lesson can be found and is labelled separately in both reading orders',()=>{
+  const a=passages.get('japji.10')!,b=passages.get('japji.11')!;
+  const chapter=chapterFor('japji.10',[a,b]);
+  const entry={...catalog[0],chapter,focus:{
+    spans:[['jp.080'],['jp.075']],origins:['japji.10','japji.11'],
+    context:teaching.inventory.filter(r=>['japji.10','japji.11'].includes(r.passageId)).flatMap(r=>r.lineIds)
+  }};
+  for(const lang of locales){
+    assert.deepEqual(chapterTitles(chapter[lang]),[a[lang],b[lang]]);
+    const focus=partLabels(teaching,entry,lang,entry.focus.spans.flat());
+    const whole=partLabels(teaching,entry,lang,entry.focus.context);
+    assert.deepEqual([...focus],[['jp.080',b[lang]],['jp.075',a[lang]]]);
+    assert.deepEqual([...whole],[['jp.073',a[lang]],['jp.079',b[lang]]]);
+    assert.equal(chapterTitles(a[lang])[0],a[lang]);
+  }
+  assert.ok(chapterTitles(chapter.pa).some(x=>studyKey(x).includes(studyKey('ਪਉੜੀ ੧੧'))));
+  assert.ok(chapterTitles(chapter.hi).some(x=>studyKey(x).includes(studyKey('पौड़ी ११'))));
+  const opening=passages.get('japji.opening')!;
+  assert.notDeepEqual(chapterFor('japji.mool',[opening]),chapterFor('japji.time',[opening]));
+  assert.throws(()=>chapterFor('japji.10',[a,passages.get('group.SPX')!]));
 });
 

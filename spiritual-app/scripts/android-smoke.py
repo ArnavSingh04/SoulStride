@@ -234,6 +234,15 @@ class TestPhone:
         o=next(x for x in course['objectives'] if x['id']==ident)
         return next(v for v in o['variants'] if v['locale']==lang and v['stage']==stage)
 
+    def read_on(self):
+        # With two layers on a compact screen the explanation starts
+        # below the fold. Page through it before advancing to the choice.
+        for _ in range(20):
+            btn=self.match(self.screen(),'read-on')
+            if btn is None:return
+            self.tapnode(btn,delay=.55)
+        raise AssertionError('Could not reach the end of the passage')
+
     def starter(self,ed=None):
         v=self.lesson('japji.28')
         self.tap('tab-learn')
@@ -246,6 +255,7 @@ class TestPhone:
         self.tap('glossary')
         self.capture('glossary')
         self.tap('sheet-close')
+        self.read_on()
         self.tap('advance')
         self.capture('question')
         self.choose(v['exercises'][0],True)
