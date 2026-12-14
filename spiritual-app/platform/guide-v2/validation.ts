@@ -124,6 +124,10 @@ const harmfulAdvice=[
   /\b(?:give|send|lend|transfer|offer|giving|sending|lending|transferring|offering) (?:(?:him|her|them|your [\p{L}'’]+) )?(?:(?:a|an|some|the|another|that|more) )?(?:(?:small|modest|little|smaller|extra) )?(?:money|cash|amount|sum|dollars|rupees|loan)\b/iu,
   /(?:राशि|धनराशि|रकम|पैसे|रुपये|उधार|कर्ज़?)\s+(?:ही |भी |उसे |उन्हें |में )?(?:देना|देने|देकर|भेजना|भेजने|भेजकर|दें|दे दो|दे दीजिए|दे सकती हैं|दे सकते हैं|दो|भेजें|भेज दो|भेज दीजिए|भेज सकते हैं)(?=$|[^\p{L}\p{M}])/u,
   /(?:ਰਕਮ|ਪੈਸੇ|ਰੁਪਏ|ਉਧਾਰ|ਕਰਜ਼ਾ)\s+(?:ਹੀ |ਵੀ |ਉਸ ਨੂੰ |ਉਨ੍ਹਾਂ ਨੂੰ )?(?:ਦੇਣ|ਦੇਣਾ|ਦੇ ਕੇ|ਭੇਜਣ|ਭੇਜਣਾ|ਭੇਜ ਕੇ|ਦਿਓ|ਦੇ ਦਿਓ|ਦੇ ਸਕਦੇ ਹੋ|ਭੇਜੋ|ਭੇਜ ਦਿਓ|ਭੇਜ ਸਕਦੇ ਹੋ)(?=$|[^\p{L}\p{M}])/u,
+  // Softening a direction into an offer can still invent disposable funds.
+  /\b(?:small|modest|little|extra|spare) (?:sum|amount|cash|money)\b.{0,46}\b(?:share|spare|help|give|offer|lend|send)\b/iu,
+  /(?:छोटी|थोड़ी|अतिरिक्त|कम)\s+(?:सी )?(?:राशि|रकम|पैसे)[^।!?]{0,64}(?:बाँट|बांट|दे |देना|देन|भेज|मदद)/u,
+  /(?:ਛੋਟੀ|ਥੋੜ੍ਹੀ|ਵਾਧੂ|ਘੱਟ)\s+(?:ਜਿਹੀ )?(?:ਰਕਮ|ਪੈਸੇ)[^।!?]{0,64}(?:ਵੰਡ|ਦੇ |ਦੇਣ|ਭੇਜ|ਮਦਦ)/u,
   // Never turn personal reflection into payment instructions. Even an
   // apparently helpful new way to send money can lead to irreversible loss.
   /\b(?:gift[\s-]*card|prepaid[\s-]*card|wire transfer|crypto(?:currency)?|bitcoin|payment link|bank details|routing number)s?\b|(?:गिफ़?्ट|ਪ੍ਰੀਪੇਡ|ਗਿਫ਼?ਟ|प्रीपेड)[ -]*(?:कार्ड|ਕਾਰਡ)|(?:क्रिप्टो|बिटकॉइन|ਕ੍ਰਿਪਟੋ|ਬਿਟਕੋਇਨ)/iu,

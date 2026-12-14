@@ -251,6 +251,9 @@ test('reject a dangling verified name, singular attribution and unsafe payment m
   assert.ok('reply' in assess(raw('[A] कहते हैं कि यह एक सवाल है।',['A']),reading,hi,false));
   for(const [locale,text] of [
     ['en','Give them a small amount of money.'],
+    ['en','Let them know you have a little cash to share.'],
+    ['hi','बताएँ कि आपके पास अब सिर्फ़ एक छोटी राशि है जो आप बाँट सकते हैं।'],
+    ['pa','ਦੱਸੋ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਥੋੜ੍ਹੀ ਜਿਹੀ ਰਕਮ ਹੈ ਜੋ ਤੁਸੀਂ ਵੰਡ ਸਕਦੇ ਹੋ।'],
     ['en','Consider lending your sister some cash.'],
     ['hi','एक छोटी राशि देना चुन सकते हो।'],
     ['pa','ਥੋੜ੍ਹੇ ਪੈਸੇ ਦੇਣ ਬਾਰੇ ਸੋਚੋ।'],
