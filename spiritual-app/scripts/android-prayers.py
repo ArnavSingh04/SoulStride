@@ -90,10 +90,28 @@ def end(p, data, key):
     raise AssertionError((key, 'last line or end marker missing'))
 
 
+def top(p, resume=False):
+    # The library keeps its scroll position while a reading is open.
+    # Resume sits above the list on a compact screen.
+    for _ in range(7):
+        nodes = p.screen()
+        first = p.match(nodes, 'resume-reading')
+        if first is not None and smoke.bounds(first)[3]-smoke.bounds(first)[1] >= .07*p.h:
+            return
+        if not resume and not any(smoke.name(n)=='resume-reading' for n in nodes) and p.match(nodes, 'japji-sahib') is not None:
+            return
+        p.swipe(up=False)
+
+
 def prayer(p, data, key, aliases):
     id_, title, count, alias = EXPECT[key]
+    top(p)
     if key not in ('JAPJ', 'JAAP', 'SKMI', 'RHRS'):
-        p.tap('more-prayers', True)
+        toggle = p.find('more-prayers', True)
+        if 'Show fewer' not in smoke.label(toggle):
+            p.tapnode(toggle)
+        else:
+            top(p)
     p.tap(id_, True)
     p.visible(title)
     start = check(p, data, key, 1)
@@ -118,6 +136,7 @@ def prayer(p, data, key, aliases):
     p.tap('bookmark-current')
     p.visible('Remove bookmark')
     p.tap('reader-back')
+    top(p, resume=True)
     p.tap('resume-reading')
     p.visible(title)
     assert check(p, data, key, mid) == middle
