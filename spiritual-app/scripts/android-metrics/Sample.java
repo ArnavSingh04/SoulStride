@@ -19,12 +19,14 @@ public final class Sample extends Instrumentation {
     if(n==null||!APP.contentEquals(String.valueOf(n.getPackageName()))||n.isPassword())return;
     String id=String.valueOf(n.getViewIdResourceName());
     if(id.contains("/"))id=id.substring(id.lastIndexOf('/')+1);
-    if(id.equals("lab-summary")||id.equals("lab-timing")){
+    if(id.equals("lab-summary")||id.equals("lab-timing")||id.equals("lab-history")||id.equals("lab-position")){
       String v=String.valueOf(n.getContentDescription());
       if(v.length()<8192 && v.matches("[0-9,\\[\\]\\-]+"))values.put(id,new JSONArray(v));
     }
     if(n.isVisibleToUser()&&(id.equals("listen")||id.equals("stop-live")||id.equals("pin")||
-        id.equals("rejoin")||id.equals("matched-line"))){
+        id.equals("rejoin")||id.equals("matched-line")||id.equals("previous-suggestion")||
+        id.equals("pinned-line")||id.equals("browsing-line")||id.equals("manual-line")||
+        id.equals("live-reading")||id.equals("pin-next")||id.equals("pin-previous"))){
       Rect r=new Rect();
       n.getBoundsInScreen(r);
       values.put(id,new JSONArray().put(r.centerX()).put(r.centerY()));

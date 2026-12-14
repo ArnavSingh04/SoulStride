@@ -11,6 +11,7 @@ import java.nio.ByteOrder
 internal class Input(private val context: Context) : AutoCloseable {
   companion object { const val simulated = true }
   private var deadline = 0L
+  private val endOnce = context.assets.list("")?.contains("pause.once") == true
   @Volatile private var stream: InputStream? = null
   fun begin() {
     stream = context.assets.open("evaluation.pcm")
@@ -20,6 +21,9 @@ internal class Input(private val context: Context) : AutoCloseable {
     val s = stream ?: return -1
     val count = s.read(bytes)
     if (count > 0) count else {
+      // The continuity test ends with the same negative read that an
+      // interrupted AudioRecord can produce. The soak fixture still loops.
+      if (endOnce) return -1
       // Repeat the cleared clip to exercise the same one-hour stop as a device.
       s.close()
       val next = context.assets.open("evaluation.pcm")
