@@ -774,3 +774,14 @@ test('a final personal application can use only the remaining reservation and no
   assert.doesNotMatch(JSON.stringify(request),/Earlier generated words|Rejected text/);
   assert.match(request.system![0].text!,/one concrete option/);
 });
+
+test('weigh a commitment above incidental family vocabulary only in personal guidance',()=>{
+  const score=(question:string,task:Route['task']='guidance')=>
+    principles(applyRoute({...plan,question,keys:keywords(question)},{...route,search:'',care:'ordinary',topic:'new',task})).get('sg.62.83GC')??0;
+  for(const q of ['I have made two promises to my daughter.', 'मैं अपना वादा कैसे निभाऊँ?', 'ਮੈਂ ਆਪਣਾ ਵਾਅਦਾ ਕਿਵੇਂ ਨਿਭਾਵਾਂ?']){
+    assert.ok(score(q)>1,q);
+    assert.ok(score(q,'study')<1);
+  }
+  assert.ok(score('I miss my mother. I made her a promise.')<1);
+  assert.ok(score('My daughter was excluded because she is a girl.')<1);
+});

@@ -18,6 +18,7 @@ const ideas=topics.map(([id,hints])=>({id,terms:[...new Set(keywords(hints).map(
 // Diversify weak results with truthful living, care for another's dignity,
 // listening and the limits of control. The model compares them in context
 // with actual lexical/vector hits and can also decline every candidate.
+const commitments=new Set(keywords('promise promised promises promising commitment commitments pledged वादा वादे वचन वचनों ਵਾਅਦਾ ਵਾਅਦੇ ਬਚਨ ਕਰਾਰ vaada wada').map(concept));
 const alternatives=['sg.62.83GC','sg.1384.0UJD','jp.073','jp.015'] as const;
 export function principles(plan:Plan){
   const scores=new Map<string,number>();
@@ -30,6 +31,13 @@ export function principles(plan:Plan){
   if(plan.lived){
     for(const [i,id] of alternatives.entries()){
       if(!scores.has(id))scores.set(id,.42-i*.02);
+    }
+    // A commitment gives us stronger evidence about the dilemma than
+    // a relative's identity. Preserve explicit passage and grief requests.
+    if(keys.some(key=>commitments.has(key))&&!personalLoss(plan.question)){
+      scores.set('sg.62.83GC',1.16);
+      scores.set('sg.1384.0UJD',.78);
+      return scores;
     }
     // An inference about another person's motives is an occasion to examine
     // our own honesty and willingness to listen. This is a search preference,
