@@ -11,11 +11,12 @@ import {dayCaption,fullDays} from './calendar';
 import {recommend,resumeNumber,titleForLesson,type Plan} from './learning';
 import type {Open} from './Library';
 import {Valley} from './Art';
+import {DailyLine} from './DailyLine';
 import {Divider,Tool} from './reader/controls';
 import {T,useUI,type Icon} from './ui';
 
 export type Tab='home'|'learn'|'reader'|'routine'|'guide';
-export type HomeProps={s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;
+export type HomeProps={s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;readToday:(lineId:string)=>void;
   jump:(tab:Tab)=>void;study:(plan:Plan)=>void;live:()=>void};
 function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;detail:string;id:string;action:()=>void;hint?:string}){
   const {p}=useUI();
@@ -32,7 +33,7 @@ function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;det
     <Ionicons name="chevron-forward" size={17} color={p.soft}/>
   </Pressable>;
 }
-export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
+export function Home({s,entries,now,settings,open,readToday,jump,study,live}:HomeProps){
   const {p,t,lang,next,settings:config}=useUI();
   const {width,height,fontScale}=useWindowDimensions();
   const short=height/fontScale<528;
@@ -103,5 +104,6 @@ export function Home({s,entries,now,settings,open,jump,study,live}:HomeProps){
       {fast('home-live','radio-outline',t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ'),live)}
       {fast('ask','chatbubble-ellipses-outline',t('Ask Guide','सवाल पूछें','ਸਵਾਲ ਪੁੱਛੋ'),()=>jump('guide'))}
     </View>
+    <DailyLine s={s} now={now} readToday={readToday}/>
   </ScrollView>;
 }
