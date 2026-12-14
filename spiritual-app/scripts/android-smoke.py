@@ -10,6 +10,7 @@ import json
 import re
 import subprocess
 import time
+import unicodedata
 import xml.etree.ElementTree as XML
 
 APP = 'com.soulstride.spiritualapp.preview'
@@ -214,12 +215,13 @@ class TestPhone:
         self.tap('search',delay=.65)
 
     def choose(self,q,wrong=False):
-        options={o['text']:o['id'] for o in q['options']}
+        options={unicodedata.normalize('NFC',o['text']):o['id'] for o in q['options']}
         assert len(options)==len(q['options'])
         for k in range(4):
             for n in self.screen():
-                if name(n).startswith('answer-') and label(n) in options:
-                    if (options[label(n)]!=q['correctId'])==wrong:
+                text=unicodedata.normalize('NFC',label(n))
+                if name(n).startswith('answer-') and text in options:
+                    if (options[text]!=q['correctId'])==wrong:
                         self.tapnode(n)
                         self.tap('advance')
                         return
@@ -260,16 +262,23 @@ class TestPhone:
         self.tap('continue')
         self.visible(v['exercises'][0]['prompt'])
         self.capture('resumed')
-        for i,q in enumerate([*v['exercises'],v['recall']]):
+        # Repractise the missed decision here. The spaced recall must
+        # remain unseen until a later review.
+        for i,q in enumerate([*v['exercises'],v['exercises'][0]]):
+            if i==len(v['exercises']):
+                self.visible('One more try')
+                self.visible(v['exercises'][0]['prompt'])
             self.choose(q)
             self.visible('That fits')
             if i==0:self.capture('right')
             self.tap('advance')
+        self.visible(v['goal'])
         self.capture('recap')
         self.tap('advance')
         self.find('learn-continue')
         self.capture('path-next')
         self.tap('tab-home')
+        self.visible(self.lesson('japji.mool')['title'])
         self.check_progress(25)
         if ed:ed.mode='ok'
 
