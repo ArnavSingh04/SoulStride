@@ -114,6 +114,8 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
     return 'Use only your own voice and the user’s words. No scripture, references or quotations.';
   if(reason==='focus'&&decisionTask(source.routing))
     return 'Answer the concrete choice from the user’s questions. Describe a feasible alternative that avoids deciding the disputed point. Tie the next step directly to the situation and people involved. Reflection alone is insufficient.';
+  if(reason==='motive'&&source.routing?.care==='distance')
+    return 'Remove invented memories and assumptions. Use only the request as stated. No interpretation of the other person or their need, no future possibility, no prediction and no explanation. In two short sentences give the limit and one action the user can take on their own.';
   if(reason==='motive'&&decisionTask(source.routing))
     return 'Leave commitments and motives open. Name the action being decided and suggest a specific substitute that meets the same need. Keep the option conditional on what the person wants to honour.';
   if(reason==='motive'&&source.routing?.care!=='reported')
@@ -138,7 +140,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return [
       'Their contact limit stands. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches. Leave all future contact and reactions unknown. Never predict what the other person will do.',
       urge?'The urge itself is understandable. Help with the next minute without a lecture. Suggest one different action that puts a practical obstacle in the way of reaching out.':
-        'Acknowledge what it can cost to hear that request without reassuring them about how the other person feels. Suggest one different action for support away from their device.'
+        'Treat the stated request as enough in itself. Do not explain what it means or why it was made. It may hurt to hear it. Suggest one different action the user can take on their own away from their device.'
     ].join(' ');
   }
   if(route?.care==='inference'){
@@ -406,7 +408,7 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   // witness. Its findings are separate from the writer's assignment.
   const steps=stepsFor(route,answer);
   const check=privateOnly(route)?
-    'Private words must be introduced as the user’s own unsent thought. Requiring another person’s recognition or predicting their reaction is invented.':
+    'The user reporting a request is evidence of that request alone. Respecting it by discouraging contact is grounded. A suggested activity away from that person is an option. A claim about their motives, wishes beyond the request or future reactions is invented. Any private words must be introduced as an unsent thought without requiring a response.':
     route?.care==='inference'?
       'Distinguishing direct speech from inference respects uncertainty. Judge the answer, never the guess in the user question. If the answer explicitly asks whether it is true and gives two conditional paths, judge each path under its stated condition. Conditional alternatives are not assumptions. Require both respecting a clear statement and clarifying gently if uncertain. Both can be addressed together in one sentence. Assigning blame, effort or an imbalance without evidence is invented.':
     steps?

@@ -240,7 +240,9 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
       let plan=next.embed;
       if(provider.route&&provider.verify&&!user.managed&&!imagery(plan.question).names.length){
         stage='route';
-        const routed=await monitored(db,user,pending,clock,remaining(4300),signal=>provider.route!(plan,signal));
+        // Retain the one-dispatch policy on a slow route. This is a slice
+        // of the existing overall deadline, never time added to it.
+        const routed=await monitored(db,user,pending,clock,remaining(6500),signal=>provider.route!(plan,signal));
         units.route={input:routed.input,output:routed.output};
         cost(units);
         await stillAuthorized();

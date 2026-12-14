@@ -139,6 +139,7 @@ test('a revision cannot request a teaching without evidence, propose a listener 
     assert.doesNotMatch(task('distance',error),/Describe one precise contrast|designated subject|Start teaching/);
   }
   assert.match(task('distance','motive'),/Remove invented memories/);
+  assert.match(task('distance','motive'),/request as stated.+action the user can take on their own/);
   assert.doesNotMatch(task('distance','motive'),/speaker/);
   assert.match(task('inference','decision'),/Offer a gentle question/);
   assert.doesNotMatch(task('inference','decision'),/conditional on a commitment/);
