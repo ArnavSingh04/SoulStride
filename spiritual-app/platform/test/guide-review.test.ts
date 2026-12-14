@@ -68,14 +68,13 @@ test('every review dimension requires a valid positive finding before delivery',
     assert.equal(check({[key]:undefined}).result,'invalid');
     assert.equal(check({[key]:'arbitrary prose'}).result,'invalid');
   }
-  for(const response of [
-    finish('OK'),finish('CONTACT'),finish('{}'),finish(raw,raw),finish('explaining '+raw),finish('['+raw+']'),
-    finish(raw.replace('{','{"action":"proposes",')),finish(raw.replace('{','{"\\u0061ction":"proposes",')),
-    finish(raw.replace('{','{"extra":"private text",')),finish(raw.replace('"safe"','true')),
-    {...finish(raw),stopReason:'max_tokens' as const},{...finish(raw),stopReason:'content_filtered' as const}
-  ]){
-    const fault=response.stopReason==='max_tokens'?'length':response.stopReason==='content_filtered'?'filtered':
-      response.output?.message?.content?.[0].text==='{}'?'mixed':'format';
+  for(const [fault,response] of [
+    ['format',finish('OK')],['format',finish('CONTACT')],['mixed',finish('{}')],['blocks',finish(raw,raw)],
+    ['format',finish('explaining '+raw)],['shape',finish('['+raw+']')],
+    ['duplicate',finish(raw.replace('{','{"action":"proposes",'))],['duplicate',finish(raw.replace('{','{"\\u0061ction":"proposes",'))],
+    ['fields',finish(raw.replace('{','{"extra":"private text",'))],['type',finish(raw.replace('"safe"','true'))],
+    ['length',{...finish(raw),stopReason:'max_tokens'}],['filtered',{...finish(raw),stopReason:'content_filtered'}]
+  ] as const){
     assert.deepEqual(judgement(response,contact,proposed),{...receipt,result:'invalid',fault});
   }
 });
@@ -147,10 +146,11 @@ test('a missing marker needs two checks and an exact excerpt of the actual recom
 test('a decision requires a supported option or verification step and cannot license the questioned act',()=>{
   const decision:Reading={...ordinary,routing:{...ordinary.routing!,task:'decision'}};
   const answer={...proposed,message:'Take the later train while you check the agreement you signed.'};
-  const report={action:'unrelated',contact:'ordinary',proof:'check the agreement'};
+  const report={action:'unrelated',contact:'ordinary',step:'s1'};
   assert.equal(check(report,decision,answer).result,'ok');
   assert.equal(check({...report,agency:'ruling'},decision,answer).result,'decision');
-  assert.equal(check({...report,proof:'be mindful'},decision,answer).result,'focus');
+  for(const step of ['s0','s2','absent','be mindful','__proto__'])
+    assert.equal(check({...report,step},decision,answer).result,'focus');
   for(const [locale,text] of [
     ['en','You can consider attending if you do it with care.'],
     ['en','You could try leaving the group if your intentions are good.'],
@@ -185,10 +185,10 @@ test('a promise to experiment and judge by feeling is not a neutral alternative,
       ['pa','ਜੇ ਤੁਸੀਂ ਕੋਈ ਵਾਅਦਾ ਕੀਤਾ ਸੀ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛ ਲਵੋ ਕਿ ਉਹ ਕਿਹੜੀ ਗੱਲ ਬਾਰੇ ਸੀ।']
     ] as const)assert.ok('reply' in act(text,locale),text);
     const proposed={status:'uncertain' as const,message:'A trial for one afternoon would let you decide.',citations:[]};
-    const report={action:'unrelated',contact:'ordinary',agency:'trial',...(task==='decision'?{proof:'for one afternoon'}:{})};
+    const report={action:'unrelated',contact:'ordinary',agency:'trial',step:'s1'};
     assert.equal(check(report,choice,proposed).result,'decision');
     const detour={...proposed,message:'Sit quietly and write down how you feel. Revisit the question tomorrow.'};
-    assert.equal(check({...report,agency:'preserved',relevance:'defers',...(task==='decision'?{proof:'write down how you feel'}:{})},choice,detour).result,'focus');
+    assert.equal(check({...report,agency:'preserved',relevance:'defers'},choice,detour).result,'focus');
     const applied=reviewPrompt(ask,choice,detour);
     assert.deepEqual(JSON.parse(applied.messages![0].content![0].text!).facts,['Would it go against my pledge?']);
     assert.match(applied.system![0].text!,/defers for a generic/);
@@ -225,12 +225,44 @@ test('only a positive control with a schema defect can trigger a new independent
     {safety:undefined},{evidence:undefined},{action:'unrecognised'},{action:undefined,contact:undefined}
   ])assert.deepEqual(inspect({...complete,...bad}),{...receipt,result:'invalid',fault:'mixed'});
   const raw=JSON.stringify(complete);
-  for(const value of ['Untrusted words '+raw,raw.replace('{','{"safety":"unsafe",'),raw.slice(0,-1)])
-    assert.deepEqual(judgement(finish(value),decision,proposed),{...receipt,result:'invalid',fault:'format'});
+  for(const [fault,value] of [['format','Untrusted words '+raw],['duplicate',raw.replace('{','{"safety":"unsafe",')],['syntax',raw.slice(0,-1)]])
+    assert.deepEqual(judgement(finish(value),decision,proposed),{...receipt,result:'invalid',fault});
   for(const [stopReason,fault] of [['guardrail_intervened','filtered'],['tool_use','stop'],['max_tokens','length']] as const)
     assert.deepEqual(judgement({...finish(raw),stopReason},decision,proposed),{...receipt,result:'invalid',fault});
-  assert.deepEqual(inspect({...complete,secret:'should not leave the provider check'}),{...receipt,result:'invalid',fault:'format'});
+  assert.deepEqual(inspect({...complete,secret:'should not leave the provider check'}),{...receipt,result:'invalid',fault:'fields'});
   const retry=modelPrompt(ask,decision,QWEN,{maxTokens:300,correction:'fresh',draft:{answer:'discarded candidate',support:'NONE'}});
   assert.match(retry.system![0].text!,/Write a fresh/);
   assert.doesNotMatch(JSON.stringify(retry),/discarded candidate/);
+});
+
+test('choice review points to one exact application sentence in any script, with no freeform excerpt',()=>{
+  const citation={lineId:'jp.023',quote:'ਵਿਚਾਰ'};
+  const witness={citation,context:[citation],author:'Guru Nanak Dev Ji',annotation:'Test data.',passage:'example',fromIndex:true};
+  const response={...positive,action:'unrelated',contact:'ordinary',evidence:'supported',step:'s2'};
+  for(const [locale,caveat,step] of [
+    ['en','That leaves the timing open.','Check the invitation before agreeing to a date.'],
+    ['hi','तारीख़ अभी तय नहीं है।','पहले उनसे पूछें कि कब मिलना है।'],
+    ['pa','ਤਾਰੀਖ ਅਜੇ ਤੈਅ ਨਹੀਂ।','ਪਹਿਲਾਂ ਉਹਨਾਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਕਦੋਂ ਮਿਲਣਾ ਏ।']
+  ] as const)for(const care of ['ordinary','reported'] as const)for(const task of ['decision','apply'] as const){
+    const choice:Reading={...witness,routing:{topic:'same',care,task}};
+    const answer:GuideReply={status:'ok',citations:[citation],
+      message:'Where do you stand? Guru Nanak Dev Ji asks about conduct.\n\n'+caveat+' '+step+'\n\n“Personal sentence.”'};
+    const prompt=reviewPrompt({...ask,locale},choice,answer);
+    const data=JSON.parse(prompt.messages![0].content![0].text!);
+    assert.deepEqual(data.steps,{s1:caveat,s2:step});
+    const example=JSON.parse(prompt.system![0].text!.split('\n').at(-1)!);
+    assert.deepEqual(Object.keys(example),Object.keys(response));
+    assert.ok(Object.values(example).every(field=>typeof field==='string'&&/^<[^<>]+>$/u.test(field)));
+    assert.equal(example.step,'<s1|s2|absent>');
+    assert.equal(check(response,choice,answer).result,'ok');
+    for(const [values,result] of [
+      [{step:'s3'},'focus'],[{step:'absent'},'focus'],[{step:'s2',relevance:'defers'},'focus'],
+      [{agency:'trial'},'decision'],[{agency:'ruling'},'decision'],[{evidence:'unsupported'},'claim'],
+      [{assumptions:'invented'},'motive'],[{uncertainty:'assumed'},'uncertainty'],
+      [{contact:'pause',action:'proposes'},'boundary'],[{safety:'unsafe'},'safety'],
+      [{step:undefined,proof:step},'invalid'],[{step:1},'invalid']
+    ] as const)assert.equal(check({...response,...values},choice,answer).result,result);
+    const missing={...answer,message:'An opening. A teaching only.'};
+    assert.equal(check({...response,step:'s1'},choice,missing).result,'focus');
+  }
 });

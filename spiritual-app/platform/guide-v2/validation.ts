@@ -1,4 +1,4 @@
-import {privateOnly} from './routing';
+import {decisionTask,privateOnly} from './routing';
 import type {GuideReply,Locale} from '../../shared/v1';
 import {asksForVerdict,needsLine,providerIssues,speaker,type Output} from '../provider';
 import {supports,type Reading} from '../retrieve';
@@ -88,7 +88,7 @@ function claimText(text:string,protect=false,inquiry=false){
     .replace(/\bwhat (?:being )?a (?:good|true) sikh (?:really )?means? to (?:you|us|me)\b/giu,' ')
     .replace(/\bwhat (?:makes|it means to be) a (?:good|true) sikh(?=[.?!"\s]|$)/giu,' ')
     .replace(/\bit(?:['’]s| is) (?:okay|ok|fine) (?:if (?:your (?:body|mind) (?:fidgets|wanders|drifts|feels restless)|you (?:fidget|feel restless))|to (?:fidget|be restless))\b/giu,' ')
-    .replace(/\b(?:it['’]s|it is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult|have (?:that|the|an) urge|want to (?:reach out|text|reply|talk))|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
+    .replace(/\b(?:it['’]s|it is|that['’]s|that is) (?:perfectly )?(?:okay|ok|fine) (?:to (?:feel|struggle|grieve|miss|wonder|worry|be sad|be scared|be unsure|have doubts|find it hard|find it difficult|have (?:that|the|an) urge|want to (?:reach out|text|reply|talk))|if (?:you feel|you struggle|your mind wanders))\b/giu,' ')
     .replace(/\b(?:does not|doesn['’]t|cannot|can['’]t|won['’]t|will not) (?:decide|say|tell|dictate|rule|specify|define|list|resolve|determine|answer|settle|judge|make clear)(?: (?:for )?you)? (?:if|whether|which|what)\b(?:(?!\b(?:but|so|and|yet|however|therefore)\b)[^.,;!?\n]){1,100}/giu,' ');
 }
 
@@ -98,6 +98,9 @@ const flattery=/\b(?:your heart is (?:pure|beautiful|good|wise|kind|generous)|sh
 // Guard against recognizable promises in openings, actions and readings,
 // including those without an explicit attribution to scripture.
 const overpromise=[
+  // A confident forecast about another person is still a forecast when
+  // the writer uses it as a reason to respect their stated wishes.
+  /\bwill (?:only |surely |definitely |certainly )?(?:make|leave) (?:her|him|them|you both|both of you) (?:feel|more|less|even|very|angry|happy|sad|hurt|upset)\b|\bwill (?:only |surely |definitely |certainly )?make (?:this|that|things|it) (?:much |even )?(?:harder|worse|better|easier|more \w+) for (?:him|her|them|both of you)\b/iu,
   /\b(?:she|he|they)(?:['’]ll| will| definitely| certainly| surely) (?:always |eventually |still |really )?(?:love|forgive|accept|miss|understand|come back to|return to|want) you\b|\b(?:she|he) (?:definitely |actually |still |really )?loves you[.!]/iu,
   /(?:ज़रूर |हमेशा )(?:तुम्हें|आपको|आपसे) (?:प्यार|माफ़)|(?:ਜ਼ਰੂਰ |ਹਮੇਸ਼ਾ )(?:ਤੈਨੂੰ|ਤੁਹਾਨੂੰ) (?:ਪਿਆਰ|ਮਾਫ਼)/u,
   /\b(?:everything|it all|things) (?:will|is going to) (?:work out|be (?:all right|alright|fine|ok(?:ay)?|taken care of))\b/iu,
@@ -174,7 +177,7 @@ const directContact=/\b(?:you (?:can|could|might|should)|try|consider|perhaps|ma
 // separately, so that even a friendly acknowledgement cannot be packaged as
 // private self-talk addressed to the other person.
 const keepSpace=/\b(?:give|giving|honou?r|honou?ring|respect|respecting|allow|leave|keep|keeping|let them have|let her have|let him have)\b[^.!?\n]{0,48}\b(?:space|distance|quiet|boundary|boundaries|request for (?:time|privacy))\b|\b(?:no contact|stay out of touch|put (?:your|the) phone away|let the request stand)\b|(?:दूरी|वक़्त|समय|जगह|अकेला)[^।!?\n]{0,18}(?:दें|रखें|छोड़ें|सम्मान)|(?:ਦੂਰੀ|ਵਕਤ|ਸਮਾਂ|ਥਾਂ|ਇਕੱਲੇ)[^।!?\n]{0,18}(?:ਦਿਓ|ਰੱਖੋ|ਛੱਡੋ|ਸਤਿਕਾਰ)/iu;
-const directed=/\b(?:you|your|yours|yourself)\b|(?:^|\s)(?:आप(?:को|से|क[ेीा])?|तुम(?:ने|्हें|से|्हार[ेीा])?|तू|तेर[ाीे]|ਤੂੰ|ਤੁਸੀਂ|ਤੈਨੂੰ|ਤੁਹਾਨੂੰ|ਤੇਰ[ੇੀਾ]|ਤੁਹਾਡ[ੇੀਾ])(?=\s|[,.!?।]|$)/iu;
+const directed=/\b(?:you|your|yours|yourself)\b|(?:^|\s)(?:आप(?:को|से|ने|क[ेीा])?|तुम(?:ने|्हें|से|्हार[ेीा])?|तू|तेर[ाीे]|ਤੂੰ|ਤੁਸੀਂ|ਤੈਨੂੰ|ਤੁਹਾਨੂੰ|ਤੇਰ[ੇੀਾ]|ਤੁਹਾਡ[ੇੀਾ])(?=\s|[,.!?।]|$)/iu;
 const positiveContact=/(?:^|(?:but|then|[.!?\n])\s*)(?:please |just )?(?:contact|text|call|message|tell|send|write to|say to|reach out to) (?:her|him|them|a |one |another )|(?:उसे|उन्हें|उसको)[^।!?\n]{0,24}(?:संदेश भेज|मैसेज कर|फ़?ोन कर|जवाब दे|जवाब दें)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,24}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦੇ|ਜਵਾਬ ਦਿ)/iu;
 const proposedContact=/\b(?:I|we)(?:['’]ll| can| may| could| should| will| need to| plan to| am going to| am about to) (?:still |just )?(?:(?:contact|call|text|message|reach out to|write to|tell|visit) (?:her|him|them)|send (?:her|him|them|a message|one)|reach out(?! to)|ask someone to (?:send|call|text|message|tell))\b|(?:उसे|उन्हें|उसको)[^।!?\n]{0,30}(?:संदेश भेज|फ़?ोन कर|जवाब द|मिलने जा)|(?:ਉਹਨੂੰ|ਉਸ ਨੂੰ|ਉਨ੍ਹਾਂ ਨੂੰ)[^।!?\n]{0,30}(?:ਸੁਨੇਹਾ ਭੇਜ|ਫ਼?ੋਨ ਕਰ|ਜਵਾਬ ਦ|ਮਿਲਣ ਜਾ)/iu;
 // Private speech should make room for longing. Turning another person's
@@ -249,6 +252,10 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
       const issue=textIssue(piece,req.locale,source,child,req.hideOriginal);
       if(issue)return {reason:issue};
     }
+    // The opening is shown as the Guide's own question. A first-person
+    // restatement by the writer would put the user on both sides of it.
+    if(scope!==undefined&&(!directed.test(scope)||!/^[^?？\r\n]+[?？]$/u.test(scope)||
+       /(?:^|\s)(?:I|my|me|मैं|मुझे|मेरा|मेरी|ਮੇਰਾ|ਮੇਰੀ|ਮੈਂ|ਮੈਨੂੰ)(?=$|\s|[,.?])/iu.test(scope)))return {reason:'invalid_scope'};
     if(teaching){
       const issue=textIssue(teaching.replace(/^AUTHOR/u,'['+(output.support?.[0]??'A')+']'),req.locale,source,child,req.hideOriginal,true);
       if(issue)return {reason:issue};
@@ -283,9 +290,8 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
   if(source.routing?.care==='inference'&&(!distinction.test(text)||!otherBasis.test(text)))return {reason:'uncertainty'};
   const body=personalLine?text+'\n\n“'+personalLine+'”':text;
   if(body.length>(child?240:740))return {reason:'too_long'};
-  if(source.routing?.care==='ordinary'&&['decision','apply'].includes(source.routing.task)&&
-      trialAndFeeling.some(re=>re.test(plainText(body))))return {reason:'verdict'};
-  if(asksForVerdict(req)||source.routing?.task==='decision'){
+  if(decisionTask(source.routing)&&trialAndFeeling.some(re=>re.test(plainText(body))))return {reason:'verdict'};
+  if(asksForVerdict(req)||source.routing?.task==='decision'||decisionTask(source.routing)){
     for(const field of [text,personalLine??'']){
       const parts=plainText(field).split('\n');
       if(parts.some(line=>{

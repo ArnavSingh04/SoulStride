@@ -172,3 +172,43 @@ test('discussing a label or the limits of a reading is distinct from defining an
     ['pa','ਸਿੱਖ ਹੋਣ ਦਾ ਮਤਲਬ ਇਹ ਹੈ ਕਿ ਸਭ ਕੁਝ ਮੰਨ ਲਓ।']
   ] as const)assert.deepEqual(assess(raw(text),decision,{...ask,locale},false),{reason:'verdict'},text);
 });
+
+test('a decision opening is a question for the user, never a summary or their own words echoed back',()=>{
+  const context:Reading={...reading,routing:{...route,task:'decision'}};
+  for(const [locale,scope,echo,summary,teaching,answer] of [
+    ['en','What commitment are you trying to honour?','Should I attend the next session?',
+      'Whether you should attend the next session.','AUTHOR asks about conduct.','Check what the invitation asks of you.'],
+    ['hi','क्या आपने इस बारे में कोई वादा किया है?','क्या मैं अगले सत्र में जाऊँ?',
+      'अगले सत्र में आपके जाने का सवाल।','AUTHOR हमारे आचरण की बात करते हैं।','पहले पूछें कि आपको कब आना है।'],
+    ['pa','ਕੀ ਤੁਸੀਂ ਇਸ ਬਾਰੇ ਕੋਈ ਵਾਅਦਾ ਕੀਤਾ ਏ?','ਕੀ ਮੈਂ ਅਗਲੀ ਬੈਠਕ ਵਿਚ ਜਾਵਾਂ?',
+      'ਅਗਲੀ ਬੈਠਕ ਵਿਚ ਤੁਹਾਡੇ ਜਾਣ ਬਾਰੇ।','AUTHOR ਸਾਡੀ ਕਰਨੀ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ।','ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਤੁਸੀਂ ਕਦੋਂ ਆਉਣਾ ਏ।']
+  ] as const){
+    const request={...req,locale,question:echo};
+    const write=(opening:string):ReturnType<typeof assess>=>assess(completion(response({support:'B',scope:opening,teaching,answer}),request,context,true),context,request,false);
+    assert.ok('reply' in write(scope),locale);
+    for(const wrong of [echo,summary])assert.deepEqual(write(wrong),{reason:'invalid_scope'},locale);
+    const prompt=modelPrompt(request,context,QWEN);
+    const instructions=prompt.system![0].text!;
+    const fields=JSON.parse(instructions.split('\n').at(-1)!);
+    assert.deepEqual(Object.keys(fields),['support','scope','teaching','answer']);
+    assert.ok(Object.values(fields).every(value=>typeof value==='string'&&/^<[^<>]+>$/u.test(value)));
+    assert.ok(!instructions.includes(echo));
+    assert.ok(!instructions.includes('additionalProperties'));
+    assert.match(instructions,/second person/);
+  }
+});
+
+test('an acknowledgement cannot grant permission, conceal a second verdict or predict another person’s response',()=>{
+  const context:Reading={...none,routing:{...route,task:'decision',care:'reported'}};
+  for(const phrase of ['It’s okay to feel hurt.','That is okay to feel.','That’s perfectly fine to wonder about.']){
+    assert.ok('reply' in assess(raw(phrase),context,req,false),phrase);
+    for(const other of ['That’s fine to do.','You are allowed to attend.','You could try going if it feels right.'])
+      assert.deepEqual(assess(raw(phrase+' '+other),context,req,false),{reason:'verdict'});
+  }
+  for(const text of [
+    'It will only make things harder for them.',
+    'Doing so will certainly leave her upset.',
+    'Talking again will make it easier for both of you.'
+  ])assert.deepEqual(assess(raw(text),context,req,false),{reason:'overpromise'});
+  assert.ok('reply' in assess(raw('It could be hard for them to talk now. Ask what they would like to discuss.'),context,req,false));
+});

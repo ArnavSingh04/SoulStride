@@ -518,3 +518,39 @@ test('a live decision can precede a report of criticism, even across scripts',()
   assert.match(privateReply.system![0].text!,/contact limit stands/);
   assert.ok(!JSON.stringify(privateReply).includes('openDecision'));
 });
+
+test('reported words do not displace a continuing practical decision or manufacture a subject',()=>{
+  const recent=[
+    {question:'Can I change the day I promised to volunteer?',message:'Not a fact.'},
+    {question:'How about sharing one shift?',message:'Not a fact.'},
+    {question:'They said that would make me unreliable.',message:'Not a fact.'}
+  ];
+  const current={...req,question:'What could I do this morning?'};
+  for(const task of ['decision','apply'] as const)for(const care of ['ordinary','reported'] as const){
+    const decision=applyRoute({...plan,question:current.question,recent,previous:undefined},
+      {...route,task,care,live:'first'});
+    assert.equal(practical(decision),true);
+    assert.equal(decision.routing?.care,care);
+    const source={...none,recent:decision.recent,routing:decision.routing};
+    const proposal={...output('Check with the volunteer coordinator.'),status:'uncertain' as const,message:'Ask about sharing a day.',citations:[]};
+    const prompt=modelPrompt(current,source,QWEN);
+    assert.match(prompt.system![0].text!,/specific option for the earlier choice/);
+    assert.doesNotMatch(prompt.system![0].text!,/Meet the specific words/);
+    for(const sent of [prompt,reviewPrompt(current,source,proposal)]){
+      const data=JSON.parse(sent.messages![0].content![0].text!);
+      assert.equal(data.openDecision,recent[0].question);
+      assert.ok(!JSON.stringify(data).includes('Not a fact.'));
+      assert.ok(!JSON.stringify(sent.system).includes(recent[0].question));
+    }
+  }
+  const only={...plan,question:current.question,recent:[],pendingQuestion:recent[0].question,previous:undefined};
+  const live=applyRoute(only,{...route,task:'decision',care:'ordinary'});
+  assert.equal(practical(live),true);
+  const request={...current,remember:false,pendingQuestion:only.pendingQuestion};
+  const read={...none,routing:live.routing};
+  const writer=modelPrompt(request,read,QWEN);
+  assert.equal(JSON.parse(writer.messages![0].content![0].text!).openDecision,only.pendingQuestion);
+  const switched=applyRoute(only,{...route,task:'decision',care:'reported',topic:'new',live:'pending'});
+  assert.equal(practical(switched),false);
+  assert.ok(!JSON.stringify(modelPrompt(request,{...none,routing:switched.routing},QWEN)).includes(only.pendingQuestion));
+});

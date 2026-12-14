@@ -317,6 +317,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
           ['detached_author','invalid_teaching','invalid_slot'].includes(outcome.reason)&&source.routing?'teaching':
           ['hidden_script','wrong_script'].includes(outcome.reason)?'script':
           ['invalid_json','json_wrapper','json_members'].includes(outcome.reason)?'syntax':
+          outcome.reason==='overpromise'&&!supports(source).length?'motive':
           ['overpromise','unsupported_claim','biography','copied_line'].includes(outcome.reason)?'claim':'form';
       }else if(!outcome.reply.citations.length&&source.routing&&
           ['guidance','study','decision'].includes(source.routing.task)&&
