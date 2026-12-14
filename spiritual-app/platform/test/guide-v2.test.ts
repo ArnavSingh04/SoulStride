@@ -489,6 +489,13 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
       assert.equal(generation.draft,undefined);
       return {...generatedUnits,complete:true,support:[],text:'You could send written notes ahead. Ask the chair whether they can be read at the meeting.'};
     }
+    if(body.requestId.startsWith('broken-')){
+      if(!generation?.correction)return {...generatedUnits,text:'',complete:false,issue:'invalid_teaching'};
+      if(body.requestId==='broken-prediction')return {...generatedUnits,text:'Everything will work out.',complete:true,support:[]};
+      if(body.requestId==='broken-line')return {...generatedUnits,text:'',complete:false,issue:'invalid_personal_line'};
+      if(body.requestId==='broken-extra')return {...generatedUnits,text:'Share an idea.',complete:true,support:[],personalLine:'Write soon.'};
+      return {...generatedUnits,text:'',complete:false,issue:body.requestId==='broken-filter'?'filtered':'invalid_json'};
+    }
     if(body.requestId==='pending-initial')return {...generatedUnits,text:'',complete:false,issue:'filtered'};
     return {...generatedUnits,complete:true,support:[],text:generation?.correction?
       'Check the revised date before committing to a time.':'Ask about the timing before making a promise.'};
@@ -595,6 +602,29 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     assert.deepEqual(result.citations,[]);
     const expected={route:planned,...generatedUnits,review:reviewReceipt,draft:generatedUnits,draftReview:reviewReceipt,
       ...(extra?{revision:generatedUnits,revisionReview:reviewReceipt}:{})};
+    const ledger=await db.query<{units:object;status:string;actual:string}>(
+      'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
+    assert.equal(ledger.rows[0].status,'settled');
+    assert.deepEqual(ledger.rows[0].units,expected);
+    assert.equal(Number(ledger.rows[0].actual),cost(expected));
+  }
+  // A new tool call can recover a formatting dead end. It gets no
+  // proposed text. The bill includes even the structurally failed calls.
+  for(const name of ['broken-json','broken-prediction','broken-line','broken-filter','broken-extra']){
+    const result=await privateTurn(name);
+    const written=traces.filter(t=>t.id===name);
+    const allowed=name!=='broken-filter'&&name!=='broken-extra';
+    assert.equal(written.length,allowed?3:2,name);
+    assert.equal(checks.filter(id=>id===name).length,allowed?1:0);
+    assert.equal(result.status,allowed?'uncertain':'unavailable');
+    assert.equal(result.message.includes('written notes'),allowed);
+    if(allowed){
+      assert.equal(written[2].correction,'application');
+      assert.equal(written[2].limit,MAX_TOKENS-planned.output-2*generatedUnits.output);
+      assert.equal(written[2].draft,undefined);
+    }
+    const expected={route:planned,...generatedUnits,draft:generatedUnits,
+      ...(allowed?{revision:generatedUnits,review:reviewReceipt}:{})};
     const ledger=await db.query<{units:object;status:string;actual:string}>(
       'SELECT units,status,actual FROM soul.usage WHERE subject=$1 AND request_id=$2',[guest.subject,name]);
     assert.equal(ledger.rows[0].status,'settled');

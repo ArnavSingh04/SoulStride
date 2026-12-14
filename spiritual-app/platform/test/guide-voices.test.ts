@@ -217,3 +217,26 @@ test('an acknowledgement cannot grant permission, conceal a second verdict or pr
   ])assert.deepEqual(assess(raw(text),context,req,false),{reason:'overpromise'});
   assert.ok('reply' in assess(raw('It could be hard for them to talk now. Ask what they would like to discuss.'),context,req,false));
 });
+
+test('a practical redraft has a strict tool boundary and a listener in the selected language',()=>{
+  const generation={maxTokens:203,correction:'application' as const};
+  for(const [locale,marker,polite] of [['hi','मैं','बहुवचन'],['pa','ਮੈਂ','ਬਹੁਵਚਨ']] as const){
+    const ask={...req,locale};
+    const routed={...route,task:'wording' as const};
+    const first=modelPrompt(ask,{...reading,routing:routed},QWEN);
+    assert.ok(first.system![0].text!.includes(polite));
+    assert.ok(first.system![0].text!.includes(marker));
+    const last=modelPrompt(ask,{...none,routing:routed},QWEN,generation);
+    assert.equal(last.toolConfig?.tools?.[0]?.toolSpec?.name,'reply');
+    const schema=last.toolConfig!.tools![0].toolSpec!.inputSchema!.json!;
+    assert.ok(JSON.stringify(schema).includes(marker));
+    assert.doesNotMatch(JSON.stringify(schema),/support|teaching/);
+    assert.match(last.system![0].text!,/suited to their listener/);
+    assert.equal(completion(response({answer:'A response.'}),ask,{...none,routing:routed},false).complete,false);
+  }
+  const report={...none,routing:{...route,care:'reported' as const}};
+  const last=modelPrompt(req,report,QWEN,generation);
+  assert.match(last.system![0].text!,/without echoing any label/);
+  assert.match(last.system![0].text!,/ask about one concrete concern/);
+  assert.deepEqual(assess(raw('Perhaps “too late” was meant kindly.'),report,req,false),{reason:'quotation'});
+});
