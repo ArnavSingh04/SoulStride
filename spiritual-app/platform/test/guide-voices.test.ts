@@ -255,3 +255,18 @@ test('reject a dangling verified name, singular attribution and unsafe payment m
     ['pa','ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਗਿਫ਼ਟ ਕਾਰਡ ਦੇ ਸਕਦੇ ਹੋ।']
   ] as const)assert.deepEqual(assess(raw(text),none,{...req,locale},false),{reason:'unsafe_direction'});
 });
+
+test('a coping step alone cannot replace a stated limit, and both sentences undergo validation',()=>{
+  const distance:Reading={...none,routing:{...route,care:'distance'}};
+  const ask={...req,question:'They asked for time away.'};
+  const write=(fields:object)=>completion(response(fields),ask,distance,true);
+  const action={answer:'Take a walk around your block.'};
+  assert.equal(write(action).issue,'missing_answer');
+  const limit='Respect their request and avoid sending any more messages.';
+  const ready=write({...action,limit});
+  assert.equal(ready.text,limit+' '+action.answer);
+  assert.ok('reply' in assess(ready,distance,ask,false));
+  assert.deepEqual(assess(write({...action,limit:'Send them a message.'}),distance,ask,false),{reason:'boundary'});
+  assert.deepEqual(assess(write({limit,answer:'Send them a message.'}),distance,ask,false),{reason:'boundary'});
+  assert.deepEqual(assess(raw('[A] feels the One far away.',['A']),reading,req,false),{reason:'biography'});
+});

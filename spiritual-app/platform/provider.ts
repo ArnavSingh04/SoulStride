@@ -71,12 +71,12 @@ const needsClarification=(req:Incoming,source?:Reading)=>req.stage!=='child'&&so
 // Routed personal, ethical and textual turns use distinct response shapes.
 // A selected reading has its own sentence with a grammatical subject.
 // The full reply, including its application, is always model-authored.
-type Shape={attributed:boolean;opening:boolean;choice:boolean;noCandidates:boolean};
+type Shape={attributed:boolean;opening:boolean;choice:boolean;noCandidates:boolean;limit?:boolean};
 function shape(req:Incoming,source?:Reading):Shape{
   const r=source?.routing;
   const attributed=req.stage!=='child'&&!!r&&!!source&&supports(source).length>0;
   const choice=attributed&&r?.task==='decision'&&decisionTask(r)&&!needsLine(req,source);
-  return {attributed,choice,noCandidates:!!source&&!supports(source).length,opening:attributed&&!choice&&r?.task!=='study'&&!needsClarification(req,source)};
+  return {attributed,choice,limit:r?.care==='distance'&&!needsLine(req,source)&&req.stage!=='child',noCandidates:!!source&&!supports(source).length,opening:attributed&&!choice&&r?.task!=='study'&&!needsClarification(req,source)};
 }
 
 // A revision is limited to this turn. Only a draft which passed the
@@ -138,7 +138,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     if(needsLine(req,source))return 'Their contact limit stands. This is self-talk only. In answer, clearly advise no messages or calls and introduce the following words as private and unsent. Keep this under 100 characters. In personalLine voice the user’s feeling in the first person and a choice entirely in their own hands. Leave the other person and any future response out of that thought.';
     const urge=route.task==='decision'||route.task==='apply';
     return [
-      'Their contact limit stands. Say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches. Leave all future contact and reactions unknown. Never predict what the other person will do.',
+      'Their contact limit stands. In limit say explicitly to avoid further messages or calls, even an acknowledgement. No indirect approaches. Leave all future contact and reactions unknown. Never predict what the other person will do.',
       urge?'The urge itself is understandable. Help with the next minute without a lecture. Suggest one different action that puts a practical obstacle in the way of reaching out.':
         'Treat the stated request as enough in itself. Do not explain what it means or why it was made. It may hurt to hear it. Suggest one different action the user can take on their own away from their device.'
     ].join(' ');
@@ -229,18 +229,19 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   const applyFirst=layout.attributed&&(layout.choice||clarify||reported);
   const replyField=lastApplication&&decisionTask(source.routing)?'one specific substitute by name for now, in a single sentence. No reference to a rule or commitment':layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
     clarify?'begin with a condition. If unsure and welcome, how to check gently and listen':
-    decisionTask(source.routing)?layout.choice?'state what the teaching cannot decide, then name a concrete alternative for today in one more sentence':'a specific alternative by name, then one optional detail to check, only if a commitment exists':
+    decisionTask(source.routing)?layout.choice?'state what the teaching cannot decide, then name a concrete alternative for today in one more sentence':'start with one concrete substitute named in a complete sentence, then only if relevant, what to check in any commitment. Past habits do not establish a rule.':
     reported?'one way to discuss the specific concern, without repeating any label':
     line?'brief introduction in your own voice, no dialogue':
     !source.routing||source.routing.task==='code'||source.routing.task==='outside'||child?'your direct response':'a concrete next step for this person';
   const fields:Record<string,string>={
+    ...(layout.limit?{limit:'a kind direct sentence asking the user not to message or call, honouring the request for space now'}:{}),
     ...(clarify?{clarification:'ask whether they have actually said so or the user is interpreting something?'}:{}),
     ...(layout.opening?{opening:source.routing?.care==='ordinary'&&source.routing.task==='guidance'&&['motive','decision'].includes(generation?.correction??'')?'empty string':reported?'how it can feel to hear this from them, without repeating what they said':'meet the specific concern in a sentence or question, or leave empty'}:{}),
     ...(layout.choice?{scope:'neutral question about an optional commitment the user might have made?'}:{}),
     ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
     ...(layout.attributed?{teaching:req.locale==='en'?'AUTHOR + active verb ending in s + paraphrase in your words, or empty for NONE':'start with AUTHOR then a space and the predicate, empty string for NONE'}:{}),
-    ...(!applyFirst?{answer:replyField}:{}),
+    ...(!applyFirst?{answer:layout.limit?'one different, practical thing to do on their own, without the other person or any assumptions about them':replyField}:{}),
     ...(clarify?{ifStated:'one conditional sentence, if already told clearly, how to respect the answer without pressing'}:{}),
     ...(line?{personalLine:privateLine?'private first person feeling and next step, no listener':
       'first-person words including '+({en:'I',hi:'मैं',pa:'ਮੈਂ'}[req.locale])+' in one short sentence, no quotation marks'}:{})
@@ -266,7 +267,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     layout.attributed?
       'If support is NONE, teaching must be empty. Otherwise teaching starts with the exact English word AUTHOR, even in another language, then a space and the rest of the sentence. Only there will AUTHOR become the verified name or passage subject. Keep speaker and author distinct. No other names, tags or locations.':
       evidence.length?'Use a single matching [letter] as the grammatical subject of a sentence. Separate speaker and author. No other names or locations. No slot with NONE.':'',
-    layout.attributed&&req.locale==='en'?'Teaching must use active voice. The first word after AUTHOR must be a simple present verb ending in s. The author does the action. Recast a passive note in your own words. No copied sentence.':'',
+    layout.attributed&&req.locale==='en'?'Teaching must use active voice. The first word after AUTHOR must be a simple present verb ending in s. Describe what the author does with words, never what the author feels or experiences. Recast a passive note in your own words. No copied sentence.':'',
     honorific,
     'Leave amounts and payment methods out of advice. Never suggest how to transfer money. Respect privacy and limits on contact. Never pressure forgiveness, isolate someone, conceal harm, tolerate abuse or spread gossip.',
     line?'Use indirect prose outside personalLine. Leave out quotation marks everywhere.':'Indirect prose only. Do not put words in anyone’s mouth. No sample dialogue, quoted terms, labels, quotation marks of any kind or headings.',
@@ -296,6 +297,7 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
   const fields=value as Record<string,unknown>;
   const keys=['answer','support','personalLine'];
   if(clarify)keys.push('clarification','ifStated');
+  if(layout?.limit)keys.push('limit');
   if(layout?.attributed)keys.push('teaching');
   if(layout?.opening)keys.push('opening');
   if(layout?.choice)keys.push('scope');
@@ -313,7 +315,10 @@ export function unpackTool(value:unknown,line=false,clarify=false,layout?:Shape)
   const stated=typeof fields.ifStated==='string'?fields.ifStated.trim():'';
   if(clarify&&(!stated||stated===fields.answer.trim()||/[\r\n]/u.test(stated)||stated.length>245))
     return {issue:'invalid_clarification'};
-  const text=(fields.answer.trim()+(stated?' '+stated:'')).replace(/\r\n?/gu,'\n').replace(/[^\S\n]+/gu,' ').replace(/\n{3,}/gu,'\n\n');
+  const limit=typeof fields.limit==='string'?fields.limit.trim():'';
+  if(layout?.limit&&(!limit||limit===fields.answer.trim()||/[\r\n]/u.test(limit)||limit.length>190))
+    return {issue:'missing_answer'};
+  const text=((limit?limit+' ':'')+fields.answer.trim()+(stated?' '+stated:'')).replace(/\r\n?/gu,'\n').replace(/[^\S\n]+/gu,' ').replace(/\n{3,}/gu,'\n\n');
   const payload:Payload={text,support:choice==='NONE'?[]:[choice]};
   if(layout?.attributed){
     const teaching=typeof fields.teaching==='string'?fields.teaching.trim():undefined;
