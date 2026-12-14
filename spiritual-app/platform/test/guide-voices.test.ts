@@ -62,6 +62,7 @@ test('a footnote cannot become a detached name, citation or apparent attribution
       'You can give it time [A]\nPut it down.'])
     assert.deepEqual(assess(raw(text,['A']),reading,req,false),{reason:'detached_author'},text);
   assert.equal(write({opening:undefined}).issue,'invalid_shape');
+  assert.deepEqual(assess(write({teaching:'AUTHOR humility is given weight here.'}),reading,req,false),{reason:'detached_author'});
   assert.deepEqual(assess(write({support:'C'}),reading,req,false),{reason:'missing_support'});
   assert.deepEqual(assess(write({opening:'किसी से बात करें।'}),reading,req,false),{reason:'wrong_script'});
   const plain=assess(write({support:'NONE',teaching:''}),reading,req,false);

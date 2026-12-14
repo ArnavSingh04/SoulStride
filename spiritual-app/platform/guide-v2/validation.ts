@@ -266,6 +266,11 @@ export function assess(output:Output,source:Reading,req:Incoming,child:boolean,i
     // questions cannot take the place of help with the actual decision.
     if(scope&&(answer.match(/[?？]/gu)??[]).length>1)return {reason:'missing_step'};
     if(teaching){
+      // A new sentence pasted after the name can pass a semantic check yet
+      // have no verb for the author. Require the requested English form on
+      // the structured writer only. Never edit the claimed teaching here.
+      if(req.locale==='en'&& !/^AUTHOR[ \t]+[a-z]+s\b/u.test(teaching))
+        return {reason:'detached_author'};
       const issue=textIssue(teaching.replace(/^AUTHOR/u,'['+(output.support?.[0]??'A')+']'),req.locale,source,child,req.hideOriginal,true);
       if(issue)return {reason:issue};
     }

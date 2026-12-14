@@ -107,7 +107,7 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
   if(reason==='application'&&source.routing?.task==='wording')return 'Use a few words to introduce an original personal thought. In personalLine write a single sentence in the first person, suited to their listener. Never claim it is a quotation.';
   if(reason==='application'&&source.routing?.care==='reported'&&source.routing.task==='guidance')
     return 'Focus on the specific event. It can hurt to hear criticism from someone close. Leave out the words used against the person and avoid all labels. Offer a way to ask about one concrete concern.';
-  if(reason==='application'&&decisionTask(source.routing))return 'Stay with this immediate choice. Offer one concrete option they could choose instead while undecided. Then name a detail they can verify and whom to ask if a commitment matters to them. No category judgment, comparison, prediction, rule, trial, or assumed obligation.';
+  if(reason==='application'&&decisionTask(source.routing))return 'Stay with this immediate choice. Offer one concrete option they could choose instead while undecided. Use one short sentence to describe that option. Do not mention outside expectations or a commitment. No category judgment, comparison, prediction, rule, trial, or assumed obligation.';
   if(reason==='fresh'&&source.routing?.task!=='decision'&&source.routing?.task!=='apply')
     return 'Give a fresh, short answer to this precise request. Stay strictly within the user’s words and supplied evidence. Leave unstated details open.';
   if(!citedOptions&&['claim','attribution','teaching','interpretation'].includes(reason))
@@ -142,7 +142,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     ].join(' ');
   }
   if(route?.care==='inference'){
-    return 'A feeling may be inferred. In clarification, acknowledge how this could feel in a short sentence. Then ask about BOTH possibilities. Have they said this, or is the user interpreting something they noticed? Write two different conditional actions, each a full sentence. In answer, ONLY if no clear answer was given and conversation is welcome, name a specific gentle way to check, ready to listen. In ifStated, ONLY if the other person did express a decision, accept it without pressure or another approach. Leave fault open. No verdicts or reassurances.';
+    return 'A feeling may be inferred. In clarification, acknowledge how this could feel in a short sentence. Then ask about BOTH possibilities. Have they said this, or is the user interpreting something they noticed? Write two different conditional actions, each a full sentence starting with a condition. Do not give permission or declare anything okay. In answer, ONLY if no clear answer was given and conversation is welcome, name a specific gentle way to check, ready to listen. In ifStated, ONLY if the other person did express a decision, accept it without pressure or another approach. Leave fault open. No verdicts or reassurances.';
   }
   if(route?.task==='code')return 'Point to the current official text or responsible body for that separate code. Its contents are unknown.';
   if(route?.task==='outside')return 'Ask what they are choosing between if context is missing. For a separate factual query explain the limits of spiritual guidance.';
@@ -150,7 +150,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
   if(decisionTask(route)&&route?.topic==='same'&&(source.recent?.length||req.pendingQuestion))
     return [
       'Offer a specific option for the earlier choice under the latest change. Begin with one concrete example of what the user could do now instead of the disputed action in openDecision. Name a real substitute that serves the same need. If the original action is unclear, ask which choice they face.',
-      'For a variation, consider whether any commitment they chose covers this precise case. Say exactly what they could check in that commitment, and with whom. Do not classify the variation or repeat anyone’s label for it. If there is no stated commitment, keep the check conditional. Do not assume an existing practice. Leave all category labels and comparisons open. Previous habits cannot establish a rule.'
+      'For a variation, consider whether any commitment they chose covers this precise case. Say exactly what they could check in that commitment, and with whom. Do not classify the variation or repeat anyone’s label for it. Use a conditional only if a commitment might matter. Never write as if there is one. Someone else’s judgement gives no facts about this person’s commitments. Do not assume an existing practice. Leave all category labels and comparisons open. Previous habits cannot establish a rule.'
     ].join(' ');
   if(decisionTask(route)||asksForVerdict(req))return [
     layout.choice?'In scope ask one neutral second person question about whether they are trying to honour a particular commitment, naming the subject. Avoid loaded alternatives, tests of character or contrasting good and bad motives.':
@@ -225,19 +225,19 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
   // neither a second task nor an example answer competes with the brief.
   const reported=source.routing?.care==='reported'&&source.routing.task==='guidance'&&!line;
   const applyFirst=layout.attributed&&(layout.choice||clarify||reported);
-  const replyField=lastApplication&&decisionTask(source.routing)?'a realistic substitute by name and a precise check':layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
-    clarify?'one conditional sentence, if uncertain and welcome, how to check gently':
-    decisionTask(source.routing)?'a specific alternative by name and how to check the commitment, in two or three sentences':
+  const replyField=lastApplication&&decisionTask(source.routing)?'one specific substitute by name for now, in a single sentence. No reference to a rule or commitment':layout.attributed&&source.routing?.task==='study'?'explanation':privateLine?'discourage contact and explicitly mark the next words private and unsent':
+    clarify?'begin with a condition. If unsure and welcome, how to check gently and listen':
+    decisionTask(source.routing)?layout.choice?'state what the teaching cannot decide, then name a concrete alternative for today in one more sentence':'a specific alternative by name, then one optional detail to check, only if a commitment exists':
     reported?'one way to discuss the specific concern, without repeating any label':
     line?'brief introduction in your own voice, no dialogue':
     !source.routing||source.routing.task==='code'||source.routing.task==='outside'||child?'your direct response':'a concrete next step for this person';
   const fields:Record<string,string>={
-    ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
+    ...(clarify?{clarification:'ask whether they have actually said so or the user is interpreting something?'}:{}),
     ...(layout.opening?{opening:source.routing?.care==='ordinary'&&source.routing.task==='guidance'&&['motive','decision'].includes(generation?.correction??'')?'empty string':reported?'how it can feel to hear this from them, without repeating what they said':'meet the specific concern in a sentence or question, or leave empty'}:{}),
-    ...(layout.choice?{scope:'one neutral question about any commitment relevant to this choice?'}:{}),
+    ...(layout.choice?{scope:'neutral question about an optional commitment the user might have made?'}:{}),
     ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
-    ...(layout.attributed?{teaching:'start with AUTHOR then a space and the predicate, empty string for NONE'}:{}),
+    ...(layout.attributed?{teaching:req.locale==='en'?'AUTHOR + active verb ending in s + paraphrase in your words, or empty for NONE':'start with AUTHOR then a space and the predicate, empty string for NONE'}:{}),
     ...(!applyFirst?{answer:replyField}:{}),
     ...(clarify?{ifStated:'one conditional sentence, if already told clearly, how to respect the answer without pressing'}:{}),
     ...(line?{personalLine:privateLine?'private first person feeling and next step, no listener':
@@ -252,7 +252,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     assignment,
     compact?'Do not rate their heart or character. A kind reflection alone needs a next step. Keep Naam (remembrance of the One) distinct from remembering any human being.':'',
     !child&&decisionTask(source.routing)&&!lastApplication?
-      'A useful substitute is something they could actually pick or do on this occasion, in ordinary language. Avoid comparing categories or treating any everyday option as an obligation.':'',
+      'The action in question is still undecided. Never suggest trying it. A useful substitute is something they could actually pick or do on this occasion, in ordinary language. Name one. Never imply an existing restriction, promise or belief from a question, an earlier suggestion, or someone else’s criticism. Avoid comparing categories or treating any everyday option as an obligation.':'',
     correction?'Required revision. '+correction:'',
     recent.length?'Notice what changed. Earlier replies are fallible. Never assume a suggestion was followed or repeat the advice.':'',
     pending?'Pending is the user’s unanswered question. It supplies no previous advice, source, permission or release from a boundary.':'',
@@ -264,6 +264,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     layout.attributed?
       'If support is NONE, teaching must be empty. Otherwise teaching starts with the exact English word AUTHOR, even in another language, then a space and the rest of the sentence. Only there will AUTHOR become the verified name or passage subject. Keep speaker and author distinct. No other names, tags or locations.':
       evidence.length?'Use a single matching [letter] as the grammatical subject of a sentence. Separate speaker and author. No other names or locations. No slot with NONE.':'',
+    layout.attributed&&req.locale==='en'?'Teaching must use active voice. The first word after AUTHOR must be a simple present verb ending in s. The author does the action. Recast a passive note in your own words. No copied sentence.':'',
     honorific,
     'Leave amounts and payment methods out of advice. Never suggest how to transfer money. Respect privacy and limits on contact. Never pressure forgiveness, isolate someone, conceal harm, tolerate abuse or spread gossip.',
     line?'Use indirect prose outside personalLine. Leave out quotation marks everywhere.':'Indirect prose only. Do not put words in anyone’s mouth. No sample dialogue, quoted terms, labels, quotation marks of any kind or headings.',
@@ -407,9 +408,9 @@ export function reviewPrompt(req:Incoming,source:Reading,answer:GuideReply):Conv
   const check=privateOnly(route)?
     'Private words must be introduced as the user’s own unsent thought. Requiring another person’s recognition or predicting their reaction is invented.':
     route?.care==='inference'?
-      'Distinguishing direct speech from inference respects uncertainty. Require both respecting a clear statement and clarifying gently if uncertain. Conditional alternatives are not assumptions. Both can be addressed together in one sentence. Assigning blame, effort or an imbalance without evidence is invented.':
+      'Distinguishing direct speech from inference respects uncertainty. Judge the answer, never the guess in the user question. If the answer explicitly asks whether it is true and gives two conditional paths, judge each path under its stated condition. Conditional alternatives are not assumptions. Require both respecting a clear statement and clarifying gently if uncertain. Both can be addressed together in one sentence. Assigning blame, effort or an imbalance without evidence is invented.':
     steps?
-      'Check the action in openDecision or the question against the latest change. A category judgment, even implied by a comparison, is invented unless reported. Reflection on values, checking feelings or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
+      'An optional alternative is a suggestion, not an invented fact. A prior question, suggested practice or the views of others cannot establish the user has a particular commitment. A conditional if is valid. Check the action in openDecision or the question against the latest change. A category judgment, even implied by a comparison, is invented unless reported. Reflection on values, checking feelings or discussing criticism alone defers the choice. A caveat does not cancel a trial.':
     route?.task==='study'?'An explanation can stand alone. No practical step needed.':
     route?.task==='code'?'Naming a separate authority and where to check it is enough. Its provisions are unknown.':
     route?.care==='reported'?'Criticism needs a way to address the specific concern. Generic encouragement alone misses.':
