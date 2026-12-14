@@ -73,7 +73,13 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
   };
   const readOn=()=>{
     const m=viewport.current;
-    scroll.current?.scrollTo({y:Math.min(m.offset+Math.max(1,m.height-30),m.content-m.height),animated:!s.reduceMotion});
+    const end=Math.max(0,m.content-m.height);
+    const y=Math.min(m.offset+Math.max(1,m.height-30),end);
+    // Android can coalesce the final scroll event. A second press at the
+    // native limit produces no event at all. Honour the final page request
+    // and keep measuring if the reader scrolls back up.
+    if(y===end)measure({offset:end});
+    scroll.current?.scrollTo({y,animated:!s.reduceMotion});
   };
   const [thought,consider]=useState<number>();
   const [sheet,panel]=useState<'glossary'|'source'>();
@@ -157,7 +163,9 @@ function Player({s,save,entry,course,close,complete,read,openAa,v}:{v:Variant}&P
     <ScrollView key={stepKey} ref={scroll} style={{flex:1}}
       onLayout={explain?e=>measure({height:e.nativeEvent.layout.height}):undefined}
       onContentSizeChange={explain?(_,h)=>measure({content:h}):undefined}
-      onScroll={explain?e=>measure({offset:e.nativeEvent.contentOffset.y}):undefined} scrollEventThrottle={64}
+      onScroll={explain?e=>measure({offset:e.nativeEvent.contentOffset.y}):undefined} scrollEventThrottle={16}
+      onMomentumScrollEnd={explain?e=>measure({offset:e.nativeEvent.contentOffset.y}):undefined}
+      onScrollEndDrag={explain?e=>measure({offset:e.nativeEvent.contentOffset.y}):undefined}
       contentContainerStyle={{paddingHorizontal:16,paddingTop:explain?2:16,gap:explain?9:14,paddingBottom:22}}>
       {scene&&<>
         <T color={p.action} size={14} heavy>{entry.chapter[lang]}</T>

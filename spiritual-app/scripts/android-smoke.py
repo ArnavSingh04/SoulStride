@@ -217,10 +217,13 @@ class TestPhone:
     def choose(self,q,wrong=False):
         options={unicodedata.normalize('NFC',o['text']):o['id'] for o in q['options']}
         assert len(options)==len(q['options'])
-        for k in range(4):
+        for k in range(8):
             for n in self.screen():
                 text=unicodedata.normalize('NFC',label(n))
-                if name(n).startswith('answer-') and text in options:
+                # Android can report an option below the pinned footer
+                # with zero height or even an inverted bounding box.
+                if (name(n).startswith('answer-') and text in options
+                        and self.match([n],name(n)) is not None):
                     if (options[text]!=q['correctId'])==wrong:
                         self.tapnode(n)
                         self.tap('advance')
@@ -478,7 +481,11 @@ def main():
     if args.upgrade:
         p.upgrade()
     elif args.fixture:
-        if not args.avd or args.avd not in ['smoke','SS1312Smoke']:raise ValueError('Specify the disposable CI AVD')
+        if not args.avd or args.avd not in ['smoke','SS1312Smoke','SS1412Compact']:
+            raise ValueError('Specify the disposable CI AVD')
+        if args.avd=='SS1412Compact' and (args.serial!='emulator-5630' or
+                not re.search(r'\bversionCode=1\b',p.shell('dumpsys','package',APP))):
+            raise ValueError('Expected the isolated local loopback install')
         from fixture_server import fixture
         with fixture(p) as ed:
             p.online()

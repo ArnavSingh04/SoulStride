@@ -179,7 +179,15 @@ class Opening(smoke.TestPhone):
         self.expect((MANAGED if self.report['stage'] == 'child' else GUEST)[self.lang])
         self.expect(f"{count} / {self.report['count']} ")
         self.expect(f'· {count*25} XP')
-        self.find('life-stage', True)
+        if self.report['stage'] == 'child':
+            self.find('language', True)
+            self.find('reminders', True)
+            # A signed managed child cannot change life stage. A local
+            # child profile still presents the life-stage setting.
+            if self.match(self.screen(), 'life-stage') is None:
+                self.find('sign-out', True)
+        else:
+            self.find('life-stage', True)
         self.capture('profile-' + str(count*25))
         if count == 0:
             course = self.find('check-course', True)
