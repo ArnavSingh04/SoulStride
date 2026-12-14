@@ -23,10 +23,16 @@ import {j21} from './j21';
 import {j23} from './j23';
 import {j24} from './j24';
 import {j25} from './j25';
+import {j26} from './j26';
+import {j27} from './j27';
 import {starter} from './starter';
+import {j29} from './j29';
+import {j30} from './j30';
+import {j31} from './j31';
+import {j32} from './j32';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
   j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
-  starter
+  j26,j27,starter,j29,j30,j31,j32
 ];
