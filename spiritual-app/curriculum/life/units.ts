@@ -44,10 +44,18 @@ import {sd3} from './sd3';
 import {sd3b} from './sd3b';
 import {sd4} from './sd4';
 import {sd5} from './sd5';
+import {sp1} from './sp1';
+import {sp1fear} from './sp1fear';
+import {sp1praise} from './sp1praise';
+import {sp2} from './sp2';
+import {sp2river} from './sp2river';
+import {sp3} from './sp3';
+import {sp4} from './sp4';
 
 export const units:Unit[]=[
   mool,time,one,two,three,j04,j05,j06,j07,eight,nine,j10,
   j12,j14,j15,j16a,j16b,j18,j19,j20,j21,j23,j24,j25,
   j26,j27,starter,j29,j30,j31,j32,j33,j34,j35,j36,j37grace,
-  j37,j38,j39,sd1,sd2,sd3,sd3b,sd4,sd5
+  j37,j38,j39,sd1,sd2,sd3,sd3b,sd4,sd5,sp1,sp1fear,sp1praise,
+  sp2,sp2river,sp3,sp4
 ];
