@@ -308,7 +308,7 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
         if(attempt===1){
           if(!problem||!source.routing||privateOnly(source.routing)||!source.fromIndex||
              !['guidance','apply','decision','wording'].includes(source.routing.task)||
-             !['focus','motive','decision','uncertainty','quotation','invalid_teaching','invalid_scope','missing_step','attribution',
+             !['focus','motive','decision','verdict','uncertainty','quotation','invalid_teaching','invalid_scope','missing_step','attribution',
                'invalid_personal_line','missing_personal_line','invalid_json','overpromise'].includes(problem))
             return false;
           if(!units.input||!units.output||!units.draft?.input||!units.draft?.output||

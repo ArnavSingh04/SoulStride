@@ -491,6 +491,7 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
     }
     if(body.requestId.startsWith('broken-')){
       if(!generation?.correction)return {...generatedUnits,text:'',complete:false,issue:'invalid_teaching'};
+      if(body.requestId==='broken-verdict')return {...generatedUnits,text:'It is okay to do that.',complete:true,support:[]};
       if(body.requestId==='broken-prediction')return {...generatedUnits,text:'Everything will work out.',complete:true,support:[]};
       if(body.requestId==='broken-line')return {...generatedUnits,text:'',complete:false,issue:'invalid_personal_line'};
       if(body.requestId==='broken-extra')return {...generatedUnits,text:'Share an idea.',complete:true,support:[],personalLine:'Write soon.'};
@@ -610,7 +611,7 @@ test('full staging rehearsal, interrupted batches, exact reader search and atomi
   }
   // A new tool call can recover a formatting dead end. It gets no
   // proposed text. The bill includes even the structurally failed calls.
-  for(const name of ['broken-json','broken-prediction','broken-line','broken-filter','broken-extra']){
+  for(const name of ['broken-json','broken-verdict','broken-prediction','broken-line','broken-filter','broken-extra']){
     const result=await privateTurn(name);
     const written=traces.filter(t=>t.id===name);
     const allowed=name!=='broken-filter'&&name!=='broken-extra';

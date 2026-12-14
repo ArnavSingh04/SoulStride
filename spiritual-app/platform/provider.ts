@@ -117,7 +117,9 @@ function revision(reason:Generation['correction'],source:Reading,citedOptions:bo
   if(reason==='motive'&&decisionTask(source.routing))
     return 'Leave commitments and motives open. Name the action being decided and suggest a specific substitute that meets the same need. Keep the option conditional on what the person wants to honour.';
   if(reason==='motive'&&source.routing?.care!=='reported')
-    return 'Remove invented memories and assumptions. Use only the feelings and events the user actually named. Leave motives open.';
+    return 'Remove invented memories and assumptions. Use only the feelings and events the user actually named. Leave motives open. Start directly with a specific optional action in the present. No prediction, presumed loss, past experience, imagined listener or explanation of how they feel.';
+  if(reason==='decision'&&source.routing?.care==='ordinary'&&source.routing.task==='guidance')
+    return 'Leave character and worth ungraded. Begin with a concrete way to act on the tension. Omit reassurance, praise, moral labels and verdicts about feelings, even in the opening.';
   if(reason==='decision'&&source.routing?.care==='reported'&&!decisionTask(source.routing))
     return 'Invite them to discuss a particular incident without accepting a judgement on their identity. Do not define anyone’s faith.';
   if(reason==='decision'&&source.routing?.care==='inference')
@@ -159,7 +161,7 @@ function brief(req:Incoming,source:Reading,layout:Shape){
     return 'They reported actual words. Address those specific words and their effect without guessing motives. Paraphrase the hurt without echoing any label, even a single word. If safe, suggest how they could ask which particular action is at issue. Describe the question indirectly. Keep the concern separate from any judgement on them.';
   if(route?.task==='study'||study.test(req.question)&&!application.test(req.question)&&!route)
     return 'Stay with the passage and its imagery. Show how the parts relate. No invented personal dilemma or activity.';
-  return 'For personal guidance start with the actual difficulty. If another person’s feelings are inferred, ask what was said. Connect the reading to one practical choice they could make at that very moment. Regret calls for a way to repair what happened. Support grief or longing with companionship without assuming a death.';
+  return 'For personal guidance, reflect the tension in their own facts. Never judge whether a feeling is okay, good or bad. Offer one concrete action in the present connected to the reading. Leave unknowns open, including what happened, what others feel, and what will happen. If they miss someone, offer a way to share the feeling without supplying a memory or assuming a death.';
 }
 
 // A tool-capable model may still finish without a tool. Choose the protocol
@@ -231,7 +233,7 @@ export function modelPrompt(req:Incoming,source:Reading,model:GuideModel,generat
     !source.routing||source.routing.task==='code'||source.routing.task==='outside'||child?'your direct response':'a concrete next step for this person';
   const fields:Record<string,string>={
     ...(clarify?{clarification:'question to the user contrasting both possibilities?'}:{}),
-    ...(layout.opening?{opening:reported?'how it can feel to hear this from them, without repeating what they said':'meet the specific concern in a sentence or question, or leave empty'}:{}),
+    ...(layout.opening?{opening:source.routing?.care==='ordinary'&&source.routing.task==='guidance'&&['motive','decision'].includes(generation?.correction??'')?'empty string':reported?'how it can feel to hear this from them, without repeating what they said':'meet the specific concern in a sentence or question, or leave empty'}:{}),
     ...(layout.choice?{scope:'direct question about two possible reasons for the user’s dilemma?'}:{}),
     ...(applyFirst?{answer:replyField}:{}),
     ...(!layout.noCandidates?{support:evidence.map(e=>e.label).concat('NONE').join('|')}:{}),
