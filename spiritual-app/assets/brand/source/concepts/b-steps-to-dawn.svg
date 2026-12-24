@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Concept B · Steps to dawn. Three stepping stones rise toward a sun
+       on the horizon: a stride taken a little at a time. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground">
+    <path d="M41 50 A13 13 0 0 1 67 50 Z" fill="url(#sun)"/>
+    <path d="M33 50.5h42" stroke="#FFF4D6" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="57.5" cy="58.5" rx="5.2" ry="2.6" fill="#FFF4D6"/>
+    <ellipse cx="48" cy="66" rx="7" ry="3.4" fill="#CFEBDD"/>
+    <ellipse cx="59" cy="75.5" rx="9" ry="4.3" fill="#94D6C6"/>
+  </g>
+</svg>

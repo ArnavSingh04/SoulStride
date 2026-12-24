@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Concept C · River to dawn. The single continuous stream from the
+       Learn path and the welcome valley, flowing toward a full sun. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D6"/><stop offset="1" stop-color="#94D6C6"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground">
+    <circle cx="54" cy="40" r="12" fill="url(#sun)"/>
+    <path d="M52.2 55.5c-9.5 2-9.6 6.8-1.6 8.6 9.6 2.2 16.6 5.6 7.2 11.4-4.2 2.6-11.6 4.2-17 5.6h19.4c7.8-2.2 14.4-5 14.6-10.2.2-5.4-9.6-7.8-16.4-9.4-3.4-.8-3.2-2.8 1.8-4.2 2.4-.7 3.4-1.4 2.2-1.8z" fill="url(#river)"/>
+  </g>
+</svg>
