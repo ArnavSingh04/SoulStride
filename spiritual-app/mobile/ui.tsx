@@ -45,11 +45,13 @@ export function T({children,size=scale.body,color,heavy=false,heading=false,styl
   // empty line. Balance verse breaks without changing text or copy/paste.
   const verse=/[॥।][॥।०-९੦-੯0-9 ]*$/u.test(str)&&size>=16;
   const px=shownSize(str,size);
-  // Android keeps a measured text box when the system font size changes
-  // while the app is open. Re-measure every label for the new scale.
-  return <Text key={fontScale} numberOfLines={lines} textBreakStrategy={verse?'balanced':'highQuality'} accessibilityLiveRegion={live?'polite':'none'} accessibilityRole={heading?'header':undefined}
-    style={[{color:color??p.ink,fontFamily:font(str,heading?'display':heavy?'bold':'body'),fontSize:px,
-      lineHeight:Math.ceil(px*(indic.test(str)?Math.max(1.57,linespace):heading?1.32:linespace)),textAlign:center?'center':'left'},style]}>{bilingual?segments.map((run,i)=>i%2?<Text key={i} style={{fontFamily:font(run,heavy||heading?'bold':'body')}}>{run}</Text>:run):children}</Text>;
+  const indicLine=indic.test(str)?Math.max(1.57,linespace):heading?1.32:linespace;
+  // Android keeps the measured box of an unchanged text when the system font
+  // size changes while the app is open, so a label grows and is clipped.
+  // Apply the system scale here: a new scale is a new size and a new layout.
+  return <Text allowFontScaling={false} numberOfLines={lines} textBreakStrategy={verse?'balanced':'highQuality'} accessibilityLiveRegion={live?'polite':'none'} accessibilityRole={heading?'header':undefined}
+    style={[{color:color??p.ink,fontFamily:font(str,heading?'display':heavy?'bold':'body'),fontSize:px*fontScale,
+      lineHeight:Math.ceil(px*indicLine*fontScale),textAlign:center?'center':'left'},style]}>{bilingual?segments.map((run,i)=>i%2?<Text allowFontScaling={false} key={i} style={{fontFamily:font(run,heavy||heading?'bold':'body')}}>{run}</Text>:run):children}</Text>;
 }
 export function Button({label,action,icon='arrow-forward',id,secondary=false,disabled=false}:{
   label:string;action:()=>void;icon?:Icon;id?:string;secondary?:boolean;disabled?:boolean;

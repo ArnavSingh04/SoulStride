@@ -165,8 +165,8 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
       {due>1&&<T size={14} color={p.soft}>{t(due+' stories are ready to revisit. They come one at a time.',due+' कहानियाँ दोहराने के लिए तैयार हैं। एक-एक करके आएँगी।',due+' ਕਹਾਣੀਆਂ ਦੁਹਰਾਉਣ ਲਈ ਤਿਆਰ ਹਨ। ਇੱਕ-ਇੱਕ ਕਰਕੇ ਆਉਣਗੀਆਂ।')}</T>}
     </View>
     <View style={{gap:6,paddingHorizontal:4}}>
-      <View style={{flexDirection:'row',alignItems:'center'}}>
-        <View style={{flex:1}}><T size={14} heavy>{t('Your path','आपका रास्ता','ਤੁਹਾਡਾ ਰਾਹ')}</T></View>
+      <View style={{flexDirection:narrow?'column':'row',alignItems:narrow?'flex-start':'center'}}>
+        <View style={{flex:narrow?undefined:1}}><T size={14} heavy>{t('Your path','आपका रास्ता','ਤੁਹਾਡਾ ਰਾਹ')}</T></View>
         <T size={14} color={p.soft}>{t(complete+' of '+entries.length+' stories',entries.length+' में से '+complete+' कहानियाँ',entries.length+' ਵਿੱਚੋਂ '+complete+' ਕਹਾਣੀਆਂ')}</T>
       </View>
       <Meter done={complete} total={entries.length} label={t('Stories completed','पूरी हुई कहानियाँ','ਪੂਰੀਆਂ ਕਹਾਣੀਆਂ')}/>
