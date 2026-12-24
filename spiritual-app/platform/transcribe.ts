@@ -135,3 +135,18 @@ export async function transcribe(pcm:Buffer,credentials:Credentials,options:Tran
   return {text:order.map(id=>finals.get(id)).join(' ').trim(),audioSeconds:pcm.length/(sampleRate*2),connected,
     firstResultMs,finalMs:performance.now()-began};
 }
+
+export type Recognised={text:string;audioSeconds:number};
+export type Recogniser={recognise:(pcm:Buffer,signal:AbortSignal)=>Promise<Recognised>};
+// The function's own role credentials. Never returned, logged or presigned for a client.
+export function roleCredentials():Credentials{
+  const {AWS_ACCESS_KEY_ID:accessKeyId,AWS_SECRET_ACCESS_KEY:secretAccessKey,AWS_SESSION_TOKEN:sessionToken}=process.env;
+  if(!accessKeyId||!secretAccessKey)throw Error('No role credentials');
+  return {accessKeyId,secretAccessKey,sessionToken};
+}
+export function transcribeRecogniser(region='ap-southeast-2',credentials=roleCredentials):Recogniser{
+  return {async recognise(pcm,signal){
+    const heard=await transcribe(pcm,credentials(),{region,language:'pa-IN',pace:Infinity,timeoutMs:12000,signal});
+    return {text:heard.text,audioSeconds:heard.audioSeconds};
+  }};
+}
