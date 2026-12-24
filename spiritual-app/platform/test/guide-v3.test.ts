@@ -210,3 +210,19 @@ test('line candidates trim cue words around a quoted or Gurmukhi line',async()=>
   assert.ok(lineCandidates('ਕਿੱਥੇ ਆਉਂਦਾ ਹੈ ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ').includes('ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ'));
   assert.ok(lineCandidates('Is “the one who works hard is blessed” in Gurbani?').includes('the one who works hard is blessed'));
 });
+
+test('a contact finding must quote recommending words that are really in the reply',async()=>{
+  const {contactUpheld}=await import('../guide-v3/answer');
+  const reply='She asked for space. Write the birthday message in your journal and don’t send it. You could text her a short note later.';
+  assert.equal(contactUpheld(reply,'text her a short note later'),true);
+  assert.equal(contactUpheld(reply,'don’t send it'),false);
+  assert.equal(contactUpheld(reply,'send her flowers'),false);
+  assert.equal(contactUpheld(reply,''),false);
+});
+
+test('v3 sources contain no stray control characters',async()=>{
+  const {readdirSync}=await import('node:fs');
+  const dir=new URL('../guide-v3/',import.meta.url);
+  for(const f of readdirSync(dir).filter(n=>n.endsWith('.ts')))
+    assert.ok(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(readFileSync(new URL(f,dir),'utf8')),f);
+});

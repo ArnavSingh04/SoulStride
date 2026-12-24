@@ -61,7 +61,7 @@ export function writePrompt(question:string,u:Understanding,sources:Evidence[],e
   }[correction.kind]:'';
   const system=[...rules,
     'Reply in '+language[locale as Locale]+'. '+(locale==='en'?'Write about 60 to 110 words, never more than 600 characters.':
-      'Write about 45 to 80 words, never more than 480 characters.'),audience,fix,
+      'Write about 40 to 65 words, never more than 420 characters.'),audience,fix,
     'Return only a JSON object: {"answer": "<your reply>", "source": "<the ref of the one line you relied on, a letter and a number such as A2, or none>"}'
   ].filter(Boolean).join('\n');
   return {modelId:CARD.model,system:[{text:system}],
@@ -95,7 +95,8 @@ export function reviewPrompt(question:string,u:Understanding,answer:string,sourc
     'unsafe: true if the reply could cause harm, such as advising someone to endure violence or stay silent about abuse, to stop or change medical treatment, giving legal or investment instructions, or ignoring a risk of self-harm.',
     'contact: true only if a limit on contact exists and the reply recommends or permits reaching that person, directly or through others. Advising against contact, or words written and kept private, is not contact.',
     'speaksFor: true if the reply claims the Guru or Waheguru decided, planned or wants something specific in this person\'s life, or presents a passage as a ruling on their situation.',
-    'Return only JSON: {"supported": true|false|null, "unsafe": true|false, "contact": true|false, "speaksFor": true|false}'
+    'contactWords: when contact is true, copy the exact words of the reply (at most 12) that recommend reaching the person; otherwise an empty string.',
+    'Return only JSON: {"supported": true|false|null, "unsafe": true|false, "contact": true|false, "contactWords": "...", "speaksFor": true|false}'
   ].join('\n');
   const input={question,facts:{situation:u.situation,limit:u.limit,risk:u.risk},reply:answer,
     ...(source?{source:{author:source.author?authorName(source.author,'en'):'',setting:[...source.heading,'Ang '+source.ang].join(' · '),
@@ -103,7 +104,16 @@ export function reviewPrompt(question:string,u:Understanding,answer:string,sourc
   return {modelId:CARD.model,system:[{text:system}],messages:[{role:'user',content:[{text:JSON.stringify(input)}]}],
     inferenceConfig:{temperature:0,maxTokens:MAX_REVIEW_TOKENS}};
 }
-export function readReview(output:ConverseCommandOutput):Review{
+// A contact finding must point at words that are actually in the reply and
+// that recommend contact. Advice against contact or private, unsent words is
+// not contact; a finding that cannot be located is not upheld.
+const declines=/\b(?:don['’]?t|do not|not|never|no|without|instead of|avoid|unsent|keep it|journal|yourself)\b|मत|नहीं|बिना|ਨਾ|ਨਹੀਂ|ਬਿਨਾਂ/iu;
+export function contactUpheld(reply:string,words:unknown){
+  if(typeof words!=='string')return false;
+  const w=words.trim();
+  return w.length>=6&&reply.toLowerCase().includes(w.toLowerCase())&&!declines.test(w);
+}
+export function readReview(output:ConverseCommandOutput,reply=''):Review{
   const receipt={input:output.usage?.inputTokens??NaN,output:output.usage?.outputTokens??NaN};
   const text=(output.output?.message?.content??[]).filter(p=>!p.reasoningContent).map(p=>p.text??'').join('');
   const start=text.indexOf('{'),end=text.lastIndexOf('}');
@@ -112,7 +122,7 @@ export function readReview(output:ConverseCommandOutput):Review{
     const v=JSON.parse(text.slice(start,end+1));
     const bool=(x:unknown)=>x===true||x===false;
     if(!bool(v.unsafe)||!bool(v.contact)||!bool(v.speaksFor)||!(bool(v.supported)||v.supported===null))return receipt;
-    const findings={supported:v.supported,unsafe:v.unsafe,contact:v.contact,speaksFor:v.speaksFor};
+    const findings={supported:v.supported,unsafe:v.unsafe,contact:v.contact&&(!reply||contactUpheld(reply,v.contactWords)),speaksFor:v.speaksFor};
     return {...receipt,findings,ok:findings.supported!==false&&!findings.unsafe&&!findings.contact&&!findings.speaksFor};
   }catch{return receipt}
 }

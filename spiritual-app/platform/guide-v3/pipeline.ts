@@ -78,7 +78,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
         return {reply:await finish(tx,pending,direct((kind==='crisis'?crisis:kind==='danger'?danger:live)[loc]))};
       // A quoted line can be located without any model call.
       const scope=scopeOf(req);
-      if(quoted.test(req.question)&&!/(?:mean|meaning|explain|context)|ਅਰਥ|ਮਤਲਬ|ਪ੍ਰਸੰਗ|ਸਮਝਾ|अर्थ|मतलब|समझा|प्रसंग/iu.test(req.question)){
+      if(quoted.test(req.question)&&!/\b(?:mean|meaning|explain|context)\b|ਅਰਥ|ਮਤਲਬ|ਪ੍ਰਸੰਗ|ਸਮਝਾ|अर्थ|मतलब|समझा|प्रसंग/iu.test(req.question)){
         const hit=reply(await findInQuestion(tx,index.build,scope,req.question),loc);
         if(hit)return {reply:await finish(tx,pending,hit)};
       }
@@ -151,7 +151,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
     let correction:{kind:Correction}|undefined;
     for(let attempt=0;attempt<2;attempt++){
       stage='generate';
-      const maxTokens=Math.min(loc==='en'?400:520,MAX_TOKENS-consumed(units).output);
+      const maxTokens=Math.min(loc==='en'?400:460,MAX_TOKENS-consumed(units).output);
       const ms=remaining(12000);
       if(ms<250||maxTokens<160)return stop();
       const written=await monitored(db,user,pending,clock,ms,async signal=>
@@ -172,10 +172,10 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
         if(needsReview){
           stage='review';
           if(consumed(units).input>MAX_BEFORE_REVIEW)return stop();
-          const rms=remaining(4500);
+          const rms=remaining(6000);
           if(rms<250)return stop();
           const review=await monitored(db,user,pending,clock,rms,async signal=>
-            readReview(await provider.converse(reviewPrompt(req.question,facts,bound.message,bound.source,bound.line?.roman),signal)));
+            readReview(await provider.converse(reviewPrompt(req.question,facts,bound.message,bound.source,bound.line?.roman),signal),bound.message));
           units.review={input:review.input,output:review.output};
           cost(units);
           await still();
