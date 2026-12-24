@@ -20,7 +20,10 @@ export function unitOf(e:Entry,lang:Locale):Unit{
   const strand=parts[0]??label;
   const rest=parts.slice(1);
   const unit=rest.at(-1)??strand;
-  const pieces=unit.split(join).map(p=>p.trim());
+  // ‘Pauri 10 / Pauri 11’ joins merged parts. Siree Raag and Raag Maajh
+  // name the author after a comma: ‘Ashtapadi 3, Guru Nanak Dev Ji’ or
+  // ‘Chhant 2, stanza 3, Guru Ram Das Ji’. The leading part is the unit.
+  const pieces=unit.split(join).map(p=>p.split(',')[0].trim());
   const first=pieces[0].match(numbered),last=pieces.at(-1)!.match(numbered);
   const name=first?first[1]:pieces[0];
   // A future edition may label sections explicitly. Accept it when present.

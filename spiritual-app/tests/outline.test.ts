@@ -52,3 +52,28 @@ test('Learn outline accepts unknown future strands, deeper chapters and explicit
   a.equal(tree.at(-1)!.title,'Untitled');
   a.equal(outline(maajh,'pa')[0].sections[0].title,'ਅਸ਼ਟਪਦੀ 1–10');
 });
+
+test('Learn outline groups the Ang 100 Siree Raag and Raag Maajh labels that name an author',()=>{
+  // As produced by curriculum/ang100/sections.ts: one divider, the unit, then the author.
+  const author=['Guru Nanak Dev Ji','Guru Amar Das Ji','Guru Ram Das Ji','Guru Arjan Dev Ji'];
+  const units:string[]=[
+    ...Array.from({length:23},(_,i)=>'Shabad '+(i+1)+', '+author[Math.floor(i/6)]),
+    ...Array.from({length:12},(_,i)=>'Ashtapadi '+(i+1)+', '+author[i%2]),
+    'Pahare 1, Guru Nanak Dev Ji','Pahare 2, Guru Nanak Dev Ji',
+    'Chhant 1, Guru Arjan Dev Ji','Chhant 2, stanza 1, Guru Arjan Dev Ji','Chhant 2, stanza 2, Guru Arjan Dev Ji','Chhant 2, dakhna 1, Guru Arjan Dev Ji',
+    'Vanjara, Guru Ram Das Ji',
+    ...Array.from({length:14},(_,i)=>'Vaar pauri '+(Math.floor(i/2)+1)+(i%2?'':', salok '+1)+', Guru Ram Das Ji'),
+    'Bhagat bani 1, Bhagat Kabir Ji','Bhagat bani 2, Bhagat Trilochan Ji'
+  ];
+  const siree=synthetic('siree.x','siree',(i,l)=>({en:'Siree Raag',hi:'सिरी राग',pa:'ਸਿਰੀ ਰਾਗ'})[l]+' · '+units[i],units.length,5000);
+  const maajh=synthetic('maajh.x','maajh',(i,l)=>({en:'Raag Maajh',hi:'राग माझ',pa:'ਰਾਗ ਮਾਝ'})[l]+' · Shabad '+(i+1)+', Guru Ram Das Ji',7,6000);
+  const tree=outline([...siree,...maajh],'en');
+  const titles=tree[0].sections.map(s=>s.title);
+  // Even ranges, a single Vanjara shown as its lesson, and a Vaar never split mid-pauri.
+  a.deepEqual(titles,['Shabad 1–8','Shabad 9–16','Shabad 17–23','Ashtapadi 1–12','Pahare 1–2','Chhant 1–2','Vanjara, Guru Ram Das Ji','Vaar pauri 1–4','Vaar pauri 5–7','Bhagat bani 1–2']);
+  a.equal(tree[0].sections.find(s=>s.title==='Chhant 1–2')!.rows.length,4);
+  a.deepEqual(tree[1].sections.map(s=>s.title),['Shabad 1–7']);
+  // The lesson row keeps the author for the reader.
+  a.equal(unitOf(siree[23],'en').unit,'Ashtapadi 1, Guru Nanak Dev Ji');
+  a.equal(unitOf(siree[23],'en').name,'Ashtapadi');
+});
