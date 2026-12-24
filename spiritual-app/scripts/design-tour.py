@@ -326,6 +326,64 @@ def palettes(t: Tour):
     return True
 
 
+def setting(t: Tour, key):
+    t.home()
+    t.tap('settings')
+    t.tap(key, scroll=True)
+    time.sleep(.8)
+    t.home()
+
+
+def night_and_contrast(t: Tour):
+    """In-app Dark on a light phone (night reading at a Gurdwara) and high contrast."""
+    t.home()
+    t.tap('settings')
+    try:
+        t.find('theme-dark', scroll=True)
+    except AssertionError:
+        t.tap('back')
+        return False
+    t.tap('theme-dark')
+    time.sleep(1)
+    t.home()
+    t.shot('09-home-app-dark')
+    t.tap('tab-reader')
+    t.tap('japji-sahib')
+    time.sleep(1.2)
+    t.shot('36-read-japji-app-dark')
+    t.tap('reader-back')
+    t.tap('tab-learn')
+    t.shot('17-learn-app-dark')
+    setting(t, 'theme-system')
+    setting(t, 'contrast')
+    t.shot('09-home-high-contrast')
+    t.tap('tab-reader')
+    t.tap('japji-sahib')
+    time.sleep(1.2)
+    t.shot('37-read-japji-high-contrast')
+    t.tap('reader-back')
+    setting(t, 'contrast')
+    return True
+
+
+def offline(t: Tour):
+    """An uncached Siree Raag preview with the network off, then back online."""
+    t.tap('tab-learn')
+    t.maybe('return-current')
+    t.online(False)
+    try:
+        t.tap('strand-siree', scroll=True)
+        time.sleep(.6)
+        secs = [n for n in t.screen() if smoke.name(n).startswith('section-siree')]
+        t.tapnode(secs[-1], .8)
+        nodes = [n for n in t.screen() if smoke.name(n).startswith('node-')]
+        t.tapnode(nodes[-1], 2.5)
+        t.shot('18-learn-offline-preview')
+        t.key('BACK')
+    finally:
+        t.online(True)
+
+
 def locale(t: Tour, lang):
     t.home()
     t.tap('settings')
@@ -395,6 +453,10 @@ def main():
             t.home()
         t.step('dark', dark)
         t.settings_for(False, 1.0)
+    if run('offline'):
+        t.step('offline', lambda: offline(t))
+    if run('night'):
+        t.step('night', lambda: night_and_contrast(t))
     if run('font'):
         for scale in ('1.3', '2.0'):
             def big(scale=scale):
