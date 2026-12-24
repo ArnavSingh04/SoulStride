@@ -139,7 +139,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
       <View style={{flex:1,paddingLeft:1}} accessible accessibilityRole="header"
         accessibilityLabel={[title,location].filter(Boolean).join('. ')}>
         <T heavy size={tight?14:16}>{tight&&prayer?here:title}</T>
-        {(!tight||info?.fallback)&&!!location&&<T size={13} color={p.soft}>{location}</T>}
+        {(!tight||info?.fallback)&&!!location&&<T size={14} color={p.soft}>{location}</T>}
       </View>
       <Tool id="layers" label={options} onPress={()=>{flush();openAa()}}/>
       <Tool id="bookmark-current" icon={saved?'bookmark':'bookmark-outline'} chosen={saved} label={book} onPress={()=>void mark(current.current)}/>

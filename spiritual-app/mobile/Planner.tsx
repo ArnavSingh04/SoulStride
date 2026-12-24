@@ -228,7 +228,7 @@ export function Routine({s,save,open,denied}:{s:State;save:Save;open:Open;denied
           </View>
           <View style={{flexDirection:'row',alignItems:'center',gap:5}}>
             <Ionicons name={slot.remind&&!denied?'notifications-outline':'notifications-off-outline'} size={15} color={p.soft}/>
-            <T size={13} color={p.soft} style={{flexShrink:1}}>{status}{' · '}{days(slot)}</T>
+            <T size={14} color={p.soft} style={{flexShrink:1}}>{status}{' · '}{days(slot)}</T>
           </View>
         </Pressable>
         <Tool id={'edit-'+i} label={t('Edit','बदलें','ਬਦਲੋ')+' · '+prayer+' · '+time} icon="create-outline" onPress={()=>start(slot)}/>

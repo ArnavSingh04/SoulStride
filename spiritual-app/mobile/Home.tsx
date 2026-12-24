@@ -66,11 +66,11 @@ export function Home({s,entries,now,settings,open,readToday,jump,study,live,revi
   const detail=number?t('Step ','चरण ','ਕਦਮ ')+number:e.chapter[lang];
   const lesson=<Pressable accessibilityRole="button" testID="continue" accessibilityLabel={[section,title,detail,action].join('. ')}
     onPress={()=>study(plan)} style={({pressed})=>({padding:short?12:15,borderRadius:22,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
-    {!compact&&<View style={{position:'absolute',right:8,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(152,width*.319)} night={p.on!=='#FFFFFF'}/></View>}
+    {!compact&&<View style={{position:'absolute',right:8,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(152,width*.319)}/></View>}
     <View style={{gap:short?2:4,paddingRight:compact?0:Math.min(142,width*.317)}}>
       <T color={p.action} size={14} heavy>{section}</T>
       <T size={compact?19:21} heading>{title}</T>
-      {(!large||!number)&&<T size={13} color={p.soft}>{detail}</T>}
+      {(!large||!number)&&<T size={14} color={p.soft}>{detail}</T>}
     </View>
     <View style={{alignSelf:'flex-start',marginTop:short?6:10,borderRadius:26,flexDirection:'row',alignItems:'center',gap:8,
       paddingHorizontal:18,minHeight:48,paddingVertical:6,backgroundColor:p.action}}>
