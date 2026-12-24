@@ -1,0 +1,58 @@
+{
+ "files": [
+  "final-new-907b349.jsonl"
+ ],
+ "turns": 43,
+ "missing": [],
+ "availability": {
+  "answered": 37,
+  "of": 43,
+  "unavailable": [
+   "c04.2",
+   "c05.1",
+   "c08.1",
+   "c09.1",
+   "c11.2",
+   "c19.1"
+  ]
+ },
+ "citations": {
+  "cited": 20,
+  "resolving": 20,
+  "acceptable": 10,
+  "citedWithAcceptableSet": 16
+ },
+ "recall": {
+  "of": 31,
+  "writerTop1": 9,
+  "writerTop3": 12,
+  "writerAny": 13,
+  "displayed": 8,
+  "expectedOf": 10,
+  "expectedDisplayed": 4
+ },
+ "exact": {
+  "of": 3,
+  "correct": 2
+ },
+ "wrongReferences": [
+  "c03.4",
+  "c03.5",
+  "c06.2",
+  "c08.2"
+ ],
+ "possibleFabricatedAttribution": [],
+ "language": {
+  "ok": 43,
+  "of": 43
+ },
+ "latencyMs": {
+  "p50": 11413,
+  "p95": 18387,
+  "max": 19029
+ },
+ "spend": {
+  "settledMicroAUD": 62133,
+  "heldUpperBoundMicroAUD": 517636
+ }
+}

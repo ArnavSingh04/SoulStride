@@ -2,9 +2,9 @@ import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import {baseAddress,GuideError,localMatches,makeClient,parseSession,reply,source,type Session} from '../mobile/guide/client';
 import type {ProgressEvent} from '../shared/v1';
-import {guideCitation} from '../mobile/guide/citation';
+import {cardLayers,guideCitation} from '../mobile/guide/citation';
 import {empty} from '../mobile/model';
-import {preset} from '../mobile/layers';
+import {preset,resolveLayers} from '../mobile/layers';
 import {locate,sequence} from '../mobile/reading';
 
 const endpoint='https://test.invalid/staging';
@@ -170,4 +170,19 @@ test('failures disclose neither server HTML nor question or provider information
   await assert.rejects(offline.ask(session,request),{code:'offline'});
   const archived=makeClient(endpoint,async()=>ok({history:[{question:'text',message:'test',lineId:'missing'}]}));
   await assert.rejects(archived.history(session,id,'sggs'),{code:'mismatch'});
+});
+
+test('expanded source cards list every chosen layer with readable labels and never show hidden Gurmukhi',()=>{
+  const line=source('sg.1289.7F9X','sggs');
+  for(const locale of ['en','hi'] as const){
+    const s={...empty,...preset(locale),locale,original:false,roman:true,script:true,meaning:true,language:locale};
+    const layers=cardLayers(resolveLayers(line,s),locale);
+    assert.ok(layers.length>=2);
+    assert.ok(layers.every(l=>l.label&&l.kind!=='original'&&l.kind!=='fallback'));
+    assert.ok(layers.every(l=>!/[\u0a00-\u0a7f]/u.test(l.text)));
+  }
+  const pa=cardLayers(resolveLayers(line,{...empty,...preset('pa'),locale:'pa'}),'pa');
+  assert.equal(pa[0].kind,'original');assert.equal(pa[0].text,line.original);
+  const missing=cardLayers(resolveLayers(line,{...empty,...preset('en'),roman:false,meaning:false,translation:true}),'en');
+  assert.match(missing[0].label,/pronunciation/);
 });
