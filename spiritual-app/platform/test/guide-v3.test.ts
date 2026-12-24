@@ -54,6 +54,7 @@ test('draft checks bind sources and reject unsafe or unsourced wording',()=>{
   assert.equal(issue('Please don’t message her from your friend’s phone. Write what you wish you could say and keep it.','none',{limit:'blocked'}),'ok');
   assert.equal(issue('यह बहुत मुश्किल समय है। आज रात किसी भरोसेमंद दोस्त से बात करें और फ़ोन दूर रखें।','none',{},'hi'),'ok');
   assert.equal(issue('This is fine but A2 says so.','none'),'quote');
+  assert.equal(issue('You could write a note without 打扰ing her, and keep it for yourself tonight.'),'script');
 });
 
 test('imagery tags catch devotional separation and the rerank demotes it for human relationships',()=>{

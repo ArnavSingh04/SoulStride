@@ -151,7 +151,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
     let correction:{kind:Correction}|undefined;
     for(let attempt=0;attempt<2;attempt++){
       stage='generate';
-      const maxTokens=Math.min(560,MAX_TOKENS-consumed(units).output);
+      const maxTokens=Math.min(loc==='en'?400:520,MAX_TOKENS-consumed(units).output);
       const ms=remaining(12000);
       if(ms<250||maxTokens<160)return stop();
       const written=await monitored(db,user,pending,clock,ms,async signal=>

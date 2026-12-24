@@ -54,6 +54,8 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
   const own=letters.filter(c=>script[locale].test(c)).length/Math.max(1,letters.length);
   if(own<(locale==='en'?.9:.75)||locale!=='pa'&&/[਀-੿]/u.test(message)||locale==='en'&&/[ऀ-ॿ]/u.test(message))
     return {issue:'script'};
+  // Other scripts never belong in a reply (a model can leak a stray token).
+  if(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Thai}]/u.test(message))return {issue:'script'};
   if(reference.test(message)||copies(message,sources))return {issue:'quote'};
   if(speaksFor.test(message))return {issue:'speaks-for'};
   let line:Line|undefined,source:Evidence|undefined;
