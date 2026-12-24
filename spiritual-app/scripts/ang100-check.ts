@@ -119,12 +119,15 @@ async function main(){
   // Decision maps are matched to every lesson loaded in this run. Check a
   // group together with all lessons that cite it.
   const all=new Map(lessons);
+  // Other writers may be mid-edit; a file that fails to load here is only
+  // context for cross-references, so skip it.
   if(!args.includes('--all'))for(const d of dirs)for(const f of readdirSync(d).filter(f=>f.endsWith('.ts')))
-    for(const u of await load(join(d,f)))if(!all.has(u.id))all.set(u.id,u);
+    try{for(const u of await load(join(d,f)))if(!all.has(u.id))all.set(u.id,u)}catch{void 0}
   for(const g of touched){
     const file=join(root,'curriculum/ang100/units',g.slice('group.'.length)+'.json');
     if(!existsSync(file)){issues.push(g+': missing decision map '+file);continue}
-    issues.push(...checkDecision(JSON.parse(readFileSync(file,'utf8')),all));
+    try{issues.push(...checkDecision(JSON.parse(readFileSync(file,'utf8')),all))}
+    catch(e){issues.push(g+': unreadable decision map '+(e as Error).message)}
   }
   for(const n of notes)console.log('note',n);
   for(const s of issues)console.log('FAIL',s);
