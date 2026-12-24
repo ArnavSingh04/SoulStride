@@ -1,0 +1,173 @@
+{
+ "group": "group.NFW",
+ "read": "Guru Amardas Ji begins: everyone belongs to the One whose rule it is; the Guru-facing act, and truth becomes manifest in their hearts; those with truth within have a true reputation; those who meet the True One are not separated and dwell in their own home. The rahao: my Lord, without You I have no other; through the True Guru’s Word one meets the pure True God. Stanza 2: whoever the One unites through the Word stays united; through love of duality no one meets and keeps coming and going; the One pervades all, and those to whom He is kind merge in the Name. Stanza 3: pandits and astrologers read and read and argue; their intellect wanders and does not understand, with greed within; they wander and are ruined; what was written before is acted out and no one can erase it. Stanza 4: serving the True Guru is very hard: offer your head and lose yourself; meeting the Word, the Lord is met and service is accepted; touching the philosopher’s stone one becomes the stone, light merging in light; those with such destiny meet the True Guru. Stanza 5: mind, do not keep crying “hungry, hungry” and complaining; the One who created countless beings sustains them all; the Fearless One is ever kind and cares for everyone; Nanak, through the Guru one understands and finds the door of liberation.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=27",
+  "https://www.gurugranthdarpan.net/0027.html"
+ ],
+ "insights": [
+  {
+   "id": "NFW.1",
+   "insight": "Serving the True Guru is hard: it asks for one’s head and the loss of self; then the Word unites and service is accepted.",
+   "evidence": [
+    "sg.27.GG1K",
+    "sg.27.ZEW4"
+   ],
+   "misunderstanding": "Seva is easy, flattering or a way to gain credit.",
+   "change": "Notice where one wants credit in service and let it go.",
+   "lesson": "siree.36"
+  },
+  {
+   "id": "NFW.2",
+   "insight": "Touching the philosopher’s stone, one becomes the stone; light merges in light: contact with the Word transforms rather than informs.",
+   "evidence": [
+    "sg.27.DJTX"
+   ],
+   "misunderstanding": "Knowing about the Word is the same as being changed by it.",
+   "change": "Seek contact and practice rather than more information.",
+   "lesson": "siree.36"
+  },
+  {
+   "id": "NFW.3",
+   "insight": "Rahao: without the Lord I have no other; union comes through the True Guru’s Word.",
+   "evidence": [
+    "sg.27.NPPG",
+    "sg.27.SRP3"
+   ],
+   "misunderstanding": "Exclusive devotion means rejecting other people.",
+   "change": "Let one centre order one’s loyalties.",
+   "lesson": "siree.36"
+  },
+  {
+   "id": "NFW.4",
+   "insight": "Pandits and astrologers read and argue but greed within keeps understanding confused.",
+   "evidence": [
+    "sg.27.H1XH",
+    "sg.27.Z8UF",
+    "sg.27.57QV",
+    "sg.27.1UPK"
+   ],
+   "misunderstanding": "Winning a debate shows that a lesson has changed me.",
+   "change": "Use learning for change rather than for argument.",
+   "lesson": "siree.36"
+  },
+  {
+   "id": "NFW.5",
+   "insight": "Mind, stop crying “hungry, hungry”: the Fearless, ever-kind One sustains every being.",
+   "evidence": [
+    "sg.27.6RHZ",
+    "sg.27.2T1S",
+    "sg.27.90GR",
+    "sg.27.VVVZ"
+   ],
+   "misunderstanding": "Trust means one need not work or provide.",
+   "change": "Meet the scarcity-cry with trust while doing one’s part.",
+   "lesson": "siree.36"
+  },
+  {
+   "id": "NFW.6",
+   "insight": "All belong to the One whose rule it is; truth within shows outward, and those united do not separate.",
+   "evidence": [
+    "sg.27.A5P9",
+    "sg.27.7CCQ",
+    "sg.27.0EQ7",
+    "sg.27.W8L9",
+    "sg.27.64JM",
+    "sg.27.WALK",
+    "sg.27.PRS9",
+    "sg.27.CZYF"
+   ],
+   "misunderstanding": "Union is achieved by one’s own effort alone.",
+   "change": "Act from belonging to the One.",
+   "lesson": "siree.36"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.27.0PUJ",
+   "to": "sg.27.0PUJ",
+   "role": "heading",
+   "lesson": "siree.36",
+   "why": "Siree Raag Mahalla 3 Ghar 1 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.27.A5P9",
+   "to": "sg.27.W8L9",
+   "role": "support",
+   "lesson": "siree.36",
+   "why": "All belong to the One who rules; truth within revealed; the united stay at home within."
+  },
+  {
+   "from": "sg.27.NPPG",
+   "to": "sg.27.SRP3",
+   "role": "focus",
+   "lesson": "siree.36",
+   "why": "Rahao: without the Lord I have no other; union through the True Guru’s Word."
+  },
+  {
+   "from": "sg.27.64JM",
+   "to": "sg.27.CZYF",
+   "role": "support",
+   "lesson": "siree.36",
+   "why": "Those united through the Word stay united; duality keeps coming and going; the One in all."
+  },
+  {
+   "from": "sg.27.H1XH",
+   "to": "sg.27.1UPK",
+   "role": "support",
+   "lesson": "siree.36",
+   "why": "Pandits and astrologers debate while greed confuses them; what was written is acted out (glossed with care)."
+  },
+  {
+   "from": "sg.27.GG1K",
+   "to": "sg.27.DJTX",
+   "role": "focus",
+   "lesson": "siree.36",
+   "why": "Service of the Guru is hard: give the head, lose the self; the Word unites; touching the philosopher’s stone, become it."
+  },
+  {
+   "from": "sg.27.F5R3",
+   "to": "sg.27.F5R3",
+   "role": "context",
+   "lesson": "siree.36",
+   "why": "Those with such destiny meet the Guru; read in place, glossed against fatalism."
+  },
+  {
+   "from": "sg.27.6RHZ",
+   "to": "sg.27.VVVZ",
+   "role": "support",
+   "lesson": "siree.36",
+   "why": "Stop crying “hungry, hungry”; the Fearless, kind One sustains all; the door of liberation."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.36",
+   "origins": [
+    "siree.36"
+   ],
+   "focus": [
+    [
+     "sg.27.NPPG",
+     "sg.27.SRP3"
+    ],
+    [
+     "sg.27.GG1K",
+     "sg.27.ZEW4",
+     "sg.27.DJTX"
+    ]
+   ],
+   "teaching": "It asks a person to accept that serving the Guru costs the self, offering one’s head and losing the need for credit, because only contact with the Word transforms, as iron touching the philosopher’s stone becomes gold.",
+   "tension": "We want seva and learning to add to who we are, when real service asks us to let the self go.",
+   "seeds": {
+    "child": "Boy, 9. Your mum has hurt her back. Fetching things for her is fun, but today she asks you to stay in and help with your little brother’s bath instead of going to a friend’s party. [Decision · prioritise: the party or staying in]",
+    "teen": "Girl, 17. You joined the gurdwara seva rota for volunteering hours on your CV. They need someone for the 5 a.m. cleaning shift that no one will ever see. [Decision · act: take the unseen shift]",
+    "young": "Man, 21. At the university Sikh society you love winning theology debates. Tonight a member whose mother has just died needs someone to sit with her, not an argument. [Decision · prioritise: the debate or sitting with her]",
+    "adult": "Woman, 45. You have spoken for years about seva. Now your father-in-law has moved in and needs daily care, and you realise how much you want someone to notice that you are doing it. [Decision · let go: wanting to be noticed]"
+   },
+   "avoid": "“Sir deejai” is surrender of ego, never self-harm or submission to a human authority. “Poorab likhiaa” and destiny lines must not become fatalism or an explanation of why some people meet the Guru and others do not; gloss carefully and flag for review. Do not mock scholars or astrologers as people; the critique is debate with greed within. Stanza 5 does not discourage working or providing.",
+   "distinctFrom": "MHK says nearness and talk are not understanding; AD1’s second lesson ties wisdom to conduct; NFW’s distinct move is the cost of service (the head offered, the self lost) and the paaras image of transformation. KWS teaches humility in holy company; NFW teaches the price of seva."
+  }
+ ]
+}

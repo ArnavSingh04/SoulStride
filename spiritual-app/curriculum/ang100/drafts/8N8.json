@@ -1,0 +1,114 @@
+{
+ "group": "group.8N8",
+ "read": "Third of three saloks before pauri 14 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with 8ZJ, JH5 and pauri L10. With deceit inside, one calls oneself a devotee; through hypocrisy the Supreme is never attained. Slandering others, one smears filth on one's own inner self; washing off the outer dirt, the mind's impurity does not go. One stirs up argument with the true congregation, and is miserable night and day, absorbed in duality. Not remembering Hari's Naam, one performs many rituals. What was inscribed by past deeds (the impressions on the mind) cannot be erased that way. Nanak: without serving the True Guru, liberation is not found. Read as the counterpart of JH5's true devotee.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "8N8.1",
+   "insight": "Slandering others (par nindaa) smears filth on one's own inner self; the stain lands on the slanderer.",
+   "evidence": [
+    "sg.88.VF07"
+   ],
+   "misunderstanding": "That one may never name wrongdoing or raise honest concerns.",
+   "change": "A person catches the pleasure of running others down and notices what it leaves in them.",
+   "lesson": "siree.8N8"
+  },
+  {
+   "id": "8N8.2",
+   "insight": "Calling oneself devout with deceit inside, washing the outside, arguing with the sangat and multiplying rituals without remembrance cannot reach the Supreme or clean the mind.",
+   "evidence": [
+    "sg.88.VB1F",
+    "sg.88.R6WJ",
+    "sg.88.F76U",
+    "sg.88.DLS4",
+    "sg.88.V6H3"
+   ],
+   "misunderstanding": "That outward practice is worthless or that every critic of a congregation is a pretender.",
+   "change": "Outer piety is checked against the inner state.",
+   "lesson": "siree.8N8"
+  },
+  {
+   "id": "8N8.3",
+   "insight": "Impressions of past deeds are not erased by ritual; liberation comes through serving the True Guru.",
+   "evidence": [
+    "sg.88.CK82",
+    "sg.88.J5F8"
+   ],
+   "misunderstanding": "Fatalism about one's past.",
+   "change": "A person turns from ritual compensation to the Guru.",
+   "lesson": "siree.8N8"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.NDM1",
+   "to": "sg.88.NDM1",
+   "role": "heading",
+   "lesson": "siree.8N8",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.VB1F",
+   "to": "sg.88.F76U",
+   "role": "focus",
+   "lesson": "siree.8N8",
+   "why": "Deceit within, hypocrisy, slander staining one's own mind, outer washing that cannot clean it (8N8.1, 8N8.2)."
+  },
+  {
+   "from": "sg.88.DLS4",
+   "to": "sg.88.V6H3",
+   "role": "support",
+   "lesson": "siree.8N8",
+   "why": "Arguing with the sangat, misery in duality, many rituals without Naam (8N8.2)."
+  },
+  {
+   "from": "sg.88.CK82",
+   "to": "sg.88.J5F8",
+   "role": "support",
+   "lesson": "siree.8N8",
+   "why": "Past impressions not erased by ritual; liberation through serving the Guru (8N8.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8N8",
+   "origins": [
+    "siree.8N8"
+   ],
+   "focus": [
+    [
+     "sg.88.VB1F",
+     "sg.88.R6WJ",
+     "sg.88.VF07",
+     "sg.88.F76U"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji warns that whoever claims devotion while slandering others only smears filth on their own inner self — a stain that no outward washing removes.",
+   "tension": "The pleasure of gossip and running others down, especially when dressed up as concern or piety.",
+   "seeds": {
+    "child": "You and your friend whisper in gurdwara class that another girl only comes for the sweets. She turns round, and you can see she heard.",
+    "teen": "Your youth group's private chat has become a place to mock other members' clothes and singing, while everyone posts holy quotes in public.",
+    "young": "Over chai after sangat you 'share concerns' about a newly married couple that are really gossip. On the way home you feel strangely dirty.",
+    "adult": "At every family gathering you're the one who 'just mentions' what your sister-in-law did. Your daughter asks why you always come home so tense."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not forbid naming harm, reporting abuse or honest disagreement; nindaa is running others down. Do not make 'poorab likhiaa' fatalistic. Do not dismiss outward washing or ritual as such — the salok rejects them as substitutes for Naam. Avoid labelling real people as hypocrites in stories.",
+   "distinctFrom": "Read with JH5 (the previous salok: the true devotee who brings the running mind home) — 8N8 is its mirror, the pretender whose slander stains within; and with 8ZJ and pauri L10 (Guru Ram Das Ji: those who meditate on the Guru are fulfilled and radiant). 9RC (salok before pauri 12) says sixty-eight baths cannot wash duality's filth; 8N8 names slander as a source of that filth. B6Z is loud preaching without inner recognition; 8N8 is slander and pretence."
+  }
+ ]
+}

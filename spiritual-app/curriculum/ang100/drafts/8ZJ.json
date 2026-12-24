@@ -1,0 +1,122 @@
+{
+ "group": "group.8ZJ",
+ "read": "First of three saloks before pauri 14 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with saloks JH5 and 8N8 and pauri L10 (Guru Ram Das Ji). Those who have not served the True Guru and have not reflected on the Shabad — inner understanding has not come to them; they are as if dead in the world, going round the 8.4 million births, dying and being born and ruined. Only that one serves the True Guru whom the Lord Himself inspires to serve. Within the True Guru is the treasure of Naam, obtained by grace. Those dyed in Truth through the Guru's Shabad have a true and constant attention (liv). Nanak: whom He unites is not separated again, and merges in sahaj.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "8ZJ.1",
+   "insight": "Without serving the Guru and reflecting on the Shabad, inner understanding never arrives, and a person moves through the world spiritually lifeless though physically alive, caught in rounds.",
+   "evidence": [
+    "sg.88.DESQ",
+    "sg.88.L2A5",
+    "sg.88.7MDW"
+   ],
+   "misunderstanding": "Calling people 'dead' or using the image as a diagnosis of low mood or depression.",
+   "change": "A person notices whether their full days contain any reflection at all.",
+   "lesson": "siree.8ZJ"
+  },
+  {
+   "id": "8ZJ.2",
+   "insight": "The treasure of Naam is within the True Guru and received by grace; service itself is inspired by the Lord.",
+   "evidence": [
+    "sg.88.SBBR",
+    "sg.88.J1B7"
+   ],
+   "misunderstanding": "Passivity, or claims that some are not inspired.",
+   "change": "Reflection is sought in the Guru's Word, received with gratitude.",
+   "lesson": "siree.8ZJ"
+  },
+  {
+   "id": "8ZJ.3",
+   "insight": "Those dyed in Truth through the Shabad have a constant attention, and whom He unites is not separated — aliveness as steady attunement.",
+   "evidence": [
+    "sg.88.FU9Q",
+    "sg.88.4S7K"
+   ],
+   "misunderstanding": "That steadiness means never struggling.",
+   "change": "A person looks for a steadier attunement through the Shabad rather than bursts of intensity.",
+   "lesson": "siree.8ZJ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.D1D8",
+   "to": "sg.88.D1D8",
+   "role": "heading",
+   "lesson": "siree.8ZJ",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.DESQ",
+   "to": "sg.88.L2A5",
+   "role": "focus",
+   "lesson": "siree.8ZJ",
+   "why": "Not serving the Guru, not reflecting on the Shabad — no inner understanding, as if dead in the world (8ZJ.1)."
+  },
+  {
+   "from": "sg.88.7MDW",
+   "to": "sg.88.7MDW",
+   "role": "context",
+   "lesson": "siree.8ZJ",
+   "why": "Round of 8.4 million births, dying and being born (8ZJ.1); read in place, not used to frighten."
+  },
+  {
+   "from": "sg.88.SBBR",
+   "to": "sg.88.J1B7",
+   "role": "support",
+   "lesson": "siree.8ZJ",
+   "why": "Service is His inspiring; Naam's treasure is in the Guru, received by grace (8ZJ.2)."
+  },
+  {
+   "from": "sg.88.FU9Q",
+   "to": "sg.88.4S7K",
+   "role": "focus",
+   "lesson": "siree.8ZJ",
+   "why": "Dyed in Truth through the Shabad, constant attention; united, never separated, merged in sahaj (8ZJ.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8ZJ",
+   "origins": [
+    "siree.8ZJ"
+   ],
+   "focus": [
+    [
+     "sg.88.DESQ",
+     "sg.88.L2A5"
+    ],
+    [
+     "sg.88.FU9Q",
+     "sg.88.4S7K"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that without reflecting on the Guru's Shabad inner understanding never comes and a person moves through the world as if lifeless, while those dyed in Truth through the Shabad keep a steady attention and, once united, are not separated.",
+   "tension": "Living on autopilot — moving through full, busy days without ever reflecting — and mistaking busyness for being alive.",
+   "seeds": {
+    "child": "On Friday your teacher asks everyone to share one thing they noticed this week. You raced through every day and can't name a single thing.",
+    "teen": "You've played the same shabad as background music while studying for two years and have never once thought about what any line says.",
+    "young": "Your calendar runs from 7 a.m. to midnight and friends say you're always on the go. On a rare free evening you realise you don't know what you actually think about anything.",
+    "adult": "Twenty-two years of the same desk, commute and Sunday routine. At a colleague's retirement do you can't remember the last time something made you stop and reflect."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "act",
+    "young": "prioritise",
+    "adult": "notice"
+   },
+   "avoid": "'Miratak' is a spiritual image, not a diagnosis; never apply it to people with low mood or depression or call anyone dead. Do not use the 8.4 million births to frighten. Do not suggest some people are excluded from grace. Keep reflection on the Shabad, not generic mindfulness, at the centre.",
+   "distinctFrom": "Read with JH5 (the true devotee brings the running mind home), 8N8 (the pretender whose slander stains within) and pauri L10 (Guru Ram Das Ji: those who meditate on the Guru wake without distress and are fulfilled). 8ZJ is the inner lifelessness of an unreflective life; L10 the fulfilment of the one who meditates. JWV (salok before pauri 13) asks what makes life count; 8ZJ asks whether there is any reflection in it. D95 contrasts fading and fast colours of attraction."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "group": "group.F07",
+ "read": "Opening of the Siree Raag Vaar. The heading names the Vaar as Mahalla 4 (Guru Ram Das Ji, whose pauris form its spine) 'with saloks'; this first salok is headed Mahalla 3 and is by Guru Amar Das Ji. It is linked to pauri 1 (group.UP0) with a second salok (group.WRL). The salok: among the raags Siree Raag is supreme — if through it one enshrines love for the Truth; then the True Hari dwells in the mind and understanding becomes steady and boundless; the priceless jewel is found by reflecting on the Guru's Shabad; tongue, mind and body become true; Nanak: serving the True Guru, one trades in truth forever. The praise of the raag is conditional — its worth lies in the love of Truth it carries.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "F07.1",
+   "insight": "Siree Raag is the best of raags only 'if' it enshrines love of Truth — the worth of music, art or any skill lies in what it carries, not in its rank.",
+   "evidence": [
+    "sg.83.LX2V",
+    "sg.83.NQRG"
+   ],
+   "misunderstanding": "That the salok ranks raags as a matter of musical prestige, or that only Siree Raag is spiritually valid.",
+   "change": "A person asks of their own gift or craft whether it is carrying love of Truth or only display.",
+   "lesson": "siree.F07"
+  },
+  {
+   "id": "F07.2",
+   "insight": "Reflection on the Guru's Shabad yields the priceless jewel and makes tongue, mind and body true; serving the True Guru turns life into a trade in truth.",
+   "evidence": [
+    "sg.83.RBWA",
+    "sg.83.K7VG",
+    "sg.83.3DFK"
+   ],
+   "misunderstanding": "That truthfulness is only about not lying in speech.",
+   "change": "Truth is seen as a whole-person alignment of speech, thought and action.",
+   "lesson": "siree.F07"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.4RJC",
+   "to": "sg.83.4RJC",
+   "role": "heading",
+   "lesson": "siree.F07",
+   "why": "Mool invocation opening the Vaar."
+  },
+  {
+   "from": "sg.83.5ZVU",
+   "to": "sg.83.9YL8",
+   "role": "heading",
+   "lesson": "siree.F07",
+   "why": "Vaar heading naming Mahalla 4 'with saloks', then the salok heading naming Mahalla 3 (Guru Amar Das Ji) — keep both attributions visible."
+  },
+  {
+   "from": "sg.83.LX2V",
+   "to": "sg.83.NQRG",
+   "role": "focus",
+   "lesson": "siree.F07",
+   "why": "'Siree Raag is supreme — if it enshrines love of Truth' and the steady boundless understanding that follows (F07.1)."
+  },
+  {
+   "from": "sg.83.RBWA",
+   "to": "sg.83.3DFK",
+   "role": "support",
+   "lesson": "siree.F07",
+   "why": "Priceless jewel by reflecting on the Shabad; tongue, mind and body true; serving the Guru, a trade in truth (F07.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.F07",
+   "origins": [
+    "siree.F07"
+   ],
+   "focus": [
+    [
+     "sg.83.LX2V",
+     "sg.83.NQRG"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji praises Siree Raag as the best of raags only if it enshrines love of Truth, asking a person to judge their own gifts and crafts by what they carry rather than by their rank or polish.",
+   "tension": "Valuing technique, prestige and applause over whether one's work actually carries love of Truth.",
+   "seeds": {
+    "child": "You have practised your keyboard piece for the exam until it's perfect. Your little brother, home sick, asks you to play it for him while he lies on the sofa — and you'd rather save it for the examiner.",
+    "teen": "At the inter-school kirtan competition you notice you are thinking about the judges' scores, not the words of the shabad you are singing.",
+    "young": "You write catchy jingles for adverts and are very good at hooks. A small charity asks you to set a simple shabad for its remembrance evening, unpaid and without your name on it, and your agent says it's a waste of your talent.",
+    "adult": "As a ragi at a busy gurdwara you are asked to sing more popular film-style tunes because they bring in larger offerings. You love the classical measures that carry the words."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "notice",
+    "young": "prioritise",
+    "adult": "act"
+   },
+   "avoid": "Do not rank musical traditions or claim one raag is holier in itself; the praise is conditional ('je'). Do not dismiss craft, practice or professional musicians. Keep 'sach vaapaar' (trade in truth) as a whole life of truth, not a moral about honesty in business alone.",
+   "distinctFrom": "Read with WRL (the second salok, also Guru Amar Das Ji: without seeing the Beloved love cannot arise) and pauri UP0 (Guru Ram Das Ji: one Creator, one court, drop fear). F07 sets the condition — love of Truth — that the pauri then directs to the One court. Unlike 983 or VWL, this is about what one's own gift carries."
+  }
+ ]
+}

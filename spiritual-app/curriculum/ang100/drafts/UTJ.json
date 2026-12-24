@@ -1,0 +1,49 @@
+{
+ "group": "group.UTJ",
+ "read": "Second salok before pauri 5 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). What is seen with the eyes will not go along — anyone can test this and see. The True Guru has implanted truth; remain lovingly attuned to the True One. Nanak, the True One is found through the Shabad; by grace it comes into one's lap. Same author and same movement as DN7 (pen and ink pass, love written in the heart endures), so taught in that lesson (siree.DN7), which excerpts both saloks.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "UTJ.1",
+   "insight": "Everything visible stays behind — a claim anyone is invited to examine for themselves; what goes along is the truth the Guru implants.",
+   "evidence": [
+    "sg.84.ECND",
+    "sg.84.J8A4"
+   ],
+   "misunderstanding": "That the visible world is unreal or worthless.",
+   "change": "A person tests the claim against their own experience instead of only hearing it.",
+   "lesson": "siree.DN7"
+  },
+  {
+   "id": "UTJ.2",
+   "insight": "Truth is reached through the Shabad and received by grace (karamee).",
+   "evidence": [
+    "sg.84.0WF1"
+   ],
+   "misunderstanding": "That it can be earned by study alone.",
+   "change": "Practice is held with humility.",
+   "lesson": "siree.DN7"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.BJHD",
+   "to": "sg.84.BJHD",
+   "role": "heading",
+   "lesson": "siree.DN7",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.84.ECND",
+   "to": "sg.84.0WF1",
+   "role": "focus",
+   "lesson": "siree.DN7",
+   "why": "The whole salok: the visible will not go along, the Guru implants truth, found through the Shabad by grace — excerpted with DN7 in one lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": []
+}

@@ -1,0 +1,124 @@
+{
+ "group": "group.PM9",
+ "read": "Guru Arjan Dev Ji, Maajh, a litany of the Lord's qualities closing in a learned wisdom. Stanza 1: beloved, playful, merciful Gopaal; deep, profound, infinite Govind; lofty, unfathomable, endless Master — remembering, remembering You I live. Stanza 2: destroyer of pain, priceless treasure; fearless, without enmity, unfathomable, immeasurable; of timeless form, unborn, self-existent — remembering, my mind becomes cool. (Stanza 2 echoes the qualities of the Mool Mantar.) Stanza 3: Hari, loving Gopaal, is always with me; He cherishes the high and the low; Naam the elixir satisfies the mind; as Gurmukh I drink the nectar. Stanza 4: in pain and in pleasure, Beloved, I meditate on You — this sublime understanding I received from the Guru; You are Nanak's support, Master; through Hari's love I cross over.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+  "https://www.gurugranthdarpan.net/0099.html"
+ ],
+ "insights": [
+  {
+   "id": "PM9.1",
+   "insight": "Remembrance belongs to both pain and pleasure: 'dukh sukh piaare tudh dhiaaee' is a wisdom received from the Guru, not a natural reflex.",
+   "evidence": [
+    "sg.99.BU8Q",
+    "sg.99.B7QH",
+    "sg.99.Z55L"
+   ],
+   "misunderstanding": "That one should feel the same in pain and joy, or that turning to God only in trouble is shameful.",
+   "change": "A person keeps remembrance going in good seasons as well as hard ones.",
+   "lesson": "maajh.PM9"
+  },
+  {
+   "id": "PM9.2",
+   "insight": "Dwelling on the Lord's qualities — fearless, without enmity, timeless, unborn, self-existent — cools the mind; remembrance is life itself.",
+   "evidence": [
+    "sg.99.QUD8",
+    "sg.99.H0PQ",
+    "sg.99.ENAC",
+    "sg.99.PR8E",
+    "sg.99.7NN0",
+    "sg.99.QLK1"
+   ],
+   "misunderstanding": "Treating the attributes as a list to memorise.",
+   "change": "Agitation is met by remembering who the Lord is.",
+   "lesson": "maajh.PM9"
+  },
+  {
+   "id": "PM9.3",
+   "insight": "The Lord is always a companion and cherishes the high and the low alike; Naam satisfies the mind.",
+   "evidence": [
+    "sg.99.9EUB",
+    "sg.99.1LL7",
+    "sg.99.VCYE"
+   ],
+   "misunderstanding": "That rank on earth reflects rank before God.",
+   "change": "A person treats those 'above' and 'below' them as equally cherished.",
+   "lesson": "maajh.PM9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.99.X9NY",
+   "to": "sg.99.X9NY",
+   "role": "heading",
+   "lesson": "maajh.PM9",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.99.QUD8",
+   "to": "sg.99.ENAC",
+   "role": "context",
+   "lesson": "maajh.PM9",
+   "why": "Stanza 1: Gopaal and Govind praised; 'remembering You I live'."
+  },
+  {
+   "from": "sg.99.PR8E",
+   "to": "sg.99.QLK1",
+   "role": "support",
+   "lesson": "maajh.PM9",
+   "why": "Stanza 2: Mool Mantar qualities — fearless, without enmity, timeless, unborn, self-existent — cool the mind (PM9.2)."
+  },
+  {
+   "from": "sg.99.9EUB",
+   "to": "sg.99.VCYE",
+   "role": "support",
+   "lesson": "maajh.PM9",
+   "why": "Stanza 3: constant companion, cherishing high and low, Naam's elixir (PM9.3)."
+  },
+  {
+   "from": "sg.99.BU8Q",
+   "to": "sg.99.Z55L",
+   "role": "focus",
+   "lesson": "maajh.PM9",
+   "why": "Stanza 4: 'in pain and in pleasure I meditate on You — this wisdom I received from the Guru' (PM9.1)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.PM9",
+   "origins": [
+    "maajh.PM9"
+   ],
+   "focus": [
+    [
+     "sg.99.BU8Q",
+     "sg.99.B7QH",
+     "sg.99.Z55L"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji names remembrance in pain and in pleasure alike as a wisdom received from the Guru, asking a person to notice whether their prayer appears only when they are frightened — or only when they are grateful — and to let the Beloved be their support in both.",
+   "tension": "Turning to the Divine only in crisis and drifting away when life goes well — or the reverse, hiding from prayer when hurting.",
+   "seeds": {
+    "child": "Every night before a spelling test you whisper 'Waheguru' under the duvet. In the holidays, with no tests, you notice you haven't said it once.",
+    "teen": "After a brilliant summer where everything went right, you realise you haven't prayed since exams ended — and part of you thinks you don't need to.",
+    "young": "When your dad was in hospital you read Sukhmani Sahib every day. Now he's well, the gutka has gathered dust and you feel strange that your practice ran on fear.",
+    "adult": "In the same week you mark the first anniversary of your wife's death and watch your son graduate as a doctor. You wonder whether one prayer can hold both."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "interpret"
+   },
+   "avoid": "Do not demand equanimity or imply grief or joy are wrong feelings; the line is about remembering the Beloved in both, not feeling the same. Never score the learner's grief. Do not shame those who pray mainly in crisis. Keep the Mool Mantar echoes as praise, not doctrine to recite.",
+   "distinctFrom": "H0N (before) is asking like a child; PM9 is constancy across pain and pleasure. F03 and later Maajh units continue in praise and longing. The Pahare (Siree) urge remembrance before life ends; PM9 asks for remembrance through every turn of feeling."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "group": "group.Z7B",
+ "read": "First salok before pauri 15 of the Siree Raag Vaar, headed Mahalla 2 — Guru Angad Dev Ji, the only salok of the Second Guru in this stretch. In two stark lines: the head that does not bow to the Master — cast that head away; the body (pinjar, the bodily cage) in which there is no birahaa, no ache of longing for the Beloved — take that body and burn it. The hyperbole says that a life without humility and without longing is like a lifeless frame. It is followed by Guru Arjan Dev Ji's salok (E33) and Guru Ram Das Ji's pauri 15 (65S), which ends with everything bowing before the Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "Z7B.1",
+   "insight": "Humility before the Master (the bowed head) and the ache of longing (birahaa) are what make a life spiritually alive; pride that will not bend and a heart that no longer longs leave only a frame.",
+   "evidence": [
+    "sg.89.E2CK",
+    "sg.89.F8GF"
+   ],
+   "misunderstanding": "Taking the images literally as violence to the body, or as a command to make people bow outwardly.",
+   "change": "A person notices where pride has stiffened them and where longing has gone numb, and treats both as signs to attend to rather than as verdicts.",
+   "lesson": "siree.Z7B"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.HX81",
+   "to": "sg.89.HX81",
+   "role": "heading",
+   "lesson": "siree.Z7B",
+   "why": "Salok heading naming Mahalla 2 (Guru Angad Dev Ji) — keep this attribution distinct from the pauri's."
+  },
+  {
+   "from": "sg.89.E2CK",
+   "to": "sg.89.F8GF",
+   "role": "focus",
+   "lesson": "siree.Z7B",
+   "why": "The whole couplet: the unbowed head and the body without birahaa."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.Z7B",
+   "origins": [
+    "siree.Z7B"
+   ],
+   "focus": [
+    [
+     "sg.89.E2CK",
+     "sg.89.F8GF"
+    ]
+   ],
+   "teaching": "Guru Angad Dev Ji uses two shocking images — a head that will not bow to the Master, a body with no ache of longing — to ask a person whether pride and numbness have quietly emptied their inner life.",
+   "tension": "Self-sufficient pride that will not bend, and the comfortable numbness of no longer missing anything.",
+   "seeds": {
+    "child": "You know the first pauri of Japji by heart now and keep correcting everyone at home. When your mum lowers her head before she reads, you roll your eyes at how slow she is.",
+    "teen": "You announce at dinner that you've outgrown all 'that religious stuff'. Lying awake later, you notice you miss something you'd never admit to missing.",
+    "young": "Work is going so well you feel you need nothing and no one. One skipped Sunday has become every Sunday, and you realise you feel nothing about it at all.",
+    "adult": "You have run the family for twenty years without once asking anyone for help or forgiveness. At your nephew's Ardaas you find you cannot lower your head with the others."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "act"
+   },
+   "avoid": "Never present the imagery literally: no harm to the body, no suggestion of self-punishment, and handle with care for any learner in distress. Do not turn it into a rule about outward bowing or shame people who struggle with ritual. Do not equate birahaa with romantic heartbreak. No verdict on anyone's worth; the salok's severity is a wake-up call.",
+   "distinctFrom": "Read with E33 (Guru Arjan Dev Ji: forgetting the Root, mistaking a pit for musk) and pauri 65S (Guru Ram Das Ji: such is the Naam that all bow before it). Z7B names the bowed head; the pauri shows what is worth bowing to. WRL (pauri 1) said love needs sight; Z7B says a life without longing is lifeless. 5VL–WY5 honour the bride's ache; Z7B warns of its absence."
+  }
+ ]
+}

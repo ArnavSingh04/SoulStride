@@ -1,0 +1,108 @@
+{
+ "group": "group.W9Z",
+ "read": "Guru Arjan Dev Ji, Maajh (Ang 100), a cascade of images of natural need and fulfilment. Stanza 1: You are the ocean and we are Your fish; Your Naam is the raindrop and we are the thirsty chaatrik birds; our hope and thirst are for You, and the mind is absorbed in You. Stanza 2: as a baby is satisfied drinking milk, as the poor are happy seeing wealth, as the thirsty are cooled by drinking water — so this mind is drenched with Hari. Stanza 3: as a lamp lights up the darkness, as a wife's hope is fulfilled thinking of her husband, as there is bliss in meeting the beloved — so my mind is dyed in Hari's love. Stanza 4: the saints set me on Hari's path; the kind holy one made me accustomed (gijhaaeaa) to Hari's company; Hari is mine and I am Hari's servant — Nanak: the Guru gave the True Shabad.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html"
+ ],
+ "insights": [
+  {
+   "id": "W9Z.1",
+   "insight": "The bond with Hari is as natural and necessary as fish and ocean, rain-bird and raindrop, baby and milk, thirst and water, lamp and darkness; satisfaction comes as the mind is soaked in Hari.",
+   "evidence": [
+    "sg.100.1NFA",
+    "sg.100.JTDA",
+    "sg.100.KW69",
+    "sg.100.WDCY",
+    "sg.100.2TL8",
+    "sg.100.90MB",
+    "sg.100.NDTJ",
+    "sg.100.ZLN7",
+    "sg.100.WZ1K"
+   ],
+   "misunderstanding": "Reading the images as tests of how intensely one must feel, or the wife image as a model of marriage roles.",
+   "change": "A person recognises their restlessness as thirst for what they were made for.",
+   "lesson": "maajh.W9Z"
+  },
+  {
+   "id": "W9Z.2",
+   "insight": "The saints set a person on Hari's path and make Hari's company familiar (gijhaaeaa) — closeness grows by being accustomed, through company, until 'Hari is mine and I am Hari's'.",
+   "evidence": [
+    "sg.100.V0SG",
+    "sg.100.5Z7D",
+    "sg.100.F6MZ"
+   ],
+   "misunderstanding": "That intimacy with the Lord must be instant or is only for the naturally devout.",
+   "change": "A person lets familiarity grow through steady company rather than waiting for a lightning moment.",
+   "lesson": "maajh.W9Z"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.100.QJAB",
+   "to": "sg.100.QJAB",
+   "role": "heading",
+   "lesson": "maajh.W9Z",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.100.1NFA",
+   "to": "sg.100.KW69",
+   "role": "support",
+   "lesson": "maajh.W9Z",
+   "why": "Stanza 1: ocean and fish, raindrop and chaatrik — hope and thirst are for You (W9Z.1)."
+  },
+  {
+   "from": "sg.100.WDCY",
+   "to": "sg.100.WZ1K",
+   "role": "context",
+   "lesson": "maajh.W9Z",
+   "why": "Stanzas 2–3: baby and milk, the poor and wealth, the thirsty and water, lamp and darkness, reunion with the beloved — the mind drenched and dyed in Hari (W9Z.1); read as the images the lesson draws on."
+  },
+  {
+   "from": "sg.100.V0SG",
+   "to": "sg.100.F6MZ",
+   "role": "focus",
+   "lesson": "maajh.W9Z",
+   "why": "Stanza 4: the saints set me on the path and made Hari's company familiar; Hari is mine and I am His; the Guru gave the True Shabad (W9Z.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.W9Z",
+   "origins": [
+    "maajh.W9Z"
+   ],
+   "focus": [
+    [
+     "sg.100.V0SG",
+     "sg.100.5Z7D",
+     "sg.100.F6MZ"
+    ]
+   ],
+   "teaching": "After a cascade of images of natural fulfilment — fish in the ocean, milk for a baby, water for the thirsty, a lamp in the dark — Guru Arjan Dev Ji credits the saints with making Hari's company familiar, until 'Hari is mine and I am Hari's': closeness that grows by being accustomed in good company.",
+   "tension": "Feeling that the Divine is foreign or that intimacy should arrive all at once, and not knowing how familiarity grows.",
+   "seeds": {
+    "child": "Your mum hums shabads while she weeds the vegetable patch, and you've been helping her all spring. Now you catch yourself humming them at school, and a friend asks what that song is.",
+    "teen": "Gurbani always felt like a foreign language. After weeks of sleepovers at a friend's house where kirtan plays softly at dinner, you notice you miss it at home.",
+    "young": "You came to Sikhi as an adult and the gurdwara felt strange and formal. An older couple has sat beside you every week for a year, quietly pointing out the page.",
+    "adult": "For most of your life God was a distant examiner. Lately, ten minutes of evening kirtan feels like water after a long thirst, and your husband asks what has changed."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Do not read the husband–wife simile as prescribing marriage roles; it is one of several images of longing fulfilled. Do not turn the images into a scale of how intensely one must feel. Do not make the saints into gatekeepers; they make Hari's company familiar and the Guru gives the Shabad. Avoid equating devotional longing with a human romance.",
+   "distinctFrom": "MRB (Maajh) uses the chaatrik for unquenched longing for the Guru's darshan; W9Z uses the same bird among many images of fulfilment, and centres how familiarity grows through the saints. 5VL–WY5 (Siree) use the fish out of water for separation; W9Z's fish is at home in the ocean. 8Q6 (next, the closing shabad) tastes Naam as the sweetest flavour."
+  }
+ ]
+}

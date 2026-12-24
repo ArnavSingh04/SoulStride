@@ -1,0 +1,150 @@
+{
+ "group": "group.2GS",
+ "read": "Guru Arjan Dev Ji’s first Siree Raag shabad (Ghar 1) asks: why are you so absorbed, gazing at your children, spouse and finery? You enjoy pleasures, make merry and revel without end; you give endless orders and act with arrogance; the Creator does not come to mind; the self-willed are blind fools. The rahao: my mind, the Lord is the Giver of peace; He is found by the Guru’s grace, received through His kindness. Stanza 2: wrapped in clothes and pleasures, remember that gold and silver are dust; fine horses, elephants and carriages of many kinds; in all this no one comes to mind, even one’s own kin are forgotten; the Creator is forgotten, and without the Name all is impure. Stanza 3: you gather maya while earning people’s curses; those you try to please will pass away along with you; the proud act in pride, driven by their own mind’s notions; God Himself has led them astray, and they have neither status nor honour. Stanza 4: the True Guru has united me with the One, my only Friend; the Lord alone protects His servant, so why do people cry out in ego? Whatever pleases the Lord’s servant, the Lord does, and no one is turned back from His door; Nanak, dyed in the Lord’s love, there is light in the whole world.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=42",
+  "https://www.gurugranthdarpan.net/0042.html"
+ ],
+ "insights": [
+  {
+   "id": "2GS.1",
+   "insight": "Gathering wealth while earning people’s curses, for those one is trying to please, who will pass away too: “doing it for the family” can hide harshness and forgetting the Giver.",
+   "evidence": [
+    "sg.42.7QZ2",
+    "sg.42.B0Z8",
+    "sg.42.HPAH"
+   ],
+   "misunderstanding": "The shabad objects to enjoying time with family.",
+   "change": "Look at what one’s providing is costing others, and whose approval drives it.",
+   "lesson": "siree.71"
+  },
+  {
+   "id": "2GS.2",
+   "insight": "Absorbed in family and finery, making endless demands, one forgets the Creator who is the Giver of peace.",
+   "evidence": [
+    "sg.42.DMMJ",
+    "sg.42.2EGX",
+    "sg.42.1WNB",
+    "sg.42.PF68"
+   ],
+   "misunderstanding": "Loving one’s family is the problem.",
+   "change": "Remember the Giver inside the enjoyment rather than giving up the enjoyment.",
+   "lesson": "siree.71"
+  },
+  {
+   "id": "2GS.3",
+   "insight": "Rahao: the Lord is the Giver of peace, found by the Guru’s grace.",
+   "evidence": [
+    "sg.42.GYZX",
+    "sg.42.V27Q"
+   ],
+   "misunderstanding": "Peace comes from providing enough.",
+   "change": "Seek peace from the Giver rather than from accumulation.",
+   "lesson": "siree.71"
+  },
+  {
+   "id": "2GS.4",
+   "insight": "Gold and silver are dust; amid fine possessions even kin are forgotten, and without the Name all is impure.",
+   "evidence": [
+    "sg.42.4H79",
+    "sg.42.EDB7",
+    "sg.42.BK6T",
+    "sg.42.S70R"
+   ],
+   "misunderstanding": "Possessions are evil.",
+   "change": "Notice when possessions crowd out people.",
+   "lesson": "siree.71"
+  },
+  {
+   "id": "2GS.5",
+   "insight": "The Guru unites with the One Friend who protects His servant; no one is turned from His door, and love lights the world.",
+   "evidence": [
+    "sg.42.SVVA",
+    "sg.42.FHR0",
+    "sg.42.817M",
+    "sg.42.QHNF"
+   ],
+   "misunderstanding": "Protection means getting one’s way.",
+   "change": "Rest on the One Friend instead of ego.",
+   "lesson": "siree.71"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.42.1RW8",
+   "to": "sg.42.1RW8",
+   "role": "heading",
+   "lesson": "siree.71",
+   "why": "Siree Raag Mahalla 5 Ghar 1 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.42.DMMJ",
+   "to": "sg.42.V27Q",
+   "role": "focus",
+   "lesson": "siree.71",
+   "why": "Absorbed in children, spouse and finery, endless demands and arrogance, the forgotten Creator, and the rahao: the Lord is the Giver of peace."
+  },
+  {
+   "from": "sg.42.4H79",
+   "to": "sg.42.S70R",
+   "role": "support",
+   "lesson": "siree.71",
+   "why": "Gold and silver as dust; horses and carriages; kin and Creator forgotten."
+  },
+  {
+   "from": "sg.42.7QZ2",
+   "to": "sg.42.HPAH",
+   "role": "focus",
+   "lesson": "siree.71",
+   "why": "Gathering wealth while earning curses; those you please will pass with you; pride driven by one’s own notions."
+  },
+  {
+   "from": "sg.42.CDYS",
+   "to": "sg.42.CDYS",
+   "role": "support",
+   "lesson": "siree.71",
+   "why": "Those led astray have neither status nor honour."
+  },
+  {
+   "from": "sg.42.SVVA",
+   "to": "sg.42.QHNF",
+   "role": "support",
+   "lesson": "siree.71",
+   "why": "The One Friend through the Guru; protection of the servant; love lighting the world."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.71",
+   "origins": [
+    "siree.71"
+   ],
+   "focus": [
+    [
+     "sg.42.DMMJ",
+     "sg.42.2EGX",
+     "sg.42.1WNB",
+     "sg.42.PF68",
+     "sg.42.GYZX",
+     "sg.42.V27Q"
+    ],
+    [
+     "sg.42.7QZ2",
+     "sg.42.B0Z8",
+     "sg.42.HPAH"
+    ]
+   ],
+   "teaching": "It asks a person who justifies demands, harshness or accumulation “for the family” to see that the curses earned and the people pleased are both passing, and to turn to the Lord, the real Giver of peace.",
+   "tension": "Providing for those we love can become a licence for arrogance and for harming others, while we forget the Giver altogether.",
+   "seeds": {
+    "child": "Girl, 9. You want the best costume for the school play and have been pestering and sulking for a week, though you know money is tight at home this month. [Decision · stop: the demands]",
+    "teen": "Boy, 17. To buy the trainers your younger brothers want, you have been selling knock-offs to classmates as genuine. One of them has just found out. [Decision · act: what to do about the sales]",
+    "young": "Woman, 29. Newly promoted, you push your team hard for targets that fund your family’s new house. Their resentment is plain in every meeting. [Decision · prioritise: the targets or how she treats the team]",
+    "adult": "Man, 54. You built your business partly by underpaying and cutting corners, always telling yourself it was for your children. Your daughter says she does not want an inheritance built that way. [Decision · interpret: what he has really been providing]"
+   },
+   "avoid": "Do not say that loving or enjoying family is wrong (the old misconception) or that family must be left; the shabad targets absorption that forgets the Creator and harms others. “Gold and silver are dust” is not contempt for earning a living. “Prabh aap bhulaaeaa” is not a claim that God makes people do wrong as an excuse. Avoid shaming people who struggle to provide.",
+   "distinctFrom": "BD5 is about sweet attachment while time passes; 2GS is about accumulation and arrogance justified by family, earning others’ curses. 9YX’s second lesson sides with the lowly; 2GS confronts the one who exploits. Y54 (next) is about anxiety under power."
+  }
+ ]
+}

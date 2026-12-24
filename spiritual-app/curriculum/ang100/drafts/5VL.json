@@ -1,0 +1,92 @@
+{
+ "group": "group.5VL",
+ "read": "Opening of Guru Arjan Dev Ji's 'Chhants of Siree Raag' (heading, Mool invocation, then the sub-heading 'Dakhanaa'). The dakhna — a two-line couplet in the southern Lahndi idiom — introduces the chhant that follows (group.WY5): 'My Beloved is right within my heart (hath majhaahoo); how can I see Him? In the sanctuary of the saints, O Nanak, the support of life is found.' The paradox of nearness without sight sets up the chhant's ache for darshan; the answer, sant saranaaee, points to where the glimpse comes. Taught together with WY5 as one lesson because the dakhna poses the question the chhant lives through.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "5VL.1",
+   "insight": "The Beloved is already within, yet unseen; nearness does not by itself give sight.",
+   "evidence": [
+    "sg.80.RMKV"
+   ],
+   "misunderstanding": "That because God is within, longing or practice is unnecessary.",
+   "change": "A person can admit feeling far from what they believe is near, without shame.",
+   "lesson": "siree.5VL"
+  },
+  {
+   "id": "5VL.2",
+   "insight": "The support of life is found in the sanctuary of the saints; company is where the hidden Beloved becomes visible.",
+   "evidence": [
+    "sg.80.XS8D"
+   ],
+   "misunderstanding": "That any religious crowd automatically delivers the experience.",
+   "change": "A person seeks company that turns them towards the Beloved instead of waiting alone.",
+   "lesson": "siree.5VL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.N9BH",
+   "to": "sg.80.XA3G",
+   "role": "heading",
+   "lesson": "siree.5VL",
+   "why": "Collection heading naming Guru Arjan Dev Ji, the Mool invocation, and the 'Dakhanaa' sub-heading."
+  },
+  {
+   "from": "sg.80.RMKV",
+   "to": "sg.80.XS8D",
+   "role": "focus",
+   "lesson": "siree.5VL",
+   "why": "The dakhna's question and answer — Beloved within yet unseen, found among the saints — opens the paired lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.5VL",
+   "origins": [
+    "siree.5VL",
+    "siree.WY5"
+   ],
+   "focus": [
+    [
+     "sg.80.RMKV",
+     "sg.80.XS8D"
+    ],
+    [
+     "sg.80.HMW1",
+     "sg.80.KL5D",
+     "sg.80.375L",
+     "sg.80.S74T",
+     "sg.80.SC1W",
+     "sg.80.BCKS"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji names the ache of a Beloved who is already within yet unseen, and turns that longing towards the company of saints, where love for the lotus feet becomes a way of life and even a moment without the glimpse feels like a fish out of water.",
+   "tension": "Believing the Divine is near yet feeling far, and not knowing what to do with that ache except hide it or give up.",
+   "seeds": {
+    "child": "You've been told Waheguru is everywhere, but tonight in the dark your room just feels empty and you feel silly saying so. Your older sister says she feels it too sometimes, and asks if you want to come with her to the children's kirtan class.",
+    "teen": "Every morning you say your paath and feel nothing, and you wonder if something is wrong with you. An older student at the school Sikh society admits she went through the same and asks you to help her run the lunchtime kirtan.",
+    "young": "Since your shifts changed you haven't been to sangat in months. You tell yourself God is within anyway — yet you feel dried out, like a fish lying on the bank.",
+    "adult": "Twenty years of keeping your routine. Tonight, washing dishes after everyone is asleep, you feel a sudden ache for something you can't name, and you wonder whether to tell anyone."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "interpret",
+    "adult": "ask"
+   },
+   "avoid": "Do not treat the longing as a problem to be fixed or as proof of failure; in the chhant it is the devotee's love. Do not promise a felt experience on attending sangat. Keep the fish-and-water image devotional, not melodramatic. Do not read 'bin darasaave' as despair.",
+   "distinctFrom": "The next four Guru Arjan dakhna–chhant pairs move from longing to fulfilment: NBP–YHD (doors opened, the One everywhere), 7BZ–F3Q (nectar makes temptation tasteless), FCZ–0T2 (love wins the Beloved), CV9–H29 (priceless Naam). 5VL–WY5 is the first and stays with the ache: near yet unseen. 983 before it counsels the mind as a friend; this pair speaks as the longing bride."
+  }
+ ]
+}

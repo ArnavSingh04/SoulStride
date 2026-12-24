@@ -1,0 +1,136 @@
+{
+ "group": "group.CQG",
+ "read": "Guru Amardas Ji begins: the Lord of the universe is a treasure of virtues whose end cannot be found; He is not obtained by talking and speaking, but when ego goes from within; meeting the True Guru one is steeped in reverence and He comes to dwell in the mind. The rahao: brother, rare is the Guru-facing one who understands; without understanding, the deeds one does waste this precious life. Stanza 2: those who have tasted it know its flavour; without tasting, people wander in doubt; the true Name is nectar and cannot be described; drinking it, one is accepted and merges in the perfect Word. Stanza 3: when He gives, we receive; nothing else can be done; the gift is in the Giver’s hands and is received at the Guru’s door; as He made us, so we became, according to the deeds we did. Stanza 4: restraint, truth and self-discipline are the Name; without the Name no one is pure; by great fortune the Name dwells in the mind and union comes through the Word; Nanak, love prevails with natural ease and one receives the Lord’s virtues.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=32",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=33",
+  "https://www.gurugranthdarpan.net/0032.html",
+  "https://www.gurugranthdarpan.net/0033.html"
+ ],
+ "insights": [
+  {
+   "id": "CQG.1",
+   "insight": "Those who taste know the flavour; without tasting, doubt remains; the Name is nectar that cannot be described, only drunk.",
+   "evidence": [
+    "sg.33.WLTT",
+    "sg.33.WW11",
+    "sg.33.FZS7"
+   ],
+   "misunderstanding": "A perfect description gives me the whole experience.",
+   "change": "Move from discussing practice to trying it.",
+   "lesson": "siree.50"
+  },
+  {
+   "id": "CQG.2",
+   "insight": "Rahao: deeds without understanding waste precious life; understanding through the Guru is rare.",
+   "evidence": [
+    "sg.33.1AAK",
+    "sg.33.DG93"
+   ],
+   "misunderstanding": "Ritual done correctly is enough without understanding.",
+   "change": "Ask what one’s routine practices actually mean to one.",
+   "lesson": "siree.50"
+  },
+  {
+   "id": "CQG.3",
+   "insight": "The One is not found by talking but when ego goes; meeting the Guru brings reverence.",
+   "evidence": [
+    "sg.32.RQY7",
+    "sg.32.VQB5",
+    "sg.33.4GQR"
+   ],
+   "misunderstanding": "Eloquence about the One is closeness.",
+   "change": "Speak less and let ego go a little.",
+   "lesson": "siree.50"
+  },
+  {
+   "id": "CQG.4",
+   "insight": "The gift is in the Giver’s hands and received at the Guru’s door.",
+   "evidence": [
+    "sg.33.N91H",
+    "sg.33.EXLQ",
+    "sg.33.ADK4"
+   ],
+   "misunderstanding": "“Jehaa keeton tehaa hoaa” is fatalism or blame.",
+   "change": "Keep coming to the door rather than demanding.",
+   "lesson": "siree.50"
+  },
+  {
+   "id": "CQG.5",
+   "insight": "Restraint, truth and discipline are the Name itself; love prevails with ease.",
+   "evidence": [
+    "sg.33.FULQ",
+    "sg.33.ER8J",
+    "sg.33.4VSS"
+   ],
+   "misunderstanding": "Discipline is separate from devotion.",
+   "change": "Let discipline be a form of love.",
+   "lesson": "siree.50"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.32.5V64",
+   "to": "sg.32.5V64",
+   "role": "heading",
+   "lesson": "siree.50",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.32.RQY7",
+   "to": "sg.33.4GQR",
+   "role": "support",
+   "lesson": "siree.50",
+   "why": "The endless treasure not found by talk but when ego goes; reverence on meeting the Guru."
+  },
+  {
+   "from": "sg.33.1AAK",
+   "to": "sg.33.FZS7",
+   "role": "focus",
+   "lesson": "siree.50",
+   "why": "Rahao on deeds without understanding, then tasting versus doubt and the nectar that cannot be described, only drunk."
+  },
+  {
+   "from": "sg.33.N91H",
+   "to": "sg.33.ADK4",
+   "role": "support",
+   "lesson": "siree.50",
+   "why": "The gift in the Giver’s hands, received at the Guru’s door (glossed against fatalism)."
+  },
+  {
+   "from": "sg.33.FULQ",
+   "to": "sg.33.4VSS",
+   "role": "support",
+   "lesson": "siree.50",
+   "why": "Restraint, truth and discipline as the Name; love prevailing with ease."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.50",
+   "origins": [
+    "siree.50"
+   ],
+   "focus": [
+    [
+     "sg.33.1AAK",
+     "sg.33.DG93",
+     "sg.33.WLTT",
+     "sg.33.WW11",
+     "sg.33.FZS7"
+    ]
+   ],
+   "teaching": "It asks a person to stop describing, debating or mechanically performing what they have never tasted, and to taste the Name itself, because its flavour cannot be known from outside.",
+   "tension": "We talk about, argue over or go through the motions of spiritual practice, and never actually taste it.",
+   "seeds": {
+    "child": "Boy, 9. Your friend keeps telling you how good mango lassi is. You say you already know what it tastes like from the advert, and refuse to try his. [Decision · act: whether to taste it]",
+    "teen": "Girl, 14. You argue with your friend about whether prayer “works”, using every point you know. She asks when you last actually prayed. [Decision · interpret: what her question shows, and what to try]",
+    "young": "Man, 25. You go through every family ritual, Sukhmani on Sundays and seva at Gurpurab, without ever asking what it means to you. Your partner asks why you do it. [Decision · notice: what the rituals mean to him, then choose one to do with understanding]",
+    "adult": "Woman, 50. For years you have read people’s accounts of early-morning simran, deciding whether it is “for you”. You have never once got up for it. [Decision · act: try it once this week]"
+   },
+   "avoid": "Do not mock ritual or family practice; the rahao asks for understanding, not abandonment. “Kahanaa kachhoo na jaae” honours the indescribable; avoid trying to define the taste. “Jehaa keeton tehaa hoaa” must not become blame for people’s circumstances. Do not promise a particular feeling.",
+   "distinctFrom": "MHK says talk is wind and the frog misses the lotus; 36H says reading can become a load; CQG’s distinct image is tasting: knowledge from outside cannot give the flavour, and deeds without understanding waste life. TUL’s taste quenches thirst; CQG’s taste ends doubt."
+  }
+ ]
+}

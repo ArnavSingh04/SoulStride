@@ -1,0 +1,134 @@
+{
+ "group": "group.412",
+ "read": "Guru Nanak Dev Ji begins with an ideal person: a body fragrant as saffron, a tongue of jewels, every breath scented with aloe, a brow marked with the merit of sixty-eight pilgrimages; in such a one wisdom blossoms, and with that wisdom praises the True Name, the treasure of virtues. The rahao, addressed to “Baabaa”: any other wisdom keeps shifting this way and that; practise falsehood a hundred times and its strength is still false. Stanza 2: one may be worshipped and called a pir, with the whole world coming; one may make a great name and be counted among the siddhs; but if that honour does not count in the true account, all the worship is ruin. Stanza 3: those whom the True Guru has established no one can erase; the treasure of the Name is within them and the Name shines through them; worship the Name, trust the Name, the undivided One true forever. Stanza 4: when dust mixes with dust, what becomes of the soul? All cleverness burns and one leaves weeping; Nanak, forgetting the Name, what happens at the door?",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+  "https://www.gurugranthdarpan.net/0017.html"
+ ],
+ "insights": [
+  {
+   "id": "412.1",
+   "insight": "Rahao: wisdom not rooted in the Name keeps shifting; falsehood practised a hundred times remains falsehood, whatever strength repetition seems to give it.",
+   "evidence": [
+    "sg.17.9008",
+    "sg.17.QZ91"
+   ],
+   "misunderstanding": "A claim repeated often enough, or widely enough, becomes true.",
+   "change": "Stop relying on repetition, branding or consensus to make something true.",
+   "lesson": "siree.8"
+  },
+  {
+   "id": "412.2",
+   "insight": "Being worshipped as a pir, famous and counted among the accomplished is ruin if it carries no honour in the true account.",
+   "evidence": [
+    "sg.17.U0CW",
+    "sg.17.ZXPS",
+    "sg.17.0ZLQ"
+   ],
+   "misunderstanding": "A large following proves spiritual standing.",
+   "change": "Separate being admired from being true.",
+   "lesson": "siree.8"
+  },
+  {
+   "id": "412.3",
+   "insight": "The blossomed wisdom of the ideal person is measured by one thing: it praises the True Name, the treasure of virtues.",
+   "evidence": [
+    "sg.17.L30U",
+    "sg.17.TXG1",
+    "sg.17.BKJN"
+   ],
+   "misunderstanding": "Pilgrimage marks and refined speech are the goal.",
+   "change": "Let any skill or refinement serve praise rather than self-display.",
+   "lesson": "siree.8"
+  },
+  {
+   "id": "412.4",
+   "insight": "Those established by the True Guru cannot be erased; the Name within them becomes visible without self-promotion.",
+   "evidence": [
+    "sg.17.CARQ",
+    "sg.17.DAXD",
+    "sg.17.5J3W"
+   ],
+   "misunderstanding": "One must defend one’s reputation constantly to keep it.",
+   "change": "Rest standing on the Name rather than on managing one’s image.",
+   "lesson": "siree.8"
+  },
+  {
+   "id": "412.5",
+   "insight": "When dust returns to dust, cleverness burns away; without the Name there is nothing to stand on at the door.",
+   "evidence": [
+    "sg.17.XF96",
+    "sg.17.SAS5",
+    "sg.17.GFUS"
+   ],
+   "misunderstanding": "This is a scare about death.",
+   "change": "See cleverness and image-management as things that will not last.",
+   "lesson": "siree.8"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.17.28QX",
+   "to": "sg.17.28QX",
+   "role": "heading",
+   "lesson": "siree.8",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.17.L30U",
+   "to": "sg.17.BKJN",
+   "role": "support",
+   "lesson": "siree.8",
+   "why": "The ideal person whose blossomed wisdom praises the Name: the true use of refinement."
+  },
+  {
+   "from": "sg.17.9008",
+   "to": "sg.17.0ZLQ",
+   "role": "focus",
+   "lesson": "siree.8",
+   "why": "Rahao on shifting wisdom and hundredfold falsehood, then being worshipped as a pir and counted among siddhs, which is ruin without true honour."
+  },
+  {
+   "from": "sg.17.CARQ",
+   "to": "sg.17.5J3W",
+   "role": "support",
+   "lesson": "siree.8",
+   "why": "Those the True Guru establishes cannot be erased; the Name shows itself through them."
+  },
+  {
+   "from": "sg.17.XF96",
+   "to": "sg.17.GFUS",
+   "role": "support",
+   "lesson": "siree.8",
+   "why": "Dust to dust, cleverness burnt, and the question of what happens at the door when the Name is forgotten."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8",
+   "origins": [
+    "siree.8"
+   ],
+   "focus": [
+    [
+     "sg.17.9008",
+     "sg.17.QZ91",
+     "sg.17.U0CW",
+     "sg.17.ZXPS",
+     "sg.17.0ZLQ"
+    ]
+   ],
+   "teaching": "It asks a person to stop leaning on repetition, fame or a following to make them true, because falsehood repeated a hundred times stays false and only the Name gives standing that cannot be erased.",
+   "tension": "When people believe our story or admire us, it is tempting to let that applause stand in for being true.",
+   "seeds": {
+    "child": "Boy, 9. You told your class you once met a famous cricketer. Now everyone asks about it every day and you keep adding new details to the story. [Decision · act: correct the cricketer story]",
+    "teen": "Girl, 17. Your “study with me” videos have 20,000 followers who call you an inspiration. You have been faking the 5 a.m. timestamps, and a follower messages to say she now wakes at five because of you. [Decision · act: what to do about the fake timestamps]",
+    "young": "Man, 26. Your start-up keeps telling investors the product has “thousands of users” when it has a few hundred. After the tenth pitch the team talks as if the number were real, and you are asked to present it again tomorrow. [Decision · act: present the real number or the inflated one]",
+    "adult": "Woman, 51. Your family restaurant’s menu has said “authentic since 1950” for twenty years, though your father opened it in 1988. Reprinting the menus, your daughter asks why it says that. [Decision · act: what the reprinted menus will say]"
+   },
+   "avoid": "Do not mock pirs, siddhs or other paths; the point is that veneration without true honour is ruin, whoever receives it. Do not reduce the shabad to business ethics: the measure is the Name, and the ideal person’s wisdom praises it. Stanza 4 is contemplative, not a scare about death. Do not imply admired people are frauds.",
+   "distinctFrom": "4ZR lists reverence among allures that can make one forget; 412 is about falsehood strengthened by repetition and following, and the honour that only the Guru gives. UN2 contrasts titles with the Name in the account one writes; 412 is about image and truth."
+  }
+ ]
+}

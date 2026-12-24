@@ -1,0 +1,155 @@
+{
+ "group": "group.X4T",
+ "read": "Guru Arjan Dev Ji begins: that alone is the true shastra and the true omen (saun) by which the Lord’s Name is chanted; the Guru has given the wealth of His lotus feet, and the homeless have found a home; true capital and true discipline is to sing His virtues day and night; by His grace God is met and one does not die or come and go. The rahao: my mind, meditate on the Lord forever with single love; He pervades every heart, always with us as our helper. Stanza 2: how can I count the joys of remembering the Lord of the universe? Those who taste are satisfied, and the soul alone knows that taste; in the company of the saints the forgiving Beloved dwells in the mind; whoever has served their God is a king of kings. Stanza 3: the occasion to sing the Lord’s praise is worth millions of sacred baths; no gift equals a tongue that utters His virtues; casting His glance, the merciful Lord dwells in mind and body; soul, body and wealth are His, and I am forever a sacrifice. Stanza 4: one whom the Creator unites is never separated; the true Creator has cut the bonds of His servants; He has put the lost on the path without weighing their virtues and faults; Nanak seeks the sanctuary of the One who is the support of every heart.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=49",
+  "https://www.gurugranthdarpan.net/0048.html",
+  "https://www.gurugranthdarpan.net/0049.html"
+ ],
+ "insights": [
+  {
+   "id": "X4T.1",
+   "insight": "The true shastra and the true omen is whatever leads to remembering the Name: auspicious days, omens and charts are not the measure.",
+   "evidence": [
+    "sg.48.5Q9F"
+   ],
+   "misunderstanding": "Decisions must wait for an auspicious omen, date or chart.",
+   "change": "Choose by what brings one towards the Name and right action, not by omens.",
+   "lesson": "siree.88"
+  },
+  {
+   "id": "X4T.2",
+   "insight": "He put the lost on the path without weighing their virtues and faults: grace does not wait for one’s account to balance.",
+   "evidence": [
+    "sg.49.6H3G"
+   ],
+   "misunderstanding": "I must balance my faults with good deeds before I can return.",
+   "change": "Return now, without first settling the account.",
+   "lesson": "siree.88"
+  },
+  {
+   "id": "X4T.3",
+   "insight": "Rahao: meditate with single love on the One who is in every heart, always with us as helper.",
+   "evidence": [
+    "sg.48.0RUK",
+    "sg.48.X58H"
+   ],
+   "misunderstanding": "The One helps only on special occasions.",
+   "change": "Treat every day as the occasion.",
+   "lesson": "siree.88"
+  },
+  {
+   "id": "X4T.4",
+   "insight": "The homeless find a home in the Guru’s gift; true capital is singing His virtues day and night.",
+   "evidence": [
+    "sg.48.VRTQ",
+    "sg.48.HMV5",
+    "sg.48.07T8"
+   ],
+   "misunderstanding": "Capital means money.",
+   "change": "Invest the day in praise.",
+   "lesson": "siree.88"
+  },
+  {
+   "id": "X4T.5",
+   "insight": "The joys of remembrance cannot be counted, only tasted; the occasion of praise is worth millions of baths.",
+   "evidence": [
+    "sg.48.P61R",
+    "sg.48.HUMR",
+    "sg.49.6ZDF",
+    "sg.49.3Z17",
+    "sg.49.H56W",
+    "sg.49.USTG",
+    "sg.49.L5EL",
+    "sg.49.2QP8"
+   ],
+   "misunderstanding": "If I cannot put a number on something, I cannot know it.",
+   "change": "Taste rather than tally.",
+   "lesson": "siree.88"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.48.STRX",
+   "to": "sg.48.STRX",
+   "role": "heading",
+   "lesson": "siree.88",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.48.5Q9F",
+   "to": "sg.48.X58H",
+   "role": "focus",
+   "lesson": "siree.88",
+   "why": "The true shastra and omen is whatever leads to the Name; the homeless find a home; true capital; the rahao: single love for the One in every heart."
+  },
+  {
+   "from": "sg.48.P61R",
+   "to": "sg.49.3Z17",
+   "role": "support",
+   "lesson": "siree.88",
+   "why": "Uncountable joys known by taste; the forgiving Beloved in holy company; service as true kingship."
+  },
+  {
+   "from": "sg.49.H56W",
+   "to": "sg.49.2QP8",
+   "role": "support",
+   "lesson": "siree.88",
+   "why": "The occasion of praise worth millions of baths; no gift equals a praising tongue."
+  },
+  {
+   "from": "sg.49.57H6",
+   "to": "sg.49.GT85",
+   "role": "support",
+   "lesson": "siree.88",
+   "why": "Union that does not separate; bonds cut."
+  },
+  {
+   "from": "sg.49.6H3G",
+   "to": "sg.49.6H3G",
+   "role": "focus",
+   "lesson": "siree.88",
+   "why": "The lost put on the path without weighing virtues and faults."
+  },
+  {
+   "from": "sg.49.NULY",
+   "to": "sg.49.NULY",
+   "role": "support",
+   "lesson": "siree.88",
+   "why": "Sanctuary of the support of every heart."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.88",
+   "origins": [
+    "siree.88"
+   ],
+   "focus": [
+    [
+     "sg.48.5Q9F",
+     "sg.48.VRTQ",
+     "sg.48.HMV5",
+     "sg.48.07T8",
+     "sg.48.0RUK",
+     "sg.48.X58H"
+    ],
+    [
+     "sg.49.6H3G"
+    ]
+   ],
+   "teaching": "It asks a person who waits on omens, auspicious dates or a balanced moral account to see that the true omen is whatever leads to remembering the Name, and that the One puts the lost on the path without first weighing their virtues and faults.",
+   "tension": "We wait for the right sign, or for our account to balance, before we act or return.",
+   "seeds": {
+    "child": "Boy, 9. A friend says Tuesdays are unlucky for tests, and you are scared about tomorrow’s spelling test. [Decision · interpret: what really makes a day good]",
+    "teen": "Girl, 16. Your family wants to wait for an “auspicious date” before you start an important course. You wonder what Gurbani says about lucky days. [Decision · interpret: how to talk about it respectfully at home]",
+    "young": "Man, 29. Your parents insist on matching horoscopes before your wedding, and your fiancée’s family is hurt. [Decision · prioritise: how to honour both families and the Guru’s teaching]",
+    "adult": "Woman, 54. After years away from practice and many regrets, you believe you must “balance the books” with good deeds before you can return. [Decision · act: return now]"
+   },
+   "avoid": "Speak respectfully of families and other traditions that use astrology or omens; present the Gurmat teaching without mocking parents or culture, and avoid telling a young adult to defy family. Distinguish SGGS from later customs. “Gun avagun na beechaar” is grace, not a claim that conduct does not matter. 1E8 also touches charms; X4T centres on omens and the unbalanced account.",
+   "distinctFrom": "YW5 says do not wait for the right time; X4T says the right omen is whatever brings remembrance, and that grace does not weigh the account first. JVY drops scorekeeping with people; X4T sees the One drop scorekeeping with us. 1E8 asks us to drop hedged trust."
+  }
+ ]
+}

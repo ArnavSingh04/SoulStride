@@ -1,0 +1,139 @@
+{
+ "group": "group.2KY",
+ "read": "Guru Arjan Dev Ji begins: the One is the knower of the soul, the One is its protector; the One is the mind’s support and the support of the breath of life; in His sanctuary there is lasting peace, the Supreme Lord, the Creator. The rahao: my mind, give up all your schemes; worship the perfect Guru every day and attune yourself to the One. Stanza 2: the One is my brother, the One my friend, the One my mother and father; the One is my mind’s support, who gave me soul and body; may I never forget that God who holds everything in His power. Stanza 3: the One is at home, the One outside; He Himself is in every place; meditate day and night on Him to whom all beings belong; attuned to the One there is no sorrow or suffering. Stanza 4: the Supreme Lord God is One, there is no other; soul and body are all His, and what pleases Him happens; through the perfect Guru one becomes whole; Nanak, meditate on the True One.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=45",
+  "https://www.gurugranthdarpan.net/0045.html"
+ ],
+ "insights": [
+  {
+   "id": "2KY.1",
+   "insight": "The One is the knower of the soul and its protector: there is One who truly knows us when no one else does.",
+   "evidence": [
+    "sg.45.NAML",
+    "sg.45.VE39",
+    "sg.45.2S1K"
+   ],
+   "misunderstanding": "Trusting the One means I should never need another person.",
+   "change": "Rest in being known by the One while still valuing people.",
+   "lesson": "siree.79"
+  },
+  {
+   "id": "2KY.2",
+   "insight": "The One is at home and the One outside, in every place: one Lord across private and public life.",
+   "evidence": [
+    "sg.45.SWHK",
+    "sg.45.XAGB",
+    "sg.45.6CBN"
+   ],
+   "misunderstanding": "Spiritual life belongs to the gurdwara, not home or work.",
+   "change": "Live as the same person at home and outside.",
+   "lesson": "siree.79"
+  },
+  {
+   "id": "2KY.3",
+   "insight": "Rahao: give up schemes and attune to the One through the perfect Guru.",
+   "evidence": [
+    "sg.45.HDYZ",
+    "sg.45.2QU7"
+   ],
+   "misunderstanding": "Schemes secure belonging.",
+   "change": "Drop a scheme to be seen and attune to the One.",
+   "lesson": "siree.79"
+  },
+  {
+   "id": "2KY.4",
+   "insight": "The One is brother, friend, mother and father, the Giver of soul and body.",
+   "evidence": [
+    "sg.45.LSD8",
+    "sg.45.5D9J",
+    "sg.45.V7X7"
+   ],
+   "misunderstanding": "Human family is replaced or devalued.",
+   "change": "Find in the One what no single relationship can carry.",
+   "lesson": "siree.79"
+  },
+  {
+   "id": "2KY.5",
+   "insight": "Soul and body are the One’s; what pleases Him happens; the perfect Guru makes one whole.",
+   "evidence": [
+    "sg.45.XUXY",
+    "sg.45.ME2P",
+    "sg.45.RL7A"
+   ],
+   "misunderstanding": "“Jo tis bhaavai su hoe” is fatalism.",
+   "change": "Become whole rather than divided.",
+   "lesson": "siree.79"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.45.GPR8",
+   "to": "sg.45.GPR8",
+   "role": "heading",
+   "lesson": "siree.79",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.45.NAML",
+   "to": "sg.45.2QU7",
+   "role": "focus",
+   "lesson": "siree.79",
+   "why": "The One knows and protects the soul and supports mind and breath; the rahao: give up schemes and attune to the One."
+  },
+  {
+   "from": "sg.45.LSD8",
+   "to": "sg.45.V7X7",
+   "role": "support",
+   "lesson": "siree.79",
+   "why": "One brother, friend, mother and father; the Giver of soul and body."
+  },
+  {
+   "from": "sg.45.SWHK",
+   "to": "sg.45.6CBN",
+   "role": "focus",
+   "lesson": "siree.79",
+   "why": "One at home, One outside, in every place; attuned to the One, no sorrow."
+  },
+  {
+   "from": "sg.45.XUXY",
+   "to": "sg.45.RL7A",
+   "role": "support",
+   "lesson": "siree.79",
+   "why": "One Supreme Lord; soul and body His; wholeness through the perfect Guru."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.79",
+   "origins": [
+    "siree.79"
+   ],
+   "focus": [
+    [
+     "sg.45.NAML",
+     "sg.45.VE39",
+     "sg.45.2S1K",
+     "sg.45.HDYZ",
+     "sg.45.2QU7"
+    ],
+    [
+     "sg.45.SWHK",
+     "sg.45.XAGB",
+     "sg.45.6CBN"
+    ]
+   ],
+   "teaching": "It asks a person who feels unseen, or split between a private and a public self, to rest in the One who knows and protects their soul, and to live as one person because the same One is at home and outside.",
+   "tension": "We feel that no one knows us as we really are, and we wear different selves in different places.",
+   "seeds": {
+    "child": "Girl, 8. On the first night of a school residential trip you feel nobody here really knows you. You remember your dad saying, “Waheguru knows you inside out.” [Decision · interpret: what that means tonight]",
+    "teen": "Boy, 16. Since your voice broke you have left the children’s kirtan jatha, and nobody at the gurdwara seems to know where you fit now. At home everyone is too busy to notice. [Decision · interpret: who knows him when no one seems to]",
+    "young": "Woman, 27. Your closest friend has moved abroad and your parents don’t understand your choices. You feel that no one sees the real you. [Decision · notice: the One who knows her, and one honest conversation]",
+    "adult": "Man, 50. Through months of redundancy you have kept a cheerful face for everyone. At night you feel no one knows what you are carrying. [Decision · act: bring it to the One, and to one person]"
+   },
+   "avoid": "“The One is brother, friend, mother, father” does not devalue human relationships or suggest needing no one (the old misconception); seeds should include turning to a person as well. “One at home, One outside” is not surveillance. “Jo tis bhaavai su hoe” is not fatalism. Avoid relationship-advice framing.",
+   "distinctFrom": "MDE’s second lesson relocates standing and family to grace; DQW tires of seeking a human rescuer; 2KY is about being known by the One and living one self at home and outside. X5N gathers many hopes into one; 2KY gathers a divided self."
+  }
+ ]
+}

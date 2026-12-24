@@ -1,0 +1,95 @@
+{
+ "group": "group.ZXU",
+ "read": "Pauri 19 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Amar Das Ji's saloks YKA and 9TN. Hari Himself inspires His devotees to worship Him and reveals His glory; He Himself instils faith in them; He Himself has them perform service. Hari gives His devotees bliss and seats them in a stable home. The sinners He does not allow to remain steady; He picks them out and sends them to a terrible hell. Hari gives His devotees love, takes their side and saves them.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "ZXU.1",
+   "insight": "Devotion, faith (parateet) and even the labour of service are Hari's own doing in the devotee; there is nothing to be proud of and no reason to despair of one's own lack.",
+   "evidence": [
+    "sg.90.H6V4",
+    "sg.90.7Z57"
+   ],
+   "misunderstanding": "That human effort is pointless, or that those without faith are simply unwanted.",
+   "change": "A person holds their practice without spiritual pride and asks for faith rather than manufacturing it.",
+   "lesson": "siree.ZXU"
+  },
+  {
+   "id": "ZXU.2",
+   "insight": "The devotee is given bliss and a steady home, and is taken in love to Hari's side; the one who does wrong finds no steadiness.",
+   "evidence": [
+    "sg.91.YHB1",
+    "sg.91.JVMB",
+    "sg.91.Y2C6"
+   ],
+   "misunderstanding": "A threat of hell aimed at the learner or used to judge others.",
+   "change": "Steadiness is recognised as a fruit of devotion rather than of control.",
+   "lesson": "siree.ZXU"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.SAGD",
+   "to": "sg.90.SAGD",
+   "role": "heading",
+   "lesson": "siree.ZXU",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.90.H6V4",
+   "to": "sg.90.7Z57",
+   "role": "focus",
+   "lesson": "siree.ZXU",
+   "why": "Hari Himself inspires devotion, reveals glory, instils faith and makes devotees serve (ZXU.1)."
+  },
+  {
+   "from": "sg.91.YHB1",
+   "to": "sg.91.Y2C6",
+   "role": "support",
+   "lesson": "siree.ZXU",
+   "why": "Bliss and a steady home for devotees, no steadiness for wrongdoers, love and rescue for devotees (ZXU.2); the hell image read in context, not as threat."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.ZXU",
+   "origins": [
+    "siree.ZXU"
+   ],
+   "focus": [
+    [
+     "sg.90.H6V4",
+     "sg.90.7Z57"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji says that Hari Himself inspires devotion, instils faith and makes His devotees serve — so a person can neither boast of their devotion nor despair of their lack, but receive and ask.",
+   "tension": "Spiritual pride in one's own practice, or its mirror: despair that one's faith is too weak and must be forced.",
+   "seeds": {
+    "child": "You have finished reading a children's book of sakhis before anyone else in your class, and you tell your friend she must not love Waheguru as much as you do.",
+    "teen": "Your faith comes and goes like the weather. A youth leader tells you that you just aren't trying hard enough, and you feel like a fraud.",
+    "young": "You have been doing seva every weekend for three years and catch yourself silently judging the people who only turn up on Gurpurab.",
+    "adult": "Since your wife's illness you cannot feel any faith at all. You keep going to the gurdwara with her, and wonder whether that even counts."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "interpret",
+    "young": "stop",
+    "adult": "interpret"
+   },
+   "avoid": "Do not use the 'narak ghor' line as a threat or to judge others' destiny. Do not tell a doubting learner their doubt is a failure; the pauri says faith itself is given. Never score faith. Do not make human effort meaningless; service remains real service.",
+   "distinctFrom": "Read with YKA (remaining united, keeping the Beloved within) and 9TN (humans made godlike through service and Naam): the saloks describe union and transformation, the pauri says Hari Himself is the source of the devotion that brings them. 655 (pauri 18) was about trust removing anxiety; ZXU is about faith itself being a gift."
+  }
+ ]
+}

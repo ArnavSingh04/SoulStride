@@ -1,0 +1,178 @@
+{
+  "group": "group.HEK",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 3. Stanza 1: on the beautiful tree a bird pecks at truth through love of the Guru; drinking Hari’s sweetness it stays in poise, does not fly off, does not come and go, and finds its home within, absorbed in the Name. The rahao: mind, do the Guru’s work; walking in the Guru’s Will you stay immersed in the Name day and night. Stanza 2: the birds on the lovely trees fly off in all four directions; the more they fly the more pain they suffer, burning and crying; without the Guru they do not find the palace or the nectar fruit. Stanza 3: through the Guru the Divine is a green tree, in natural poise; the three branches (of Maya’s qualities) are cut away by attachment to the one Word; Hari is the one nectar fruit and gives it to eat. Stanza 4: the self-willed stand dried up, with neither fruit nor shade; do not sit near them, they have no home or village; they are cut and burned daily, having neither Word nor Name. Stanza 5: by Hukam actions are done and past deeds carried; by Hukam I see Your sight and go where You send me; by Hukam Hari dwells in the mind and one merges in truth. Stanza 6: those who do not know the Hukam wander lost; stubborn actions bring ruin, no peace within and no love of truth. Stanza 7: the Gurmukhs’ faces are radiant with love of the Guru; true devotion makes them true at the true door; their coming is approved and they lift their whole family. Stanza 8: all act within the gaze of grace, none is outside it; as the True One looks, so one becomes; Nanak, greatness through the Name is received by grace.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=66",
+    "https://www.gurugranthdarpan.net/0066.html"
+  ],
+  "insights": [
+    {
+      "id": "HEK.1",
+      "insight": "The bird that stays on the tree, pecking truth through love of the Guru, rests in poise and finds its home within instead of flying off.",
+      "evidence": [
+        "sg.66.7VH2",
+        "sg.66.EE1X",
+        "sg.66.NS8L"
+      ],
+      "misunderstanding": "That staying put means never moving, changing or travelling.",
+      "change": "A person scattered across many pursuits can choose one place of remembrance to rest and feed.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.2",
+      "insight": "The birds that fly in every direction suffer more the more they fly, and miss the nectar fruit.",
+      "evidence": [
+        "sg.66.LYCV",
+        "sg.66.DLRM",
+        "sg.66.3SU5"
+      ],
+      "misunderstanding": "That ambition or variety is condemned.",
+      "change": "A person can notice that more flitting brings more pain, not more satisfaction.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.3",
+      "insight": "The rahao: do the Guru’s work and walk in the Guru’s Will, and the Name holds you day and night.",
+      "evidence": [
+        "sg.66.CDGW",
+        "sg.66.2V8L"
+      ],
+      "misunderstanding": "That “the Guru’s work” is a job list.",
+      "change": "A person can let the Guru’s Will be the branch they return to.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.4",
+      "insight": "Through the Guru the Divine is a green tree; attachment to one Word cuts Maya’s three branches; Hari is the fruit and the giver.",
+      "evidence": [
+        "sg.66.5GYF",
+        "sg.66.0RQW",
+        "sg.66.VJ0E"
+      ],
+      "misunderstanding": "That the three qualities are evil things.",
+      "change": "A person can simplify around one Word.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.5",
+      "insight": "By Hukam we act, see the One and go where sent; by Hukam the One dwells within.",
+      "evidence": [
+        "sg.66.6PS1",
+        "sg.66.PNKL",
+        "sg.66.JVJH"
+      ],
+      "misunderstanding": "That Hukam removes responsibility.",
+      "change": "A person sent somewhere unchosen can go there as sent.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.6",
+      "insight": "The dried tree and the stubborn who do not know Hukam find no peace.",
+      "evidence": [
+        "sg.66.94EA",
+        "sg.66.JQX3",
+        "sg.66.CDLY",
+        "sg.66.S49X",
+        "sg.66.YNNH",
+        "sg.66.KAR6"
+      ],
+      "misunderstanding": "That we should shun or condemn people.",
+      "change": "A person can examine their own dryness rather than label others.",
+      "lesson": "siree.HEK"
+    },
+    {
+      "id": "HEK.7",
+      "insight": "All act within the gaze of grace; as the True One looks, so one becomes.",
+      "evidence": [
+        "sg.66.C1UT",
+        "sg.66.KYH3",
+        "sg.66.MS7J"
+      ],
+      "misunderstanding": "That this is determinism without hope.",
+      "change": "A person can trust the gaze that shapes them.",
+      "lesson": "siree.HEK"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.66.M9NG",
+      "to": "sg.66.M9NG",
+      "role": "heading",
+      "lesson": "siree.HEK",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.66.7VH2",
+      "to": "sg.66.3SU5",
+      "role": "focus",
+      "lesson": "siree.HEK",
+      "why": "The bird that stays on the tree pecking truth and finding home within; rahao: do the Guru’s work; the birds that fly in every direction and suffer more the more they fly."
+    },
+    {
+      "from": "sg.66.5GYF",
+      "to": "sg.66.VJ0E",
+      "role": "support",
+      "lesson": "siree.HEK",
+      "why": "The green tree of the Divine; one Word cuts the three branches; Hari the nectar fruit: deepens the image."
+    },
+    {
+      "from": "sg.66.94EA",
+      "to": "sg.66.CDLY",
+      "role": "context",
+      "lesson": "siree.HEK",
+      "why": "The dried-up self-willed trees, cut and burned: read in place, not used to label people."
+    },
+    {
+      "from": "sg.66.6PS1",
+      "to": "sg.66.JVJH",
+      "role": "support",
+      "lesson": "siree.HEK",
+      "why": "By Hukam we act, see and go where sent; by Hukam the One dwells within."
+    },
+    {
+      "from": "sg.66.S49X",
+      "to": "sg.66.D59N",
+      "role": "context",
+      "lesson": "siree.HEK",
+      "why": "Not knowing Hukam, stubborn action and ruin; the Gurmukhs radiant and approved: read in place."
+    },
+    {
+      "from": "sg.66.C1UT",
+      "to": "sg.66.MS7J",
+      "role": "support",
+      "lesson": "siree.HEK",
+      "why": "All within the gaze of grace; as the True One looks, so one becomes: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.HEK",
+      "origins": [
+        "siree.HEK"
+      ],
+      "focus": [
+        [
+          "sg.66.7VH2",
+          "sg.66.EE1X",
+          "sg.66.NS8L",
+          "sg.66.CDGW",
+          "sg.66.2V8L",
+          "sg.66.LYCV",
+          "sg.66.DLRM",
+          "sg.66.3SU5"
+        ]
+      ],
+      "teaching": "Like the bird that stays on the tree pecking truth, let the Guru’s work settle you, instead of flying in every direction where more flight brings more pain.",
+      "tension": "Restless scattering across tasks, screens and pursuits, hoping the next one will satisfy, while each move makes the ache worse.",
+      "seeds": {
+        "child": "At the party you run from game to game and end up in tears because you never finished any. Your friend has been happily building one sandcastle all afternoon. [Decision: what to do. Protagonist: a girl.]",
+        "teen": "Nine browser tabs, three group chats and a half-written essay: every time you switch, your chest gets tighter. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "Your phone buzzes two hundred times a day across work messages, family WhatsApp and dating apps, and you have begun to feel you live nowhere. [Decision: what to put first. Protagonist: a young woman.]",
+        "adult": "You keep three side businesses running “in case one fails”, and your children only see you between calls. [Decision: what to let go of. Protagonist: a man.]"
+      },
+      "avoid": "Do not teach that change, ambition, travel or variety are wrong; the image is about restless flight away from the Guru’s Will. Do not use stanza 4 (“do not sit near them”) to encourage shunning people. Keep the bird imagery gentle and vivid rather than moralising.",
+      "distinctFrom": "LA0 is searching outward for capital at home; 59D asks to live as the One keeps us; UY9 is attachment’s drugged sweet. HEK is the restless bird that flies in every direction versus the bird that stays and feeds on truth through the Guru."
+    }
+  ]
+}

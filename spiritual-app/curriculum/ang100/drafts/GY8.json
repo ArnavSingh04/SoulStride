@@ -1,0 +1,211 @@
+{
+  "group": "group.GY8",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, Pahare (the watches of the night), Ghar 1, opening with the Mool Mantar invocation. Four stanzas, one for each watch of life’s night, each addressing the soul as “trader friend” (vanajaariaa mitraa) and each closing with a refrain that repeats its opening. First watch: by Hukam the soul enters the womb; upside down within, it does penance and prays to the Lord with attention; it came into the world without standing and will leave naked again; as the pen has written on the forehead, so it stays with the soul. Second watch: attention is forgotten; the child is passed from hand to hand and danced about, like Krishna in Yashoda’s house; the mother says “my son”; thoughtless foolish mind, at the end nothing is yours; you do not know the One who made you; hold that wisdom within. Third watch: the mind is on wealth and youth; you do not remember Hari’s Name that would free the bound; restless with Maya, dyed in wealth and drunk with youth, the priceless life is wasted; you did not trade in dharam or make good deeds your friend. Fourth watch: the reaper has come to the field; when death seizes and leads you away, no one knows the secret; the weeping around is false and in a moment you belong to others; you receive exactly what you gave your love to; Nanak, in the fourth watch the reaper has cut the field.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=74",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=75",
+    "https://www.gurugranthdarpan.net/0074.html",
+    "https://www.gurugranthdarpan.net/0075.html"
+  ],
+  "insights": [
+    {
+      "id": "GY8.1",
+      "insight": "In the season of being passed from hand to hand and claimed as “my son”, attention to the One slips; at the end nothing is ours, so hold within the knowledge of the One who made you.",
+      "evidence": [
+        "sg.75.3TWM",
+        "sg.75.HQ9T",
+        "sg.75.90W7",
+        "sg.75.W9FL",
+        "sg.75.GKVM"
+      ],
+      "misunderstanding": "That a parent’s love is wrong, or that children should feel guilty for being loved.",
+      "change": "A person being claimed, praised or possessed by others, or claiming someone else, can remember the Maker to whom they and others belong.",
+      "lesson": "siree.GY8"
+    },
+    {
+      "id": "GY8.2",
+      "insight": "Life begins by Hukam, with prayer even in the womb; we arrive and leave bare, and what is written travels with the soul.",
+      "evidence": [
+        "sg.74.J4FS",
+        "sg.74.EM54",
+        "sg.74.BEZW",
+        "sg.74.MP5A",
+        "sg.74.F1TB"
+      ],
+      "misunderstanding": "That the womb imagery is literal biology to be argued over, or that destiny makes choices meaningless.",
+      "change": "A person can see life as entered by Hukam and begun in prayer.",
+      "lesson": "siree.GY8"
+    },
+    {
+      "id": "GY8.3",
+      "insight": "Drunk on wealth and youth, the priceless life slips by: no trade in dharam, no friendship with good deeds.",
+      "evidence": [
+        "sg.75.QZ13",
+        "sg.75.E5VZ"
+      ],
+      "misunderstanding": "That wealth or youth are bad, or that good deeds buy a reward.",
+      "change": "A person in the busy middle of life can begin trading in dharam and befriending good deeds now.",
+      "lesson": "siree.GY8.harvest"
+    },
+    {
+      "id": "GY8.4",
+      "insight": "We receive exactly what we gave our love to; the field is cut in the fourth watch.",
+      "evidence": [
+        "sg.75.P0VW",
+        "sg.75.DB3Y"
+      ],
+      "misunderstanding": "That this is a threat of punishment, or a calculation of reward.",
+      "change": "A person can look at where their love is going, since that is what grows.",
+      "lesson": "siree.GY8.harvest"
+    },
+    {
+      "id": "GY8.5",
+      "insight": "In the third watch the mind is on wealth and youth, forgetting the Name that frees, restless with Maya.",
+      "evidence": [
+        "sg.75.12JS",
+        "sg.75.J7CH",
+        "sg.75.PLUF"
+      ],
+      "misunderstanding": "That earning a living is condemned.",
+      "change": "A person can remember the Name in the season of building.",
+      "lesson": "siree.GY8.harvest"
+    },
+    {
+      "id": "GY8.6",
+      "insight": "The reaper comes; no one knows the hour; the weeping around is brief and in a moment one belongs to others.",
+      "evidence": [
+        "sg.75.HV63",
+        "sg.75.7UH7",
+        "sg.75.EPAJ",
+        "sg.75.4MUW"
+      ],
+      "misunderstanding": "That this is meant to frighten, or that mourners’ grief is fake.",
+      "change": "A person can hold life’s end as a reason to love well now.",
+      "lesson": "siree.GY8.harvest"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.74.LQME",
+      "to": "sg.74.VQQF",
+      "role": "heading",
+      "lesson": "siree.GY8",
+      "why": "Mool Mantar invocation and heading: Mahalla 1, Pahare, Ghar 1."
+    },
+    {
+      "from": "sg.74.J4FS",
+      "to": "sg.74.F1TB",
+      "role": "support",
+      "lesson": "siree.GY8",
+      "why": "First watch: entering the womb by Hukam, prayer upside down, arriving and leaving bare, the writing on the forehead."
+    },
+    {
+      "from": "sg.74.UGCH",
+      "to": "sg.74.UGCH",
+      "role": "repeat",
+      "lesson": "siree.GY8",
+      "why": "Refrain repeating the first watch’s opening line: marks the passing of the watch."
+    },
+    {
+      "from": "sg.75.3TWM",
+      "to": "sg.75.GKVM",
+      "role": "focus",
+      "lesson": "siree.GY8",
+      "why": "Second watch: attention forgotten; passed hand to hand like Krishna in Yashoda’s house; mother says “my son”; nothing is yours at the end; know the One who made you."
+    },
+    {
+      "from": "sg.75.HGMZ",
+      "to": "sg.75.HGMZ",
+      "role": "repeat",
+      "lesson": "siree.GY8",
+      "why": "Refrain repeating the second watch’s opening line."
+    },
+    {
+      "from": "sg.75.12JS",
+      "to": "sg.75.PLUF",
+      "role": "support",
+      "lesson": "siree.GY8.harvest",
+      "why": "Third watch: mind on wealth and youth, the freeing Name forgotten, restless with Maya."
+    },
+    {
+      "from": "sg.75.QZ13",
+      "to": "sg.75.E5VZ",
+      "role": "focus",
+      "lesson": "siree.GY8.harvest",
+      "why": "Dyed in wealth, drunk with youth, life wasted; no trade in dharam, no friendship with good deeds."
+    },
+    {
+      "from": "sg.75.CTJ8",
+      "to": "sg.75.CTJ8",
+      "role": "repeat",
+      "lesson": "siree.GY8.harvest",
+      "why": "Refrain repeating the third watch’s opening line."
+    },
+    {
+      "from": "sg.75.HV63",
+      "to": "sg.75.4MUW",
+      "role": "support",
+      "lesson": "siree.GY8.harvest",
+      "why": "Fourth watch: the reaper in the field; seized without warning; brief weeping; in a moment belonging to others."
+    },
+    {
+      "from": "sg.75.P0VW",
+      "to": "sg.75.DB3Y",
+      "role": "focus",
+      "lesson": "siree.GY8.harvest",
+      "why": "You receive what you gave your love to; Nanak, the reaper has cut the field."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.GY8",
+      "origins": [
+        "siree.GY8"
+      ],
+      "focus": [
+        [
+          "sg.75.3TWM",
+          "sg.75.HQ9T",
+          "sg.75.90W7",
+          "sg.75.W9FL",
+          "sg.75.GKVM"
+        ]
+      ],
+      "teaching": "In the season of being loved, claimed and passed from hand to hand, remember the One who made you, for at the end nothing, and no one, is simply “mine”.",
+      "tension": "Being so held, praised or claimed by others, or so busy claiming others, that the Maker slips from attention.",
+      "seeds": {
+        "child": "In your first week at a new school everyone fusses over you: the uniform, the photos, “our clever girl”. That night you realise you have not said your prayer since the summer. [Decision: what to notice. Protagonist: a girl.]",
+        "teen": "Your family introduces you to everyone as “our topper”, and you have started to feel that your worth is simply their pride. [Decision: how to read the situation. Protagonist: a teenage boy.]",
+        "young": "At your baby’s first visit to the gurdwara she is passed from arm to arm and everyone says she looks like them. You notice you have not once thought of the One who made her. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "Your teenage daughter says, “You talk as if I belong to you.” You have her university, her career and her friends planned. [Decision: what to let go of. Protagonist: a man.]"
+      },
+      "avoid": "Do not suggest parental love, pride or affection is wrong; “my son” is tender as well as possessive. Do not argue biology from the womb imagery. Keep the Krishna and Yashoda image as a cultural picture of a cherished child, not as doctrine. Do not let “nothing is yours” become coldness toward family.",
+      "distinctFrom": "0T7 is the herdsman and “mine, mine” about possessions; UY9 is attachment as a drugged sweet; GY8.harvest (same composition) is the third and fourth watches. GY8 is the second watch: being claimed and claiming, and remembering the Maker."
+    },
+    {
+      "id": "siree.GY8.harvest",
+      "origins": [],
+      "focus": [
+        [
+          "sg.75.QZ13",
+          "sg.75.E5VZ"
+        ],
+        [
+          "sg.75.P0VW",
+          "sg.75.DB3Y"
+        ]
+      ],
+      "teaching": "What you give your love to is what you harvest, so in the busy season of youth and earning, trade in dharam and make good deeds your friends.",
+      "tension": "Pouring the strong middle years into wealth, looks or status and telling ourselves dharam can come later.",
+      "seeds": {
+        "child": "You spent the whole summer climbing a game’s leaderboard, and the Sunday-class summer project, painting the gurdwara’s community room, finished without you. [Decision: what to put first. Protagonist: a girl.]",
+        "teen": "Year 11 has gone into the gym and your looks, and your best friend says you never ask how anyone is any more. [Decision: what to notice. Protagonist: a teenage boy.]",
+        "young": "Your side hustle reselling concert tickets at triple price is booming. A friend asks whether you would be happy if this is what your twenties turned out to be about. [Decision: how to read the situation. Protagonist: a young woman.]",
+        "adult": "At fifty-two you are made partner. At the party you realise the friendships and the good you always meant to do have been postponed for twenty years. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not condemn earning, ambition, fitness or youth; the shabad faults forgetting dharam and the Name. Do not use the reaper or “false weeping” to frighten or to call mourners insincere. Avoid a reward calculus (“do good deeds to get a good harvest”); the point is what we love.",
+      "distinctFrom": "BFC is the unexpected net; P6Q is provisions for the road; AGB is a full life empty of love. GY8.harvest is the third and fourth watches: what we love is what we reap."
+    }
+  ]
+}

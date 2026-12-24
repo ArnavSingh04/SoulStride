@@ -1,0 +1,94 @@
+{
+ "group": "group.65S",
+ "read": "Pauri 15 of the Siree Raag Vaar, by Guru Ram Das Ji, after the saloks of Guru Angad Dev Ji (Z7B) and Guru Arjan Dev Ji (E33). Three lines begin 'so aisaa har naam' — meditate, my mind, on such a Naam of Hari: one whose command runs over all; one that releases at the very last moment; one that takes away all the mind's thirst and hunger. The fortunate Gurmukhs who chanted Naam — slanderers and evil-doers all fall at their feet. Nanak: worship the Naam, greatest of all; everything comes and bows before the Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "65S.1",
+   "insight": "The Naam to remember is 'such' a Naam: over every power, present at the final moment, and able to end the mind's thirst and hunger — what a person keeps seeking from lesser sources.",
+   "evidence": [
+    "sg.89.29HD",
+    "sg.89.MX9Z",
+    "sg.89.X5NP"
+   ],
+   "misunderstanding": "That Naam is a technique for getting what one wants.",
+   "change": "A person notices which hunger they are trying to feed from status, possessions or approval, and turns that hunger towards remembrance.",
+   "lesson": "siree.65S"
+  },
+  {
+   "id": "65S.2",
+   "insight": "Before the Naam even slanderers bow and all things bow; the one who remembers need not win every battle of reputation.",
+   "evidence": [
+    "sg.89.GK6W",
+    "sg.89.01T2"
+   ],
+   "misunderstanding": "A revenge fantasy in which enemies are humiliated.",
+   "change": "A person sets down the urge to defeat critics and rests in what is greater.",
+   "lesson": "siree.65S"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.E1WW",
+   "to": "sg.89.E1WW",
+   "role": "heading",
+   "lesson": "siree.65S",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.89.29HD",
+   "to": "sg.89.X5NP",
+   "role": "focus",
+   "lesson": "siree.65S",
+   "why": "The three 'so aisaa har naam' lines: commands all, releases at the end, removes all thirst and hunger (65S.1)."
+  },
+  {
+   "from": "sg.89.GK6W",
+   "to": "sg.89.01T2",
+   "role": "support",
+   "lesson": "siree.65S",
+   "why": "Slanderers fall at the Gurmukhs' feet; all bow before the Naam — answers Z7B's unbowed head (65S.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.65S",
+   "origins": [
+    "siree.65S"
+   ],
+   "focus": [
+    [
+     "sg.89.29HD",
+     "sg.89.MX9Z",
+     "sg.89.X5NP"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji tells the mind to remember 'such' a Naam — over every power, present at the last moment, able to end the mind's thirst and hunger — so that a person stops asking lesser things to satisfy a hunger only Naam can meet.",
+   "tension": "An inner hunger that keeps moving the goalposts: more, higher, the last word — never enough.",
+   "seeds": {
+    "child": "You've swapped away all your snacks for football stickers this week and you still lie awake thinking about the shiny ones your friend has.",
+    "teen": "Someone started a rumour about you. You've spent a week drafting the perfect post that will make them grovel, and you think about it even in class.",
+    "young": "Each pay rise feels wonderful for about a week. Then you are back on property sites, looking at flats one size bigger.",
+    "adult": "As a school governor you were criticised at a public meeting. It is past midnight and you are on the fourth draft of a rebuttal email to the whole parent list."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "let go",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not read line 5 as promising that enemies will be humiliated or that the devotee will be vindicated publicly. Do not promise that remembrance removes every desire instantly or that it guarantees release 'at the end' as a transaction. Keep hukam (command over all) as reverence, not as a power the learner can use.",
+   "distinctFrom": "Read with Z7B (the head that will not bow) and E33 (musk mistaken in a pit): the saloks show pride and misdirected attraction, the pauri names the Naam before which all bow and which quenches the hunger the false musk only inflames. Pauri 1 (UP0) cast off fear of other courts; 65S addresses the mind's insatiable hunger. DXW (pauri 16, next) turns to Hari's justice."
+  }
+ ]
+}

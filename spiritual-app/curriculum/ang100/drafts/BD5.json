@@ -1,0 +1,136 @@
+{
+ "group": "group.BD5",
+ "read": "Guru Ramdas Ji closes his Siree Raag shabads with time and sweetness: the day dawns and then sets, and the whole night passes; life shrinks but a person does not realise it, as a mouse gnaws the rope a little every day; sweet jaggery is spread out as maya, and the self-willed stick to it like a fly and are destroyed. The rahao: brother, God is my friend and companion; attachment to children and spouse is poison, and at the end none of them can be one’s helper. Stanza 2: through the Guru’s teaching, lovingly attuned to the Lord, people are saved, remaining unattached in His sanctuary; they always kept their departure in view and took the Lord as provisions for the journey, with honour; the Guru-facing are accepted and the Lord embraces them. Stanza 3: for the Guru-facing the path is clear and no one blocks them at the door; they praise the Name, keep the Name in mind and stay attuned to it; the unstruck music sounds at that door and they are honoured. Stanza 4: everyone applauds those who praised the Name through the Guru; grant me their company, God, is this beggar’s prayer; Nanak, great is the fortune of the Guru-facing within whom the Name shines.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=41",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=42",
+  "https://www.gurugranthdarpan.net/0041.html",
+  "https://www.gurugranthdarpan.net/0042.html"
+ ],
+ "insights": [
+  {
+   "id": "BD5.1",
+   "insight": "Day and night pass while life shrinks unnoticed, as a mouse gnaws a rope; maya’s sweetness holds the self-willed like a fly in jaggery.",
+   "evidence": [
+    "sg.41.217R",
+    "sg.41.JJ93",
+    "sg.41.XV1Z"
+   ],
+   "misunderstanding": "The images are meant to frighten, or sweetness itself is evil.",
+   "change": "Notice where a sweet, comfortable pattern is quietly holding one stuck.",
+   "lesson": "siree.70"
+  },
+  {
+   "id": "BD5.2",
+   "insight": "Rahao: God is the friend and companion; attachment to children and spouse, when it becomes clinging, is poison, because none of them can be the helper at the end.",
+   "evidence": [
+    "sg.41.LDLZ",
+    "sg.41.JJLH"
+   ],
+   "misunderstanding": "The warning about attachment means caring for family is wrong and company has no value.",
+   "change": "Love family fully without making them one’s ultimate security or identity.",
+   "lesson": "siree.70"
+  },
+  {
+   "id": "BD5.3",
+   "insight": "Remaining unattached (alipat) in His sanctuary, keeping departure in view, the Guru-facing take the Lord as provisions for the journey.",
+   "evidence": [
+    "sg.41.ZU0X",
+    "sg.42.R4PL",
+    "sg.42.BGA8"
+   ],
+   "misunderstanding": "Detachment means coldness.",
+   "change": "Pack one provision of the Name into each day.",
+   "lesson": "siree.70"
+  },
+  {
+   "id": "BD5.4",
+   "insight": "For the Guru-facing the path is clear and the door unobstructed; they hold the Name in mind.",
+   "evidence": [
+    "sg.42.T760",
+    "sg.42.K3KQ",
+    "sg.42.UNGF"
+   ],
+   "misunderstanding": "The door is shut to ordinary people.",
+   "change": "Walk the path that is already open.",
+   "lesson": "siree.70"
+  },
+  {
+   "id": "BD5.5",
+   "insight": "Nanak begs for the company of those who praise the Name.",
+   "evidence": [
+    "sg.42.VKJB",
+    "sg.42.8S7U",
+    "sg.42.7V5U"
+   ],
+   "misunderstanding": "Company has no spiritual value.",
+   "change": "Seek out the company of those who praise.",
+   "lesson": "siree.70"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.41.8FQJ",
+   "to": "sg.41.8FQJ",
+   "role": "heading",
+   "lesson": "siree.70",
+   "why": "Siree Raag Mahalla 4 heading naming Guru Ramdas Ji."
+  },
+  {
+   "from": "sg.41.217R",
+   "to": "sg.41.JJLH",
+   "role": "focus",
+   "lesson": "siree.70",
+   "why": "Days passing, the mouse gnawing life’s rope, the fly stuck in maya’s jaggery, and the rahao: God the friend; clinging to children and spouse cannot help at the end."
+  },
+  {
+   "from": "sg.41.ZU0X",
+   "to": "sg.42.BGA8",
+   "role": "support",
+   "lesson": "siree.70",
+   "why": "Unattached in His sanctuary; the Lord as provisions for the journey; embraced."
+  },
+  {
+   "from": "sg.42.T760",
+   "to": "sg.42.UNGF",
+   "role": "support",
+   "lesson": "siree.70",
+   "why": "The clear path and unobstructed door; the Name in mind; honour at the true door."
+  },
+  {
+   "from": "sg.42.VKJB",
+   "to": "sg.42.7V5U",
+   "role": "support",
+   "lesson": "siree.70",
+   "why": "The beggar’s prayer for the company of those who praise; the closing numbering of Mahalla 4’s shabads."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.70",
+   "origins": [
+    "siree.70"
+   ],
+   "focus": [
+    [
+     "sg.41.217R",
+     "sg.41.JJ93",
+     "sg.41.XV1Z",
+     "sg.41.LDLZ",
+     "sg.41.JJLH"
+    ]
+   ],
+   "teaching": "It asks a person to notice how a sweet attachment, even the tender pull of family, can hold them like a fly in jaggery while time quietly gnaws life’s rope, and to love from within the One’s sanctuary, unattached, with the One as the friend who stays.",
+   "tension": "What is sweetest in our lives can become what we cling to, and while we cling the years pass unnoticed.",
+   "seeds": {
+    "child": "Boy, 9. Every evening “five more minutes” of a cosy cartoon becomes two hours, and the model you were building for your dad’s birthday is still in pieces. [Decision · stop: the five more minutes, tonight]",
+    "teen": "Girl, 16. Your friendship group has become so sweet and all-consuming that your music and Sunday seva have quietly slipped away. A friend from seva texts to ask if you are all right. [Decision · prioritise: what to protect this week]",
+    "young": "Man, 28. Newly married and very happy, your evenings revolve entirely around each other, and your own nitnem and old friends have vanished. Your wife says she misses the person you were. [Decision · interpret: love without clinging]",
+    "adult": "Woman, 47. You have arranged everything around your son’s cricket career: weekends, money, conversations. He tells you he is thinking of quitting, and you feel the ground has gone. [Decision · let go: her identity in his career]"
+   },
+   "avoid": "Line 6 must not become “caring for family is wrong” (the old misconception) or a call to leave spouse or children; “mohu” is clinging that makes them one’s ultimate security. Do not use the mouse and rope or the fly to frighten; they are contemplative images. “Alipat” is non-clinging love, not coldness. The unstruck music is contemplative.",
+   "distinctFrom": "DDU names the Lord as the friend who stays and asks what life is for; BD5 centres on sweetness that traps (fly in jaggery) and time gnawing life’s rope, answered by non-clinging love and provisions for the journey. 2C9 speaks of youth’s brief season; 2Z3 of detachment inside the household; BD5 of sweet attachment while time passes."
+  }
+ ]
+}

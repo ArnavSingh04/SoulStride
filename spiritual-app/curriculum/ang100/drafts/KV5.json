@@ -1,0 +1,134 @@
+{
+ "group": "group.KV5",
+ "read": "Guru Arjan Dev Ji begins: remember the True One with your tongue and mind and body become pure; mother, father and many relatives there may be, but without Him there is no other; if He shows His mercy, He is not forgotten for even an instant. The rahao: my mind, serve the True One as long as you have breath; without the True One everything is false and in the end perishes. Stanza 2: my Master is pure, and without Him I cannot live; my mind and body have a great hunger: O mother, let someone come and unite me; I have searched in all four directions and without my Husband there is no other place. Stanza 3: offer your prayer before the one who unites us with the Creator; the True Guru is the giver of the Name, whose treasury is full; praise Him forever, whose limit cannot be found. Stanza 4: praise the Sustainer (Parvardigaar), whose wonders are countless; worship Him forever, this is the finest wisdom; Nanak, He tastes sweet to mind and body for those with it written on their foreheads.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=49",
+  "https://www.gurugranthdarpan.net/0049.html"
+ ],
+ "insights": [
+  {
+   "id": "KV5.1",
+   "insight": "A great hunger of mind and body that nothing else fills: “without Him I cannot live”; searched in all four directions, there is no other place.",
+   "evidence": [
+    "sg.49.UMGC",
+    "sg.49.607Y",
+    "sg.49.B00E"
+   ],
+   "misunderstanding": "Every mention of hunger describes a meal; or the hunger means something is wrong with me.",
+   "change": "Recognise the deepest hunger as hunger for the One and bring it to Him.",
+   "lesson": "siree.89"
+  },
+  {
+   "id": "KV5.2",
+   "insight": "Rahao: serve the True One while breath lasts; without the True One everything passes.",
+   "evidence": [
+    "sg.49.UTC0",
+    "sg.49.B03K"
+   ],
+   "misunderstanding": "There will always be time later.",
+   "change": "Serve the True One with today’s breath.",
+   "lesson": "siree.89"
+  },
+  {
+   "id": "KV5.3",
+   "insight": "Many relatives, yet without Him no other; remembering with the tongue purifies mind and body.",
+   "evidence": [
+    "sg.49.K406",
+    "sg.49.2XJS",
+    "sg.49.Y4RX"
+   ],
+   "misunderstanding": "Family is worthless.",
+   "change": "Let family be loved without asking it to fill the deepest hunger.",
+   "lesson": "siree.89"
+  },
+  {
+   "id": "KV5.4",
+   "insight": "Pray before the one who unites with the Creator: the Guru, giver of the Name, whose treasury is full.",
+   "evidence": [
+    "sg.49.H9PG",
+    "sg.49.AQLB",
+    "sg.49.G7AG"
+   ],
+   "misunderstanding": "The hunger must be satisfied alone.",
+   "change": "Bring the hunger in ardaas to the Guru.",
+   "lesson": "siree.89"
+  },
+  {
+   "id": "KV5.5",
+   "insight": "Constant worship of the Sustainer of countless wonders is the finest wisdom; He grows sweet to mind and body.",
+   "evidence": [
+    "sg.49.91BN",
+    "sg.49.S3Z7",
+    "sg.49.EKDB"
+   ],
+   "misunderstanding": "Sweetness is a feeling to chase.",
+   "change": "Keep worshipping until it grows sweet.",
+   "lesson": "siree.89"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.49.RSQ9",
+   "to": "sg.49.RSQ9",
+   "role": "heading",
+   "lesson": "siree.89",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.49.K406",
+   "to": "sg.49.Y4RX",
+   "role": "support",
+   "lesson": "siree.89",
+   "why": "Remembering the True One with the tongue; many relatives, yet no other; mercy keeps Him in mind."
+  },
+  {
+   "from": "sg.49.UTC0",
+   "to": "sg.49.B00E",
+   "role": "focus",
+   "lesson": "siree.89",
+   "why": "Rahao: serve the True One while breath lasts; then “without Him I cannot live”, the great hunger of mind and body, and searching all four directions."
+  },
+  {
+   "from": "sg.49.H9PG",
+   "to": "sg.49.G7AG",
+   "role": "support",
+   "lesson": "siree.89",
+   "why": "Prayer before the Guru who unites; the full treasury of the Name."
+  },
+  {
+   "from": "sg.49.91BN",
+   "to": "sg.49.EKDB",
+   "role": "support",
+   "lesson": "siree.89",
+   "why": "Praise of the Sustainer of countless wonders; sweetness to mind and body."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.89",
+   "origins": [
+    "siree.89"
+   ],
+   "focus": [
+    [
+     "sg.49.UTC0",
+     "sg.49.B03K",
+     "sg.49.UMGC",
+     "sg.49.607Y",
+     "sg.49.B00E"
+    ]
+   ],
+   "teaching": "It asks a person to recognise the hunger beneath all their other hungers as hunger for the One, which no relative, possession or achievement can fill, and to serve the True One while breath lasts, bringing that hunger in prayer to the Guru.",
+   "tension": "We feed a deep hunger with everything except what it is for, and stay hungry.",
+   "seeds": {
+    "child": "Girl, 8. After a party with every treat you could want, you still feel a strange empty feeling at bedtime and ask your dad why. [Decision · interpret: what kind of hunger it is]",
+    "teen": "Boy, 16. You have the new phone, the holiday and the followers, and still feel a hunger nothing fills. You wonder whether it is a different kind of hunger. [Decision · act: where he brings it tonight]",
+    "young": "Woman, 25. Surrounded by family and a busy social life, you feel an ache none of them reach. Your mother says you are just tired. [Decision · interpret: what the ache is asking for]",
+    "adult": "Man, 58. After decades of providing, you feel a hunger in body and mind you cannot name, and you have searched for its answer in travel, hobbies and books. [Decision · act: bring it to ardaas]"
+   },
+   "avoid": "Do not dismiss loneliness, depression or physical needs; the hunger here is devotional longing, and learners in distress should also be pointed to people who can help. Do not imply relatives are worthless; “tis bin avar na koe” relocates ultimate refuge. Destiny (“masatak lekh”) is not fatalism. Keep the bride and mother address devotional.",
+   "distinctFrom": "N1W is longing that turns from cleverness to plea; TUL a thirst quenched by the Name’s taste; KV5 is the hunger beneath every hunger, searched for in four directions and brought to the Guru. DQW stops seeking human rescuers; KV5 names what the hunger is for."
+  }
+ ]
+}

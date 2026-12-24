@@ -1,0 +1,186 @@
+{
+  "group": "group.EN1",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 10. Stanza 1: if the complete True Guru is met, the jewel of reflection is found; give your mind to your Guru and love for all is found; liberation is found, and the One who erases faults. The rahao: brother, without the Guru there is no wisdom; go and ask Brahma, Narad or Ved Vyas. Stanzas 2–3: wisdom, meditation and the inner sound are known and the indescribable is spoken; the Guru is a fruitful green tree with dense shade, a treasury of rubies, jewels and gems, where pure love of the Name is found; the Guru gives peace, removes pain and destroys the inner demons. Stanza 4: the world-ocean is terrifying and treacherous, with no shore on this side or the other, no boat, no raft, no pole and no boatman; the True Guru is the ship of reverence (one reading; others: the ship across the fearsome ocean), who by grace carries across. Stanza 5: if the Beloved is forgotten for an instant, pain comes and peace leaves; let the tongue that does not savour the Name burn; when the body breaks down there is great pain and regret in death’s grip. Stanza 6: crying “mine, mine” people have gone; body, wealth and spouse do not go along; without the Name wealth is useless and leads astray; serve the True Master and speak the unspoken through the Guru. Stanza 7: people come and go according to their deeds; how can what is written by the Will be erased? Without the Name there is no release; through the Guru’s teaching one is united. Stanza 8: without the One I have no one, whose are my life and breath; let ego, possessiveness, greed and pride burn away; Nanak, reflecting on the Word, the treasure of virtues is found.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=59",
+    "https://www.gurugranthdarpan.net/0059.html"
+  ],
+  "insights": [
+    {
+      "id": "EN1.1",
+      "insight": "The world-ocean can feel shoreless and frightening, with no boat, raft, pole or boatman of our own; the True Guru is the ship, boarded in reverence and carried across by grace.",
+      "evidence": [
+        "sg.59.L5SW",
+        "sg.59.D6F8",
+        "sg.59.FNQZ"
+      ],
+      "misunderstanding": "That this promises a rescue from every difficulty, or that turning to the Guru means refusing practical or medical help.",
+      "change": "A person overwhelmed and out of resources can take refuge in the Guru’s Word as their ship while still taking the next practical step.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.2",
+      "insight": "Without the Guru there is no wisdom, as one may ask even Brahma, Narad or Vyas.",
+      "evidence": [
+        "sg.59.6WW1",
+        "sg.59.H9GK"
+      ],
+      "misunderstanding": "That learning from scriptures or others is worthless.",
+      "change": "A person can seek the Guru’s wisdom rather than piling up opinions.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.3",
+      "insight": "Giving one’s mind to the Guru brings the jewel of reflection and love for all.",
+      "evidence": [
+        "sg.59.6W5S",
+        "sg.59.9CP9",
+        "sg.59.0ZBS"
+      ],
+      "misunderstanding": "That surrender means giving up thinking.",
+      "change": "A person can offer their mind and find their love widening.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.4",
+      "insight": "The Guru is a fruitful green tree with dense shade and a treasury of jewels: a place of rest and riches for the weary.",
+      "evidence": [
+        "sg.59.KMTN",
+        "sg.59.BMSW",
+        "sg.59.174E",
+        "sg.59.66R3",
+        "sg.59.14MX"
+      ],
+      "misunderstanding": "That the jewels are material wealth.",
+      "change": "A person can rest in the shade of the Guru’s Word.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.5",
+      "insight": "Forgetting the Beloved for an instant costs peace; the tongue is for savouring the Name.",
+      "evidence": [
+        "sg.59.L4V0",
+        "sg.59.P3BK",
+        "sg.59.V9G8"
+      ],
+      "misunderstanding": "That the line is a curse to be feared.",
+      "change": "A person can notice how quickly peace leaves when remembrance lapses.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.6",
+      "insight": "Saying “mine, mine”, people leave body, wealth and spouse behind; without the Name wealth leads astray.",
+      "evidence": [
+        "sg.59.LWYP",
+        "sg.59.4UDD",
+        "sg.59.UVY7"
+      ],
+      "misunderstanding": "That family and possessions are worthless.",
+      "change": "A person can hold wealth with the Name.",
+      "lesson": "siree.EN1"
+    },
+    {
+      "id": "EN1.7",
+      "insight": "Life and breath belong to the One; ego, possessiveness, greed and pride are what should burn.",
+      "evidence": [
+        "sg.59.0DUH",
+        "sg.59.S9CJ",
+        "sg.59.Y8ED"
+      ],
+      "misunderstanding": "That the self is to be hated.",
+      "change": "A person can let the Word burn pride rather than themselves.",
+      "lesson": "siree.EN1"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.59.QKFD",
+      "to": "sg.59.QKFD",
+      "role": "heading",
+      "lesson": "siree.EN1",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 10."
+    },
+    {
+      "from": "sg.59.6W5S",
+      "to": "sg.59.0ZBS",
+      "role": "support",
+      "lesson": "siree.EN1",
+      "why": "Meeting the complete Guru: the jewel of reflection, love for all, the eraser of faults."
+    },
+    {
+      "from": "sg.59.6WW1",
+      "to": "sg.59.H9GK",
+      "role": "support",
+      "lesson": "siree.EN1",
+      "why": "Rahao: no wisdom without the Guru; ask Brahma, Narad or Vyas."
+    },
+    {
+      "from": "sg.59.LZST",
+      "to": "sg.59.14MX",
+      "role": "context",
+      "lesson": "siree.EN1",
+      "why": "The green tree with dense shade and the treasury of jewels and love of the Name: read in place as images of the Guru’s refuge."
+    },
+    {
+      "from": "sg.59.L5SW",
+      "to": "sg.59.FNQZ",
+      "role": "focus",
+      "lesson": "siree.EN1",
+      "why": "The terrifying ocean with no shore, no boat, raft, pole or boatman; the True Guru is the ship, carrying across by grace."
+    },
+    {
+      "from": "sg.59.L4V0",
+      "to": "sg.59.V9G8",
+      "role": "support",
+      "lesson": "siree.EN1",
+      "why": "Forgetting the Beloved for an instant costs peace; regret when the body fails: the stakes of remembrance."
+    },
+    {
+      "from": "sg.59.LWYP",
+      "to": "sg.59.UVY7",
+      "role": "support",
+      "lesson": "siree.EN1",
+      "why": "“Mine, mine”; body, wealth and spouse do not go along; serve the True Master."
+    },
+    {
+      "from": "sg.59.M868",
+      "to": "sg.59.E796",
+      "role": "context",
+      "lesson": "siree.EN1",
+      "why": "Coming and going by deeds; what the Will writes; the Name frees through the Guru’s teaching: read in place."
+    },
+    {
+      "from": "sg.59.0DUH",
+      "to": "sg.59.Y8ED",
+      "role": "support",
+      "lesson": "siree.EN1",
+      "why": "Life and breath are the One’s; burn ego, possessiveness, greed and pride; reflect on the Word."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.EN1",
+      "origins": [
+        "siree.EN1"
+      ],
+      "focus": [
+        [
+          "sg.59.L5SW",
+          "sg.59.D6F8",
+          "sg.59.FNQZ"
+        ]
+      ],
+      "teaching": "When life feels like a shoreless sea and you have no boat, raft or boatman of your own, take refuge in the Guru as the ship, boarded in reverence and carried by grace.",
+      "tension": "Overwhelm and helplessness: the moment when none of our own tools reaches the size of the trouble.",
+      "seeds": {
+        "child": "On your first day at a school where you hardly speak the language, lunchtime feels like a sea with no edge. Before you left, your mum taught you one short line of Gurbani to whisper when it feels like this. [Decision: what to do. Protagonist: a girl.]",
+        "teen": "Your mum has been in hospital for a month, you are looking after your two younger brothers, and your exams start next week. Nothing you know how to do feels big enough. [Decision: what to put first. Protagonist: a teenage boy.]",
+        "young": "Six months and 140 job applications later, you lie awake at night unable to see a shore in any direction. [Decision: how to read the situation. Protagonist: a young woman.]",
+        "adult": "Your business partner has vanished with the company account, the debts are in your name, and there is no obvious next step in the morning. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not promise that refuge in the Guru will fix the situation or replace medical, legal, financial or mental-health help. Do not diagnose despair. Keep bhai as reverence, not terror. Show the two readings of “bhai kaa bohithaa” as one reading or another. Do not make the learner feel weak for being overwhelmed.",
+      "distinctFrom": "LDR (Ang 63) also names the frightening world-ocean but teaches through titles, wealth and the soot-room; 2N4 (Ang 70) has the world on fire and the Guru as a sure ship within a life of disciplined truth. EN1 is the shoreless sea with no tools of our own, and the Guru as the ship."
+    }
+  ]
+}

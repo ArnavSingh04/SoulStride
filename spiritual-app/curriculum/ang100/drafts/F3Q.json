@@ -1,0 +1,60 @@
+{
+ "group": "group.F3Q",
+ "read": "Third chhant stanza of Guru Arjan Dev Ji, answering the dakhna in group.7BZ. The beautiful Lord's home is the devotees' place of rest; they live in hope of it. Mind and body absorbed in remembering God's Naam, they drink Hari's nectar; drinking it they become forever steady, and know the forest of vice to be tasteless. God became merciful and in the company of the holy they enjoy the treasure; total peace and bliss — they stitch the jewel of Hari into the mind. Not for a moment is the support of life forgotten; Nanak lives by meditating. Taught with its dakhna as one lesson (siree.7BZ).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "F3Q.1",
+   "insight": "Drinking the nectar of Naam, the devotee becomes steady and finds the forest of vice tasteless — desire changes by a deeper taste.",
+   "evidence": [
+    "sg.80.UN06",
+    "sg.81.56BQ"
+   ],
+   "misunderstanding": "That renunciation by force is the point.",
+   "change": "A person looks for what nourishes rather than only what to cut out.",
+   "lesson": "siree.7BZ"
+  },
+  {
+   "id": "F3Q.2",
+   "insight": "The treasure is enjoyed in holy company and kept by stitching Hari's jewel into the heart — remembrance becomes part of the fabric of the mind.",
+   "evidence": [
+    "sg.81.BAU2",
+    "sg.81.QG0J",
+    "sg.81.9ZV0"
+   ],
+   "misunderstanding": "That one good experience lasts without being woven in.",
+   "change": "A person builds a small daily practice to keep what was tasted.",
+   "lesson": "siree.7BZ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.RC7Q",
+   "to": "sg.80.RC7Q",
+   "role": "heading",
+   "lesson": "siree.7BZ",
+   "why": "'Chhant' sub-heading."
+  },
+  {
+   "from": "sg.80.Y78G",
+   "to": "sg.81.56BQ",
+   "role": "focus",
+   "lesson": "siree.7BZ",
+   "why": "The devotees' rest, nectar of Naam and 'the forest of vice becomes tasteless' — excerpted with the 7BZ dakhna."
+  },
+  {
+   "from": "sg.81.BAU2",
+   "to": "sg.81.9ZV0",
+   "role": "support",
+   "lesson": "siree.7BZ",
+   "why": "Treasure in holy company, the jewel stitched into the heart, never forgetting — how the taste is kept (F3Q.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": []
+}

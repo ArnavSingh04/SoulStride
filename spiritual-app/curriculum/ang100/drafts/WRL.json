@@ -1,0 +1,87 @@
+{
+ "group": "group.WRL",
+ "read": "Second salok before pauri 1 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). All other longing (birahaa) is only Maya, as long as there is no love for the Master; this mind is enticed by Maya and can neither see nor hear. Without seeing the Husband Lord love does not well up — what can the blind do? Nanak: the True One who took away the eyes can give them back. Linked with F07 and pauri UP0.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "WRL.1",
+   "insight": "Without love for the Master, every other intense longing is only Maya, however much it feels like love.",
+   "evidence": [
+    "sg.83.8F5S",
+    "sg.83.AYFY"
+   ],
+   "misunderstanding": "That all human love and desire is worthless or that the salok is about romantic heartbreak.",
+   "change": "A person looks honestly at what their strongest longings are attached to.",
+   "lesson": "siree.WRL"
+  },
+  {
+   "id": "WRL.2",
+   "insight": "Love cannot be forced: it wells up from seeing the Beloved, and the sight that Maya took away can only be given back by the True One — so the blind ask for sight rather than pretending to see.",
+   "evidence": [
+    "sg.83.SB42",
+    "sg.83.K76J"
+   ],
+   "misunderstanding": "Fatalism: since sight is given, nothing is to be done.",
+   "change": "A person moves from trying to manufacture devotion to asking for sight.",
+   "lesson": "siree.WRL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.JJ9K",
+   "to": "sg.83.JJ9K",
+   "role": "heading",
+   "lesson": "siree.WRL",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.83.8F5S",
+   "to": "sg.83.K76J",
+   "role": "focus",
+   "lesson": "siree.WRL",
+   "why": "The whole salok: other longings are Maya, the enticed mind cannot see, love needs sight, and the One who took the eyes gives them back."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.WRL",
+   "origins": [
+    "siree.WRL"
+   ],
+   "focus": [
+    [
+     "sg.83.8F5S",
+     "sg.83.AYFY",
+     "sg.83.SB42",
+     "sg.83.K76J"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says love for the Master cannot be forced, because love wells up from seeing and the mind enticed by Maya is blind — so a person stops faking devotion and asks the One who took their sight to give it back.",
+   "tension": "Feeling intense longing for many things and calling it love, while trying and failing to make oneself love the Divine by effort.",
+   "seeds": {
+    "child": "For weeks you have longed for the trainers every advert shows. Your father asks what you'll do once you have them, and you can't think of anything.",
+    "teen": "You've been told you should love Waheguru, and you feel guilty that you feel more excitement for a match than for prayer. You consider just pretending at home.",
+    "young": "Your whole twenties have been a longing for a particular job title. You finally get it, and the first thing you feel is the next longing.",
+    "adult": "Since migrating you have ached for the old house and street, and every family conversation drifts there. Your teenage daughter says you never seem to see the life you have now."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "notice"
+   },
+   "avoid": "Do not equate birahaa here with a romantic breakup or treat human love as false; the salok contrasts love of the Master with Maya-driven longing. Do not read 'andhaa' (blind) as an insult or about disability. Do not make it fatalistic: asking for sight is the response.",
+   "distinctFrom": "F07 (the salok before it) makes love of Truth the measure of a raag; WRL explains why that love cannot be produced at will. Pauri UP0 (Guru Ram Das Ji) then names the One whose court alone matters. 5VL–WY5 also speak of the unseen Beloved, but as a bride's ache in sangat; WRL is about the blindness Maya causes and grace restoring sight."
+  }
+ ]
+}

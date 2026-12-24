@@ -1,0 +1,170 @@
+{
+  "group": "group.BFC",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 4. Stanza 1: the fish did not recognise the net in the deep salty pool; so clever and beautiful, why did she trust? Caught by her own doing, death is not turned from her head. The rahao: brother, know that death hangs over the head in just this way: as with the fish, so with human beings, the net falls unexpectedly. Stanza 2: the whole world is bound by death, and without the Guru its hold seems irresistible; those steeped in truth, leaving duality and vice, are saved, and the speaker honours those found true at the true door. Stanza 3: like birds before the hawk and the hunter’s net, those the Guru protects are saved, while others are caught with the bait; without the Name they are picked off, and no one goes with them. Stanzas 4–7: the True One and true place; those who accept truth keep it in mind; pray to the Guru to meet the Friend, and in that meeting the messengers of death are undone; “I dwell in the Name and the Name dwells in me”; without the Guru there is darkness, and where light merges with light, and where the Guru’s infinite Word is, death cannot reach. Stanza 8: by Hukam all are born and act, by Hukam they are subject to death and by Hukam merge in truth; what pleases the One happens, and nothing is in these creatures’ power.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=55",
+    "https://www.gurugranthdarpan.net/0055.html"
+  ],
+  "insights": [
+    {
+      "id": "BFC.1",
+      "insight": "Cleverness and beauty did not protect the fish; she trusted the bait in a pool she thought she knew.",
+      "evidence": [
+        "sg.55.L7XX",
+        "sg.55.D550",
+        "sg.55.XMXH"
+      ],
+      "misunderstanding": "That this mocks intelligence, or that disaster is a punishment for foolishness.",
+      "change": "A person can ask what “bait” they are trusting because they feel too clever to be caught.",
+      "lesson": "siree.BFC"
+    },
+    {
+      "id": "BFC.2",
+      "insight": "The rahao asks us to know mortality as the fish should have known the net: it falls unexpectedly on everyone, which makes the present the time for what matters.",
+      "evidence": [
+        "sg.55.8QEM",
+        "sg.55.A50L"
+      ],
+      "misunderstanding": "That the pause is meant to frighten, or that remembering death means living in dread.",
+      "change": "A person can let a reminder of mortality wake them to the Name and to what they keep postponing, without panic.",
+      "lesson": "siree.BFC"
+    },
+    {
+      "id": "BFC.3",
+      "insight": "Birds before the hawk are caught through the bait; the Guru’s protection, not cleverness, keeps one free, and without the Name one is alone.",
+      "evidence": [
+        "sg.55.0FPU",
+        "sg.55.YV7J",
+        "sg.55.TWMD"
+      ],
+      "misunderstanding": "That the Guru guarantees physical safety.",
+      "change": "A person can seek the Guru’s Word rather than trusting their own cunning against the lure.",
+      "lesson": "siree.BFC"
+    },
+    {
+      "id": "BFC.4",
+      "insight": "Prayer to the Guru brings the Friend, and in that meeting fear of death’s messengers loses its power; one dwells in the Name and the Name dwells within.",
+      "evidence": [
+        "sg.55.NZLM",
+        "sg.55.1GDA",
+        "sg.55.0365"
+      ],
+      "misunderstanding": "That this is literal immunity from dying.",
+      "change": "A person frightened by mortality can turn to prayer and remembrance as a dwelling place.",
+      "lesson": "siree.BFC"
+    },
+    {
+      "id": "BFC.5",
+      "insight": "Where light merges with light and where the Guru’s Word is, death cannot reach: the deathless is found in the Word, not in avoidance.",
+      "evidence": [
+        "sg.55.FP07",
+        "sg.55.8XAQ",
+        "sg.55.11UT",
+        "sg.55.CCR2",
+        "sg.55.5665",
+        "sg.55.BYHY"
+      ],
+      "misunderstanding": "That the body will not die.",
+      "change": "A person can locate security in the Word rather than in control.",
+      "lesson": "siree.BFC"
+    },
+    {
+      "id": "BFC.6",
+      "insight": "Birth, action, mortality and merging in truth all happen within Hukam; creatures do not overrule it.",
+      "evidence": [
+        "sg.55.0NZF",
+        "sg.55.V1XV",
+        "sg.55.NPBD"
+      ],
+      "misunderstanding": "That this is fatalism making choices meaningless, or an explanation of why a particular death happened.",
+      "change": "A person can hold their limits humbly while still choosing the Name.",
+      "lesson": "siree.BFC"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.55.ZW9F",
+      "to": "sg.55.ZW9F",
+      "role": "heading",
+      "lesson": "siree.BFC",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 4."
+    },
+    {
+      "from": "sg.55.L7XX",
+      "to": "sg.55.A50L",
+      "role": "focus",
+      "lesson": "siree.BFC",
+      "why": "The clever, beautiful fish trusting the bait, and the rahao: as with the fish, so with us, the net falls unexpectedly."
+    },
+    {
+      "from": "sg.55.MSWU",
+      "to": "sg.55.YDXA",
+      "role": "support",
+      "lesson": "siree.BFC",
+      "why": "The world bound by death; those steeped in truth saved: frames the rahao without fear."
+    },
+    {
+      "from": "sg.55.0FPU",
+      "to": "sg.55.TWMD",
+      "role": "support",
+      "lesson": "siree.BFC",
+      "why": "Birds, hawk, net and bait; the Guru protects; without the Name no companion: a second trap image for the delayed recall."
+    },
+    {
+      "from": "sg.55.02H6",
+      "to": "sg.55.QCNY",
+      "role": "context",
+      "lesson": "siree.BFC",
+      "why": "The True One and true place; pure mind and mouth: read in place."
+    },
+    {
+      "from": "sg.55.NZLM",
+      "to": "sg.55.0365",
+      "role": "support",
+      "lesson": "siree.BFC",
+      "why": "Pray to the Guru to meet the Friend; dwell in the Name and it dwells in you: the positive turn."
+    },
+    {
+      "from": "sg.55.FP07",
+      "to": "sg.55.BYHY",
+      "role": "support",
+      "lesson": "siree.BFC",
+      "why": "Darkness without the Guru; where light merges with light and the Word is, death cannot reach."
+    },
+    {
+      "from": "sg.55.0NZF",
+      "to": "sg.55.NPBD",
+      "role": "support",
+      "lesson": "siree.BFC",
+      "why": "All within Hukam; nothing in creatures’ power: the humbling close, read without fatalism."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.BFC",
+      "origins": [
+        "siree.BFC"
+      ],
+      "focus": [
+        [
+          "sg.55.L7XX",
+          "sg.55.D550",
+          "sg.55.XMXH",
+          "sg.55.8QEM",
+          "sg.55.A50L"
+        ]
+      ],
+      "teaching": "Notice the bait you trust because you feel too clever to be caught, and let the unexpected net of mortality turn you to the Name now rather than to dread.",
+      "tension": "Living as if the net only falls on other people, and the way relief after a scare lets us drift back to the bait.",
+      "seeds": {
+        "child": "Every night you tell yourself “just one more level” before bed, and every morning you are tired and grumpy. Your big sister says the game is built so you never want to stop. [Decision: what to stop doing. Protagonist: a girl.]",
+        "teen": "A trading group on Discord promises quick money, and your clever friend says he has already made £300. You feel far too smart to be the one who loses. [Decision: what to do. Protagonist: a teenage boy.]",
+        "young": "Driving a colleague to the airport after her father’s sudden death, you notice on the way home that you have been living as if the net only falls on other families. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "A shadow on a routine scan turned out to be nothing. For a week you thought deeply about your life; now, a month later, the relief is letting you forget it all again. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not use death imagery to frighten, threaten or punish, and never imply a death was caused by someone’s foolishness. Keep children’s stages on the bait and trust, not on death. Do not promise physical protection. Do not turn Hukam into an explanation for a particular loss. Handle bereavement seeds gently and without scoring feelings.",
+      "distinctFrom": "GY8 (Ang 74–75) follows the four watches of a life to the reaper; P6Q (Ang 64) is about no permanent station; 0T7 is the borrowed pasture. BFC is the clever fish and the bait: complacency and the unexpected net, answered by dwelling in the Name."
+    }
+  ]
+}

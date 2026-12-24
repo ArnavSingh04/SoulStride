@@ -1,0 +1,74 @@
+{
+ "group": "group.E33",
+ "read": "Second salok before pauri 15 of the Siree Raag Vaar, headed Mahalla 5 (Guru Arjan Dev Ji). The soul-bride who has strayed from the Root (mundhahu, the Origin, the Creator) dies and is born again and again; deceived into thinking it was musk, she has fallen into a filthy pit (ddunm). A two-line image of misdirected attraction: forgetting the Source, one mistakes what is foul for what is fragrant. Linked with Z7B and pauri 65S.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "E33.1",
+   "insight": "Forgetting the Root leaves a person easily deceived: what smells like musk can be a filthy pit, and the round of coming and going continues.",
+   "evidence": [
+    "sg.89.6X13",
+    "sg.89.TBUL"
+   ],
+   "misunderstanding": "That every pleasure is filth, or that the salok condemns people who have fallen into harmful situations.",
+   "change": "A person checks what is drawing them by its 'scent' and asks whether it keeps them connected to their Source.",
+   "lesson": "siree.E33"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.XE7U",
+   "to": "sg.89.XE7U",
+   "role": "heading",
+   "lesson": "siree.E33",
+   "why": "Heading naming Mahalla 5 (Guru Arjan Dev Ji)."
+  },
+  {
+   "from": "sg.89.6X13",
+   "to": "sg.89.TBUL",
+   "role": "focus",
+   "lesson": "siree.E33",
+   "why": "The couplet: strayed from the Root, repeated birth and death, musk mistaken in a filthy pit."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.E33",
+   "origins": [
+    "siree.E33"
+   ],
+   "focus": [
+    [
+     "sg.89.6X13",
+     "sg.89.TBUL"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji pictures a soul that has wandered from its Root and, fooled by what smells like musk, falls into a filthy pit — asking a person to notice how forgetting the Source changes what seems fragrant to them.",
+   "tension": "Being drawn step by step into something that looked glamorous or exciting, and only later seeing where it has led.",
+   "seeds": {
+    "child": "A new game at break looked like the most fun thing in the playground. After a week you realise it is mostly about chasing the smallest boy until he cries.",
+    "teen": "An online group that seemed edgy and clever now mostly shares cruel jokes about girls in your year. You've been in it for months and your own humour is changing.",
+    "young": "In a new city you reinvented yourself completely: new crowd, new nights out. Six months on you haven't called home in weeks or said a single evening prayer, and the glamour smells off.",
+    "adult": "A partnership that promised quick growth for your bakery turns out to depend on paying staff in cash below the legal wage. You are already in deep."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "stop",
+    "young": "act",
+    "adult": "stop"
+   },
+   "avoid": "Do not shame people for having been deceived or trapped; the salok diagnoses forgetting the Source, not the worth of the person. Do not make the rebirth line a threat. Do not equate all enjoyment with filth. Keep mundh as the Creator/Origin, not one's ethnic or family roots alone.",
+   "distinctFrom": "Read with Z7B (Guru Angad Dev Ji: the unbowed head, the body without longing) and pauri 65S (Guru Ram Das Ji: the Naam that quenches the mind's hunger) — E33 shows the false musk, the pauri offers the true satisfaction. 7BZ–F3Q describe temptation going tasteless after nectar; E33 is the earlier stage of being fooled by the scent."
+  }
+ ]
+}

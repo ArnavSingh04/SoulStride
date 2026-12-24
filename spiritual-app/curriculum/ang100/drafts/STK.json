@@ -1,0 +1,145 @@
+{
+ "group": "group.STK",
+ "read": "Guru Nanak Dev Ji speaks a stark self-inventory in the first person: greed is a dog, falsehood an outcast scavenger, cheating is eating carrion; slandering others is carrying their filth in one’s mouth, and anger is a fire and an outcast; indulgence and self-praise, “these are my deeds, O Creator”. The rahao addresses “Baabaa”: speak in a way that brings honour; the good are called good at the Lord’s door, while those of base deeds sit and weep. Stanza 2 lists the pleasures of gold, silver, companionship, perfume, horses, beds, palaces, sweets and meat, and asks in which heart the Name can dwell amid so many bodily pleasures. Stanza 3 returns to speech: words that bring honour are accepted, insipid or harsh words ruin; listen, foolish mind; those who please Him are good. The last stanza praises those in whose hearts He is absorbed, who have true wisdom, honour and wealth, and ends: without His glance, people stay absorbed in the gifts, not the Name.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+  "https://www.gurugranthdarpan.net/0015.html"
+ ],
+ "insights": [
+  {
+   "id": "STK.1",
+   "insight": "The harshest images (greed as a dog, falsehood, deceit as carrion, slander as filth in the mouth, anger as fire) are confessed as “my deeds”, not hurled at others.",
+   "evidence": [
+    "sg.15.96RT",
+    "sg.15.X0YP",
+    "sg.15.W6PF"
+   ],
+   "misunderstanding": "These are labels for judging other people, groups or castes.",
+   "change": "Name one’s own pattern honestly before naming anyone else’s.",
+   "lesson": "siree.4"
+  },
+  {
+   "id": "STK.2",
+   "insight": "Rahao: speak so that honour comes; at the Door the good are called good and those of base deeds sit and weep.",
+   "evidence": [
+    "sg.15.ASRM",
+    "sg.15.Y4YQ"
+   ],
+   "misunderstanding": "Honour means reputation, polish or clever speech.",
+   "change": "Choose words that would still stand if spoken before the One.",
+   "lesson": "siree.4"
+  },
+  {
+   "id": "STK.3",
+   "insight": "Amid so many bodily pleasures, gold, beds, palaces, sweets and meat, the shabad asks which heart has room for the Name.",
+   "evidence": [
+    "sg.15.54GX",
+    "sg.15.A6DW",
+    "sg.15.KYHU"
+   ],
+   "misunderstanding": "The stanza is a rulebook against particular foods, comforts or relationships.",
+   "change": "Notice when pleasures have filled every corner of attention.",
+   "lesson": "siree.4"
+  },
+  {
+   "id": "STK.4",
+   "insight": "Words that bring honour are accepted, while insipid and harsh words ruin the speaker; what pleases the One is the measure of goodness.",
+   "evidence": [
+    "sg.15.PY18",
+    "sg.15.TSQT",
+    "sg.15.F1NX"
+   ],
+   "misunderstanding": "Being blunt or witty is the same as being truthful.",
+   "change": "Pause before speaking to ask whether the words carry honour or only sting.",
+   "lesson": "siree.4"
+  },
+  {
+   "id": "STK.5",
+   "insight": "Wisdom, honour and wealth belong to those in whose heart the One is absorbed; without grace people are absorbed in the gifts rather than the Name.",
+   "evidence": [
+    "sg.15.KN6M",
+    "sg.15.NDEV",
+    "sg.15.SGMH"
+   ],
+   "misunderstanding": "Grace is arbitrary favouritism, so effort and speech do not matter.",
+   "change": "Notice when attention has moved from the Giver to the gifts.",
+   "lesson": "siree.4"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.15.2A5Q",
+   "to": "sg.15.2A5Q",
+   "role": "heading",
+   "lesson": "siree.4",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.15.96RT",
+   "to": "sg.15.Y4YQ",
+   "role": "focus",
+   "lesson": "siree.4",
+   "why": "The first-person inventory ending “these are my deeds” and the rahao on speech that brings honour: the core movement from confession to speech."
+  },
+  {
+   "from": "sg.15.54GX",
+   "to": "sg.15.KYHU",
+   "role": "support",
+   "lesson": "siree.4",
+   "why": "Catalogue of bodily pleasures ending in the question of where the Name can dwell."
+  },
+  {
+   "from": "sg.15.PY18",
+   "to": "sg.15.TSQT",
+   "role": "focus",
+   "lesson": "siree.4",
+   "why": "Second excerpt: accepted speech versus insipid, harsh speech, addressed to the foolish mind."
+  },
+  {
+   "from": "sg.15.F1NX",
+   "to": "sg.15.F1NX",
+   "role": "support",
+   "lesson": "siree.4",
+   "why": "“Those who please Him are good” sets the measure of goodness outside self-praise."
+  },
+  {
+   "from": "sg.15.KN6M",
+   "to": "sg.15.SGMH",
+   "role": "support",
+   "lesson": "siree.4",
+   "why": "Those holding the One within, and absorption in gifts rather than the Name without grace."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.4",
+   "origins": [
+    "siree.4"
+   ],
+   "focus": [
+    [
+     "sg.15.96RT",
+     "sg.15.X0YP",
+     "sg.15.W6PF",
+     "sg.15.ASRM",
+     "sg.15.Y4YQ"
+    ],
+    [
+     "sg.15.PY18",
+     "sg.15.TSQT"
+    ]
+   ],
+   "teaching": "It asks a person to turn the harshest words first on their own greed, lies, slander and anger, and then to speak only in ways that carry honour before the One.",
+   "tension": "It is easy to see dog-like greed or fiery anger in others and to speak cleverly about them, and hard to say “these are my deeds”.",
+   "seeds": {
+    "child": "Girl, 9. Your brother ate the last paratha and you yelled “Greedy pig!” At the next meal you realise you’ve hidden the biggest one under your own roti. [Decision · notice: her own greed before naming her brother’s]",
+    "teen": "Boy, 17. You’ve become the debate club’s star by making opponents look stupid. After a round, the girl you rebutted is in tears in the corridor while your teammates quote your best put-down. [Decision · stop: the put-down style before the next round]",
+    "young": "Woman, 28. You leave a sarcastic note in your team’s office kitchen about people who never wash up. That evening you find two of your own mugs growing mould behind the kettle. [Decision · notice: her own mugs before the next note]",
+    "adult": "Man, 45. You leave your elderly father an irritated voicemail about a missed appointment. Playing it back by accident, you hear the tone you swore you would never use with him. [Decision · act: how to call his father back]"
+   },
+   "avoid": "The opening uses caste-derived terms of its time (“choohrraa”, “chanddaal”) as metaphors for inner vices; never reproduce them as labels for people or communities, explain them only in optional notes, and flag the passage for scholarly and sensitivity review. Do not turn stanza 2 into rules on diet, sexuality or wealth. Do not reduce “pat” to politeness or tone-policing: it is honour at the Lord’s door. Do not read “nadree baahare” as permanent exclusion.",
+   "distinctFrom": "9YX’s second lesson is about whom we stand beside; STK is self-confession and speech. KPT (next) contrasts false and true intoxication; MDE lists foods, clothes and rides that harm body and mind. STK’s distinct move is turning the harshest names on oneself and tying honour to speech."
+  }
+ ]
+}

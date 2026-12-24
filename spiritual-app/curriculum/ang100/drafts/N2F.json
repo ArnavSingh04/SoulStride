@@ -1,0 +1,139 @@
+{
+ "group": "group.N2F",
+ "read": "Guru Nanak Dev Ji begins at a deathbed: when the soul departs, the empty body is frightening; the burning fire goes out and no smoke rises; the five senses, which were absorbed in duality, are left helpless and grieve. The rahao: foolish one, remember the Lord and cherish His virtues; ego, possessiveness and enticement have robbed the whole world through pride. Stanza 2: those who forget the Name and cling to other pursuits are torn by duality and consumed, with the fire of craving inside; those the Guru protects come through, others are robbed by the cheat of worldly entanglement. Stanza 3 describes another kind of death, of the Guru-facing person while living (Sahib Singh’s reading): attachment dies, hostility and strife die, the frantic striving tires out, and ego, possessiveness, maya and anger die; truth is found by grace and the Guru-facing one keeps the mind restrained. Stanza 4: through truthful deeds one meets the True One, holding the Guru’s teaching close; such a person is not born and does not die, does not come or go; Nanak, they are honoured at the door and robed in the court.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+  "https://www.gurugranthdarpan.net/0019.html"
+ ],
+ "insights": [
+  {
+   "id": "N2F.1",
+   "insight": "The empty body and the extinguished fire make mortality concrete; the senses that were absorbed elsewhere are left helpless.",
+   "evidence": [
+    "sg.19.5JVK",
+    "sg.19.GK44",
+    "sg.19.WW6X"
+   ],
+   "misunderstanding": "The image is meant to frighten people into belief.",
+   "change": "Let the plain fact of death put everyday quarrels and possessions into proportion.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.2",
+   "insight": "Rahao: ego, possessiveness and enticement rob the whole world; remembering the One and cherishing virtue is the alternative.",
+   "evidence": [
+    "sg.19.FEN9",
+    "sg.19.S256"
+   ],
+   "misunderstanding": "Possessiveness only robs greedy people.",
+   "change": "Notice where “I” and “mine” are quietly robbing one’s peace.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.3",
+   "insight": "A different death is offered while living: attachment, hostility, frantic striving, ego, possessiveness and anger die, by grace and the Guru’s restraint.",
+   "evidence": [
+    "sg.19.MP2Q",
+    "sg.19.B3G4",
+    "sg.19.AGS1"
+   ],
+   "misunderstanding": "Stanza 3 only describes the moment of physical death, or demands killing all love.",
+   "change": "Let a grudge or a “mine” die now rather than wait for death to end it.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.4",
+   "insight": "Forgetting the Name and clinging to other pursuits leaves a fire of craving burning inside the living; the Guru protects.",
+   "evidence": [
+    "sg.19.QH95",
+    "sg.19.3R7C",
+    "sg.19.MMYT"
+   ],
+   "misunderstanding": "Working and having responsibilities is the problem.",
+   "change": "Distinguish duties from the inner fire that drives them.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.5",
+   "insight": "One who lives truthfully with the Guru’s teaching is free of coming and going and honoured at the door.",
+   "evidence": [
+    "sg.19.N874",
+    "sg.19.LTFJ",
+    "sg.19.85F7"
+   ],
+   "misunderstanding": "Freedom from birth and death is a reward for ritual performance.",
+   "change": "Treat truthful living as the way through, rather than fear.",
+   "lesson": "siree.14"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.19.EDTC",
+   "to": "sg.19.EDTC",
+   "role": "heading",
+   "lesson": "siree.14",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.19.5JVK",
+   "to": "sg.19.S256",
+   "role": "focus",
+   "lesson": "siree.14",
+   "why": "The empty, frightening body and extinguished fire, the senses left helpless, then the rahao on ego and possessiveness robbing the world."
+  },
+  {
+   "from": "sg.19.QH95",
+   "to": "sg.19.MMYT",
+   "role": "support",
+   "lesson": "siree.14",
+   "why": "The living fire of craving in those who forget the Name; the Guru protects, others are robbed by entanglement."
+  },
+  {
+   "from": "sg.19.MP2Q",
+   "to": "sg.19.AGS1",
+   "role": "focus",
+   "lesson": "siree.14",
+   "why": "The second death, of attachment, enmity, striving, ego, possessiveness and anger, by grace and the Guru’s restraint."
+  },
+  {
+   "from": "sg.19.N874",
+   "to": "sg.19.85F7",
+   "role": "support",
+   "lesson": "siree.14",
+   "why": "Truthful deeds and the Guru’s teaching end coming and going; honour at the door."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.14",
+   "origins": [
+    "siree.14"
+   ],
+   "focus": [
+    [
+     "sg.19.5JVK",
+     "sg.19.GK44",
+     "sg.19.WW6X",
+     "sg.19.FEN9",
+     "sg.19.S256"
+    ],
+    [
+     "sg.19.MP2Q",
+     "sg.19.B3G4",
+     "sg.19.AGS1"
+    ]
+   ],
+   "teaching": "It asks a person to let the fact of death show what “I” and “mine” are worth, and to let enmity, possessiveness and frantic striving die now, by grace and the Guru’s teaching, rather than wait for the body’s end.",
+   "tension": "We spend our energy guarding what is ours and nursing quarrels, as if the fire in us would never go out.",
+   "seeds": {
+    "child": "Girl, 8. Your goldfish died this morning. Yesterday you and your sister had a shouting match about whose fish it really was, and now you are both looking at the empty bowl. [Decision · let go: whose fish it was]",
+    "teen": "Boy, 15. You and your former best friend have not spoken for months over a borrowed hoodie. A boy from your year died in a road accident, and at the vigil she is standing two people away. [Decision · act: whether to speak to her at the vigil]",
+    "young": "Woman, 24. As a newly qualified nurse you help care for a patient after she dies. Back in the staff room everyone is arguing about the Christmas rota, and you feel your own grudge about it rising. [Decision · let go: the rota grudge]",
+    "adult": "Man, 57. For three years you have fought your neighbour over a fence line. Tonight an ambulance takes him away after a heart attack, and his wife is standing alone in the driveway. [Decision · act: what to do for the neighbour’s wife]"
+   },
+   "avoid": "Handle the death imagery with tenderness: no fear tactics, no claims about what happens to a particular person after death, and never score grief. Stanza 3 is read here (with Sahib Singh) as the ego dying while living; mention the reading and do not turn it into “kill all love”, since loving family is not the problem. Do not make “dhandhaa” a rejection of work. Keep child seeds gentle; a pet’s death, not a person’s.",
+   "distinctFrom": "9YX notes that nothing goes with us; KPT warns against forgetting death through intoxication. N2F’s distinct move sets the body’s death beside a second death, of ego, enmity and possessiveness, which can happen now."
+  }
+ ]
+}

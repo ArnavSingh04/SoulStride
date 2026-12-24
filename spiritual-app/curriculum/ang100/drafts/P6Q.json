@@ -1,0 +1,160 @@
+{
+  "group": "group.P6Q",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, Ghar 2, ashtapadi 17, the last of his Siree Raag ashtapadis, built on the word mukaam (a permanent station, an abode). Stanza 1: one makes a dwelling and sits at home, yet the worry of leaving is always there; a dwelling could be called permanent only if its people stayed for ever. The rahao: what permanence does the world have? Make faith (sidak) and good conduct (karanee) your provisions (kharach) for the road, and stay attached to the Name. Stanzas 2–4: the yogi takes his seat, the mullah his station, pandits expound their books and siddhas sit in the shrines of the gods; gods, adepts, celestial musicians, sages, sheikhs, pirs and commanders have all set out one after another, and others too will go; sultans, khans, kings and nobles have departed; in an hour or a moment one must go, heart, understand, you too will arrive there. Stanzas 5–6: this is said in words, but rarely understood; Nanak prays to the One in water, land and sky; Allah, unseen, beyond reach, all-powerful Creator and generous; the whole world comes and goes, the Merciful alone is permanent. Stanzas 7–8: permanent is the One on whose head no fate is written; sky and earth will pass, the One alone remains; the sun by day and the moon by night pass, the countless stars vanish; Nanak speaks the truth: the One alone is permanent. A closing line records “seventeen ashtapadis of the First Mahalla”.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=64",
+    "https://www.gurugranthdarpan.net/0064.html"
+  ],
+  "insights": [
+    {
+      "id": "P6Q.1",
+      "insight": "Since nothing here is a permanent station, the rahao says what to pack: faith and good conduct as provisions for the road, and constant attachment to the Name.",
+      "evidence": [
+        "sg.64.UXHX",
+        "sg.64.AGKE"
+      ],
+      "misunderstanding": "That one should not build a home or a life because nothing lasts.",
+      "change": "A person can ask what they are packing for the journey, alongside what they are building.",
+      "lesson": "siree.P6Q"
+    },
+    {
+      "id": "P6Q.2",
+      "insight": "Even when settled at home, the worry of leaving is there; a dwelling is permanent only if its people stay for ever.",
+      "evidence": [
+        "sg.64.XS09",
+        "sg.64.P1JY"
+      ],
+      "misunderstanding": "That this worry should be suppressed.",
+      "change": "A person can let the background worry about change point to what lasts.",
+      "lesson": "siree.P6Q"
+    },
+    {
+      "id": "P6Q.3",
+      "insight": "Even the seats of the holy, the yogi’s, the mullah’s, the pandit’s, are not permanent; the great of every tradition have moved on.",
+      "evidence": [
+        "sg.64.THC4",
+        "sg.64.NK97",
+        "sg.64.KJVZ",
+        "sg.64.7Q8D"
+      ],
+      "misunderstanding": "That religious roles are mocked.",
+      "change": "A person can hold even a spiritual position lightly.",
+      "lesson": "siree.P6Q"
+    },
+    {
+      "id": "P6Q.4",
+      "insight": "Sultans and nobles have gone; heart, understand that you too will arrive there in an hour or a moment.",
+      "evidence": [
+        "sg.64.GP6M",
+        "sg.64.2A2T"
+      ],
+      "misunderstanding": "That this is meant to frighten.",
+      "change": "A person can let their own impermanence sober them gently.",
+      "lesson": "siree.P6Q"
+    },
+    {
+      "id": "P6Q.5",
+      "insight": "Only the Merciful, beyond written fate, is permanent; sky, earth, sun, moon and stars pass.",
+      "evidence": [
+        "sg.64.LLT6",
+        "sg.64.HR4Z",
+        "sg.64.5E2W",
+        "sg.64.J70E",
+        "sg.64.2S1L",
+        "sg.64.SJC2"
+      ],
+      "misunderstanding": "That creation is worthless.",
+      "change": "A person can rest their deepest trust in the One who remains.",
+      "lesson": "siree.P6Q"
+    },
+    {
+      "id": "P6Q.6",
+      "insight": "This is often said and rarely understood; the speaker turns it into prayer to the One everywhere.",
+      "evidence": [
+        "sg.64.HMUD",
+        "sg.64.M6YX"
+      ],
+      "misunderstanding": "That knowing the idea is enough.",
+      "change": "A person can turn a familiar truth into prayer.",
+      "lesson": "siree.P6Q"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.64.MUXT",
+      "to": "sg.64.MUXT",
+      "role": "heading",
+      "lesson": "siree.P6Q",
+      "why": "Raag, Mahalla 1 and Ghar 2 heading."
+    },
+    {
+      "from": "sg.64.XS09",
+      "to": "sg.64.AGKE",
+      "role": "focus",
+      "lesson": "siree.P6Q",
+      "why": "Settled at home yet worried about leaving; permanent only if its people stay; rahao: no permanence, pack faith and good conduct, stay with the Name."
+    },
+    {
+      "from": "sg.64.THC4",
+      "to": "sg.64.7Q8D",
+      "role": "support",
+      "lesson": "siree.P6Q",
+      "why": "Yogi, mullah, pandit and siddha in their seats; gods, sages and pirs all set out: even holy stations pass."
+    },
+    {
+      "from": "sg.64.GP6M",
+      "to": "sg.64.2A2T",
+      "role": "support",
+      "lesson": "siree.P6Q",
+      "why": "Sultans and nobles departed; heart, you too will arrive there: personalises the theme gently."
+    },
+    {
+      "from": "sg.64.HMUD",
+      "to": "sg.64.M6YX",
+      "role": "context",
+      "lesson": "siree.P6Q",
+      "why": "Said in words but rarely understood; Nanak prays to the One everywhere: read in place."
+    },
+    {
+      "from": "sg.64.LLT6",
+      "to": "sg.64.SJC2",
+      "role": "support",
+      "lesson": "siree.P6Q",
+      "why": "Allah beyond reach, the Merciful alone permanent; sky, earth, sun, moon and stars pass; the One remains."
+    },
+    {
+      "from": "sg.64.3UFU",
+      "to": "sg.64.3UFU",
+      "role": "heading",
+      "lesson": "siree.P6Q",
+      "why": "Editorial count “seventeen ashtapadis of the First Mahalla” closing the series; numbering only."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.P6Q",
+      "origins": [
+        "siree.P6Q"
+      ],
+      "focus": [
+        [
+          "sg.64.XS09",
+          "sg.64.P1JY",
+          "sg.64.UXHX",
+          "sg.64.AGKE"
+        ]
+      ],
+      "teaching": "Nowhere here is a permanent station, not even a holy seat; pack faith and good conduct as provisions for the road, and stay attached to the Name.",
+      "tension": "Building as if we will stay, and rarely asking what we are actually carrying with us when everything changes.",
+      "seeds": {
+        "child": "Your family moves with your mum’s army postings every two years. Packing again, you can fit three toys in your box, and you wonder what you take with you that does not fit in a box. [Decision: how to read the situation. Protagonist: a boy.]",
+        "teen": "Your family is emigrating to Canada next summer. You are agonising over which clothes fit in one suitcase, and no one has asked about the Gurbani habit nobody will remind you of over there. [Decision: what to put first. Protagonist: a teenage girl.]",
+        "young": "You told everyone your start-up was “forever”. The acquisition offer has arrived, and the founder’s seat you thought was yours will be gone in a month. [Decision: what to let go of. Protagonist: a young man.]",
+        "adult": "Helping your elderly mother move into a care home, you sort sixty years of her things into keep and give away. She asks only that her gutka and her prayer shawl come with her. [Decision: what to do. Protagonist: a woman.]"
+      },
+      "avoid": "Do not suggest that building homes, careers or institutions is pointless; the rahao is about provisions, not abandonment. Do not mock the yogi, mullah or pandit; the point is that every station passes. Keep impermanence gentle and never threatening. Line 20 is an editorial count, not part of the teaching.",
+      "distinctFrom": "0T7 is the herdsman’s pride in a borrowed pasture; LDR is titles and the soot-room; GY8 follows the four watches of a single life. P6Q is the missing permanent station and the provisions of sidak, karanee and the Name."
+    }
+  ]
+}

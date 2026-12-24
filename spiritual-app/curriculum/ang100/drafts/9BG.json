@@ -1,0 +1,210 @@
+{
+  "group": "group.9BG",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 2, entirely in the bride idiom. Stanza 1: all are brides of the one Spouse and all adorn themselves, but those who come to be counted and admired find the scarlet dress a corruption; love is not won by pretence, and false gloss ends in disgrace. The rahao: Hari, this is how the bride enjoys her Spouse: those who please You are the happy brides, and You adorn them by Your grace. Stanzas 2–4: adorned by the Guru’s Word, body and mind are with the Spouse; with joined hands she stands waiting and offers true prayer; dyed in love and dwelling in reverence, she is called the Beloved’s handmaiden; true love does not break; merged in the True Guru she is never bereft, for the Spouse is ever new and never dies. Stanzas 5–6 list the true adornment: truth dresses her hair, love is her clothing and ornament, remembrance her sandalwood, the tenth gate her temple, the Word her lamp and the Name her necklace; love is the jewel on her forehead. Stanzas 7–8 turn to sleep: in the dark night, how will the asleep one pass it without the Spouse? Youth passes in vain without union. The Spouse is on the bed and the bride sleeps unaware: “I am asleep, my Beloved is awake; whom shall I ask?” The True Guru unites her; she dwells in reverence, with love as her companion.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=53",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=54",
+    "https://www.gurugranthdarpan.net/0053.html",
+    "https://www.gurugranthdarpan.net/0054.html"
+  ],
+  "insights": [
+    {
+      "id": "9BG.1",
+      "insight": "Adornment put on to be counted and admired is a corruption of the bride’s finery; love is not won by pretence.",
+      "evidence": [
+        "sg.53.6B81",
+        "sg.54.FZZ5",
+        "sg.54.25Q1"
+      ],
+      "misunderstanding": "That beauty, clothing or effort in worship is itself wrong.",
+      "change": "A person can notice when their devotion or goodness is dressed for an audience and turn it toward the Beloved.",
+      "lesson": "siree.9BG"
+    },
+    {
+      "id": "9BG.2",
+      "insight": "The rahao locates beauty in being pleasing to the Beloved, and says the Beloved adorns by grace.",
+      "evidence": [
+        "sg.54.MZD4",
+        "sg.54.3PCU"
+      ],
+      "misunderstanding": "That pleasing the Beloved is a performance we must perfect.",
+      "change": "A person can rest in being adorned by grace rather than anxious self-presentation.",
+      "lesson": "siree.9BG"
+    },
+    {
+      "id": "9BG.3",
+      "insight": "True adornment is inner: truth for the hair, love for clothing, remembrance as sandalwood, the Word as lamp and the Name as necklace.",
+      "evidence": [
+        "sg.54.LENG",
+        "sg.54.75K8",
+        "sg.54.5KYJ"
+      ],
+      "misunderstanding": "That outer appearance must be neglected to be spiritual.",
+      "change": "A person can ask what they are actually “wearing” inside when they show up to pray or to serve.",
+      "lesson": "siree.9BG"
+    },
+    {
+      "id": "9BG.4",
+      "insight": "Adorned by the Word, the bride stands with joined hands in true prayer; love that is true does not break.",
+      "evidence": [
+        "sg.54.HA0K",
+        "sg.54.2RZ9",
+        "sg.54.XKQW",
+        "sg.54.AG9L",
+        "sg.54.VRYQ",
+        "sg.54.0M50"
+      ],
+      "misunderstanding": "That the posture is what matters.",
+      "change": "A person can let prayer be sincere rather than displayed.",
+      "lesson": "siree.9BG"
+    },
+    {
+      "id": "9BG.5",
+      "insight": "Merged in the Guru, the bride is never bereft, because the Spouse is ever new and never dies.",
+      "evidence": [
+        "sg.54.USLC",
+        "sg.54.4Q5J",
+        "sg.54.YC1Y"
+      ],
+      "misunderstanding": "That this speaks about human widowhood or the status of widows.",
+      "change": "A person can rest some security in a relationship with the One that does not end.",
+      "lesson": "siree.9BG"
+    },
+    {
+      "id": "9BG.6",
+      "insight": "The Beloved lies on the same bed while the bride sleeps unaware; what is missing is wakefulness, not presence, and the Guru brings the meeting.",
+      "evidence": [
+        "sg.54.G02K",
+        "sg.54.0SM7",
+        "sg.54.39BK"
+      ],
+      "misunderstanding": "That the Divine is far away and must be found by travel or effort, or that the bride is to blame for her sleep.",
+      "change": "A person can stop waiting for the Divine to come near and practise noticing a presence already here.",
+      "lesson": "siree.9BG.awake"
+    },
+    {
+      "id": "9BG.7",
+      "insight": "The dark night spent asleep without the Spouse, and youth passing without union, give the stakes of unawareness.",
+      "evidence": [
+        "sg.54.HXMX",
+        "sg.54.G7VE",
+        "sg.54.BVC6"
+      ],
+      "misunderstanding": "That these lines condemn the body or youth.",
+      "change": "A person can treat present time as the time for attention.",
+      "lesson": "siree.9BG.awake"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.53.U7S9",
+      "to": "sg.53.U7S9",
+      "role": "heading",
+      "lesson": "siree.9BG",
+      "why": "“Mahalla 1” continuing the ashtapadi series."
+    },
+    {
+      "from": "sg.53.6B81",
+      "to": "sg.54.3PCU",
+      "role": "focus",
+      "lesson": "siree.9BG",
+      "why": "All brides adorn; finery worn to be counted is corruption; pretence wins no love; rahao: those who please You are adorned by grace."
+    },
+    {
+      "from": "sg.54.HA0K",
+      "to": "sg.54.0M50",
+      "role": "support",
+      "lesson": "siree.9BG",
+      "why": "Adorned by the Word, palms joined in true prayer, dyed in love, true love unbroken: the positive picture beside the false finery."
+    },
+    {
+      "from": "sg.54.USLC",
+      "to": "sg.54.YC1Y",
+      "role": "context",
+      "lesson": "siree.9BG",
+      "why": "Never bereft when merged in the Guru; the ever-new Spouse who never dies: read in place, not applied to human widowhood."
+    },
+    {
+      "from": "sg.54.LENG",
+      "to": "sg.54.5KYJ",
+      "role": "focus",
+      "lesson": "siree.9BG",
+      "why": "Truth, love, remembrance, the Word as lamp, the Name as necklace: the true adornment that answers stanza 1."
+    },
+    {
+      "from": "sg.54.FCP9",
+      "to": "sg.54.9MNX",
+      "role": "support",
+      "lesson": "siree.9BG",
+      "why": "Love as the jewel on her forehead; she knows no other: completes the picture of inner beauty."
+    },
+    {
+      "from": "sg.54.HXMX",
+      "to": "sg.54.BVC6",
+      "role": "support",
+      "lesson": "siree.9BG.awake",
+      "why": "The dark night asleep without the Spouse; youth passing without union: the stakes for the closing image."
+    },
+    {
+      "from": "sg.54.G02K",
+      "to": "sg.54.39BK",
+      "role": "focus",
+      "lesson": "siree.9BG.awake",
+      "why": "The Spouse on the bed while the bride sleeps unaware; “I sleep, my Beloved is awake, whom shall I ask?”; the Guru unites."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.9BG",
+      "origins": [
+        "siree.9BG"
+      ],
+      "focus": [
+        [
+          "sg.53.6B81",
+          "sg.54.FZZ5",
+          "sg.54.25Q1",
+          "sg.54.MZD4",
+          "sg.54.3PCU"
+        ],
+        [
+          "sg.54.LENG",
+          "sg.54.75K8",
+          "sg.54.5KYJ"
+        ]
+      ],
+      "teaching": "Stop dressing devotion for an audience; the adornment that wins love is truth, love, remembrance and the Name, given by grace.",
+      "tension": "Wanting our goodness, faith or appearance to be noticed and counted, and the hollowness when it becomes performance.",
+      "seeds": {
+        "child": "For the school assembly you practised your shabad so everyone would clap, and you are upset that Dad filmed your sister’s part and not yours. [Decision: what to let go of. Protagonist: a boy.]",
+        "teen": "You post a photo of yourself doing sewa at the langar every Sunday. This week you catch yourself rearranging the pots for a better shot. [Decision: what to stop doing. Protagonist: a teenage girl.]",
+        "young": "Your new partner’s family are devout, and before visiting you have been learning which Gurbani lines to quote so you seem spiritual. [Decision: what to stop doing. Protagonist: a young man.]",
+        "adult": "Before the gurdwara’s anniversary you buy a new suit and rehearse your speech for days, and realise you have not prayed once in that time. [Decision: what to put first. Protagonist: a woman.]"
+      },
+      "avoid": "Do not condemn clothes, beauty or care in preparation; the shabad faults finery worn to be counted. Keep the bride imagery as the soul’s love for the Divine, not instructions about women or marriage. Do not apply “never bereft” to widows.",
+      "distinctFrom": "4CR (Ang 58) is the bride adorned while the Spouse is absent and the self-willed mind dying within; 22S (Ang 55) is the bride whose falseness of mind and tongue blocks union. 9BG contrasts finery for display with the inner adornment of truth, love and the Name."
+    },
+    {
+      "id": "siree.9BG.awake",
+      "origins": [],
+      "focus": [
+        [
+          "sg.54.G02K",
+          "sg.54.0SM7",
+          "sg.54.39BK"
+        ]
+      ],
+      "teaching": "The Beloved is already near and awake; what is missing is our wakefulness, and the honest question “whom shall I ask?” leads to the Guru who unites.",
+      "tension": "Feeling that the Divine is far away and waiting for some future moment, while presence is missed through inattention.",
+      "seeds": {
+        "child": "On a long car ride you sulk that Dad never plays with you, then realise he has been asking you to sing along for twenty minutes and you had your headphones on. [Decision: what to notice. Protagonist: a girl.]",
+        "teen": "You tell a friend that you “never feel anything” at the gurdwara. You have spent every Sunday diwan this term on your phone at the back of the hall. [Decision: what to do. Protagonist: a teenage boy.]",
+        "young": "Night after night you fall asleep to a podcast so the flat is never quiet. One night the wifi drops, and in the silence you notice how long it has been since you simply sat with Waheguru. [Decision: what to do. Protagonist: a young woman.]",
+        "adult": "In the corridor outside your husband’s operation you find yourself speaking to Waheguru for the first time in months, and wonder why you thought the One was only there in emergencies. [Decision: how to read the situation. Protagonist: a woman.]"
+      },
+      "avoid": "Do not blame or shame the sleeper; the speaker owns the sleep and asks for help. Do not make the hospital seed a promise about outcomes. Keep “bed” and union imagery spiritual and dignified. Avoid implying the Divine is found only by travel or special experiences.",
+      "distinctFrom": "LA0 (Ang 56) is the merchant searching every direction for goods kept at home; N2K (Ang 60) is the bride wandering far in confusion. 9BG.awake is presence missed through sleep: the Beloved beside us, awake."
+    }
+  ]
+}

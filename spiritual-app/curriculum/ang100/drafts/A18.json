@@ -1,0 +1,93 @@
+{
+ "group": "group.A18",
+ "read": "Pauri 3 of the Siree Raag Vaar, by Guru Ram Das Ji. You Yourself fashioned the earth, with the sun and moon as its two lamps; You built fourteen market-stalls (the worlds) where trade is carried on. Hari gives profit to those who become Gurmukh; death's messenger does not touch those who drink the true nectar. They themselves are released along with their families, and following them the whole world is released. Follows the saloks VEE (Guru Nanak Dev Ji) and 09B (Guru Angad Dev Ji).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "A18.1",
+   "insight": "The world is a marketplace lit by sun and moon and built for trade; the profit Hari gives is to those who become Gurmukh.",
+   "evidence": [
+    "sg.83.AQYR",
+    "sg.83.8WJC",
+    "sg.83.6JPH"
+   ],
+   "misunderstanding": "That worldly trade is condemned, or that 'profit' means material gain.",
+   "change": "A person asks what they are really trading for in the marketplace of their days.",
+   "lesson": "siree.A18"
+  },
+  {
+   "id": "A18.2",
+   "insight": "Those who drink the nectar are not gripped by death's fear, and their release reaches their families and those who follow them — one life turned to the Guru affects many.",
+   "evidence": [
+    "sg.83.9329",
+    "sg.83.9UX3"
+   ],
+   "misunderstanding": "That anyone's salvation is guaranteed by a relative, or that inner life is purely private.",
+   "change": "A person sees that their remembrance and conduct shape the people around them.",
+   "lesson": "siree.A18"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.BL5A",
+   "to": "sg.83.BL5A",
+   "role": "heading",
+   "lesson": "siree.A18",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.83.AQYR",
+   "to": "sg.83.6JPH",
+   "role": "support",
+   "lesson": "siree.A18",
+   "why": "Earth with sun and moon as lamps, fourteen market-stalls, profit given to Gurmukhs (A18.1) — the frame for the focus."
+  },
+  {
+   "from": "sg.83.9329",
+   "to": "sg.83.9UX3",
+   "role": "focus",
+   "lesson": "siree.A18",
+   "why": "Death does not grip those who drink nectar; they are freed with their families and the world follows (A18.2) — the pauri's distinctive turn."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.A18",
+   "origins": [
+    "siree.A18"
+   ],
+   "focus": [
+    [
+     "sg.83.9329",
+     "sg.83.9UX3"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji pictures the world as a lamp-lit marketplace where the Gurmukh earns the true profit, and says such a person's freedom reaches their family and all who follow — so inner life is never only private.",
+   "tension": "Treating spiritual life as a private hobby, or doubting that one person's steadiness could matter to anyone else.",
+   "seeds": {
+    "child": "You started saying a short prayer before sleep on your own. Tonight your little brother kneels beside you and copies every word.",
+    "teen": "You stopped joining in when your group mocks teachers online. Two weeks later another friend quietly does the same.",
+    "young": "In your student hall's cramped kitchen you began cooking a big pot of dal every Sunday for whoever turns up. The corridor feels different, and someone asks why you bother when nobody pays you back.",
+    "adult": "During your father's long illness, your quiet morning remembrance is the only steady thing in a family of shouting siblings — and you wonder if it does anything at all."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "interpret"
+   },
+   "avoid": "Do not promise that a family is saved because one member is devout, or that drinking nectar prevents physical death. Do not condemn trade or work; the marketplace is the Creator's. Avoid making the learner responsible for others' spiritual state.",
+   "distinctFrom": "Read with VEE (caste and self-praise are futile) and 09B (the self laid down before the Beloved): having removed false claims and the ego's terms, the pauri shows the real profit and its reach to others. VWL.trade is about a servant's posture as a trader; A18 is about the ripple from one Gurmukh to family and world."
+  }
+ ]
+}

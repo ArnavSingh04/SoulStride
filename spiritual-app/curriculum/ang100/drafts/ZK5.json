@@ -1,0 +1,120 @@
+{
+ "group": "group.ZK5",
+ "read": "Guru Arjan Dev Ji, Maajh, the story of a search in four stanzas. Stanza 1: searching and searching, longing for the Lord's darshan, I explored forest after forest in every way; my Hari is beyond qualities and within them — is there anyone who will come and unite me with Him? Stanza 2: studying the six philosophical systems and speaking wisdom, worship, forehead marks, pilgrimage baths, yogic cleansing practices and the eighty-four postures — peace does not come in any of these. Stanza 3: years of chanting and austerity, travelling and wandering the earth — still not a moment's peace in the heart, and the yogi gets up and runs off again and again. Stanza 4: by grace the Lord has united me with the holy one; my mind and body are cooled and I have found patience; the Imperishable Lord dwells within the heart, and Nanak sings songs of joy to Hari.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "ZK5.1",
+   "insight": "Scholarship, ritual marks, pilgrimage, yogic technique, years of austerity and endless travel do not bring a moment's peace by themselves; the seeker keeps getting up to run again.",
+   "evidence": [
+    "sg.98.PWJJ",
+    "sg.98.DQGS",
+    "sg.98.UUKT",
+    "sg.98.L5MW",
+    "sg.98.LLEV",
+    "sg.98.JY74"
+   ],
+   "misunderstanding": "That all study, discipline or practice is worthless, or that the shabad mocks other traditions.",
+   "change": "A person notices when they are collecting methods and asks what they are really seeking.",
+   "lesson": "maajh.ZK5"
+  },
+  {
+   "id": "ZK5.2",
+   "insight": "Grace unites the seeker with the holy one, and then mind and body are cooled and patience comes; the Imperishable is found dwelling within.",
+   "evidence": [
+    "sg.98.K2MT",
+    "sg.98.8JG4",
+    "sg.98.S6UR"
+   ],
+   "misunderstanding": "That meeting a particular person automatically ends all struggle.",
+   "change": "The seeker shifts from technique to company and grace.",
+   "lesson": "maajh.ZK5"
+  },
+  {
+   "id": "ZK5.3",
+   "insight": "The Lord is both beyond qualities and present in them (nirgun, sargun); the honest question is 'who will unite me?'",
+   "evidence": [
+    "sg.98.YZT4",
+    "sg.98.J1WD",
+    "sg.98.RGGD"
+   ],
+   "misunderstanding": "Treating nirgun/sargun as a puzzle to solve before one can seek.",
+   "change": "Searching becomes a prayer for help rather than a project.",
+   "lesson": "maajh.ZK5"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.VC8H",
+   "to": "sg.98.VC8H",
+   "role": "heading",
+   "lesson": "maajh.ZK5",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.YZT4",
+   "to": "sg.98.RGGD",
+   "role": "support",
+   "lesson": "maajh.ZK5",
+   "why": "Stanza 1: searching forest after forest, the nirgun–sargun Lord, 'who will unite me?' (ZK5.3) — the longing behind the methods."
+  },
+  {
+   "from": "sg.98.PWJJ",
+   "to": "sg.98.JY74",
+   "role": "focus",
+   "lesson": "maajh.ZK5",
+   "why": "Stanzas 2–3: six systems, worship, marks, pilgrimage, yogic cleansing and postures, years of austerity and wandering — no peace, the yogi runs again (ZK5.1)."
+  },
+  {
+   "from": "sg.98.K2MT",
+   "to": "sg.98.S6UR",
+   "role": "support",
+   "lesson": "maajh.ZK5",
+   "why": "Stanza 4: by grace the holy one is met; mind and body cooled, patience, the Imperishable within (ZK5.2) — the turn the lesson must reach."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.ZK5",
+   "origins": [
+    "maajh.ZK5"
+   ],
+   "focus": [
+    [
+     "sg.98.PWJJ",
+     "sg.98.DQGS",
+     "sg.98.UUKT",
+     "sg.98.L5MW",
+     "sg.98.LLEV",
+     "sg.98.JY74"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji lists the clever and heroic ways of seeking — learning, ritual, technique, austerity, travel — and admits none gave a moment's peace until grace brought the company of the holy, asking a person to notice when they are collecting methods instead of being met.",
+   "tension": "Trying one technique after another to quiet a restless heart, and getting up to run again when each one fails.",
+   "seeds": {
+    "child": "The night before the school trip you try every trick to fall asleep — counting sheep, warm milk, a new night-light — and still lie wide awake. Then your mum comes and just sits on the edge of the bed.",
+    "teen": "You can quote six translations of Japji Sahib and win every RE debate about it. When your parents argue downstairs, none of it makes you any calmer.",
+    "young": "This year you've visited three famous holy sites in three countries and posted from each. On the flight home you realise nothing inside has changed.",
+    "adult": "At fifty you've done juice cleanses, a yoga teacher-training and a silent retreat in the hills, and your mind still races. A neighbour from the gurdwara asks you to simply come and sit in the evening sangat."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "act"
+   },
+   "avoid": "Do not mock yoga, scholarship, pilgrimage or other traditions, or imply that Sikh study and discipline are useless; the point is that methods without grace and holy company do not bring peace. Do not promise that sangat instantly cures restlessness. Keep the final stanza's grace ('kar kirapaa') central so the lesson is not 'try harder at a better method'.",
+   "distinctFrom": "MSF (two before) is the contemplative state of arrival and rest; ZK5 is the search that preceded it and the failure of outward methods. LZR (Siree) says ritual cannot replace loving devotion in one stanza; ZK5 makes the exhausting search its whole subject and ends in cooling and patience. 8T6 (next) insists the unreachable One is known through the Guru."
+  }
+ ]
+}

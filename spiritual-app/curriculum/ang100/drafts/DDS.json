@@ -1,0 +1,215 @@
+{
+  "group": "group.DDS",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, ashtapadi 1 of his series (nine stanzas, 1|26 in the count). The composition is built as a mirror. Stanzas 1–4 picture people with no support: one in extreme trouble whom no one shelters, with enemies closing in and even kin running away, every hope gone; one weak, hungry and unclothed, without a coin or a comforter, whose affairs come to nothing; one crushed by worry and illness, tangled in household joys and sorrows, roaming without rest; one ruled by desire, anger, attachment and greed, guilty of the four grave wrongs, called a demon fit to be destroyed, who never listened to scripture, song or poetry. Each stanza ends: if the Supreme Lord comes to mind, the hot wind does not touch, an enduring kingdom is gained, body and mind are cooled, one crosses in a moment of remembrance. The rahao: the Master is the strength of those without strength (saahib nitaaniaa kaa taan); the One neither comes nor goes, is ever steady, known through the Guru’s Word. Stanzas 5–8 picture people with every support: one who knows the Shastras, Simritis and four Vedas by heart, practises austerity, yoga and pilgrimage and doubles the prescribed rites; one with kingdom, estates, office, pleasures, lovely gardens and unchallenged command; one rich, upright, respected, close to parents, children, siblings and friends, attended by armed retinues; one healthy, free of worry and grief, enjoying pleasures day and night without a thought of death, who has made everything his own without a doubt. Each ends: if the Supreme Lord does not come to mind, the verse pictures hell, birth as a serpent, being dragged to the depths, falling into the hands of death’s attendants. Stanza 9: when the Supreme Lord is gracious, the company of the holy comes and love for Hari grows as it grows; the One is Master of both ends, there is no other place; Nanak, through the True Guru’s favour the true Name is received.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=70",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=71",
+    "https://www.gurugranthdarpan.net/0070.html",
+    "https://www.gurugranthdarpan.net/0071.html"
+  ],
+  "insights": [
+    {
+      "id": "DDS.1",
+      "insight": "When every support gives way, even kin, remembrance of the Supreme Lord is shelter from the hot wind, because the Master is the strength of those without strength and never comes or goes.",
+      "evidence": [
+        "sg.70.DJAH",
+        "sg.70.TEV5",
+        "sg.70.MPLP",
+        "sg.70.UNGB",
+        "sg.70.4A7D",
+        "sg.70.10CW"
+      ],
+      "misunderstanding": "That remembrance guarantees rescue, or replaces practical, medical or legal help.",
+      "change": "A person abandoned or overwhelmed can turn to the One as their strength while still taking the next practical step.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.2",
+      "insight": "Poverty, helplessness, worry, illness and family turmoil are each met by remembrance: steadiness like an enduring kingdom, coolness in body and mind.",
+      "evidence": [
+        "sg.70.8EMA",
+        "sg.70.FNG0",
+        "sg.70.T6DX",
+        "sg.70.T6M9",
+        "sg.70.8FNF",
+        "sg.70.XJ0F",
+        "sg.70.DWCF",
+        "sg.70.4JXN"
+      ],
+      "misunderstanding": "That poverty or illness is a spiritual failing, or that remembrance cures them.",
+      "change": "A person in hardship can find inner steadiness without being told their hardship is deserved.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.3",
+      "insight": "Even one called the worst, who never heard sacred words, crosses in a moment of remembrance.",
+      "evidence": [
+        "sg.70.GG2X",
+        "sg.70.SNNR",
+        "sg.70.THAV",
+        "sg.70.JXBB"
+      ],
+      "misunderstanding": "That wrongdoing does not matter, or that some people are beyond reach.",
+      "change": "A person who feels too far gone can begin with one moment of remembrance.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.4",
+      "insight": "A healthy, carefree life with no thought of death, which claims everything as its own without a doubt, forgets the One, and the verse pictures it falling into death’s grip.",
+      "evidence": [
+        "sg.71.2GWG",
+        "sg.71.LJZY",
+        "sg.71.QGUK",
+        "sg.71.S91D"
+      ],
+      "misunderstanding": "That health, comfort or happiness are suspect, or that the imagery is a literal threat.",
+      "change": "A person whose life is going well can notice when security has turned into forgetting and “it’s all mine”.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.5",
+      "insight": "Scriptural learning, austerity, pilgrimage and doubled rites without love for the One do not save; the verse uses the image of hell.",
+      "evidence": [
+        "sg.70.3E6K",
+        "sg.70.GSV3",
+        "sg.70.PLL8",
+        "sg.70.K7MU"
+      ],
+      "misunderstanding": "That learning and practice are bad, or that this is a threat of damnation.",
+      "change": "A person proud of their observance can ask whether love of the One is in it.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.6",
+      "insight": "Power, estates, pleasures, wealth, respect, family and retinues, if the One is forgotten, are pictured as leading to a serpent’s birth and the depths.",
+      "evidence": [
+        "sg.70.6BM8",
+        "sg.70.98UN",
+        "sg.70.ZYM6",
+        "sg.70.6M5X",
+        "sg.70.S3DE",
+        "sg.70.0988",
+        "sg.70.98CR",
+        "sg.71.NXFL"
+      ],
+      "misunderstanding": "That wealth, power or family are condemned, or that rebirth imagery is a threat to be feared.",
+      "change": "A person with many advantages can let them be held in remembrance.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.7",
+      "insight": "By grace the company of the holy comes and love grows with it; the One is Master of both ends, and the Guru’s favour gives the true Name.",
+      "evidence": [
+        "sg.71.FTJ1",
+        "sg.71.W1NC",
+        "sg.71.RY2Z",
+        "sg.71.WC7E"
+      ],
+      "misunderstanding": "That grace is earned by having fewer or more advantages.",
+      "change": "A person in either condition can seek the holy company where love grows.",
+      "lesson": "siree.DDS"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.70.RANJ",
+      "to": "sg.70.RANJ",
+      "role": "heading",
+      "lesson": "siree.DDS",
+      "why": "Raag and Mahalla 5 heading."
+    },
+    {
+      "from": "sg.70.DJAH",
+      "to": "sg.70.10CW",
+      "role": "focus",
+      "lesson": "siree.DDS",
+      "why": "Stanza 1: no shelter, enemies, kin fleeing, every hope gone; remembrance as shelter from the hot wind; rahao: the Master is the strength of the powerless."
+    },
+    {
+      "from": "sg.70.8EMA",
+      "to": "sg.70.JXBB",
+      "role": "support",
+      "lesson": "siree.DDS",
+      "why": "Stanzas 2–4: poverty, worry and illness, and the one called the worst, each met by remembrance: the first half of the mirror."
+    },
+    {
+      "from": "sg.70.3E6K",
+      "to": "sg.70.K7MU",
+      "role": "support",
+      "lesson": "siree.DDS.secure",
+      "why": "Stanza 5: learning, austerity, pilgrimage and rites without love; hell imagery read as spiritual stakes, not threat."
+    },
+    {
+      "from": "sg.70.6BM8",
+      "to": "sg.71.NXFL",
+      "role": "context",
+      "lesson": "siree.DDS.secure",
+      "why": "Stanzas 6–7: power, pleasures, wealth, respect, family and retinues forgotten in the One; serpent and depths imagery read in place."
+    },
+    {
+      "from": "sg.71.2GWG",
+      "to": "sg.71.S91D",
+      "role": "focus",
+      "lesson": "siree.DDS.secure",
+      "why": "Stanza 8: healthy, carefree, no thought of death, claiming everything as one’s own; forgetting the One."
+    },
+    {
+      "from": "sg.71.FTJ1",
+      "to": "sg.71.WC7E",
+      "role": "support",
+      "lesson": "siree.DDS",
+      "why": "Stanza 9: grace brings holy company, love grows, one Master of both ends, the Guru gives the true Name."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.DDS",
+      "origins": [
+        "siree.DDS"
+      ],
+      "focus": [
+        [
+          "sg.70.DJAH",
+          "sg.70.TEV5",
+          "sg.70.MPLP",
+          "sg.70.UNGB",
+          "sg.70.4A7D",
+          "sg.70.10CW"
+        ]
+      ],
+      "teaching": "When every support gives way, let remembrance of the One be your shelter: the Master is the strength of those without strength.",
+      "tension": "The moment of abandonment, when people we relied on step back and our own resources run out.",
+      "seeds": {
+        "child": "Everyone in your class is invited to a party except you, and even your best friend says he is going. At home it feels as if nobody is on your side. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "You have been blamed for something you did not do at school. Teachers do not believe you and your friends keep their distance in the corridor. [Decision: how to read the situation. Protagonist: a teenage girl.]",
+        "young": "After you reported a safety problem at the warehouse, colleagues stopped speaking to you and your shifts were quietly cut. [Decision: what to put first. Protagonist: a young man.]",
+        "adult": "Newly widowed in a country where you have no relatives, you are the only one left to sign the forms, look after the children and keep your job. [Decision: what to ask of oneself or of the Guru. Protagonist: a woman.]"
+      },
+      "avoid": "Do not promise rescue or imply that remembrance replaces practical, legal, medical or bereavement help. Never suggest hardship is deserved or a sign of spiritual failure. Do not grade grief. Keep stanza 4 from implying wrongdoing does not matter.",
+      "distinctFrom": "EN1 is the shoreless sea with no tools, and the Guru as ship; FYG is the honest difficulty of the Will. DDS is abandonment and powerlessness, with the Master as the strength of the strengthless."
+    },
+    {
+      "id": "siree.DDS.secure",
+      "origins": [],
+      "focus": [
+        [
+          "sg.71.2GWG",
+          "sg.71.LJZY",
+          "sg.71.QGUK",
+          "sg.71.S91D"
+        ]
+      ],
+      "teaching": "When life is secure and everything seems yours, notice how easily the One slips from mind, and hold your health, comfort and advantages in remembrance.",
+      "tension": "Security that quietly becomes forgetting and ownership: when nothing is wrong, we stop remembering, and start treating it all as ours.",
+      "seeds": {
+        "child": "Everything is going your way this term: top marks, picked for the team, a new bike. You have stopped saying your bedtime prayer because “I don’t need anything”. [Decision: what to notice. Protagonist: a girl.]",
+        "teen": "You are healthy, popular and well looked after. When a friend says she prays every night, you laugh that you have never needed to. [Decision: how to read the situation. Protagonist: a teenage boy.]",
+        "young": "You have the job, the flat and the relationship you wanted, and you realise the only time you think of Waheguru is when your mum’s messages mention the gurdwara. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "At fifty you are healthy, comfortable and respected, and you cannot remember the last time you thought about death or about the One; everything simply feels like yours. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not make health, comfort, wealth or happiness suspect, and do not use the hell, serpent or death imagery as threats or literal predictions. Do not imply that hardship would be good for someone. The point is remembrance in good times, not fear of losing them.",
+      "distinctFrom": "AGB is a beautiful life empty of love; LDR is the pride of titles; UY9 is attachment’s drugged sweet. DDS.secure is the mirror of DDS: security turning into forgetting and ownership."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "group": "group.FG3",
+ "read": "Guru Arjan Dev Ji begins: saintly people, brothers, meet together and cherish the True Name; pack provisions for the soul, which go along here and hereafter; they are received from the perfect Guru when He looks with His gracious glance; the gift is received by whoever He is kind to. The rahao: my mind, there is none as great as the Guru; I can see no other place; the Guru unites with the True One. Stanza 2: whoever goes and sees the Guru obtains all treasures; most fortunate, O mother, are those whose minds are attached to the Guru’s feet; the Guru is the Giver, the all-powerful, pervading all; the Guru is the Transcendent Lord, who lifts and carries across the drowning. Stanza 3: with what mouth can the Guru be praised, the all-powerful Cause of causes? Those foreheads on which the Guru has placed His hand stay steady; the Guru gave the nectar of the Name to drink, provision for the path through birth and death; serving the Guru, the Transcendent Lord, the destroyer of fear, pain has gone. Stanza 4: the True Guru is deep and profound, an ocean of peace, destroyer of faults; whoever serves their Guru is not struck by death’s messenger; I have searched the universe and nothing compares with the Guru; the True Guru has given the treasure of the Name and Nanak’s mind is at peace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=49",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+  "https://www.gurugranthdarpan.net/0049.html",
+  "https://www.gurugranthdarpan.net/0050.html"
+ ],
+ "insights": [
+  {
+   "id": "FG3.1",
+   "insight": "Rahao: none is as great as the Guru; there is no other place; the Guru unites with the True One. Among many voices, the Guru is the steady guide.",
+   "evidence": [
+    "sg.49.3R1T",
+    "sg.49.H984"
+   ],
+   "misunderstanding": "Any inspiring voice can stand in for the Guru.",
+   "change": "Bring one’s questions to the Guru’s Word before the next voice.",
+   "lesson": "siree.90"
+  },
+  {
+   "id": "FG3.2",
+   "insight": "Meet together as saintly friends and pack provisions for the soul: the Name, which goes along here and hereafter.",
+   "evidence": [
+    "sg.49.VQ1D",
+    "sg.49.39X3",
+    "sg.49.A9FX",
+    "sg.49.XY4P"
+   ],
+   "misunderstanding": "The bundle must be an object packed before a trip.",
+   "change": "Gather with others to pack the soul’s provision together.",
+   "lesson": "siree.90"
+  },
+  {
+   "id": "FG3.3",
+   "insight": "Those on whose foreheads the Guru has placed His hand stay steady; serving the Guru, fear and pain go.",
+   "evidence": [
+    "sg.49.EERT",
+    "sg.49.HNZB",
+    "sg.49.EHAY",
+    "sg.49.EW80"
+   ],
+   "misunderstanding": "Steadiness comes from collecting more opinions.",
+   "change": "Seek steadiness from the Guru’s hand rather than more advice.",
+   "lesson": "siree.90"
+  },
+  {
+   "id": "FG3.4",
+   "insight": "The Guru gives all treasures and lifts the drowning; the Guru is one with the Transcendent Lord in Gurmat understanding.",
+   "evidence": [
+    "sg.49.TL23",
+    "sg.49.89WU",
+    "sg.49.0KC8",
+    "sg.49.UV91"
+   ],
+   "misunderstanding": "“Gur paramesar” endorses worship of a living human guru.",
+   "change": "Honour the Guru as Gurmat understands the Guru.",
+   "lesson": "siree.90"
+  },
+  {
+   "id": "FG3.5",
+   "insight": "Searching the universe, nothing compares with the Guru, who gives the treasure of the Name.",
+   "evidence": [
+    "sg.50.K7NV",
+    "sg.50.2EC9",
+    "sg.50.EAC0",
+    "sg.50.W4PR"
+   ],
+   "misunderstanding": "Death’s messenger is a threat.",
+   "change": "Rest in the Guru’s gift.",
+   "lesson": "siree.90"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.49.QVTP",
+   "to": "sg.49.QVTP",
+   "role": "heading",
+   "lesson": "siree.90",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.49.VQ1D",
+   "to": "sg.49.H984",
+   "role": "focus",
+   "lesson": "siree.90",
+   "why": "Saintly friends meet and pack the soul’s provisions; received by grace from the perfect Guru; the rahao: none as great as the Guru, no other place."
+  },
+  {
+   "from": "sg.49.TL23",
+   "to": "sg.49.UV91",
+   "role": "support",
+   "lesson": "siree.90",
+   "why": "Seeing the Guru, all treasures; the Guru as Giver and Transcendent Lord who lifts the drowning."
+  },
+  {
+   "from": "sg.49.EERT",
+   "to": "sg.49.EW80",
+   "role": "support",
+   "lesson": "siree.90",
+   "why": "Beyond praise; the Guru’s hand brings steadiness; nectar for the journey; fear and pain gone."
+  },
+  {
+   "from": "sg.50.K7NV",
+   "to": "sg.50.W4PR",
+   "role": "support",
+   "lesson": "siree.90",
+   "why": "The deep ocean of peace; nothing compares; the treasure of the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.90",
+   "origins": [
+    "siree.90"
+   ],
+   "focus": [
+    [
+     "sg.49.VQ1D",
+     "sg.49.39X3",
+     "sg.49.A9FX",
+     "sg.49.XY4P",
+     "sg.49.3R1T",
+     "sg.49.H984"
+    ]
+   ],
+   "teaching": "It asks a person tossed between many guides and voices to recognise that none equals the Guru, and to gather with others in the sangat to pack the one provision that goes with the soul, the Name.",
+   "tension": "We collect advice from every direction and feel less steady with each new voice.",
+   "seeds": {
+    "child": "Boy, 9. Before his first week at Gurmat camp you have asked everyone, videos, friends, older kids, how to be brave, and each answer is different. [Decision · interpret: where to look for steadiness]",
+    "teen": "Girl, 17. You follow a dozen life coaches and influencers who all tell you something different, and you feel more unsteady each week. [Decision · let go: some voices, and choose a steady one]",
+    "young": "Man, 26. You have hopped between self-help podcasts for years. A friend suggests joining a few others to read and reflect on one shabad together every Sunday. [Decision · act: join the circle]",
+    "adult": "Woman, 60. Facing retirement and an empty house, friends at the gurdwara suggest meeting weekly to read Gurbani together, “to pack for the journey”. [Decision · prioritise: making the weekly meeting a fixture]"
+   },
+   "avoid": "“Guru” here is the Guru as Sikh tradition understands it (the Guru’s Word, Sri Guru Granth Sahib), not any living person; never use “gur paramesar” to endorse personal gurus or deras, and flag the theology for scholarly review. Death’s messenger and “janam maran” are not threats. Do not mock other sources of help, including professional help; the point is the Guru’s unique place. The provisions are not objects (the old misconception).",
+   "distinctFrom": "BD5 takes the Lord as provisions while sweet attachments hold us; FG3 gathers saintly friends to pack the soul’s provision and names the Guru’s unique place among voices. 7YR says longing needs the Guru; FG3 says none equals the Guru amid many guides. A5J gathers companions to tell stories of the Beloved."
+  }
+ ]
+}

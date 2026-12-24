@@ -1,0 +1,103 @@
+{
+ "group": "group.DXW",
+ "read": "Pauri 16 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Amar Das Ji's saloks T40 and 3M9. Hari fills water, land and sky; there is no other. Hari Himself sits and does justice, and drives out all the false. He gives greatness to the truthful — Hari has administered righteous justice. All of you, praise Hari, who has protected the poor and the masterless. He honours the righteous and gives punishment to the sinner.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "DXW.1",
+   "insight": "The One who pervades everything is also the Judge: falsehood is driven out and truthfulness given greatness, whatever appearances suggest for now.",
+   "evidence": [
+    "sg.89.441C",
+    "sg.89.LXK3",
+    "sg.89.PTC2"
+   ],
+   "misunderstanding": "That every misfortune is punishment, or that the learner can identify who is being punished.",
+   "change": "A person keeps to truth when falsehood seems to be winning, trusting that truth has standing.",
+   "lesson": "siree.DXW"
+  },
+  {
+   "id": "DXW.2",
+   "insight": "Hari's justice is praised especially as protection of the poor and the masterless (gareeb anaath).",
+   "evidence": [
+    "sg.89.QF5Q"
+   ],
+   "misunderstanding": "That the vulnerable should simply wait passively.",
+   "change": "A person sides with the unprotected as part of praise.",
+   "lesson": "siree.DXW"
+  },
+  {
+   "id": "DXW.3",
+   "insight": "The righteous are acclaimed and the sinner corrected; justice is part of the Divine order.",
+   "evidence": [
+    "sg.89.B7BF"
+   ],
+   "misunderstanding": "A threat of divine punishment directed at the learner.",
+   "change": "Accountability is held as order rather than fear.",
+   "lesson": "siree.DXW"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.7GCX",
+   "to": "sg.89.7GCX",
+   "role": "heading",
+   "lesson": "siree.DXW",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.89.441C",
+   "to": "sg.89.PTC2",
+   "role": "focus",
+   "lesson": "siree.DXW",
+   "why": "Hari pervades all, sits in judgment, drives out the false and gives greatness to the truthful (DXW.1)."
+  },
+  {
+   "from": "sg.89.QF5Q",
+   "to": "sg.89.B7BF",
+   "role": "support",
+   "lesson": "siree.DXW",
+   "why": "Praise of the One who protects the poor and masterless, honours the righteous and corrects the sinner (DXW.2, DXW.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.DXW",
+   "origins": [
+    "siree.DXW"
+   ],
+   "focus": [
+    [
+     "sg.89.441C",
+     "sg.89.LXK3",
+     "sg.89.PTC2"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji proclaims that the One who fills water, land and sky also sits in judgment, driving out falsehood and giving honour to the truthful and protection to the helpless — asking a person to keep to truth when falsehood seems to be winning.",
+   "tension": "Watching liars and the powerful appear to prosper, and wondering whether staying truthful is naive.",
+   "seeds": {
+    "child": "A boy told the teacher you broke the classroom globe, and she believed him. At home you plan to blame him for something next week so it's fair.",
+    "teen": "The classmate who copied answers got the top mark and a mention at assembly. You start wondering why you bothered doing it honestly.",
+    "young": "Your elderly neighbour's energy company has overcharged her for a year and won't listen to her calls. She has no one else to help and asks if you understand the forms.",
+    "adult": "You run a small building firm. A rival wins every council contract by paying 'consultancy fees' under the table, and your workers' jobs depend on the next bid."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "interpret",
+    "young": "act",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not turn line 6 into a threat of divine punishment for the learner, a promise that wrongdoers will visibly suffer soon, or an explanation of anyone's illness or loss. Do not imply the vulnerable should wait passively. Keep the justice in the Divine hands; the learner's part is truth and care for the unprotected.",
+   "distinctFrom": "Read with T40 (the dressed-up bride giving orders) and 3M9 (busy rites with love elsewhere): the saloks expose falseness wearing devotion; the pauri names the all-pervading Judge who drives out the false and shelters the helpless. UP0 (pauri 1) spoke of the one Court that frees from fear; DXW speaks of that Court's justice for the truthful and the poor."
+  }
+ ]
+}

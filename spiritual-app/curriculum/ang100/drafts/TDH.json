@@ -1,0 +1,133 @@
+{
+ "group": "group.TDH",
+ "read": "Guru Ram Das Ji in Raag Maajh. O Madhusoodan, You are my mind, body and breath; I know no other than Hari; if only by great fortune I could meet a saintly friend who would show me my beloved Lord. I have searched my mind and body, and had others search too — O mother, how shall I meet my darling Beloved? Joining the true congregation I asked for the way; within the sangat the Lord God dwells. My beloved True Guru is my protector; we are helpless children — cherish us; the perfect Guru is my mother and father; meeting the Guru as the lotus meets water, I blossom. Without seeing the Guru sleep does not come; the pain of separation from the Guru afflicts mind and body. O Lord, be kind and unite me with the Guru; meeting the Guru, Nanak delights.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=94",
+  "https://www.gurugranthdarpan.net/0094.html"
+ ],
+ "insights": [
+  {
+   "id": "TDH.1",
+   "insight": "The seeker searches mind and body and then does the humbler thing — asks for the way in the true congregation, where the Lord dwells.",
+   "evidence": [
+    "sg.94.WF3N",
+    "sg.94.859J",
+    "sg.94.7DHD"
+   ],
+   "misunderstanding": "That any crowd is automatically holy, or that searching within is wrong.",
+   "change": "A person who has been searching alone asks others for directions on the inner path.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.2",
+   "insight": "Before the Guru we are helpless children, and the perfect Guru is mother and father; the soul opens like a lotus meeting water.",
+   "evidence": [
+    "sg.94.XK5N",
+    "sg.94.RB7D",
+    "sg.94.HSYX"
+   ],
+   "misunderstanding": "That dependence on the Guru means giving up adult responsibility.",
+   "change": "A person lets themselves be cared for rather than performing self-sufficiency.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.3",
+   "insight": "Without the Guru's sight sleep does not come; separation is felt in mind and body, and the prayer is for the Lord to unite.",
+   "evidence": [
+    "sg.94.4ANM",
+    "sg.94.LA2S",
+    "sg.94.0PEF"
+   ],
+   "misunderstanding": "Reading this as insomnia advice or as a diagnosis.",
+   "change": "Longing is honoured as part of love.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.4",
+   "insight": "'I know no other than Hari': the longing is wanting a saintly friend to show the Beloved already known as one's own breath.",
+   "evidence": [
+    "sg.94.7MCK",
+    "sg.94.29VX",
+    "sg.94.HX5C"
+   ],
+   "misunderstanding": "That one must already have certainty before seeking.",
+   "change": "A person accepts help from a friend who points the way.",
+   "lesson": "maajh.TDH"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.94.7FQL",
+   "to": "sg.94.7FQL",
+   "role": "heading",
+   "lesson": "maajh.TDH",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.94.7MCK",
+   "to": "sg.94.HX5C",
+   "role": "support",
+   "lesson": "maajh.TDH",
+   "why": "Stanza 1: You are my mind, body and breath; if only a saintly friend would show me the Beloved (TDH.4)."
+  },
+  {
+   "from": "sg.94.WF3N",
+   "to": "sg.94.7DHD",
+   "role": "focus",
+   "lesson": "maajh.TDH",
+   "why": "Stanza 2: searched mind and body, 'mother, how shall I meet?', asked the way in the true sangat where the Lord dwells (TDH.1)."
+  },
+  {
+   "from": "sg.94.XK5N",
+   "to": "sg.94.HSYX",
+   "role": "support",
+   "lesson": "maajh.TDH",
+   "why": "Stanza 3: the Guru as protector, mother and father; helpless children; lotus meeting water (TDH.2)."
+  },
+  {
+   "from": "sg.94.4ANM",
+   "to": "sg.94.0PEF",
+   "role": "context",
+   "lesson": "maajh.TDH",
+   "why": "Stanza 4: no sleep without seeing the Guru; pain of separation; prayer to meet (TDH.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.TDH",
+   "origins": [
+    "maajh.TDH"
+   ],
+   "focus": [
+    [
+     "sg.94.WF3N",
+     "sg.94.859J",
+     "sg.94.7DHD"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji searches his own mind and body, asks 'how shall I meet my Beloved?', and finds the answer by asking in the true congregation, where the Lord dwells — modelling the humility of asking for the way rather than searching alone.",
+   "tension": "Trying to work out the inner path alone, from pride or shyness, and staying lost rather than asking.",
+   "seeds": {
+    "child": "On your first day at the new school you are lost and too shy to ask where the hall is, so you keep wandering the corridors. A teacher is standing right there.",
+    "teen": "Since a friend's argument you have been wondering whether Waheguru is real. You search forums every night instead of asking the youth leader you trust.",
+    "young": "Your simran has stalled. You have read twenty books about it, but you have never asked anyone in your own sangat how they keep going.",
+    "adult": "For years you have studied Gurbani alone with a dictionary, proud of working it out yourself. Now you are stuck, and the woman who teaches the Wednesday santhiya class used to work for you."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "ask",
+    "teen": "ask",
+    "young": "ask",
+    "adult": "ask"
+   },
+   "avoid": "Do not suggest that searching within is wrong or that any gathering is automatically holy; 'satasangat' is the true congregation. Do not equate the separation of stanza 4 with human grief or insomnia. Keep the Guru as parent as devotional imagery, not as a call to give up adult responsibility.",
+   "distinctFrom": "HXD (before) is the opening cry of tears for the Guru, the childhood friend; TDH is the seeker who asks for the way in sangat. 9RA (later) goes further, serving those who know the Lord; 5ZU names spiritual hunger and what gathers without sangat."
+  }
+ ]
+}

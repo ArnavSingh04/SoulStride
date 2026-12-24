@@ -1,0 +1,139 @@
+{
+ "group": "group.36H",
+ "read": "Guru Nanak Dev Ji speaks tenderly to the mind: listen, mind, my dear friend, now is the time to meet; while youth and breath remain, this body is yours to use; without virtue it is of no use and collapses into a heap of dust. The rahao: my mind, earn the real profit and go home; praising the Name through the Guru, the fire of ego is put out. Stanza 2: hearing and hearing we tie knots of talk, reading and writing we carry loads; craving swells day and night with the sickness of ego; the One is carefree and beyond weighing, and His worth is known through the Guru’s teaching. Stanza 3: I might devise lakhs of clever schemes and form lakhs of loving friendships, yet without holy company there is no satisfaction and without the Name only pain; dear soul, remembering the Lord sets one free; through the Guru one recognises oneself. Stanza 4: I sold my body and mind to the Guru and gave my mind and head as well; I searched the three worlds, and searching through the Guru brought fulfilment; the True Guru united me, and Nanak finds the One right beside him.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.gurugranthdarpan.net/0020.html"
+ ],
+ "insights": [
+  {
+   "id": "36H.1",
+   "insight": "The mind is addressed as a dear friend: now, while breath lasts, is the time to meet; urgency comes with tenderness, not threat.",
+   "evidence": [
+    "sg.20.UVWG",
+    "sg.20.0RCT",
+    "sg.20.5MTM"
+   ],
+   "misunderstanding": "Spiritual urgency means harshness towards oneself.",
+   "change": "Speak to one’s own mind kindly and still say “now”.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.2",
+   "insight": "Rahao: take the real profit home; praise of the Name through the Guru puts out the fire of ego.",
+   "evidence": [
+    "sg.20.SLWR",
+    "sg.20.LDFU"
+   ],
+   "misunderstanding": "The profit is worldly success.",
+   "change": "Ask what one is actually bringing home from the day.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.3",
+   "insight": "Accumulated hearing, reading and writing can become a load while craving grows; the One’s worth is known through the Guru’s teaching.",
+   "evidence": [
+    "sg.20.UV1E",
+    "sg.20.DSD3",
+    "sg.20.5XDG"
+   ],
+   "misunderstanding": "Enough information will satisfy the mind.",
+   "change": "Turn some reading into practice.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.4",
+   "insight": "Lakhs of clever schemes and friendships do not satisfy without holy company and the Name; remembrance frees and brings self-recognition.",
+   "evidence": [
+    "sg.20.0BRG",
+    "sg.20.AVDM",
+    "sg.20.QQFP"
+   ],
+   "misunderstanding": "Friendship and cleverness are bad.",
+   "change": "Seek company that turns one towards the Name.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.5",
+   "insight": "Giving oneself wholly to the Guru ends the search across three worlds: the One is found right beside us.",
+   "evidence": [
+    "sg.20.VJ83",
+    "sg.20.YFYP",
+    "sg.20.214J"
+   ],
+   "misunderstanding": "The One must be sought far away.",
+   "change": "Stop searching elsewhere and look close.",
+   "lesson": "siree.17"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.20.Q40H",
+   "to": "sg.20.Q40H",
+   "role": "heading",
+   "lesson": "siree.17",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.20.UVWG",
+   "to": "sg.20.LDFU",
+   "role": "focus",
+   "lesson": "siree.17",
+   "why": "The mind addressed as a dear friend, now is the time while breath lasts, and the rahao on taking the real profit home."
+  },
+  {
+   "from": "sg.20.UV1E",
+   "to": "sg.20.5XDG",
+   "role": "support",
+   "lesson": "siree.17",
+   "why": "Knots of hearing and loads of reading while craving swells; the One’s worth known through the Guru."
+  },
+  {
+   "from": "sg.20.0BRG",
+   "to": "sg.20.QQFP",
+   "role": "support",
+   "lesson": "siree.17",
+   "why": "Lakhs of schemes and friendships unsatisfying without holy company and the Name."
+  },
+  {
+   "from": "sg.20.VJ83",
+   "to": "sg.20.214J",
+   "role": "focus",
+   "lesson": "siree.17",
+   "why": "Body, mind and head given to the Guru; the search across three worlds ends with the One beside us."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.17",
+   "origins": [
+    "siree.17"
+   ],
+   "focus": [
+    [
+     "sg.20.UVWG",
+     "sg.20.0RCT",
+     "sg.20.5MTM",
+     "sg.20.SLWR",
+     "sg.20.LDFU"
+    ],
+    [
+     "sg.20.VJ83",
+     "sg.20.YFYP",
+     "sg.20.214J"
+    ]
+   ],
+   "teaching": "It asks a person to speak to their own mind as a dear friend and say “now”: while breath remains, take home the real profit of the Name, which is found close by through the Guru rather than through more information, schemes or acquaintances.",
+   "tension": "We postpone the one thing that matters, filling the time with knowledge, plans and contacts that never quite satisfy.",
+   "seeds": {
+    "child": "Boy, 10. It is the last week of the summer holidays. Your neighbour, who plays the dilruba and offered to teach you one shabad, moves away on Sunday, but you have spent every afternoon collecting items in a game. [Decision · prioritise: the game or the shabad this week]",
+    "teen": "Girl, 16. You follow forty Sikh accounts and have saved hundreds of posts about meditation, yet you have never sat for five minutes of simran. [Decision · act: sit for five minutes today]",
+    "young": "Man, 28. You have 1,200 contacts and a packed calendar, but at 2 a.m. you feel no one really knows you. An invitation to the weekly sangat has sat unanswered in your messages for a month. [Decision · act: answer the sangat invitation]",
+    "adult": "Woman, 52. For years you said you would start a daily practice “once the kids are older”. Your youngest left for university this week and the house is quiet at 6 a.m. [Decision · act: begin tomorrow at 6 a.m.]"
+   },
+   "avoid": "The address to the mind is loving; avoid guilt or fear about wasted youth. The crumbling body is contemplative, not a threat. Do not dismiss reading, study or friendship; the shabad says they do not satisfy without holy company and the Name. “Sold body and mind to the Guru” is devotion to the Guru’s teaching, never submission to a human authority figure.",
+   "distinctFrom": "9VE says even loving scholarship cannot measure the One; 36H says accumulated reading becomes a load if it does not lead to practice. KWS finds the Guru in holy company; 36H adds the tender “now” and the search that ends close by. UN2’s account is written; 36H’s profit is taken home."
+  }
+ ]
+}

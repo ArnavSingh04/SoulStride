@@ -1,0 +1,147 @@
+{
+ "group": "group.6JP",
+ "read": "Guru Nanak Dev Ji speaks from equanimity: I have no anxiety about death and no clinging hope of life; You cherish all beings, and every breath and morsel is within Your account; You dwell within the Guru-facing and decide as You please. The rahao: dear soul, remembering the Lord the mind is content; the fire burning within is put out, and the Guru-facing one has received wisdom. Stanza 2: meeting the Guru, doubt is removed and the inner state becomes known; the home one goes to after dying, reach it while living by dying to self; through reflection on the Guru the beautiful unstruck Word is found. Stanza 3: where the unstruck Word is found, ego is destroyed; I am ever a sacrifice to one who serves their True Guru; such a one is robed in the court with the Name on their lips. Stanza 4: wherever I look, You pervade the union of spirit and matter; the body is bound by the three qualities and whoever comes into the world enters the play; the separated suffer and the self-willed do not meet. Stanza 5: the detached mind dwells at home, dyed in reverence for the True One; enjoying the great essence of wisdom it never hungers again; Nanak, still this mind and meet, and pain will not come again.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21",
+  "https://www.gurugranthdarpan.net/0020.html",
+  "https://www.gurugranthdarpan.net/0021.html"
+ ],
+ "insights": [
+  {
+   "id": "6JP.1",
+   "insight": "Freedom from both anxiety about death and clinging to life rests on knowing the One sustains every being and holds every breath and morsel.",
+   "evidence": [
+    "sg.20.EJPG",
+    "sg.20.X3SC",
+    "sg.20.UZU9"
+   ],
+   "misunderstanding": "Equanimity means not caring about life, health or loved ones.",
+   "change": "Bring fear about mortality back to trust in the One who sustains.",
+   "lesson": "siree.18"
+  },
+  {
+   "id": "6JP.2",
+   "insight": "Rahao: remembrance contents the mind and the inner fire goes out through wisdom received from the Guru.",
+   "evidence": [
+    "sg.20.2M3S",
+    "sg.20.PEKZ"
+   ],
+   "misunderstanding": "Contentment comes from guaranteeing outcomes.",
+   "change": "Let remembrance, not reassurance-seeking, quiet the inner fire.",
+   "lesson": "siree.18"
+  },
+  {
+   "id": "6JP.3",
+   "insight": "The home reached after death can be reached while living by dying to self; meeting the Guru shows the heart’s real state and removes doubt.",
+   "evidence": [
+    "sg.21.L1DY",
+    "sg.21.T6B0"
+   ],
+   "misunderstanding": "“Mar maar” endorses harming oneself.",
+   "change": "Practise letting the self-centred will die a little each day.",
+   "lesson": "siree.18"
+  },
+  {
+   "id": "6JP.4",
+   "insight": "The unstruck Word, found through the Guru’s reflection, dissolves ego; it is a contemplative reality, not a sound to produce.",
+   "evidence": [
+    "sg.21.9UJC",
+    "sg.21.347C",
+    "sg.21.RQLD",
+    "sg.21.T4AY"
+   ],
+   "misunderstanding": "One must hear a particular mystical sound to succeed.",
+   "change": "Treat attentive listening to the Guru’s Word as the doorway.",
+   "lesson": "siree.18"
+  },
+  {
+   "id": "6JP.5",
+   "insight": "The One pervades everything; the separated self-willed suffer, while the detached mind dyed in reverence rests at home and no longer hungers.",
+   "evidence": [
+    "sg.21.H7P7",
+    "sg.21.KLTW",
+    "sg.21.D9RH",
+    "sg.21.K68W",
+    "sg.21.6TJ5",
+    "sg.21.JXKW"
+   ],
+   "misunderstanding": "Detachment means leaving home or family.",
+   "change": "Seek a mind at home in itself rather than a change of place.",
+   "lesson": "siree.18"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.20.ZTX5",
+   "to": "sg.20.ZTX5",
+   "role": "heading",
+   "lesson": "siree.18",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.20.EJPG",
+   "to": "sg.20.PEKZ",
+   "role": "focus",
+   "lesson": "siree.18",
+   "why": "No anxiety about death, no clinging to life, the One sustaining every breath and morsel, and the rahao on the inner fire going out."
+  },
+  {
+   "from": "sg.21.L1DY",
+   "to": "sg.21.T6B0",
+   "role": "support",
+   "lesson": "siree.18",
+   "why": "Meeting the Guru shows the heart’s state; reach the after-death home while living by dying to self."
+  },
+  {
+   "from": "sg.21.9UJC",
+   "to": "sg.21.T4AY",
+   "role": "context",
+   "lesson": "siree.18",
+   "why": "The unstruck Word dissolving ego and honour for those who serve the Guru: read contemplatively in place, not reduced to a practical rule."
+  },
+  {
+   "from": "sg.21.H7P7",
+   "to": "sg.21.D9RH",
+   "role": "support",
+   "lesson": "siree.18",
+   "why": "The One in the union of spirit and matter; the play of the three qualities; separation for the self-willed."
+  },
+  {
+   "from": "sg.21.K68W",
+   "to": "sg.21.JXKW",
+   "role": "support",
+   "lesson": "siree.18",
+   "why": "The detached mind at home, satisfied by wisdom; still the mind and meet, and pain does not return."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.18",
+   "origins": [
+    "siree.18",
+    "siree.18.unstruck"
+   ],
+   "focus": [
+    [
+     "sg.20.EJPG",
+     "sg.20.X3SC",
+     "sg.20.UZU9",
+     "sg.20.2M3S",
+     "sg.20.PEKZ"
+    ]
+   ],
+   "teaching": "It asks a person to loosen both the dread of death and the frantic clinging to life by trusting the One who sustains every breath and morsel, so that remembrance, not reassurance, puts out the inner fire.",
+   "tension": "Fear of losing life or loved ones drives us to anxious control, or to grasping at every way to hold on.",
+   "seeds": {
+    "child": "Girl, 9. After a storm brought a tree down on the neighbours’ shed, you can’t stop worrying at bedtime that something bad will happen to your family. Dad sits on your bed and asks what helps you feel looked after. [Decision · interpret: what helps her feel looked after]",
+    "teen": "Boy, 16. Mr Sandhu next door, who taught you to ride a bike, is very ill at home and seems calmer than anyone around him. His wife asks if you would read Sukhmani Sahib to him, and part of you wants to hide in your room. [Decision · act: stay and read, or hide]",
+    "young": "Woman, 29. You track your sleep, heart rate and supplements to “live to 120”, and your partner says you seem anxious all the time. Tonight your watch flags a slightly high reading and you can’t put it down. [Decision · let go: checking the watch]",
+    "adult": "Man, 61. You have major surgery next week. You have rewritten your will three times and lie awake running through what could go wrong. [Decision · prioritise: how to spend the evenings before surgery]"
+   },
+   "avoid": "Do not promise that trust prevents illness or death, and do not imply that sadness or fear means weak faith. “Jeevan kee nahee aas” is not indifference to life or to medical care. “Mar maar” is dying to ego, never self-harm. Keep the unstruck Word contemplative; no lesson should require hearing a sound (the old error). “Siv sakatee” needs a careful gloss as spirit and matter, not a deity cult.",
+   "distinctFrom": "N2F sets the body’s death beside the death of enmity and possessiveness; 6JP is about equanimity before mortality itself and trust in the sustainer. KPT forgets death through intoxication; 6JP faces it without dread or clinging."
+  }
+ ]
+}

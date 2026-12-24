@@ -1,0 +1,149 @@
+{
+ "group": "group.LZR",
+ "read": "Guru Nanak Dev Ji's second Pahare (Watches of the night) in Siree Raag. The speaker addresses the soul as a 'trader friend' (vanajaariaa mitraa) and walks through the night of life watch by watch, each stanza closing with 'kahu naanak praanee … paharai' and the counsel for that watch. First watch: the unaware child, milk, games and the parents' deep attachment; birth comes through circumstance and deeds, and without Raam Naam there is no release (7: remember Hari and be freed). Second watch: youth intoxicates like wine, desire day and night, other tastes seem sweet; pilgrimage, fasting, discipline and ritual cannot stand in for what is missing — loving devotion frees, divided love entangles (13). Third watch: white swans settle on the head (greying hair), youth shrinks day by day; at the end the blind one regrets, and all that was kept as 'mine' becomes another's in an instant (19: remember the Lord with focused attention). Fourth watch: eyes, ears, tongue and strength fail; without virtue inside, how can there be peace? The ripe stalk snaps — what pride in coming and going? (25: as Gurmukh, recognise the Shabad). A closing fifth stanza: the breaths run out; not a grain of virtue was stored, faults go in a bundle; whoever leaves with virtue and restraint is not struck, death's net cannot reach loving devotion, and they depart with honour, merged in ease (31).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=75",
+  "https://www.gurugranthdarpan.net/0075.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=76",
+  "https://www.gurugranthdarpan.net/0076.html"
+ ],
+ "insights": [
+  {
+   "id": "LZR.1",
+   "insight": "Every watch has its own pull (parents' attachment, youthful desire, greying regret, failing senses) and every watch ends with the same counsel for that watch; there is no later stage that is better suited to remembrance than the one a person is in.",
+   "evidence": [
+    "sg.75.9VS1",
+    "sg.75.Y76B",
+    "sg.76.Q0DM",
+    "sg.76.J6ZS"
+   ],
+   "misunderstanding": "That remembrance is for old age, or that the earlier watches were simply wasted and it is now too late.",
+   "change": "A person stops postponing the inner life to an imagined calmer season and begins where they are.",
+   "lesson": "siree.LZR"
+  },
+  {
+   "id": "LZR.2",
+   "insight": "When sight, hearing, taste and strength fail, what sustains is what was formed inside — virtue (gun) and recognition of the Shabad; pride in passing capacities is misplaced, like pride in a stalk that is ripe and about to snap.",
+   "evidence": [
+    "sg.76.3YCB",
+    "sg.76.R0YS",
+    "sg.76.ZXM2",
+    "sg.76.JH81",
+    "sg.76.J6ZS"
+   ],
+   "misunderstanding": "That ageing is shameful or that a person whose body fails is worth less.",
+   "change": "A person notices where their sense of worth rests on capacities that will fade, and gives attention to what grows within.",
+   "lesson": "siree.LZR"
+  },
+  {
+   "id": "LZR.3",
+   "insight": "Pilgrimage, fasting, outward discipline and ritual cannot replace what is missing inside; it is loving devotion (bhaae bhagat) that frees, while divided love keeps entangling.",
+   "evidence": [
+    "sg.75.BURL",
+    "sg.75.LEVT",
+    "sg.75.Y76B"
+   ],
+   "misunderstanding": "That all practice is condemned, or that one more observance will fix an empty heart.",
+   "change": "A person checks whether their practice is carrying love or only filling a schedule.",
+   "lesson": "siree.LZR"
+  },
+  {
+   "id": "LZR.4",
+   "insight": "The end of the night is not pictured only as loss: virtue and loving devotion let a person depart with honour (pat) and rest in ease, beyond the reach of death's net.",
+   "evidence": [
+    "sg.76.G64P",
+    "sg.76.FSVJ",
+    "sg.76.VWJX",
+    "sg.76.397K"
+   ],
+   "misunderstanding": "Reading the stanza as a threat about death rather than an assurance about what remains.",
+   "change": "Mortality becomes a reason to gather virtue rather than a cause for dread.",
+   "lesson": "siree.LZR"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.75.BK4K",
+   "to": "sg.75.BK4K",
+   "role": "heading",
+   "lesson": "siree.LZR",
+   "why": "Raag and Mahalla heading naming Guru Nanak Dev Ji; kept visible as attribution."
+  },
+  {
+   "from": "sg.75.XJ5D",
+   "to": "sg.75.9VS1",
+   "role": "support",
+   "lesson": "siree.LZR",
+   "why": "First watch: the unaware child wrapped in parents' attachment; line 7's counsel shows that even the first watch has its own remembrance."
+  },
+  {
+   "from": "sg.75.BH81",
+   "to": "sg.75.Y76B",
+   "role": "support",
+   "lesson": "siree.LZR",
+   "why": "Second watch: youth's intoxication and the claim that ritual cannot substitute for loving devotion (LZR.3); read as evidence that each stage has its own pull."
+  },
+  {
+   "from": "sg.75.6G1E",
+   "to": "sg.76.Q0DM",
+   "role": "support",
+   "lesson": "siree.LZR",
+   "why": "Third watch: greying swans and 'all that was mine becomes another's'; supports the movement towards what cannot be held."
+  },
+  {
+   "from": "sg.76.NY67",
+   "to": "sg.76.J6ZS",
+   "role": "focus",
+   "lesson": "siree.LZR",
+   "why": "Fourth watch: failing senses, 'without virtue inside, how peace?', the ripe stalk and 'what pride?', ending in Gurmukh recognition of the Shabad — the heart of LZR.2."
+  },
+  {
+   "from": "sg.76.9J50",
+   "to": "sg.76.397K",
+   "role": "support",
+   "lesson": "siree.LZR",
+   "why": "Closing stanza: faults in a bundle versus virtue and devotion, departure with honour; gives the lesson its non-fearful ending (LZR.4)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.LZR",
+   "origins": [
+    "siree.LZR"
+   ],
+   "focus": [
+    [
+     "sg.76.NY67",
+     "sg.76.3YCB",
+     "sg.76.R0YS",
+     "sg.76.ZXM2",
+     "sg.76.JH81",
+     "sg.76.J6ZS"
+    ]
+   ],
+   "teaching": "As each strength of life's night falls away, Guru Nanak asks a person to stop resting their worth on what is passing and to grow the virtue and remembrance that remain when the eyes and hands no longer serve.",
+   "tension": "Building one's identity and pride on capacities (speed, looks, skill, sharpness) and fearing who one will be when they fade.",
+   "seeds": {
+    "child": "Your old dog Bholu can't chase the ball any more and mostly lies by the door. Your friends are calling you to the park; you could go, or spend the afternoon lying on the floor beside him.",
+    "teen": "Your voice is breaking and you can no longer sing the high line in the youth kirtan group that everyone praised you for. You want to quit rather than sing the lower part badly.",
+    "young": "The morning after your 29th birthday you find three grey hairs and spend the day convinced your twenties were wasted, drafting a frantic list of everything you must achieve before forty.",
+    "adult": "A tailor of thirty years can no longer thread the finest needles and has to give the wedding commissions to his apprentice; he catches himself correcting her sharply in front of customers."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "let go",
+    "young": "interpret",
+    "adult": "stop"
+   },
+   "avoid": "Do not frame ageing as pitiable or as punishment, and do not use death imagery to frighten. Do not read stanza one as condemning a parent's love or stanza two as banning ritual. Do not promise that devotion keeps the body strong. Keep 'kiaa maan' (what pride?) as a question about where worth rests, not a verdict on anyone's worth.",
+   "distinctFrom": "GY8 (Guru Nanak's first Pahare, just before) begins with the womb under Hukam and the reaper cutting the field; LZR traces the body's own stages and asks what is left inside when capacities fail, ending with departure in honour. Z64 (Guru Ram Das) turns on gift versus Giver; NPD (Guru Arjan Dev Ji) on the body as a field of deeds."
+  }
+ ]
+}

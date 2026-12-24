@@ -1,0 +1,139 @@
+{
+ "group": "group.GP9",
+ "read": "Guru Arjan Dev Ji begins: thinking it sweet, I ate it, and a bitter taste arose; one makes brothers, friends and companions and is absorbed in poison in vain; departure comes without delay, and without the Name one is left stunned. The rahao: my mind, commit yourself to the True Guru’s service; whatever is seen will perish; give up your own mind’s cleverness (man kee mat). Stanza 2: like a crazed dog running in all ten directions, the greedy creature does not know and eats everything, fit or unfit; intoxicated by lust and anger, it is cast into birth again and again. Stanza 3: maya has spread its net and placed bait within it; the bird of craving is caught and cannot get out, O mother; not knowing the One who made it, it keeps coming and going. Stanza 4: in many ways and in many forms this world is enticed; only those the all-powerful, infinite Lord protects survive; the Lord’s servants are saved through loving attunement to Him; Nanak is forever a sacrifice. The brief flags this unit: the old lesson reduced entrapment to checking a subscription; the image is deeper.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+  "https://www.gurugranthdarpan.net/0050.html"
+ ],
+ "insights": [
+  {
+   "id": "GP9.1",
+   "insight": "What tasted sweet turns bitter; craving sets out bait inside maya’s net, and the bird of craving, once caught, cannot get itself out.",
+   "evidence": [
+    "sg.50.NJZX",
+    "sg.50.EKPA",
+    "sg.50.4TAF",
+    "sg.50.GF51"
+   ],
+   "misunderstanding": "If something is pleasant, it must be a trap; or I can free myself by being clever.",
+   "change": "Recognise the pattern of bait, net and bitterness in one’s own life, and stop relying on one’s own cleverness to escape.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.2",
+   "insight": "Rahao: take up the True Guru’s service; all that is seen will perish; give up your own mind’s notions.",
+   "evidence": [
+    "sg.50.5GN7",
+    "sg.50.SPLG"
+   ],
+   "misunderstanding": "Service of the Guru is one more thing to add to a busy life.",
+   "change": "Let the Guru’s way override the mind’s own reasoning that keeps one trapped.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.3",
+   "insight": "Like a crazed dog running in ten directions, greed devours anything, fit or unfit; lust and anger intoxicate.",
+   "evidence": [
+    "sg.50.MZS8",
+    "sg.50.5RXV",
+    "sg.50.ZZTC"
+   ],
+   "misunderstanding": "The image is about other people.",
+   "change": "Notice where craving has one running in all directions.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.4",
+   "insight": "Friends and companions absorbed together in poison do not help, and departure comes without delay.",
+   "evidence": [
+    "sg.50.3KD3",
+    "sg.50.EPTG"
+   ],
+   "misunderstanding": "Friendship is the problem.",
+   "change": "Look at which shared habits are poisoning a friendship.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.5",
+   "insight": "The world is enticed in countless ways; only those the infinite Lord protects survive, and His servants are saved through loving attunement.",
+   "evidence": [
+    "sg.50.HEUU",
+    "sg.50.105A",
+    "sg.50.TTRY"
+   ],
+   "misunderstanding": "Escape depends entirely on oneself.",
+   "change": "Seek protection and attunement rather than relying on willpower alone.",
+   "lesson": "siree.91"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.50.AAYK",
+   "to": "sg.50.AAYK",
+   "role": "heading",
+   "lesson": "siree.91",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.50.NJZX",
+   "to": "sg.50.SPLG",
+   "role": "focus",
+   "lesson": "siree.91",
+   "why": "Sweet turned bitter; companions absorbed in poison; sudden departure; the rahao: serve the True Guru, all that is seen perishes, give up your own mind’s notions."
+  },
+  {
+   "from": "sg.50.MZS8",
+   "to": "sg.50.ZZTC",
+   "role": "support",
+   "lesson": "siree.91",
+   "why": "The crazed dog of greed running in ten directions; lust and anger intoxicate."
+  },
+  {
+   "from": "sg.50.EKPA",
+   "to": "sg.50.GF51",
+   "role": "focus",
+   "lesson": "siree.91",
+   "why": "Maya’s net and bait; the bird of craving caught and unable to get out; not knowing its Maker."
+  },
+  {
+   "from": "sg.50.HEUU",
+   "to": "sg.50.TTRY",
+   "role": "support",
+   "lesson": "siree.91",
+   "why": "The world enticed in many ways; protection by the infinite Lord; servants saved by loving attunement."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.91",
+   "origins": [
+    "siree.91"
+   ],
+   "focus": [
+    [
+     "sg.50.NJZX",
+     "sg.50.3KD3",
+     "sg.50.EPTG",
+     "sg.50.5GN7",
+     "sg.50.SPLG"
+    ],
+    [
+     "sg.50.EKPA",
+     "sg.50.4TAF",
+     "sg.50.GF51"
+    ]
+   ],
+   "teaching": "It asks a person caught in a craving that began sweet and turned bitter to see the bait, the net and the bird that cannot free itself, to give up trusting the mind’s own clever notions, and to take up the Guru’s service, where the One protects.",
+   "tension": "Something that felt sweet has become a trap, and the mind that walked into it keeps proposing clever ways out that only pull the net tighter.",
+   "seeds": {
+    "child": "Girl, 8. Copying a friend’s answers got you gold stars for weeks. Now there is a test on your own, and you are stuck and frightened. [Decision · act: tell the teacher and ask for help]",
+    "teen": "Boy, 16. A group of older boys gave you a feeling of belonging. Now they want you to keep a package for them, and you cannot see a way out. [Decision · act: tell a trusted adult today]",
+    "young": "Woman, 27. A trading group felt thrilling at first. Now you have borrowed to cover losses and lie awake chasing every new tip. [Decision · stop: the chase, and seek help]",
+    "adult": "Man, 49. A grudge against your brother over the family land felt sweet and righteous at first. Ten years on, it has soured every gathering and you cannot find a way out. [Decision · let go: the grudge’s first step]"
+   },
+   "avoid": "The brief names this unit: do not reduce the entrapment image to a subscription, an app or a minor annoyance; it concerns craving, lust, anger and greed, and the mind’s own notions that keep the bird in the net. Do not teach that pleasant things are traps (the old misconception). The teen and young seeds involve risk: lessons must point to trusted adults and practical help, not prayer alone. Rebirth language is contemplative. The crazed dog is not an insult to people.",
+   "distinctFrom": "KPT is about intoxication used to forget death; BD5’s fly sticks in sweet jaggery while time passes; GP9’s distinct movement is from sweet to bitter, the bait inside the net, and the instruction to give up “man kee mat” for the Guru’s service. DHQ treats greed’s circling; GP9 the trap and the release. 0T7 (next unit, new) turns to the temporary visitor."
+  }
+ ]
+}

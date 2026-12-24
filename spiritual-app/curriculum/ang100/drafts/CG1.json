@@ -1,0 +1,131 @@
+{
+ "group": "group.CG1",
+ "read": "Guru Ram Das Ji in Raag Maajh, the seventh and last of his chaupade here (line 14 is the count-line 'sat chaupade mahale chauthe ke', seven chaupade of Mahalla 4). Come, sisters, dear ones, meet me; I am a sacrifice to whoever shows me my Beloved; joining the true congregation I found Hari, my Friend; I am devoted to the True Guru. Wherever I look, there I see my Master; You pervade every heart, Inner-knower; the perfect Guru has shown me that Hari is with me always. There is one breath (air), all are of one clay, one Light is in all; the one Light pervades all the many distinct beings, and is not mixed or confused by anyone (one reading: does not lose itself in the mixing); by the Guru's grace the One comes into view. Servant Nanak speaks the nectar Bani, dear and pleasing to the minds of the Gursikhs; the perfect True Guru gives the teaching — the Guru is generous to all.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+  "https://www.gurugranthdarpan.net/0096.html"
+ ],
+ "insights": [
+  {
+   "id": "CG1.1",
+   "insight": "One air, one clay, one Light in all: the same Light lives in every distinct being, so no one is higher or lower by origin.",
+   "evidence": [
+    "sg.96.PMX0",
+    "sg.96.YMJQ"
+   ],
+   "misunderstanding": "That oneness erases real differences, or the opposite — that differences justify ranking people.",
+   "change": "A person catches themselves sorting people by origin, appearance or group and looks again.",
+   "lesson": "maajh.CG1"
+  },
+  {
+   "id": "CG1.2",
+   "insight": "Seeing this oneness is a gift: by the Guru's grace the One comes into view, and the Guru shows Hari present with us always.",
+   "evidence": [
+    "sg.96.5DWW",
+    "sg.96.XZWS",
+    "sg.96.T8DR",
+    "sg.96.S2CN"
+   ],
+   "misunderstanding": "That unity is merely a philosophical idea.",
+   "change": "A person prays and practises to see others this way rather than only agreeing with it.",
+   "lesson": "maajh.CG1"
+  },
+  {
+   "id": "CG1.3",
+   "insight": "Gratitude to whoever shows the Beloved, found in sangat; the Guru's teaching is generous to all and dear to Gursikhs.",
+   "evidence": [
+    "sg.96.SWVZ",
+    "sg.96.3R8N",
+    "sg.96.443F",
+    "sg.96.5CUT",
+    "sg.96.Q1VQ",
+    "sg.96.MGC6"
+   ],
+   "misunderstanding": "That only an elite receives the teaching.",
+   "change": "A person honours those who point them to the Beloved.",
+   "lesson": "maajh.CG1"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.96.T8V0",
+   "to": "sg.96.T8V0",
+   "role": "heading",
+   "lesson": "maajh.CG1",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.96.SWVZ",
+   "to": "sg.96.443F",
+   "role": "context",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 1: come, sisters; I am a sacrifice to whoever shows my Beloved; found Him in sangat (CG1.3)."
+  },
+  {
+   "from": "sg.96.5DWW",
+   "to": "sg.96.T8DR",
+   "role": "support",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 2: wherever I look, the Master; in every heart; the Guru showed Hari with me (CG1.2) — the sight that the focus names as one Light."
+  },
+  {
+   "from": "sg.96.PMX0",
+   "to": "sg.96.S2CN",
+   "role": "focus",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 3: one air, one clay, one Light in all distinct beings, unmixed; by the Guru's grace the One is seen (CG1.1)."
+  },
+  {
+   "from": "sg.96.5CUT",
+   "to": "sg.96.MGC6",
+   "role": "context",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 4: nectar Bani dear to Gursikhs; the Guru's generous teaching (CG1.3)."
+  },
+  {
+   "from": "sg.96.E76M",
+   "to": "sg.96.E76M",
+   "role": "heading",
+   "lesson": "maajh.CG1",
+   "why": "Count-line closing Guru Ram Das Ji's seven Maajh chaupade; structural, not sung teaching."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.CG1",
+   "origins": [
+    "maajh.CG1"
+   ],
+   "focus": [
+    [
+     "sg.96.PMX0",
+     "sg.96.YMJQ",
+     "sg.96.S2CN"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji sees one air, one clay and one Light in every distinct being — a Light that is never mixed away — and asks a person to let the Guru show them others through that oneness instead of through rank or origin.",
+   "tension": "Ranking people by background, appearance or group, while also fearing that oneness would erase the differences that make each person who they are.",
+   "seeds": {
+    "child": "On the school trip nobody wants to partner the boy whose coat smells of his dad's fish shop. The teacher asks who will walk with him.",
+    "teen": "Your football team has a running joke about players from 'that' estate. Today a new striker from there turns up to training.",
+    "young": "In your first week at a new office you realise you had sorted your colleagues by accent and job title before you had learned their names.",
+    "adult": "As a hiring manager you notice you shortlist CVs with names like yours. This round you could read every application with the names hidden."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "notice",
+    "adult": "act"
+   },
+   "avoid": "Do not reduce the stanza to a diversity slogan without the Light and the Guru's grace; seeing as One is given 'gur parasaadee'. Do not use it to deny injustice or to tell people their identities do not matter. Flag 'bhin bhin na ralee kisai dee ralaaeea' as having more than one reading. Avoid naming castes or groups pejoratively in stories.",
+   "distinctFrom": "NBP–YHD (Guru Arjan Dev Ji) sees the One beautiful everywhere with 'no other'; VWL (Guru Ram Das Ji) makes Naam one's caste and honour; 0T9 (Ravidas) erases the gap between devotee and Lord. CG1 is the plainest statement of shared air, clay and Light in all people, and closes Guru Ram Das Ji's seven Maajh chaupade after HXD–9RA's longing for the Guru."
+  }
+ ]
+}

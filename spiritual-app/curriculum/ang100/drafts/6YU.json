@@ -1,0 +1,120 @@
+{
+ "group": "group.6YU",
+ "read": "Guru Arjan Dev Ji, Maajh (Ang 100), a prayer about what to ask for. Stanza 1: let me not forget You, so great a Giver; by grace let me be imbued in the company of devotees; that I may meditate on You day and night — grant me this gift. Stanza 2: into blind clay You placed awareness (surat); You gave everything, and good places to live; bliss, play, wonders — whatever pleases You comes to pass. Stanza 3: everything we take is given by the One: thirty-six kinds of delicious food, a comfortable bed, the cool breeze, effortless play and joy. Stanza 4: give me that intellect by which I never forget You; give me that understanding by which I meditate on You; with every breath I would sing Your virtues; Nanak takes the support of the Guru's feet.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html"
+ ],
+ "insights": [
+  {
+   "id": "6YU.1",
+   "insight": "Having counted the gifts — awareness in blind clay, food, a soft bed, a cool breeze — the prayer asks not for more of them but for the budh and mat (understanding) never to forget the Giver.",
+   "evidence": [
+    "sg.100.BESU",
+    "sg.100.6GS2",
+    "sg.100.EQJD",
+    "sg.100.068W",
+    "sg.100.LSLW"
+   ],
+   "misunderstanding": "That comforts are wrong to enjoy, or that asking for things is forbidden.",
+   "change": "A person adds to their prayers a request to remember, not only to receive.",
+   "lesson": "maajh.6YU"
+  },
+  {
+   "id": "6YU.2",
+   "insight": "Consciousness itself is a gift placed in 'blind clay'; wonder at being aware is a doorway to gratitude.",
+   "evidence": [
+    "sg.100.CLD0",
+    "sg.100.HDYR",
+    "sg.100.LTZM"
+   ],
+   "misunderstanding": "Despising the body as mere clay.",
+   "change": "Ordinary awareness becomes an occasion for wonder.",
+   "lesson": "maajh.6YU"
+  },
+  {
+   "id": "6YU.3",
+   "insight": "Remembrance day and night is itself a gift to ask for, found in the company of devotees and the support of the Guru.",
+   "evidence": [
+    "sg.100.Q4S3",
+    "sg.100.FX8X",
+    "sg.100.5RPB",
+    "sg.100.Z3UA"
+   ],
+   "misunderstanding": "That remembrance is achieved by willpower.",
+   "change": "A person asks for remembrance and seeks company that nourishes it.",
+   "lesson": "maajh.6YU"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.100.L1TS",
+   "to": "sg.100.L1TS",
+   "role": "heading",
+   "lesson": "maajh.6YU",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.100.Q4S3",
+   "to": "sg.100.5RPB",
+   "role": "support",
+   "lesson": "maajh.6YU",
+   "why": "Stanza 1: 'let me not forget You, great Giver' — remembrance asked for as a gift, in devotees' company (6YU.3)."
+  },
+  {
+   "from": "sg.100.CLD0",
+   "to": "sg.100.LTZM",
+   "role": "support",
+   "lesson": "maajh.6YU",
+   "why": "Stanza 2: awareness placed in blind clay, everything given, all as it pleases You (6YU.2)."
+  },
+  {
+   "from": "sg.100.BESU",
+   "to": "sg.100.Z3UA",
+   "role": "focus",
+   "lesson": "maajh.6YU",
+   "why": "Stanzas 3–4: the catalogue of comforts given, then the request for the understanding never to forget and to sing with every breath (6YU.1)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.6YU",
+   "origins": [
+    "maajh.6YU"
+   ],
+   "focus": [
+    [
+     "sg.100.BESU",
+     "sg.100.6GS2",
+     "sg.100.EQJD",
+     "sg.100.068W",
+     "sg.100.LSLW",
+     "sg.100.Z3UA"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji counts the comforts the Giver provides — food, a soft bed, a cool breeze, awareness itself — and then asks not for more of them but for the understanding never to forget the One who gave them.",
+   "tension": "Enjoying comforts while forgetting their Giver, and letting prayer shrink into a list of further wants.",
+   "seeds": {
+    "child": "Your bedtime ardaas is always a list: a bike, a puppy, no homework. Tonight you are too sleepy to think of anything to ask for, and you wonder what else there is to say.",
+    "teen": "Your family has just moved into a house where you finally have your own room. At the housewarming you are asked to say the ardaas, and you realise you haven't thought once about the years of sharing.",
+    "young": "A month into a well-paid job — good food, a cool flat, a soft bed — you notice you've stopped noticing any of it, and your prayers have shrunk to asking for the next raise.",
+    "adult": "Recovering from a stroke, you feel a cool breeze on the hand that was numb for weeks, and you wonder for the first time what you actually want to pray for."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Do not shame enjoyment of food, comfort or a good home; the shabad lists them as gifts. Do not forbid asking for things (H0N says ask like a child). Do not treat the body as worthless 'clay'. Keep the turn to remembrance as a prayer for understanding, not a rule.",
+   "distinctFrom": "Z64 (Siree, Guru Ram Das Ji) exposes clinging to the gift instead of the Giver; 6YU is a prayer about what to ask for once the gifts are counted. H0N (Maajh) frees a person to ask like a child; 6YU asks above all for the mind that remembers. FJC (next) continues the Maajh prayers on Ang 100."
+  }
+ ]
+}

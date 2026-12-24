@@ -1,0 +1,159 @@
+{
+ "group": "group.23C",
+ "read": "Bhagat Beni Ji in Siree Raag, to be sung in the 'pahariaa' setting of the Watches (heading), with the Mool invocation. Stanza 1: O man, in the coil of the womb your attention was turned upward in meditation; in that body you had no pride of status, day and night only the One, free of ignorance; remember those days of great pain — now your mind is spread far and wide; leaving the womb for the mortal world you forgot the Lord. Rahao: later you will regret it, fool — by what evil counsel and doubt are you gripped? Remember Ram, or you will go to the city of death, wandering without devotion. Stanza 2: in childhood you are absorbed in play and sweet tastes, attachment growing moment by moment; tasting poison as if nectar, the five passions torment; you abandon meditation, discipline and good deeds and do not worship Naam; desire surges, the mind is stained, and you are bound to another (worldly bonds). Stanza 3: in the heat of youth you gaze at others' wives, not knowing right time from wrong; drunk on lust you do not know sin from virtue; seeing children and wealth the mind grows proud and loses Ram from the heart; others die, yet you weigh up your wealth, and waste life in pleasures. Stanza 4: hair whiter than a lotus flower, the voice faint as from the underworld; the eyes water, intellect and strength gone, yet desire churns like a churning-stick; so the mind rains corruption and the body's lotus withers; abandoning the Bani of the Unmanifest, in the end you regret. Stanza 5: seeing little grandchildren, affection and pride stir, yet there is no understanding; you crave a longer life though the eyes no longer see; strength exhausted, the mind-bird flies, and the body is not wanted in the home's courtyard. Beni says: listen, devotees — who has ever found liberation by dying?",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=93",
+  "https://www.gurugranthdarpan.net/0093.html"
+ ],
+ "insights": [
+  {
+   "id": "23C.1",
+   "insight": "Neither age nor death frees a person by itself: in Beni's old age desire still churns as strength fails, and his closing question — who found liberation by dying? — points to freedom that must be found while living.",
+   "evidence": [
+    "sg.93.Z6SX",
+    "sg.93.QGW7",
+    "sg.93.3FLG",
+    "sg.93.47YJ"
+   ],
+   "misunderstanding": "That old age is shameful, or that the closing line denies hope to the dying.",
+   "change": "A person stops waiting for age, retirement or circumstance to settle their restlessness and turns to remembrance now.",
+   "lesson": "siree.23C"
+  },
+  {
+   "id": "23C.2",
+   "insight": "In the womb attention was single and free of pride of status; life's stages scatter it — play, passion, pride in children and wealth.",
+   "evidence": [
+    "sg.93.P2R1",
+    "sg.93.LFAZ",
+    "sg.93.455X",
+    "sg.93.QYHP",
+    "sg.93.GR1C",
+    "sg.93.82D7"
+   ],
+   "misunderstanding": "That childhood, sexuality or family are themselves the fault.",
+   "change": "A person recognises which stage-specific pull is scattering their attention now.",
+   "lesson": "siree.23C"
+  },
+  {
+   "id": "23C.3",
+   "insight": "'Others die, yet you weigh up your wealth': seeing death around us does not by itself wake us.",
+   "evidence": [
+    "sg.93.NXN1"
+   ],
+   "misunderstanding": "That witnessing death should make a person fearful or morbid.",
+   "change": "A person lets the deaths they witness change what they weigh.",
+   "lesson": "siree.23C"
+  },
+  {
+   "id": "23C.4",
+   "insight": "The rahao asks by what evil counsel and doubt one is gripped, and calls to remember Ram rather than drift without devotion.",
+   "evidence": [
+    "sg.93.VYBD",
+    "sg.93.Q7Z3"
+   ],
+   "misunderstanding": "Treating 'jam pur' as a literal threat of hell.",
+   "change": "Regret is anticipated and turned into remembrance.",
+   "lesson": "siree.23C"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.93.Y8CW",
+   "to": "sg.93.C8NQ",
+   "role": "heading",
+   "lesson": "siree.23C",
+   "why": "Heading naming Bhagat Beni Ji and the 'pahariaa' (Watches) tune, then the Mool invocation."
+  },
+  {
+   "from": "sg.93.P2R1",
+   "to": "sg.93.QYHP",
+   "role": "context",
+   "lesson": "siree.23C",
+   "why": "Stanza 1: single-pointed attention in the womb, no pride of status, then forgetting — the starting point of the decline (23C.2)."
+  },
+  {
+   "from": "sg.93.VYBD",
+   "to": "sg.93.Q7Z3",
+   "role": "support",
+   "lesson": "siree.23C",
+   "why": "Rahao: what evil counsel grips you? Remember Ram rather than wander without devotion (23C.4)."
+  },
+  {
+   "from": "sg.93.GR1C",
+   "to": "sg.93.4YZ9",
+   "role": "context",
+   "lesson": "siree.23C",
+   "why": "Stanza 2: childhood play and sweet tastes; poison tasted as nectar; worldly bonds."
+  },
+  {
+   "from": "sg.93.J4DL",
+   "to": "sg.93.NXN1",
+   "role": "context",
+   "lesson": "siree.23C",
+   "why": "Stanza 3: youth's passion, pride in children and wealth; 'others die, yet you weigh your wealth' (23C.3)."
+  },
+  {
+   "from": "sg.93.Z6SX",
+   "to": "sg.93.MD12",
+   "role": "focus",
+   "lesson": "siree.23C",
+   "why": "Stanza 4: white hair, faint voice, strength gone, yet desire churns; the body-lotus withers — age has not freed the mind (23C.1)."
+  },
+  {
+   "from": "sg.93.X1NM",
+   "to": "sg.93.8FHY",
+   "role": "support",
+   "lesson": "siree.23C",
+   "why": "Stanza 5: attachment to grandchildren, craving more life, the mind-bird flies and the body is unwanted — the end without freedom."
+  },
+  {
+   "from": "sg.93.47YJ",
+   "to": "sg.93.47YJ",
+   "role": "focus",
+   "lesson": "siree.23C",
+   "why": "Beni's closing question to devotees: who has ever found liberation by dying? (23C.1)"
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.23C",
+   "origins": [
+    "siree.23C"
+   ],
+   "focus": [
+    [
+     "sg.93.Z6SX",
+     "sg.93.QGW7",
+     "sg.93.3FLG",
+     "sg.93.MD12"
+    ],
+    [
+     "sg.93.47YJ"
+    ]
+   ],
+   "teaching": "Bhagat Beni Ji follows a life from the womb's single-pointed remembrance to an old age in which desire still churns as strength fails, and asks devotees who has ever been freed simply by dying — freedom has to be found while living, not waited for from age, retirement or death.",
+   "tension": "Assuming that time will settle our restlessness for us — 'it'll calm down when I'm older, when I retire, at the end'.",
+   "seeds": {
+    "child": "You keep promising you will stop calling your little brother the nickname he hates 'when you're older'. Today he is crying about it again, and Dad admits he still has to work at not teasing his own brother.",
+    "teen": "You tell yourself your temper will sort itself out once you leave home and get away from your annoying family. Tonight you slammed a door on your mother again.",
+    "young": "You assumed the money worry would vanish once you earned more. Your salary has doubled in three years and you still lie awake checking your account.",
+    "adult": "Your children have left home and you expected to feel settled at last. Instead you spend your evenings arguing with strangers in online comment sections and snapping at your wife over nothing."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not portray ageing bodies with contempt or make old people objects of pity; Beni's imagery is about desire outlasting strength. Do not use 'jam pur' or the unwanted body to frighten. Keep stanza 3's sexual line out of child and teen stories. Do not read the closing question as denying grace to the dying; it is a call to jeevan mukti, freedom while living. Avoid implying children, grandchildren or wealth are the fault.",
+   "distinctFrom": "The Pahare (GY8 and LZR by Guru Nanak Dev Ji, Z64 by Guru Ram Das Ji, NPD by Guru Arjan Dev Ji) also walk through life's watches; LZR asks what remains when capacities fade. Beni's distinct contribution is that desire does not age out, and his closing question: no one is freed merely by dying. Q0W (Trilochan) is a cry for embrace at the moment of awakening."
+  }
+ ]
+}

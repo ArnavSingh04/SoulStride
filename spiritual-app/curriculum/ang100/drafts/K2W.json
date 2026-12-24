@@ -1,0 +1,134 @@
+{
+ "group": "group.K2W",
+ "read": "Guru Arjan Dev Ji begins: those who have fixed their minds on the True Guru are perfect and honoured; in those to whom He Himself is kind, spiritual wisdom wells up; those with it written on their foreheads have received the Lord’s Name. The rahao: my mind, meditate on the one Name; the peace of all peace wells up, and one goes to the court robed in honour. Stanza 2: the fear of birth and death has gone, replaced by loving devotion to the Lord of the world; in holy company one becomes pure and He Himself cherishes us; the filth of birth and death is cut away, and seeing the Guru one is enraptured. Stanza 3: the Supreme Lord God pervades every place; the One is the Giver of all, there is no other; in His sanctuary one is freed, and whatever He wills happens. Stanza 4: those in whose minds the Supreme Lord dwells are perfect and honoured; their pure glory is manifest throughout the world; Nanak is a sacrifice to those who have meditated on my God.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=45",
+  "https://www.gurugranthdarpan.net/0045.html"
+ ],
+ "insights": [
+  {
+   "id": "K2W.1",
+   "insight": "The fear (bhau) of birth and death goes and loving devotion (bhaau) takes its place: love, not reassurance, displaces existential fear.",
+   "evidence": [
+    "sg.45.85KE"
+   ],
+   "misunderstanding": "Two words that sound close must mean the same thing; or fear is removed by argument.",
+   "change": "Meet dread with an act of loving devotion rather than more worrying.",
+   "lesson": "siree.80"
+  },
+  {
+   "id": "K2W.2",
+   "insight": "Rahao: meditating on the one Name, the peace of all peace wells up.",
+   "evidence": [
+    "sg.45.U443",
+    "sg.45.MST8"
+   ],
+   "misunderstanding": "Peace depends on circumstances being safe.",
+   "change": "Return to the one Name when fear rises.",
+   "lesson": "siree.80"
+  },
+  {
+   "id": "K2W.3",
+   "insight": "In holy company one becomes pure and the One Himself cherishes us; seeing the Guru brings rapture.",
+   "evidence": [
+    "sg.45.HPDC",
+    "sg.45.S4KQ"
+   ],
+   "misunderstanding": "We must protect ourselves alone.",
+   "change": "Let oneself be cared for in sangat.",
+   "lesson": "siree.80"
+  },
+  {
+   "id": "K2W.4",
+   "insight": "One Giver pervades every place; in His sanctuary there is freedom.",
+   "evidence": [
+    "sg.45.Z3AL",
+    "sg.45.HWYQ",
+    "sg.45.M03R"
+   ],
+   "misunderstanding": "“Keetaa lorre su hoe” is fatalism.",
+   "change": "Take refuge rather than control.",
+   "lesson": "siree.80"
+  },
+  {
+   "id": "K2W.5",
+   "insight": "Wisdom and the Name come by His kindness; those with the One within are honoured.",
+   "evidence": [
+    "sg.45.X5M6",
+    "sg.45.EZ3R",
+    "sg.45.7UYZ",
+    "sg.45.5D0K",
+    "sg.45.LP25",
+    "sg.45.475N"
+   ],
+   "misunderstanding": "Destiny decides who may practise.",
+   "change": "Meditate without asking whether one is chosen.",
+   "lesson": "siree.80"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.45.4EZ1",
+   "to": "sg.45.4EZ1",
+   "role": "heading",
+   "lesson": "siree.80",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.45.X5M6",
+   "to": "sg.45.7UYZ",
+   "role": "support",
+   "lesson": "siree.80",
+   "why": "Minds fixed on the Guru; wisdom by kindness; the Name received."
+  },
+  {
+   "from": "sg.45.U443",
+   "to": "sg.45.S4KQ",
+   "role": "focus",
+   "lesson": "siree.80",
+   "why": "Rahao: the one Name and the peace of all peace; then the fear of birth and death replaced by loving devotion, holy company and the Guru’s sight."
+  },
+  {
+   "from": "sg.45.Z3AL",
+   "to": "sg.45.M03R",
+   "role": "support",
+   "lesson": "siree.80",
+   "why": "One Giver in every place; freedom in His sanctuary."
+  },
+  {
+   "from": "sg.45.5D0K",
+   "to": "sg.45.475N",
+   "role": "support",
+   "lesson": "siree.80",
+   "why": "Those with the One within are honoured; Nanak’s sacrifice."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.80",
+   "origins": [
+    "siree.80"
+   ],
+   "focus": [
+    [
+     "sg.45.U443",
+     "sg.45.MST8",
+     "sg.45.85KE",
+     "sg.45.HPDC",
+     "sg.45.S4KQ"
+    ]
+   ],
+   "teaching": "It asks a person gripped by dread of death and loss to let loving devotion take the place of fear, because the shabad’s turn is from bhau to bhaau, fear to love, in the company where the One cherishes us.",
+   "tension": "Fear of death and loss can take over the mind, and reassurance never quite reaches it.",
+   "seeds": {
+    "child": "Boy, 8. After a classmate’s dad died, you keep asking your mum whether she will die too. She suggests spending the evening doing something loving together and ending with ardaas. [Decision · act: what they do this evening]",
+    "teen": "Girl, 15. Since a documentary about the climate you have been consumed by dread about the future. A friend invites you to help plant the langar garden on Saturday. [Decision · act: go and plant]",
+    "young": "Man, 26. Suddenly afraid of ageing and dying, you have been scrolling longevity videos every night. A friend asks you to help serve lunch at the gurdwara’s elders’ day. [Decision · prioritise: Saturday]",
+    "adult": "Woman, 59. Since a close friend died, fear of your own death grips your nights. Your daughter asks you to teach her the shabads you love. [Decision · act: begin teaching her]"
+   },
+   "avoid": "Present the bhau/bhaau contrast as meaning, with the wordplay in optional help; no sound-matching questions (the old lesson’s flaw). Do not promise that faith removes all fear or grief; never score grief. Handle children’s fear of death gently. Destiny lines are not fatalism.",
+   "distinctFrom": "6JP holds equanimity before death through trust in the Sustainer; CWQ replaces fears with awe; K2W replaces dread with love and devotion in holy company. 67N sings against anxiety; K2W meets existential fear with loving devotion and service."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "group": "group.3M9",
+ "read": "Second salok before pauri 16 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Attachment to Maya is pitch darkness; neither this shore nor the far shore can be seen. The ignorant self-willed suffer terribly and drown, having forgotten Hari's Naam. They rise in the early morning and perform many rites, but their love is for duality. Those who serve their True Guru cross the terrifying world-ocean. Nanak: Gurmukhs merge in Truth, enshrining the True Naam in their hearts. Linked with T40 and pauri DXW.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "3M9.1",
+   "insight": "Attachment to Maya is a darkness in which neither shore is visible; a person can be busy, even religious, and still be lost.",
+   "evidence": [
+    "sg.89.9D4M",
+    "sg.89.A6UH"
+   ],
+   "misunderstanding": "That the salok condemns everyone who struggles or that drowning is a threat.",
+   "change": "A person admits disorientation instead of covering it with activity.",
+   "lesson": "siree.3M9"
+  },
+  {
+   "id": "3M9.2",
+   "insight": "Rising early and performing many rites does not help if the heart's love is for duality; serving the Guru and enshrining Naam in the heart is what crosses.",
+   "evidence": [
+    "sg.89.GPP9",
+    "sg.89.R9QC",
+    "sg.89.1W8K"
+   ],
+   "misunderstanding": "That early rising, Nitnem or discipline are worthless; the salok targets love turned elsewhere.",
+   "change": "A person checks where their attention actually goes during their practice.",
+   "lesson": "siree.3M9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.W3BX",
+   "to": "sg.89.W3BX",
+   "role": "heading",
+   "lesson": "siree.3M9",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.89.9D4M",
+   "to": "sg.89.GPP9",
+   "role": "focus",
+   "lesson": "siree.3M9",
+   "why": "Darkness with no shore, drowning in forgetfulness, and early-morning rites with love for duality (3M9.1, 3M9.2)."
+  },
+  {
+   "from": "sg.89.R9QC",
+   "to": "sg.89.1W8K",
+   "role": "support",
+   "lesson": "siree.3M9",
+   "why": "Serving the True Guru crosses; Gurmukhs enshrine the True Naam and merge in Truth — the way out of the dark (3M9.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.3M9",
+   "origins": [
+    "siree.3M9"
+   ],
+   "focus": [
+    [
+     "sg.89.9D4M",
+     "sg.89.A6UH",
+     "sg.89.GPP9"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji describes attachment as a darkness where no shore is visible — and notes that a person can rise early and perform many rites inside that darkness — asking where the heart's love actually goes during one's practice.",
+   "tension": "Using a full, disciplined religious routine to cover a heart that is elsewhere, and feeling lost despite all the activity.",
+   "seeds": {
+    "child": "At assembly you sing the loudest so the teacher will notice you, and afterwards you can't remember a single word of what you sang.",
+    "teen": "You keep a fast before every exam because it feels lucky. This time you realise you spent the whole fast thinking only about marks.",
+    "young": "You've stacked your mornings: gym at five, paath through earbuds on the treadmill, emails by six. You notice the whole paath went by while you calculated your investments.",
+    "adult": "You wake at four for a long routine of paath, and lately you spend the whole time rehearsing tomorrow's argument with your business partner."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "interpret",
+    "young": "prioritise",
+    "adult": "notice"
+   },
+   "avoid": "Do not dismiss Nitnem, amrit vela or discipline — Gurbani values the early hours; the point is love turned to duality. Do not use 'drowning' as a threat or say the struggling are beyond help. Do not compare or rank traditions' practices.",
+   "distinctFrom": "Read with T40 (fine clothes over a false mind, giving orders) and pauri DXW (Hari sits as Judge, honours the truthful). T40 exposes adornment; 3M9 exposes busy ritual; the pauri names the One who sees through both and shelters the helpless. LZR noted that ritual cannot replace loving devotion as one stanza among four; 3M9 makes the darkness of attachment and the early-morning rite its whole point."
+  }
+ ]
+}

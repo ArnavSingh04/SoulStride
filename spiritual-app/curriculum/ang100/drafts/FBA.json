@@ -1,0 +1,114 @@
+{
+ "group": "group.FBA",
+ "read": "Pauri 8 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks EPE and D95. You created the whole world and arranged sustenance (rijak) for it. Some eat by trickery and deceit, pouring falsehood and fraud from their mouths; they do what pleases You — You have set them to that work. To some You give understanding of Truth and inexhaustible treasures. Those who eat while remembering Hari, their eating is fruitful; those who do not remember go about with hands stretched out, their craving never satisfied.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "FBA.1",
+   "insight": "The Creator arranges sustenance for all; earning by deceit and lies grows from forgetting this, and leaves the deceiver's hands still outstretched — craving never satisfied.",
+   "evidence": [
+    "sg.85.FRHW",
+    "sg.85.51D2",
+    "sg.85.ANB2"
+   ],
+   "misunderstanding": "That poverty or need is a sign of forgetting God.",
+   "change": "A person tempted to cut corners for income remembers who provides and what deceit does to their own hunger.",
+   "lesson": "siree.FBA"
+  },
+  {
+   "id": "FBA.2",
+   "insight": "Even the deceivers act within the Hukam ('You set them to that work'); this is no excuse but a reminder that understanding of Truth is itself a gift.",
+   "evidence": [
+    "sg.85.TNRE",
+    "sg.85.ECQ5"
+   ],
+   "misunderstanding": "That deceit is justified because God 'made them do it'.",
+   "change": "Humility instead of contempt towards those who deceive, without excusing the deceit.",
+   "lesson": "siree.FBA"
+  },
+  {
+   "id": "FBA.3",
+   "insight": "Eating and earning while remembering Hari makes them fruitful; inexhaustible treasure is understanding of Truth.",
+   "evidence": [
+    "sg.85.ECQ5",
+    "sg.85.ANB2"
+   ],
+   "misunderstanding": "A promise of wealth for the devout.",
+   "change": "Ordinary earning and eating are done with remembrance.",
+   "lesson": "siree.FBA"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.2Q7Y",
+   "to": "sg.85.2Q7Y",
+   "role": "heading",
+   "lesson": "siree.FBA",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.85.FRHW",
+   "to": "sg.85.51D2",
+   "role": "focus",
+   "lesson": "siree.FBA",
+   "why": "The Creator provides sustenance; some eat by trickery and lies (FBA.1)."
+  },
+  {
+   "from": "sg.85.TNRE",
+   "to": "sg.85.ECQ5",
+   "role": "support",
+   "lesson": "siree.FBA",
+   "why": "They act within the Hukam; to some is given Truth and inexhaustible treasure (FBA.2)."
+  },
+  {
+   "from": "sg.85.ANB2",
+   "to": "sg.85.ANB2",
+   "role": "focus",
+   "lesson": "siree.FBA",
+   "why": "Eating in remembrance is fruitful; the forgetful go with hands outstretched (FBA.1, FBA.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.FBA",
+   "origins": [
+    "siree.FBA"
+   ],
+   "focus": [
+    [
+     "sg.85.FRHW",
+     "sg.85.51D2"
+    ],
+    [
+     "sg.85.ANB2"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji reminds a person that the Creator has already arranged their sustenance, so that earning by deceit only leaves the hands still outstretched, while earning and eating in remembrance of Hari is what makes them fruitful.",
+   "tension": "The pull to cut corners or deceive for income, driven by fear that there will not be enough.",
+   "seeds": {
+    "child": "At the school fair your friend says you'll both get extra sweets if you tell the stallholder you lost your tokens. You still have yours in your pocket.",
+    "teen": "On your Saturday job at the market stall the owner tells you to put the bruised apples at the bottom of each customer's bag.",
+    "young": "As a new estate agent you're coached to tell every viewer 'there's already another offer', whether there is or not.",
+    "adult": "As a taxi driver, you see that the tourists in the back have no idea which route is shorter, and it has been a slow week."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "speak",
+    "adult": "act"
+   },
+   "avoid": "Do not imply that the poor or struggling have forgotten God, or that remembrance brings wealth. Line 4 (they do what pleases You) must not be taught as an excuse for deceit or as fatalism. Do not condemn earning, profit or business.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks: EPE (anxiety from not knowing the Will) and D95 (the fading safflower colour). The saloks show the inner anxiety and the bright, fading attractions; the pauri shows their outer fruit — deceit for livelihood and hands that stay outstretched — and the remedy, eating in remembrance. NPD's sales-job seed is about habit-forming small lies; FBA is about trust in provision. Pauri 9 (2NL, next) turns to everyone begging at the one door."
+  }
+ ]
+}

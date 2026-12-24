@@ -1,0 +1,114 @@
+{
+ "group": "group.D95",
+ "read": "Second salok before pauri 8 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with EPE and pauri FBA. O self-willed one without Naam, do not be fooled by the colour of the safflower (kasumbhaa): its colour lasts a few days and its worth is trifling. Attached to duality the foolish, blind and ignorant waste away; like worms in filth they rot in it again and again. Nanak: those dyed in Naam are truly colourful, through the Guru's natural ease; the colour of devotion does not fade, and they remain absorbed in sahaj.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "D95.1",
+   "insight": "The safflower's dazzling dye fades in days and is worth little — bright attractions of duality look permanent but do not hold.",
+   "evidence": [
+    "sg.85.8DQM",
+    "sg.85.VG50"
+   ],
+   "misunderstanding": "That beauty, colour or enjoyment are themselves bad.",
+   "change": "A person learns to ask of a bright new attraction how long its colour will last.",
+   "lesson": "siree.D95"
+  },
+  {
+   "id": "D95.2",
+   "insight": "Being dyed in Naam through the Guru gives a colour that does not wash out; devotion's colour is kept in effortless ease (sahaj), not by straining.",
+   "evidence": [
+    "sg.85.0SCD",
+    "sg.85.76N7"
+   ],
+   "misunderstanding": "That devotion is grim and colourless compared with the world.",
+   "change": "A person looks for what dyes them deeply and lets it soak in over time.",
+   "lesson": "siree.D95"
+  },
+  {
+   "id": "D95.3",
+   "insight": "Attachment to duality is pictured as worms that keep rotting in filth — a strong image of being consumed by what one clings to.",
+   "evidence": [
+    "sg.85.BLAT",
+    "sg.85.YJ91"
+   ],
+   "misunderstanding": "Using the image as an insult for people one disagrees with.",
+   "change": "The image is turned on one's own clinging, not on others.",
+   "lesson": "siree.D95"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.UPDZ",
+   "to": "sg.85.UPDZ",
+   "role": "heading",
+   "lesson": "siree.D95",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.85.8DQM",
+   "to": "sg.85.VG50",
+   "role": "focus",
+   "lesson": "siree.D95",
+   "why": "Do not be fooled by the safflower's colour — it lasts a few days and is worth little (D95.1)."
+  },
+  {
+   "from": "sg.85.BLAT",
+   "to": "sg.85.YJ91",
+   "role": "context",
+   "lesson": "siree.D95",
+   "why": "The worms-in-filth image of duality (D95.3); read in place, kept out of the excerpt so it is not used to shame anyone."
+  },
+  {
+   "from": "sg.85.0SCD",
+   "to": "sg.85.76N7",
+   "role": "focus",
+   "lesson": "siree.D95",
+   "why": "Those dyed in Naam are truly colourful; devotion's colour never fades (D95.2) — completes the contrast."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.D95",
+   "origins": [
+    "siree.D95"
+   ],
+   "focus": [
+    [
+     "sg.85.8DQM",
+     "sg.85.VG50"
+    ],
+    [
+     "sg.85.0SCD",
+     "sg.85.76N7"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji contrasts the safflower's bright dye, gone in a few days, with the colour of devotion to Naam that never washes out, asking a person what is actually dyeing their life.",
+   "tension": "Being dazzled by bright, fast-fading attractions and mistaking their intensity for lasting worth.",
+   "seeds": {
+    "child": "You swapped your best marble for a shiny holographic card everyone wanted on Monday. By Friday nobody in class cares about the cards, and your friend still has the marble.",
+    "teen": "A new friend group is all parties and in-jokes, and you have quietly stopped answering the friend who stuck by you through your parents' divorce.",
+    "young": "The new job's rooftop parties, free lunches and branded hoodies dazzled you. Six months in, you notice nobody there has asked how you actually are.",
+    "adult": "For a year you have chased a circle of glamorous business contacts. Your oldest friend from the gurdwara has been ill for a month and you have not visited."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "act",
+    "young": "notice",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not shame enjoyment, beauty or new friendships; the contrast is with what fades versus Naam's colour. Do not use the worms-in-filth image as a description of people. 'Moorakh andh gavaar' are descriptions of the condition of duality, not verdicts on persons.",
+   "distinctFrom": "Read with EPE (the first salok: anxiety from not knowing the Will) and pauri FBA (deceit and forgetting leave the hands outstretched). D95 gives the image — a fading dye — for the false satisfactions FBA's deceivers chase. 7BZ–F3Q (Guru Arjan Dev Ji) is about nectar making temptation tasteless; D95 is about fast versus fading colour."
+  }
+ ]
+}

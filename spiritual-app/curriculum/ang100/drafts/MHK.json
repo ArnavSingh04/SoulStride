@@ -1,0 +1,130 @@
+{
+ "group": "group.MHK",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 3, repeats the farming image in the idiom of Islam: make good conduct (“amal”) the soil, the Word the seed and truth the water you give daily; become the farmer and grow faith (“eemaan”); fool, this is how you will understand heaven and hell. The rahao: do not think the Husband Lord is attained by talk; in pride of wealth and the glory of beauty, life is wasted. Stanza 2: the body’s faults are mud and this mind is a frog that knows nothing of the lotus beside it; the bumblebee teacher keeps singing to it, but how can it understand unless it is made to understand? Stanza 3: speaking and listening are a song on the wind while the mind stays dyed in maya; the Master’s grace rests on those who meditate on the One with the whole heart. Stanza 4: you keep the thirty fasts and the five prayers as companions, hoping the name “Satan” will not be attached to you (Sahib Singh’s reading; the line is read in more than one way); Nanak says you must walk the road, so why gather wealth and property?",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+  "https://www.gurugranthdarpan.net/0024.html"
+ ],
+ "insights": [
+  {
+   "id": "MHK.1",
+   "insight": "Rahao: the Beloved is not attained by talk; pride in wealth and beauty wastes a life.",
+   "evidence": [
+    "sg.24.V8G6",
+    "sg.24.APFB"
+   ],
+   "misunderstanding": "Saying the right words is the whole work.",
+   "change": "Stop treating knowledgeable talk as arrival.",
+   "lesson": "siree.27"
+  },
+  {
+   "id": "MHK.2",
+   "insight": "The frog lives in mud beside the lotus and never knows it, though the bee keeps singing: nearness to a teaching is not understanding, which comes when one is made to understand.",
+   "evidence": [
+    "sg.24.4D0D",
+    "sg.24.H434"
+   ],
+   "misunderstanding": "Hearing a lesson often proves it has been understood.",
+   "change": "Ask what a teaching one has heard for years actually says and does in one’s life.",
+   "lesson": "siree.27"
+  },
+  {
+   "id": "MHK.3",
+   "insight": "Speaking and listening are wind while the mind stays in maya; grace rests on those who remember the One with the whole heart.",
+   "evidence": [
+    "sg.24.6EK5",
+    "sg.24.Y6PF"
+   ],
+   "misunderstanding": "Listening and speaking are worthless.",
+   "change": "Let hearing become wholehearted remembrance.",
+   "lesson": "siree.27"
+  },
+  {
+   "id": "MHK.4",
+   "insight": "Conduct as soil, Word as seed, truth as water: faith is grown, and through it heaven and hell are understood.",
+   "evidence": [
+    "sg.24.SGZF",
+    "sg.24.CTTA"
+   ],
+   "misunderstanding": "Heaven and hell are threats to motivate behaviour.",
+   "change": "Grow faith through conduct instead of fear of reward or punishment.",
+   "lesson": "siree.27"
+  },
+  {
+   "id": "MHK.5",
+   "insight": "Outward observance does not remove a bad name if conduct does not change, and one must walk on, so why hoard?",
+   "evidence": [
+    "sg.24.GAW0",
+    "sg.24.ZSTQ"
+   ],
+   "misunderstanding": "Fasting and prayer are being mocked.",
+   "change": "Let observance and conduct match.",
+   "lesson": "siree.27"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.24.07U9",
+   "to": "sg.24.07U9",
+   "role": "heading",
+   "lesson": "siree.27",
+   "why": "Siree Raag Mahalla 1 Ghar 3 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.24.SGZF",
+   "to": "sg.24.CTTA",
+   "role": "support",
+   "lesson": "siree.27",
+   "why": "Farming image in Islamic idiom: conduct, Word, truth and faith; how heaven and hell are understood."
+  },
+  {
+   "from": "sg.24.V8G6",
+   "to": "sg.24.H434",
+   "role": "focus",
+   "lesson": "siree.27",
+   "why": "Rahao: not by talk, and pride in wealth and beauty wastes life; then the frog beside the lotus deaf to the bee."
+  },
+  {
+   "from": "sg.24.6EK5",
+   "to": "sg.24.Y6PF",
+   "role": "support",
+   "lesson": "siree.27",
+   "why": "Talk and listening as wind; grace for wholehearted remembrance."
+  },
+  {
+   "from": "sg.24.GAW0",
+   "to": "sg.24.ZSTQ",
+   "role": "context",
+   "lesson": "siree.27",
+   "why": "Thirty fasts and five prayers and the line on “naau saitaan”, read in place with its contested reading noted; walking on, so why hoard."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.27",
+   "origins": [
+    "siree.27",
+    "siree.27.bee"
+   ],
+   "focus": [
+    [
+     "sg.24.V8G6",
+     "sg.24.APFB",
+     "sg.24.4D0D",
+     "sg.24.H434"
+    ]
+   ],
+   "teaching": "It asks a person who lives right beside the teaching, hearing and speaking it often, to admit they may be the frog in the mud next to the lotus, and to seek wholehearted remembrance instead of talk.",
+   "tension": "Familiarity makes us feel we already understand what we hear every week, while our lives stay in the same mud.",
+   "seeds": {
+    "child": "Boy, 10. Your mum is a brilliant maths teacher, but you have never once asked her for help. Now you are stuck on fractions the night before a test and she is in the next room. [Decision · act: ask his mum for help]",
+    "teen": "Girl, 15. You have been to Gurmat camp every summer since you were five and can recite Japji at speed. A friend who has just started asks what one line means, and you have no idea. [Decision · act: answer honestly about the line]",
+    "young": "Man, 26. You have listened to hundreds of hours of katha podcasts on your commute. Your sister points out, kindly, that you are still the same short-tempered person every morning. [Decision · notice: what the podcasts haven’t changed]",
+    "adult": "Woman, 49. You have hosted the weekly Sukhmani Sahib in your living room for fifteen years. After you shout at a delivery driver, your teenage son says, “You read it, but you don’t live it.” [Decision · interpret: what to make of her son’s charge]"
+   },
+   "avoid": "Treat the Islamic idiom (amal, eemaan, bhisat, dojak, fasts, namaz) with respect: Guru Nanak speaks to Muslims in their own terms and his critique of empty observance applies equally to Sikh practice. Do not mock fasting or prayer. Line 10 is read differently by commentators; keep it in context, note “one reading”, and flag for scholarly review. Heaven and hell are not threats here. The frog is not a slur on people.",
+   "distinctFrom": "VYY (previous) uses the farming image for pride and patient tending; MHK uses the frog and the bee for nearness without understanding. QD9 (next) addresses the mullah and qazi about titles and death. 36H says reading can become a load; MHK says one can live beside the lotus and never know it."
+  }
+ ]
+}

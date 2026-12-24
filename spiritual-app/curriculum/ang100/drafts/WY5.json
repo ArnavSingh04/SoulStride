@@ -1,0 +1,61 @@
+{
+ "group": "group.WY5",
+ "read": "First chhant stanza of Guru Arjan Dev Ji's Siree Raag chhants, answering the dakhna in group.5VL. Love for the lotus feet is the saints' way of life; love of duality is contrary and improper, and the servants do not like it; without the Beloved's glimpse how can they be patient even for a moment? Without Naam body and mind are empty, like a fish dying without water. 'Meet me, my Beloved, support of my breath; in the company of the holy I sing Your virtues.' Nanak prays: Lord, show grace and absorb me, body and mind, in Your embrace. Taught with the dakhna as one lesson (siree.5VL) because the chhant lives out the dakhna's question of how the Beloved within can be seen.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "WY5.1",
+   "insight": "Love for the lotus feet is the saints' 'reet' — a way of life — and divided love feels contrary to it.",
+   "evidence": [
+    "sg.80.HMW1",
+    "sg.80.KL5D"
+   ],
+   "misunderstanding": "That devotion means despising everything else.",
+   "change": "A person notices which loves pull them in two directions.",
+   "lesson": "siree.5VL"
+  },
+  {
+   "id": "WY5.2",
+   "insight": "For the devotee even a moment without the glimpse is unbearable, like a fish without water; this longing is itself a form of love.",
+   "evidence": [
+    "sg.80.375L",
+    "sg.80.S74T"
+   ],
+   "misunderstanding": "That longing is a sign of spiritual failure.",
+   "change": "Ache for the Divine is honoured rather than suppressed.",
+   "lesson": "siree.5VL"
+  },
+  {
+   "id": "WY5.3",
+   "insight": "The prayer is sung in sangat and ends in asking for grace — body and mind absorbed in the Beloved's embrace.",
+   "evidence": [
+    "sg.80.SC1W",
+    "sg.80.BCKS"
+   ],
+   "misunderstanding": "That union is achieved by effort alone.",
+   "change": "A person moves from striving to asking.",
+   "lesson": "siree.5VL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.QD9N",
+   "to": "sg.80.QD9N",
+   "role": "heading",
+   "lesson": "siree.5VL",
+   "why": "'Chhant' sub-heading marking the stanza that answers the dakhna."
+  },
+  {
+   "from": "sg.80.HMW1",
+   "to": "sg.80.BCKS",
+   "role": "focus",
+   "lesson": "siree.5VL",
+   "why": "The whole stanza: the saints' way of love, the fish without water, singing in sangat and the prayer for embrace — excerpted with the dakhna (5VL) in one lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": []
+}

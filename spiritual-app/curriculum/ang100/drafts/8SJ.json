@@ -1,0 +1,93 @@
+{
+ "group": "group.8SJ",
+ "read": "Pauri 12 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks 9RC and E04. Listen, saints of the Lord, brothers and sisters, to one teaching (saakhee) of the True Guru: those with destiny written on their foreheads take it and keep it in their hearts. Hari's ambrosial discourse is sublime and exalted; through the Guru's words it is tasted with natural ease. There light dawns and darkness is dispelled, as the sun dispels the night. The unseen, imperceptible, unknowable, immaculate One is seen with one's own eyes as Gurmukh.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "8SJ.1",
+   "insight": "One teaching of the Guru, taken and kept in the heart, is enough to change a life; the call is to listen and keep, not to collect.",
+   "evidence": [
+    "sg.87.7TKF",
+    "sg.87.ES11"
+   ],
+   "misunderstanding": "That 'dhur bhaag' means some are excluded from receiving the teaching.",
+   "change": "A person chooses one line to carry rather than consuming many.",
+   "lesson": "siree.8SJ"
+  },
+  {
+   "id": "8SJ.2",
+   "insight": "Tasted with ease through the Guru's words, the teaching dawns like the sun dispelling night, and the unseen One is seen by the Gurmukh's own eyes.",
+   "evidence": [
+    "sg.87.E3PC",
+    "sg.87.M23U",
+    "sg.87.S9R4"
+   ],
+   "misunderstanding": "That the vision is a physical or miraculous sighting.",
+   "change": "Darkness is met by patiently letting a teaching dawn rather than forcing insight.",
+   "lesson": "siree.8SJ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.87.B39G",
+   "to": "sg.87.B39G",
+   "role": "heading",
+   "lesson": "siree.8SJ",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.87.7TKF",
+   "to": "sg.87.ES11",
+   "role": "focus",
+   "lesson": "siree.8SJ",
+   "why": "Listen to one teaching of the Guru; the fortunate keep it in the heart (8SJ.1)."
+  },
+  {
+   "from": "sg.87.E3PC",
+   "to": "sg.87.S9R4",
+   "role": "support",
+   "lesson": "siree.8SJ",
+   "why": "The nectar of the discourse tasted with ease; light dawns like sunrise; the unseen seen by Gurmukh eyes (8SJ.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8SJ",
+   "origins": [
+    "siree.8SJ"
+   ],
+   "focus": [
+    [
+     "sg.87.7TKF",
+     "sg.87.ES11"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji calls the sangat to listen to one teaching of the True Guru and keep it in the heart, where, tasted with ease, it dawns like the sun dispelling night and lets the unseen One be seen.",
+   "tension": "Collecting endless inspiration — quotes, talks, videos — and keeping none of it long enough for it to dawn.",
+   "seeds": {
+    "child": "For the competition you memorised ten shabad lines and forgot them a week later. The one line your mum says every night as she switches off your light, you still know by heart.",
+    "teen": "You have saved over four hundred inspirational posts. When things went badly at school today, you couldn't remember a single one.",
+    "young": "You listen to three spiritual podcasts a day at double speed. A friend suggests you take one line from the Hukamnama and live with it for a month instead.",
+    "adult": "In the months after your wife died, one line from a shabad at the funeral kept returning to you at night. Now people send you long reading lists, and you wonder whether to keep to that one line."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "interpret",
+    "young": "prioritise",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not read 'dhur bhaag' as excluding anyone. Do not promise sudden enlightenment or visions; 'dekhiaa guramukh aakhee' is spiritual sight. Do not discourage reading widely; the point is keeping what is received. Handle the grief seed gently and never score feelings.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks 9RC (cleansing is within, a moment of Naam outweighs all shrines) and E04 (the quarrel and settlement are in the mind): the saloks bring the stain and the struggle inside; the pauri gives the single teaching that lights the inside like sunrise. A2V (salok before pauri 11) has praise lighting the path; 8SJ is about receiving and keeping one teaching. JWV–DGM (pauri 13, next) follow."
+  }
+ ]
+}

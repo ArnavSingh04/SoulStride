@@ -1,0 +1,120 @@
+{
+ "group": "group.HRV",
+ "read": "Guru Arjan Dev Ji, Raag Maajh, four short stanzas addressed to the Lord. Stanza 1: beautiful is the season in which I remember You; sublime is the work done for You; blessed is the heart in which You dwell, Giver of all. Stanza 2: You are the Master and Father we all share (saajhaa saahib baap hamaaraa); Your store of nine treasures is inexhaustible; whomever You give to is satisfied and fulfilled — that one is Your devotee. Stanza 3: everyone sits in hope of You; You dwell in every heart; all are sharers in Your grace (saajheevaal); no one is seen as outside You. Stanza 4: You Yourself liberate the Gurmukhs and Yourself let the self-willed wander through births; Nanak is a sacrifice to You — Your whole play is evident.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.gurugranthdarpan.net/0097.html"
+ ],
+ "insights": [
+  {
+   "id": "HRV.1",
+   "insight": "The Lord is the Master and Father we all share, whose store is inexhaustible; all are sharers and no one is outside.",
+   "evidence": [
+    "sg.97.22QE",
+    "sg.97.ZAVD",
+    "sg.97.WVC1",
+    "sg.97.RXC7",
+    "sg.97.LUJ7"
+   ],
+   "misunderstanding": "That this erases real injustice or promises everyone equal worldly outcomes.",
+   "change": "A person who competes for love or blessing as if it were scarce begins to see others as fellow heirs.",
+   "lesson": "maajh.HRV"
+  },
+  {
+   "id": "HRV.2",
+   "insight": "Remembrance makes any season beautiful, work done for the Lord sublime, and the heart where He dwells blessed.",
+   "evidence": [
+    "sg.97.C4Z2",
+    "sg.97.RQS4",
+    "sg.97.QELQ"
+   ],
+   "misunderstanding": "That only religious tasks are 'His work'.",
+   "change": "Ordinary time and work are re-seen through remembrance.",
+   "lesson": "maajh.HRV"
+  },
+  {
+   "id": "HRV.3",
+   "insight": "Fulfilment is gift: whoever the Lord gives to is satisfied; liberation of the Gurmukh and the wandering of the self-willed are both within His play.",
+   "evidence": [
+    "sg.97.9GRD",
+    "sg.97.985H",
+    "sg.97.2CRS",
+    "sg.97.X53F"
+   ],
+   "misunderstanding": "That some people are rejected by God, or that one can judge who is Gurmukh.",
+   "change": "Satisfaction is sought in what is given, not in comparison.",
+   "lesson": "maajh.HRV"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.97.URDY",
+   "to": "sg.97.URDY",
+   "role": "heading",
+   "lesson": "maajh.HRV",
+   "why": "Raag Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.97.C4Z2",
+   "to": "sg.97.QELQ",
+   "role": "support",
+   "lesson": "maajh.HRV",
+   "why": "Stanza 1: the season, work and heart made beautiful by remembrance (HRV.2); opens the praise the focus deepens."
+  },
+  {
+   "from": "sg.97.22QE",
+   "to": "sg.97.LUJ7",
+   "role": "focus",
+   "lesson": "maajh.HRV",
+   "why": "Stanzas 2–3: the shared Master and Father, the inexhaustible store, all as sharers and no one outside (HRV.1)."
+  },
+  {
+   "from": "sg.97.985H",
+   "to": "sg.97.X53F",
+   "role": "context",
+   "lesson": "maajh.HRV",
+   "why": "Stanza 4: Gurmukh freed and self-willed wandering, both in His play; Nanak's sacrifice (HRV.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.HRV",
+   "origins": [
+    "maajh.HRV"
+   ],
+   "focus": [
+    [
+     "sg.97.22QE",
+     "sg.97.ZAVD",
+     "sg.97.9GRD",
+     "sg.97.WVC1",
+     "sg.97.RXC7",
+     "sg.97.LUJ7"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji calls the Lord 'the Father we all share', whose store never runs out and in whose grace everyone is a partner — so a person can stop competing for blessing as if it were scarce and see others as fellow heirs.",
+   "tension": "Rivalry and scarcity thinking — as if love, grace or belonging were a limited inheritance that others might take from us.",
+   "seeds": {
+    "child": "Every Sunday you and your sister fight over who sits next to your mum in the gurdwara. Today she pats the space on both sides of her.",
+    "teen": "A new family has joined your gurdwara's youth group and their kids are suddenly leading everything. You and your old friends start calling them 'the newcomers'.",
+    "young": "You and your closest colleague are both up for one promotion. You catch yourself not passing on a useful tip because it might help her more than you.",
+    "adult": "After your mother's death, you and your two brothers meet to divide her house and jewellery. Every item has become a scoreboard."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "act",
+    "adult": "let go"
+   },
+   "avoid": "Do not suggest that fair division of property, or applying for promotions, is wrong; the point is the scarcity and rivalry of the heart. Do not promise worldly abundance from 'akhutt bhanddaar'. Do not read stanza 4 as God rejecting particular people or license judging others as manmukh.",
+   "distinctFrom": "MRB (before) is longing for the Guru's darshan; MSF (next) is a contemplative homecoming. HRV centres the shared Father and the inexhaustible store. VWL (Siree) grounds identity in Naam rather than birth; HRV grounds belonging in a Father all share."
+  }
+ ]
+}

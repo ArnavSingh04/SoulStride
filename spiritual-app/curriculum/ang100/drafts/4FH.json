@@ -1,0 +1,151 @@
+{
+ "group": "group.4FH",
+ "read": "Guru Arjan Dev Ji begins: love has taken hold for the True One, who does not die and does not come or go; separated, He is not separated, for He pervades all; He destroys the pain and suffering of the poor and loves His servant with true love; the Guru has united me with the wondrous, pure One, O mother. The rahao: brother, make that God your friend; cursed is love for maya and attachment, for no one is seen to be at peace in it. Stanza 2: He is wise, generous, gentle, pure and infinite; a companion and helper, great, lofty and boundless; He is neither child nor old, and His court is unshakeable; whatever we ask of Him we receive; He is the support of the unsupported. Stanza 3: seeing Him, wrongs are taken away and mind and body become calm; meditate on the One with one mind and let go of the mind’s doubt; the treasure of virtues, ever new, whose gifts are complete; adore Him forever and forget Him neither day nor night. Stanza 4: those with such destiny have the Lord of the universe as their friend; I offer body, mind and wealth, I sacrifice my very life; He sees and hears, ever present, pervading every heart; Nanak, God cherishes even the ungrateful and is ever forgiving.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=46",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=47",
+  "https://www.gurugranthdarpan.net/0046.html",
+  "https://www.gurugranthdarpan.net/0047.html"
+ ],
+ "insights": [
+  {
+   "id": "4FH.1",
+   "insight": "Rahao: make God your friend: a Friend who does not die, come or go, and from whom there is no separation; love of maya leaves no one at peace.",
+   "evidence": [
+    "sg.46.UKN9",
+    "sg.46.2GS8",
+    "sg.46.DG4R",
+    "sg.47.P8YL"
+   ],
+   "misunderstanding": "Human friendships are worthless, or God is only a distant ruler.",
+   "change": "Cultivate friendship with the One as the bond that does not leave.",
+   "lesson": "siree.83"
+  },
+  {
+   "id": "4FH.2",
+   "insight": "He cherishes even the ungrateful and is ever forgiving: the One’s care does not depend on thanks.",
+   "evidence": [
+    "sg.47.V2YQ"
+   ],
+   "misunderstanding": "Care only counts if it brings thanks in return.",
+   "change": "Keep caring for people who do not thank one, drawing on the One’s way of caring.",
+   "lesson": "siree.83"
+  },
+  {
+   "id": "4FH.3",
+   "insight": "He is the support of the unsupported, destroyer of the poor’s pain, and whatever is asked is received.",
+   "evidence": [
+    "sg.46.BLD3",
+    "sg.46.MN1E",
+    "sg.47.K1HH",
+    "sg.47.D53T",
+    "sg.47.42JS",
+    "sg.47.6BKE"
+   ],
+   "misunderstanding": "Whatever I ask for will be granted as I want it.",
+   "change": "Bring one’s need to the One as to a friend.",
+   "lesson": "siree.83"
+  },
+  {
+   "id": "4FH.4",
+   "insight": "Seeing Him, wrongs fall away; meditate with one mind and drop doubt; His gifts are ever new.",
+   "evidence": [
+    "sg.47.7TEF",
+    "sg.47.Z7ZW",
+    "sg.47.B2Y3",
+    "sg.47.6XR3"
+   ],
+   "misunderstanding": "Divine favour goes stale.",
+   "change": "Return daily to what is ever fresh.",
+   "lesson": "siree.83"
+  },
+  {
+   "id": "4FH.5",
+   "insight": "Those with the Lord as friend offer all; He sees and hears in every heart.",
+   "evidence": [
+    "sg.47.R1HD",
+    "sg.47.CMGD",
+    "sg.47.LYD6"
+   ],
+   "misunderstanding": "Offering all means abandoning one’s duties.",
+   "change": "Offer one’s life inside one’s duties.",
+   "lesson": "siree.83"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.46.7XX8",
+   "to": "sg.46.7XX8",
+   "role": "heading",
+   "lesson": "siree.83",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.46.UKN9",
+   "to": "sg.47.P8YL",
+   "role": "focus",
+   "lesson": "siree.83",
+   "why": "Love for the deathless One who never separates, destroyer of the poor’s pain; the rahao: make God your friend; love of maya brings no peace."
+  },
+  {
+   "from": "sg.47.K1HH",
+   "to": "sg.47.6BKE",
+   "role": "support",
+   "lesson": "siree.83",
+   "why": "Wise, generous, gentle, companion and helper; support of the unsupported."
+  },
+  {
+   "from": "sg.47.7TEF",
+   "to": "sg.47.6XR3",
+   "role": "support",
+   "lesson": "siree.83",
+   "why": "His sight removes wrongs; one-minded meditation; ever-new gifts."
+  },
+  {
+   "from": "sg.47.R1HD",
+   "to": "sg.47.LYD6",
+   "role": "support",
+   "lesson": "siree.83",
+   "why": "The Lord as friend; offering body, mind and wealth; present in every heart."
+  },
+  {
+   "from": "sg.47.V2YQ",
+   "to": "sg.47.V2YQ",
+   "role": "focus",
+   "lesson": "siree.83",
+   "why": "He cherishes even the ungrateful and is ever forgiving."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.83",
+   "origins": [
+    "siree.83"
+   ],
+   "focus": [
+    [
+     "sg.46.UKN9",
+     "sg.46.2GS8",
+     "sg.46.BLD3",
+     "sg.46.MN1E",
+     "sg.46.DG4R",
+     "sg.47.P8YL"
+    ],
+    [
+     "sg.47.V2YQ"
+    ]
+   ],
+   "teaching": "It asks a person hurt by friendships that leave and care that goes unthanked to make the One their friend, a Friend who never dies or leaves and who goes on cherishing even the ungrateful.",
+   "tension": "People leave and kindness goes unthanked, and we start to close our hearts.",
+   "seeds": {
+    "child": "Girl, 9. Every day you share your snack with the girl next to you, and she never once says thank you. You are thinking of stopping. [Decision · interpret: why she shares, and whether to stop]",
+    "teen": "Boy, 15. Your friendship group seems to dissolve every few months, and you are starting to believe no friendship lasts. [Decision · act: where he looks for a friendship that stays]",
+    "young": "Woman, 28. As a nurse you care for patients who are often rude and rarely grateful. After a brutal shift you wonder why you bother. [Decision · interpret: whose way of caring she follows]",
+    "adult": "Man, 55. Your business partner of twenty years walked away without a word, and you feel no bond is safe. [Decision · let go: the bitterness, and turn to the Friend who stays]"
+   },
+   "avoid": "Do not belittle human friendship or suggest the hurt is wrong; the One is the Friend who does not leave, and human bonds still matter. “Jo mangeeai soee paaeeai” is not a promise that every request is granted as wished. “Maaeaa moh pareet dhrig” condemns clinging to maya, not people. Avoid gift-as-debt plots: the point is care without thanks.",
+   "distinctFrom": "DDU names the Lord as the friend who stays to the end; 4FH centres on friendship with the deathless One and His care for the ungrateful. DQW stops seeking a human rescuer; 4FH is about bonds that leave and kindness unthanked. JVY drops scorekeeping; 4FH models care that keeps no score."
+  }
+ ]
+}

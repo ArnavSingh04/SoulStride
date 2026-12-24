@@ -1,0 +1,125 @@
+{
+ "group": "group.8T6",
+ "read": "Guru Arjan Dev Ji, Maajh, a hymn of names in four stanzas, each turning on 'guramukh' (through the Guru). Stanza 1: the Supreme Lord, infinite and divine, unreachable, beyond the senses, unseen and inscrutable; merciful to the meek, Sustainer of the world, Gobind — meditate on Hari as Gurmukh and find liberation. Stanza 2: through the Guru, Madhusoodan saves; through the Guru, Krishna Muraari is one's companion; the merciful Damodar is found through the Guru, and in no other way. Stanza 3: Keshav needs no food and has no enmity (niravair); millions worship His feet; the one in whose heart Hari dwells through the Guru is the one-pointed devotee. Stanza 4: His darshan is never fruitless; He is infinite, boundless, all-powerful and ever-giving; through the Guru the Naam is chanted and one crosses over; Nanak: rare are those who know this state. Names familiar from Vaishnava devotion (Madhusoodan, Krishna, Muraari, Damodar, Keshav) are used as names of the one formless Lord.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "8T6.1",
+   "insight": "The One is unreachable, beyond senses, sight and understanding — yet through the Guru that same One becomes saviour, companion and the boat across.",
+   "evidence": [
+    "sg.98.JBY1",
+    "sg.98.0C2W",
+    "sg.98.A3D2",
+    "sg.98.P5F2",
+    "sg.98.5EBS"
+   ],
+   "misunderstanding": "That the Lord is too abstract to be related to, or that 'through the Guru' means joining a group rather than becoming Guru-oriented.",
+   "change": "A person stops expecting to grasp the Infinite by their own reach and turns to the Guru's Word.",
+   "lesson": "maajh.8T6"
+  },
+  {
+   "id": "8T6.2",
+   "insight": "Names from many devotional traditions are praise of the one formless Lord; what matters is that Hari dwells in the heart through the Guru — that is one-pointed devotion.",
+   "evidence": [
+    "sg.98.A3D2",
+    "sg.98.P5F2",
+    "sg.98.H67A",
+    "sg.98.EMZ0"
+   ],
+   "misunderstanding": "Reading the names as worship of an avatar, or using them to rank or merge other faiths.",
+   "change": "A person meets other traditions' names for God with respect while keeping the Gurmukh path.",
+   "lesson": "maajh.8T6"
+  },
+  {
+   "id": "8T6.3",
+   "insight": "His darshan is never fruitless; He is without hunger and without enmity, ever-giving, and those who know this state are rare.",
+   "evidence": [
+    "sg.98.H67A",
+    "sg.98.7X1W",
+    "sg.98.T1ME",
+    "sg.98.QK24"
+   ],
+   "misunderstanding": "That rarity means exclusion.",
+   "change": "Humility about one's own spiritual state.",
+   "lesson": "maajh.8T6"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.KL7G",
+   "to": "sg.98.KL7G",
+   "role": "heading",
+   "lesson": "maajh.8T6",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.JBY1",
+   "to": "sg.98.5FTU",
+   "role": "support",
+   "lesson": "maajh.8T6",
+   "why": "Stanza 1: the Supreme beyond reach, senses and sight, yet merciful — meditate as Gurmukh (8T6.1); establishes the distance the focus bridges."
+  },
+  {
+   "from": "sg.98.A3D2",
+   "to": "sg.98.5EBS",
+   "role": "focus",
+   "lesson": "maajh.8T6",
+   "why": "Stanza 2: through the Guru Madhusoodan saves, Krishna Muraari is companion, Damodar is found — 'in no other way' (8T6.1, 8T6.2)."
+  },
+  {
+   "from": "sg.98.H67A",
+   "to": "sg.98.EMZ0",
+   "role": "support",
+   "lesson": "maajh.8T6",
+   "why": "Stanza 3: Keshav without hunger or enmity; the Gurmukh in whose heart Hari dwells is the one-pointed devotee (8T6.2)."
+  },
+  {
+   "from": "sg.98.7X1W",
+   "to": "sg.98.QK24",
+   "role": "context",
+   "lesson": "maajh.8T6",
+   "why": "Stanza 4: never-fruitless darshan, ever-giving power, crossing through Naam, rare are those who know (8T6.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.8T6",
+   "origins": [
+    "maajh.8T6"
+   ],
+   "focus": [
+    [
+     "sg.98.A3D2",
+     "sg.98.P5F2",
+     "sg.98.5EBS"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji praises the One beyond reach, sight and understanding under many names, and in every stanza says the same thing: it is through the Guru that this unreachable One becomes saviour, companion and the boat across.",
+   "tension": "Feeling that God is either too vast and abstract to relate to, or something to be grasped by one's own cleverness — and being unsure how to speak about the names others use.",
+   "seeds": {
+    "child": "At a school assembly your friend Ravi says his family prays to Krishna, and asks you whether that is the same as your Waheguru. Everyone turns to look at you.",
+    "teen": "In philosophy club you have argued that God, if real, is far too big to care about one teenager. Walking home, you find that the argument has left you lonelier than before.",
+    "young": "Visiting your partner's family for the first time, you hear them sing a bhajan and realise its names for God are in the Gurbani you sing too. When they hand you the song sheet, you hesitate over whether to join in.",
+    "adult": "Sitting in an intensive-care waiting room at 3 a.m., every prayer you know feels like shouting into the sky. A granthi on night chaplaincy duty offers to read a shabad with you."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "interpret",
+    "young": "act",
+    "adult": "act"
+   },
+   "avoid": "Do not equate the shabad with worship of Krishna or Vishnu as avatars, and do not use it to rank or blend religions; the names praise the formless One. Read 'horat kitai na bhaatee' (in no other way) as the necessity of the Guru's way, not as a verdict on other people's salvation. Do not promise outcomes in a crisis. 'Viralee jaatee' (rare) must not become spiritual elitism.",
+   "distinctFrom": "ZK5 (before) narrates the failed search; 8T6 names the One beyond reach and the Guru as the only bridge. NA5 and later Maajh units turn to Naam and the Guru's company in daily life. In the Siree Vaar, pauris praise the One Creator directly; 8T6 is distinctive for its cascade of Vaishnava names held within the Gurmukh frame."
+  }
+ ]
+}

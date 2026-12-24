@@ -1,0 +1,96 @@
+{
+ "group": "group.VKN",
+ "read": "Pauri 2 of the Siree Raag Vaar, by Guru Ram Das Ji. You Yourself created all and set each to their work; You Yourself behold Your greatness and rejoice; nothing is outside You, You are the True Master; You Yourself pervade every place. Meditate on that Hari, O saints, who will set you free. Follows Guru Nanak Dev Ji's saloks 8FC and 3SY.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "VKN.1",
+   "insight": "The One created everyone and set each to their task, and delights in beholding His own greatness in all of it; nothing lies outside Him.",
+   "evidence": [
+    "sg.83.QYNT",
+    "sg.83.2ZFF",
+    "sg.83.JQ1A",
+    "sg.83.NVYA"
+   ],
+   "misunderstanding": "That this justifies unjust roles, caste occupations or exploitation as 'divinely assigned'.",
+   "change": "A person sees their ordinary task as part of a creation the Creator delights in, and stops ranking tasks as worthy or worthless.",
+   "lesson": "siree.VKN"
+  },
+  {
+   "id": "VKN.2",
+   "insight": "Because the One pervades every place, the saints are called to meditate on the One who releases.",
+   "evidence": [
+    "sg.83.NVYA",
+    "sg.83.ZB8A"
+   ],
+   "misunderstanding": "That meditation is an escape from one's work.",
+   "change": "Work and remembrance go together.",
+   "lesson": "siree.VKN"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.ZQ89",
+   "to": "sg.83.ZQ89",
+   "role": "heading",
+   "lesson": "siree.VKN",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.83.QYNT",
+   "to": "sg.83.NVYA",
+   "role": "focus",
+   "lesson": "siree.VKN",
+   "why": "You created all and set each to work, You delight in Your greatness, nothing outside You, present everywhere (VKN.1)."
+  },
+  {
+   "from": "sg.83.ZB8A",
+   "to": "sg.83.ZB8A",
+   "role": "support",
+   "lesson": "siree.VKN",
+   "why": "Call to the saints to meditate on the One who releases (VKN.2); closes the pauri."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.VKN",
+   "origins": [
+    "siree.VKN"
+   ],
+   "focus": [
+    [
+     "sg.83.QYNT",
+     "sg.83.2ZFF",
+     "sg.83.JQ1A",
+     "sg.83.NVYA"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji sees the One setting every being to its work and delighting in the whole of creation, inviting a person to stop ranking their own task against others' and to remember the One present in all of it.",
+   "tension": "Feeling that one's own part is small, invisible or second-rate beside more admired roles.",
+   "seeds": {
+    "child": "On the class jobs chart your friend got 'line leader' and you got 'watering the plants'. You are thinking of 'forgetting' the plants all week.",
+    "teen": "You didn't get a part in the school play, so you are on the lighting crew. On opening night you are tempted to just go home.",
+    "young": "As a healthcare assistant you do the turning, washing and feeding. When the consultant walks past without looking at you, you feel like part of the furniture.",
+    "adult": "You stayed home with the children while your wife's career took off. At her work dinner someone asks, 'And what do you do?'"
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "interpret",
+    "adult": "interpret"
+   },
+   "avoid": "Never use 'aap kaarai laaee' to justify caste-based work, poverty, exploitation or unfair treatment; the pauri praises the Creator's delight, it does not freeze anyone in a role. Do not promise recognition. Do not suggest ambition or changing jobs is wrong.",
+   "distinctFrom": "Read with Guru Nanak Dev Ji's saloks 8FC (gifts are not owed) and 3SY (faith, contentment and patience): the pauri gives the ground for both — every task is set by the One who delights in it, so there is nothing to envy and much to be content with. UP0 (pauri 1) frees from fear of other courts; VKN frees from ranking tasks."
+  }
+ ]
+}

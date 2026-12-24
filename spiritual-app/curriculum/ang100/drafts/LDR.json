@@ -1,0 +1,176 @@
+{
+  "group": "group.LDR",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 16. Stanza 1: in my parents’ home (this life) I was frightened to see the mountain, high and steep, with no ladder to climb; through the Guru I knew the One within and the Guru carried me across. The rahao: brother, the world-ocean is treacherous and frightening; the complete True Guru gives the taste, and the Guru carries across through Hari’s Name. Stanza 2: if I keep saying “I must go”, I know I am one who goes; all who come will go, only the Guru-Creator is eternal; so praise the True One and love the true place. Stanzas 3–5: beautiful gates, houses and palaces, thousands of strong forts, elephants, saddled horses, countless armies: none of it went with anyone, and the foolish wore themselves out for it; gold and silver hoarded become a net of entanglement; the world’s drums may beat one’s fame, but without the Name death is overhead; when the body falls, what of harmful deeds? Delight in sons and a spouse’s bed, perfume, sandalwood, clothes and beauty, dust mixes with dust and the home is left. Stanza 6: one may be called chief, emperor, king or khan, chaudhary or raja, and burn in pride; the self-willed who forget the Name are like a reed scorched in a forest fire. Stanza 7: whoever comes into the world goes having acted in ego; the whole world is a room of soot (kaajal kottharree), and body and mind are blackened; those the Guru keeps are clean, and the Word puts out the fire. Stanza 8: Nanak, one crosses by the true Name of the King over kings; may I not forget the Name, the jewel I trust; the self-willed are consumed in the ocean, the Gurmukhs cross the depths.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=63",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=64",
+    "https://www.gurugranthdarpan.net/0063.html",
+    "https://www.gurugranthdarpan.net/0064.html"
+  ],
+  "insights": [
+    {
+      "id": "LDR.1",
+      "insight": "Titles of chief, emperor, king or khan come with a fire of pride; forgetting the Name, one is like a reed in a forest fire.",
+      "evidence": [
+        "sg.63.MGE4",
+        "sg.63.FBQL",
+        "sg.63.E9SD"
+      ],
+      "misunderstanding": "That holding office or responsibility is wrong.",
+      "change": "A person given a title can notice the heat of pride that arrives with it.",
+      "lesson": "siree.LDR"
+    },
+    {
+      "id": "LDR.2",
+      "insight": "The whole world is a room of soot that blackens body and mind; those the Guru keeps stay clean, and the Word quenches the fire.",
+      "evidence": [
+        "sg.63.NV21",
+        "sg.64.AB07",
+        "sg.64.VW84"
+      ],
+      "misunderstanding": "That one should withdraw from the world to stay clean.",
+      "change": "A person working in a culture of status games or shortcuts can rely on the Guru’s keeping and the Word to stay clean within it.",
+      "lesson": "siree.LDR"
+    },
+    {
+      "id": "LDR.3",
+      "insight": "Faced with a steep mountain with no ladder and a frightening sea, the Guru revealed the One within and carried across.",
+      "evidence": [
+        "sg.63.8YJX",
+        "sg.63.3YLS",
+        "sg.63.LKFS",
+        "sg.63.8A9U",
+        "sg.63.4ZBG"
+      ],
+      "misunderstanding": "That fear means failure.",
+      "change": "A person facing a daunting climb can turn to the Guru’s Name.",
+      "lesson": "siree.LDR"
+    },
+    {
+      "id": "LDR.4",
+      "insight": "Palaces, armies, gold and fame went with no one; hoarding becomes a net.",
+      "evidence": [
+        "sg.63.TAZC",
+        "sg.63.68ZJ",
+        "sg.63.KNWK",
+        "sg.63.AW9U",
+        "sg.63.XX18",
+        "sg.63.81KW"
+      ],
+      "misunderstanding": "That success or wealth is evil.",
+      "change": "A person can stop wearing themselves out for what will not go along.",
+      "lesson": "siree.LDR"
+    },
+    {
+      "id": "LDR.5",
+      "insight": "Children, spouse, perfume and fine clothes are enjoyed and then left as dust returns to dust.",
+      "evidence": [
+        "sg.63.Y4RY",
+        "sg.63.GW94",
+        "sg.63.P594"
+      ],
+      "misunderstanding": "That family love is condemned.",
+      "change": "A person can enjoy family and beauty without clutching.",
+      "lesson": "siree.LDR"
+    },
+    {
+      "id": "LDR.6",
+      "insight": "One crosses by the true Name of the King over kings; the Name is the jewel to trust.",
+      "evidence": [
+        "sg.64.ZTM0",
+        "sg.64.9ZTN",
+        "sg.64.DF9J"
+      ],
+      "misunderstanding": "That trust in the Name is a bargain for safety.",
+      "change": "A person can place trust above every earthly title.",
+      "lesson": "siree.LDR"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.63.EDKS",
+      "to": "sg.63.EDKS",
+      "role": "heading",
+      "lesson": "siree.LDR",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 16."
+    },
+    {
+      "from": "sg.63.8YJX",
+      "to": "sg.63.LKFS",
+      "role": "support",
+      "lesson": "siree.LDR",
+      "why": "The steep mountain with no ladder in the parental home; the Guru carried me across."
+    },
+    {
+      "from": "sg.63.8A9U",
+      "to": "sg.63.4ZBG",
+      "role": "support",
+      "lesson": "siree.LDR",
+      "why": "Rahao: the world-ocean is frightening; the Guru carries across through the Name."
+    },
+    {
+      "from": "sg.63.887C",
+      "to": "sg.63.VX31",
+      "role": "context",
+      "lesson": "siree.LDR",
+      "why": "All who come must go; only the Guru-Creator is eternal; love the true place: read in place."
+    },
+    {
+      "from": "sg.63.TAZC",
+      "to": "sg.63.81KW",
+      "role": "support",
+      "lesson": "siree.LDR",
+      "why": "Palaces, forts, elephants, armies, gold and fame went with no one: the inventory that leads to the titles."
+    },
+    {
+      "from": "sg.63.Y4RY",
+      "to": "sg.63.P594",
+      "role": "context",
+      "lesson": "siree.LDR",
+      "why": "Sons, spouse, perfume and fine clothes left as dust returns to dust: read in place without condemning family."
+    },
+    {
+      "from": "sg.63.MGE4",
+      "to": "sg.64.VW84",
+      "role": "focus",
+      "lesson": "siree.LDR",
+      "why": "Titles of chief, king and khan burning in pride; a reed in a forest fire; the world a room of soot; the Guru keeps clean and the Word quenches the fire."
+    },
+    {
+      "from": "sg.64.ZTM0",
+      "to": "sg.64.DF9J",
+      "role": "support",
+      "lesson": "siree.LDR",
+      "why": "Crossing by the true Name of the King over kings; the jewel of trust: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.LDR",
+      "origins": [
+        "siree.LDR"
+      ],
+      "focus": [
+        [
+          "sg.63.MGE4",
+          "sg.63.FBQL",
+          "sg.63.E9SD",
+          "sg.63.NV21",
+          "sg.64.AB07",
+          "sg.64.VW84"
+        ]
+      ],
+      "teaching": "Notice the fire of pride that comes with titles and the soot that status games leave on us, and let the Guru’s keeping and the Word keep you clean.",
+      "tension": "Living in cultures of rank and one-upmanship that mark us without our noticing, and the heat that comes with being called “chief”.",
+      "seeds": {
+        "child": "You have just been made class monitor. You have started writing down the names of anyone who talks, even your best friend, and you are enjoying it. [Decision: what to stop doing. Protagonist: a girl.]",
+        "teen": "Your year’s group chat is a constant roast where everyone tears each other down, and you are popular there because you are the funniest at it. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "In your first year at a law firm everyone mocks clients behind their backs and boasts about billable hours. After three months you notice you do it without thinking. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "Since being elected chair of your union branch you treat every meeting as a battle to win, and the rivalries keep you awake at night. [Decision: what to let go of. Protagonist: a man.]"
+      },
+      "avoid": "Do not condemn holding office, leadership or working in the world; the shabad says the Guru keeps one clean within it. Do not read stanza 5’s family lines as rejection of family. Keep the fire imagery about pride, not punishment.",
+      "distinctFrom": "AGB (previous) is a beautiful life empty of love; P6Q (next) is that no place is a permanent station; EN1 is the shoreless sea. LDR is titles burning in pride and the world as a room of soot, where the Guru keeps one clean."
+    }
+  ]
+}

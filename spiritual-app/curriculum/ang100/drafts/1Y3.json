@@ -1,0 +1,150 @@
+{
+ "group": "group.1Y3",
+ "read": "Guru Nanak Dev Ji pictures the boat of truth: reflecting on the Guru, we cross; some come and some go brimming with pride; the stubborn intellect sinks, while the Guru-facing one is carried across by truth. The rahao: without the Guru how can one cross and find peace? Keep me as You will; I have no other. Stanza 2: ahead I see a forest fire burning, behind it green shoots springing up; from the One whom all arises, into Him it ends, and truth fills every heart; You unite us in the true mansion of Your presence. Stanza 3: with every breath I cherish You and never forget; as the Master dwells in the mind, the Guru-facing one drinks nectar; mind and body are Yours, You are my Master; remove my pride so I may merge. Stanza 4: the One who made the world and the three realms; the Guru-facing see light, the self-willed stay in darkness; the light is continuous in every heart, understood through the Guru’s wisdom. Stanza 5: praise those who understood through the Guru; they merge in the True One and His virtues shine; Nanak, they are content in the Name, body and soul with God.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.gurugranthdarpan.net/0020.html"
+ ],
+ "insights": [
+  {
+   "id": "1Y3.1",
+   "insight": "Stubborn insistence on one’s own way (manhatth) sinks the boat; truth reflected on through the Guru carries across.",
+   "evidence": [
+    "sg.20.DEPL",
+    "sg.20.7HCH",
+    "sg.20.RQAA"
+   ],
+   "misunderstanding": "A strong enough will can carry the boat across alone.",
+   "change": "Notice the moment insistence has replaced listening.",
+   "lesson": "siree.16"
+  },
+  {
+   "id": "1Y3.2",
+   "insight": "Rahao: “Keep me as You will; I have no other” is surrender, not passivity; peace comes through the Guru.",
+   "evidence": [
+    "sg.20.N1CJ",
+    "sg.20.K4BU"
+   ],
+   "misunderstanding": "Surrender means giving up effort or responsibility.",
+   "change": "Pray “as You will” while still doing one’s part.",
+   "lesson": "siree.16"
+  },
+  {
+   "id": "1Y3.3",
+   "insight": "Fire ahead and green shoots behind: endings and beginnings arise from and return to the One, whose truth fills every heart.",
+   "evidence": [
+    "sg.20.R4XM",
+    "sg.20.B5CV",
+    "sg.20.PLV9"
+   ],
+   "misunderstanding": "The fire is a threat or a sign of punishment.",
+   "change": "Hold losses and new growth together within the One.",
+   "lesson": "siree.16"
+  },
+  {
+   "id": "1Y3.4",
+   "insight": "Remember with every breath; mind and body are Yours; pride must go for merging to happen.",
+   "evidence": [
+    "sg.20.P220",
+    "sg.20.LL6Q",
+    "sg.20.B6B0"
+   ],
+   "misunderstanding": "Remembrance is a number of repetitions.",
+   "change": "Let ordinary breaths become occasions of remembrance.",
+   "lesson": "siree.16"
+  },
+  {
+   "id": "1Y3.5",
+   "insight": "One continuous light is in every heart, seen through the Guru’s wisdom; those who see it merge and their virtues shine.",
+   "evidence": [
+    "sg.20.JV31",
+    "sg.20.4X4C",
+    "sg.20.AF0W",
+    "sg.20.GRD9",
+    "sg.20.TM9P",
+    "sg.20.E0SG"
+   ],
+   "misunderstanding": "Light is only in the devout.",
+   "change": "Look for the same light in people one is in conflict with.",
+   "lesson": "siree.16"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.20.YTMH",
+   "to": "sg.20.YTMH",
+   "role": "heading",
+   "lesson": "siree.16",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.20.DEPL",
+   "to": "sg.20.K4BU",
+   "role": "focus",
+   "lesson": "siree.16",
+   "why": "The boat of truth, the proud who come and go, the stubborn intellect that sinks, and the rahao’s surrender “keep me as You will”."
+  },
+  {
+   "from": "sg.20.R4XM",
+   "to": "sg.20.PLV9",
+   "role": "support",
+   "lesson": "siree.16",
+   "why": "Fire ahead and green shoots behind; arising and ending in the One who fills every heart."
+  },
+  {
+   "from": "sg.20.P220",
+   "to": "sg.20.B6B0",
+   "role": "focus",
+   "lesson": "siree.16",
+   "why": "Remembering with every breath, mind and body as the Master’s, and the plea to remove pride."
+  },
+  {
+   "from": "sg.20.JV31",
+   "to": "sg.20.AF0W",
+   "role": "support",
+   "lesson": "siree.16",
+   "why": "The Creator of the three realms; light for the Guru-facing, darkness for the self-willed; continuous light in every heart."
+  },
+  {
+   "from": "sg.20.GRD9",
+   "to": "sg.20.E0SG",
+   "role": "support",
+   "lesson": "siree.16",
+   "why": "Praise of those who understand through the Guru; contentment in the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.16",
+   "origins": [
+    "siree.16",
+    "siree.16.each"
+   ],
+   "focus": [
+    [
+     "sg.20.DEPL",
+     "sg.20.7HCH",
+     "sg.20.RQAA",
+     "sg.20.N1CJ",
+     "sg.20.K4BU"
+    ],
+    [
+     "sg.20.P220",
+     "sg.20.LL6Q",
+     "sg.20.B6B0"
+    ]
+   ],
+   "teaching": "It asks a person to notice when stubborn insistence is sinking them and to pray “keep me as You will”, remembering with each breath that mind and body belong to the One.",
+   "tension": "We dig in on our own way even as it keeps failing, because letting go feels like losing.",
+   "seeds": {
+    "child": "Girl, 9. You refuse the float in the deep end because you’re “not a baby”, and you keep swallowing water. The lifeguard holds one out again. [Decision · let go: take the float]",
+    "teen": "Boy, 15. You insist on learning a harmonium shabad from videos at double speed and won’t let your teacher slow you down. Your fingers trip at the same bar every time. [Decision · stop: insisting on double speed]",
+    "young": "Woman, 27. You have refused every piece of advice on your online shop because it is “your vision”, and your savings are nearly gone. A friend who ran a business offers to look at the numbers. [Decision · act: let the friend see the numbers]",
+    "adult": "Man, 50. For years you have insisted your daughter study medicine; she wants to study art and every conversation sinks into a fight. Tonight she asks if you can talk without deciding anything. [Decision · let go: deciding the outcome; talk without deciding]"
+   },
+   "avoid": "“Jiau bhaavai tiau raakh” is surrender to the One, not to whoever is loudest: do not teach giving in to parents, partners or bosses as the moral. Surrender is not passivity or abandoning responsibility. The fire and green shoots are contemplative images, not threats. Remembrance “with every breath” is not a counting rule. The old second lesson fixated on a repeated word’s arithmetic; avoid word-puzzle questions.",
+   "distinctFrom": "JTN asks what makes a body pure; 1Y3 centres on stubbornness versus surrender. 21S presents the Guru as boat and ladder against distance; 1Y3’s boat sinks because of manhatth. 36H (next) addresses the mind as a friend and its search."
+  }
+ ]
+}

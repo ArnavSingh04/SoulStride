@@ -1,0 +1,84 @@
+{
+ "group": "group.3SY",
+ "read": "Second salok before pauri 2 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji), using Persian-Arabic devotional vocabulary. The sincere (saadik) have faith and contentment as their wealth; patience is the provision (tosaa) of godly souls (malaaeik, angel-like people). They attain the full vision of the Perfect One; there is no place for mere talkers (khaaeik). Linked with 8FC and pauri VKN.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "3SY.1",
+   "insight": "Faith, contentment and patience are the provisions for the road of the sincere; vision of the Perfect One is reached through them.",
+   "evidence": [
+    "sg.83.VQJA",
+    "sg.83.X4K0"
+   ],
+   "misunderstanding": "That patience means passivity or tolerating harm.",
+   "change": "A person packs patience and contentment for a hard stretch instead of only plans.",
+   "lesson": "siree.3SY"
+  },
+  {
+   "id": "3SY.2",
+   "insight": "Those who only talk find no place: spiritual words without lived faith and patience carry nothing.",
+   "evidence": [
+    "sg.83.X4K0"
+   ],
+   "misunderstanding": "That speaking about faith is wrong.",
+   "change": "A person notices the gap between what they say about patience and how they act.",
+   "lesson": "siree.3SY"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.E18J",
+   "to": "sg.83.E18J",
+   "role": "heading",
+   "lesson": "siree.3SY",
+   "why": "Heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.83.VQJA",
+   "to": "sg.83.X4K0",
+   "role": "focus",
+   "lesson": "siree.3SY",
+   "why": "The whole salok: faith and contentment of the sincere, patience as provisions, full vision for them and no place for mere talkers."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.3SY",
+   "origins": [
+    "siree.3SY"
+   ],
+   "focus": [
+    [
+     "sg.83.VQJA",
+     "sg.83.X4K0"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji names faith, contentment and patience as the real provisions of the sincere, and says the one who only talks finds no place — asking a person whether their spiritual words are backed by lived patience.",
+   "tension": "Speaking well about faith and patience while being impatient and discontented in the moments that test them.",
+   "seeds": {
+    "child": "You told the whole class you'd teach yourself to juggle three balls. After ten drops you throw them under the bed and say juggling is boring.",
+    "teen": "You often post quotes about patience and trust. Waiting forty minutes in A&E with your little sister's sprained wrist, you snap at the nurse twice.",
+    "young": "You lead the discussion at your university Sikh society on contentment. Back home you can't stop checking what your coursemates earn in their first jobs.",
+    "adult": "You lecture your children about patience every week. On the motorway today you shouted at another driver with all of them in the car."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "speak"
+   },
+   "avoid": "Do not make patience mean accepting abuse or injustice, or contentment mean giving up ambition entirely. Do not condemn speaking, preaching or study — the target is talk without practice. 'Malaaeik' is a metaphor for godly people; keep the Persian vocabulary in context without turning it into a comparison of religions.",
+   "distinctFrom": "Read with 8FC (gifts are the Master's, not owed) and pauri VKN (the One sets each to work and delights in it): after entitlement is removed, 3SY names the provisions that remain — faith, contentment, patience. 983 befriends the mind; 3SY tests words against conduct."
+  }
+ ]
+}

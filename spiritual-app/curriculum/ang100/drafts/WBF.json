@@ -1,0 +1,141 @@
+{
+ "group": "group.WBF",
+ "read": "Guru Amardas Ji begins: serve the true Master, who gives true greatness; by the Guru’s grace He dwells in the mind and ego is driven away; this running mind comes to rest only when He Himself looks with grace. The rahao: brother, facing the Guru, meditate on the Lord’s Name; the treasure of the Name then dwells in the mind forever and one finds a place in His mansion. Stanza 2: the self-willed are blind in mind and body, with no place of rest; they wander through many births like a crow in a deserted house; through the Guru’s teaching the heart is lit and the Word brings the Lord’s Name. Stanza 3: the poison of the three qualities is blindness, and attachment to maya is darkness; the greedy serve another while loudly reciting the Vedas; they are consumed in poison and reach neither shore. Stanza 4: attached to maya they have forgotten the Father who sustains the world; without the Guru all are unaware and bound by death; Nanak, through the Guru’s teaching one is saved, cherishing the True Name.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=30",
+  "https://www.gurugranthdarpan.net/0030.html"
+ ],
+ "insights": [
+  {
+   "id": "WBF.1",
+   "insight": "The running mind stops only when the One looks with grace; the treasure of the Name dwelling in the mind gives it a place to rest.",
+   "evidence": [
+    "sg.30.HEMA",
+    "sg.30.ECXA",
+    "sg.30.4EDV"
+   ],
+   "misunderstanding": "A restless mind can be forced still by effort alone, or restlessness means failure.",
+   "change": "Stop fighting the running mind and keep returning to the Name, asking for grace.",
+   "lesson": "siree.43"
+  },
+  {
+   "id": "WBF.2",
+   "insight": "Without a resting place the mind is like a crow circling a deserted house, again and again finding nothing.",
+   "evidence": [
+    "sg.30.JHK8",
+    "sg.30.VEC2"
+   ],
+   "misunderstanding": "The crow tells us what kind of house to live in.",
+   "change": "Notice the empty places one keeps circling back to.",
+   "lesson": "siree.43"
+  },
+  {
+   "id": "WBF.3",
+   "insight": "Through the Guru’s teaching the heart is lit and the Word brings the Name.",
+   "evidence": [
+    "sg.30.33FW"
+   ],
+   "misunderstanding": "Light comes from finding the right new distraction.",
+   "change": "Bring the circling mind to the Word.",
+   "lesson": "siree.43"
+  },
+  {
+   "id": "WBF.4",
+   "insight": "Serving the true Master brings true greatness and drives ego away by grace.",
+   "evidence": [
+    "sg.30.36ND",
+    "sg.30.CQLB"
+   ],
+   "misunderstanding": "Greatness is self-made.",
+   "change": "Serve without seeking greatness.",
+   "lesson": "siree.43"
+  },
+  {
+   "id": "WBF.5",
+   "insight": "Even loud recitation can serve greed; attached to maya one forgets the Father who sustains all.",
+   "evidence": [
+    "sg.30.YV75",
+    "sg.30.UD3Q",
+    "sg.30.UYPT",
+    "sg.30.0BRX",
+    "sg.30.XCJF",
+    "sg.30.0RJF"
+   ],
+   "misunderstanding": "Recitation itself is the problem.",
+   "change": "Check whom one’s recitation is really serving.",
+   "lesson": "siree.43"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.30.PDXH",
+   "to": "sg.30.PDXH",
+   "role": "heading",
+   "lesson": "siree.43",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.30.36ND",
+   "to": "sg.30.CQLB",
+   "role": "support",
+   "lesson": "siree.43",
+   "why": "Serving the true Master; grace drives ego away."
+  },
+  {
+   "from": "sg.30.HEMA",
+   "to": "sg.30.VEC2",
+   "role": "focus",
+   "lesson": "siree.43",
+   "why": "The running mind rests only by grace, the rahao on the treasure of the Name as its resting place, and the crow circling a deserted house."
+  },
+  {
+   "from": "sg.30.33FW",
+   "to": "sg.30.33FW",
+   "role": "support",
+   "lesson": "siree.43",
+   "why": "The Guru’s teaching lights the heart; the Word brings the Name."
+  },
+  {
+   "from": "sg.30.YV75",
+   "to": "sg.30.UYPT",
+   "role": "support",
+   "lesson": "siree.43",
+   "why": "The three qualities’ poison; loud recitation serving greed; neither shore."
+  },
+  {
+   "from": "sg.30.0BRX",
+   "to": "sg.30.0RJF",
+   "role": "support",
+   "lesson": "siree.43",
+   "why": "Forgetting the sustaining Father; saved through the Guru’s teaching."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.43",
+   "origins": [
+    "siree.43"
+   ],
+   "focus": [
+    [
+     "sg.30.HEMA",
+     "sg.30.ECXA",
+     "sg.30.4EDV",
+     "sg.30.JHK8",
+     "sg.30.VEC2"
+    ]
+   ],
+   "teaching": "It asks a person to recognise their restless mind as a crow circling an empty house, and instead of forcing it still or feeding it new distractions, to give it a resting place in the Name, which comes by grace.",
+   "tension": "The mind keeps circling the same empty places, and we either fight it or feed it.",
+   "seeds": {
+    "child": "Girl, 10. On a rainy afternoon you open the fridge again, then the toy box, then the tablet, then the fridge again. Nothing is new anywhere. [Decision · notice: the circling, and choose one thing to settle into]",
+    "teen": "Boy, 16. During simran at youth camp your mind runs to the match, the group chat and tomorrow’s test, round and round. You are about to give up because you can’t make it stop. [Decision · interpret: what to do when the mind runs]",
+    "young": "Woman, 25. This year you have tried five meditation apps, three gurdwaras and two yoga studios, leaving each after a week. A friend asks what you are looking for. [Decision · stop: the sampling, and stay with one]",
+    "adult": "Man, 39. At 3 a.m. your mind circles the same three worries like a crow over an empty house. You have tried counting and podcasts. [Decision · act: where to bring the circling mind tonight]"
+   },
+   "avoid": "Do not shame restlessness or present it as a diagnosis; “dhaavat” is the ordinary running mind. Do not promise that practice will quickly still it; the shabad says it rests by grace. “Parr vedaa karai pookaar” critiques recitation serving greed, not the Vedas or Hindus. The crow image is not a comment on houses or homes (the old misconception).",
+   "distinctFrom": "1V7 names divided love that reaches neither shore; WBF centres on the running mind that needs a resting place, given by grace. TBP is about moving to new places; WBF about the mind’s circling inside. 36H addresses the mind tenderly; WBF pictures its restlessness."
+  }
+ ]
+}

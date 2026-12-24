@@ -1,0 +1,125 @@
+{
+ "group": "group.HXD",
+ "read": "The first shabad of Raag Maajh: Guru Ram Das Ji's chaupada (Ghar 1), after the heading and the full Mool Mantar. Hari's Naam is pleasing to my mind; by great fortune I meditate on it; through the perfect Guru the attainment of Naam comes — rare is the one who walks by the Guru's teaching. I have tied Hari's Naam in my hem as provisions for the journey; my companion of life always goes with me; the perfect Guru implanted Naam, a wealth that does not move. Hari is my friend, my beloved Sovereign — if only someone would bring Him to me and revive my life; I cannot live without seeing my Beloved, and my tears keep flowing. The True Guru is my friend since childhood; O mother, I cannot live without seeing him. O dear Lord, show grace and unite me with the Guru; Nanak has Hari's wealth in his hem. The shabad sets the key of Maajh: tender longing for the Guru's darshan.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=94",
+  "https://www.gurugranthdarpan.net/0094.html"
+ ],
+ "insights": [
+  {
+   "id": "HXD.1",
+   "insight": "Longing for the Guru's sight is expressed openly — tears flowing, 'I cannot live without seeing' — as love, not as weakness or failure.",
+   "evidence": [
+    "sg.94.3K7J",
+    "sg.94.W441"
+   ],
+   "misunderstanding": "Equating this devotional longing with a human romance or breakup, or treating tears as the measure of devotion.",
+   "change": "A person stops hiding or numbing the pull they feel towards the sacred.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.2",
+   "insight": "The True Guru is called a friend since childhood (baal sakhaaee): longing can be for a presence long known, not only for something new.",
+   "evidence": [
+    "sg.94.XRU1"
+   ],
+   "misunderstanding": "Reading it as a literal biography rather than an image of lifelong companionship.",
+   "change": "Familiar faith is felt again as friendship instead of routine.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.3",
+   "insight": "Naam tied in the hem is provision for the journey and a companion that always goes along; the Guru makes it unshakeable.",
+   "evidence": [
+    "sg.94.3SQS",
+    "sg.94.LC3V",
+    "sg.94.UTM1"
+   ],
+   "misunderstanding": "That Naam is a possession one controls.",
+   "change": "A person treats Naam as what they carry everywhere.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.4",
+   "insight": "'If only someone would bring Him to me' and 'unite me with the Guru': the longing asks for help and grace rather than striving alone.",
+   "evidence": [
+    "sg.94.11XT",
+    "sg.94.RPA9"
+   ],
+   "misunderstanding": "That union is achieved by one's own effort.",
+   "change": "A person asks others and the Lord to bring them nearer.",
+   "lesson": "maajh.HXD"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.94.2EAB",
+   "to": "sg.94.Y5CM",
+   "role": "heading",
+   "lesson": "maajh.HXD",
+   "why": "Raag Maajh chaupade, Ghar 1, Mahalla 4 heading (Guru Ram Das Ji) and the full Mool Mantar opening the Raag."
+  },
+  {
+   "from": "sg.94.S692",
+   "to": "sg.94.3AWZ",
+   "role": "context",
+   "lesson": "maajh.HXD",
+   "why": "Stanza 1: Naam pleases the mind; few walk by the Guru's teaching — sets the devotional ground."
+  },
+  {
+   "from": "sg.94.3SQS",
+   "to": "sg.94.UTM1",
+   "role": "support",
+   "lesson": "maajh.HXD",
+   "why": "Stanza 2: Naam tied in the hem as provisions, a companion that always goes along (HXD.3)."
+  },
+  {
+   "from": "sg.94.HD2V",
+   "to": "sg.94.RPA9",
+   "role": "focus",
+   "lesson": "maajh.HXD",
+   "why": "Stanzas 3–4: Hari the friend, 'if only someone would bring Him', tears flowing, the Guru a friend since childhood, 'mother, I cannot live without seeing him', prayer to meet the Guru (HXD.1, HXD.2, HXD.4)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.HXD",
+   "origins": [
+    "maajh.HXD"
+   ],
+   "focus": [
+    [
+     "sg.94.HD2V",
+     "sg.94.11XT",
+     "sg.94.3K7J",
+     "sg.94.XRU1",
+     "sg.94.W441",
+     "sg.94.RPA9"
+    ]
+   ],
+   "teaching": "Opening Raag Maajh, Guru Ram Das Ji weeps for a sight of the True Guru, the friend he has known since childhood, and asks for someone to bring him near — treating longing for the Guru not as weakness but as love that seeks its way home.",
+   "tension": "Feeling a deep pull towards the sacred and being embarrassed by it, or letting long familiarity with faith go numb so that nothing is missed any more.",
+   "seeds": {
+    "child": "During the ardaas at a gurdwara you are visiting on holiday you get a lump in your throat and don't know why. Your brother nudges you to see if you're crying. You can turn it into a joke, or let it be.",
+    "teen": "On a school trip you visit a gurdwara you've never been to, and hearing the morning kirtan you are suddenly in tears. Back on the coach your friends ask what's wrong.",
+    "young": "You have been away from your family's Sunday routine for years. One Sunday a Maajh shabad drifts through a neighbour's open window and you feel a homesickness you can't explain.",
+    "adult": "You have gone to the gurdwara for forty years and can recite without thinking. Tonight the line 'I cannot live without seeing' makes you realise you no longer miss anything at all."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "speak",
+    "young": "notice",
+    "adult": "notice"
+   },
+   "avoid": "Do not equate this longing with romantic heartbreak or grief for a person; keep it as longing for the Guru's darshan and the Word. Do not make tears a test of sincerity or shame those who feel nothing. 'Ko viralaa' (rare) is not a verdict on others. Keep 'baal sakhaaee' as an image of lifelong friendship.",
+   "distinctFrom": "The following Guru Ram Das Ji Maajh shabads each carry the same longing with a different turn: TDH (searching and asking the sangat for the way), 2X3 (the Guru knows my hidden pain; Naam as remedy), 5ZU (hunger and what gathers without sangat), LEQ (giving one's mind to those who tell of the Beloved), 9RA (serving those who know), CG1 (one light in all). HXD is the opening cry: tears and the childhood friend."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "group": "group.9TN",
+ "read": "Second salok before pauri 19 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Through service to the Guru Hari is found, by those on whom He casts His glance. Meditating on Hari's Naam, human beings are transformed into angels (devate). Conquering haumai, they are united, and through the Guru's Shabad they cross over. Nanak: they merge in sahaj (intuitive ease), as Hari shows His own grace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "9TN.1",
+   "insight": "Meditating on Naam, ordinary human beings become godlike (maanas te devate) — human nature itself is transformable through the Guru's service and the Shabad.",
+   "evidence": [
+    "sg.90.AJJ8",
+    "sg.90.MER4"
+   ],
+   "misunderstanding": "That some people are already 'angels' and others cannot change, or that the change is a status to display.",
+   "change": "A person stops treating their worst traits as fixed and offers them to the Guru's Word.",
+   "lesson": "siree.9TN"
+  },
+  {
+   "id": "9TN.2",
+   "insight": "The transformation happens as haumai is subdued and the Shabad carries one across, ending in sahaj by grace — ease, not strain.",
+   "evidence": [
+    "sg.90.RDME",
+    "sg.90.B86E"
+   ],
+   "misunderstanding": "That transformation means harsh self-suppression.",
+   "change": "Change is sought through humility and the Word rather than willpower and self-punishment.",
+   "lesson": "siree.9TN"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.1QYE",
+   "to": "sg.90.1QYE",
+   "role": "heading",
+   "lesson": "siree.9TN",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.90.AJJ8",
+   "to": "sg.90.MER4",
+   "role": "focus",
+   "lesson": "siree.9TN",
+   "why": "Hari found through service of the Guru by grace; meditating on Naam, humans become godlike (9TN.1)."
+  },
+  {
+   "from": "sg.90.RDME",
+   "to": "sg.90.B86E",
+   "role": "support",
+   "lesson": "siree.9TN",
+   "why": "Haumai subdued, the Shabad carries across, merging in sahaj by grace (9TN.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.9TN",
+   "origins": [
+    "siree.9TN"
+   ],
+   "focus": [
+    [
+     "sg.90.AJJ8",
+     "sg.90.MER4"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that through serving the Guru and meditating on Naam ordinary human beings become godlike, inviting a person to stop treating their own temper, envy or meanness as a fixed identity.",
+   "tension": "Believing 'this is just who I am' about one's worst traits, and either excusing them or despairing of them.",
+   "seeds": {
+    "child": "Everyone in the family says you are 'the grumpy one' in the mornings, and you've started to believe it's just who you are.",
+    "teen": "You have a reputation for a sharp tongue and you're proud of it. After you make a younger girl cry, you wonder whether you could even be different.",
+    "young": "You tell your partner 'I'm just a jealous person' every time you check their phone. They ask whether you have ever tried to be anything else.",
+    "adult": "At sixty you have always been known as careful with money. Your teenage daughter asks why you never give at the gurdwara, and you hear yourself say, 'People don't change at my age.'"
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "let go"
+   },
+   "avoid": "Do not present 'devate' as superiority over others or as a status earned by practice. Do not promise instant change. Keep grace (nadar, kripaa) and the Guru's service as the agents. Do not use the lesson to label anyone as fixed in a bad character.",
+   "distinctFrom": "Read with YKA (remaining united with the Beloved) and pauri ZXU (Hari Himself inspires devotion and service). 9TN is about transformation of human nature; YKA about steadiness; the pauri credits both to Hari. 5LK (two saloks later, Guru Nanak Dev Ji) pictures the crow made a swan — grace that transforms whatever it looks upon; 9TN grounds the change in service, Naam and the death of haumai."
+  }
+ ]
+}

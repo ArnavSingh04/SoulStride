@@ -1,0 +1,93 @@
+{
+ "group": "group.8LR",
+ "read": "Pauri 20 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Nanak Dev Ji's saloks AN0 and 5LK. Whatever work you want done, speak of it to Hari; He brings the task to completion — the True Guru gives this true testimony. In the company of saints the treasure is found and the nectar is tasted. The merciful Destroyer of fear preserves the honour of His servant. Nanak: singing Hari's praises, the unseen Lord is seen. The opening line is widely remembered as the reason to begin undertakings with prayer.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "8LR.1",
+   "insight": "Whatever one hopes to do is to be spoken of to Hari first; the Guru testifies that He arranges the work — prayer is the beginning of action, not its replacement.",
+   "evidence": [
+    "sg.91.95W2",
+    "sg.91.85AW"
+   ],
+   "misunderstanding": "That prayer guarantees the outcome one wants, or that planning and effort are unnecessary.",
+   "change": "A person begins a task by bringing it to Hari and then acts without carrying it alone.",
+   "lesson": "siree.8LR"
+  },
+  {
+   "id": "8LR.2",
+   "insight": "The treasure is tasted in saints' company, the Destroyer of fear keeps the servant's honour, and singing praise reveals the unseen.",
+   "evidence": [
+    "sg.91.1XJN",
+    "sg.91.BLLM",
+    "sg.91.MMAT"
+   ],
+   "misunderstanding": "That fear disappears on demand.",
+   "change": "Fear before a task is met with company and praise.",
+   "lesson": "siree.8LR"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.GBMW",
+   "to": "sg.91.GBMW",
+   "role": "heading",
+   "lesson": "siree.8LR",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.91.95W2",
+   "to": "sg.91.85AW",
+   "role": "focus",
+   "lesson": "siree.8LR",
+   "why": "'Whatever work you want done, tell it to Hari; He completes it — the True Guru's testimony' (8LR.1)."
+  },
+  {
+   "from": "sg.91.1XJN",
+   "to": "sg.91.MMAT",
+   "role": "support",
+   "lesson": "siree.8LR",
+   "why": "Nectar in saints' company, the merciful Destroyer of fear protecting the servant, praise revealing the unseen (8LR.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8LR",
+   "origins": [
+    "siree.8LR"
+   ],
+   "focus": [
+    [
+     "sg.91.95W2",
+     "sg.91.85AW"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji tells a person to bring whatever work they hope to do to Hari first, on the True Guru's testimony that He arranges it — so that planning and effort begin from prayer instead of from carrying everything alone.",
+   "tension": "Either shouldering every undertaking alone with anxious control, or feeling that small, practical matters are too ordinary to bring to Waheguru.",
+   "seeds": {
+    "child": "Tomorrow you have your first line in the school play. You've practised it fifty times, and your dad asks if you'd like to do a short Ardaas together before bed.",
+    "teen": "It's your first shift at the supermarket and you've rehearsed everything except how to stop shaking. Your mum says she always says a few words to Waheguru before anything new.",
+    "young": "You are opening your first food stall at the weekend market. You've planned the menu, permits and prices, and it hasn't occurred to you to begin with an Ardaas.",
+    "adult": "Your mother is moving into your home after a bad fall. Your brother suggests an Ardaas before the move, and you nearly say there is no time for 'asking favours'."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "act",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not promise that every prayed-for task will succeed as wished; 'kaaraj dee savaar' is trust in Hari's arranging, not a guarantee of a particular result. Do not suggest prayer replaces effort, planning or professional help. Do not make Ardaas a transaction.",
+   "distinctFrom": "Read with AN0 (purity is truth and restraint, not lines around the kitchen) and 5LK (grace turns a crow into a swan): the saloks clear away false purity and fixed labels; the pauri shows the living practice — bring everything to Hari, sit with the saints, sing praise. 655 (pauri 18) addressed anxiety about unjust outcomes; 8LR is about beginning undertakings in prayer."
+  }
+ ]
+}

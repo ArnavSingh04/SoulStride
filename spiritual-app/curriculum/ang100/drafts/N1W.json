@@ -1,0 +1,133 @@
+{
+ "group": "group.N1W",
+ "read": "Guru Ramdas Ji’s first Siree Raag shabad (Ghar 1) opens in longing: my mind and body feel intense separation; how will my Beloved come home to meet me? When I see my God, the pain goes; I will go and ask those friends how God can be met. The rahao: my True Guru, without You I have no other; we are foolish and ignorant and have come to Your sanctuary; be merciful and unite me with the Lord. Stanza 2: the True Guru is the giver of the Lord’s Name and God Himself unites; the True Guru has understood the Lord, and no one is as great as the Guru; I have fallen into the Guru’s sanctuary: be kind and unite me. Stanza 3: no one has found Him through stubbornness; all have grown weary of their efforts; they make a thousand clever moves, but the raw, untreated mind does not take the dye; no one has found Him through falsehood and deceit; whatever one sows, one eats. Stanza 4: everyone’s hope is in You, God; all beings are Yours, You are their capital; no one goes empty-handed from You, and at Your door the Guru-facing are praised; we are drowning in the poisonous ocean: pull us out, is servant Nanak’s prayer. One lesson (with the audit): the dye stanza is the turn of the same longing from clever effort to plea.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=39",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=40",
+  "https://www.gurugranthdarpan.net/0039.html",
+  "https://www.gurugranthdarpan.net/0040.html"
+ ],
+ "insights": [
+  {
+   "id": "N1W.1",
+   "insight": "Longing for the Beloved turns into the plea “we are foolish and ignorant; we have come to Your sanctuary; unite us”: admitting one does not know how is the way in.",
+   "evidence": [
+    "sg.39.P5D8",
+    "sg.39.A59X",
+    "sg.39.R3H6",
+    "sg.39.AP2G",
+    "sg.39.D1QL"
+   ],
+   "misunderstanding": "Asking the friends means the friends themselves can arrange the meeting.",
+   "change": "Bring longing to the Guru as a humble plea rather than a plan.",
+   "lesson": "siree.65"
+  },
+  {
+   "id": "N1W.2",
+   "insight": "A thousand clever moves and stubborn efforts leave the raw mind undyed, as untreated cloth will not take colour; deceit finds nothing.",
+   "evidence": [
+    "sg.39.A0Z3",
+    "sg.40.MDBG",
+    "sg.40.HVZW"
+   ],
+   "misunderstanding": "Trying a greater number of clever methods would settle the question of meeting the One.",
+   "change": "Stop multiplying techniques and let the mind be prepared by humility.",
+   "lesson": "siree.65"
+  },
+  {
+   "id": "N1W.3",
+   "insight": "The True Guru gives the Name and knows the Lord; there is none as great as the Guru.",
+   "evidence": [
+    "sg.39.CAPG",
+    "sg.39.XB11",
+    "sg.39.5MT8"
+   ],
+   "misunderstanding": "Any human guide can stand in for the Guru.",
+   "change": "Turn to the Guru’s Word as the giver of the Name.",
+   "lesson": "siree.65"
+  },
+  {
+   "id": "N1W.4",
+   "insight": "Everyone’s hope is in the One; no one goes empty-handed from that door; Nanak prays to be pulled from the poisonous ocean.",
+   "evidence": [
+    "sg.40.ZSAZ",
+    "sg.40.W135",
+    "sg.40.48UT"
+   ],
+   "misunderstanding": "Only the worthy are heard.",
+   "change": "Pray even when one feels one is drowning.",
+   "lesson": "siree.65"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.39.CG24",
+   "to": "sg.39.CG24",
+   "role": "heading",
+   "lesson": "siree.65",
+   "why": "Siree Raag Mahalla 4 Ghar 1 heading naming Guru Ramdas Ji."
+  },
+  {
+   "from": "sg.39.P5D8",
+   "to": "sg.39.D1QL",
+   "role": "focus",
+   "lesson": "siree.65",
+   "why": "Intense longing, asking the friends, and the rahao’s plea: without You I have no other; we are foolish; take us into Your sanctuary."
+  },
+  {
+   "from": "sg.39.CAPG",
+   "to": "sg.39.5MT8",
+   "role": "support",
+   "lesson": "siree.65",
+   "why": "The True Guru gives the Name; none as great as the Guru; falling at His feet."
+  },
+  {
+   "from": "sg.39.A0Z3",
+   "to": "sg.40.HVZW",
+   "role": "focus",
+   "lesson": "siree.65",
+   "why": "Stubborn effort and a thousand clever moves leave the raw mind undyed; deceit finds nothing; we eat what we sow."
+  },
+  {
+   "from": "sg.40.ZSAZ",
+   "to": "sg.40.48UT",
+   "role": "support",
+   "lesson": "siree.65",
+   "why": "All hope in You; none goes empty; Nanak’s prayer to be pulled from the poisonous ocean."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.65",
+   "origins": [
+    "siree.65",
+    "siree.65.dye"
+   ],
+   "focus": [
+    [
+     "sg.39.P5D8",
+     "sg.39.A59X",
+     "sg.39.R3H6",
+     "sg.39.AP2G",
+     "sg.39.D1QL"
+    ],
+    [
+     "sg.39.A0Z3",
+     "sg.40.MDBG",
+     "sg.40.HVZW"
+    ]
+   ],
+   "teaching": "It asks a person who aches for the One and keeps trying clever methods to reach Him to admit “I do not know how”, because a raw mind does not take the dye through cleverness, and to bring the longing to the Guru as a humble plea.",
+   "tension": "When we long for something deeply we reach for strategies, and the cleverer our methods, the less the mind takes the colour.",
+   "seeds": {
+    "child": "Girl, 8. In art class your paint keeps sliding off the waxy leaf you picked, however hard you press. Your teacher says some surfaces need to be prepared before colour will stay. [Decision · interpret: keep pressing harder, or change how she starts]",
+    "teen": "Boy, 15. You ache to really know Waheguru, so you have tried every clever study hack on Japji: apps, mnemonics, speed-reading. None of it touches you, and you do not know whom to ask. [Decision · act: ask for help, and how]",
+    "young": "Woman, 25. You built an elaborate routine and spiritual playlist to make yourself feel close, but the ache remains. A friend from sangat says she simply prays, “I don’t know how. Please teach me.” [Decision · let go: the routine as a method, and try her prayer]",
+    "adult": "Man, 50. Used to solving everything at work, you have been treating your longing for God like a project with milestones. Tonight, alone in the car, the plan feels empty. [Decision · act: what he says to the One]"
+   },
+   "avoid": "“Birahu” is devotional longing for the Beloved, not a human breakup or homesickness; seeds may use analogies but the lesson must turn to the One. “Moorakh mugadh” is humility, not self-contempt. “Jo beejai khaavai soe” must not explain anyone’s suffering. “Guru” is the Guru’s Word and guidance, not any human claimant. Keep the child seed (waxy leaf) as the audit suggests.",
+   "distinctFrom": "21S and 9VE address distance and effort that cannot measure the One; N1W is longing that turns from cleverness to plea, with the undyed raw mind. MWJ asks friends to help meet the Beloved; N1W moves past friends to the Guru. 1Y3 surrenders stubbornness; N1W surrenders cleverness in longing."
+  }
+ ]
+}

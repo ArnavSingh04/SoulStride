@@ -1,0 +1,143 @@
+{
+ "group": "group.DDU",
+ "read": "Guru Amardas Ji begins: when grace is shown through the Guru, devotion is done; without the Guru there is no devotion; the One unites us with Himself, and when one understands, one becomes pure; the Lord is true, His Word is true, and union comes through the Word. The rahao: brother, why did those without devotion come into the world? Without serving the perfect Guru, life is wasted. Stanza 2: the Life of the world, the Giver of peace, Himself forgives and unites; what can these poor creatures say? He Himself gives greatness to the Guru-facing and Himself has them serve. Stanza 3: seeing one’s family, one is lured by attachment, but it does not go along at departure; serving the True Guru one finds the treasure of virtues, beyond price; the Lord God is my companion and friend, who will be my helper at the end. Stanza 4: one may say and have others say whatever one likes in one’s own mind, but without the Guru self does not go; the Lord is the Giver who loves His devotees and by grace comes to dwell in the mind; Nanak, He gives awareness and honour, and Himself gives greatness to the Guru-facing.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=32",
+  "https://www.gurugranthdarpan.net/0032.html"
+ ],
+ "insights": [
+  {
+   "id": "DDU.1",
+   "insight": "One can tell oneself anything, but without the Guru the self does not go: ego is not removed by self-talk or self-improvement.",
+   "evidence": [
+    "sg.32.5UMG",
+    "sg.32.S36Z",
+    "sg.32.8TS8"
+   ],
+   "misunderstanding": "Ego can be dismantled by one’s own programme.",
+   "change": "Bring ego to the Guru instead of managing it alone.",
+   "lesson": "siree.48"
+  },
+  {
+   "id": "DDU.2",
+   "insight": "Rahao: why come into the world without devotion? Without serving the perfect Guru, life is wasted; devotion is life’s purpose.",
+   "evidence": [
+    "sg.32.11NX",
+    "sg.32.M8YD"
+   ],
+   "misunderstanding": "Hours of service measure someone’s devotion.",
+   "change": "Ask what one’s life is for.",
+   "lesson": "siree.48"
+  },
+  {
+   "id": "DDU.3",
+   "insight": "Family draws the heart but cannot go along; the Lord is the friend who will help at the end.",
+   "evidence": [
+    "sg.32.E862",
+    "sg.32.6VG1",
+    "sg.32.47F8"
+   ],
+   "misunderstanding": "Family is worthless or must be left.",
+   "change": "Love family while building friendship with the One who stays.",
+   "lesson": "siree.48"
+  },
+  {
+   "id": "DDU.4",
+   "insight": "Devotion is possible only through grace via the Guru; the One unites and gives understanding and purity.",
+   "evidence": [
+    "sg.32.895P",
+    "sg.32.3MW5",
+    "sg.32.2YZ3"
+   ],
+   "misunderstanding": "Devotion is an achievement.",
+   "change": "Receive devotion as a gift.",
+   "lesson": "siree.48"
+  },
+  {
+   "id": "DDU.5",
+   "insight": "The Giver forgives and unites, and Himself has His devotees serve and gives them greatness.",
+   "evidence": [
+    "sg.32.FP4B",
+    "sg.32.Y6ZT",
+    "sg.32.1NBW"
+   ],
+   "misunderstanding": "Service earns greatness.",
+   "change": "Serve without claiming the credit.",
+   "lesson": "siree.48"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.32.7XAT",
+   "to": "sg.32.7XAT",
+   "role": "heading",
+   "lesson": "siree.48",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.32.895P",
+   "to": "sg.32.2YZ3",
+   "role": "support",
+   "lesson": "siree.48",
+   "why": "Devotion by grace through the Guru; union and purity through the Word."
+  },
+  {
+   "from": "sg.32.11NX",
+   "to": "sg.32.M8YD",
+   "role": "focus",
+   "lesson": "siree.48",
+   "why": "Rahao: why come into the world without devotion? Without serving the perfect Guru, life is wasted."
+  },
+  {
+   "from": "sg.32.FP4B",
+   "to": "sg.32.1NBW",
+   "role": "support",
+   "lesson": "siree.48",
+   "why": "The Giver forgives and unites; He makes the Guru-facing serve and gives them greatness."
+  },
+  {
+   "from": "sg.32.E862",
+   "to": "sg.32.47F8",
+   "role": "support",
+   "lesson": "siree.48",
+   "why": "Family attachment that cannot go along; the Lord as friend and helper at the end."
+  },
+  {
+   "from": "sg.32.5UMG",
+   "to": "sg.32.8TS8",
+   "role": "focus",
+   "lesson": "siree.48",
+   "why": "Self-talk cannot remove ego without the Guru; the Lord who loves devotees dwells in the mind by grace."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.48",
+   "origins": [
+    "siree.48"
+   ],
+   "focus": [
+    [
+     "sg.32.11NX",
+     "sg.32.M8YD"
+    ],
+    [
+     "sg.32.5UMG",
+     "sg.32.S36Z",
+     "sg.32.8TS8"
+    ]
+   ],
+   "teaching": "It asks a person what their life is for, and to admit that ego is not removed by telling oneself things or by self-improvement, but by the Guru, through whom the Lord becomes the friend who stays.",
+   "tension": "We try to fix ourselves by our own programmes and build lives that work, yet ego remains and something is missing.",
+   "seeds": {
+    "child": "Boy, 9. Every morning you write “Be kind” on your hand, and by lunchtime you are bossing everyone again. You are cross with yourself. [Decision · interpret: why the hand-note isn’t working, and what to try]",
+    "teen": "Girl, 16. You are on day 22 of an influencer’s “ego detox” challenge and have never been prouder of how disciplined you are. Your friend laughs at the irony. [Decision · notice: where the ego went]",
+    "young": "Man, 29. Job, flat, car, all ticked off. On your birthday, alone in the flat, you wonder what any of it is for. [Decision · interpret: what life is for, and one first step]",
+    "adult": "Woman, 57. For thirty years you have carried everyone in the family. Tonight, with all of them busy, you realise you have never let anyone carry you, not even Waheguru. [Decision · act: how to begin leaning on the Friend who stays]"
+   },
+   "avoid": "“Bhagatiheen kaahe jag aaeaa” must not become a verdict on anyone’s worth or a claim that people without religious practice have wasted lives; it is an urgent question to oneself. Do not imply family must be abandoned; line 10 is about attachment’s limits. Avoid mocking self-improvement or therapy; the point is that ego is not removed by self-talk alone. Do not count hours of seva (the old misconception).",
+   "distinctFrom": "7YR says longing needs the Guru; DDU asks what life is for and why self-talk cannot remove ego, naming the Lord as the friend who stays. 9YX notes nothing goes with us; DDU turns that into friendship with the One. 36H says now is the time; DDU asks for what."
+  }
+ ]
+}

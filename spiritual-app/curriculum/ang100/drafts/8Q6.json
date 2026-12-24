@@ -1,0 +1,137 @@
+{
+ "group": "group.8Q6",
+ "read": "Guru Arjan Dev Ji, Maajh — the closing shabad of the Ang 100 edition. It begins on Ang 100 (heading and stanza 1, sg.100.9UR4 to sg.100.GVNQ) and is completed on Ang 101 (stanzas 2–4, sg.101.65FW to sg.101.HQW4, numbered 4|15|22); the next occurrence, sg.101.V15C, lies outside this edition. Stanza 1: the ambrosial Naam is forever pure; Hari is the giver of peace and dispeller of pain; I have tasted and looked at all other flavours — to the mind Hari's essence is the sweetest of all. Stanza 2: whoever drinks it is satisfied; whoever obtains the essence of Naam becomes immortal (amar — in the Darpan's reading, free of spiritual death); the treasure of Naam is obtained by the one in whose mind the Guru's Shabad dwells. Stanza 3: whoever obtains Hari's essence is satisfied and fulfilled; whoever tastes Hari's flavour does not waver; the one with destiny on the forehead obtains Hari's Naam. Stanza 4: Hari came into the hands of the One, and very many benefit; clinging to that One, many are liberated; the treasure of Naam is obtained through the Guru — Nanak: rare are those who see it. Gurugranth Darpan identifies 'the One' in whose hand the treasure came as the Guru; some read it of any Gurmukh — 'one reading'.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=101",
+  "https://www.gurugranthdarpan.net/0101.html"
+ ],
+ "insights": [
+  {
+   "id": "8Q6.1",
+   "insight": "Having tasted every other flavour, the Guru finds Hari's essence the sweetest; it satisfies and steadies, so that the one who tastes it does not waver.",
+   "evidence": [
+    "sg.100.9YNQ",
+    "sg.100.8GNC",
+    "sg.100.GVNQ",
+    "sg.101.65FW",
+    "sg.101.NS7V",
+    "sg.101.A04Q"
+   ],
+   "misunderstanding": "That the shabad condemns all other enjoyments, or that one taste makes a person permanently unshakeable.",
+   "change": "A person who keeps sampling and wavering notices where they have actually been steadied.",
+   "lesson": "maajh.8Q6"
+  },
+  {
+   "id": "8Q6.2",
+   "insight": "The treasure of Naam came into the hands of the One — the Guru — and through that One many benefit and are freed; it is obtained where the Guru's Shabad dwells in the mind.",
+   "evidence": [
+    "sg.101.38SC",
+    "sg.101.2LWN",
+    "sg.101.NFUE",
+    "sg.101.HQW4"
+   ],
+   "misunderstanding": "Making oneself or any living person the 'one' through whom others must pass, or reading 'many are freed' as automatic.",
+   "change": "A person points others towards the Guru rather than towards themselves, and seeks the treasure where it has been placed.",
+   "lesson": "maajh.8Q6"
+  },
+  {
+   "id": "8Q6.3",
+   "insight": "Naam makes one 'amar' — beyond spiritual death — and is received by grace (bhaag) and the Guru's Shabad; those who see it are rare.",
+   "evidence": [
+    "sg.101.F0MZ",
+    "sg.101.5JQD",
+    "sg.101.HQW4"
+   ],
+   "misunderstanding": "Literal physical immortality, or fatalism about who is fortunate.",
+   "change": "Mortality loses some of its terror; humility about one's own seeing.",
+   "lesson": null
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.100.9UR4",
+   "to": "sg.100.9UR4",
+   "role": "heading",
+   "lesson": "maajh.8Q6",
+   "why": "Maajh Mahalla 5 heading (Ang 100) naming Guru Arjan Dev Ji — the start of the closing shabad."
+  },
+  {
+   "from": "sg.100.9YNQ",
+   "to": "sg.100.GVNQ",
+   "role": "focus",
+   "lesson": "maajh.8Q6",
+   "why": "Stanza 1 (Ang 100): pure ambrosial Naam; every other flavour tasted, Hari's the sweetest (8Q6.1) — opens the lesson on the last Ang of the edition."
+  },
+  {
+   "from": "sg.101.65FW",
+   "to": "sg.101.38SC",
+   "role": "support",
+   "lesson": "maajh.8Q6",
+   "why": "Stanza 2 (Ang 101): whoever drinks is satisfied, made 'amar'; Naam comes where the Guru's Shabad dwells (8Q6.2)."
+  },
+  {
+   "from": "sg.101.NS7V",
+   "to": "sg.101.5JQD",
+   "role": "support",
+   "lesson": "maajh.8Q6",
+   "why": "Stanza 3: satisfied and unwavering once Hari is tasted; Naam received by destiny (8Q6.1, 8Q6.3)."
+  },
+  {
+   "from": "sg.101.2LWN",
+   "to": "sg.101.HQW4",
+   "role": "focus",
+   "lesson": "maajh.8Q6",
+   "why": "Stanza 4: Hari came into the One's hands and many benefit and are freed; the treasure through the Guru, seen by few (8Q6.2) — completes the shabad at sg.101.HQW4."
+  }
+ ],
+ "gaps": [
+  {
+   "insight": "8Q6.3",
+   "reason": "'Amar hovai' and 'masatak bhaag' are read as support within the lesson rather than taught separately; a separate lesson on spiritual immortality or destiny would need scholarly framing to avoid literal or fatalistic readings. Writers should gloss them carefully in optional help."
+  }
+ ],
+ "proposals": [
+  {
+   "id": "maajh.8Q6",
+   "origins": [
+    "maajh.8Q6"
+   ],
+   "focus": [
+    [
+     "sg.100.9YNQ",
+     "sg.100.8GNC",
+     "sg.100.GVNQ"
+    ],
+    [
+     "sg.101.2LWN",
+     "sg.101.NFUE",
+     "sg.101.HQW4"
+    ]
+   ],
+   "teaching": "In the closing shabad of the edition Guru Arjan Dev Ji, having tasted every other flavour, finds Hari's Naam the sweetest and steadying, and says this treasure came into the hands of the One — the Guru — through whom many are blessed and freed, so a person seeks it there and points others there too.",
+   "tension": "Sampling every flavour life offers and still wavering; and, once something truly steadies us, being tempted either to keep it private or to make ourselves the source others come to.",
+   "seeds": {
+    "child": "This term you've tried drama, chess and robotics club. The thing you keep going back to is Saturday kirtan with Bhai ji, though your friends think it's boring. They ask you to quit and join them at the arcade.",
+    "teen": "You've tried every playlist, podcast and breathing app to calm down before exams. The only thing that steadies you is the shabad your mother used to sing you to sleep with, and you're embarrassed to admit it.",
+    "young": "Of all the Sundays you've tried — brunches, hikes, lie-ins — the gurdwara ones are the only ones you never regret. A new colleague asks if she could come along, and part of you wants to keep it to yourself.",
+    "adult": "You're the first in your family to read Gurbani with real understanding, and relatives have started bringing you their troubles and questions. You notice you enjoy being the one they need."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "prioritise",
+    "young": "let go",
+    "adult": "notice"
+   },
+   "avoid": "Do not condemn other enjoyments; 'avar saad chakh sagale dekhe' is the Guru's testimony of comparison. Do not read 'amar' as physical immortality or 'bhaag' as a verdict on who is excluded. Keep 'the One' as the Guru (one reading: any Gurmukh) and never as a living person to whom others must attach. Do not promise that one taste makes a person unshakeable. As the last lesson in the edition, keep it a doorway onward, not a grand conclusion.",
+   "distinctFrom": "7BZ–F3Q (Siree) teach temptation losing its taste after nectar; 8Q6 compares every flavour, adds steadiness, and turns to the Guru in whose hands the treasure came for many. W9Z (before) is how Hari's company becomes familiar through the saints; 8Q6 completes the edition across the Ang 100–101 page break and points beyond itself to the Guru and to others."
+  }
+ ]
+}

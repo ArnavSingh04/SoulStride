@@ -1,0 +1,104 @@
+{
+ "group": "group.Q2S",
+ "read": "Pauri 17 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Amar Das Ji's paired saloks A0K and 5FA. O Hari, all praise You, who pulled out those who were trapped; all bow to You, who saved them from sin. Hari, You are the honour of the dishonoured (nimaaniaa toon maan), the strongest of the strong. Hari strikes down and humbles the egotistical and straightens out the foolish self-willed. Hari gives greatness to the devotees, the poor and the masterless.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "Q2S.1",
+   "insight": "Hari is the honour of the dishonoured and gives greatness to devotees, the poor and the masterless — honour does not depend on the world's ranking.",
+   "evidence": [
+    "sg.90.ALUA",
+    "sg.90.S9TV"
+   ],
+   "misunderstanding": "That the overlooked should accept mistreatment because God will honour them later.",
+   "change": "A person who feels unseen finds dignity in the One, and a person who has power begins to honour the overlooked.",
+   "lesson": "siree.Q2S"
+  },
+  {
+   "id": "Q2S.2",
+   "insight": "The same One humbles the arrogant and straightens the foolish self-willed; strength belongs to the One who is stronger than the strong.",
+   "evidence": [
+    "sg.90.ALUA",
+    "sg.90.LTLF"
+   ],
+   "misunderstanding": "Enjoying the idea of enemies being crushed.",
+   "change": "Pride is held loosely, knowing whose strength is real.",
+   "lesson": "siree.Q2S"
+  },
+  {
+   "id": "Q2S.3",
+   "insight": "Praise and bowing arise from having been pulled out of a trap and protected from wrongdoing.",
+   "evidence": [
+    "sg.90.35DH",
+    "sg.90.PPBK"
+   ],
+   "misunderstanding": "That praise is owed only after success.",
+   "change": "Gratitude is traced to rescue, not reward.",
+   "lesson": "siree.Q2S"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.4SR0",
+   "to": "sg.90.4SR0",
+   "role": "heading",
+   "lesson": "siree.Q2S",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.90.35DH",
+   "to": "sg.90.PPBK",
+   "role": "support",
+   "lesson": "siree.Q2S",
+   "why": "All praise and bow to the One who pulled out the trapped and kept them from sin (Q2S.3) — answers the trapped bride of A0K."
+  },
+  {
+   "from": "sg.90.ALUA",
+   "to": "sg.90.S9TV",
+   "role": "focus",
+   "lesson": "siree.Q2S",
+   "why": "Honour of the dishonoured, strongest of the strong, humbling the arrogant, greatness to devotees, the poor and masterless (Q2S.1, Q2S.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.Q2S",
+   "origins": [
+    "siree.Q2S"
+   ],
+   "focus": [
+    [
+     "sg.90.ALUA",
+     "sg.90.LTLF",
+     "sg.90.S9TV"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji praises Hari as the honour of the dishonoured, who humbles the arrogant and gives greatness to devotees, the poor and the unprotected — moving a person's sense of honour away from the world's ranking and towards how the One sees.",
+   "tension": "Feeling overlooked or humiliated and wanting to win honour by force, or holding status and forgetting the overlooked.",
+   "seeds": {
+    "child": "In PE you are always picked last for teams, and today the captains laugh about it. You think about pretending to be ill every PE day from now on.",
+    "teen": "You stammer, and in the debate round the other team mimicked you while the audience laughed. Your coach asks whether you'll speak in the final.",
+    "young": "You are the only junior in a meeting where your idea is ignored, then praised ten minutes later when a senior colleague repeats it.",
+    "adult": "As an office manager you realise you know every director's name but not the name of the cleaner who has worked your floor for six years."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "act",
+    "young": "interpret",
+    "adult": "notice"
+   },
+   "avoid": "Do not promise that the humiliated will be vindicated in this life or that arrogant people will visibly fall. Do not tell people to accept mistreatment quietly; honour in the One is not a reason to tolerate abuse. Avoid gloating over 'maar nivaae'.",
+   "distinctFrom": "Read with A0K–5FA (the bride who leaves the Beloved and burns, the bride dyed in Shabad): the pauri praises the One who pulls the trapped soul out and honours the humble. DXW (pauri 16) was about justice for the truthful; Q2S centres honour for the dishonoured. VWL spoke of identity from Naam; Q2S of the One who gives honour where the world withholds it."
+  }
+ ]
+}

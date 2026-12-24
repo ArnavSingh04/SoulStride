@@ -1,0 +1,139 @@
+{
+ "group": "group.XNX",
+ "read": "Guru Arjan Dev Ji begins: God, who gave you mind, body and wealth and has preserved and adorned them with ease, who infused every ability into you and placed infinite light within, remember Him forever and keep Him enshrined in your heart. The rahao: my mind, without the Lord there is no other; stay forever in God’s sanctuary and no pain will overwhelm you. Stanza 2: jewels, precious things, gold and silver are dust; mother, father, children and relatives, all these ties are false (passing); the self-willed do not know the One who made them, and in a harsh image live like impure beasts. Stanza 3: He pervades within and without, yet they think Him far away; craving holds them, absorbed, with ego and falsehood within; without devotion and the Name, whole boatloads come and go. Stanza 4: save us, God, Creator, show mercy to all beings; without God there is no protector, and death’s fear is terrible; Nanak, may I never forget the Name; Lord, grant Your kindness.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=47",
+  "https://www.gurugranthdarpan.net/0047.html"
+ ],
+ "insights": [
+  {
+   "id": "XNX.1",
+   "insight": "Every ability and the infinite light within were placed by the One, who gave and preserves mind, body and wealth.",
+   "evidence": [
+    "sg.47.XVXW",
+    "sg.47.6HN1",
+    "sg.47.9X58"
+   ],
+   "misunderstanding": "My talents and achievements are wholly self-made.",
+   "change": "Remember the Giver when using one’s gifts.",
+   "lesson": "siree.84"
+  },
+  {
+   "id": "XNX.2",
+   "insight": "He pervades within and without, yet we think Him far away, while craving, ego and falsehood fill the space within.",
+   "evidence": [
+    "sg.47.79D2",
+    "sg.47.C8M5",
+    "sg.47.960P"
+   ],
+   "misunderstanding": "The distance described here must be a trip I need to make.",
+   "change": "Look for the One within one’s own abilities and days.",
+   "lesson": "siree.84"
+  },
+  {
+   "id": "XNX.3",
+   "insight": "Rahao: without the Lord there is no other; in His sanctuary pain cannot overwhelm.",
+   "evidence": [
+    "sg.47.TW5K",
+    "sg.47.3VWT"
+   ],
+   "misunderstanding": "Sanctuary means no pain arises.",
+   "change": "Stay in sanctuary when pain comes.",
+   "lesson": "siree.84"
+  },
+  {
+   "id": "XNX.4",
+   "insight": "Jewels and gold are dust and family ties pass; not knowing the Maker is the deeper loss.",
+   "evidence": [
+    "sg.47.WEKQ",
+    "sg.47.D18V",
+    "sg.47.URF6"
+   ],
+   "misunderstanding": "Family ties are worthless and should be dropped.",
+   "change": "Love family while knowing the Maker of all.",
+   "lesson": "siree.84"
+  },
+  {
+   "id": "XNX.5",
+   "insight": "Nanak prays for mercy on all beings and never to forget the Name.",
+   "evidence": [
+    "sg.47.F9D6",
+    "sg.47.MLBA",
+    "sg.47.G68H"
+   ],
+   "misunderstanding": "Prayer is only for oneself.",
+   "change": "Pray for all beings.",
+   "lesson": "siree.84"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.47.FB19",
+   "to": "sg.47.FB19",
+   "role": "heading",
+   "lesson": "siree.84",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.47.XVXW",
+   "to": "sg.47.3VWT",
+   "role": "focus",
+   "lesson": "siree.84",
+   "why": "The One gave mind, body, wealth, every ability and infinite light within; remember Him; the rahao: no other, and in His sanctuary no pain overwhelms."
+  },
+  {
+   "from": "sg.47.WEKQ",
+   "to": "sg.47.URF6",
+   "role": "support",
+   "lesson": "siree.84",
+   "why": "Gold as dust and family ties passing; the self-willed not knowing their Maker (harsh image glossed)."
+  },
+  {
+   "from": "sg.47.79D2",
+   "to": "sg.47.960P",
+   "role": "focus",
+   "lesson": "siree.84",
+   "why": "Pervading within and without yet thought far away; craving, ego and falsehood within."
+  },
+  {
+   "from": "sg.47.F9D6",
+   "to": "sg.47.G68H",
+   "role": "support",
+   "lesson": "siree.84",
+   "why": "Prayer for mercy on all beings; never forgetting the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.84",
+   "origins": [
+    "siree.84"
+   ],
+   "focus": [
+    [
+     "sg.47.XVXW",
+     "sg.47.6HN1",
+     "sg.47.9X58",
+     "sg.47.TW5K",
+     "sg.47.3VWT"
+    ],
+    [
+     "sg.47.79D2",
+     "sg.47.C8M5",
+     "sg.47.960P"
+    ]
+   ],
+   "teaching": "It asks a person who treats their abilities as self-made and the One as far away to recognise that every gift and the light within were placed by the One who pervades within and without.",
+   "tension": "The more capable we become, the more the Giver seems distant and irrelevant.",
+   "seeds": {
+    "child": "Boy, 8. You are the fastest runner in your class and keep telling everyone, “I’m just better.” Your teacher asks where your strong legs came from. [Decision · interpret: whose gift his speed is]",
+    "teen": "Girl, 17. Brilliant at maths, you have started to think of Waheguru as something far away, for older people, irrelevant to “real” life. [Decision · notice: where the One might be in her gift]",
+    "young": "Man, 25. A rising chef, you credit everything to your own hustle. This week stress has made your hands shake and you realise how little you control. [Decision · interpret: what his skill rests on]",
+    "adult": "Woman, 50. Your steady hands as a surgeon have saved hundreds, and you have never once thought of them as a gift. Today a patient’s daughter says, “Waheguru worked through you.” [Decision · notice: how she receives the remark]"
+   },
+   "avoid": "Line 8 (“koorre sabhe saak”) means family ties are passing, not that family is worthless or should be left; teach it carefully. Line 9’s “beast, impure” is a harsh period image about forgetting the Maker; never apply it to people. Do not belittle achievement or skill; the point is recognising the Giver. Death’s fear is contemplative, not a threat.",
+   "distinctFrom": "AMT never remembers the Giver of body and life through the day’s watches; XNX centres on abilities taken as self-made and the One thought far away. 2KY says the One is at home and outside; XNX says He is within our very gifts. 48G names the boast of doership; XNX the forgetting of the Giver."
+  }
+ ]
+}

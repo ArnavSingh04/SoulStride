@@ -1,0 +1,141 @@
+{
+ "group": "group.A4F",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 4, speaks as a fish to the river: You are the river, all-knowing and all-seeing; I am a little fish, how can I find Your limit? Wherever I look, You are there; taken out of You I burst and die. The rahao: I know neither the fisherman nor the net; when pain strikes, then I remember You. Stanza 2: You are fully present, yet I thought You far away; whatever I do is done in Your presence; You see it and I deny it; I do neither Your work nor remember Your Name. Stanza 3: whatever You give, that I eat; there is no other door, to which door could I go? Nanak offers one prayer: body and soul are all Yours. Stanza 4: the One is near, far and in between; the One sees and hears and creates the world; Nanak, whatever pleases Him, that command is accepted.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+  "https://www.gurugranthdarpan.net/0025.html"
+ ],
+ "insights": [
+  {
+   "id": "A4F.1",
+   "insight": "We live in the One as a fish in a river, unable to measure it and unable to live outside it.",
+   "evidence": [
+    "sg.25.C0AV",
+    "sg.25.SD60"
+   ],
+   "misunderstanding": "The fish has to find the river somewhere else.",
+   "change": "Look for the One in the medium of ordinary life rather than somewhere else.",
+   "lesson": "siree.31"
+  },
+  {
+   "id": "A4F.2",
+   "insight": "Rahao: not knowing the fisherman or the net, we remember the One mostly when pain strikes; an honest admission, not a rebuke.",
+   "evidence": [
+    "sg.25.72LS",
+    "sg.25.GP5G"
+   ],
+   "misunderstanding": "Turning to the One only in trouble is worthless or hypocritical.",
+   "change": "Let remembrance begun in pain continue when the pain eases.",
+   "lesson": "siree.31"
+  },
+  {
+   "id": "A4F.3",
+   "insight": "I thought You far, yet everything I do is in Your presence; You see and I deny.",
+   "evidence": [
+    "sg.25.X5PY",
+    "sg.25.R8V0",
+    "sg.25.MQK4",
+    "sg.25.NBHR"
+   ],
+   "misunderstanding": "The One’s seeing is surveillance.",
+   "change": "Stop denying to oneself what the One already sees.",
+   "lesson": "siree.31"
+  },
+  {
+   "id": "A4F.4",
+   "insight": "There is no other door: Nanak’s one prayer is that body and soul are in the One’s care.",
+   "evidence": [
+    "sg.25.W3N2",
+    "sg.25.1G1F",
+    "sg.25.T34Y",
+    "sg.25.NT10"
+   ],
+   "misunderstanding": "Having no other door is despair.",
+   "change": "Bring one simple prayer rather than searching for other doors.",
+   "lesson": "siree.31"
+  },
+  {
+   "id": "A4F.5",
+   "insight": "The One is near, far and everywhere between; what pleases Him is the accepted command.",
+   "evidence": [
+    "sg.25.NZMV",
+    "sg.25.J72N",
+    "sg.25.HJ4E"
+   ],
+   "misunderstanding": "At the end the One is found only at the nearest point.",
+   "change": "Rest in Hukam rather than in one’s own map of near and far.",
+   "lesson": "siree.31"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.25.LGVM",
+   "to": "sg.25.LGVM",
+   "role": "heading",
+   "lesson": "siree.31",
+   "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.25.C0AV",
+   "to": "sg.25.GP5G",
+   "role": "focus",
+   "lesson": "siree.31",
+   "why": "The fish in the all-knowing river, dying outside it, and the rahao: not knowing the net, remembering You when pain strikes."
+  },
+  {
+   "from": "sg.25.X5PY",
+   "to": "sg.25.NBHR",
+   "role": "support",
+   "lesson": "siree.31",
+   "why": "You fill all yet I thought You far; You see and I deny; I neglect Your work and Name."
+  },
+  {
+   "from": "sg.25.W3N2",
+   "to": "sg.25.NT10",
+   "role": "focus",
+   "lesson": "siree.31",
+   "why": "I eat what You give; no other door; Nanak’s one prayer: body and soul are Yours."
+  },
+  {
+   "from": "sg.25.NZMV",
+   "to": "sg.25.HJ4E",
+   "role": "support",
+   "lesson": "siree.31",
+   "why": "Near, far and between; seeing, hearing, creating; the accepted Hukam."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.31",
+   "origins": [
+    "siree.31",
+    "siree.31.prayer"
+   ],
+   "focus": [
+    [
+     "sg.25.C0AV",
+     "sg.25.SD60",
+     "sg.25.72LS",
+     "sg.25.GP5G"
+    ],
+    [
+     "sg.25.W3N2",
+     "sg.25.1G1F",
+     "sg.25.T34Y",
+     "sg.25.NT10"
+    ]
+   ],
+   "teaching": "It asks a person to admit honestly that they remember the One mostly when pain strikes, though they live in the One like a fish in a river, and to let that admission become a steady prayer: there is no other door, and body and soul are Yours.",
+   "tension": "We forget the One when life is easy and feel like hypocrites when we turn back in trouble.",
+   "seeds": {
+    "child": "Girl, 8. You only say “Waheguru” when you are scared in a thunderstorm. On a sunny morning your little sister asks why you never say it now. [Decision · notice: remembering in sunshine too]",
+    "teen": "Boy, 17. You prayed hard the night before your exams. Results day went well, and halfway through the celebration you realise you have not thought of saying thank you. [Decision · act: say thank you now]",
+    "young": "Woman, 27. You went to the gurdwara every day while your visa was stuck. It came through months ago and you have not been since; walking past today, you feel too embarrassed to go in. [Decision · act: go in despite the embarrassment]",
+    "adult": "Man, 52. Your father is in intensive care and you find yourself praying constantly after years of silence. You feel ashamed to be asking now. [Decision · interpret: whether it is too late to ask]"
+   },
+   "avoid": "The rahao is an honest confession, not a rebuke: never shame people for turning to the One in crisis, and never promise healing or outcomes. Keep the fisherman and net as images of unseen danger, not threats. “You see, I deny” is not surveillance. Avoid treating the closing Hukam line as fatalism about illness or suffering.",
+   "distinctFrom": "9GV also uses a fishing scene but sees the One as every role; A4F speaks from the fish’s own limited view and admits remembering only in pain. 6JP holds equanimity before death; A4F is the prayer of someone who has no other door. 21S is about distance; A4F about forgetting the One who is everywhere."
+  }
+ ]
+}

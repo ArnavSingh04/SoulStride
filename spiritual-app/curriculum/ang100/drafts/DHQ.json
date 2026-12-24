@@ -1,0 +1,134 @@
+{
+ "group": "group.DHQ",
+ "read": "Guru Nanak Dev Ji describes a foolish, greedy mind that keeps returning to greed; the one turned from the One is not softened by the Word, and with evil intellect comes and goes; meeting the holy True Guru, one finds the treasure of virtues. The rahao: mind, abandon ego and pride; serve the Guru, the Lord’s pool, and you will find honour in the court. Stanza 2: remember the Lord’s Name day and night; through the Guru know the Lord as your wealth; all comforts are in tasting the Lord’s essence, and understanding comes in the company of the saintly; the True Guru gave the Name and service became constant. Stanza 3, in harsh images: the dog-like one practises falsehood and burns in slandering the Guru; lost in doubt he suffers greatly, and death threshes him like grain; the self-willed find no peace, the Guru-facing find wondrous peace. Stanza 4: here we are caught up in affairs, but only a truthful account is accepted; the one who serves the Guru finds the Lord a friend, and the Guru’s way of living is supreme; Nanak prays never to forget the Name; the True One’s grace leaves its mark.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21",
+  "https://www.gurugranthdarpan.net/0021.html"
+ ],
+ "insights": [
+  {
+   "id": "DHQ.1",
+   "insight": "A greedy mind keeps circling back to greed and stays dry to the Word; ego and pride keep it from being soaked.",
+   "evidence": [
+    "sg.21.3R10",
+    "sg.21.FGSV",
+    "sg.21.65LS"
+   ],
+   "misunderstanding": "The way out of greed is to get enough of what one wants.",
+   "change": "Notice the circling and ask what pride is protecting.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.2",
+   "insight": "Rahao: drop ego and pride and serve the Guru, the Lord’s pool, to be immersed and honoured.",
+   "evidence": [
+    "sg.21.DTPT",
+    "sg.21.J5QZ"
+   ],
+   "misunderstanding": "Serving the Guru means serving a person for advantage.",
+   "change": "Immerse in the Guru’s word and service rather than in acquisition.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.3",
+   "insight": "Know the Lord as wealth: all joys lie in His essence, and understanding grows in holy company where the Name is given.",
+   "evidence": [
+    "sg.21.DKKP",
+    "sg.21.J5HC",
+    "sg.21.SDSD"
+   ],
+   "misunderstanding": "Spiritual wealth is a metaphor that means nothing practical.",
+   "change": "Spend time where the Name is shared, as one would on what one values.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.4",
+   "insight": "Falsehood and slander leave one lost in doubt and suffering; the self-willed find no peace.",
+   "evidence": [
+    "sg.21.JGKB",
+    "sg.21.332L",
+    "sg.21.C02H"
+   ],
+   "misunderstanding": "The threshing image is a threat of punishment.",
+   "change": "See how lies and slander already rob one of peace.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.5",
+   "insight": "Amid entanglements only a truthful account is accepted; serving the Guru makes the Lord a friend.",
+   "evidence": [
+    "sg.21.EPMK",
+    "sg.21.JPJP",
+    "sg.21.DHBV"
+   ],
+   "misunderstanding": "Entanglement in affairs is inevitable and excuses everything.",
+   "change": "Keep a truthful account even inside busy affairs.",
+   "lesson": "siree.19"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.21.U5G4",
+   "to": "sg.21.U5G4",
+   "role": "heading",
+   "lesson": "siree.19",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.21.3R10",
+   "to": "sg.21.J5QZ",
+   "role": "focus",
+   "lesson": "siree.19",
+   "why": "The greedy mind circling back to greed, dry to the Word, and the rahao on dropping ego and serving the Guru-pool."
+  },
+  {
+   "from": "sg.21.DKKP",
+   "to": "sg.21.SDSD",
+   "role": "support",
+   "lesson": "siree.19",
+   "why": "The Lord known as wealth; joys in His essence; understanding in holy company."
+  },
+  {
+   "from": "sg.21.JGKB",
+   "to": "sg.21.C02H",
+   "role": "context",
+   "lesson": "siree.19",
+   "why": "Harsh images of the dog, slander and death threshing like grain, read in place and glossed carefully rather than excerpted."
+  },
+  {
+   "from": "sg.21.EPMK",
+   "to": "sg.21.DHBV",
+   "role": "support",
+   "lesson": "siree.19",
+   "why": "Only a truthful account accepted; the Lord a friend to one who serves the Guru; prayer never to forget the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.19",
+   "origins": [
+    "siree.19"
+   ],
+   "focus": [
+    [
+     "sg.21.3R10",
+     "sg.21.FGSV",
+     "sg.21.65LS",
+     "sg.21.DTPT",
+     "sg.21.J5QZ"
+    ]
+   ],
+   "teaching": "It asks a person to notice how greed keeps circling back and leaves the mind dry to the Word, and to drop the pride behind it by immersing in the Guru’s pool, where the Lord becomes the wealth that satisfies.",
+   "tension": "Greed promises that the next gain will be enough, and pride will not let us admit it never is.",
+   "seeds": {
+    "child": "Boy, 9. You have forty football cards, yet you are about to trick a younger boy into swapping his shiny one for two doubles he doesn’t need. [Decision · stop: the trick swap]",
+    "teen": "Girl, 15. You resell limited-edition trainers and have made good money. A Year 8 boy messages that he has saved for months, and you are tempted to raise the price because you can tell how badly he wants them. [Decision · act: what price to set]",
+    "young": "Man, 26. You earn a bonus for each customer you upgrade. An elderly caller clearly does not need the premium plan, but you are one sale short of this month’s target. [Decision · act: sell the upgrade or not]",
+    "adult": "Woman, 58. You own two rental flats. The law allows a large rent rise this year, and the family in the smaller flat has paid on time for eight years. [Decision · prioritise: the rent rise or the family’s stability]"
+   },
+   "avoid": "The dog, slander of the Guru and death threshing like grain are harsh period images; keep them as context with a careful gloss, never as threats or labels for people. “Saakat” is a stance of turning away from the One, not a group to condemn. Do not make wealth or business suspect in itself; the shabad addresses greed and pride.",
+   "distinctFrom": "9YX names craving for “more” in a counted life; DHQ centres on greed’s circling and pride keeping the mind dry, answered by the Guru as a pool. STK confesses greed among other vices; DHQ concentrates on greed and its cure. CWQ’s and 4H1’s trade imagery is about truth as merchandise."
+  }
+ ]
+}

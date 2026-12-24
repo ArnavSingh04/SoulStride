@@ -1,0 +1,80 @@
+{
+ "group": "group.CV9",
+ "read": "Fifth and last dakhna of Guru Arjan Dev Ji's Siree Raag chhants, introducing group.H29: 'The Master's Naam is priceless; no one knows its worth. Those with good fortune written on their foreheads, Nanak, enjoy Hari's love.' Naam cannot be priced or purchased; it is enjoyed as a gift. The chhant then names the many ways of taking part in praise. Taught with H29 as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "CV9.1",
+   "insight": "Naam is priceless — no one can set its worth — and its love is enjoyed as a gift of fortune, not bought.",
+   "evidence": [
+    "sg.81.YA52",
+    "sg.81.4ZTZ"
+   ],
+   "misunderstanding": "That 'bhaag' (fortune) means some people are excluded or need not seek.",
+   "change": "A person stops measuring spiritual life by what it returns.",
+   "lesson": "siree.CV9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.DH28",
+   "to": "sg.81.DH28",
+   "role": "heading",
+   "lesson": "siree.CV9",
+   "why": "'Dakhanaa' sub-heading."
+  },
+  {
+   "from": "sg.81.YA52",
+   "to": "sg.81.4ZTZ",
+   "role": "focus",
+   "lesson": "siree.CV9",
+   "why": "The couplet on priceless Naam enjoyed by grace — opens the paired lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.CV9",
+   "origins": [
+    "siree.CV9",
+    "siree.H29"
+   ],
+   "focus": [
+    [
+     "sg.81.YA52",
+     "sg.81.4ZTZ"
+    ],
+    [
+     "sg.81.SZFD",
+     "sg.81.V3E4",
+     "sg.81.W7JB"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji calls Naam priceless — no one can set its worth — and blesses every way of taking part in praise, speaking, hearing or writing, as company in which reflection grows and lust, anger and greed lose their hold.",
+   "tension": "Measuring the worth of spiritual life, and of one's own part in it, by price, talent or visibility.",
+   "seeds": {
+    "child": "Everyone in your kirtan class plays the harmonium except you; you mostly listen and feel useless. Today the teacher asks you to copy out the words neatly for the younger children.",
+    "teen": "You keep a notebook of lines from Gurbani that move you. A classmate flips through it and laughs that it's 'not real prayer'.",
+    "young": "Two years into accountancy, you notice you have started pricing everything — friendships, evenings, even an hour at the gurdwara — by what it gives back.",
+    "adult": "Shy and unhappy with your voice, you have been asked to read the English translation of the Hukamnama aloud to the sangat each week. You want to say no because others 'do it better'."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "interpret",
+    "young": "notice",
+    "adult": "act"
+   },
+   "avoid": "Do not turn 'kul taariaa' (writing saves one's family) into a transactional promise or a reason to boast of lineage. Do not read 'bhaag mathaeh' as fatalism about who is excluded. Do not promise that kirtan cures anger; 'hare kaam krodh lobh' is the fruit of meeting the merciful Guru. Avoid ranking speakers, singers and listeners.",
+   "distinctFrom": "FCZ–0T2 (before) is love winning the Beloved; CV9–H29 closes the chhants with the priceless Naam and the blessing of speaking, hearing and writing praise. 983 counselled the mind as a friend; VWL (next, Guru Ram Das Ji's Vanjara) returns to the trader's merchandise of Naam."
+  }
+ ]
+}

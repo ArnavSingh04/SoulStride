@@ -1,0 +1,178 @@
+{
+  "group": "group.KF2",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 2 (19 in the raag’s count). Stanza 1: those who act in ego meet death’s rod; those who serve the True Guru are saved, lovingly attuned to Hari. The rahao: mind, as Gurmukh remember the Name; those for whom the Creator wrote it from the beginning merge in the Name through the Guru’s teaching. Stanza 2: without the True Guru trust (parateet) does not come and love for the Name does not take hold; even in dreams there is no peace, one sleeps absorbed in pain. Stanza 3: even if one says “Hari, Hari” a great deal and longs greatly, past actions (kirat) are not erased; the devotees who accept Hari’s Will (bhaanaa) are accepted at the door. Stanza 4: the Guru implants the Word with love; without grace it cannot be grasped; even if a poison plant is watered a hundred times with nectar, it still bears poison fruit. Stanza 5: those who love the True Guru are true and pure; they act in the Guru’s Will and leave the poison of ego. Stanza 6: by stubborn-minded effort (manhatth) no one is freed, search the Simritis and Shastras; in the holy company, living the Guru’s Word, one is saved. Stanzas 7–8: Hari’s Name is a treasure without limit; the Gurmukhs are beautiful by the Creator’s grace; Nanak, the Giver is One, there is no other; by the Guru’s grace, through karam, it is received.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=65",
+    "https://www.gurugranthdarpan.net/0065.html"
+  ],
+  "insights": [
+    {
+      "id": "KF2.1",
+      "insight": "Saying “Hari, Hari” a great deal and longing greatly do not erase what has been done; the devotees are those who accept the Will.",
+      "evidence": [
+        "sg.65.M15F",
+        "sg.65.Y0D1"
+      ],
+      "misunderstanding": "That repetition or prayer is useless, or that consequences are a punishment from God.",
+      "change": "A person trying to make repetition cancel a consequence can accept what has followed and turn to repair and the Will.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.2",
+      "insight": "Stubborn-minded effort frees no one; living the Guru’s Word in holy company does.",
+      "evidence": [
+        "sg.65.1PK4",
+        "sg.65.9WPN"
+      ],
+      "misunderstanding": "That effort and discipline are worthless.",
+      "change": "A person can notice when their practice has become forcing, and let it become living the Word with others.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.3",
+      "insight": "The Guru implants the Word with love and grace; nectar poured over a nature that has not changed still yields poison fruit.",
+      "evidence": [
+        "sg.65.0SMZ",
+        "sg.65.PJAJ"
+      ],
+      "misunderstanding": "That some people are poison by nature and beyond change.",
+      "change": "A person can let the Word be planted within rather than applied on the surface.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.4",
+      "insight": "Without the True Guru trust and love of the Name do not take hold, and even sleep brings no peace.",
+      "evidence": [
+        "sg.65.V55Z",
+        "sg.65.4ESY"
+      ],
+      "misunderstanding": "That anxiety or poor sleep is a spiritual failure.",
+      "change": "A person can seek trust through the Guru’s company.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.5",
+      "insight": "Action from ego meets its consequence, while service and attunement carry across.",
+      "evidence": [
+        "sg.65.6R45",
+        "sg.65.MVQ2"
+      ],
+      "misunderstanding": "That this is a threat of divine punishment.",
+      "change": "A person can see ego’s actions as binding and service as freeing.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.6",
+      "insight": "Remembering the Name as Gurmukh, the One Giver’s grace is how the treasure is received.",
+      "evidence": [
+        "sg.65.5D9G",
+        "sg.65.Q68U",
+        "sg.65.V4H3",
+        "sg.65.PUNF",
+        "sg.65.28N9",
+        "sg.65.4Z1A"
+      ],
+      "misunderstanding": "That “written from the beginning” excludes some people.",
+      "change": "A person can receive the Name as gift.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.7",
+      "insight": "Those who love the Guru act in the Guru’s Will and leave ego’s poison.",
+      "evidence": [
+        "sg.65.1ZT7",
+        "sg.65.U2FU"
+      ],
+      "misunderstanding": "That purity means perfection.",
+      "change": "A person can act in the Guru’s Will one step at a time.",
+      "lesson": "siree.KF2"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.65.EEML",
+      "to": "sg.65.EEML",
+      "role": "heading",
+      "lesson": "siree.KF2",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.65.6R45",
+      "to": "sg.65.MVQ2",
+      "role": "support",
+      "lesson": "siree.KF2",
+      "why": "Ego-driven action meets death’s rod; service and attunement save: frames consequence, read without threat."
+    },
+    {
+      "from": "sg.65.5D9G",
+      "to": "sg.65.Q68U",
+      "role": "support",
+      "lesson": "siree.KF2",
+      "why": "Rahao: remember the Name as Gurmukh; merging in the Name through the Guru’s teaching."
+    },
+    {
+      "from": "sg.65.V55Z",
+      "to": "sg.65.4ESY",
+      "role": "support",
+      "lesson": "siree.KF2",
+      "why": "Without the Guru no trust, no love of the Name, no peace even in sleep."
+    },
+    {
+      "from": "sg.65.M15F",
+      "to": "sg.65.Y0D1",
+      "role": "focus",
+      "lesson": "siree.KF2",
+      "why": "Much saying of “Hari” and longing do not erase past actions; devotees who accept the Will are accepted."
+    },
+    {
+      "from": "sg.65.0SMZ",
+      "to": "sg.65.U2FU",
+      "role": "support",
+      "lesson": "siree.KF2",
+      "why": "The Guru plants the Word with love; nectar on a poison plant; those who love the Guru leave ego’s poison."
+    },
+    {
+      "from": "sg.65.1PK4",
+      "to": "sg.65.9WPN",
+      "role": "focus",
+      "lesson": "siree.KF2",
+      "why": "Stubborn-minded effort frees no one, search the scriptures; living the Guru’s Word in holy company saves."
+    },
+    {
+      "from": "sg.65.V4H3",
+      "to": "sg.65.4Z1A",
+      "role": "context",
+      "lesson": "siree.KF2",
+      "why": "The endless treasure of the Name; one Giver; received by grace: the close, read in place."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.KF2",
+      "origins": [
+        "siree.KF2"
+      ],
+      "focus": [
+        [
+          "sg.65.M15F",
+          "sg.65.Y0D1"
+        ],
+        [
+          "sg.65.1PK4",
+          "sg.65.9WPN"
+        ]
+      ],
+      "teaching": "You cannot force repetition or stubborn effort to undo what has been done; accept the Will, and live the Guru’s Word with others.",
+      "tension": "Using prayer or discipline as a lever to cancel consequences or force results, and the frustration when it does not work.",
+      "seeds": {
+        "child": "You broke your friend’s tablet by accident. You have said sorry fifty times and done extra chores, and you are cross that she is still upset. [Decision: what to let go of. Protagonist: a boy.]",
+        "teen": "You did hours of simran hoping your parents would stay together. When they finalise the separation, you feel the prayers were wasted. [Decision: how to read the situation. Protagonist: a teenage girl.]",
+        "young": "Since failing your final-year module you have been praying four hours a day, as if enough Paath could change the mark on the transcript. [Decision: what to do. Protagonist: a young man.]",
+        "adult": "Years ago you said cruel things to your brother. You now do seva every weekend to “make it even” inside, but you have never actually apologised to him. [Decision: what to do. Protagonist: a woman.]"
+      },
+      "avoid": "Never say prayer or simran is useless or that consequences are God’s punishment. Do not treat the poison-plant image as a label for people. Do not score the teen’s grief about separation. Make clear accepting the Will is not passivity: repair, apology and effort remain right.",
+      "distinctFrom": "AJW is cleverness set aside for the Word; FYG is the honest difficulty of accepting the Will; 4R6 is poise that cannot be manufactured. KF2 is repetition and stubborn effort used as a lever against consequences, answered by bhaanaa and living the Word."
+    }
+  ]
+}

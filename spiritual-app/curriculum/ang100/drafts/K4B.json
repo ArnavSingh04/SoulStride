@@ -1,0 +1,175 @@
+{
+  "group": "group.K4B",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 7, on purity. Stanza 1: through the Guru the Pure One is known and the body becomes pure; the Pure, True One dwelling in the mind knows the heart’s pain; from natural poise (sahaj) comes great peace, and death’s arrow does not strike. The rahao: brother, no stain remains when one bathes in the pure water; You alone are pure and true, everything else is full of filth. Stanza 2: the Maker built Hari’s beautiful temple, with sun and moon as lamps and light through the three worlds, its shops, towns, forts and rooms for trading in truth. Stanza 3: the collyrium of wisdom destroys fear; see the Pure One with love; a steady mind recognises the hidden and the manifest; such a Guru brings union in poise. Stanza 4: the gold is tested on the touchstone with care and love; counterfeit coins find no place, genuine ones go into the treasury; put hope and anxiety far away and the stain is dissolved. Stanza 5: everyone asks for pleasure, no one asks for pain; from pleasure comes great pain, which the self-willed do not grasp; those who know pleasure and pain as alike, pierced by the Word, find peace. Stanzas 6–7: the Vedas proclaim and Vyasa’s words are read, sages and seekers steeped in the Name; through all four ages those without the Name are stained, and forgetting the Name leaves one weeping. Stanza 8: searching and searching, and through reverence, one is united; recognising oneself, one dwells at home and ego and craving leave; Nanak, those steeped in Hari’s Name are pure and radiant.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=57",
+    "https://www.gurugranthdarpan.net/0057.html"
+  ],
+  "insights": [
+    {
+      "id": "K4B.1",
+      "insight": "Everyone asks for pleasure and no one for pain, yet chasing pleasure brings great pain; pierced by the Word, one meets pleasure and pain as alike and finds peace.",
+      "evidence": [
+        "sg.57.7E5V",
+        "sg.57.0BS5",
+        "sg.57.US0E"
+      ],
+      "misunderstanding": "That one should seek pain, that suffering is good, or that evenness means numbness to others’ pain.",
+      "change": "A person can stop measuring the Divine, and their day, only by how comfortable it was, and meet both kinds of day with the same remembrance.",
+      "lesson": "siree.K4B"
+    },
+    {
+      "id": "K4B.2",
+      "insight": "On the Guru’s touchstone what is false finds no place; the stain dissolves when hope and anxiety are put far away.",
+      "evidence": [
+        "sg.57.8PF9",
+        "sg.57.GQV3",
+        "sg.57.MBTR"
+      ],
+      "misunderstanding": "That hope in the ordinary sense is wrong, or that testing means divine rejection.",
+      "change": "A person can name the hope and dread that keep their mind restless and set them down in remembrance.",
+      "lesson": "siree.K4B"
+    },
+    {
+      "id": "K4B.3",
+      "insight": "The rahao: bathing in the pure water of the Name leaves no stain; the True One alone is pure.",
+      "evidence": [
+        "sg.57.HYJR",
+        "sg.57.7BYG"
+      ],
+      "misunderstanding": "That ritual bathing or physical cleanliness is the point.",
+      "change": "A person can seek inner cleansing in the Name rather than in outward rites.",
+      "lesson": "siree.K4B"
+    },
+    {
+      "id": "K4B.4",
+      "insight": "Creation is Hari’s temple, lit by sun and moon, with markets for trading in truth.",
+      "evidence": [
+        "sg.57.2BNX",
+        "sg.57.0CM2",
+        "sg.57.Y4X7"
+      ],
+      "misunderstanding": "That the world is only a trap.",
+      "change": "A person can see ordinary places of work and trade as part of the temple.",
+      "lesson": "siree.K4B"
+    },
+    {
+      "id": "K4B.5",
+      "insight": "The collyrium of wisdom removes fear and lets a steady mind see the hidden and the manifest.",
+      "evidence": [
+        "sg.57.P91L",
+        "sg.57.JA1V",
+        "sg.57.4UA3"
+      ],
+      "misunderstanding": "That wisdom is information.",
+      "change": "A person can let understanding steady their sight rather than inflate it.",
+      "lesson": "siree.K4B"
+    },
+    {
+      "id": "K4B.6",
+      "insight": "Searching with reverence, recognising oneself and resting at home, ego and craving depart and the Name makes one radiant.",
+      "evidence": [
+        "sg.57.BSJ1",
+        "sg.57.M6F4",
+        "sg.57.P0DT"
+      ],
+      "misunderstanding": "That purity is a status achieved once.",
+      "change": "A person can keep returning to self-recognition and the Name.",
+      "lesson": "siree.K4B"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.57.88Z5",
+      "to": "sg.57.88Z5",
+      "role": "heading",
+      "lesson": "siree.K4B",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 7."
+    },
+    {
+      "from": "sg.57.EXYN",
+      "to": "sg.57.Q9C0",
+      "role": "support",
+      "lesson": "siree.K4B",
+      "why": "The Guru reveals purity; the Pure One within knows the heart’s pain; peace in sahaj: frames purity as inward."
+    },
+    {
+      "from": "sg.57.HYJR",
+      "to": "sg.57.7BYG",
+      "role": "support",
+      "lesson": "siree.K4B",
+      "why": "Rahao: no stain after bathing in the pure water; You alone are pure: the Name as the cleansing water."
+    },
+    {
+      "from": "sg.57.2BNX",
+      "to": "sg.57.Y4X7",
+      "role": "context",
+      "lesson": "siree.K4B",
+      "why": "Hari’s temple lit by sun and moon, with shops and towns for trading truth: read in place."
+    },
+    {
+      "from": "sg.57.P91L",
+      "to": "sg.57.4UA3",
+      "role": "support",
+      "lesson": "siree.K4B",
+      "why": "Collyrium of wisdom, fear destroyed, a steady mind: prepares the touchstone stanza."
+    },
+    {
+      "from": "sg.57.8PF9",
+      "to": "sg.57.US0E",
+      "role": "focus",
+      "lesson": "siree.K4B",
+      "why": "Touchstone, true and false coins, hope and anxiety set aside; everyone asks for pleasure, pleasure brings pain, meet both alike through the Word."
+    },
+    {
+      "from": "sg.57.YQW4",
+      "to": "sg.57.EEF5",
+      "role": "context",
+      "lesson": "siree.K4B",
+      "why": "Vedas and Vyasa read; sages steeped in the Name: read in place."
+    },
+    {
+      "from": "sg.57.JZBT",
+      "to": "sg.57.59WV",
+      "role": "support",
+      "lesson": "siree.K4B",
+      "why": "Through all ages, stain without the Name; forgetting it leaves one weeping: the cost, read without threat."
+    },
+    {
+      "from": "sg.57.BSJ1",
+      "to": "sg.57.P0DT",
+      "role": "support",
+      "lesson": "siree.K4B",
+      "why": "Searching with reverence, recognising oneself, ego and craving leaving: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.K4B",
+      "origins": [
+        "siree.K4B"
+      ],
+      "focus": [
+        [
+          "sg.57.8PF9",
+          "sg.57.GQV3",
+          "sg.57.MBTR",
+          "sg.57.7E5V",
+          "sg.57.0BS5",
+          "sg.57.US0E"
+        ]
+      ],
+      "teaching": "Notice how asking only for pleasure and dreading pain stains the mind with hope and anxiety, and let the Word teach you to meet both kinds of day alike.",
+      "tension": "Judging the Divine, and our own lives, by whether things went our way, and the anxiety that even good times bring.",
+      "seeds": {
+        "child": "Yesterday your team won the semi-final and you teased the losers; today you lost the final and will not speak to anyone. Your coach asks whether you can be the same person on both days. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "When you got the lead in the school play you felt Waheguru was with you; when you were moved to understudy you decided prayer “doesn’t work”. [Decision: how to read the situation. Protagonist: a teenage girl.]",
+        "young": "You fill every weekend in the new city with plans so that you never sit with the loneliness, and the Sunday-evening crash gets worse every week. [Decision: what to stop doing. Protagonist: a young man.]",
+        "adult": "Since your small physiotherapy clinic started doing well you have been anxious every day that it will collapse; the good months frighten you more than the hard ones did. [Decision: what to let go of. Protagonist: a woman.]"
+      },
+      "avoid": "Do not tell anyone to seek pain or that suffering is good; do not use “alike” to dismiss someone’s grief or to discourage helping those who suffer. Keep “sam” as steadiness through the Word, not numbness. Do not reduce purity to ritual bathing.",
+      "distinctFrom": "BFC is about the bait we trust and mortality; FYG is the honest difficulty of accepting the Will; 3V9 is about worth and the appraiser. K4B is the touchstone of hope and anxiety, and meeting pleasure and pain alike through the Word."
+    }
+  ]
+}

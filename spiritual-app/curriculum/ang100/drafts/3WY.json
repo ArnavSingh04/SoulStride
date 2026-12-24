@@ -1,0 +1,114 @@
+{
+ "group": "group.3WY",
+ "read": "Pauri 11 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks 8D8 and A2V. Whoever is accepted in Hari's Court is accepted in every court; wherever they go they are honoured (surakharoo), and seeing their face, sinners are carried across. Within them is the treasure of Naam, and through Naam they are exalted. Worship the Name, believe in the Name; through the Name all wrongs are removed. Those who meditate on Naam with one mind and one focus remain stable (asathir) in the world.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "3WY.1",
+   "insight": "Accepted in Hari's Court, a person is at ease and honoured in every court; rootedness in the One gives steadiness across every setting.",
+   "evidence": [
+    "sg.87.69FT",
+    "sg.87.37PU",
+    "sg.87.BJEK"
+   ],
+   "misunderstanding": "That spiritual people will always be treated well or never face rejection.",
+   "change": "A person stops reshaping themselves for every room and steadies themselves in Naam.",
+   "lesson": "siree.3WY"
+  },
+  {
+   "id": "3WY.2",
+   "insight": "The treasure of Naam within such a person blesses others too — 'seeing their face, sinners are carried across'.",
+   "evidence": [
+    "sg.87.37PU",
+    "sg.87.FNT3"
+   ],
+   "misunderstanding": "Treating a holy person as an object of veneration or a guarantee of salvation.",
+   "change": "A person values the quiet influence of steady people and hopes to become one.",
+   "lesson": "siree.3WY"
+  },
+  {
+   "id": "3WY.3",
+   "insight": "Revere the Name and trust the Name; through it wrongs are removed; single-minded remembrance gives stability.",
+   "evidence": [
+    "sg.87.RYLN",
+    "sg.87.BJEK"
+   ],
+   "misunderstanding": "That remembrance is a way to erase guilt without repair.",
+   "change": "Trust in Naam is joined with single focus.",
+   "lesson": "siree.3WY"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.87.SPE2",
+   "to": "sg.87.SPE2",
+   "role": "heading",
+   "lesson": "siree.3WY",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.87.69FT",
+   "to": "sg.87.37PU",
+   "role": "focus",
+   "lesson": "siree.3WY",
+   "why": "Accepted in Hari's Court, accepted and honoured everywhere; others carried across by seeing them (3WY.1, 3WY.2)."
+  },
+  {
+   "from": "sg.87.FNT3",
+   "to": "sg.87.RYLN",
+   "role": "support",
+   "lesson": "siree.3WY",
+   "why": "Naam as inner treasure; revere and trust the Name, wrongs removed (3WY.2, 3WY.3)."
+  },
+  {
+   "from": "sg.87.BJEK",
+   "to": "sg.87.BJEK",
+   "role": "focus",
+   "lesson": "siree.3WY",
+   "why": "Single-minded remembrance — stable in the world (3WY.1)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.3WY",
+   "origins": [
+    "siree.3WY"
+   ],
+   "focus": [
+    [
+     "sg.87.69FT",
+     "sg.87.37PU"
+    ],
+    [
+     "sg.87.BJEK"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji says that whoever is accepted in Hari's Court is honoured in every court and stays steady in the world through single-minded remembrance, inviting a person to root themselves in the One rather than remaking themselves for every room.",
+   "tension": "Becoming a different person for every group in order to be accepted, and feeling steady nowhere.",
+   "seeds": {
+    "child": "With your football friends you laugh at the kids who go to music club; with your music-club friends you say football is boring. Today both groups are at the same birthday party.",
+    "teen": "You keep three different versions of yourself for school, gurdwara and online, and you are exhausted from keeping them apart.",
+    "young": "Rotating to a new hospital team every four months, you copy each team's jokes and opinions to fit in, and you no longer know what you actually think.",
+    "adult": "Running a corner shop, you are one person with the suppliers, another with customers and another with your in-laws. Tonight your son asks which one is really you."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Do not promise that devout people will be welcomed everywhere or avoid rejection; 'surakharoo' is honour in a deeper sense. Do not condemn adapting language or manners to different settings. Do not encourage venerating individuals as saviours.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks 8D8 (the hero slays ego within) and A2V (praise lights the path and gathers attention on the One): the saloks describe ego slain and attention gathered; the pauri shows the outcome — one Court, honour in all, steadiness in the world. UP0 (pauri 1) freed a person from fear of many courts; 3WY is the steadiness and honour that come from being accepted in the One."
+  }
+ ]
+}

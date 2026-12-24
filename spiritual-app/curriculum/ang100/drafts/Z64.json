@@ -1,0 +1,148 @@
+{
+ "group": "group.Z64",
+ "read": "Guru Ram Das Ji's Pahare in Siree Raag, four watches each closing 'kahu naanak … paharai'. First watch: Hari places the being in the womb, where it remembers and repeats Naam and lives through remembrance amid the fire; born outside, its face delights mother and father; 'remember the One whose thing this is' — reflect in the heart as Gurmukh (7: by grace, remember Hari in the first watch). Second watch: the mind turns to love of the second; the child is raised with 'mine, mine', hugged close by parents who reckon it will one day earn and feed them; 'the fool does not know the One who gives, and clings to what is given'; a rare Gurmukh reflects and remembers with attention, and death does not devour them (13). Third watch: the mind is caught in household entanglements, thinking of wealth and hoarding it, never remembering the Naam that would be the friend at the end; wealth and Maya prove false and are left with regret; whoever receives grace meets the Guru and remembers (19). Fourth watch: the time to depart draws near; serve the perfect Guru, for the night is passing; serve Hari each moment without delay, rejoice with Him and lose the pain of birth and death; see no difference between Guru and Lord; for the devotees the night has borne fruit (25).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=76",
+  "https://www.gurugranthdarpan.net/0076.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=77",
+  "https://www.gurugranthdarpan.net/0077.html"
+ ],
+ "insights": [
+  {
+   "id": "Z64.1",
+   "insight": "Life, a child and wealth are all 'the thing of Another' (jis kee vasat); the turning point is to remember the Giver rather than clinging to the gift.",
+   "evidence": [
+    "sg.76.ZSXL",
+    "sg.76.6T1X",
+    "sg.76.DVRC",
+    "sg.76.0PVF"
+   ],
+   "misunderstanding": "That parents should not love their children closely or that hoping for support in old age is wrong.",
+   "change": "A person who catches themselves saying 'mine' over something precious pauses to ask whose gift it is and holds it with gratitude rather than grip.",
+   "lesson": "siree.Z64"
+  },
+  {
+   "id": "Z64.2",
+   "insight": "Even 'meraa meraa' love can quietly become a transaction — raising someone in the hope they will one day repay — and the Gurmukh is the one who reflects on this and keeps attention on Hari.",
+   "evidence": [
+    "sg.76.6T1X",
+    "sg.76.DVRC",
+    "sg.76.5A7B"
+   ],
+   "misunderstanding": "That every hope of return makes love false.",
+   "change": "A person notices the hidden ledger in their care for others.",
+   "lesson": "siree.Z64"
+  },
+  {
+   "id": "Z64.3",
+   "insight": "In the household years the mind thinks of wealth and stores it while forgetting the Naam that is the friend at the end; remembrance arrives through grace and the Guru, not by willpower alone.",
+   "evidence": [
+    "sg.76.13WW",
+    "sg.76.PPPK",
+    "sg.77.TJ38",
+    "sg.77.185Q"
+   ],
+   "misunderstanding": "That earning or saving is condemned.",
+   "change": "A person sees where planning for security has crowded out remembrance.",
+   "lesson": "siree.Z64"
+  },
+  {
+   "id": "Z64.4",
+   "insight": "As the night closes the call is to serve 'moment by moment, without delay' and to see no gap between Guru and Lord; for devotees the night is not lost but fruitful.",
+   "evidence": [
+    "sg.77.EL4J",
+    "sg.77.XREM",
+    "sg.77.P4P2",
+    "sg.77.9VAL"
+   ],
+   "misunderstanding": "Reading 'the night is passing' as panic or a deadline threat.",
+   "change": "Delay is noticed gently and replaced by present service.",
+   "lesson": "siree.Z64"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.76.HNEL",
+   "to": "sg.76.HNEL",
+   "role": "heading",
+   "lesson": "siree.Z64",
+   "why": "Raag heading naming Guru Ram Das Ji (Mahalla 4)."
+  },
+  {
+   "from": "sg.76.UG81",
+   "to": "sg.76.5KT9",
+   "role": "context",
+   "lesson": "siree.Z64",
+   "why": "Womb and birth: remembrance amid fire and the parents' delight; sets up the gift of life without being the lesson's centre."
+  },
+  {
+   "from": "sg.76.ZSXL",
+   "to": "sg.76.SE3S",
+   "role": "support",
+   "lesson": "siree.Z64",
+   "why": "'Remember the One whose thing this is' — the phrase that names the gift and Giver theme the focus develops."
+  },
+  {
+   "from": "sg.76.T8S7",
+   "to": "sg.76.EM6Q",
+   "role": "focus",
+   "lesson": "siree.Z64",
+   "why": "Second watch: 'mine, mine' parenting with hoped-for return and 'the fool does not know the Giver, clings to the given' — the unit's distinctive insight (Z64.1, Z64.2)."
+  },
+  {
+   "from": "sg.76.VVFK",
+   "to": "sg.77.C1ZB",
+   "role": "support",
+   "lesson": "siree.Z64",
+   "why": "Third watch: wealth thought of and hoarded, Naam forgotten, grace brings the Guru — extends clinging-to-the-gift into adult life (Z64.3)."
+  },
+  {
+   "from": "sg.77.7X4B",
+   "to": "sg.77.9VAL",
+   "role": "support",
+   "lesson": "siree.Z64",
+   "why": "Fourth watch: serve without delay, no gap between Guru and Lord, the devotees' night bears fruit (Z64.4); gives the lesson its hopeful close."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.Z64",
+   "origins": [
+    "siree.Z64"
+   ],
+   "focus": [
+    [
+     "sg.76.T8S7",
+     "sg.76.6T1X",
+     "sg.76.DVRC",
+     "sg.76.0PVF",
+     "sg.76.5A7B",
+     "sg.76.EM6Q"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji asks a person to notice when they cling to what has been given — a child, a talent, a home, wealth — and forget the Giver whose thing it is, and to hold the gift with remembrance instead of grip.",
+   "tension": "Possessive love: treating a gift as 'mine' and quietly expecting a return from it, especially from the people we care for.",
+   "seeds": {
+    "child": "The class rabbit is staying at your house for the holidays. By day two you are calling it 'my rabbit' and won't let your little brother feed it, even though it goes back to school on Monday.",
+    "teen": "You are the best artist in your year. When a younger student asks how you get your shading so soft, you give a vague answer because you don't want anyone else to draw like you.",
+    "young": "At 3 a.m., rocking your two-month-old daughter, you catch yourself planning which career will make her successful enough to look after you one day.",
+    "adult": "Your son wants to leave the family shop to train as a nurse in another city. You notice his application form has been lying unsigned on the counter for a week — and you are the one who keeps not signing it."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "act",
+    "young": "notice",
+    "adult": "let go"
+   },
+   "avoid": "Do not say parents are wrong to love closely or to hope for support in old age, or that wealth and work must be given up. 'Moorraa' (fool) describes forgetting the Giver, not a verdict on a person. Keep the womb imagery and the fourth watch hopeful rather than fearful; no promise that remembrance prevents loss.",
+   "distinctFrom": "LZR (Guru Nanak Dev Ji, just before) asks what remains when capacities fade; NPD (Guru Arjan Dev Ji, next) treats the body as a field of deeds. Z64 alone centres the gift and the Giver: 'jis kee vasat tis chetahu'. It exposes the grip inside everyday love rather than praising the Giver in general."
+  }
+ ]
+}

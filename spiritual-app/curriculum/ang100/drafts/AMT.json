@@ -1,0 +1,143 @@
+{
+ "group": "group.AMT",
+ "read": "Guru Arjan Dev Ji begins: a guest for only a moment, with a task to complete, the fool is engrossed in maya and desire and does not understand; he rises to leave in regret and falls into the grip of death. The rahao: blind one, you are sitting on the crumbling riverbank; if it is your destiny, practise the Guru’s word. Stanza 2: the crop is no longer green or half-ripe; it is ripe and ready for harvest; the reapers arrive with sickles prepared; when the farmer gives the command, the field is cut and measured. Stanza 3: the first watch of the night went in worldly affairs, the second in deep sleep, the third in idle babble, and with the fourth came dawn; never once did the One who gave body and soul come to mind. Stanza 4: I am a sacrifice to holy company; I give my soul to it; through it understanding came into my mind and I met the all-knowing Lord; Nanak has seen the Inner Knower always with him.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=43",
+  "https://www.gurugranthdarpan.net/0043.html"
+ ],
+ "insights": [
+  {
+   "id": "AMT.1",
+   "insight": "The watches of life go in affairs, sleep and idle talk, and the One who gave body and soul never once comes to mind.",
+   "evidence": [
+    "sg.43.J3VU",
+    "sg.43.LG4K",
+    "sg.43.4C4A"
+   ],
+   "misunderstanding": "Once the sun comes up, understanding comes by itself.",
+   "change": "Remember the Giver of life within the ordinary watches of the day.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.2",
+   "insight": "Rahao: sitting on a crumbling riverbank, practise the Guru’s word.",
+   "evidence": [
+    "sg.43.R1KC",
+    "sg.43.VJTP"
+   ],
+   "misunderstanding": "Destiny (“poorab likhiaa”) makes practice irrelevant.",
+   "change": "Practise the Guru’s word today rather than assuming time is safe.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.3",
+   "insight": "A guest for a moment with a task to do, engrossed in maya, leaves in regret.",
+   "evidence": [
+    "sg.43.A5W9",
+    "sg.43.0JY1",
+    "sg.43.19LS"
+   ],
+   "misunderstanding": "The image is a threat about death.",
+   "change": "Ask what task one’s brief stay is for.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.4",
+   "insight": "The ripe crop is harvested at the farmer’s command: life follows Hukam.",
+   "evidence": [
+    "sg.43.7H2G",
+    "sg.43.R7S3",
+    "sg.43.BVMN"
+   ],
+   "misunderstanding": "The harvest image is a fear tactic.",
+   "change": "Hold one’s time with seriousness, not dread.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.5",
+   "insight": "In holy company understanding comes and the Inner Knower is seen always alongside.",
+   "evidence": [
+    "sg.43.JH2X",
+    "sg.43.QZRL",
+    "sg.43.YPCN"
+   ],
+   "misunderstanding": "The One is absent until death.",
+   "change": "Seek company in which the Giver is remembered.",
+   "lesson": "siree.74"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.43.AYS7",
+   "to": "sg.43.AYS7",
+   "role": "heading",
+   "lesson": "siree.74",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.43.A5W9",
+   "to": "sg.43.19LS",
+   "role": "support",
+   "lesson": "siree.74",
+   "why": "A guest for a moment with a task, engrossed in maya, leaving in regret."
+  },
+  {
+   "from": "sg.43.R1KC",
+   "to": "sg.43.VJTP",
+   "role": "focus",
+   "lesson": "siree.74",
+   "why": "Rahao: blind one on the crumbling riverbank; practise the Guru’s word."
+  },
+  {
+   "from": "sg.43.7H2G",
+   "to": "sg.43.BVMN",
+   "role": "support",
+   "lesson": "siree.74",
+   "why": "The ripe crop, the reapers and the farmer’s command."
+  },
+  {
+   "from": "sg.43.J3VU",
+   "to": "sg.43.4C4A",
+   "role": "focus",
+   "lesson": "siree.74",
+   "why": "The four watches spent in affairs, sleep and babble; never once remembering the Giver of body and soul."
+  },
+  {
+   "from": "sg.43.JH2X",
+   "to": "sg.43.YPCN",
+   "role": "support",
+   "lesson": "siree.74",
+   "why": "Holy company brings understanding; the Inner Knower always alongside."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.74",
+   "origins": [
+    "siree.74"
+   ],
+   "focus": [
+    [
+     "sg.43.R1KC",
+     "sg.43.VJTP"
+    ],
+    [
+     "sg.43.J3VU",
+     "sg.43.LG4K",
+     "sg.43.4C4A"
+    ]
+   ],
+   "teaching": "It asks a person to notice how the watches of their life pass in work, sleep and chatter without once remembering the One who gave them body and life, and to practise the Guru’s word now, discovering in holy company that the Inner Knower was alongside all along.",
+   "tension": "Days fill with work, rest and talk, and the Giver of the life we are spending never once comes to mind.",
+   "seeds": {
+    "child": "Boy, 9. Your class keeps a diary of one whole day: school, screens, sleep, squabbling with your sister. Looking at it, there is no moment where you thanked anyone for anything. [Decision · notice: what is missing from the diary]",
+    "teen": "Girl, 16. On your birthday you scroll through a year of photos: parties, exams, your phone. Your mum mentions she prayed for you every night of your first year, and you realise you have never thanked the One who gave you life. [Decision · act: one way to remember the Giver today]",
+    "young": "Man, 26. Night shifts at the warehouse blur into work, sleep and group-chat banter. On the bus home at dawn, the man beside you is quietly reading a gutka. [Decision · interpret: what his own watches of the night have held]",
+    "adult": "Woman, 62. Recovering from a fall, you sit by the window for the first time in decades with nothing to do, and realise how rarely you have thanked the One who gave you this body. [Decision · act: how to use these quiet weeks]"
+   },
+   "avoid": "The crumbling bank, the reapers and death’s grip are contemplative images; avoid fear tactics and any comment on when anyone will die. “Poorab likhiaa” is not fatalism. Do not condemn work or sleep; the point is the Giver never coming to mind. Not a rule about waking early (the old misconception).",
+   "distinctFrom": "GFF tends the body and the house we must leave; 2C9 speaks of youth’s season; AMT’s distinct movement is the four watches spent without once remembering the Giver of life, and the Inner Knower found alongside in holy company. ES9 guards a crop already growing; AMT’s crop is ripe for harvest."
+  }
+ ]
+}

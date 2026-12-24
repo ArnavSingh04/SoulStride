@@ -1,0 +1,132 @@
+{
+ "group": "group.A5J",
+ "read": "Guru Nanak Dev Ji imagines soul-brides as companions: come, sisters, let us embrace and tell stories of our all-powerful Husband; all virtues belong to the True Master and all faults are ours. The rahao: Creator, everyone rests on Your strength; let us reflect on the one Word; when You are here, what else is there? Stanza 2: go and ask the happy brides by what virtues they enjoyed their Beloved; they are adorned with intuitive ease and contentment and speak sweetly; the Beloved is met when the Guru’s Word is heard. Stanza 3 widens into wonder: how many Your creative powers, how vast Your gift, how many beings praise You day and night, how many forms and colours, within and beyond every category of birth. Stanza 4: meeting the True One, truth wells up and merges in truth; awareness and honour rise and through the Guru’s words fear is consumed; Nanak, the True King unites us with Himself.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+  "https://www.gurugranthdarpan.net/0017.html",
+  "https://www.gurugranthdarpan.net/0018.html"
+ ],
+ "insights": [
+  {
+   "id": "A5J.1",
+   "insight": "Spiritual companionship is a gathering to tell stories of the Beloved, with the humility that all virtue is the One’s and the faults are ours.",
+   "evidence": [
+    "sg.17.7ADR",
+    "sg.17.YNB5",
+    "sg.17.TM80"
+   ],
+   "misunderstanding": "Companionship on the path means comparing progress or agreeing with everyone.",
+   "change": "Turn a gathering’s talk towards the One rather than towards ourselves.",
+   "lesson": "siree.10"
+  },
+  {
+   "id": "A5J.2",
+   "insight": "Rahao: everything rests on the Creator’s strength; reflecting on the one Word, “when You are here, what else?”",
+   "evidence": [
+    "sg.17.WTHP",
+    "sg.17.QT7D"
+   ],
+   "misunderstanding": "Dependence on the One makes our own effort pointless.",
+   "change": "Let the Word, rather than status or comparison, be the centre of the conversation.",
+   "lesson": "siree.10"
+  },
+  {
+   "id": "A5J.3",
+   "insight": "Ask those who have found closeness what qualities brought them there: ease, contentment, sweet speech and listening to the Guru’s Word.",
+   "evidence": [
+    "sg.17.ERS5",
+    "sg.17.8T7Z",
+    "sg.17.VVJN"
+   ],
+   "misunderstanding": "Closeness is won by technique or by outward adornment.",
+   "change": "Replace envy of someone’s peace with a humble question about how they live.",
+   "lesson": "siree.10"
+  },
+  {
+   "id": "A5J.4",
+   "insight": "Wonder at the countless powers, beings, forms and colours that all praise the One, beyond every category of birth.",
+   "evidence": [
+    "sg.18.FG00",
+    "sg.18.RRY0",
+    "sg.18.8J2P"
+   ],
+   "misunderstanding": "“Jaat ajaat” endorses caste distinctions.",
+   "change": "Widen one’s sense of who belongs among those who praise.",
+   "lesson": "siree.10"
+  },
+  {
+   "id": "A5J.5",
+   "insight": "Meeting the True One, truth wells up, awareness and honour grow, and the Guru’s words consume fear; it is the True King who unites.",
+   "evidence": [
+    "sg.18.P39N",
+    "sg.18.RCP5",
+    "sg.18.1PDG"
+   ],
+   "misunderstanding": "Union is achieved by the companions’ own efforts alone.",
+   "change": "Hold one’s practice as receptiveness to being united rather than as a race.",
+   "lesson": "siree.10"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.17.40MF",
+   "to": "sg.17.40MF",
+   "role": "heading",
+   "lesson": "siree.10",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.17.7ADR",
+   "to": "sg.17.VVJN",
+   "role": "focus",
+   "lesson": "siree.10",
+   "why": "Companions gather to tell of the Beloved, the rahao on the one Word, and the question to the happy brides about ease, contentment, sweet speech and the Word."
+  },
+  {
+   "from": "sg.18.FG00",
+   "to": "sg.18.8J2P",
+   "role": "support",
+   "lesson": "siree.10",
+   "why": "Stanza of wonder at countless creatures and forms praising the One; widens the circle of companions."
+  },
+  {
+   "from": "sg.18.P39N",
+   "to": "sg.18.1PDG",
+   "role": "support",
+   "lesson": "siree.10",
+   "why": "Truth welling up, fear consumed by the Guru’s words, and the King who unites."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.10",
+   "origins": [
+    "siree.10"
+   ],
+   "focus": [
+    [
+     "sg.17.7ADR",
+     "sg.17.YNB5",
+     "sg.17.TM80",
+     "sg.17.WTHP",
+     "sg.17.QT7D",
+     "sg.17.ERS5",
+     "sg.17.8T7Z",
+     "sg.17.VVJN"
+    ]
+   ],
+   "teaching": "It asks a person to seek companions who talk together of the One and to ask, humbly and without envy, how those at peace came close, listening for ease, contentment, sweet speech and the Guru’s Word.",
+   "tension": "We meet people whose peace we envy, and our gatherings drift into comparison or complaint instead of learning from them.",
+   "seeds": {
+    "child": "Boy, 9. Your friend always stays calm before races, and you get so nervous you feel sick. You could keep saying she’s just lucky, or ask her what she does in her head on the start line. [Decision · interpret: luck, or ask her]",
+    "teen": "Girl, 15. The girl who leads kirtan at youth camp seems completely at ease, and you have been quietly jealous all week. On the last evening you are sitting next to her at langar. [Decision · act: stay quietly jealous or ask her]",
+    "young": "Man, 22. You joined an online Gurbani study circle and have only lurked, comparing yourself to people who seem fluent. This week the host asks each person to share one question. [Decision · act: what question to share]",
+    "adult": "Woman, 62. After Sunday diwan your group has become a weekly complaint session about the committee. The old sevadar who has washed pots for forty years sits quietly at the end of the bench. [Decision · prioritise: what the group talks about this week]"
+   },
+   "avoid": "The sisters and brides are imagery for souls in companionship; do not make it a gendered rule about who gathers, or about marital status. “All faults are ours” is humility, not self-loathing. “Jaat ajaat” widens wonder beyond categories and must not be read as endorsing caste. Sweet speech is not agreeing with everyone (the old lesson’s misconception); it grows from ease and contentment.",
+   "distinctFrom": "21S answers distance with the Guru as ladder and boat; A5J is about companions on the path and asking those who are close. KWS (two units on) is about humility in the company of the holy; A5J centres on shared stories and the qualities of the happy brides."
+  }
+ ]
+}

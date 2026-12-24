@@ -1,0 +1,115 @@
+{
+ "group": "group.9RC",
+ "read": "First salok before pauri 12 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with salok E04 and pauri 8SJ (Guru Ram Das Ji). Worship the Divine Soul within (aatamaa deo) in the Guru's natural ease. When the soul has faith in the Soul, realisation is found in one's own home. Through love of the Guru the soul becomes steady and does not waver. Without the Guru sahaj does not come, and the filth of greed does not leave from within. If Hari's Naam dwells in the mind for even a moment, it is like bathing at all sixty-eight places of pilgrimage. Filth does not stick to the True; filth sticks through love of duality, and it is not washed off even by bathing at the sixty-eight shrines. The self-willed act in ego and earn only pain upon pain. Nanak: the soiled become clean only when they merge in the True Guru.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "9RC.1",
+   "insight": "The Divine is worshipped within; when the soul trusts the Soul, realisation is found 'at home' — the inner pilgrimage the outer journeys point to.",
+   "evidence": [
+    "sg.87.UWQP",
+    "sg.87.Z4E1",
+    "sg.87.MUTH"
+   ],
+   "misunderstanding": "That outer practices such as sangat, sarovar or pilgrimage are worthless in themselves.",
+   "change": "A person looks for cleansing where the stain actually is — in the mind.",
+   "lesson": "siree.9RC"
+  },
+  {
+   "id": "9RC.2",
+   "insight": "A moment of Naam dwelling in the mind is worth bathing at all sixty-eight shrines, while the filth of duality and greed is not washed off by any outer bath.",
+   "evidence": [
+    "sg.87.31Q3",
+    "sg.87.EKFM",
+    "sg.87.XSVZ",
+    "sg.87.FGDP"
+   ],
+   "misunderstanding": "That a quick remembrance excuses ongoing wrongs.",
+   "change": "Outer acts are joined with an inner turning to Naam.",
+   "lesson": "siree.9RC"
+  },
+  {
+   "id": "9RC.3",
+   "insight": "The soiled become clean when they merge in the True Guru; ego-driven acts earn only pain.",
+   "evidence": [
+    "sg.87.ET4S",
+    "sg.87.T4WX"
+   ],
+   "misunderstanding": "That some people are permanently unclean.",
+   "change": "No one is beyond cleansing in the Guru.",
+   "lesson": "siree.9RC"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.87.333C",
+   "to": "sg.87.333C",
+   "role": "heading",
+   "lesson": "siree.9RC",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.87.UWQP",
+   "to": "sg.87.MUTH",
+   "role": "support",
+   "lesson": "siree.9RC",
+   "why": "Worship the Divine within; the soul trusting the Soul finds realisation at home; steady through love of the Guru (9RC.1)."
+  },
+  {
+   "from": "sg.87.31Q3",
+   "to": "sg.87.FGDP",
+   "role": "focus",
+   "lesson": "siree.9RC",
+   "why": "Without the Guru greed's filth stays; a moment of Naam equals sixty-eight baths; duality's filth is not washed off by them (9RC.2)."
+  },
+  {
+   "from": "sg.87.ET4S",
+   "to": "sg.87.T4WX",
+   "role": "support",
+   "lesson": "siree.9RC",
+   "why": "Ego-acts earn pain; the soiled become clean merging in the True Guru (9RC.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.9RC",
+   "origins": [
+    "siree.9RC"
+   ],
+   "focus": [
+    [
+     "sg.87.31Q3",
+     "sg.87.EKFM",
+     "sg.87.XSVZ",
+     "sg.87.FGDP"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that the filth of greed and duality does not wash off at any of the sixty-eight shrines, while a moment of Naam dwelling in the mind is worth them all — pointing a person to the inner place where the stain and the cleansing both are.",
+   "tension": "Seeking to feel clean through outward acts, journeys and rituals while the greed or grudge inside stays untouched.",
+   "seeds": {
+    "child": "Before going to the gurdwara you scrub your hands and face extra carefully. You are still furious with your best friend, and you wonder whether you're really 'clean' to go in.",
+    "teen": "Your family's trip to Harmandir Sahib was meant to change everything. A week after you're back, the jealousy of your sister's results is exactly where it was.",
+    "young": "You've booked an expensive retreat abroad to 'reset' after a hard year, but you haven't once sat still at home for five minutes.",
+    "adult": "Each year you make a long pilgrimage and come home feeling cleansed, yet you have not spoken to your brother in six years over the farmland."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "prioritise",
+    "adult": "act"
+   },
+   "avoid": "Do not dismiss sarovar ishnaan, pilgrimage to Gurdwaras, sangat or other outward practice; the salok rejects outer bathing as a substitute for inner Naam, not every outer act. Do not call anyone permanently 'mailaa' (soiled). Avoid suggesting compulsive washing is spiritual or treating anxiety about cleanliness as a spiritual issue.",
+   "distinctFrom": "Read with E04 (the second salok: the quarrel and the settlement are within the mind) and pauri 8SJ (Guru Ram Das Ji: one teaching of the Guru kept in the heart dispels darkness like sunrise). 9RC locates the stain within; E04 locates the battle within; 8SJ offers the single teaching that lights it. LZR's support stanza says pilgrimage and fasting cannot replace devotion; 9RC makes inner cleansing its centre."
+  }
+ ]
+}

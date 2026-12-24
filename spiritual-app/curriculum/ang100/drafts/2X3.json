@@ -1,0 +1,123 @@
+{
+ "group": "group.2X3",
+ "read": "Guru Ram Das Ji in Raag Maajh. Read of Hari's virtues, reflect on Hari's virtues, listen daily to the story of Hari's Naam; joining the true congregation and singing His praises, the terrible world-ocean is crossed. Come, my friends, let us meet Hari; whoever brings me a message from my Beloved — that one is my friend, companion and brother, who shows me Hari. My pain only the perfect Guru knows; I cannot live without uttering Naam; O perfect Guru, give me the medicine, the mantra — through Hari's Naam I am saved. We are humble rain-birds (chaatrik) in the True Guru's sanctuary; He has put the drop of Hari's Naam in our mouths; Hari is the ocean, we are fish in that water — without water, Nanak dies.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "2X3.1",
+   "insight": "There is an inner ache that only the perfect Guru knows, and the remedy asked for is Naam — the Guru's medicine and mantra.",
+   "evidence": [
+    "sg.95.N9ZP",
+    "sg.95.FUMX",
+    "sg.95.VQPR"
+   ],
+   "misunderstanding": "That Naam replaces medical or psychological care, or that a person's pain proves spiritual failure.",
+   "change": "A person brings a hidden ache to the Guru's Word instead of hiding it or expecting outward fixes to reach it.",
+   "lesson": "maajh.2X3"
+  },
+  {
+   "id": "2X3.2",
+   "insight": "The rain-bird waits for one drop and the fish lives only in water: dependence on Naam is pictured as the soul's natural element.",
+   "evidence": [
+    "sg.95.YZTW",
+    "sg.95.0JGX",
+    "sg.95.9JD2"
+   ],
+   "misunderstanding": "Melodrama — or reading 'jal bin mareeai' as literal threat.",
+   "change": "Thirst is recognised as pointing to its true source.",
+   "lesson": "maajh.2X3"
+  },
+  {
+   "id": "2X3.3",
+   "insight": "Reading, reflecting on and listening to Hari's virtues, and singing them in sangat, are how the ocean is crossed; anyone who brings news of the Beloved is a true friend.",
+   "evidence": [
+    "sg.95.GCBH",
+    "sg.95.RMHY",
+    "sg.95.WCDR",
+    "sg.95.NVFS",
+    "sg.95.W7NZ"
+   ],
+   "misunderstanding": "That study alone, without love, is the goal.",
+   "change": "A person values friends who bring them nearer to the Beloved.",
+   "lesson": "maajh.2X3"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.95.F8UD",
+   "to": "sg.95.F8UD",
+   "role": "heading",
+   "lesson": "maajh.2X3",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.95.GCBH",
+   "to": "sg.95.WCDR",
+   "role": "context",
+   "lesson": "maajh.2X3",
+   "why": "Stanza 1: read, reflect, listen and sing in sangat to cross the ocean (2X3.3)."
+  },
+  {
+   "from": "sg.95.J4VK",
+   "to": "sg.95.W7NZ",
+   "role": "context",
+   "lesson": "maajh.2X3",
+   "why": "Stanza 2: come friends; whoever brings word of my Beloved is my true friend and brother (2X3.3)."
+  },
+  {
+   "from": "sg.95.N9ZP",
+   "to": "sg.95.VQPR",
+   "role": "focus",
+   "lesson": "maajh.2X3",
+   "why": "Stanza 3: 'my pain only the perfect Guru knows', cannot live without Naam, give me the medicine and mantra (2X3.1)."
+  },
+  {
+   "from": "sg.95.YZTW",
+   "to": "sg.95.9JD2",
+   "role": "support",
+   "lesson": "maajh.2X3",
+   "why": "Stanza 4: the rain-bird's drop and the fish in the ocean of Hari (2X3.2) — the image of what the remedy is."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.2X3",
+   "origins": [
+    "maajh.2X3"
+   ],
+   "focus": [
+    [
+     "sg.95.N9ZP",
+     "sg.95.FUMX",
+     "sg.95.VQPR"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji says the perfect Guru knows the ache inside him that others cannot see, and asks for Naam as the remedy — inviting a person to bring their hidden inner thirst to the Guru's Word instead of hiding it or expecting outward fixes to reach it.",
+   "tension": "Carrying an inner ache that no one around seems to see, and reaching for remedies that never touch it.",
+   "seeds": {
+    "child": "For days you have had a heavy feeling since your parents started arguing at night, and you don't know who to tell. Your dad, who seems to have noticed, asks if you'd like to sit beside him while he does his evening paath.",
+    "teen": "You are top of your class and popular, and everyone assumes you're fine. You have been trying to fill an emptiness nobody sees with more and more achievements.",
+    "young": "You have tried apps, supplements and a new gym routine for a restlessness under everything. A colleague mentions she begins each day with ten minutes of Gurbani because it 'reaches somewhere the rest doesn't'.",
+    "adult": "Everyone at home relies on you being the steady one, and the ache you carry has nowhere to go. You could keep pushing through, or take the twenty minutes before the house wakes to sit with the Guru's Word."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "prioritise",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not present Naam as a substitute for medical, psychological or practical help; 'aukhadh' is the soul's remedy. Do not diagnose any character's ache. Do not suggest that a child should handle family conflict alone; in the child seed the grandmother is also support. Keep the rain-bird and fish images devotional, not as a threat.",
+   "distinctFrom": "HXD (tears and the childhood friend) and TDH (asking the way in sangat) precede it; 2X3's distinct turn is the hidden pain only the Guru knows and Naam as medicine. 5ZU (next) speaks of hunger and the grime that gathers without sangat. 983 and WY5 also use the fish and water image, but as longing in a bride's voice and counsel to the mind."
+  }
+ ]
+}

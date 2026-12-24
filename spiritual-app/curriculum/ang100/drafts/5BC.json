@@ -1,0 +1,136 @@
+{
+ "group": "group.5BC",
+ "read": "Guru Arjan Dev Ji begins with a list of “mine”: my body and my wealth, my rule, my beauty, my country; sons, wife and many pleasures and clothes; if the Lord’s Name does not dwell in the heart, none of it counts for anything. The rahao: my mind, meditate on the Lord’s Name; keep the company of the holy every day and fix your attention on the Guru’s feet. Stanza 2: those with destiny meditate on the treasure of the Name; all affairs are resolved at the Guru’s feet; the disease of ego and doubt is cut away and one does not come and go. Stanza 3: keep the company of the holy, which is bathing at the sixty-eight pilgrimages; soul, breath, mind and body turn green, and this is the true purpose; here one is honoured and there one finds a place in the court. Stanza 4: God Himself acts and causes all to act, everything is in His hands; He Himself takes life and gives life and is with us within and without; Nanak has sought the sanctuary of God, Master of all hearts.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=47",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+  "https://www.gurugranthdarpan.net/0047.html",
+  "https://www.gurugranthdarpan.net/0048.html"
+ ],
+ "insights": [
+  {
+   "id": "5BC.1",
+   "insight": "“My body, my wealth, my rule, my looks, my land, my family”: without the Name within, none of what we call mine counts.",
+   "evidence": [
+    "sg.47.E44X",
+    "sg.47.KE2N",
+    "sg.47.CQMR"
+   ],
+   "misunderstanding": "The word “my” is itself the problem, or one must disown everything.",
+   "change": "Notice where identity rests on “mine”, and make room for the Name within it.",
+   "lesson": "siree.85"
+  },
+  {
+   "id": "5BC.2",
+   "insight": "Rahao: keep holy company every day and fix attention on the Guru’s feet.",
+   "evidence": [
+    "sg.47.NYVZ",
+    "sg.47.GGMW"
+   ],
+   "misunderstanding": "Holy company is an occasional event.",
+   "change": "Make sangat a daily habit, even briefly.",
+   "lesson": "siree.85"
+  },
+  {
+   "id": "5BC.3",
+   "insight": "Holy company equals the sixty-eight pilgrimages; soul, breath, mind and body turn green.",
+   "evidence": [
+    "sg.47.YCEL",
+    "sg.47.H6QW",
+    "sg.48.AYEW"
+   ],
+   "misunderstanding": "Pilgrimage is required for purity.",
+   "change": "Seek renewal in sangat close to home.",
+   "lesson": "siree.85"
+  },
+  {
+   "id": "5BC.4",
+   "insight": "At the Guru’s feet affairs are resolved and ego’s disease and doubt are cut.",
+   "evidence": [
+    "sg.47.VX0Q",
+    "sg.47.FXR3",
+    "sg.47.HG26"
+   ],
+   "misunderstanding": "Destiny decides who can practise.",
+   "change": "Bring one’s affairs to the Guru.",
+   "lesson": "siree.85"
+  },
+  {
+   "id": "5BC.5",
+   "insight": "God does and causes all; He is with us within and without; Nanak seeks the sanctuary of the Master of all hearts.",
+   "evidence": [
+    "sg.48.JC3D",
+    "sg.48.1H04",
+    "sg.48.CVYG"
+   ],
+   "misunderstanding": "“He takes and gives life” is a threat.",
+   "change": "Rest in the Master of all hearts.",
+   "lesson": "siree.85"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.47.KAEG",
+   "to": "sg.47.KAEG",
+   "role": "heading",
+   "lesson": "siree.85",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.47.E44X",
+   "to": "sg.47.GGMW",
+   "role": "focus",
+   "lesson": "siree.85",
+   "why": "The list of “my body, my wealth, my rule, my looks, my land, my family”, worthless without the Name; the rahao: daily holy company and the Guru’s feet."
+  },
+  {
+   "from": "sg.47.VX0Q",
+   "to": "sg.47.HG26",
+   "role": "support",
+   "lesson": "siree.85",
+   "why": "The treasure of the Name; affairs resolved at the Guru’s feet; ego’s disease cut."
+  },
+  {
+   "from": "sg.47.YCEL",
+   "to": "sg.48.AYEW",
+   "role": "support",
+   "lesson": "siree.85",
+   "why": "Holy company as the sixty-eight pilgrimages; soul and body turning green."
+  },
+  {
+   "from": "sg.48.JC3D",
+   "to": "sg.48.CVYG",
+   "role": "support",
+   "lesson": "siree.85",
+   "why": "God does all, within and without; sanctuary of the Master of all hearts."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.85",
+   "origins": [
+    "siree.85"
+   ],
+   "focus": [
+    [
+     "sg.47.E44X",
+     "sg.47.KE2N",
+     "sg.47.CQMR",
+     "sg.47.NYVZ",
+     "sg.47.GGMW"
+    ]
+   ],
+   "teaching": "It asks a person whose sense of self is built from “my body, my money, my position, my looks, my family” to see that none of it counts without the Name within, and to keep daily holy company, where body and mind turn green again.",
+   "tension": "When identity rests on what we can call “mine”, losing any piece of it feels like losing ourselves.",
+   "seeds": {
+    "child": "Girl, 7. You won’t let anyone near “your” swing, “your” seat or “your” crayons, and the class has started playing without you. [Decision · let go: one “mine” today]",
+    "teen": "Boy, 16. Your whole identity is your gym body. An injury has stopped you training for two months and you feel like nobody. [Decision · interpret: who he is without it]",
+    "young": "Woman, 26. Everything you post is my flat, my car, my holiday. You have just lost your job and feel you have lost yourself. [Decision · notice: what remains of her]",
+    "adult": "Man, 60. After moving to a small flat you mourn my garden, my house, my street, and spend days alone. A neighbour invites you to the daily Sukhmani Sahib gathering downstairs. [Decision · act: go tomorrow]"
+   },
+   "avoid": "Do not say the word “my” is itself wrong or that body, wealth, beauty or family must be disowned (the old misconception); without the Name they do not count. “Sut daaraa banitaa” is not a slight on wives or children. Holy company “equals the 68 pilgrimages” is not a dismissal of pilgrimage. Avoid handover-of-office plots used in 0T7.",
+   "distinctFrom": "Y54’s landowners cry “mine, mine” under power; 5BC lists the “mine” from which identity is built and prescribes daily holy company. 2GS confronts accumulation justified by family; BD5 sweet attachment; 5BC identity resting on possessions and attributes."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "group": "group.VEE",
+ "read": "First salok before pauri 3 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji). Pride in caste is futile (fakarr), pride in name or fame is futile; all beings have one shade (one shelter). If someone calls themselves good, Nanak, that is known only when honour is credited to them in the Lord's reckoning. Linked with Guru Angad Dev Ji's salok 09B and Guru Ram Das Ji's pauri A18.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "VEE.1",
+   "insight": "Caste and reputation are empty grounds for worth; all beings share one shelter.",
+   "evidence": [
+    "sg.83.SB5E",
+    "sg.83.SF1P"
+   ],
+   "misunderstanding": "That only individual attitudes matter while social hierarchies may stand.",
+   "change": "A person drops caste or status from how they see themselves and others.",
+   "lesson": "siree.VEE"
+  },
+  {
+   "id": "VEE.2",
+   "insight": "Calling oneself good settles nothing; goodness is known only when honour is granted in the Divine reckoning, not by self-description.",
+   "evidence": [
+    "sg.83.U341",
+    "sg.83.EWPL"
+   ],
+   "misunderstanding": "That one should anxiously wait for a verdict, or that others' praise is the reckoning.",
+   "change": "A person stops advertising their own goodness and lets conduct and grace speak.",
+   "lesson": "siree.VEE"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.ECAW",
+   "to": "sg.83.ECAW",
+   "role": "heading",
+   "lesson": "siree.VEE",
+   "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.83.SB5E",
+   "to": "sg.83.EWPL",
+   "role": "focus",
+   "lesson": "siree.VEE",
+   "why": "The whole salok: caste and fame are futile, one shade over all, self-proclaimed goodness known only in the reckoning."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.VEE",
+   "origins": [
+    "siree.VEE"
+   ],
+   "focus": [
+    [
+     "sg.83.SB5E",
+     "sg.83.SF1P",
+     "sg.83.U341",
+     "sg.83.EWPL"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji calls pride of caste and fame futile, places all beings under one shade, and says calling oneself good proves nothing — goodness shows only when honour is credited in the Lord's reckoning.",
+   "tension": "Advertising our own goodness or status — family, name, reputation — to secure a worth that cannot be claimed that way.",
+   "seeds": {
+    "child": "In your class election speech you have written 'I am the kindest person in this class'. Your friend says kind people don't usually say that about themselves.",
+    "teen": "Teammates at the football trial whisper about which players come from 'good families'. You realise you've been quietly enjoying being one of them.",
+    "young": "Writing your dating profile, you type 'humble, generous, a genuinely good person' — and hesitate over whether anyone who knows you would write that.",
+    "adult": "As a gurdwara trustee you have argued for months that your family's name should go on the new hall's plaque because your father gave the land."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "let go"
+   },
+   "avoid": "Do not soften 'fakarr jaatee' into private politeness: the salok rejects caste as a ground of worth. Do not turn 'pat lekhai paae' into fear of judgment or a reason to doubt one's worth; no one can read the reckoning for another. Do not shame people for honouring their ancestors.",
+   "distinctFrom": "Read with Guru Angad Dev Ji's salok 09B (lay the self down before the Beloved) and pauri A18 (the world as a marketplace where Gurmukhs gain true profit): VEE strips away caste, name and self-praise; 09B goes further and lays the self down; A18 shows what the true profit is. VWL (Guru Ram Das Ji) gives Naam as 'jat pat'; VEE exposes the emptiness of self-proclaimed goodness."
+  }
+ ]
+}

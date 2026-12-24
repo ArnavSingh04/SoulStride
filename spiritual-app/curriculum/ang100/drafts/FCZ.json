@@ -1,0 +1,80 @@
+{
+ "group": "group.FCZ",
+ "read": "Fourth dakhna of Guru Arjan Dev Ji's Siree Raag chhants, introducing group.0T2: 'Those whom You have made Your own, You meet; You Yourself are enchanted, Nanak, and You Yourself hear Your own praise.' Belonging begins with the Beloved's choosing; the Lord delights in the love He Himself inspires. The chhant then describes love as the 'charm' that wins Gobind. Taught with 0T2 as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "FCZ.1",
+   "insight": "It is the Beloved who makes a person His own and meets them; the One is both the enchanted and the hearer of the praise.",
+   "evidence": [
+    "sg.81.CR1V",
+    "sg.81.0HYQ"
+   ],
+   "misunderstanding": "Fatalism: that some are chosen and others need not try, or that one can tell who is chosen.",
+   "change": "A person relaxes the anxious effort to earn belonging and receives it as given.",
+   "lesson": "siree.FCZ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.8NF0",
+   "to": "sg.81.8NF0",
+   "role": "heading",
+   "lesson": "siree.FCZ",
+   "why": "'Dakhanaa' sub-heading."
+  },
+  {
+   "from": "sg.81.CR1V",
+   "to": "sg.81.0HYQ",
+   "role": "focus",
+   "lesson": "siree.FCZ",
+   "why": "The couplet: You meet those You make Your own, You are enchanted and hear Your own praise — the grace side of the paired lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.FCZ",
+   "origins": [
+    "siree.FCZ",
+    "siree.0T2"
+   ],
+   "focus": [
+    [
+     "sg.81.CR1V",
+     "sg.81.0HYQ"
+    ],
+    [
+     "sg.81.0FHS",
+     "sg.81.UL43",
+     "sg.81.X7QF"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji shows love — not cleverness or display — as the only 'charm' that wins Gobind, while the dakhna reminds that it is the Beloved who makes a person His own: belonging is received, and love is the response.",
+   "tension": "Trying to earn love and attention by performing, and forgetting that belonging is given before it is deserved.",
+   "seeds": {
+    "child": "Since the new baby came, you have been doing chores very loudly so someone notices. Tonight Mum pulls you onto her lap for no reason at all.",
+    "teen": "You keep posting your achievements hoping your father will comment. He never does online — but he always makes room for you when you sit with him in the garage while he fixes things.",
+    "young": "At the langar you keep checking that the people in charge can see how hard you are working. One evening no one is watching and you notice how different the seva feels.",
+    "adult": "For three years you have tried to win your stepdaughter over with gifts and outings. After you sat up with her through a fever, she hugs you on an ordinary Tuesday."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Do not read 'prem thagauree' (the love-charm) as manipulating God or as a technique. Do not turn grace into fatalism or into a judgment about who is 'chosen'. Do not promise that devotion makes life free of trouble; 'sansaar saagar nahee pohiaa' is the devotee's testimony, not a guarantee.",
+   "distinctFrom": "7BZ–F3Q (before) is about temptation losing its taste; FCZ–0T2 is the paradox of love that wins the Beloved who first made us His own. CV9–H29 (next) is about the priceless Naam and every way of joining in praise. 8AB's bride speaks of dowry; here the bride is embraced for love alone."
+  }
+ ]
+}

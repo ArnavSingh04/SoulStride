@@ -1,0 +1,120 @@
+{
+ "group": "group.F03",
+ "read": "Guru Arjan Dev Ji, Maajh, blessing the meeting with the True Guru, in four stanzas. Stanza 1: blessed is the time when I met the True Guru; fruitful was the darshan — seeing with my eyes I was carried across; blessed are the moments, instants and hours, blessed that union (sanjog). Stanza 2: making the effort (audam), the mind became pure; walking on Hari's path, all doubt was lost; the True Guru recited the treasure of Naam and all illnesses were gone. Stanza 3: inside and outside is Your Word (Bani); You Yourself spoke it and Yourself explained it; the Guru has said there is only the One, the One, and there never will be another. Stanza 4: I drank Hari's ambrosial essence from the Guru; Hari became my clothing and Naam my food; Naam is my delight, play and wonder — Nanak has made Naam his enjoyment.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+  "https://www.gurugranthdarpan.net/0099.html"
+ ],
+ "insights": [
+  {
+   "id": "F03.1",
+   "insight": "The moment and circumstances of meeting the True Guru are blessed and worth remembering with gratitude; that darshan bore fruit.",
+   "evidence": [
+    "sg.99.SGMP",
+    "sg.99.NCYV",
+    "sg.99.Q7MX"
+   ],
+   "misunderstanding": "That only a dramatic conversion counts, or that the meeting is a one-time event that needs no walking afterwards.",
+   "change": "A person honours their own turning points instead of letting them fade or doubting them.",
+   "lesson": "maajh.F03"
+  },
+  {
+   "id": "F03.2",
+   "insight": "Effort (audam) and walking Hari's path clear the mind and dissolve doubt; doubt is lost by walking, not only by thinking.",
+   "evidence": [
+    "sg.99.2T0D",
+    "sg.99.FPFS",
+    "sg.99.N2YX"
+   ],
+   "misunderstanding": "That grace makes effort pointless, or that effort earns the Guru.",
+   "change": "A person takes a step on the path while doubts remain rather than waiting for certainty.",
+   "lesson": "maajh.F03"
+  },
+  {
+   "id": "F03.3",
+   "insight": "The Word is within and without, spoken and explained by the Lord; the Guru teaches there is only One; Naam becomes clothing, food and delight.",
+   "evidence": [
+    "sg.99.89XL",
+    "sg.99.DG94",
+    "sg.99.Y28V",
+    "sg.99.21TP",
+    "sg.99.2CQ5",
+    "sg.99.A28Z"
+   ],
+   "misunderstanding": "Reading 'all illnesses gone' as a medical promise.",
+   "change": "Naam is taken as daily sustenance.",
+   "lesson": "maajh.F03"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.99.XB91",
+   "to": "sg.99.XB91",
+   "role": "heading",
+   "lesson": "maajh.F03",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.99.SGMP",
+   "to": "sg.99.N2YX",
+   "role": "focus",
+   "lesson": "maajh.F03",
+   "why": "Stanzas 1–2: blessed the time of meeting the True Guru (F03.1); effort and walking Hari's path dissolve doubt (F03.2)."
+  },
+  {
+   "from": "sg.99.89XL",
+   "to": "sg.99.Y28V",
+   "role": "support",
+   "lesson": "maajh.F03",
+   "why": "Stanza 3: the Word within and without, the Guru's teaching that there is only One (F03.3) — what the walking leads into."
+  },
+  {
+   "from": "sg.99.21TP",
+   "to": "sg.99.A28Z",
+   "role": "context",
+   "lesson": "maajh.F03",
+   "why": "Stanza 4: nectar from the Guru, Naam as clothing, food and delight; taught in substance by Mapper A's 6CH, so read here as context."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.F03",
+   "origins": [
+    "maajh.F03"
+   ],
+   "focus": [
+    [
+     "sg.99.SGMP",
+     "sg.99.NCYV",
+     "sg.99.Q7MX",
+     "sg.99.2T0D",
+     "sg.99.FPFS",
+     "sg.99.N2YX"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji blesses the very hour he met the True Guru and then says the mind became clear through effort, as doubt fell away while walking Hari's path — asking a person to honour their turning point and keep walking rather than wait for every doubt to be settled first.",
+   "tension": "Waiting for certainty before taking a step, and letting a real turning point fade into doubt because nothing seems to follow from it.",
+   "seeds": {
+    "child": "For three Sundays you have watched the gurdwara gatka class from the side, not sure you'll like it. The teacher holds out a practice stick to you again.",
+    "teen": "You've spent months watching videos arguing about whether daily Nitnem 'works', and you haven't tried it yourself for a single week.",
+    "young": "Three years ago a shabad at a friend's bhog stopped you in your tracks and everything felt different. You've let it fade, and now you wonder if it was even real.",
+    "adult": "For years you've debated with yourself whether you really believe. Your daughter asks you to come with her to the early-morning Asa di Vaar for one month."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "interpret",
+    "adult": "act"
+   },
+   "avoid": "Do not reduce the shabad to 'just do it' productivity advice; the path is Hari's and the clarity is the Guru's gift. Do not pressure learners towards any particular vow or ceremony, and keep later codes distinct from the text. 'Mitt ge sagale rogaa' is testimony, not a medical claim. Do not dismiss doubt as weakness.",
+   "distinctFrom": "MRB (Maajh) longs for the Guru's darshan; F03 blesses the meeting that has happened and the walking that follows. ZK5 is the failed search before grace; F03 is what effort looks like after meeting. Mapper A's 6CH already teaches Naam as daily food and clothing, so F03 centres the blessed hour and walking through doubt."
+  }
+ ]
+}

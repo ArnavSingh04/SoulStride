@@ -1,0 +1,80 @@
+{
+ "group": "group.7BZ",
+ "read": "Third dakhna of Guru Arjan Dev Ji's Siree Raag chhants, introducing group.F3Q: 'The Lord became merciful, and I bathed in the dust of the feet of the holy; I have found all things, Nanak — Hari's wealth is my treasure.' Humility before the holy, received as grace, discovers that everything sought is in Hari. The chhant then describes how that nectar makes the forest of temptation tasteless. Taught with F3Q as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "7BZ.1",
+   "insight": "By grace, humility before the holy (bathing in the dust of their feet) is where 'all things' are found — Hari's wealth contains what one was seeking elsewhere.",
+   "evidence": [
+    "sg.80.TWKV",
+    "sg.80.585S"
+   ],
+   "misunderstanding": "Reading the dust of the feet literally as a ritual, or as self-abasement before any religious figure.",
+   "change": "A person lowers their guard of self-importance to learn from those whose lives are steeped in remembrance.",
+   "lesson": "siree.7BZ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.44A7",
+   "to": "sg.80.44A7",
+   "role": "heading",
+   "lesson": "siree.7BZ",
+   "why": "'Dakhanaa' sub-heading."
+  },
+  {
+   "from": "sg.80.TWKV",
+   "to": "sg.80.585S",
+   "role": "focus",
+   "lesson": "siree.7BZ",
+   "why": "The couplet: grace, the dust of the saints' feet and finding every treasure in Hari's wealth — opens the paired lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.7BZ",
+   "origins": [
+    "siree.7BZ",
+    "siree.F3Q"
+   ],
+   "focus": [
+    [
+     "sg.80.TWKV",
+     "sg.80.585S"
+    ],
+    [
+     "sg.80.Y78G",
+     "sg.80.UN06",
+     "sg.81.56BQ"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji describes how, once the nectar of Naam is tasted in humble company, the forest of temptation simply goes tasteless — change through a deeper taste rather than by force.",
+   "tension": "Fighting a pull by willpower alone and feeling deprived, instead of finding something that truly satisfies.",
+   "seeds": {
+    "child": "After a whole Saturday building a den in the woods with your dad, the game you begged to play all week doesn't seem interesting any more. Your friend can't believe you'd rather tell him about the den.",
+    "teen": "For months the gossip in your group chat felt delicious. Since you started reading to younger kids at the library after school it tastes flat, and your friends ask what's wrong with you.",
+    "young": "You keep 'quitting' late-night online shopping and starting again. A colleague who sits for simran early each morning asks whether you'd like to join her before work for a week, instead of writing yourself another rule.",
+    "adult": "After a year of Saturday mornings at the food bank, the office competition over titles tastes flat. A colleague tells you that you've lost your edge."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "interpret",
+    "young": "act",
+    "adult": "let go"
+   },
+   "avoid": "Do not promise that temptation vanishes automatically or overnight. Do not moralise every pleasure as 'poison'; 'bikhai ban' is the pull that crowds out Naam. Do not read 'dust of the saints' feet' as a literal ritual or as submission to a person claiming holiness. Keep grace (saaee thee kripaal) primary.",
+   "distinctFrom": "NBP–YHD (before) is about seeing the One everywhere and remembering with each breath; 7BZ–F3Q is about taste: nectar making temptation flavourless. FCZ–0T2 (next) is about love winning the Beloved. NPD (earlier) uses the field of deeds; this is the inner shift of desire."
+  }
+ ]
+}

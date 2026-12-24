@@ -1,0 +1,133 @@
+{
+ "group": "group.2C9",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 2, speaks of transience. Wealth, youth and a flower are guests for only four days; like the leaves of a water plant they wither, wilt and pass. The rahao: beloved, enjoy His love while youth is fresh; the days are few, you have grown tired, and the robe of the body has grown old. Stanza 2: my playful friends have gone to sleep in the graveyard; I too must go, sad and weeping in a faint voice. Stanza 3: fair bride, have you not heard the message with your own ears? You must go to your in-laws’ home; you cannot stay forever at your parents’ house. Stanza 4: Nanak, know that she who sleeps in her parents’ home is robbed in broad daylight; she has lost her bundle of virtues and leaves carrying a load of faults. In the imagery, the parents’ home is this world and the in-laws’ home the Lord’s.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "2C9.1",
+   "insight": "Wealth, youth and beauty are brief guests that wilt like leaves on water.",
+   "evidence": [
+    "sg.23.CLJC",
+    "sg.23.WTTY"
+   ],
+   "misunderstanding": "Something that lasts a short time has no value.",
+   "change": "Treat present gifts as precious precisely because they are brief.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.2",
+   "insight": "Rahao: enjoy the Beloved’s love while youth is fresh; the days are few and the body’s robe grows old.",
+   "evidence": [
+    "sg.23.XBDK",
+    "sg.23.AKET"
+   ],
+   "misunderstanding": "Spiritual life is for old age.",
+   "change": "Begin the practice one keeps postponing while one has energy.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.3",
+   "insight": "Friends now lie in the graveyard and I too must go: an honest, tender admission of mortality.",
+   "evidence": [
+    "sg.23.DLVJ",
+    "sg.23.T48U"
+   ],
+   "misunderstanding": "This is meant to frighten.",
+   "change": "Let awareness of others’ passing soften and wake rather than terrify.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.4",
+   "insight": "The bride cannot stay forever at her parents’ house; the move to the Lord’s home is certain.",
+   "evidence": [
+    "sg.23.VN1F",
+    "sg.23.81ZJ"
+   ],
+   "misunderstanding": "It is a lesson about women’s marriage customs.",
+   "change": "Live in this world as one who will leave it.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.5",
+   "insight": "Sleeping heedlessly at home, one is robbed in daylight: the bundle of virtues is lost and faults are packed instead.",
+   "evidence": [
+    "sg.23.LEBS",
+    "sg.23.ZPJL"
+   ],
+   "misunderstanding": "Rest or sleep itself is wrong.",
+   "change": "Wake up to what one is actually packing for the journey.",
+   "lesson": "siree.24"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.23.7JXR",
+   "to": "sg.23.7JXR",
+   "role": "heading",
+   "lesson": "siree.24",
+   "why": "Siree Raag Mahalla 1 Ghar 2 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.23.CLJC",
+   "to": "sg.23.AKET",
+   "role": "focus",
+   "lesson": "siree.24",
+   "why": "Wealth, youth and flowers as four-day guests and the rahao: enjoy His love while youth is fresh."
+  },
+  {
+   "from": "sg.23.DLVJ",
+   "to": "sg.23.T48U",
+   "role": "context",
+   "lesson": "siree.24",
+   "why": "Friends asleep in the graveyard and the speaker’s own going, read tenderly in place rather than excerpted."
+  },
+  {
+   "from": "sg.23.VN1F",
+   "to": "sg.23.81ZJ",
+   "role": "support",
+   "lesson": "siree.24",
+   "why": "The bride who cannot stay at her parents’ home: imagery of this world and the Lord’s home."
+  },
+  {
+   "from": "sg.23.LEBS",
+   "to": "sg.23.ZPJL",
+   "role": "focus",
+   "lesson": "siree.24",
+   "why": "Sleeping at home and being robbed in daylight; virtues lost and faults packed."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.24",
+   "origins": [
+    "siree.24"
+   ],
+   "focus": [
+    [
+     "sg.23.CLJC",
+     "sg.23.WTTY",
+     "sg.23.XBDK",
+     "sg.23.AKET"
+    ],
+    [
+     "sg.23.LEBS",
+     "sg.23.ZPJL"
+    ]
+   ],
+   "teaching": "It asks a person not to sleep through the fresh season of life but to enjoy the Beloved’s love now, gathering virtues for the journey, because wealth, youth and beauty are four-day guests.",
+   "tension": "We assume there will always be more time, and the season we were waiting for passes while we sleep.",
+   "seeds": {
+    "child": "Girl, 8. Your mum says she wishes she had learned shabads when she was your age. You have been skipping Gurmat class to stay longer at the park. [Decision · prioritise: Gurmat class or more park time]",
+    "teen": "Boy, 16. The old ragi who offered to teach you kirtan is retiring to Punjab next month. You keep telling yourself you will start “after exams”. [Decision · act: start now or after exams]",
+    "young": "Woman, 29. Turning thirty, you scroll through old photos and realise much of your twenties went on things you cannot remember. A friend asks what you want the next ten years to hold. [Decision · prioritise: what the next ten years hold]",
+    "adult": "Man, 66. Since retiring you sleep late and the television fills the afternoons; the week feels oddly empty. The gurdwara has asked for volunteers to help with the early morning Asa di Vaar. [Decision · act: volunteer for the early mornings]"
+   },
+   "avoid": "Treat the graveyard and departure imagery tenderly, without fear tactics, and do not dwell on any real person’s death. The parents’ and in-laws’ homes are imagery for this world and the Lord’s home; do not turn the lesson into commentary on women’s marriage or customs. Do not make youth, beauty or wealth worthless; their brevity makes the present precious. Rest and sleep are not condemned.",
+   "distinctFrom": "9YX counts breaths and the craving for more; 36H addresses the mind as a friend with “now is the time”; 2C9 is the most lyrical statement of transience in the range, with the image of being robbed while asleep at home. N2F and 6JP face death directly; 2C9 centres on the brief season of youth."
+  }
+ ]
+}

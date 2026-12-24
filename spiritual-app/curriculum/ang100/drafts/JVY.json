@@ -1,0 +1,143 @@
+{
+ "group": "group.JVY",
+ "read": "Guru Amardas Ji begins: without the Guru the disease is not cured and the pain of ego does not leave; by the Guru’s grace the Lord dwells in the mind and one stays absorbed in the Name; through the Guru’s Word the Lord is found, and without the Word one is lost in doubt. The rahao: mind, dwell in your own home; praise the Lord’s Name and you will not come and go again. Stanza 2: the one Lord is the Giver pervading all, there is no other; praising through the Word, He dwells in the mind and peace comes with ease; He sees everything within His glance and gives as He pleases. Stanza 3: ego is all calculation, and in calculation there is no peace; doing poisonous deeds one is absorbed in poison; without the Name there is no resting place and one suffers in death’s city. Stanza 4: soul and body all belong to Him; He is their support; by the Guru’s grace one understands and finds liberation’s door; Nanak, praise the Name, which has no end or limit.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=36",
+  "https://www.gurugranthdarpan.net/0036.html"
+ ],
+ "insights": [
+  {
+   "id": "JVY.1",
+   "insight": "Ego is all calculation, and in calculation there is no peace: keeping score, comparing and tallying is ego at work.",
+   "evidence": [
+    "sg.36.NX3Q",
+    "sg.36.M7BK",
+    "sg.36.REPM"
+   ],
+   "misunderstanding": "Every list I keep must be an example of ego.",
+   "change": "Notice the inner scoreboard and set it down.",
+   "lesson": "siree.57"
+  },
+  {
+   "id": "JVY.2",
+   "insight": "Rahao: dwell in your own home and praise the Name; praise replaces calculation.",
+   "evidence": [
+    "sg.36.TZS6",
+    "sg.36.P2P6"
+   ],
+   "misunderstanding": "Home means a place to retreat from people.",
+   "change": "Return from comparing to praising.",
+   "lesson": "siree.57"
+  },
+  {
+   "id": "JVY.3",
+   "insight": "One Giver pervades all and gives as He pleases; there is no other to keep score against.",
+   "evidence": [
+    "sg.36.TC4W",
+    "sg.36.GT32",
+    "sg.36.NSGP"
+   ],
+   "misunderstanding": "Gifts are distributed by merit we can calculate.",
+   "change": "Stop measuring one’s share against others’.",
+   "lesson": "siree.57"
+  },
+  {
+   "id": "JVY.4",
+   "insight": "Ego is a disease whose pain the Guru cures; through the Word doubt ends.",
+   "evidence": [
+    "sg.36.4RPZ",
+    "sg.36.9XHK",
+    "sg.36.QZYK"
+   ],
+   "misunderstanding": "Ego is a diagnosis or a moral failing to be ashamed of.",
+   "change": "Bring the ache of ego to the Guru.",
+   "lesson": "siree.57"
+  },
+  {
+   "id": "JVY.5",
+   "insight": "Soul and body belong to the One, their support; praise has no end.",
+   "evidence": [
+    "sg.36.BYUP",
+    "sg.36.KR8T",
+    "sg.36.367R"
+   ],
+   "misunderstanding": "We own our lives outright.",
+   "change": "Hold one’s life as entrusted.",
+   "lesson": "siree.57"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.36.G9H3",
+   "to": "sg.36.G9H3",
+   "role": "heading",
+   "lesson": "siree.57",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.36.4RPZ",
+   "to": "sg.36.QZYK",
+   "role": "support",
+   "lesson": "siree.57",
+   "why": "Ego as a disease cured through the Guru; the Word ends doubt."
+  },
+  {
+   "from": "sg.36.TZS6",
+   "to": "sg.36.P2P6",
+   "role": "focus",
+   "lesson": "siree.57",
+   "why": "Rahao: dwell in your own home and praise the Name."
+  },
+  {
+   "from": "sg.36.TC4W",
+   "to": "sg.36.NSGP",
+   "role": "support",
+   "lesson": "siree.57",
+   "why": "One Giver pervading all, giving as He pleases."
+  },
+  {
+   "from": "sg.36.NX3Q",
+   "to": "sg.36.REPM",
+   "role": "focus",
+   "lesson": "siree.57",
+   "why": "Ego is all calculation and there is no peace in calculating; poison deeds; no resting place without the Name."
+  },
+  {
+   "from": "sg.36.BYUP",
+   "to": "sg.36.367R",
+   "role": "support",
+   "lesson": "siree.57",
+   "why": "Soul and body belong to the One; liberation’s door; endless praise."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.57",
+   "origins": [
+    "siree.57"
+   ],
+   "focus": [
+    [
+     "sg.36.TZS6",
+     "sg.36.P2P6"
+    ],
+    [
+     "sg.36.NX3Q",
+     "sg.36.M7BK",
+     "sg.36.REPM"
+    ]
+   ],
+   "teaching": "It asks a person to notice the scoreboard ego keeps, the tallies of who did more, who got more and how one ranks, and to come home to praising the One Giver, because there is no peace in calculation.",
+   "tension": "We keep silent scores in family, friendship and work, and the counting itself robs us of peace.",
+   "seeds": {
+    "child": "Girl, 8. You keep a secret tally of how many times your brother has sat in the front seat this month: fourteen to your nine. Today is his turn again. [Decision · let go: the tally]",
+    "teen": "Boy, 16. You track followers, steps, revision hours and your ranking in three different apps, and none of the numbers ever feels like enough. [Decision · stop: one count, for a week]",
+    "young": "Woman, 28. You and your partner have started a running tally of chores. Tonight you are about to read out the totals. [Decision · interpret: what the tally is really about]",
+    "adult": "Man, 45. In your head you keep a ledger of everything you have done for your siblings over the years. At the family meal tonight you are about to bring it out. [Decision · prioritise: being right or being at peace with them]"
+   },
+   "avoid": "Do not condemn lists, budgets, planning or fair sharing of work (the old misconception); “ganat” is ego’s scorekeeping. Do not diagnose ego as an illness in a clinical sense; “rog” is an image. “Jamapur dookh” is period imagery, not a threat. Avoid gift-as-debt framing.",
+   "distinctFrom": "GKL drops the sense of being owed by the Giver; JVY addresses the comparing, tallying mind in relationships and daily life. 9YX asks for “less” against craving “more”; JVY says peace is impossible while counting. AD1 drops bargaining with the One; JVY drops scorekeeping with people."
+  }
+ ]
+}

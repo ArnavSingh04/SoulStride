@@ -1,0 +1,94 @@
+{
+ "group": "group.A0K",
+ "read": "First salok before pauri 17 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). The self-willed soul-bride is soiled, ill-mannered, a bad wife: she has left her Husband in her own home and given her love to another. Her thirst never ends; she burns and cries out. Nanak: without Naam she is ugly and graceless, and the Husband has set her aside. The bride is every soul; the Husband waiting 'in her own home' is the Lord within, and the 'other' is Maya and duality. The next salok (group.5FA), also by Guru Amar Das Ji, is its deliberate mirror — the bride dyed in the Shabad — so the two saloks are taught together as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "A0K.1",
+   "insight": "The soul leaves the Beloved who is already at home within and gives its love elsewhere; the result is a thirst that never ends and keeps burning.",
+   "evidence": [
+    "sg.89.BMCU",
+    "sg.89.DYC3"
+   ],
+   "misunderstanding": "Reading the image as a teaching about human infidelity or as judgment on women.",
+   "change": "A person notices where they chase fulfilment outside while neglecting what waits within.",
+   "lesson": "siree.A0K"
+  },
+  {
+   "id": "A0K.2",
+   "insight": "Without Naam the soul loses its beauty and closeness; the 'ugliness' is the inner state of separation, not appearance or worth.",
+   "evidence": [
+    "sg.89.E4PK",
+    "sg.89.3MPP"
+   ],
+   "misunderstanding": "That some people are rejected by God for good.",
+   "change": "The image becomes a call to return rather than a verdict.",
+   "lesson": "siree.A0K"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.24RX",
+   "to": "sg.89.24RX",
+   "role": "heading",
+   "lesson": "siree.A0K",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.89.E4PK",
+   "to": "sg.89.3MPP",
+   "role": "focus",
+   "lesson": "siree.A0K",
+   "why": "The whole salok: the self-willed bride who leaves the Husband at home, her unending burning thirst, and life without Naam — the first half of the paired contrast."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.A0K",
+   "origins": [
+    "siree.A0K",
+    "siree.5FA"
+   ],
+   "focus": [
+    [
+     "sg.89.E4PK",
+     "sg.89.BMCU",
+     "sg.89.DYC3",
+     "sg.89.3MPP"
+    ],
+    [
+     "sg.90.D1VK",
+     "sg.90.2N4S",
+     "sg.90.7795",
+     "sg.90.FH8X"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji sets two brides side by side — one who leaves the Beloved waiting in her own home and burns with a thirst that never ends, one dyed in the Shabad who lives in true love — asking a person where they are seeking a love that is already at home within.",
+   "tension": "Restlessly chasing fulfilment in one outside thing after another while neglecting the presence that waits within.",
+   "seeds": {
+    "child": "The boy next door always waits for you to walk to school, but you keep running ahead to catch up with the popular kids, who never wait for anyone.",
+    "teen": "Your evenings are spent watching strangers' lives online. Your little brother keeps asking you to build the model ship you promised, and you keep saying 'later'.",
+    "young": "You've downloaded five different wellbeing apps this year, each promising calm. The gutka your mother pressed into your hands when you left for university sits unopened beside your bed.",
+    "adult": "The new kitchen, the bigger car, the holiday abroad — each time the same burning wanting comes back within a month. Your father quietly asks when you last sat in sangat."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "prioritise",
+    "young": "prioritise",
+    "adult": "act"
+   },
+   "avoid": "The bride is every soul. Do not build stories on infidelity, divorce or a human breakup, and do not read the salok as judging women, wives or anyone's marriage. 'Kuroop', 'kunaar' and 'parahar chhoddee' describe the state of a soul without Naam, not a person's worth or final rejection. Hold the contrast with 5FA so the lesson ends in return and union, not shame.",
+   "distinctFrom": "Read with 5FA (the bride dyed in Shabad, united by the Uniter) and pauri Q2S (Guru Ram Das Ji: Hari pulls out the trapped, honours the dishonoured, humbles the arrogant). The saloks show the two brides; the pauri praises the One who rescues the one who is trapped. T40 exposed the dressed-up bride who gives orders; A0K–5FA is about where the soul's love goes."
+  }
+ ]
+}

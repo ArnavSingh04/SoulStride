@@ -1,0 +1,113 @@
+{
+ "group": "group.L3A",
+ "read": "First salok before pauri 9 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with salok 9ML and pauri 2NL (Guru Ram Das Ji). Pandits read and read and expound the Vedas for the taste of Maya and attachment; in love of duality they forget Hari's Naam, and the foolish mind receives its penalty. They never remember the One who gave them soul and body and who provides sustenance; the noose of death is not cut from their necks and they come and go again and again. The self-willed understand nothing; blind, they act out what was written by their past deeds. By perfect fortune one meets the True Guru, Giver of peace, and Naam comes to dwell in the mind; then they enjoy peace, wear peace, and pass their lives in peace. Nanak: do not forget from the mind that Name by which honour is received at the True Door.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "L3A.1",
+   "insight": "It is possible to read, study and expound sacred texts expertly while doing it for Maya, and in the process to forget the very One who gave body, soul and food.",
+   "evidence": [
+    "sg.85.BDZB",
+    "sg.85.K7YF",
+    "sg.85.XJQU"
+   ],
+   "misunderstanding": "That study and scholarship are condemned, or that the salok attacks a caste or community.",
+   "change": "A person who knows a great deal about the sacred asks whether their knowing has kept the Giver in mind.",
+   "lesson": "siree.L3A"
+  },
+  {
+   "id": "L3A.2",
+   "insight": "Without remembrance a person stays caught in repeating patterns (the noose, coming and going, acting out past impressions).",
+   "evidence": [
+    "sg.85.SJCK",
+    "sg.85.KUW4"
+   ],
+   "misunderstanding": "Fear of death or a fixed fate with no way out.",
+   "change": "Repetition is noticed as a call to remembrance rather than a sentence.",
+   "lesson": "siree.L3A"
+  },
+  {
+   "id": "L3A.3",
+   "insight": "Meeting the True Guru, Naam dwells within and peace becomes what one enjoys, wears and lives in; that Name is not to be forgotten.",
+   "evidence": [
+    "sg.85.RHFG",
+    "sg.85.8ERA",
+    "sg.85.FQU4"
+   ],
+   "misunderstanding": "That peace means comfort or wealth.",
+   "change": "A person seeks a peace that is worn daily, not consumed occasionally.",
+   "lesson": "siree.L3A"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.NUPL",
+   "to": "sg.85.NUPL",
+   "role": "heading",
+   "lesson": "siree.L3A",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.85.BDZB",
+   "to": "sg.85.XJQU",
+   "role": "focus",
+   "lesson": "siree.L3A",
+   "why": "Reading and expounding for Maya, forgetting Naam and the Giver of soul, body and food (L3A.1)."
+  },
+  {
+   "from": "sg.85.SJCK",
+   "to": "sg.85.KUW4",
+   "role": "context",
+   "lesson": "siree.L3A",
+   "why": "The noose and repeated coming and going; blind acting out of past impressions (L3A.2) — read in place without fear-led emphasis."
+  },
+  {
+   "from": "sg.85.RHFG",
+   "to": "sg.85.FQU4",
+   "role": "support",
+   "lesson": "siree.L3A",
+   "why": "Meeting the Guru, peace becomes enjoyment, clothing and life; do not forget the Name (L3A.3) — the turn the lesson ends on."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.L3A",
+   "origins": [
+    "siree.L3A"
+   ],
+   "focus": [
+    [
+     "sg.85.BDZB",
+     "sg.85.K7YF",
+     "sg.85.XJQU"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji warns that one can read and expound sacred texts expertly for Maya's sake and still forget the One who gave body, soul and food, and points instead to the Guru, through whom Naam dwells within and peace becomes the cloth one wears.",
+   "tension": "Knowing a great deal about the sacred — and enjoying the status that knowledge brings — while the knowing never reaches remembrance of the Giver.",
+   "seeds": {
+    "child": "You won a sticker for reciting the Mool Mantar fastest in class. Now at home you race through it so quickly that you don't hear a single word.",
+    "teen": "You're the go-to person in your class for Gurbani quiz answers and you love the reputation. At home you never sit quietly with any of the words.",
+    "young": "You are paid to proofread Gurbani translations for a website, twenty pages a day, and you realise no line has touched you in months.",
+    "adult": "For fifteen years you have taught Punjabi and Gurbani at the weekend school. Tonight your daughter asks what today's line means to you, and all you can give her is the grammar."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Do not turn 'panddit' into a caste or community insult; the critique is of reading for Maya by anyone, including Sikh teachers and scholars. Do not condemn study — the Guru's Word is meant to be read and reflected on. Do not use the noose of death or 'sajaae' to frighten. Do not read 'poorab likhiaa' as fixed fate.",
+   "distinctFrom": "Read with 9ML (the second salok: serving the Guru brings self-recognition and practised truth) and pauri 2NL (Guru Ram Das Ji: all beg at the One door). L3A is reading without remembering; 9ML is practising what is read; 2NL reminds that scholar and unlettered alike ask from the same door. F07 judged a raag by the love of Truth it carries; L3A applies the same test to scholarship."
+  }
+ ]
+}

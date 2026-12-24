@@ -1,0 +1,120 @@
+{
+ "group": "group.MSF",
+ "read": "Guru Arjan Dev Ji, Maajh, a contemplative testimony in four stanzas. Stanza 1: the unstruck melody resounds in effortless peace; through the Shabad there is bliss and constant play; in the cave of sahaj (intuitive poise) I sit in deep absorption on an exalted seat. Stanza 2: after wandering through other homes I have come back to my own home; I have found what I was seeking; I am satisfied and fulfilled, O saints — the Guru has shown me the Fearless Lord. Stanza 3: He Himself is the king and Himself the people; Himself detached and Himself the enjoyer; He sits on the throne as the true judge and every cry and complaint is ended. Stanza 4: as I have seen, so I have spoken; only one who knows this secret tastes its sweetness; light has merged into light and peace is found — Nanak sees the One spread everywhere.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.gurugranthdarpan.net/0097.html"
+ ],
+ "insights": [
+  {
+   "id": "MSF.1",
+   "insight": "After wandering through other homes, one comes home to one's own house and finds exactly what was sought; the Guru reveals the Fearless One and the seeker is satisfied.",
+   "evidence": [
+    "sg.97.XCVL",
+    "sg.97.H5RY",
+    "sg.97.2V9F"
+   ],
+   "misunderstanding": "That the shabad dismisses travel, learning or seeking as such.",
+   "change": "A person notices restless spiritual 'shopping' and gives attention to the home within.",
+   "lesson": "maajh.MSF"
+  },
+  {
+   "id": "MSF.2",
+   "insight": "Inner poise is pictured as unstruck music, Shabad's delight and a high seat in the cave of sahaj — rest rather than effort.",
+   "evidence": [
+    "sg.97.8VDM",
+    "sg.97.P5TT",
+    "sg.97.Q1YY"
+   ],
+   "misunderstanding": "Reading the cave literally as withdrawal from the world, or as a technique to produce sounds.",
+   "change": "Stillness is valued as a gift to receive, not a performance.",
+   "lesson": "maajh.MSF"
+  },
+  {
+   "id": "MSF.3",
+   "insight": "The One is king and people, detached and enjoyer, the true judge in whose court every cry ends; the Guru testifies 'as I have seen, so I have said' and light merges in light.",
+   "evidence": [
+    "sg.97.B3DQ",
+    "sg.97.YTMU",
+    "sg.97.6ZGV",
+    "sg.97.TN5C",
+    "sg.97.B17P",
+    "sg.97.YPNW"
+   ],
+   "misunderstanding": "That the testimony can be acquired by argument alone.",
+   "change": "A person listens to the Guru's witness as testimony to be tasted, not only debated.",
+   "lesson": "maajh.MSF"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.97.DXX8",
+   "to": "sg.97.DXX8",
+   "role": "heading",
+   "lesson": "maajh.MSF",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.97.8VDM",
+   "to": "sg.97.2V9F",
+   "role": "focus",
+   "lesson": "maajh.MSF",
+   "why": "Stanzas 1–2: unstruck music and the cave of sahaj (MSF.2), then home again, found what was sought, satisfied as the Guru showed the Fearless One (MSF.1) — the testimony of arrival."
+  },
+  {
+   "from": "sg.97.B3DQ",
+   "to": "sg.97.6ZGV",
+   "role": "context",
+   "lesson": "maajh.MSF",
+   "why": "Stanza 3: the One as king and people, detached and enjoyer, true judge ending every cry (MSF.3)."
+  },
+  {
+   "from": "sg.97.TN5C",
+   "to": "sg.97.YPNW",
+   "role": "support",
+   "lesson": "maajh.MSF",
+   "why": "Stanza 4: 'as I have seen, so I have said', taste for the one who knows the secret, light in light (MSF.3) — keeps the lesson contemplative."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.MSF",
+   "origins": [
+    "maajh.MSF"
+   ],
+   "focus": [
+    [
+     "sg.97.8VDM",
+     "sg.97.P5TT",
+     "sg.97.Q1YY",
+     "sg.97.XCVL",
+     "sg.97.H5RY",
+     "sg.97.2V9F"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji testifies from arrival rather than from search: home again in his own house, satisfied and fulfilled, resting in the cave of sahaj while the Shabad plays — inviting a person to notice and trust moments of inner enough instead of rushing to fill them.",
+   "tension": "Being unable to rest even when nothing is missing: filling every quiet moment and suspecting that what one wants is always somewhere else.",
+   "seeds": {
+    "child": "After a loud birthday party with a bouncy castle and three games, you find yourself sitting alone on the stairs, listening to the house go quiet, and liking it more than the party.",
+    "teen": "On the long drive home from a tournament everyone else in the car is asleep. You take your earphones out and watch the dark fields go by, and for once you don't want anything.",
+    "young": "You have a free Sunday with nothing planned. Within ten minutes you feel guilty and open five apps looking for something to fill it.",
+    "adult": "After the busiest year your restaurant has had, you take a week off and fill it with trip after trip. Back from the third, you notice the deepest peace came sitting alone in the gurdwara hall at dawn, before the cleaners arrived."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "notice",
+    "young": "let go",
+    "adult": "notice"
+   },
+   "avoid": "Keep the passage contemplative: do not reduce it to a rule against travel, hobbies or learning, or to productivity advice. Do not present the 'unstruck melody' or the 'cave' as techniques that guarantee experiences, or as withdrawal from family and work. The Guru's testimony is to be respected as witness, not copied as a claim.",
+   "distinctFrom": "MRB (two before) is longing for the Guru; HRV (before) praises the shared Father; MSF is the contemplative state of arrival — satisfaction, sahaj and the Guru's testimony. ZK5 (two after) tells the search itself: scholarship, ritual and austerity bringing no peace until the saint is met; keep MSF on rest and enough, ZK5 on the failure of outward methods. 9MM (next) is the bride adorned by the Beloved's love."
+  }
+ ]
+}

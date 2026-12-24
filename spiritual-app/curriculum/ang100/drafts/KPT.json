@@ -1,0 +1,136 @@
+{
+ "group": "group.KPT",
+ "read": "Guru Nanak Dev Ji uses the image of intoxication. The Giver has handed out the pellet of falsehood; drunk on it, people forget death and make merry for four days, while those who stay sober have found truth and a place at the Lord’s door. The rahao: Nanak, know the True One as true; serving Him brings peace and one goes to His court with honour. Stanza 2 offers another drink: the wine of truth made without molasses, with the true Name in it; I am a sacrifice to those who hear and speak it; the mind is truly elated only when it finds a place in the Lord’s mansion. Stanza 3: let the Name be the bathing water and good deeds and truth the fragrance of the body; then the face shines; this one gift surpasses lakhs of gifts; tell your sorrows to the One with whom happiness rests. Stanza 4: why forget the One who owns our soul and breath? Without Him all we wear and eat is impure; all other talk is false; what pleases You is accepted.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16",
+  "https://www.gurugranthdarpan.net/0015.html",
+  "https://www.gurugranthdarpan.net/0016.html"
+ ],
+ "insights": [
+  {
+   "id": "KPT.1",
+   "insight": "The intoxication of falsehood lets people forget death and revel for a few days; those who stay sober find truth and a place at the Lord’s door.",
+   "evidence": [
+    "sg.15.KR2R",
+    "sg.15.GJ0W",
+    "sg.15.9PHL"
+   ],
+   "misunderstanding": "Since the Giver handed out the falsehood, no one is responsible for it; or all joy is false.",
+   "change": "Notice what one reaches for in order to forget mortality or sorrow.",
+   "lesson": "siree.5"
+  },
+  {
+   "id": "KPT.2",
+   "insight": "Rahao: know the True One as true; serving Him brings peace and honour in His presence.",
+   "evidence": [
+    "sg.15.GK8P",
+    "sg.15.71N1"
+   ],
+   "misunderstanding": "Truth is an idea to agree with rather than a way of serving.",
+   "change": "Let recognising what lasts show up as service.",
+   "lesson": "siree.5"
+  },
+  {
+   "id": "KPT.3",
+   "insight": "There is a truer elation: the wine of truth with the Name in it, heard and spoken in company, which gives the mind a place in the Lord’s mansion.",
+   "evidence": [
+    "sg.15.ZVZE",
+    "sg.16.BDUG",
+    "sg.16.0K0T"
+   ],
+   "misunderstanding": "Spiritual life means joyless sobriety.",
+   "change": "Seek a joy that does not require forgetting.",
+   "lesson": "siree.5"
+  },
+  {
+   "id": "KPT.4",
+   "insight": "Bathed in the Name and perfumed by good deeds the face shines; this one gift outweighs lakhs; take sorrows to the One with whom peace rests.",
+   "evidence": [
+    "sg.16.LV2F",
+    "sg.16.77N7",
+    "sg.16.WWCP"
+   ],
+   "misunderstanding": "Turning to the Name makes sorrow disappear.",
+   "change": "Bring sorrow to the One in prayer instead of numbing it.",
+   "lesson": "siree.5"
+  },
+  {
+   "id": "KPT.5",
+   "insight": "Why forget the One to whom soul and breath belong? Without Him even food and clothing lose their purity and other talk is false.",
+   "evidence": [
+    "sg.16.HL02",
+    "sg.16.RQE4",
+    "sg.16.X0FU"
+   ],
+   "misunderstanding": "Food and clothing are impure in themselves.",
+   "change": "Remember whose breath one is breathing in the ordinary acts of eating and dressing.",
+   "lesson": "siree.5"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.15.6L29",
+   "to": "sg.15.6L29",
+   "role": "heading",
+   "lesson": "siree.5",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.15.KR2R",
+   "to": "sg.15.71N1",
+   "role": "focus",
+   "lesson": "siree.5",
+   "why": "The pellet of falsehood, forgetting death for four days, the sober who find truth, and the rahao on serving the True One."
+  },
+  {
+   "from": "sg.15.ZVZE",
+   "to": "sg.16.0K0T",
+   "role": "support",
+   "lesson": "siree.5",
+   "why": "The counter-image of truth’s wine with the Name in it and the mind’s true elation."
+  },
+  {
+   "from": "sg.16.LV2F",
+   "to": "sg.16.WWCP",
+   "role": "support",
+   "lesson": "siree.5",
+   "why": "Bathing in the Name, the one gift above lakhs, and taking sorrow to the One with whom peace rests."
+  },
+  {
+   "from": "sg.16.HL02",
+   "to": "sg.16.X0FU",
+   "role": "support",
+   "lesson": "siree.5",
+   "why": "Why forget the owner of breath; without Him eating and wearing lose purity; closing on what pleases the One."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.5",
+   "origins": [
+    "siree.5"
+   ],
+   "focus": [
+    [
+     "sg.15.KR2R",
+     "sg.15.GJ0W",
+     "sg.15.9PHL",
+     "sg.15.GK8P",
+     "sg.15.71N1"
+    ]
+   ],
+   "teaching": "It asks a person to notice the “intoxication” they use to forget death and sorrow, and to seek instead the elation of the true Name, heard, spoken and brought with one’s sorrows to the One with whom peace rests.",
+   "tension": "When life is heavy we reach for whatever lets us forget for a while, and the brief high becomes the way we cope.",
+   "seeds": {
+    "child": "Boy, 10. You lose the football final and want to watch cartoons until bedtime so you don’t have to think about the missed penalty. Dad asks if you’d sit with him for Rehras first. [Decision · prioritise: cartoons or Rehras first]",
+    "teen": "Girl, 16. After a brutal exam week the Friday plan is a party where everyone means to “get wrecked and forget it all”. A friend who stopped going says she’s heading to the late kirtan instead and asks if you’ll come. [Decision · act: the party or the kirtan]",
+    "young": "Man, 27. Every stressful workday ends with a “little treat” basket in a shopping app and parcels pile up in the hallway. Tonight, after a hard call with your mum, the basket is open again. [Decision · stop: what to do with the open basket tonight]",
+    "adult": "Woman, 44. Your evenings have drifted into cricket-betting apps “just for fun”; for a few overs the worry about the shop’s debts disappears. Your daughter asks why you never sit with her for the evening paath any more. [Decision · notice: what the app is numbing, and where to take it instead]"
+   },
+   "avoid": "“Amal galolaa” and “sofee” are images: do not turn the lesson into shame about drink or drugs, or diagnose addiction; the falsehood can be any escape. Do not read “ditaa devanahaar” as excusing falsehood or blaming the One. Joy is not suspect: the shabad offers a truer elation. “Matee maran visaariaa” invites perspective, not fear of death. Do not promise that turning to the Name removes sorrow; it changes where sorrow is taken.",
+   "distinctFrom": "4ZR fears allure making us forget; 9YX is about counted days and craving “more”; KPT is about deliberate escape, the high we use to forget death and sorrow, and offers a counter-intoxication. STK’s pleasures crowd out the Name; KPT’s falsehood numbs."
+  }
+ ]
+}

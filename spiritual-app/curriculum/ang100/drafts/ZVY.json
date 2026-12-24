@@ -1,0 +1,136 @@
+{
+ "group": "group.ZVY",
+ "read": "Guru Amardas Ji begins: the merchandise is found within one’s own home; everything is within; cherish the Name moment by moment, as the Guru-facing rare one does; the treasure of the Name is inexhaustible and comes by great fortune. The rahao: my mind, give up slander, ego and arrogance; always meditate on the Lord, the One Creator, through the Guru. Stanza 2: the faces of the Guru-facing shine, reflecting on the Guru’s Word; meditating on the Lord in the heart they find peace here and hereafter; within their own home they have found the Lord’s mansion. Stanza 3: those who turn their faces from the True Guru are disgraced; day and night they earn pain, death’s net always watching for them; even in dreams they see no peace, burnt by great anxiety. Stanza 4: the One is the Giver of all and forgives; nothing can be said, He gives to whom He pleases; Nanak, through the Guru it is received; He Himself knows.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=29",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=30",
+  "https://www.gurugranthdarpan.net/0029.html",
+  "https://www.gurugranthdarpan.net/0030.html"
+ ],
+ "insights": [
+  {
+   "id": "ZVY.1",
+   "insight": "Rahao: give up slander together with ego and arrogance; they belong together, and remembrance of the One replaces them.",
+   "evidence": [
+    "sg.29.5KW2",
+    "sg.30.9PYC"
+   ],
+   "misunderstanding": "Asking for help about someone’s behaviour is always speaking ill of them.",
+   "change": "Notice the urge to diminish others and what it protects in oneself.",
+   "lesson": "siree.42"
+  },
+  {
+   "id": "ZVY.2",
+   "insight": "The merchandise is already within one’s own home; the treasure is inexhaustible, so there is no need to build oneself up by tearing others down.",
+   "evidence": [
+    "sg.29.GDTQ",
+    "sg.29.W5TZ",
+    "sg.29.5AB5"
+   ],
+   "misunderstanding": "The treasure must be found outside oneself or won from others.",
+   "change": "Look within rather than at others’ faults.",
+   "lesson": "siree.42"
+  },
+  {
+   "id": "ZVY.3",
+   "insight": "The Guru-facing find the mansion within their own home and peace here and hereafter.",
+   "evidence": [
+    "sg.30.VSR4",
+    "sg.30.1E8L",
+    "sg.30.XHE7"
+   ],
+   "misunderstanding": "Peace is postponed to an afterlife.",
+   "change": "Seek peace here, in one’s own heart.",
+   "lesson": "siree.42"
+  },
+  {
+   "id": "ZVY.4",
+   "insight": "Turned away from the Guru, anxiety burns even one’s dreams.",
+   "evidence": [
+    "sg.30.XQJN",
+    "sg.30.9JNG",
+    "sg.30.7YJP"
+   ],
+   "misunderstanding": "Blackened foreheads and death’s net are threats.",
+   "change": "Notice how restless a mind becomes when it lives on others’ faults.",
+   "lesson": "siree.42"
+  },
+  {
+   "id": "ZVY.5",
+   "insight": "One Giver gives to all and forgives; how He gives cannot be explained.",
+   "evidence": [
+    "sg.30.NJN2",
+    "sg.30.RFMZ",
+    "sg.30.GB8K"
+   ],
+   "misunderstanding": "We can judge who deserves the gift.",
+   "change": "Leave the verdict on others to the Giver.",
+   "lesson": "siree.42"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.29.8QG6",
+   "to": "sg.29.8QG6",
+   "role": "heading",
+   "lesson": "siree.42",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.29.GDTQ",
+   "to": "sg.30.9PYC",
+   "role": "focus",
+   "lesson": "siree.42",
+   "why": "The merchandise within one’s own home and the inexhaustible treasure, then the rahao: give up slander, ego and arrogance and remember the One."
+  },
+  {
+   "from": "sg.30.VSR4",
+   "to": "sg.30.XHE7",
+   "role": "support",
+   "lesson": "siree.42",
+   "why": "Bright faces through the Word; peace here and hereafter; the mansion found at home."
+  },
+  {
+   "from": "sg.30.XQJN",
+   "to": "sg.30.7YJP",
+   "role": "support",
+   "lesson": "siree.42",
+   "why": "Turning from the Guru: pain, death’s net and anxiety that burns even dreams (glossed without threat)."
+  },
+  {
+   "from": "sg.30.NJN2",
+   "to": "sg.30.GB8K",
+   "role": "support",
+   "lesson": "siree.42",
+   "why": "One Giver who forgives and gives as He pleases; received through the Guru."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.42",
+   "origins": [
+    "siree.42"
+   ],
+   "focus": [
+    [
+     "sg.29.GDTQ",
+     "sg.29.W5TZ",
+     "sg.29.5AB5",
+     "sg.29.5KW2",
+     "sg.30.9PYC"
+    ]
+   ],
+   "teaching": "It asks a person to drop slander along with the ego and arrogance that feed it, because the treasure they seek is already within their own home and there is nothing to gain by diminishing others.",
+   "tension": "Running others down makes us feel bigger for a moment and leaves us more anxious and empty.",
+   "seeds": {
+    "child": "Boy, 8. At lunch the game is listing everything weird about the new girl, and everyone is laughing. It’s your turn next. [Decision · stop: whether to add one]",
+    "teen": "Girl, 14. You know who runs the anonymous “rate the class” account and you have been sending in comments. Tonight’s post is about a girl who sits next to you in maths. [Decision · act: what she does about the account]",
+    "young": "Man, 29. Friday drinks with colleagues have become a ritual of picking the manager apart. You have noticed you feel worse every Saturday morning. [Decision · notice: what the ritual does to him, then decide about this Friday]",
+    "adult": "Woman, 61. The gurdwara volunteers’ group chat has turned into running commentary on a young family’s parenting. You have just typed something witty. [Decision · let go: the witty remark, and what to post instead]"
+   },
+   "avoid": "Distinguish nindaa (slander, running others down) from honest concern, asking for help or reporting harm; the old lesson’s misconception is a useful caution. Blackened foreheads and death’s net are period imagery; do not use them as threats. Do not make the lesson about tone or politeness only; the root is ego.",
+   "distinctFrom": "STK confesses vices and ties honour to speech; ZVY is specifically about slander and the ego it feeds, answered by the treasure already within. 412 is about falsehood repeated; ZVY is about diminishing others. KWS and 4H1 find the jewel within; ZVY connects that to dropping slander."
+  }
+ ]
+}

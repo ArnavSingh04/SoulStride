@@ -1,0 +1,141 @@
+{
+ "group": "group.54A",
+ "read": "Guru Amardas Ji begins: dear Lord, You are the truest of the true, and everything is in Your power; countless beings wander thirsting, without meeting the Guru; when the Lord forgives, the body is at peace forever; by the Guru’s grace I serve the deep, profound True One. The rahao: my mind, dyed in the Name there is peace; through the Guru’s teaching praise the Name; there is no other. Stanza 2: Dharam Raaj, the righteous judge, has the command to sit and judge truly; the souls caught in love of another are under his rule; but those spiritually awake, meditating on the One, the treasure of virtues, are served by Dharam Raaj himself; blessed is the Lord who adorns them. Stanza 3: one who rids the mind of its vices loses attachment and pride; recognising the all-pervading Self, one merges with ease in the Name; without the True Guru there is no liberation and the self-willed wander like the insane; not recognising the Word, they only talk and are absorbed in poison. Stanza 4: everything is He Himself; there is no other; we speak as He makes us speak; for the Guru-facing the Word is God, and through the Word union happens; Nanak, cherish the Name, serving which there is peace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=38",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=39",
+  "https://www.gurugranthdarpan.net/0038.html",
+  "https://www.gurugranthdarpan.net/0039.html"
+ ],
+ "insights": [
+  {
+   "id": "54A.1",
+   "insight": "The righteous judge rules over those in divided love, yet himself serves those absorbed in the One: the reckoning we fear loses its grip on a life given to the Name.",
+   "evidence": [
+    "sg.38.YEAV",
+    "sg.38.K9DC",
+    "sg.38.13MZ",
+    "sg.39.B2S5"
+   ],
+   "misunderstanding": "A person others serve has a reason to feel superior; or devotion is driven by fear of judgement.",
+   "change": "Let love of the Name, not fear of being judged, be the reason for practice.",
+   "lesson": "siree.63"
+  },
+  {
+   "id": "54A.2",
+   "insight": "Rahao: dyed in the Name there is peace; praise the Name, there is no other.",
+   "evidence": [
+    "sg.38.H92C",
+    "sg.38.TMWA"
+   ],
+   "misunderstanding": "Peace comes from passing every test.",
+   "change": "Seek peace in the Name rather than in a clean record.",
+   "lesson": "siree.63"
+  },
+  {
+   "id": "54A.3",
+   "insight": "Countless beings wander thirsting without the Guru; the Lord’s forgiveness brings lasting peace.",
+   "evidence": [
+    "sg.38.FSEL",
+    "sg.38.JZE0",
+    "sg.38.9XAS",
+    "sg.38.9QKX"
+   ],
+   "misunderstanding": "Forgiveness must be earned in full.",
+   "change": "Receive forgiveness and serve from it.",
+   "lesson": "siree.63"
+  },
+  {
+   "id": "54A.4",
+   "insight": "The mind rids itself of its vices through recognising the Self within; mere talk without the Word stays in poison.",
+   "evidence": [
+    "sg.39.Z7XD",
+    "sg.39.X4MP",
+    "sg.39.8DFB",
+    "sg.39.CBR7"
+   ],
+   "misunderstanding": "Talking about the Self is recognising it.",
+   "change": "Let go of one vice rather than discussing it.",
+   "lesson": "siree.63"
+  },
+  {
+   "id": "54A.5",
+   "insight": "We speak as He makes us speak; for the Guru-facing the Word is God.",
+   "evidence": [
+    "sg.39.ZR1X",
+    "sg.39.P7E2",
+    "sg.39.AEFP",
+    "sg.39.4AJ7"
+   ],
+   "misunderstanding": "Speech is wholly self-made.",
+   "change": "Speak with the humility of one who is prompted.",
+   "lesson": "siree.63"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.38.2SGE",
+   "to": "sg.38.2SGE",
+   "role": "heading",
+   "lesson": "siree.63",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.38.FSEL",
+   "to": "sg.38.9QKX",
+   "role": "support",
+   "lesson": "siree.63",
+   "why": "All in the Lord’s power; beings thirsting without the Guru; forgiveness brings peace."
+  },
+  {
+   "from": "sg.38.H92C",
+   "to": "sg.39.B2S5",
+   "role": "focus",
+   "lesson": "siree.63",
+   "why": "Rahao: peace in the Name, no other; then Dharam Raaj who judges divided souls yet serves those absorbed in the One."
+  },
+  {
+   "from": "sg.39.Z7XD",
+   "to": "sg.39.CBR7",
+   "role": "support",
+   "lesson": "siree.63",
+   "why": "Ridding the mind of vices; the Self recognised; mere talk absorbed in poison."
+  },
+  {
+   "from": "sg.39.ZR1X",
+   "to": "sg.39.4AJ7",
+   "role": "support",
+   "lesson": "siree.63",
+   "why": "All is He; we speak as He prompts; the Word is God for the Guru-facing."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.63",
+   "origins": [
+    "siree.63"
+   ],
+   "focus": [
+    [
+     "sg.38.H92C",
+     "sg.38.TMWA",
+     "sg.38.YEAV",
+     "sg.38.K9DC",
+     "sg.38.13MZ",
+     "sg.39.B2S5"
+    ]
+   ],
+   "teaching": "It asks a person who lives under the shadow of judgement, divine or human, to let love of the Name replace fear of the verdict, since the very judge serves those absorbed in the One, and to receive this as grace, never as a ground for superiority.",
+   "tension": "Fear of being judged can make devotion anxious bookkeeping, while those absorbed in the Name live without that dread.",
+   "seeds": {
+    "child": "Boy, 10. You have started saying “Waheguru” a hundred times each night because you are scared of what happens to “bad people”. Tonight you are too tired to finish and lie awake worrying. [Decision · interpret: why he prays, and what to do tonight]",
+    "teen": "Girl, 15. Every night you check yourself against a list of “sins” you found online and feel constantly judged. Your friend asks if you ever enjoy praying. [Decision · let go: the nightly checklist]",
+    "young": "Man, 28. Work is all performance metrics, and you have started treating your spiritual life the same way, sure that God is grading you too. [Decision · notice: where the fear comes from, and what love would change]",
+    "adult": "Woman, 62. All your life your devotion has been driven by dread of the final reckoning. Your son asks why you always speak of God as a judge. [Decision · interpret: how to answer him honestly]"
+   },
+   "avoid": "Dharam Raaj is imagery from the period, not a figure to fear or a literal court; do not use him to frighten. Do not imply that devotees are superior or above accountability (the old misconception). “Dusatt aatamaa” must not become a verdict on any person. Avoid scrupulosity: never encourage sin checklists or scoring.",
+   "distinctFrom": "AD1 meets fear of an angry Master with belonging; CWQ replaces fear with awe; 54A addresses fear of judgement and the reversal in which the judge serves the devoted. P3F is about denying before the All-seeing; 54A about living in dread of the verdict."
+  }
+ ]
+}

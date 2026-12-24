@@ -1,0 +1,163 @@
+{
+ "group": "group.9YX",
+ "read": "Guru Nanak Dev Ji begins with accounting: our speaking, eating, walking, hearing, seeing and even our breaths are within a measure; why go and ask a pandit? The rahao addresses “Baabaa”: the play of maya is a deception; the blind one has forgotten the Name and ends with neither this world nor the next. Stanza 2 traces life and death: whoever is born is consumed here; where the account is explained no one goes along; the mourners carry only bundles of straw. Stanza 3: everyone says “more, more”, no one says “less”; no one has found Your worth and no one becomes great by talking; You alone are the true Master among countless beings and worlds. The last stanza turns sharply: Nanak seeks the company of the lowest of the low by caste, the lowliest of all, and asks why compete with the great; where the lowly are cared for, there rests Your gracious glance.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+  "https://www.gurugranthdarpan.net/0015.html"
+ ],
+ "insights": [
+  {
+   "id": "9YX.1",
+   "insight": "Every word, bite, step, sight and breath is already within a measure; finitude is plain enough that no scholar is needed to confirm it.",
+   "evidence": [
+    "sg.15.E1AC",
+    "sg.15.J72A",
+    "sg.15.Q6E1"
+   ],
+   "misunderstanding": "“Lekhai” is a divine surveillance ledger, or a fatalism in which nothing we do matters.",
+   "change": "Treat the hours and breaths one has as finite and worth spending deliberately.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.2",
+   "insight": "Rahao: maya’s play deceives; blinded, one forgets the Name and is left with neither this nor that.",
+   "evidence": [
+    "sg.15.VULP",
+    "sg.15.2JP8"
+   ],
+   "misunderstanding": "The world is evil and must be renounced.",
+   "change": "Notice when a pursuit is costing both the thing itself and the remembrance of the One.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.3",
+   "insight": "Nothing goes along to the reckoning and the mourners carry only straw; meanwhile everyone asks for “more” and no one for “less”.",
+   "evidence": [
+    "sg.15.C9TN",
+    "sg.15.ZTBF",
+    "sg.15.YG3A",
+    "sg.15.VXLH"
+   ],
+   "misunderstanding": "The imagery is there to frighten people about death.",
+   "change": "Question “more” as the default goal and ask what enough would look like.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.4",
+   "insight": "No one can measure the One’s worth and talk makes no one great; only the One is the true Master, so human rank is no prize to compete for.",
+   "evidence": [
+    "sg.15.4BJV",
+    "sg.15.ZZ8J"
+   ],
+   "misunderstanding": "Some people’s greatness rivals the One’s.",
+   "change": "Let go of competing for the company or approval of the powerful.",
+   "lesson": "siree.3.lowly"
+  },
+  {
+   "id": "9YX.5",
+   "insight": "Nanak chooses the company of those placed lowest by caste and society, refuses rivalry with the great, and locates the One’s grace where the lowly are cared for.",
+   "evidence": [
+    "sg.15.RFV7",
+    "sg.15.GLEZ",
+    "sg.15.PY7S"
+   ],
+   "misunderstanding": "Poverty or low status is romantic, or care for the lowly is a charity display that earns merit.",
+   "change": "Notice whom one seeks to be seen with, and give real care to people others overlook.",
+   "lesson": "siree.3.lowly"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.15.260S",
+   "to": "sg.15.260S",
+   "role": "heading",
+   "lesson": "siree.3",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.15.E1AC",
+   "to": "sg.15.2JP8",
+   "role": "focus",
+   "lesson": "siree.3",
+   "why": "Speech, food, steps, sight and breath all measured, then the rahao on maya’s deception leaving one with neither world."
+  },
+  {
+   "from": "sg.15.C9TN",
+   "to": "sg.15.YG3A",
+   "role": "support",
+   "lesson": "siree.3",
+   "why": "Birth, death and the reckoning where no one goes along; mourners with straw bundles show the helplessness of what we gathered."
+  },
+  {
+   "from": "sg.15.VXLH",
+   "to": "sg.15.VXLH",
+   "role": "support",
+   "lesson": "siree.3",
+   "why": "“Everyone asks for more” names the craving that drives the deception."
+  },
+  {
+   "from": "sg.15.4BJV",
+   "to": "sg.15.ZZ8J",
+   "role": "support",
+   "lesson": "siree.3.lowly",
+   "why": "No one measures the One’s worth or grows great by talk; only the One is Master. This bridges into refusing rivalry with the great."
+  },
+  {
+   "from": "sg.15.RFV7",
+   "to": "sg.15.PY7S",
+   "role": "focus",
+   "lesson": "siree.3.lowly",
+   "why": "Nanak’s chosen company with the lowest, “why compete with the great”, and grace resting where the lowly are cared for."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.3",
+   "origins": [
+    "siree.3",
+    "siree.3.beside"
+   ],
+   "focus": [
+    [
+     "sg.15.E1AC",
+     "sg.15.J72A",
+     "sg.15.Q6E1",
+     "sg.15.VULP",
+     "sg.15.2JP8"
+    ]
+   ],
+   "teaching": "It asks a person to see that every word, bite and breath is already counted, and that chasing “more” inside maya’s dazzle can leave us with neither the thing nor the Name.",
+   "tension": "We live as if time were unlimited and more were always better, while the counted days pass.",
+   "seeds": {
+    "child": "Girl, 8. At the school fair you spend every token on the lucky dip, trying again and again for the giant teddy, and run out before the face-painting you actually wanted. [Decision · prioritise: what the last tokens are for]",
+    "teen": "Boy, 14. Your phone’s weekly report says you averaged seven hours a day on screen. You scroll back through what filled those hours and can barely remember any of it. [Decision · notice: what the hours went on, and one change]",
+    "young": "Woman, 27. Your manager keeps offering paid weekend overtime and you keep saying yes, saving towards a number that moves every time you get close. Your sister’s engagement dinner is this Saturday. [Decision · prioritise: Saturday’s overtime or the dinner]",
+    "adult": "Man, 52. At 52 a financial planner asks, “How much would be enough?” and you cannot answer; your plan keeps adding a bigger house, a second car and a bigger cushion. [Decision · interpret: what enough means for his plan]"
+   },
+   "avoid": "Do not turn “lekhai” into a surveillance or punishment ledger, nor into fatalism. “Maaiaa rachanaa dhohu” is not a call to renounce work, family or possessions. Treat the reckoning and the mourners as contemplative imagery, never as a fear tactic about death or a comment on how anyone grieves. Keep the light, sharp touch of “must I ask a pandit?”: finitude is obvious to anyone.",
+   "distinctFrom": "4ZR asks whether allure makes us forget; 9YX names the counted life and the craving for “more”. UN2 turns “account” into what we should write: the Name. KPT’s intoxication also forgets death, but centres on escape rather than accumulation."
+  },
+  {
+   "id": "siree.3.lowly",
+   "origins": [],
+   "focus": [
+    [
+     "sg.15.RFV7",
+     "sg.15.GLEZ",
+     "sg.15.PY7S"
+    ]
+   ],
+   "teaching": "It asks a person to stand where Guru Nanak chose to stand, beside those pushed lowest, rather than competing for a place among the great, because the One’s gracious gaze rests where the lowly are cared for.",
+   "tension": "The pull to be seen with the important and successful, and how easy it is to overlook people placed at the bottom.",
+   "seeds": {
+    "child": "Boy, 10. On the class trip everyone races for the back seats; the boy who gets travel-sick always ends up alone at the front. Your best friend is saving you a seat at the back. [Decision · act: where to sit on the coach]",
+    "teen": "Girl, 16. At your first weekend job in a café the staff party seats managers and front-of-house together while the kitchen porter, who speaks little English, eats out the back. Your shift manager waves you over to their table. [Decision · act: which table to join]",
+    "young": "Man, 24. On your graduate scheme colleagues jostle for the director’s projects. You’ve been asked to organise the team’s year-end lunch and notice the agency cleaners who come in at six are not on anyone’s list. [Decision · act: who goes on the lunch list]",
+    "adult": "Woman, 49. You run a small packing business. This year’s spare budget can buy a showcase stand at the industry expo to impress big clients, or a long-promised sick-pay scheme for the casual night-shift packers. [Decision · prioritise: the expo stand or the sick-pay scheme]"
+   },
+   "avoid": "Do not romanticise poverty, caste or low status, or use people at the bottom as props for someone’s virtue. “Neech jaat” names a hierarchy Guru Nanak repudiates by siding with those it crushes; never repeat it as a label. Do not make the great into villains: “vaddiaa siau kiaa rees” rejects rivalry, not every relationship with people of influence. Avoid saviour narratives and any promise of reward; “samaaleean” is cherishing care, and the grace is the One’s.",
+   "distinctFrom": "The first 9YX lesson is about counted life and “more”; this one is the closing turn towards the lowly. UN2 and 412 contrast titles and fame with the Name; this lesson is the range’s clearest statement of where grace rests socially and whose company to seek."
+  }
+ ]
+}

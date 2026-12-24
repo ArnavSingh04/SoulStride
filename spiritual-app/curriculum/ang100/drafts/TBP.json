@@ -1,0 +1,134 @@
+{
+ "group": "group.TBP",
+ "read": "Guru Nanak Dev Ji says the fire of doubt is not put out by wandering through foreign lands; if the inner filth is not removed, both such a life and its religious garb are cursed; devotion comes in no other way than through the True Guru’s teaching. The rahao: mind, facing the Guru, put out the fire; when the Guru’s words dwell in the mind, ego and craving are subdued. Stanza 2: the mind is a priceless jewel and the Lord’s Name brings it honour; in true company the Lord is found and the Guru-facing fix their love on Him; self-importance goes and peace comes, as water mingles with water. Stanza 3: whoever does not remember the Name keeps coming and going through faults; whoever has not met the True Guru is consumed in the terrifying ocean; this priceless jewel of a life is traded away for a shell. Stanza 4: those who taste the True Guru become whole and wise; meeting the Guru they cross the ocean and are accepted with honour; Nanak, their faces are radiant and the music of the Word wells up.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+  "https://www.gurugranthdarpan.net/0022.html"
+ ],
+ "insights": [
+  {
+   "id": "TBP.1",
+   "insight": "Wandering through distant lands, or changing one’s outward garb, does not quench the inner fire; the stain travels with us.",
+   "evidence": [
+    "sg.22.7AQH",
+    "sg.22.JBF5"
+   ],
+   "misunderstanding": "A change of place or appearance is enough to settle the mind.",
+   "change": "Stop expecting the next move to fix what is inside.",
+   "lesson": "siree.22"
+  },
+  {
+   "id": "TBP.2",
+   "insight": "Rahao: the fire goes out when the Guru’s words settle in the mind and subdue ego and craving; devotion comes through the Guru’s teaching.",
+   "evidence": [
+    "sg.22.5YYH",
+    "sg.22.YJJV",
+    "sg.22.D8ZW"
+   ],
+   "misunderstanding": "Devotion is a matter of effort or location alone.",
+   "change": "Let one teaching settle deeply instead of seeking a new setting.",
+   "lesson": "siree.22"
+  },
+  {
+   "id": "TBP.3",
+   "insight": "The mind is a priceless jewel; in true company self-importance dissolves like water mingling with water.",
+   "evidence": [
+    "sg.22.YQT5",
+    "sg.22.6YSE",
+    "sg.22.L04A"
+   ],
+   "misunderstanding": "Losing self-importance means losing oneself.",
+   "change": "Seek company in which one can relax the need to stand out.",
+   "lesson": "siree.22"
+  },
+  {
+   "id": "TBP.4",
+   "insight": "Forgetting the Name, a life worth more than a jewel is traded for a shell.",
+   "evidence": [
+    "sg.22.R5JW",
+    "sg.22.2DZD",
+    "sg.22.CS5G"
+   ],
+   "misunderstanding": "This is a threat about rebirth.",
+   "change": "Weigh what one’s restlessness is trading away.",
+   "lesson": "siree.22"
+  },
+  {
+   "id": "TBP.5",
+   "insight": "Meeting the Guru makes one whole and wise; faces become radiant as the Word resounds.",
+   "evidence": [
+    "sg.22.917S",
+    "sg.22.UJFZ",
+    "sg.22.UV9S"
+   ],
+   "misunderstanding": "Radiance is outward appearance.",
+   "change": "Look for a different kind of brightness in people at peace.",
+   "lesson": "siree.22"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.22.5LAQ",
+   "to": "sg.22.5LAQ",
+   "role": "heading",
+   "lesson": "siree.22",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.22.7AQH",
+   "to": "sg.22.D8ZW",
+   "role": "focus",
+   "lesson": "siree.22",
+   "why": "Wandering lands and wearing garb cannot quench the inner fire; devotion through the Guru’s teaching; the rahao on the Guru’s words subduing ego and craving."
+  },
+  {
+   "from": "sg.22.YQT5",
+   "to": "sg.22.L04A",
+   "role": "support",
+   "lesson": "siree.22",
+   "why": "The priceless jewel of the mind; in true company self dissolves like water in water."
+  },
+  {
+   "from": "sg.22.R5JW",
+   "to": "sg.22.CS5G",
+   "role": "support",
+   "lesson": "siree.22",
+   "why": "Forgetting the Name, a jewel of a life traded for a shell."
+  },
+  {
+   "from": "sg.22.917S",
+   "to": "sg.22.UV9S",
+   "role": "support",
+   "lesson": "siree.22",
+   "why": "Those who taste the Guru cross with honour; radiant faces and the resounding Word."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.22",
+   "origins": [
+    "siree.22"
+   ],
+   "focus": [
+    [
+     "sg.22.7AQH",
+     "sg.22.JBF5",
+     "sg.22.5YYH",
+     "sg.22.YJJV",
+     "sg.22.D8ZW"
+    ]
+   ],
+   "teaching": "It asks a person to stop expecting a new place or a new outward identity to put out the fire within, and to let the Guru’s words settle in the mind until ego and craving lose their grip.",
+   "tension": "When we are restless or unhappy, moving somewhere new or becoming someone new looks like the cure, and the fire travels with us.",
+   "seeds": {
+    "child": "Girl, 9. After a fight with your friends you begged to move to the other table at lunch. A week later you are just as grumpy at the new table. [Decision · notice: the grumpiness came with her]",
+    "teen": "Boy, 17. You are planning a gap year abroad to “find yourself”. Your mum asks, gently, whether you are going towards something or running away from something. [Decision · interpret: going towards or away]",
+    "young": "Woman, 28. You have changed jobs every eight months, each time sure the next team will be better. On day three of the new job the same restless irritation is back. [Decision · notice: what came with her to the new job]",
+    "adult": "Man, 59. You have visited historic gurdwaras on three yatras this year and have hundreds of photos, yet on every trip you have snapped at your family over the itinerary. [Decision · prioritise: the itinerary or the people on the trip]"
+   },
+   "avoid": "Do not condemn travel, pilgrimage, moving home or migration, or religious dress as such; the shabad addresses wandering in doubt and garb without inner change. Do not frame restlessness or unhappiness as a diagnosis. The jewel-for-a-shell and the terrifying ocean are contemplative images, not threats.",
+   "distinctFrom": "KPT’s intoxication is an escape by numbing; TBP’s is escape by moving or changing appearance. KWS and 4H1 find the Guru in true company; TBP’s distinct point is that the inner fire is not geographical. NHE critiques adornment of devotion; TBP critiques garb and wandering."
+  }
+ ]
+}

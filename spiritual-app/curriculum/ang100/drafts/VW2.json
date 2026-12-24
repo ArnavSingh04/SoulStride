@@ -1,0 +1,95 @@
+{
+ "group": "group.VW2",
+ "read": "Pauri 5 of the Siree Raag Vaar, by Guru Ram Das Ji. Hari, You alone are within and without; You know every secret. Whatever is done, Hari knows — O my mind, remember Hari. The one who does wrong lives in fear, the righteous one blossoms. You Yourself are True and Your justice is true — why then should anyone be afraid? Nanak: those who recognise the True One merge in Truth. Follows the saloks DN7 and UTJ (Guru Amar Das Ji).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "VW2.1",
+   "insight": "The One within and without knows everything done; fear is the shadow that wrongdoing casts, while right living blossoms.",
+   "evidence": [
+    "sg.84.B3R1",
+    "sg.84.887Q",
+    "sg.84.VD38"
+   ],
+   "misunderstanding": "Turning the pauri into surveillance and threat: 'God is watching, be afraid'.",
+   "change": "A person notices that the fear they carry is tied to something hidden, and chooses openness.",
+   "lesson": "siree.VW2"
+  },
+  {
+   "id": "VW2.2",
+   "insight": "Because the One and His justice are true, there is no reason to fear; recognising the True One, one merges in Truth.",
+   "evidence": [
+    "sg.84.XHN4",
+    "sg.84.0NYD"
+   ],
+   "misunderstanding": "That true justice means people get what they deserve in this life.",
+   "change": "Fear of being unfairly judged loosens in trust of a just and knowing One.",
+   "lesson": "siree.VW2"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.QM2X",
+   "to": "sg.84.QM2X",
+   "role": "heading",
+   "lesson": "siree.VW2",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.84.B3R1",
+   "to": "sg.84.XHN4",
+   "role": "focus",
+   "lesson": "siree.VW2",
+   "why": "You alone within and without, knowing all; the wrongdoer fears, the righteous blossom; true justice — why fear? (VW2.1, VW2.2)."
+  },
+  {
+   "from": "sg.84.0NYD",
+   "to": "sg.84.0NYD",
+   "role": "support",
+   "lesson": "siree.VW2",
+   "why": "Those who recognise the True One merge in Truth — the pauri's resolution."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.VW2",
+   "origins": [
+    "siree.VW2"
+   ],
+   "focus": [
+    [
+     "sg.84.B3R1",
+     "sg.84.887Q",
+     "sg.84.VD38",
+     "sg.84.XHN4"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji reminds the mind that the One within and without already knows everything done, so fear belongs to what we hide, and a person who lives openly before true justice has nothing to fear.",
+   "tension": "Carrying the low hum of fear that comes with something hidden, and confusing it with fear of being seen.",
+   "seeds": {
+    "child": "You broke the remote and slid it behind the sofa cushion. All evening your tummy feels tight whenever anyone goes near the sofa.",
+    "teen": "You forged a parent's signature on a detention slip a week ago. Every notification from school makes your heart jump.",
+    "young": "At your first job you deleted a spreadsheet error instead of reporting it. Your manager is now asking why the totals don't match.",
+    "adult": "You have hidden a growing credit-card debt from your wife for months, and you rehearse explanations in your head on every drive home."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "speak",
+    "young": "act",
+    "adult": "speak"
+   },
+   "avoid": "Do not present the Divine as a watching punisher or use the pauri to frighten children. 'So ddarai ji paap kamaavadaa' describes how wrongdoing feels, not a threat. Do not promise that honesty avoids consequences. Keep 'taa ddareeai ket' (why fear?) as the centre.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks DN7–UTJ (love written in the heart endures; the visible does not go along): the saloks ask what is written within, and the pauri says the One within and without already reads it, so there is no need to fear. UP0 frees from fear of other courts; VW2 frees from the fear our own hiding creates."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "group": "group.S5Q",
+ "read": "Second salok before pauri 21 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Meeting the True Guru, the mind turns around (ulattee bhee — turns back from Maya); then the nine treasures are there to spend and enjoy, and the eighteen spiritual powers (siddhis) follow behind, while one dwells in one's own home, in one's own place within. The unstruck melody resounds continually; the mind, beyond its restless state (unman), is lovingly attuned to Hari. Nanak: devotion to Hari dwells in the minds of those with such a destiny written on their foreheads. The treasures and powers are images of what seekers chase; they now follow the one who no longer chases them.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "S5Q.1",
+   "insight": "Meeting the Guru turns the mind around: the treasures and powers people chase now follow behind, while the person settles in their own home within.",
+   "evidence": [
+    "sg.91.DHQW",
+    "sg.91.0KFD"
+   ],
+   "misunderstanding": "A promise of wealth or supernatural powers to the devout.",
+   "change": "A person stops chasing luck, control or special powers and comes home to remembrance.",
+   "lesson": "siree.S5Q"
+  },
+  {
+   "id": "S5Q.2",
+   "insight": "At home within, the unstruck melody sounds and the mind, beyond its restlessness, rests in love of Hari; devotion abides as a gift of destiny.",
+   "evidence": [
+    "sg.91.1NSC",
+    "sg.91.XYFZ"
+   ],
+   "misunderstanding": "That inner experiences are the goal, or that destiny excludes anyone from seeking.",
+   "change": "Stillness is valued over spectacle.",
+   "lesson": "siree.S5Q"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.XJ6Q",
+   "to": "sg.91.XJ6Q",
+   "role": "heading",
+   "lesson": "siree.S5Q",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.91.DHQW",
+   "to": "sg.91.0KFD",
+   "role": "focus",
+   "lesson": "siree.S5Q",
+   "why": "The mind turned around by meeting the Guru; nine treasures to spend, eighteen powers following behind, dwelling in one's own home within (S5Q.1)."
+  },
+  {
+   "from": "sg.91.1NSC",
+   "to": "sg.91.XYFZ",
+   "role": "support",
+   "lesson": "siree.S5Q",
+   "why": "Unstruck melody, the mind beyond restlessness attuned to Hari, devotion as written destiny (S5Q.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.S5Q",
+   "origins": [
+    "siree.S5Q"
+   ],
+   "focus": [
+    [
+     "sg.91.DHQW",
+     "sg.91.0KFD"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that when meeting the Guru turns the mind around, the treasures and powers it used to chase simply follow behind while it rests in its own home within — inviting a person to stop chasing luck, control and special powers.",
+   "tension": "Chasing luck, control or 'powers' — charms, tricks, predictions, formulas — to secure the future, and never feeling at home.",
+   "seeds": {
+    "child": "You keep a pocketful of lucky charms and won't start a test without touching each one. Today you've left them at home and you feel you can't possibly do well.",
+    "teen": "A 'manifestation' trend online promises you can attract anything if you write it 55 times a day. You've been doing it for weeks and feel more anxious, not less.",
+    "young": "Your closest friend swears by a psychic who tells her exactly when to apply for jobs, and offers to book you a reading before your big decision.",
+    "adult": "You've spent a small fortune on gemstones and on someone who reads your stars before every business deal. Your wife asks when you last felt at peace."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "stop",
+    "adult": "interpret"
+   },
+   "avoid": "Do not read the nine treasures and eighteen siddhis as promises of wealth or powers; Gurbani treats siddhis as distractions from Naam. Do not mock other traditions' practices; the point is chasing versus dwelling home. Do not turn 'masatak likhiaa' into exclusion or fatalism.",
+   "distinctFrom": "Read with BWG (soul and body are His; the Guru admires those who remember the Formless) and pauri F22 (the minstrel asked only for Naam): the minstrel who could have asked for any treasure asks only for Naam — exactly the turning S5Q describes, where the treasures follow and the heart stays home. NVB (Maya as servant) is the nearest neighbour; S5Q concerns the chase for powers and luck rather than money and devices."
+  }
+ ]
+}

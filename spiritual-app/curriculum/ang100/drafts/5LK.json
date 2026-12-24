@@ -1,0 +1,74 @@
+{
+ "group": "group.5LK",
+ "read": "Second salok before pauri 20 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji). What is a swan, what is a heron, if He casts His glance of grace? If it pleases Him, Nanak, He turns a crow into a swan. The swan stands for the pure discerning soul, the heron for the one who looks pious while hunting, the crow for the one who feeds on filth; grace is not bound by these categories. Linked with AN0 and pauri 8LR.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "5LK.1",
+   "insight": "Under the glance of grace the categories of swan, heron and crow do not hold; the One can turn a crow into a swan, so no one — oneself included — is fixed in their category.",
+   "evidence": [
+    "sg.91.E0JW",
+    "sg.91.JZJD"
+   ],
+   "misunderstanding": "That grace makes conduct irrelevant, or that the Divine favours arbitrarily.",
+   "change": "A person stops writing others, or themselves, off as unchangeable.",
+   "lesson": "siree.5LK"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.PQD6",
+   "to": "sg.91.PQD6",
+   "role": "heading",
+   "lesson": "siree.5LK",
+   "why": "Heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.91.E0JW",
+   "to": "sg.91.JZJD",
+   "role": "focus",
+   "lesson": "siree.5LK",
+   "why": "The couplet: swan or heron makes no difference under grace; the crow made a swan."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.5LK",
+   "origins": [
+    "siree.5LK"
+   ],
+   "focus": [
+    [
+     "sg.91.E0JW",
+     "sg.91.JZJD"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji says that under the glance of grace the labels of swan, heron and crow stop holding, because the One can turn a crow into a swan — asking a person to stop writing anyone off, including themselves.",
+   "tension": "Fixing people (and ourselves) in labels — the troublemaker, the hypocrite, the hopeless case — and treating the label as final.",
+   "seeds": {
+    "child": "There is a boy in your class everyone calls 'the naughty one'. Today he gives you half his lunch when you forget yours, and your friends say he must want something.",
+    "teen": "Since you were caught shoplifting at thirteen, teachers have treated you as the troublemaker. A new teacher asks you to run the school's food drive, and you nearly refuse.",
+    "young": "A friend from your old neighbourhood is out of prison and wants to come with you to the gurdwara. Some people you know have already said what they think of him.",
+    "adult": "You have privately decided your nineteen-year-old son, who dropped out twice, is 'just lazy'. He tells you he has started volunteering at a night shelter."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "act",
+    "young": "act",
+    "adult": "interpret"
+   },
+   "avoid": "Do not suggest grace excuses harm or that consequences and safety do not matter. Do not read the swan/crow image in terms of skin colour, caste or class. Do not imply the Divine is arbitrary; 'jo tis bhaavai' is about freedom of grace, not caprice. Avoid casting any group as 'crows'.",
+   "distinctFrom": "Read with AN0 (Guru Nanak Dev Ji: inner faults are the real outcastes; truth and restraint the real lines) and pauri 8LR (bring all work to Hari, taste nectar among saints). AN0 says no outward line purifies; 5LK says grace can transform anyone; the pauri points to the Guru and sangat. 9TN (Guru Amar Das Ji) also says humans become godlike, through service and Naam; 5LK stresses grace's freedom over every label."
+  }
+ ]
+}

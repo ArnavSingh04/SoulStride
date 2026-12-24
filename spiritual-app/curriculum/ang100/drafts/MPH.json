@@ -1,0 +1,138 @@
+{
+  "group": "group.MPH",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5 (shabad 26, 96). Built on a series of “caught between” contrasts. Stanza 1: the whole world lives between bad deeds and good deeds, the tally of demerit and merit; the devotee stands apart from both, and rare is the one who knows this. The rahao: the Master pervades everyone; what can I say or hear, Master, You are the great, all-knowing Being. Stanza 2: one caught between honour and insult is not a servant; rare among millions is the one who sees the same essence in all. Stanza 3: speaking and being spoken of is a way of seeking fame; rare is the Gurmukh freed from mere talk. Stanza 4: I no longer look at liberation or its absence; Nanak has received the gift of the dust of the saints’ feet. The movement strips away, one by one, the ledgers the self keeps even in spiritual life.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "MPH.1",
+      "insight": "The devotee steps out of the merit and demerit ledger altogether; devotion is not a better score but freedom from scoring.",
+      "evidence": [
+        "sg.51.B647",
+        "sg.51.AULK"
+      ],
+      "misunderstanding": "That good and bad conduct no longer matter to a devotee.",
+      "change": "A person who keeps a running account of their good deeds, or of others’ faults, can notice the ledger and set it down.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.2",
+      "insight": "A servant is not driven by honour and insult; the rare one sees the same essence in everyone.",
+      "evidence": [
+        "sg.51.QQ4E",
+        "sg.51.YLAE"
+      ],
+      "misunderstanding": "That one should be indifferent to how people are treated, including injustice to others.",
+      "change": "A person stung by being overlooked or proud of being praised can return to service and see the essence in the other person.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.3",
+      "insight": "Talking about the spiritual and being talked about can quietly become fame-seeking; the Gurmukh is freed from mere talk.",
+      "evidence": [
+        "sg.51.NRJ0",
+        "sg.51.DEG4"
+      ],
+      "misunderstanding": "That speaking about faith or teaching others is wrong.",
+      "change": "A person can notice when sharing their practice has become performance and let the practice speak.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.4",
+      "insight": "Because the Master pervades all and knows all, there is nothing to prove by saying or hearing; the pause is wonder and quiet.",
+      "evidence": [
+        "sg.51.EMAH",
+        "sg.51.XX0K"
+      ],
+      "misunderstanding": "That the rahao is resignation or a refusal to speak at all.",
+      "change": "A person can let awe replace the need to justify themselves.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.5",
+      "insight": "Even calculating one’s own liberation falls away; what remains is the gift of humility among the saints.",
+      "evidence": [
+        "sg.51.79WG",
+        "sg.51.7YYQ"
+      ],
+      "misunderstanding": "That liberation is unimportant or that humility is self-erasure.",
+      "change": "A person can stop measuring spiritual progress and receive humility as a gift.",
+      "lesson": "siree.MPH"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.51.3DJG",
+      "to": "sg.51.3DJG",
+      "role": "heading",
+      "lesson": "siree.MPH",
+      "why": "Raag and Mahalla 5 heading."
+    },
+    {
+      "from": "sg.51.B647",
+      "to": "sg.51.AULK",
+      "role": "focus",
+      "lesson": "siree.MPH",
+      "why": "The world between bad and good deeds; the devotee beyond both: the first and governing ledger."
+    },
+    {
+      "from": "sg.51.EMAH",
+      "to": "sg.51.XX0K",
+      "role": "focus",
+      "lesson": "siree.MPH",
+      "why": "Rahao: the Master in all; what can I say or hear before the all-knowing One."
+    },
+    {
+      "from": "sg.51.QQ4E",
+      "to": "sg.51.YLAE",
+      "role": "focus",
+      "lesson": "siree.MPH",
+      "why": "Honour and insult; the rare one who sees the same essence in all: the decision’s social test."
+    },
+    {
+      "from": "sg.51.NRJ0",
+      "to": "sg.51.DEG4",
+      "role": "support",
+      "lesson": "siree.MPH",
+      "why": "Speaking and being spoken of as fame-seeking; freedom from mere talk: a further ledger, good for the delayed recall."
+    },
+    {
+      "from": "sg.51.79WG",
+      "to": "sg.51.7YYQ",
+      "role": "support",
+      "lesson": "siree.MPH",
+      "why": "No calculation of liberation; the gift of the saints’ dust: the final release from accounting."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.MPH",
+      "origins": [
+        "siree.MPH"
+      ],
+      "focus": [
+        [
+          "sg.51.B647",
+          "sg.51.AULK",
+          "sg.51.EMAH",
+          "sg.51.XX0K",
+          "sg.51.QQ4E",
+          "sg.51.YLAE"
+        ]
+      ],
+      "teaching": "Step out of the ledgers the self keeps, of merit and fault, honour and insult, and even spiritual talk, and see the same essence in everyone.",
+      "tension": "Keeping score in our own goodness and smarting when others do not see the score.",
+      "seeds": {
+        "child": "Your class has a kindness jar and you have started secretly counting how many marbles you put in compared with your best friend. Today she helped the new boy and did not tell the teacher. [Decision: what to let go of. Protagonist: a girl.]",
+        "teen": "You keep a mental scorecard of every kind thing you have done for your sister, and whenever she is rude you read her the list. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "At work you have become the person colleagues ask about meditation and Gurbani. When one of them quotes a YouTube monk’s explanation instead of yours, you feel oddly slighted. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "You have quietly given a fixed share of your income for years. In an argument with your wife you hear yourself listing every donation as proof that you are the generous one. [Decision: how to read the situation. Protagonist: a man.]"
+      },
+      "avoid": "Do not read “beyond good and bad deeds” as moral indifference; it is freedom from the self’s accounting. Do not discourage speaking about faith or teaching. Avoid shaming the learner for wanting recognition; name it gently. Do not present liberation as unimportant.",
+      "distinctFrom": "741 (previous) is about conduct of truth, contentment and compassion grounded in the Giver; FYG (next) is about how hard it is to accept the Will. MPH is specifically about the ledgers of merit, honour and talk, and same-sightedness."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+ "group": "group.SQT",
+ "read": "Bhagat Kabir Ji in Siree Raag, to be sung to the tune 'Ek Suaan' (heading). The mother thinks her son is growing big, but does not know that day by day his span is shrinking; calling him 'mine, mine' she lavishes affection on him, and the messenger of death looks on and laughs. First rahao: such is the delusion You have put the world in — how can it understand, when it is enticed by Maya? Kabir: give up the taste of corruption; in this company (with Maya's pleasures) death is certain; meditate on the all-pervading Lord, whose Bani is infinite life — this is how the world-ocean is crossed. Then: when it pleases Him, love takes hold; doubt and delusion leave from within; intuitive wisdom wells up and the intellect wakes; by the Guru's grace attention is fixed within. Second rahao (rahaau doojaa): in this company (joined to the Lord) there is no death; recognising the Hukam, one meets the Master. The two rahaos form a question and its answer, and the same words 'it sangat' name two opposite companies.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "SQT.1",
+   "insight": "Inside our closest attachments time is hidden: the mother counts her son's growth and does not see the days shrinking; 'mine, mine' blinds as it loves.",
+   "evidence": [
+    "sg.91.K6T6",
+    "sg.91.8V1T"
+   ],
+   "misunderstanding": "That Kabir mocks a mother's love, or that death 'laughing' is a cruel threat.",
+   "change": "A person lets love include awareness that time with the beloved is passing.",
+   "lesson": "siree.SQT"
+  },
+  {
+   "id": "SQT.2",
+   "insight": "The first rahao asks how a mind enticed by Maya can understand at all; Kabir does not pretend argument can break the spell.",
+   "evidence": [
+    "sg.92.DNXB",
+    "sg.92.XQYX"
+   ],
+   "misunderstanding": "That a person can simply decide their way out of enchantment.",
+   "change": "A person stops scolding themselves for not 'getting it' and looks for what actually changes the mind.",
+   "lesson": "siree.SQT"
+  },
+  {
+   "id": "SQT.3",
+   "insight": "Two companies: with the taste of Maya, (spiritual) death is certain; joined to the Lord, recognising Hukam, there is no death. Love awakens when it pleases Him, and by the Guru's grace attention settles within.",
+   "evidence": [
+    "sg.92.GQL1",
+    "sg.92.E1KA",
+    "sg.92.QU89",
+    "sg.92.9U8X",
+    "sg.92.3U4G",
+    "sg.92.PVZ9",
+    "sg.92.FDHL"
+   ],
+   "misunderstanding": "Reading 'no death' as a promise of physical immortality, or 'when it pleases Him' as a reason to do nothing.",
+   "change": "A person chooses which company their attention keeps, and receives love as grace rather than achievement.",
+   "lesson": "siree.SQT"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.MJQV",
+   "to": "sg.91.MJQV",
+   "role": "heading",
+   "lesson": "siree.SQT",
+   "why": "Mool invocation."
+  },
+  {
+   "from": "sg.91.N18K",
+   "to": "sg.91.N18K",
+   "role": "heading",
+   "lesson": "siree.SQT",
+   "why": "Heading naming Bhagat Kabir Ji and the tune 'Ek Suaan'."
+  },
+  {
+   "from": "sg.91.K6T6",
+   "to": "sg.92.XQYX",
+   "role": "focus",
+   "lesson": "siree.SQT",
+   "why": "The mother counting growth while the days shrink, death laughing at 'mine, mine', and the first rahao's question: how can the enticed world understand? (SQT.1, SQT.2)"
+  },
+  {
+   "from": "sg.92.GQL1",
+   "to": "sg.92.FK0Q",
+   "role": "support",
+   "lesson": "siree.SQT",
+   "why": "Leave the taste of corruption — in this company death is certain; the Bani of infinite life carries across (SQT.3)."
+  },
+  {
+   "from": "sg.92.E1KA",
+   "to": "sg.92.3U4G",
+   "role": "support",
+   "lesson": "siree.SQT",
+   "why": "When it pleases Him love takes hold, doubt leaves, wisdom wakes, attention settles by the Guru's grace — the turn that answers the first rahao."
+  },
+  {
+   "from": "sg.92.PVZ9",
+   "to": "sg.92.FDHL",
+   "role": "focus",
+   "lesson": "siree.SQT",
+   "why": "Second rahao: in this company there is no death; recognising Hukam one meets the Master — the answer to the first rahao (SQT.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.SQT",
+   "origins": [
+    "siree.SQT"
+   ],
+   "focus": [
+    [
+     "sg.91.K6T6",
+     "sg.91.8V1T",
+     "sg.92.DNXB",
+     "sg.92.XQYX"
+    ],
+    [
+     "sg.92.PVZ9",
+     "sg.92.FDHL"
+    ]
+   ],
+   "teaching": "Bhagat Kabir Ji shows how even loving attachment hides the passing of time, asks how a mind enticed by Maya can ever understand, and answers in a second pause: in the company of the Lord, recognising the Hukam, there is no death.",
+   "tension": "Being absorbed in what we love or crave so fully that we cannot see time passing, and being unable to argue ourselves out of it.",
+   "seeds": {
+    "child": "You can't wait to be old enough to walk to school on your own. On your birthday Dad says he can't believe how fast you are growing, and he looks a little sad. Tomorrow you could let him walk you once more, or race ahead.",
+    "teen": "You have worked out that nights on the gaming server leave you snappy with everyone at home. You have argued yourself out of it ten times and you are still logging on every night.",
+    "young": "At your father's seventieth everyone says how well he looks. Driving home you realise you have planned every year of your career and not one more visit to him.",
+    "adult": "At your son's sixteenth birthday you proudly show a slideshow of how he has grown, and realise that most evenings this year you were at work 'for his future' while he ate alone."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "notice"
+   },
+   "avoid": "Do not mock or blame mothers or parental affection; the image is about 'mine, mine' hiding time. 'Jamaraau hasai' (death laughs) is a contemplative image, not a scare. 'Naahee maranaa' is spiritual death, not a promise of long life. 'Jaan tis bhaavai' must not become fatalism. Keep both rahaos together; they are a question and its answer.",
+   "distinctFrom": "Z64 (Guru Ram Das Ji's Pahare) also has parents' 'mine, mine', but as gift versus Giver; SQT uses it to show hidden time and pairs two 'companies' through two rahaos. Q9L (Kabir, next but one) is about the inner music and true intoxication; Q0W (Trilochan, next) cries for the Beloved's embrace when mortality becomes vivid."
+  }
+ ]
+}

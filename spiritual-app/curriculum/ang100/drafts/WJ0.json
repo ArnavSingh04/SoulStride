@@ -1,0 +1,87 @@
+{
+ "group": "group.WJ0",
+ "read": "First salok before pauri 7 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Crying 'I, I' (hau hau), all have died; wealth goes along with no one. In love of duality they found pain; death's messenger watches over all. Nanak, the Gurmukhs are saved, cherishing the True Name. Linked with Guru Nanak Dev Ji's salok TW2 and Guru Ram Das Ji's pauri 7Y9.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "WJ0.1",
+   "insight": "A life lived to the refrain 'I, I' ends with nothing that goes along; the self's constant assertion is itself the pain of duality.",
+   "evidence": [
+    "sg.84.810K",
+    "sg.84.YJ6H"
+   ],
+   "misunderstanding": "Fear-mongering about death, or the idea that having a self or saying 'I' is sinful.",
+   "change": "A person notices how often their inner and outer talk circles back to 'me' and lets one moment centre on the Name instead.",
+   "lesson": "siree.WJ0"
+  },
+  {
+   "id": "WJ0.2",
+   "insight": "The Gurmukh 'swims out' by cherishing the True Name — release is through remembrance, not through winning the 'I' argument.",
+   "evidence": [
+    "sg.85.KHNW"
+   ],
+   "misunderstanding": "That Gurmukhs are a closed group of the chosen.",
+   "change": "Remembrance becomes the alternative to self-assertion.",
+   "lesson": "siree.WJ0"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.9HK8",
+   "to": "sg.84.9HK8",
+   "role": "heading",
+   "lesson": "siree.WJ0",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.84.810K",
+   "to": "sg.85.KHNW",
+   "role": "focus",
+   "lesson": "siree.WJ0",
+   "why": "The whole salok: dying to the cry 'I, I', wealth going with no one, duality's pain, and Gurmukhs saved by the True Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.WJ0",
+   "origins": [
+    "siree.WJ0"
+   ],
+   "focus": [
+    [
+     "sg.84.810K",
+     "sg.84.YJ6H",
+     "sg.85.KHNW"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji pictures whole lives lived to the refrain 'I, I' and ending with nothing that goes along, and points to the Gurmukh who swims free by cherishing the True Name instead of the self's constant claim.",
+   "tension": "The habit of making every conversation, plan and memory about 'me' — and how tiring and lonely it becomes.",
+   "seeds": {
+    "child": "In your group's model volcano project you have said 'my idea' six times today. The others have gone quiet and stopped suggesting anything.",
+    "teen": "Your friend tells you her parents are separating, and within two minutes you are talking about your own parents' arguments.",
+    "young": "Leaving your first job, you draft a farewell email that lists everything you built. Reading it back, there is not a single name of anyone who helped.",
+    "adult": "At your daughter's graduation lunch you realise you have spent the whole meal telling stories about your own university years, and she has gone quiet."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "act",
+    "young": "notice",
+    "adult": "let go"
+   },
+   "avoid": "Do not use 'jamakaal' (death's messenger) to frighten; it is the context of impermanence. Do not teach that having a self, ambitions or saying 'I' is wrong — the salok names haumai's endless refrain. Do not promise that Gurmukhs escape death physically.",
+   "distinctFrom": "Read with Guru Nanak Dev Ji's salok TW2 (fine words, poor conduct; the truly strong live humbly; life bears fruit in their company) and Guru Ram Das Ji's pauri 7Y9 (You are the water, the fish and the net): WJ0 names the trap of 'I, I', TW2 shows the humble people who live free of it, and 7Y9 reveals that even the net is within the One. LZR and Z64 deal with possessions passing; WJ0 is about the voice of 'me'."
+  }
+ ]
+}
