@@ -1,5 +1,5 @@
 import React,{useCallback,useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
-import {ActivityIndicator,AppState,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
+import {AccessibilityInfo,AppState,Appearance,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useLocalSearchParams} from 'expo-router';
 import {StatusBar} from 'expo-status-bar';
@@ -8,7 +8,8 @@ import {useFonts} from 'expo-font';
 import {type Entry} from '../shared/v2';
 import {localDay} from './model';
 import {wallClock} from './calendar';
-import {Button,T,UI,palette,useUI,type Icon} from './ui';
+import {Button,Status,T,UI,useUI,type Icon,type Theme} from './ui';
+import {colors,isPalette} from './theme';
 import {useDevice,type Device} from './device';
 import {Guide} from './guide';
 import {Lesson} from './Lesson';
@@ -40,19 +41,30 @@ export default function SoulStride(){
   const [loaded,fontError]=useFonts(fonts);
   const device=useDevice();
   const {s,failure,restore}=device;
+  const appearance=s?.theme??'system';
+  // Native dialogs (time picker, permission prompts) follow the in-app
+  // appearance. 'system' hands control back to Android.
+  useEffect(()=>{Appearance.setColorScheme(appearance==='system'?null:appearance)},[appearance]);
   const system=useColorScheme();
-  const dark=s?.theme==='dark'||(s?.theme!=='light'&&system==='dark');
-  const high=s?.contrast,locale=s?.locale??'en';
-  const theme=useMemo(()=>({p:palette(dark,high),lang:locale}),[dark,high,locale]);
+  const dark=appearance==='dark'||(appearance!=='light'&&system==='dark');
+  const high=!!s?.contrast,locale=s?.locale??'en',name=isPalette(s?.palette)?s.palette:'teal';
+  const [systemCalm,setCalm]=useState(false);
+  useEffect(()=>{
+    AccessibilityInfo.isReduceMotionEnabled().then(setCalm,()=>{});
+    const sub=AccessibilityInfo.addEventListener('reduceMotionChanged',setCalm);
+    return ()=>sub.remove();
+  },[]);
+  const {fontScale}=useWindowDimensions();
+  const motion=!s?.reduceMotion&&!systemCalm;
+  const theme=useMemo<Theme>(()=>({p:colors(name,dark,high),lang:locale,dark,palette:name,motion,scale:fontScale}),[name,dark,high,locale,motion,fontScale]);
   const {p}=theme;
   const current=useRef<Tab>('home');
   return <UI.Provider value={theme}>
     <SafeAreaView style={{backgroundColor:p.paper,flex:1}}>
       <StatusBar style={dark?'light':'dark'}/>
       {s&&(loaded||fontError)?s.ready?<Shell key={device.scope} device={{...device,s}} tab={current}/>:<Welcome s={s} save={device.save}/>:
-        <View style={{flex:1,justifyContent:'center',padding:24,gap:16}}>
-          {failure?<><T>Couldn’t open your progress.</T><Button action={restore} label="Retry"/></>:<ActivityIndicator color={p.action}/>}
-        </View>}
+        failure?<Status kind="error" title="Couldn’t open your progress." body="Nothing has been deleted. Try again.">
+          <Button action={restore} label="Retry" icon="refresh"/></Status>:<Status kind="loading" title="SoulStride"/>}
     </SafeAreaView>
   </UI.Provider>;
 }
@@ -72,7 +84,7 @@ function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
         <View collapsable={false} style={{width:50,height:28,borderRadius:15,alignItems:'center',justifyContent:'center',backgroundColor:active?p.mint:'transparent'}}>
           <Ionicons name={active?on:icon} color={color} size={21}/>
         </View>
-        {(!large||active)&&<T heavy={active} size={12} color={color} center>{label}</T>}
+        {(!large||active)&&<T heavy={active} size={13} color={color} center>{label}</T>}
       </Pressable>;
     })}
   </View>;

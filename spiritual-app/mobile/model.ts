@@ -3,6 +3,7 @@ import {wallClock} from './calendar';
 import {prayerIds} from '../sources/prayers';
 
 import {migrateReading} from './layers';
+import {isAppearance,isPalette,type PaletteName} from './theme';
 export type Step={id:string; index:number; review:boolean; missed:string[]; seed:number; shuffle?:2;
   questionId?:string; choice?:string; checked?:boolean; recap?:boolean; practice?:boolean;
   screen?:number; repeat?:number; reviewTurn?:number; revisit?:boolean; revision?:string; insight?:boolean};
@@ -14,6 +15,7 @@ export type State={
   theme:'system'|'light'|'dark'; size:number; gap:number; roman:boolean; script:boolean; language:Locale;
   preferencesVersion?:2; original:boolean; meaning:boolean; translation:boolean; companion:number;
   consent?:number; revocationPending?:boolean; privateAudio?:boolean; managed?:boolean; contrast?:boolean; reduceMotion?:boolean;
+  palette?:PaletteName;
   linear?:boolean; strand?:string; pendingReviews?:Repeat[]; parked?:Record<string,Step>;
   step?:Step; done:Record<string,Completion>; pending:ProgressEvent[];
   bookmarks:string[]; positions:Record<string,string>; lastLine?:string; lastSequence?:string;lastOccurrence?:string;
@@ -28,7 +30,7 @@ export function parseState(raw:string):State{
   const x:State=JSON.parse(raw);
   if(x.schema!==1 || (x.ready&&(!locales.includes(x.locale!)||!stages.includes(x.stage!))) ||
     !Array.isArray(x.pending)||!Array.isArray(x.routine)||!Array.isArray(x.bookmarks)||!x.done||!x.positions||!x.log)throw Error('Invalid device state');
-  const restored=migrateReading({...empty,...x,preferencesVersion:x.preferencesVersion});
+  const restored=migrateReading({...empty,...x,preferencesVersion:x.preferencesVersion,...appearance(x)});
   let done=restored.done;
   for(const [id,item] of Object.entries(done)){
     if(item.reviewed&&!item.round&&Number.isFinite(Date.parse(item.reviewed))){
@@ -37,6 +39,15 @@ export function parseState(raw:string):State{
     }
   }
   return {...restored,done};
+}
+// Appearance and palette are independent. Earlier builds stored only the
+// appearance, sometimes with older spellings. Unknown values fall back to
+// the device setting and the original teal palette without failing the load.
+export function appearance(x:{theme?:unknown;palette?:unknown}):Pick<State,'theme'|'palette'>{
+  const raw=typeof x.theme==='string'?x.theme.toLowerCase():x.theme;
+  const theme=isAppearance(raw)?raw:raw==='night'?'dark':raw==='day'?'light':'system';
+  // An absent palette stays absent (teal), so a stored state round-trips.
+  return x.palette===undefined?{theme}:{theme,palette:isPalette(x.palette)?x.palette:'teal'};
 }
 export function profile(s:State):Profile{return {locale:s.locale??'en',stage:s.stage??'young',dailyMinutes:s.dailyMinutes}}
 export function localDay(d:Date){
@@ -117,7 +128,7 @@ export async function readLocal(kv:KV,scope='guest'){
   if(scope!=='guest')return empty;
   const id=await kv.getItem('@soulstride:guest-device-id')||await kv.getItem('@soulstride:lesson-progress-user-id');
   const stored=await kv.getItem('@soulstride:theme-mode');
-  const theme:State['theme']=stored==='dark'||stored==='light'?stored:'system';
+  const theme=appearance({theme:stored}).theme;
   if(!id)return {...empty,theme};
   const legacy=async(key:string)=>{
     const value=await kv.getItem('@soulstride:'+key+':'+id);

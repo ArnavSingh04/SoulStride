@@ -4,8 +4,9 @@ import {locales,stages} from '../shared/v1';
 import {corpus} from '../sources';
 import type {Device} from './device';
 import {changeProfile} from './model';
-import {Button,T,languages,useUI} from './ui';
-import {Bar,Group,languageName,Options,Toggle} from './Controls';
+import {Button,Meter,T,languages,useUI} from './ui';
+import {Bar,Group,languageName} from './Controls';
+import {AppearanceSettings} from './Appearance';
 import {Divider,Item,Sheet} from './reader/controls';
 import {CloudChoice,Invitation,Notice} from './guide/Account';
 import {client,expired} from './guide/client';
@@ -60,9 +61,10 @@ export function Settings({device,back,openAa,routine,live}:Props){
   return <View style={{flex:1}}>
     <Bar title={settings} onBack={back}/>
     <ScrollView contentContainerStyle={{paddingBottom:32}}>
-      <View style={{marginHorizontal:16,padding:16,borderRadius:16,backgroundColor:p.mint,gap:4}}>
+      <View style={{marginHorizontal:16,padding:16,borderRadius:16,backgroundColor:p.mint,gap:6}}>
         <T size={17} heavy>{session?.managed||s.stage==='child'?managed:session?t('Family profile','परिवार प्रोफ़ाइल','ਪਰਿਵਾਰ ਪ੍ਰੋਫ਼ਾਈਲ'):anon}</T>
         <T color={p.soft}>{current} / {course.catalog.length} {complete} · {Object.keys(s.done).length*25} XP</T>
+        <Meter done={current} total={course.catalog.length} label={complete} track={p.card}/>
         {!!s.legacyXp&&<T color={p.soft}>{t('Earlier activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
       </View>
       <Group label={t('Reading and lessons','पढ़ना और सीखना','ਪਾਠ ਤੇ ਸਿੱਖਿਆ')}>
@@ -72,13 +74,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
         <Item id="reminders" label={t('Routine and reminders','दिनचर्या और अनुस्मारक','ਨੇਮ ਤੇ ਯਾਦਾਂ')} icon="time-outline" onPress={routine}/>
       </Group>
       <Divider/>
-      <Group label={t('Appearance','दिखावट','ਦਿੱਖ')}>
-        <Options id="theme" selected={s.theme} select={theme=>void save({...s,theme})}
-          items={[['system',t('Device','फ़ोन','ਫ਼ੋਨ')],['light',t('Light','हल्का','ਹਲਕਾ')],['dark',t('Dark','गहरा','ਗੂੜ੍ਹਾ')]]}/>
-        <Toggle id="contrast" label={t('High contrast','अधिक कंट्रास्ट','ਵੱਧ ਕੰਟਰਾਸਟ')} checked={!!s.contrast} onChange={contrast=>void save({...s,contrast})}/>
-        <Toggle id="reduce-motion" label={t('Reduce motion','कम गति','ਘੱਟ ਹਿਲਜੁਲ')} checked={!!s.reduceMotion} onChange={reduceMotion=>void save({...s,reduceMotion})}/>
-        <Toggle id="path-list" label={t('Show lessons as a list','पाठों की सूची दिखाएँ','ਸਬਕ ਸੂਚੀ ਵਿਚ ਵੇਖੋ')} checked={!!s.linear} onChange={linear=>void save({...s,linear})}/>
-      </Group>
+      <AppearanceSettings s={s} save={save}/>
       <Divider/>
       <Group label={t('Account and privacy','खाता और गोपनीयता','ਖਾਤਾ ਤੇ ਨਿੱਜਤਾ')}>
         {!online&&<Item id="account" label={invitation} detail={session?t('Session expired','सत्र समाप्त','ਸੈਸ਼ਨ ਮੁੱਕ ਗਿਆ'):undefined} icon="key-outline" onPress={()=>show('signin')}/>}

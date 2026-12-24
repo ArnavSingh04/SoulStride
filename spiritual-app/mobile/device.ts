@@ -83,7 +83,7 @@ export function useDevice(){
       const key=auth?.subject??'guest';
       let state=await readState(key);
       if(auth&&!state.ready){
-        state={...state,...profile(s),...prefs(s),theme:s.theme,contrast:s.contrast,reduceMotion:s.reduceMotion,
+        state={...state,...profile(s),...prefs(s),theme:s.theme,palette:s.palette,contrast:s.contrast,reduceMotion:s.reduceMotion,
           stage:auth.managed?'child':profile(s).stage,managed:auth.managed,ready:true};
         await AsyncStorage.setItem(prefix+key,JSON.stringify(state));
       }
