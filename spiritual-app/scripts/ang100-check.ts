@@ -9,6 +9,7 @@ import {pathToFileURL} from 'node:url';
 import {variants,type Unit} from '../curriculum/life/author';
 import {getAng} from '../sources/reader';
 import {topics} from '../shared/v2';
+import {topicFor} from '../curriculum/topics';
 import type {SourceLine} from '../sources/index';
 
 type Plan={units:{group:string;code:string;strand:string;first:string;last:string;ang:number[];order:number[];
@@ -34,6 +35,7 @@ export function checkUnit(u:Unit,file=''){
   const issues:string[]=[],notes:string[]=[];
   if(!/^(siree|maajh|japji|sodar|sopurakh|sohila)\.[A-Za-z0-9][A-Za-z0-9._-]*$/.test(u.id))issues.push(where+'bad id '+u.id);
   if(u.topic&&!(topics as readonly string[]).includes(u.topic))issues.push(where+'unknown topic '+u.topic);
+  if(!u.topic){try{topicFor(u.id)}catch{issues.push(where+'set topic: '+u.id+' has no theme in curriculum/topics.ts')}}
   for(const k of ['movement','insight','tension','change','later','caution'] as const)
     if(!u[k]?.trim())issues.push(where+'missing '+k);
   if(u.mistake.length!==3||u.mistake.some(s=>!s.trim()))issues.push(where+'mistake needs en, hi, pa');

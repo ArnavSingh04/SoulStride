@@ -62,6 +62,17 @@ One TypeScript file per lesson:
 
 `lines` runs cover every occurrence of the group in order, exactly once. Roles: `focus` (excerpted and taught), `support` (taught as evidence without being the excerpt), `repeat` (a refrain or repeated line taught elsewhere in the unit), `heading` (raag/mahalla/ghar headings, invocations, numbering-only lines), `context` (read in place but not the teaching’s centre). `why` is a short specific rationale. Every insight names its lesson. An insight left untaught has `"lesson": null` and a matching entry in `gaps` with the reason.
 
+## Rules the compiler enforces
+
+See [RELEASE.md](RELEASE.md). The edition ships as Teaching 2.10.0 on the existing pointer, so every installed Preview 120 receives it.
+
+1. One author per lesson across all excerpts. In the Siree Raag Vaar a salok and its pauri are by different Gurus and need separate lessons; consecutive saloks by the same Guru can share one.
+2. A lesson that claims several groups must excerpt at least one line in each of them.
+3. A lesson whose ID is a source identity (`siree.<CODE>`, a prior `siree.N`) must list that ID in `origins`.
+4. Every new lesson sets `topic` (one of listen, trust, belong, praise, wonder, practice, courage, humble, giving, time, truth).
+5. A published 2.9.0 story keeps its first excerpt (`focus[0]`).
+6. Before editing a published 2.9.0 lesson file in place (curriculum/life/*.ts), the lead freezes it with `node scripts/freeze-29.cjs <file>.ts`.
+
 ## Check before handing over
 
 ```powershell
