@@ -179,7 +179,7 @@ test('v3 answers with a bound citation, settles every receipt and keeps v2 for m
   assert.equal(none.calls.understand+none.calls.write,0);assert.match(r3.message,/emergency/);
   const hopeless=stub({understand:understanding({task:'safety',risk:'self_harm'}),write:['{}']});
   const r4=await guide(db,user3,ask('Nothing matters and I see no reason to keep going',4),hopeless.provider,()=>new Date());
-  assert.equal(hopeless.calls.write,0);assert.match(r4.message,/crisis line/);
+  assert.equal(r4.citations.length,0);assert.match(r4.message,/crisis line/);
   // A requested line is located exactly, including a spelling variant.
   const lookup=stub({understand:understanding({task:'lookup',line:'so kio manda aakhiai jit jameh raajaan'}),write:['{}']});
   const r5=await guide(db,user3,ask('where is so kio manda aakhiai jit jameh raajaan',5),lookup.provider,()=>new Date());
@@ -225,4 +225,16 @@ test('v3 sources contain no stray control characters',async()=>{
   const dir=new URL('../guide-v3/',import.meta.url);
   for(const f of readdirSync(dir).filter(n=>n.endsWith('.ts')))
     assert.ok(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(readFileSync(new URL(f,dir),'utf8')),f);
+});
+
+test('quotation requests may give the selected line; Indic spellings of an author are recognised',()=>{
+  const s=[evidence('Guru Arjan Ji')];
+  const quote=check({answer:'The line you mean is maas maas kar moorakh jhagarre, on Ang 1289, about a quarrel over meat.',source:'A2'},s,u({task:'quote'}),'en');
+  assert.ok(!('issue' in quote));
+  const personal=check({answer:'The line you mean is maas maas kar moorakh jhagarre, on Ang 1289, about a quarrel over meat.',source:'A2'},s,u(),'en');
+  assert.ok('issue' in personal&&personal.issue==='quote');
+  const hindi=check({answer:'गुरु अरजन जी कहते हैं कि झगड़े में समझ खो जाती है। आज घर में शांति से बात करके देखें।',source:'A1'},s,u(),'hi');
+  assert.ok(!('issue' in hindi)&&hindi.line);
+  const word=check({answer:'ਮੀਟਿੰਗ ਤੋਂ ਬਾਅਦ ਇੱਕ ਪਲ ਰੁਕੋ ਅਤੇ ਇੱਕ ਸ਼ਬਦ ਉੱਤੇ ਧਿਆਨ ਲਾਓ ਜੋ ਤੁਹਾਨੂੰ ਸ਼ਾਂਤੀ ਦੇਵੇ।',source:'A1'},s,u(),'pa');
+  assert.ok(!('issue' in word)&&!word.line);
 });

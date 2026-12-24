@@ -56,7 +56,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
   const {subject}=user,{locale,threadId,requestId}=req;
   const loc=locale as Locale;
   const trace=(e:TraceEvent)=>{try{provider.trace?.(e)}catch{/* evaluation only */}};
-  let stage='resolve';
+  let stage='resolve',riskFallback=false;
   try{
     const turn=await db.transaction(async tx=>{
       await lock(tx,subject);
@@ -109,7 +109,10 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
     await still();
     const u=understood.value??fallbackUnderstanding(req.question);
     trace({stage:'understand',detail:{...u,parsed:!!understood.value,ms:Date.now()-begin,tokens:understood.output}});
-    if(u.risk==='self_harm')return done(direct(crisis[loc]));
+    // A possible risk of self-harm gets a careful written reply with crisis
+    // support and no scripture; any failure falls back to the fixed reply.
+    const atRisk=u.risk==='self_harm';
+    riskFallback=atRisk;
 
     // 2. Exact location or quotation of a named line.
     // A named line may also anchor a study or personal question.
@@ -124,7 +127,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
 
     // 3. Retrieve readings on the user's words and the underlying concern.
     let sources:Evidence[]=[];
-    const retrieveFor=!['outside','code'].includes(u.task)&&!['abuse','violence'].includes(u.risk)&&!lookupMiss;
+    const retrieveFor=!['outside','code'].includes(u.task)&&!['abuse','violence','self_harm'].includes(u.risk)&&!lookupMiss;
     if(retrieveFor){
       stage='embedding';
       const texts=[[...u.search,u.need].filter(Boolean).join('. ')||req.question,req.question];
@@ -153,7 +156,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
       stage='generate';
       const maxTokens=Math.min(loc==='en'?400:460,MAX_TOKENS-consumed(units).output);
       const ms=remaining(12000);
-      if(ms<250||maxTokens<160)return stop();
+      if(ms<250||maxTokens<160)return atRisk?done(direct(crisis[loc])):stop();
       const written=await monitored(db,user,pending,clock,ms,async signal=>
         readDraft(await provider.converse(writePrompt(req.question,facts,sources,earlier,loc,req.stage,maxTokens,correction,req.pendingQuestion),signal)));
       units.input=written.input;units.output=written.output;
@@ -202,10 +205,13 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
       // A source that failed review cannot be offered again.
       if(issue==='support'&&bound&&!('issue' in bound)&&bound.source)sources=sources.filter(s=>s.passage!==bound.source!.passage);
     }
-    return stop(facts.risk!=='none'||facts.limit!=='none'?'unavailable':'unavailable');
+    if(atRisk)return done(direct(crisis[loc]));
+    return stop();
   }catch(error){
     if(error instanceof Denied&&[401,403,409].includes(error.code))throw error;
     if(error instanceof Denied&&error.code===402)return fallback('limit');
+    // Someone possibly at risk never receives a bare service error.
+    if(riskFallback)return {...direct(crisis[loc]),budget:(await fallback('uncertain')).budget};
     const name=error instanceof Error?error.name:'Error';
     console.warn('guide-v3',stage,['AccessDeniedException','ValidationException','ThrottlingException','TimeoutError','AbortError','CredentialsProviderError'].includes(name)?name:'unavailable');
     return fallback('unavailable');

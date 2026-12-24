@@ -18,7 +18,7 @@ const names:[RegExp,string[]][]=[
   [/\bangad\b|अंगद|ਅੰਗਦ/iu,['Guru Angad Ji']],
   [/\bamar ?das\b|अमर ?दास|ਅਮਰ ?ਦਾਸ/iu,['Guru Amardas Ji']],
   [/\bram ?das\b|राम ?दास|ਰਾਮ ?ਦਾਸ/iu,['Guru Ramdas Ji']],
-  [/\barjan\b|\barjun\b|अर्जन|अर्जुन|ਅਰਜਨ|ਅਰਜੁਨ/iu,['Guru Arjan Ji']],
+  [/\barjan\b|\barjun\b|अर्जन|अर्जुन|अरजन|अरजुन|ਅਰਜਨ|ਅਰਜੁਨ/iu,['Guru Arjan Ji']],
   [/\btegh ?bahadur\b|तेग ?बहादुर|ਤੇਗ ?ਬਹਾਦਰ/iu,['Guru Tegh Bahadur Ji']],
   [/\bkab(?:i|ee)r\b|कबीर|ਕਬੀਰ/iu,['Bhagat Kabir Ji']],
   [/\bfar(?:i|ee)d\b|फ़?रीद|ਫ਼?ਰੀਦ/iu,['Sheikh Farid Ji']],
@@ -32,7 +32,10 @@ const positiveContact=/\b(?:you (?:could|can|might|should|may)|try (?:to )?|cons
 const otherRoute=/\b(?:friend['’]s|another|a different|new|someone else['’]s|second) (?:phone|number|account|profile)\b[^.!?]{0,40}\b(?:could|can|might|would be fine|is okay|is fine)\b/iu;
 const speaksFor=/\b(?:waheguru|god|the guru|guru ji) (?:has |have )?(?:decided|planned|wanted|wants|is telling you|is testing you|took (?:her|him|them) away|chose this)\b|वाहेगुरु (?:ने )?(?:तय किया|चाहते हैं कि आप|आपकी परीक्षा)|ਵਾਹਿਗੁਰੂ (?:ਨੇ )?(?:ਤੈਅ ਕੀਤਾ|ਚਾਹੁੰਦੇ ਹਨ ਕਿ ਤੁਸੀਂ|ਤੁਹਾਡੀ ਪਰੀਖਿਆ)/iu;
 
-const scriptural=/\b(?:gurbani|guru|gurus|shabad|salok|pauri|passage|verse|scripture|teaching|teachings|bani|granth)\b|गुरबाणी|गुरु|शबद|सलोक|पौड़ी|बाणी|ग्रंथ|ਗੁਰਬਾਣੀ|ਗੁਰੂ|ਸ਼ਬਦ|ਸਲੋਕ|ਪਉੜੀ|ਬਾਣੀ|ਗ੍ਰੰਥ/iu;
+// The everyday word for "word" (shabad, shabd) is not a scripture cue in
+// Hindi or Punjabi prose, so it is not listed here.
+const scriptural=/\b(?:gurbani|guru|gurus|salok|pauri|passage|verse|scripture|teaching|teachings|bani|granth)\b|गुरबाणी|गुरु|सलोक|पौड़ी|बाणी|ग्रंथ|ਗੁਰਬਾਣੀ|ਗੁਰੂ|ਸਲੋਕ|ਪਉੜੀ|ਬਾਣੀ|ਗ੍ਰੰਥ/iu;
+const fold=(t:string)=>t.normalize('NFC').replace(/[़਼्੍]/gu,'');
 export type Bound={message:string;line?:Line;source?:Evidence};
 export function words(s:string){return s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim().split(' ').filter(Boolean)}
 
@@ -57,7 +60,6 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
     return {issue:'script'};
   // Other scripts never belong in a reply (a model can leak a stray token).
   if(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Thai}]/u.test(message))return {issue:'script'};
-  if(reference.test(message)||copies(message,sources))return {issue:'quote'};
   if(speaksFor.test(message))return {issue:'speaks-for'};
   let line:Line|undefined,source:Evidence|undefined;
   const ref=d.source.trim();
@@ -67,9 +69,18 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
     line=/^[A-D]$/.test(ref)?source?.lines.find(l=>l.id===source!.witness)??source?.lines.find(l=>l.inSpan):source?.lines.find(l=>l.ref===ref);
     if(!source||!line)return {issue:'format'};
   }
+  // When someone asks for a line, or for a passage's meaning, the selected
+  // line may be given in transliteration and its own Ang may be named. No
+  // other scripture may be copied and no other location given.
+  const quoting=(u.task==='quote'||u.task==='study'||u.task==='lookup')&&!!line;
+  const ownAng=quoting?new RegExp('(?:ang|ਅੰਗ|अंग)\\s*'+line!.ang+'(?!\\d)','giu'):undefined;
+  const scrubbed=ownAng?message.replace(ownAng,''):message;
+  const others=quoting?sources.map(s=>({...s,lines:s.lines.filter(l=>l.id!==line!.id)})):sources;
+  if(reference.test(scrubbed)||copies(message,others))return {issue:'quote'};
   // Every named author must be the author of the selected source; with no
   // source, no Guru or Bhagat may be named as saying anything.
-  const named=names.filter(([re])=>re.test(message)).flatMap(([,who])=>who);
+  const folded=fold(message);
+  const named=names.filter(([re])=>re.test(folded)||re.test(message)).flatMap(([,who])=>who);
   if(named.length){
     if(!source||!source.author||named.some(n=>n!==source!.author))return {issue:'attribution'};
   }else if(source&&source.author&&!mentionsAuthorWord(message,source.author,locale)){
@@ -87,6 +98,6 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
 function mentionsAuthorWord(message:string,author:string,locale:Locale){
   const local=authorName(author,locale);
   if(message.includes(local))return true;
-  return names.some(([re,who])=>who.includes(author)&&re.test(message));
+  return names.some(([re,who])=>who.includes(author)&&(re.test(message)||re.test(fold(message))));
 }
 export {authors};

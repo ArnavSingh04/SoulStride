@@ -60,6 +60,7 @@ export function writePrompt(question:string,u:Understanding,sources:Evidence[],e
     'speaks-for':'Revise: do not claim that the Guru or Waheguru decided, wants or says anything about this person\'s situation.'
   }[correction.kind]:'';
   const system=[...rules,
+    u.risk==='self_harm'?'They may be at risk of harming themselves. Respond warmly and directly to what they said, without scripture. Encourage them to reach someone they trust right now, and a crisis line or local emergency services if they might act on these thoughts. Ask one gentle question about their safety.':'',
     'Reply in '+language[locale as Locale]+'. '+(locale==='en'?'Write about 60 to 110 words, never more than 600 characters.':
       'Write about 40 to 65 words, never more than 420 characters.'),audience,fix,
     'Return only a JSON object: {"answer": "<your reply>", "source": "<the ref of the one line you relied on, a letter and a number such as A2, or none>"}'
