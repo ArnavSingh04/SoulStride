@@ -12,7 +12,9 @@ import {variants,type Unit} from './author';
 import type {Story} from './compile';
 import {loadDecisions,loadLessons} from './registry';
 
-// Teaching 3.0.0, the successor to 2.9.0. Build-only.
+// Teaching 2.10.0, the Ang 100 successor to 2.9.0 (working label 3.0.0).
+// Build-only. It ships on the existing teaching pointer: Preview 120 accepts,
+// renders and continues it (tests/preview120.test.ts), so no new channel.
 //
 // The inventory is append-only: the 185 rows of the 2.7.0 archive, then one
 // row per new source group from the Ang 100 plan, in source order. Rows
@@ -25,7 +27,7 @@ import {loadDecisions,loadLessons} from './registry';
 // release: through the closing shabad (order 4,040), nothing archived, every
 //          review unit decided. See throughAng100 in scope.ts.
 export type Mode='staged'|'release';
-export const next={version:'3.0.0',previous:'2.9.0',through:101,last:4040} as const;
+export const next={version:'2.10.0',previous:'2.9.0',through:101,last:4040} as const;
 export type Gap={kind:'pending-rewrite'|'partial-rewrite'|'pending-new'|'excluded'|'decision'|'map-without-lesson'|
   'untaught-insight';id:string;group?:string;why:string};
 export type NextBuild={mode:Mode;objectives:Story[];teaching:Teaching;topics:Map<string,Topic>;archive:Objective[];

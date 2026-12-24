@@ -28,7 +28,7 @@ export function throughSohila(archive:Objective[],stories:Story[]){
     deferredOccurrences:pending.reduce((n,o)=>n+o.lineIds.length,0)};
 }
 
-// Scope for Teaching 3.0.0: every occurrence from Japji Sahib through the
+// Scope for Teaching 2.10.0, the Ang 100 edition: every occurrence from Japji Sahib through the
 // shabad that crosses Ang 100 (orders 1–4,040, ending sg.101.HQW4). Applies
 // only to a release build of the successor; throughSohila stays the scope
 // of 2.9.0.
@@ -68,7 +68,7 @@ export function throughAng100(build:NextBuild){
     check(a.occurrences===total&&a.roles.gap===0,'Ang '+a.ang+' has undecided occurrences');
     check(a.lessons.length>0,'Ang '+a.ang+' opens in no lesson');
   }
-  if(issues.length)throw Error('Teaching 3.0.0 scope\n'+issues.slice(0,24).join('\n'));
+  if(issues.length)throw Error('Teaching '+next.version+' scope\n'+issues.slice(0,24).join('\n'));
   return {lessons:objectives.length,profiles:objectives.reduce((n,o)=>n+o.variants.length,0),
     inventory:inventory.length,occurrences:ids.length,units:build.decided.size,angs:angs.length,
     taughtOnEveryAng:angs.every(a=>a.roles.focus+a.roles.support>0),

@@ -7,12 +7,12 @@ import {throughAng100} from '../curriculum/life/scope';
 import {project,sha,writeProjection} from '../curriculum/life/project';
 import {validateManifest,type CourseManifest} from '../shared/v2';
 
-// Teaching 3.0.0, the successor to 2.9.0. Never writes dist/v2.
+// Teaching 2.10.0, the Ang 100 successor to 2.9.0. Never writes dist/v2.
 //   npm run pack:build:next       staged: whatever lessons exist today
 //   npm run pack:build:release    release: requires the whole Ang 100 scope
 // Output: dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json,
 // archive-2.7.json, editorial.json, build.json}. The 2.9.0 build in dist/v2
-// must exist and match the ledger, because 3.0.0 is validated against it.
+// must exist and match the ledger, because 2.10.0 is validated against it.
 const args=process.argv.slice(2);
 const mode:Mode=args.includes('--release')?'release':'staged';
 const out=args.includes('--out')?args[args.indexOf('--out')+1]:'dist/next';

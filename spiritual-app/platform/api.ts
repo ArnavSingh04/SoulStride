@@ -2,21 +2,21 @@ import {ZodError} from 'zod';
 import {authenticate,identifier,signIn,sync} from './auth';
 import {Denied,lock,type DB} from './db';
 import {guide,cancelGuide} from './guide';
-import {grant,reader,current,lookup,objectBytes,teachingMajor} from './content';
+import {grant,reader,current,lookup,objectBytes} from './content';
 import {consent,repeats} from './member';
 import {Meter} from './meter';
 import {manifest} from './publication';
 import {download,type Store} from './packs';
 import type {Provider} from './provider';
 
-type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string;edition?:string};
+type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string};
 type Response={statusCode:number;headers:Record<string,string>;body:string;isBase64Encoded?:boolean};
 const respond=(data:unknown,code=200):Response=>({statusCode:code,
   headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'},body:JSON.stringify(data)});
 export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?:Store){
   return async(input:Input):Promise<Response>=>{
     try{
-      const {method,path,body='',ip,bearer,guest,edition}=input;
+      const {method,path,body='',ip,bearer,guest}=input;
       if(Buffer.byteLength(body)>32768)throw new Denied(413);
       if(method==='GET'&&path==='/health'){
         const {rows}=await db.query('SELECT 1 FROM soul.evidence LIMIT 1');
@@ -29,7 +29,7 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       if((method==='GET'&&(path==='/v2/current'||path==='/v2/teaching'||path.startsWith('/v2/objects/')))||
          (method==='POST'&&path==='/v2/search')){
         await reader(db,bearer,clock(),ip,path==='/v2/search');
-        if(path==='/v2/current'||path==='/v2/teaching')return respond(await current(db,path==='/v2/teaching',teachingMajor(edition)));
+        if(path==='/v2/current'||path==='/v2/teaching')return respond(await current(db,path==='/v2/teaching'));
         if(path==='/v2/search')return respond(await lookup(db,payload));
         return await objectBytes(db,store,path.slice('/v2/objects/'.length));
       }

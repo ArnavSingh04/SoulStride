@@ -1,4 +1,4 @@
-import {digestPattern,maxManifestBytes,maxSegmentBytes,teachingMajor,validateManifest,type CourseManifest,type Descriptor,type Seed} from '../shared/v2';
+import {digestPattern,maxManifestBytes,maxSegmentBytes,validateManifest,type CourseManifest,type Descriptor,type Seed} from '../shared/v2';
 import {baseAddress} from './endpoint';
 
 type Digest=(s:string)=>Promise<string>;
@@ -19,7 +19,7 @@ export function channel(base:string,transport:typeof fetch) {
   const origin=baseAddress(base);
   let access:{token:string;until:number}|undefined;
   let refreshing:Promise<void>|undefined;
-  async function fetchJSON(path:string,limit:number,body?:object,token?:string,extra?:Record<string,string>){
+  async function fetchJSON(path:string,limit:number,body?:object,token?:string){
     if(!origin)throw Error('No server');
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),13000);
@@ -30,7 +30,7 @@ export function channel(base:string,transport:typeof fetch) {
       // exact endpoint and redirect checks.
       const result=await transport(url,{method:body?'POST':'GET',credentials:'omit',
         headers:{Accept:'application/json','Cache-Control':'no-store',...(body?{'Content-Type':'application/json'}:{}),
-          ...(token?{Authorization:'Bearer '+token}:{}),...extra},
+          ...(token?{Authorization:'Bearer '+token}:{})},
         redirect:'error',signal:controller.signal,body:body?JSON.stringify(body):undefined});
       if(result.redirected||result.url&&result.url!==url)throw Error('Unexpected content host');
       if(token&&result.status===401)return null;
@@ -47,11 +47,11 @@ export function channel(base:string,transport:typeof fetch) {
       throw Error('Reader access unavailable');
     access={token:grant.token,until:Date.now()+1000*(grant.ttl-15)};
   }
-  async function request(path:string,limit:number,body?:object,extra?:Record<string,string>){
+  async function request(path:string,limit:number,body?:object){
     for(let retry=0;retry<2;retry++){
       if(!access||access.until<Date.now())await (refreshing??=renew().finally(()=>{refreshing=undefined}));
       const token=access!.token;
-      const raw=await fetchJSON(path,limit,body,token,extra);
+      const raw=await fetchJSON(path,limit,body,token);
       if(raw!==null)return raw;
       if(access?.token===token)access=undefined;
     }
@@ -59,9 +59,7 @@ export function channel(base:string,transport:typeof fetch) {
   }
   return {
     async current():Promise<Descriptor>{
-      // Ask for the newest teaching major this build validates. A server
-      // without that channel answers with the 2.x edition, as for Preview 120.
-      const d=JSON.parse(await request('teaching',500,undefined,{'X-Teaching-Major':String(teachingMajor)}));
+      const d=JSON.parse(await request('teaching',500));
       valid(d,maxManifestBytes);
       return d;
     },

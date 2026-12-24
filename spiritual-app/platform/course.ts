@@ -30,40 +30,11 @@ export function files(dir:string):Candidate{
   }
   return {catalog,sha,data};
 }
-// major selects a teaching edition channel (005-edition.sql), e.g. 3 for 3.x.
-export async function status(q:Query,teaching=false,major?:number){
-  const table=major?'edition_channel':teaching?'teaching_channel':'course_channel';
+export async function status(q:Query,teaching=false){
   const {rows:[r]}=await q.query(`SELECT version,digest,bytes,fallback,previous,
     (SELECT count(*)::integer FROM soul.course_objects o WHERE o.version=c.version) AS objects
-    FROM soul.${table} c JOIN soul.course_versions USING(version) WHERE ${major?'major=$1':'id=1'}`,major?[major]:[]);
+    FROM soul.${teaching?'teaching_channel':'course_channel'} c JOIN soul.course_versions USING(version) WHERE id=1`);
   return r??{version:'none'};
-}
-const majorOf=(version:string)=>Number(version.split('.')[0]);
-// A new major channel starts from the edition its first release names as
-// previous, which must be active on the 2.x teaching channel. Later it moves
-// like the others: forward to a successor or back to the recorded previous.
-export async function activateEdition(db:DB,major:number,version:string,expected:string,sha:string){
-  if(!Number.isInteger(major)||major<3||major>99)throw Error('Unknown teaching major');
-  return db.transaction(async tx=>{
-    await lock(tx,'course-v2');
-    const before=await status(tx,true,major);
-    if(expected!==before.version||version===expected)throw Error('Stale channel');
-    const {rows:[candidate]}=await tx.query('SELECT * FROM soul.course_versions WHERE version=$1',[version]);
-    if(!candidate||candidate.digest!==sha)throw Error('Unknown edition');
-    if(!(await tx.query('SELECT 1 FROM soul.teaching_versions WHERE version=$1',[version])).rows.length)
-      throw Error('Wrong client channel');
-    if(majorOf(version)>major)throw Error('Edition too new for this channel');
-    if(expected==='none'){
-      const lower=await status(tx,true);
-      if(majorOf(version)!==major||candidate.previous!==lower.version)throw Error('Unsupported channel transition');
-    }else if(candidate.previous!==expected&&before.previous!==version)throw Error('Unsupported channel transition');
-    const fallback=expected==='none'?candidate.previous:expected;
-    await tx.query(`INSERT INTO soul.edition_channel(major,version,fallback) VALUES ($1,$2,$3)
-      ON CONFLICT(major) DO UPDATE SET version=excluded.version,fallback=excluded.fallback`,[major,version,fallback]);
-    const active=await status(tx,true,major);
-    if(active.version!==version||active.digest!==sha)throw Error('Activation failed');
-    return active;
-  });
 }
 export async function stageCourse(db:DB,store:Store,c:Candidate,progress?:(n:number,total:number)=>void){
   const {catalog:{version,previous},sha,data}=c;
@@ -107,8 +78,6 @@ export async function stageCourse(db:DB,store:Store,c:Candidate,progress?:(n:num
   });
 }
 export async function activateCourse(db:DB,version:string,expected:string,sha:string,teaching=false){
-  // Clients on these pointers validate only 2.x editions.
-  if(Number(version.split('.')[0])!==2)throw Error('Edition too new for this channel');
   return db.transaction(async tx=>{
     await lock(tx,'course-v2');
     const before=await status(tx,teaching);

@@ -4,7 +4,7 @@ import type {Decision} from '../../scripts/ang100-check';
 import type {Unit} from './author';
 import {units} from './units';
 
-// Build-only lesson registry for Teaching 3.0.0. The published list in
+// Build-only lesson registry for Teaching 2.10.0, the Ang 100 edition. The published list in
 // units.ts (which may be edited in place) comes first. Every module in
 // siree/ and maajh/ contributes each exported Unit. A file's order and name
 // never decide the path; the compiler orders lessons by source.
