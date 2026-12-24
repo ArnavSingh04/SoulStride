@@ -23,7 +23,7 @@ module.exports = ({config}) => {
       ...config.android, allowBackup:false, versionCode:Number(process.env.SS_BUILD || 101),
       package: production ? config.android.package : 'com.soulstride.spiritualapp.preview',
       ...(fixture ? {versionCode:1} : {}),
-      adaptiveIcon:{backgroundColor:'#08403B',backgroundImage:brand+'adaptive-background.png',
+      adaptiveIcon:{backgroundColor:'#08403B',
         foregroundImage:brand+'adaptive-foreground.png',monochromeImage:brand+'adaptive-monochrome.png'},
       permissions:production?config.android.permissions:['android.permission.RECORD_AUDIO'],
       blockedPermissions:[...(production?['android.permission.RECORD_AUDIO']:[]),'android.permission.READ_EXTERNAL_STORAGE','android.permission.WRITE_EXTERNAL_STORAGE','android.permission.SYSTEM_ALERT_WINDOW']

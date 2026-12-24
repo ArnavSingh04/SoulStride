@@ -88,6 +88,29 @@ function sheet(){
   const html=`<div style="background:#FCFCF9;width:1380px"><div style="padding:16px 18px;font:20px Brand;color:#102D33">SoulStride launcher icon concepts · adaptive 108 dp layers under launcher masks, Android 13 themed icons and small sizes</div>${rows}</div>`;
   shoot(html,path.join(root,'evidence/ang100/design/icon/concepts.png'),1380,84+files.length*166,false);
 }
+// Preview 120 against the new mark. Preview 120 had a PNG foreground on a
+// solid colour, no monochrome layer (Android 13 shows it untinted) and no
+// notification icon (Android turns the opaque launcher icon into a white tile).
+function compare(oldForeground,oldColour){
+  const master=read(path.join(src,'soulstride-icon.svg'));
+  const glyph=read(path.join(src,'soulstride-notification.svg'));
+  const url='file:///'+path.resolve(oldForeground).replace(/\\/g,'/');
+  const oldSvg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"><rect id="background" width="108" height="108" fill="${oldColour}"/><g id="foreground"><image href="${url}" x="0" y="0" width="108" height="108"/></g></svg>`;
+  const cell='display:flex;flex-direction:column;align-items:center;gap:6px;font:12px BrandText;color:#30454A';
+  const row=(label,svg,mono,note)=>{
+    const at=(size,mask,l,opts)=>`<div style="${cell}">${adaptive(svg,size,mask,opts)}<span>${l}</span></div>`;
+    const themed=mono?at(96,'circle','themed light',{mono:['#D7EAE5','#1E4B45']}):at(96,'circle','themed: untinted');
+    const bar=`<div style="${cell};background:#1B1F22;padding:10px 12px;border-radius:12px;color:#ddd"><div style="display:flex;gap:10px;align-items:center;color:#fff">
+      <span style="font:15px BrandText">9:41</span>${note?`<div style="width:22px;height:22px;border-radius:4px;background:#fff"></div>`:inline(glyph,'mono').replace('<svg ','<svg width="24" height="24" ')}</div><span>status bar</span></div>`;
+    return `<div style="display:flex;align-items:center;gap:22px;padding:14px 18px;border-bottom:1px solid #DCE5E4">
+      <div style="width:130px;font:16px Brand;color:#102D33">${label}</div>
+      ${at(96,'circle','circle')}${at(96,'squircle','squircle')}${at(96,'rounded','rounded')}${themed}
+      ${at(48,'circle','48 px')}${at(24,'circle','24 px')}${bar}</div>`;
+  };
+  const html=`<div style="background:#FCFCF9;width:1100px"><div style="padding:16px 18px;font:20px Brand;color:#102D33">Launcher, themed and status bar icons · Preview 120 and this build</div>
+    ${row('Preview 120',oldSvg,false,true)}${row('Ang 100',master,true,false)}</div>`;
+  shoot(html,path.join(root,'evidence/ang100/design/icon/before-after.png'),1100,420,false);
+}
 function assets(only){
   const master=read(path.join(src,'soulstride-icon.svg'));
   const glyph=read(path.join(src,'soulstride-notification.svg'));
@@ -119,5 +142,6 @@ const mode=process.argv[2];
 try{
   if(mode==='sheet')sheet();
   else if(mode==='assets')assets(process.argv[3]);
-  else throw Error('Use: sheet | assets');
+  else if(mode==='compare')compare(process.argv[3],process.argv[4]||'#083F3B');
+  else throw Error('Use: sheet | assets [job] | compare <old-foreground.png> [colour]');
 }finally{fs.rmSync(work,{recursive:true,force:true})}
