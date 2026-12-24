@@ -1,0 +1,58 @@
+{
+  "group": "group.A5J",
+  "read": "Siree Raag, Mahalla 1, shabad 10 (Guru Nanak Dev Ji, Angs 17–18). It follows shabad 9, where the soul-bride has no boat, raft or ladder to reach the distant Beloved and the Guru becomes all of them; here the brides are no longer alone. Stanza 1 is an invitation: come, sisters, dear companions, let us embrace and, meeting, tell stories of our all-powerful Husband; all virtues are the True Master’s, all faults are ours. The rahao turns to the Creator: everyone rests on Your strength; let us reflect on the one Word; when You are with us, what else? (one reading: what more could we need; Sahib Singh: who else could harm us). Stanza 2 sends the companions to ask the happy brides by what virtues they enjoyed the Beloved: they are adorned with sahaj and santokh, they speak sweetly, and the Beloved, full of delight, is met when the Guru’s Word is heard. Stanza 3 widens into wonder: how many Your creative powers, how vast Your gift, how many beings praise You day and night, how many forms and colours, of high and low standing alike (jaat ajaat). Stanza 4: meeting the True One, truth wells up and merges in truth; awareness comes, honour dawns and through the Guru’s words fear is consumed (Sahib Singh: worldly fear ended; another rendering: one is filled with reverent awe); Nanak, the True King unites by Himself. Shabad 11 continues with fear departing when the True One is met.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+    "https://www.gurugranthdarpan.net/0017.html"
+  ],
+  "insights": [
+    {
+      "id": "A5J.1",
+      "insight": "Companions on the path meet to tell stories of the Beloved, and they say together, in an embrace, that every virtue is the Master’s and every fault ours: humility that refuses both to rank others by their faults and to claim goodness as one’s own medal.",
+      "evidence": ["sg.17.7ADR", "sg.17.YNB5", "sg.17.TM80"],
+      "misunderstanding": "Someone else’s goodness is my loss and someone else’s faults are my gain; or, “all faults are ours” means self-contempt.",
+      "change": "Notice when a gathering turns into a scoreboard of other people’s faults or of my own devotion, and place myself among those who stumble without calling myself worthless.",
+      "lesson": "siree.10"
+    },
+    {
+      "id": "A5J.2",
+      "insight": "Rahao: everyone stands on the Creator’s strength, so the companions reflect on the one Word; with the Creator present, nothing else is needed (or, on Sahib Singh’s reading, nothing else can harm).",
+      "evidence": ["sg.17.WTHP", "sg.17.QT7D"],
+      "misunderstanding": "Depending on the Creator makes one’s own effort, apology or practice pointless.",
+      "change": "Let the Word, not standing or comparison, be the centre the talk returns to; keep owning one’s own slips.",
+      "lesson": "siree.10"
+    },
+    {
+      "id": "A5J.3",
+      "insight": "Those who long for closeness are told to go and ask the happy brides what brought them there; the answer is an inward adornment of ease, contentment and sweet speech, and the Beloved met when the Guru’s Word is heard.",
+      "evidence": ["sg.17.ERS5", "sg.17.8T7Z", "sg.17.VVJN"],
+      "misunderstanding": "Another person’s steadiness is luck, temperament or circumstance, or else a technique to copy and track.",
+      "change": "Replace envy or explaining-away with a humble question about how a steady person lives, and try the smallest part of the answer without turning it into a contest.",
+      "lesson": "siree.10"
+    },
+    {
+      "id": "A5J.4",
+      "insight": "The circle of praise is wider than any gathering: countless beings of every form and colour, those ranked high and those ranked low, praise the One day and night.",
+      "evidence": ["sg.18.FG00", "sg.18.RRY0", "sg.18.8J2P"],
+      "misunderstanding": "“Jaat ajaat” endorses ranking by birth, or the newest and slowest have least to teach.",
+      "change": "Widen whom I count among the praisers and whom I would ask, including the person I had ranked lowest.",
+      "lesson": "siree.10"
+    },
+    {
+      "id": "A5J.5",
+      "insight": "Meeting the True One, truth wells up, awareness and honour rise and the Guru’s words consume fear; union is the True King’s own doing.",
+      "evidence": ["sg.18.P39N", "sg.18.RCP5", "sg.18.1PDG"],
+      "misunderstanding": "Closeness is a debt to be paid off or a streak to be won by the companions’ own effort.",
+      "change": "Hold practice as listening and receptiveness, and after a slip, mend it instead of paying a spiritual fine.",
+      "lesson": "siree.10"
+    }
+  ],
+  "lines": [
+    {"from": "sg.17.40MF", "to": "sg.17.40MF", "role": "heading", "lesson": "siree.10", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.17.7ADR", "to": "sg.17.VVJN", "role": "focus", "lesson": "siree.10", "why": "The companions’ embrace and stories of the Beloved, virtues the Master’s and faults ours, the rahao on the one Word, and the question to the happy brides about ease, contentment, sweet speech and the Guru’s Word: every stage turns on these lines."},
+    {"from": "sg.18.FG00", "to": "sg.18.8J2P", "role": "support", "lesson": "siree.10", "why": "Wonder at countless beings, of high and low standing alike, praising day and night; named in the young and adult reads to widen the circle, and behind the adult turn towards the newest, slowest reader."},
+    {"from": "sg.18.P39N", "to": "sg.18.1PDG", "role": "support", "lesson": "siree.10", "why": "Truth welling up, fear consumed through the Guru’s words and the True King uniting by Himself; named in the adult read and in the young feedback that practice is not a fine paid off, and kept from becoming a promise."}
+  ],
+  "gaps": []
+}

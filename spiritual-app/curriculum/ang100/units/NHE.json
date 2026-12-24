@@ -1,0 +1,66 @@
+{
+  "group": "group.NHE",
+  "read": "Siree Raag, Mahalla 1, shabad 13 (Angs 18–19), between shabad 12 (metal merging into metal, the dust of the saints, the high mansion recognised within by grace) and shabad 14 (the body left fearsome when the soul departs). Guru Nanak Dev Ji returns to the bride. Stanza 1: cursed is the life of the bride estranged from her Husband, robbed by love of another; like a wall of saline earth she crumbles day and night; without the Word there is no peace, and without the Beloved the pain does not leave. The rahao: young bride, what is adornment without your Beloved? She finds no shelter at the door or in the house, and the false is disgraced in the court (SriGranth renders dar ghar as this world and the next; Sahib Singh as the Lord’s door and house). Stanza 2: the wise True One never errs; He is the great farmer who first prepares the ground (Sahib Singh: the human heart) and then gives the seed of the true Name; from the one Name the nine treasures grow, and by grace the mark is set. Stanza 3: one who knows of the Guru yet does not recognise the Guru, what conduct or way of life is that? (SriGranth: one who is knowledgeable but does not know the Guru; Sahib Singh: one who knowingly disregards the Guru.) The blind have forgotten the Name; the self-willed live in pitch darkness, and coming and going does not end. Stanza 4: she has sandalwood, saffron and vermilion for her parting bought, perfume, betel and camphor in plenty; if the bride does not please her Husband, all the display is false. Stanza 5: all indulgences are futile and all adornments vikaar (Sahib Singh: worthless; other translations: corrupting), which the teen and adult reads render as futile; until the Word pierces within, how can she look beautiful at the Guru’s door? Nanak: blessed are the brides who love their Husband. The bride is every soul and the Husband is the One; the shabad questions adornment and ritual display offered in place of love, not beauty itself.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+    "https://www.gurugranthdarpan.net/0018.html",
+    "https://www.gurugranthdarpan.net/0019.html"
+  ],
+  "insights": [
+    {
+      "id": "NHE.1",
+      "insight": "The rahao asks what adornment is worth without the Beloved. Adornment exists for the Beloved; when it is offered in place of love it finds no shelter, and the bought trappings of stanza 4 are false display if they do not please the Husband.",
+      "evidence": ["sg.18.EP5V", "sg.19.KVSA", "sg.19.TXGX"],
+      "misunderstanding": "Adornment, beauty, cultural dress or careful preparation is condemned in itself; or, the more beautiful the offering, the more love it shows.",
+      "change": "Notice when preparing to show love (a card, slides, a livestream, a gift) has taken love’s place, and put it down long enough to be with the one it is for, without despising beauty or effort.",
+      "lesson": "siree.13"
+    },
+    {
+      "id": "NHE.2",
+      "insight": "A life pulled by love of another crumbles quietly, day and night, like a wall of saline earth; without the Word there is no peace, and without the Beloved the ache stays.",
+      "evidence": ["sg.18.YSFY", "sg.18.AF2E", "sg.18.AXGY"],
+      "misunderstanding": "“Dhrig jeevan dohaaganee” is a verdict on someone’s worth or on widows, divorced or single people.",
+      "change": "Notice slow erosion when the trappings of devotion absorb the attention meant for it, as the young livestreamer does when kirtan has become levels and cues.",
+      "lesson": "siree.13"
+    },
+    {
+      "id": "NHE.3",
+      "insight": "The One is the wise, unerring Farmer who first prepares the ground and then gives the seed of the true Name; from the one Name the nine treasures grow, by grace. In one reading the ground is the human heart, so no lovely offering can make the Word take root, in oneself or in another.",
+      "evidence": ["sg.19.3DS0", "sg.19.K4JU", "sg.19.E3J9"],
+      "misunderstanding": "The seeker, or a parent for a child, must make the whole field ready alone, and enough beautiful effort will make the seed grow.",
+      "change": "Offer what one has with love and leave the ground of someone else’s heart to the Farmer: the mother gives the gutka with a hug and no speech, and the teen offers two plain sentences as a seed only just sown.",
+      "lesson": "siree.13"
+    },
+    {
+      "id": "NHE.4",
+      "insight": "Knowing of the Guru without recognising the Guru leaves conduct unformed; the shabad sets this beside forgetting the Name and the darkness of the self-willed.",
+      "evidence": ["sg.19.7MFC", "sg.19.VVSC", "sg.19.UTX1"],
+      "misunderstanding": "Information about Gurbani, or a polished presentation of it, is the same as letting it reach me.",
+      "change": "Move from decorating the words to spending time with them: the teen leaves the animation and sits with the line she copied the meaning of.",
+      "lesson": "siree.13"
+    },
+    {
+      "id": "NHE.5",
+      "insight": "Costly sandalwood, saffron, vermilion, perfume, betel and camphor are false display if they do not please the Beloved; all adornment is futile until the Word pierces within, and Nanak calls blessed the bride who loves.",
+      "evidence": ["sg.19.8MTR", "sg.19.UNDV", "sg.19.TXGX", "sg.19.GADR", "sg.19.CCZ7", "sg.19.GFS2"],
+      "misunderstanding": "A beautiful display is enough to show love, so adding more of it can repair what is missing.",
+      "change": "Spend less effort on how devotion and love look and more on letting the Word in and being present: the boy caps the glue and helps with the bags; the young man lets Jasnoor run the desk and sits in the hall.",
+      "lesson": "siree.13"
+    }
+  ],
+  "lines": [
+    {"from": "sg.18.4JVT", "to": "sg.18.4JVT", "role": "heading", "lesson": "siree.13", "why": "Siree Raag, Mahalla 1 heading. It names Guru Nanak Dev Ji, whom every read credits, and opens shabad 13 after group.KWS."},
+    {"from": "sg.18.YSFY", "to": "sg.18.AF2E", "role": "support", "lesson": "siree.13", "why": "The estranged bride crumbling like a wall of saline earth: the erosion the rahao answers. Explained in the adult read and the movement; the young stage enacts quiet erosion behind the livestream glass. “Dhrig jeevan” is never applied to a person or a marital status."},
+    {"from": "sg.18.AXGY", "to": "sg.19.KVSA", "role": "focus", "lesson": "siree.13", "why": "First excerpt: no peace without the Word, no end of pain without the Beloved, and the rahao, what is adornment without Him? Every stage asks whom the adorning is for; KVSA is kept as the shabad’s own line, not taught as a threat."},
+    {"from": "sg.19.3DS0", "to": "sg.19.E3J9", "role": "focus", "lesson": "siree.13", "why": "Second excerpt: the wise Farmer prepares the ground and gives the seed of the Name; the nine treasures grow by grace. Named in every read; central in the adult story, where the ground in the son’s heart is not the mother’s to prepare, and in the teen’s plain sentences as a seed just sown."},
+    {"from": "sg.19.7MFC", "to": "sg.19.7MFC", "role": "support", "lesson": "siree.13", "why": "Knowing of the Guru without recognising the Guru: named in the adult read and enacted by the teen, who has copied a line’s meaning but has nothing of her own to say about it."},
+    {"from": "sg.19.VVSC", "to": "sg.19.UTX1", "role": "context", "lesson": "siree.13", "why": "The blind forgetting the Name, the darkness of the self-willed and unending coming and going are read in place and kept contemplative; no story applies them to a person. See the gap."},
+    {"from": "sg.19.8MTR", "to": "sg.19.UNDV", "role": "support", "lesson": "siree.13", "why": "The bought adornments (sandalwood, saffron, vermilion for the parting, perfume, betel, camphor) are named in every read as the bride’s preparations, the image behind the card, slides, livestream and velvet gutka. Never taught as a judgement on make-up or cultural dress."},
+    {"from": "sg.19.TXGX", "to": "sg.19.GFS2", "role": "focus", "lesson": "siree.13", "why": "Third excerpt: if she does not please the Husband all display is false; indulgences and adornments are futile until the Word pierces within; blessed is the bride who loves. Carries every stage’s turn from preparing to show love to being with the one it is for."}
+  ],
+  "gaps": [
+    {"ids": ["sg.19.VVSC", "sg.19.UTX1"], "why": "Blindness, pitch darkness and unending coming and going are read in place (movement and decision-map read) but not applied in any story: turned into a scenario they would become a verdict on a person or a threat about rebirth, which the caution forbids. The neighbouring group.N2F (shabad 14) and group.JTN (shabad 15) take up death and the coming and going of those who do not understand the Name directly."},
+    {"ids": ["sg.19.KVSA"], "why": "Readings of dar ghar differ (SriGranth: this world and the next; Sahib Singh: the Lord’s door and house). The line is excerpted and paraphrased only as the shabad’s own words (no shelter for the false), and no read or option builds on either reading."}
+  ]
+}

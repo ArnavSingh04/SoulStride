@@ -1,0 +1,58 @@
+{
+  "group": "group.412",
+  "read": "Guru Nanak Dev Ji, Siree Raag, Mahalla 1, Ang 17 (closing numbers 4/8: his eighth shabad in the raag). Stanza 1 pictures a body fragrant as saffron, a tongue of jewels, breath scented with aloe wood and the mark of the sixty-eight pilgrimages on the brow; in such a heart understanding blossoms, and through that understanding the True Name, the treasure of virtues, is praised. One reading takes the stanza as an ideal; another (Darpan) reads the images as what praise of the Name itself brings about. Rahao, addressed to “Baba”: other thinking goes other ways, and other again; practise falsehood a hundred times and its strength is false. Readings differ on the second line: SriGranth renders it as falsehood staying false in its results, while Darpan reads it as each repetition adding to falsehood’s force. Stanza 2: one may be worshipped and called a pir, with the whole world coming; one may have one’s own name proclaimed and be counted among the siddhs; if that honour does not count in the true account, all the worship is ruin. Stanza 3: those whom the True Guru has established no one can erase; the treasure of the Name is within them and it is the Name that becomes manifest; worship the Name, trust the Name, the undivided One, true for ever. Stanza 4: when dust mixes with dust, what becomes of the soul? All cleverness burns and one rises and leaves weeping; Nanak asks what comes of reaching the door having forgotten the Name. The movement runs from the blossomed understanding that praises the Name, through the rahao’s verdict on other thinking and repeated falsehood, to the hollowness of worship and fame without true honour and the unerasable standing of those in whom the Name shows, and closes on a contemplative question. It follows group.MDE, shabad 7 (refrain: other pleasures of eating, wearing, riding and sleeping are ruin), and precedes group.21S, shabad 9 (the bride with no boat or raft, for whom the Guru is ladder, boat and raft).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+    "https://www.gurugranthdarpan.net/0017.html"
+  ],
+  "insights": [
+    {
+      "id": "412.1",
+      "insight": "Rahao: thinking that strays from the Name keeps shifting, other and other again. Practising falsehood a hundred times gives it only a false strength; in one reading each repetition also tightens its hold. Repetition, shares or a following cannot make a claim, a title or a story true.",
+      "evidence": ["sg.17.9008", "sg.17.QZ91"],
+      "misunderstanding": "Once enough people repeat something and honour it, it is as good as true.",
+      "change": "Notice when a story, a credit or a title is being carried by repetition rather than truth; stop adding to it and tell it at its real size.",
+      "lesson": "siree.8"
+    },
+    {
+      "id": "412.2",
+      "insight": "Being worshipped as a pir, sought by the whole world, famous and counted among the accomplished is ruin if that honour does not count in the true account. Acclaim is not standing, and the true account is not ours to write for ourselves or for others.",
+      "evidence": ["sg.17.U0CW", "sg.17.ZXPS", "sg.17.0ZLQ"],
+      "misunderstanding": "A large following, a revered title or a viral reputation proves spiritual standing.",
+      "change": "Separate being admired from being true: decline or correct a title that says more than is so, and honour others for what can be seen rather than assigning them a rank before the One.",
+      "lesson": "siree.8"
+    },
+    {
+      "id": "412.3",
+      "insight": "Those the True Guru establishes cannot be erased. The Name is the treasure within them and it is the Name that shows through them, not their own name; the Name is what is worshipped and trusted. Standing does not need image management, and honour can be passed on to the Name rather than collected.",
+      "evidence": ["sg.17.CARQ", "sg.17.DAXD", "sg.17.5J3W"],
+      "misunderstanding": "To keep any standing I must defend my reputation, or else swing to false modesty and give up what I can honestly offer.",
+      "change": "Offer what I truly have at its real size, let the Guru’s words rather than my name be at the centre, and stand beside people rather than in front of them.",
+      "lesson": "siree.8"
+    },
+    {
+      "id": "412.4",
+      "insight": "Stanza 1 measures refinement by one thing: the blossomed understanding praises the True Name, the treasure of virtues. Fragrance, a jewelled tongue and the mark of pilgrimages are images of that understanding (in one reading, of what praise of the Name brings), not ends in themselves.",
+      "evidence": ["sg.17.L30U", "sg.17.TXG1", "sg.17.BKJN"],
+      "misunderstanding": "Polish, eloquence and visible marks of piety are the goal.",
+      "change": "Let preparation and skill serve the words and their praise, not a display of expertise.",
+      "lesson": "siree.8"
+    },
+    {
+      "id": "412.5",
+      "insight": "When dust returns to dust all cleverness burns away, and Nanak asks what comes of reaching the door having forgotten the Name. Held contemplatively, it shows image management and cleverness as things that do not last.",
+      "evidence": ["sg.17.XF96", "sg.17.SAS5", "sg.17.GFUS"],
+      "misunderstanding": "The closing stanza is a threat about death.",
+      "change": "Notice where cleverness is doing the work of hiding the truth, and let the closing question turn attention back to the Name rather than to fear.",
+      "lesson": "siree.8"
+    }
+  ],
+  "lines": [
+    {"from": "sg.17.28QX", "to": "sg.17.28QX", "role": "heading", "lesson": "siree.8", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.17.L30U", "to": "sg.17.BKJN", "role": "support", "lesson": "siree.8", "why": "The saffron, jewelled-tongue and pilgrimage-mark stanza whose blossomed understanding praises the Name; taught in the young and adult reads, where the prep item lets preparation serve the words rather than an expert image."},
+    {"from": "sg.17.9008", "to": "sg.17.0ZLQ", "role": "focus", "lesson": "siree.8", "why": "First excerpt: the rahao on other thinking and hundredfold falsehood, then worship as a pir and a name among the siddhs that is ruin without honour in the true account; the snake story, the misattributed post, the expert poster and the Baba ji caption all test it."},
+    {"from": "sg.17.CARQ", "to": "sg.17.5J3W", "role": "focus", "lesson": "siree.8", "why": "Second excerpt: those the True Guru establishes cannot be erased and it is the Name, not their own name, that shows; carried by the keys that put the Guru’s words, the sangat and the Name at the centre rather than the protagonist."},
+    {"from": "sg.17.XF96", "to": "sg.17.GFUS", "role": "context", "lesson": "siree.8", "why": "Closing stanza of dust, burnt cleverness and the question at the door, read in the adult story and kept contemplative rather than a threat; the young script rival touches cleverness used to hide the truth."}
+  ],
+  "gaps": []
+}

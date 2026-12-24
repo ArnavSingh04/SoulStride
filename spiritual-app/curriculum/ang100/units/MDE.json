@@ -1,0 +1,63 @@
+{
+  "group": "group.MDE",
+  "read": "Siree Raag Mahalla 1, shabad 7 (Angs 16–17), by Guru Nanak Dev Ji, follows his call to write the Name with love as the pen (shabad 6, UN2) and takes the pleasures of a wealthy life one by one, giving each a new meaning. Stanza 1, food: when the mind accepts and trusts, that is every sweet taste; listening is the savoury, speaking with the mouth the sour and tangy, singing the spice; love of the One is the feast of thirty-six dishes, for the one on whom the One looks with grace. The rahao answers: O Baba, the pleasure of other food is ruin, the food by eating which the body is pained and vices run in the mind (Sahib Singh reads “jit khaadhai” as naming which food; other translations read the line as describing all other food). Stanza 2, clothing: a mind dyed in love is red, truth and giving white, cutting away the mind’s darkness blue, attention on the Lord’s feet the robe, contentment the waistband, Your Name my wealth and youth; the rahao returns for other clothing. Stanza 3, riding: understanding Your way is horses with golden trappings; the pursuit of virtues is quiver, arrows, bow, spear and sword-belt; being made manifest with honour is drum and lance; Your grace is my jaat; the rahao returns for other riding. Stanza 4, the house: joy in the Name is house and mansion, Your gracious glance is family; Your command is what pleases You, and there is endlessly more one could say; Nanak, the True King does not consult anyone before deciding (Darpan’s reading: such a life is accepted without being called to account). The final rahao names other sleep, closing the shabad (numbered 4, 7). Shabad 8 (412) follows on falsehood repeated a hundred times and honour that only the Name gives.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+    "https://www.gurugranthdarpan.net/0016.html",
+    "https://www.gurugranthdarpan.net/0017.html"
+  ],
+  "insights": [
+    {
+      "id": "MDE.1",
+      "insight": "Taste is relocated, not banned: accepting and trusting, listening, speaking and singing the One’s praise hold every flavour, and love of the One, given by grace, is the whole feast.",
+      "evidence": ["sg.16.ZPJQ", "sg.16.9DUG", "sg.16.US9V"],
+      "misunderstanding": "Spiritual life means giving up enjoyment and taste, or devotion is a garnish added to the same indulgence.",
+      "change": "Keep the pause or pleasure that leaves body and mind well, and seek the sweetness of listening and singing as a taste in its own right.",
+      "lesson": "siree.7"
+    },
+    {
+      "id": "MDE.2",
+      "insight": "The rahao’s test: a pleasure has become ruin when it pains the body and sets vices running in the mind (greed, anger, envy, pride).",
+      "evidence": ["sg.16.U1P5", "sg.16.C8MH"],
+      "misunderstanding": "If it delights me it must be doing me good; or the line is a dietary rule naming forbidden foods.",
+      "change": "Judge a habit by what it is doing to body and mind, not by how it tastes, looks or what a rule says.",
+      "lesson": "siree.7"
+    },
+    {
+      "id": "MDE.3",
+      "insight": "Clothing is redrawn as qualities (love, truth, giving, a cleansed mind, attention, contentment), and the Name is wealth and youth.",
+      "evidence": ["sg.16.GAKX", "sg.16.YS6G", "sg.16.8U97"],
+      "misunderstanding": "The stanza prescribes colours or a dress code, or makes wanting nice clothes shameful.",
+      "change": "Notice when a garment is wearing me (guarding, comparing, judging) and let contentment, not the next purchase, hold me together.",
+      "lesson": "siree.7"
+    },
+    {
+      "id": "MDE.4",
+      "insight": "Status and display are redrawn: understanding is the fine horse, virtues are the weapons, honour is being made manifest before the One, and “Your grace is my jaat”; the ride that pains the body and stirs pride and envy is ruin.",
+      "evidence": ["sg.16.FNNF", "sg.16.R6CH", "sg.16.PR73", "sg.16.NZGX", "sg.16.68S6"],
+      "misunderstanding": "Worth comes from family name, lineage, caste or display; or the stanza is a statement for or against carrying arms.",
+      "change": "Stop borrowing standing from a car, a postcode, a famous ancestor or a lineage, and stop ranking others by theirs, upward or downward.",
+      "lesson": "siree.7.belonging"
+    },
+    {
+      "id": "MDE.5",
+      "insight": "Home and family are redrawn: joy in the Name is house and mansion and the One’s glance is family; the One’s command is what pleases the One, and the True King needs no one’s counsel.",
+      "evidence": ["sg.16.RB70", "sg.17.TEUS", "sg.17.XFMC"],
+      "misunderstanding": "Earthly home and family are worthless and should be loved less, or belonging is only possible where relatives are.",
+      "change": "Miss and love family fully while not being without belonging in a new place; let a small home be home.",
+      "lesson": "siree.7.belonging"
+    }
+  ],
+  "lines": [
+    {"from": "sg.16.U4CF", "to": "sg.16.U4CF", "role": "heading", "lesson": "siree.7", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji; both lessons name him in every read."},
+    {"from": "sg.16.ZPJQ", "to": "sg.16.C8MH", "role": "focus", "lesson": "siree.7", "why": "Opening excerpt: the feast redrawn (accepting, listening, speaking, singing, love by grace) and the first rahao naming the body-and-mind test that every siree.7 decision turns on."},
+    {"from": "sg.16.GAKX", "to": "sg.16.8U97", "role": "focus", "lesson": "siree.7", "why": "Second excerpt: clothing redrawn as love, truth, giving, cleansing, attention and contentment, with the Name as wealth and youth; carries the teen jacket story and the adult read."},
+    {"from": "sg.16.JUPS", "to": "sg.16.SMQ6", "role": "repeat", "lesson": "siree.7", "why": "Rahao variant for clothing; the same test as the first rahao, quoted in the teen read."},
+    {"from": "sg.16.FNNF", "to": "sg.16.PR73", "role": "focus", "lesson": "siree.7.belonging", "why": "Opening excerpt of the second lesson: horses, weapons and drums redrawn as understanding and virtues, ending “Your grace is my jaat”, the only line in this range that relocates one’s own standing to grace."},
+    {"from": "sg.16.NZGX", "to": "sg.16.68S6", "role": "repeat", "lesson": "siree.7.belonging", "why": "Rahao variant for riding; quoted in the teen and adult reads as the ride that pains the body and stirs vice (prom arrivals, a lineage recital)."},
+    {"from": "sg.16.RB70", "to": "sg.17.XFMC", "role": "focus", "lesson": "siree.7.belonging", "why": "Joy in the Name as home, the One’s glance as family, the command that pleases the One and the True King who needs no counsel; carries the child flat, the young Gurpurab story and the adult read’s two readings of the closing line."},
+    {"from": "sg.17.68RC", "to": "sg.17.1M4Y", "role": "repeat", "lesson": "siree.7.belonging", "why": "Final rahao variant for sleep, closing the shabad’s numbering; quoted at the end of the young read."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,58 @@
+{
+ "group": "group.N2F",
+ "read": "Shabad 14 of Siree Raag, by Guru Nanak Dev Ji, between shabad 13 (adornments are false without love for the Husband Lord) and shabad 15 (the body burned to dust, the mind rusted with maya; cross over through the Word). Stanza 1 begins at a deathbed: when the soul departs, the empty body is frightening; the burning fire goes out and no smoke rises; the five senses, absorbed in duality, are left weeping and helpless. The rahao turns to the listener: foolish one, remember the Lord and cherish His virtues; ego, possessiveness and enticing maya have robbed the whole world through pride. Stanza 2: those who forget the Name and cling to other pursuits are torn two ways and consumed, a fire of craving inside; those the Guru protects come through, the rest are robbed by the cheat of entanglement. Stanza 3 lists a second set of deaths: clinging love and hostility die, the frantic striving tires out, and ego, possessiveness, maya and anger die; the True One is found by grace and the Guru-facing person keeps restraint. Sahib Singh reads this as what dies in the Gurmukh while still living; the words can also be heard as what death itself ends. Stanza 4 closes on living: through truthful deeds, with the Guru’s teaching held close, one meets the True One; such a person is not born and does not die, does not come or go, and, Nanak says, is honoured at the door and robed in the court.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+  "https://www.gurugranthdarpan.net/0019.html"
+ ],
+ "insights": [
+  {
+   "id": "N2F.1",
+   "insight": "The empty body and the fire that goes out without smoke make mortality plain; the senses, spent on other things, are left helpless. The image puts what we fight over into proportion.",
+   "evidence": ["sg.19.5JVK", "sg.19.GK44", "sg.19.WW6X"],
+   "misunderstanding": "The deathbed image is there to frighten people into belief, or describes what happens to a particular person after death.",
+   "change": "Let the plain fact of an ending show what a claim or a quarrel is worth, without fear.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.2",
+   "insight": "Rahao: ego, possessiveness and enticing maya have robbed the whole world through pride; remembering the Lord and cherishing virtue is the alternative. Being in the right does not exempt a person from that robbery.",
+   "evidence": ["sg.19.FEN9", "sg.19.S256"],
+   "misunderstanding": "If I am in the right, holding on to my claim and my grudge isn’t ego; possessiveness only robs greedy people.",
+   "change": "Notice where “I” and “mine” keep a quarrel alive because I am in the right, and remember the One instead of rehearsing the case.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.3",
+   "insight": "A second death is named: clinging, hostility, frantic striving, ego, possessiveness, maya and anger die. In Sahib Singh’s reading this happens in the Guru-facing person while living, found by grace and kept by the Guru’s restraint, so a grudge need not wait for death to end it.",
+   "evidence": ["sg.19.MP2Q", "sg.19.B3G4", "sg.19.AGS1"],
+   "misunderstanding": "Stanza 3 can only describe physical death, or it asks a person to kill all love and give up every fair claim.",
+   "change": "Let the hostility end now: step across first, own my part, raise a fair claim plainly and separately, or set it aside for today.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.4",
+   "insight": "Forgetting the Name and giving oneself wholly to other pursuits leaves a fire of craving burning in the living; the Guru protects, others are robbed by the cheat of entanglement.",
+   "evidence": ["sg.19.QH95", "sg.19.3R7C", "sg.19.MMYT"],
+   "misunderstanding": "Work and responsibilities are themselves the problem.",
+   "change": "Tell the duty apart from the inner fire that drives it, such as rehearsing a grievance instead of sleeping.",
+   "lesson": "siree.14"
+  },
+  {
+   "id": "N2F.5",
+   "insight": "Truthful deeds with the Guru’s teaching held close bring a person to the True One, free of coming and going and honoured at the door. Sahib Singh hears “sachee kaar” as the steady work of remembering the True One, so the lesson pairs any return to honest work with remembrance.",
+   "evidence": ["sg.19.N874", "sg.19.LTFJ", "sg.19.85F7"],
+   "misunderstanding": "Freedom from coming and going is a reward for ritual performance or for giving everything away.",
+   "change": "Return from the quarrel to remembrance and to the true task in front of me, done honestly.",
+   "lesson": "siree.14"
+  }
+ ],
+ "lines": [
+  {"from": "sg.19.EDTC", "to": "sg.19.EDTC", "role": "heading", "lesson": "siree.14", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+  {"from": "sg.19.5JVK", "to": "sg.19.S256", "role": "focus", "lesson": "siree.14", "why": "The empty body, the fire gone out without smoke, the senses left helpless, then the rahao: remember the Lord, because ego and “mine” have robbed the whole world. Every stage opens from an ending and turns on this pause."},
+  {"from": "sg.19.QH95", "to": "sg.19.MMYT", "role": "support", "lesson": "siree.14", "why": "The fire of craving in the living and the Guru’s protection; taught in the teen, young and adult reads and in the young adult’s afternoon of replaying a grievance."},
+  {"from": "sg.19.MP2Q", "to": "sg.19.AGS1", "role": "focus", "lesson": "siree.14", "why": "The second death of clinging, hostility, striving, ego, possessiveness and anger, by grace and restraint; every stage tests whether a quarrel can end now, with Sahib Singh’s reading named as one reading."},
+  {"from": "sg.19.N874", "to": "sg.19.85F7", "role": "support", "lesson": "siree.14", "why": "Truthful deeds with the Guru’s teaching end coming and going; taught in the adult read and behind the young adult’s return to the handover rather than the quarrel."}
+ ],
+ "gaps": []
+}
