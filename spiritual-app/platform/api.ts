@@ -1,19 +1,26 @@
 import {ZodError} from 'zod';
 import {authenticate,identifier,signIn,sync} from './auth';
-import {Denied,lock,type DB} from './db';
+import {Denied,limited,lock,type DB} from './db';
 import {guide,cancelGuide} from './guide';
 import {grant,reader,current,lookup,objectBytes} from './content';
 import {consent,repeats} from './member';
 import {Meter} from './meter';
 import {manifest} from './publication';
 import {download,type Store} from './packs';
+import {bindDevice,erase,identify,signOut} from './identity';
+import {integrityConfig,type IntegrityConfig} from './integrity';
+import {limits as configured,type Limits} from './limits';
+import {submitReport} from './reports';
 import type {Provider} from './provider';
 
 type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string};
 type Response={statusCode:number;headers:Record<string,string>;body:string;isBase64Encoded?:boolean};
+export type Options={integrity?:IntegrityConfig;limits?:Limits};
 const respond=(data:unknown,code=200):Response=>({statusCode:code,
   headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'},body:JSON.stringify(data)});
-export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?:Store){
+const field=(payload:unknown,key:string)=>payload&&typeof payload==='object'&&!Array.isArray(payload)?(payload as Record<string,unknown>)[key]:undefined;
+export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?:Store,options:Options={}){
+  const integrity=options.integrity??integrityConfig(), limits=options.limits??configured();
   return async(input:Input):Promise<Response>=>{
     try{
       const {method,path,body='',ip,bearer,guest}=input;
@@ -25,6 +32,8 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       let payload;
       try{payload=body?JSON.parse(body):undefined}catch{throw new Denied(400)}
       if(method==='POST'&&path==='/v1/session')return respond(await signIn(db,payload,ip,clock()));
+      // No invitation: a device secret creates or renews a scoped anonymous identity.
+      if(method==='POST'&&path==='/v2/identity')return respond(await identify(db,payload,ip,clock(),integrity,limits));
       if(method==='POST'&&path==='/v2/access')return respond(await grant(db,ip,clock(),payload));
       if((method==='GET'&&(path==='/v2/current'||path==='/v2/teaching'||path.startsWith('/v2/objects/')))||
          (method==='POST'&&path==='/v2/search')){
@@ -33,26 +42,38 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
         if(path==='/v2/search')return respond(await lookup(db,payload));
         return await objectBytes(db,store,path.slice('/v2/objects/'.length));
       }
-      const user=await authenticate(db,bearer,clock()), subject=user.subject;
+      const user=await authenticate(db,bearer,clock()), subject=user.subject, anonymous=user.kind==='anonymous';
       if(method==='DELETE'&&path==='/v1/session'){
-        await db.transaction(async tx=>{
-          await lock(tx,subject);
-          await tx.query('DELETE FROM soul.sessions WHERE subject=$1 AND token_hash=$2',[subject,user.tokenHash]);
-        });
+        await signOut(db,user);
         return respond({ok:true});
       }
+      if(method==='POST'&&path==='/v2/identity/device')return respond(await bindDevice(db,user,payload,clock(),limits));
+      if(method==='DELETE'&&path==='/v2/account')return respond(await erase(db,user,payload,ip,clock(),limits));
+      if(method==='POST'&&path==='/v2/reports')return respond(await submitReport(db,user,payload,ip,clock(),limits));
       if(method==='GET'&&path==='/v1/manifest')return respond(await manifest(db));
       if(method==='GET'&&path.startsWith('/v1/packs/')&&store){
         const data=await download(db,store,identifier.parse(path.slice(10)));
         return {...respond(null),body:data};
       }
-      if(method==='GET'&&path==='/v1/budget')return respond(await new Meter(db,clock).budget(subject));
+      if(method==='GET'&&path==='/v1/budget')return respond(await new Meter(db,clock,limits).budget(subject));
+      // Anonymous identities keep lesson progress on the device only.
+      if(anonymous&&method==='POST'&&(path==='/v1/progress'||path==='/v2/reviews'))throw new Denied(403);
       if(method==='POST'&&path==='/v1/progress')return respond(await sync(db,subject,payload,guest));
       if(method==='POST'&&path==='/v2/reviews')return respond(await repeats(db,user,payload,guest));
       if(path==='/v2/consent'&&(method==='POST'||method==='GET'))
         return respond(await consent(db,user,clock(),method==='POST'?payload??null:undefined));
-      if(method==='POST'&&(path==='/v2/guide'||path==='/v1/guide'))
+      if(method==='POST'&&(path==='/v2/guide'||path==='/v1/guide')){
+        if(anonymous){
+          // Adults only, explicit v2 consent only, no saved history. A
+          // restricted request is refused before any thread, hold or provider call.
+          const stage=field(payload,'stage');
+          if(path==='/v1/guide'||stage==='child'||stage==='teen')throw new Denied(403);
+          await limited(db,'guide-ip',ip,limits.guidePerIpMinute,clock());
+          await limited(db,'guide-day',subject,limits.guidePerDay,clock(),86400000);
+          if(payload&&typeof payload==='object'&&!Array.isArray(payload))payload={...payload,remember:false};
+        }
         return respond(await guide(db,{...user,explicitConsent:path==='/v2/guide'},payload,provider,clock));
+      }
       const pending=path.match(/^\/v1\/guide\/([^/]+)\/pending\/([^/]+)$/);
       if(method==='DELETE'&&pending)return respond(await cancelGuide(db,user,pending[1],pending[2],clock));
       if((method==='GET'||method==='DELETE')&&path.startsWith('/v1/guide/')){
