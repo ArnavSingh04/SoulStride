@@ -240,7 +240,7 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
     <Bar title={learn}>
       <Tool id="choose-study" icon="search-outline" label={more} onPress={()=>toggle(true)}/>
     </Bar>
-    <FlatList ref={list} data={rows} testID="journey" keyExtractor={r=>r.kind==='lesson'?'l'+r.i:r.kind==='section'?'s'+r.sec.key:'c'+r.c.strand}
+    <FlatList ref={list} data={rows} extraData={[s.done,s.step,current,lang]} testID="journey" keyExtractor={r=>r.kind==='lesson'?'l'+r.i:r.kind==='section'?'s'+r.sec.key:'c'+r.c.strand}
       ListHeaderComponent={card} renderItem={renderRow} initialNumToRender={14} maxToRenderPerBatch={12} windowSize={9}
       onScroll={({nativeEvent:e})=>setDistant(e.contentOffset.y>header.current-24)} scrollEventThrottle={120}
       ListFooterComponent={<View style={{height:space.xl}}/>}/>

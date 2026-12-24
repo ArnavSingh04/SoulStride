@@ -21,11 +21,12 @@ type Art={sky:string;glow:string;sun:string;far:string;mid:string;near:string;ri
 type Scheme={day:Colors;night:Colors;highDay:Partial<Colors>;highNight:Partial<Colors>;art:{day:Art;night:Art}};
 
 export const schemes:Record<PaletteName,Scheme>={
-  // The original SoulStride teal. Keep these values stable for returning readers.
+  // The original SoulStride teal. Light values are unchanged for returning
+  // readers; night ink is a little softer for long reading in the dark.
   teal:{
     day:{paper:'#FCFCF9',card:'#FFFFFF',ink:'#102D33',soft:'#4D6268',edge:'#DCE5E4',line:'#7E9599',mint:'#E2F3F0',action:'#006960',on:'#FFFFFF',
       amber:'#FFBE65',warm:'#FFF0D9',deep:'#7D420A',error:'#9A3C28',wrong:'#FFEBE4',scrim:'#041F2480'},
-    night:{paper:'#0C1C22',card:'#152A30',ink:'#F2F7F5',soft:'#B7CACE',edge:'#355056',line:'#6F8C92',mint:'#163D41',action:'#76E0CC',on:'#063532',
+    night:{paper:'#0C1C22',card:'#152A30',ink:'#E6EFED',soft:'#B7CACE',edge:'#355056',line:'#6F8C92',mint:'#163D41',action:'#76E0CC',on:'#063532',
       amber:'#FFCF82',warm:'#49321B',deep:'#FFE2AE',error:'#FFB8A1',wrong:'#512723',scrim:'#000000A6'},
     highDay:{paper:'#FFFFFF',ink:'#07181B',soft:'#182F33',edge:'#617C80',line:'#3F5A5E',action:'#00493D',error:'#7A2614'},
     highNight:{paper:'#000000',card:'#0B1A1E',ink:'#FFFFFF',soft:'#F1F7F8',edge:'#9EB9BC',line:'#C4DADC',action:'#A4FFDF'},
@@ -37,7 +38,7 @@ export const schemes:Record<PaletteName,Scheme>={
   saffron:{
     day:{paper:'#FFFBF3',card:'#FFFFFF',ink:'#1C1F45',soft:'#4E5276',edge:'#ECE3D3',line:'#968B79',mint:'#FFEFD3',action:'#33308F',on:'#FFFFFF',
       amber:'#F59E0B',warm:'#FFE7C2',deep:'#7A3E00',error:'#A1331F',wrong:'#FFE6DF',scrim:'#1C1F4580'},
-    night:{paper:'#0F1030',card:'#1A1C45',ink:'#F6F1E7',soft:'#C3C3DE',edge:'#34376A',line:'#7477A8',mint:'#2A2A62',action:'#FFB547',on:'#1C1F45',
+    night:{paper:'#0F1030',card:'#1A1C45',ink:'#EEE9DE',soft:'#C3C3DE',edge:'#34376A',line:'#7477A8',mint:'#2A2A62',action:'#FFB547',on:'#1C1F45',
       amber:'#FFC870',warm:'#4A3214',deep:'#FFD9A0',error:'#FFB4A3',wrong:'#4E2230',scrim:'#000000A6'},
     highDay:{paper:'#FFFFFF',ink:'#0B0D26',soft:'#22254A',edge:'#8A8170',line:'#4A4538',action:'#211E6E',error:'#7E2614',deep:'#5C2E00'},
     highNight:{paper:'#000000',card:'#10112B',ink:'#FFFFFF',soft:'#F0F0FA',edge:'#A3A6D6',line:'#C9CBEA',action:'#FFC66E'},
@@ -48,7 +49,7 @@ export const schemes:Record<PaletteName,Scheme>={
   earth:{
     day:{paper:'#F8F4EC',card:'#FFFDF8',ink:'#2C251E',soft:'#5F5548',edge:'#E4DACA',line:'#94866F',mint:'#EEE5D3',action:'#7B4A26',on:'#FFFFFF',
       amber:'#D9A04E',warm:'#F6E6CC',deep:'#6E3B12',error:'#9B3524',wrong:'#F9E3DA',scrim:'#2C251E80'},
-    night:{paper:'#17130F',card:'#221D18',ink:'#F1EADF',soft:'#C8BCAB',edge:'#433A30',line:'#857766',mint:'#3A3027',action:'#E2B07A',on:'#2A1B0D',
+    night:{paper:'#17130F',card:'#221D18',ink:'#EBE3D7',soft:'#C8BCAB',edge:'#433A30',line:'#857766',mint:'#3A3027',action:'#E2B07A',on:'#2A1B0D',
       amber:'#E8B86A',warm:'#43301B',deep:'#F3D2A6',error:'#F4AE9C',wrong:'#4A2620',scrim:'#000000A6'},
     highDay:{paper:'#FFFFFF',ink:'#14100B',soft:'#2E271F',edge:'#8F826F',line:'#4D4234',action:'#5A3315',error:'#782516'},
     highNight:{paper:'#000000',card:'#15110D',ink:'#FFFFFF',soft:'#F4EEE5',edge:'#ADA08D',line:'#D2C6B4',action:'#F2C796'},
