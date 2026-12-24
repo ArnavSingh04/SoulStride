@@ -368,19 +368,15 @@ def night_and_contrast(t: Tour):
 
 def offline(t: Tour):
     """An uncached Siree Raag preview with the network off, then back online."""
+    t.home()
     t.tap('tab-learn')
-    t.maybe('return-current')
+    t.tap('choose-study')
+    t.tap('path-search', delay=1.0)
+    t.text('shabad 88')
+    t.key('BACK')
     t.online(False)
     try:
-        secs = [n for n in t.screen() if smoke.name(n).startswith('section-siree')]
-        if not secs:
-            t.tap('strand-siree', scroll=True)
-            time.sleep(.6)
-            t.swipe(steps=2)
-            secs = [n for n in t.screen() if smoke.name(n).startswith('section-siree')]
-        t.tapnode(secs[-1], .8)
-        nodes = [n for n in t.screen() if smoke.name(n).startswith('node-')]
-        t.tapnode(nodes[-1], 2.5)
+        t.tap('found-0', delay=2.5)
         t.shot('18-learn-offline-preview')
         t.key('BACK')
     finally:
