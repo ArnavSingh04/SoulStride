@@ -103,7 +103,7 @@ function unit(seed:number){
   const norm=Math.hypot(...raw);return raw.map(x=>x/norm);
 }
 async function schema3(db:Awaited<ReturnType<typeof fresh>>,schema=3){
-  for(const f of ['002-guide.sql','005-guide-readings.sql'])await db.exec(readFileSync(new URL('../'+f,import.meta.url),'utf8'));
+  for(const f of ['002-guide.sql','006-guide-readings.sql'])await db.exec(readFileSync(new URL('../'+f,import.meta.url),'utf8'));
   const c=await catalogue();
   const keep=c.rows.filter(r=>['group.HH3','group.RBL','japji.1'].includes(r.passage));
   const {rows:[b]}=await db.query(`INSERT INTO soul.guide_builds(revision,manifest) VALUES ($1,$2::jsonb) RETURNING build`,

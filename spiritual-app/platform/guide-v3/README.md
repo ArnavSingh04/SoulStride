@@ -45,7 +45,7 @@ npx tsx guide-v3/release.ts verify <base revision> <base pglite dir>   # offline
 
 The lead then, in this order, with a fresh encrypted export taken first:
 
-1. `npx tsx guide-v3/release.ts migrate` (applies additive `005-guide-readings.sql`; the runtime role gets SELECT only).
+1. `npx tsx guide-v3/release.ts migrate` (applies additive `006-guide-readings.sql`; the runtime role gets SELECT only).
 2. Deploy and verify the Lambda version containing this code **while the pointer still names the schema 2 build**. Behaviour is unchanged (v2 still runs).
 3. `npx tsx guide-v3/release.ts stage <base revision>` uploads the candidate and verifies every stored digest; the pointer does not move.
 4. `npx tsx guide-v3/release.ts activate <candidate> <base revision>` switches the pointer after verifying the target in the same transaction.

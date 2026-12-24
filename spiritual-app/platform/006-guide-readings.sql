@@ -1,4 +1,4 @@
--- Additive. Apply as the migration owner after 002-guide.sql. Adds the
+-- Additive. Apply as the migration owner after 002-guide.sql and 005-access.sql. Adds the
 -- contextual-reading layer used by Guide index schema 3. Schema 2 builds,
 -- the active pointer and every existing row are untouched. Rolling back the
 -- pointer to a schema 2 build needs no schema change.

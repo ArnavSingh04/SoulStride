@@ -123,7 +123,7 @@ async function main(){
   }
   await withStagingOperator(async db=>{
     if(cmd==='migrate'){
-      await db.query(readFileSync(new URL('../005-guide-readings.sql',import.meta.url),'utf8'));
+      await db.query(readFileSync(new URL('../006-guide-readings.sql',import.meta.url),'utf8'));
       const {rows:[caps]}=await db.query(`SELECT has_table_privilege('soulstride_runtime','soul.guide_readings','SELECT') AS reader,
         has_table_privilege('soulstride_runtime','soul.guide_readings','INSERT') AS writer`);
       if(!caps?.reader||caps.writer)throw Error('Role check');

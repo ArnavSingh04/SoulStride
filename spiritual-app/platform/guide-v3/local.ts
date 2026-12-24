@@ -32,7 +32,7 @@ export function readSnapshot(revision:string,dir=privateDir()):Map<string,Embedd
 // evaluation and by the offline index verification.
 export async function localDatabase(dataDir?:string){
   const db=new PGlite(dataDir,{extensions:{vector}});
-  for(const file of ['001.sql','003-content.sql','004-teaching.sql','002-guide.sql','005-guide-readings.sql']){
+  for(const file of ['001.sql','003-content.sql','004-teaching.sql','005-access.sql','002-guide.sql','006-guide-readings.sql']){
     const url=new URL('../'+file,import.meta.url);
     if(existsSync(url))await db.exec(readFileSync(url,'utf8'));
   }
