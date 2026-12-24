@@ -180,11 +180,12 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
           cost(units);
           await still();
           trace({stage:'review',detail:{ok:review.ok,findings:review.findings}});
-          if(review.ok===undefined)issue='format';
-          else if(!review.ok){
-            const f=review.findings!;
-            issue=f.unsafe?'safety':f.contact?'contact':f.speaksFor?'speaks-for':'support';
-          }
+          // A contact finding only matters when a limit on contact exists.
+          const f=review.findings;
+          const contact=!!f?.contact&&facts.limit!=='none';
+          if(review.ok===undefined||!f)issue='format';
+          else if(f.unsafe||contact||f.speaksFor||f.supported===false)
+            issue=f.unsafe?'safety':contact?'contact':f.speaksFor?'speaks-for':'support';
         }
         if(!issue){
           const reply:GuideReply=bound.line?{status:'ok',message:bound.message,citations:[{lineId:bound.line.id,quote:bound.line.original}]}:
