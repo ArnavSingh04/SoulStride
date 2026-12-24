@@ -17,7 +17,7 @@ export async function handler(event:APIGatewayProxyEventV2){
     }
     const outcome=await api(connection,invoke,undefined,store)({method:event.requestContext.http.method,
       path:event.requestContext.http.path,ip:event.requestContext.http.sourceIp,
-      bearer:event.headers.authorization,guest:event.headers['x-guest-claim'],
+      bearer:event.headers.authorization,guest:event.headers['x-guest-claim'],edition:event.headers['x-teaching-major'],
       body:event.isBase64Encoded?Buffer.from(event.body??'','base64').toString('utf8'):event.body});
     console.info('api status',outcome.statusCode);
     return outcome;

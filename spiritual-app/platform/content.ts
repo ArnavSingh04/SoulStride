@@ -27,7 +27,22 @@ export async function reader(db:DB,bearer:string|undefined,now:Date,ip:string,se
   if(!rows.length)throw new Denied(401);
   await limited(db,search?'find':'read',ip,search?36:144,now);
 }
-export async function current(db:DB,teaching=false){
+// A client names the highest teaching major it understands. Absent or
+// unknown values, an unset pointer and a server without 005-edition.sql all
+// fall back to the 2.x teaching pointer, which every earlier client reads.
+export function teachingMajor(header:string|undefined){
+  const n=/^\s*[1-9][0-9]?\s*$/.test(header??'')?Number(header):0;
+  return n>=3?n:undefined;
+}
+const missingTable=(e:unknown)=>(e as {code?:string})?.code==='42P01';
+export async function current(db:DB,teaching=false,major?:number){
+  if(teaching&&major){
+    try{
+      const {rows:[row]}=await db.query(`SELECT digest AS sha256,bytes FROM soul.edition_channel e
+        JOIN soul.course_versions USING(version) WHERE e.major<=$1 ORDER BY e.major DESC LIMIT 1`,[major]);
+      if(row)return row;
+    }catch(e){if(!missingTable(e))throw e}
+  }
   const {rows:[row]}=await db.query(`SELECT digest AS sha256,bytes FROM soul.${teaching?'teaching_channel':'course_channel'}
     JOIN soul.course_versions USING(version) WHERE id=1`);
   if(!row)throw new Denied(503);
@@ -42,9 +57,15 @@ export async function lookup(db:DB,payload:unknown){
 export async function objectBytes(db:DB,store:Store|undefined,sha:string){
   if(!digestPattern.test(sha))throw new Denied(404);
   if(!store)throw new Denied(503);
-  const {rows:[row]}=await db.query(`SELECT o.bytes FROM (SELECT * FROM soul.course_channel UNION ALL SELECT * FROM soul.teaching_channel) c
+  let {rows:[row]}=await db.query(`SELECT o.bytes FROM (SELECT * FROM soul.course_channel UNION ALL SELECT * FROM soul.teaching_channel) c
     JOIN soul.course_objects o ON o.version IN(c.version,c.fallback)
     WHERE c.id=1 AND o.digest=$1 LIMIT 1`,[sha]);
+  if(!row){
+    try{
+      ({rows:[row]}=await db.query(`SELECT o.bytes FROM soul.edition_channel c
+        JOIN soul.course_objects o ON o.version IN(c.version,c.fallback) WHERE o.digest=$1 LIMIT 1`,[sha]));
+    }catch(e){if(!missingTable(e))throw e}
+  }
   if(!row)throw new Denied(404);
   const data=await store.get(pathFor(sha));
   if(!data.length||data.length>maxManifestBytes||data.length!==row.bytes||digest(data)!==sha)

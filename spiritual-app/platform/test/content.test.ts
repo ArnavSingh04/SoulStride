@@ -8,7 +8,8 @@ import {api} from '../api';
 import {digest} from '../db';
 import type {Store} from '../packs';
 import {pathFor} from '../content';
-import {activateCourse,stageCourse,status,type Candidate} from '../course';
+import {readFileSync} from 'node:fs';
+import {activateCourse,activateEdition,stageCourse,status,type Candidate} from '../course';
 import {type CourseManifest,projection,angKey,windowWidth,starter,lessonKey,validateManifest} from '../../shared/v2';
 import {locales,stages} from '../../shared/v1';
 
@@ -174,4 +175,57 @@ test('teaching and legacy pointers are independent, including fallback objects a
   a.equal(await active('current'),old.sha);
   a.equal(await object(second.sha),200);
   await a.rejects(activateCourse(db,'2.7.0','2.8.0',old.sha,true),/Wrong client channel/);
+});
+
+test('a 3.x edition reaches only clients that ask for it, before and after its migration, and rolls back',async t=>{
+  const db=await fresh();
+  t.after(()=>db.close());
+  const memory=new Map<string,Buffer>();
+  const store:Store={create:async(k,b)=>{if(!memory.has(k))memory.set(k,b)},get:async k=>memory.get(k)!};
+  const old=candidate('2.7.0'),released=candidate('2.9.0','2.7.0',true),next=candidate('3.0.0','2.9.0',true);
+  await stageCourse(db,store,old);
+  await activateCourse(db,'2.7.0','none',old.sha);
+  await db.query("INSERT INTO soul.teaching_channel VALUES(1,'2.7.0',NULL)");
+  await stageCourse(db,store,released);
+  await activateCourse(db,'2.9.0','2.7.0',released.sha,true);
+  // Before 005-edition.sql the database itself refuses a 3.x edition.
+  await a.rejects(stageCourse(db,store,next));
+  const handle=api(db,async()=>{throw Error('Unexpected Guide')},()=>date,store);
+  const call=(path:string,bearer?:string,body?:object,edition?:string)=>handle({method:body?'POST':'GET',path,ip:'test',
+    bearer,body:body&&JSON.stringify(body),edition});
+  const auth='Bearer '+JSON.parse((await call('/v2/access',undefined,{})).body).token;
+  const active=async(edition?:string)=>JSON.parse((await call('/v2/teaching',auth,undefined,edition)).body).sha256;
+  const object=async(sha:string)=>(await call('/v2/objects/'+sha,auth)).statusCode;
+  // An API deployed before 005-edition.sql still serves 2.x to everyone.
+  a.equal(await active('3'),released.sha);
+  a.equal(await object(next.sha),404);
+  await db.exec(readFileSync(new URL('../005-edition.sql',import.meta.url),'utf8'));
+  await db.exec(readFileSync(new URL('../005-edition.sql',import.meta.url),'utf8'));
+  a.equal(await active('3'),released.sha);
+  await stageCourse(db,store,next);
+  await a.rejects(activateCourse(db,'3.0.0','2.9.0',next.sha,true),/too new/);
+  await a.rejects(activateCourse(db,'3.0.0','2.7.0',next.sha),/too new/);
+  a.equal(await object(next.sha),404);
+  await a.rejects(activateEdition(db,3,'2.9.0','none',released.sha),/Unsupported/);
+  await a.rejects(activateEdition(db,2,'3.0.0','none',next.sha),/major/);
+  await a.rejects(activateEdition(db,3,'3.0.0','2.9.0',next.sha),/Stale/);
+  await activateEdition(db,3,'3.0.0','none',next.sha);
+  a.deepEqual(await status(db,true,3).then(s=>[s.version,s.fallback,s.previous]),['3.0.0','2.9.0','2.9.0']);
+  // Preview 120 sends no header. Unknown or malformed capabilities are ignored.
+  for(const edition of [undefined,'','2','x','3.0','1e1'])a.equal(await active(edition),released.sha,String(edition));
+  for(const edition of ['3',' 3','4','99'])a.equal(await active(edition),next.sha,edition);
+  a.equal(await active(),released.sha);
+  a.equal(await active('current'),released.sha);
+  a.equal(JSON.parse((await call('/v2/current',auth)).body).sha256,old.sha);
+  for(const c of [old,released,next])a.equal(await object(c.sha),200);
+  await activateEdition(db,3,'2.9.0','3.0.0',released.sha);
+  a.equal(await active('3'),released.sha);
+  a.equal(await object(next.sha),200);
+  await activateEdition(db,3,'3.0.0','2.9.0',next.sha);
+  a.equal(await active('3'),next.sha);
+  await db.exec('SET ROLE soul_api');
+  await a.rejects(db.query("UPDATE soul.edition_channel SET version='2.9.0'"));
+  a.equal((await db.query('SELECT version FROM soul.edition_channel')).rows.length,1);
+  await db.exec('RESET ROLE');
+  a.equal((await status(db,true)).version,'2.9.0');
 });
