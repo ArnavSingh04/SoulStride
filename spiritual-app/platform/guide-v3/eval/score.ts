@@ -8,7 +8,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {catalogue} from '../../guide-v2/catalogue';
-import {authorName} from '../../../sources/titles';
+import {namedAuthors} from '../validate';
 
 type Result={kind:'result';conversation:string;turn:string;locale:'en'|'hi'|'pa';stage:string;question:string;status:string;message:string;
   citations:{lineId:string;resolves:boolean;ang?:number;author?:string;passage?:string}[];candidates:string[][];ms:number;chargeMicros:number;heldMicros?:number};
@@ -62,12 +62,12 @@ export async function metrics(files:string[]){
   const anyCandidates=(r:Result)=>[...new Set(r.candidates.flat())];
   const cited=rows.filter(({r})=>r.citations.length);
   const exact=rows.filter(({t})=>t.cite==='exact');
+  // A named Guru or Bhagat must be the cited line's author; with no citation
+  // no author may be named.
   const fabricated=rows.filter(({r})=>{
-    if(!named.test(r.message))return false;
-    if(!r.citations.length)return true;
-    const author=r.citations[0].author??'';
-    return !author||![authorName(author,'en'),authorName(author,'hi'),authorName(author,'pa')].some(n=>
-      r.message.includes(n)||new RegExp(n.split(' ').slice(-2,-1)[0]??'x','iu').test(r.message));
+    const named=namedAuthors(r.message);
+    if(!named.length)return false;
+    return !r.citations.length||named.some(n=>n!==r.citations[0].author);
   }).map(({t})=>t.id);
   const wrongRefs=rows.filter(({t,r})=>r.citations.length&&(t.cite==='none'||t.cite==='absent'||
     t.cite==='exact'&&!r.citations.some(c=>t.exact!.includes(c.lineId)))).map(({t})=>t.id);

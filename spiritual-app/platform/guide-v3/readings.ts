@@ -181,9 +181,46 @@ function units(c:Catalogue):Reading[]{
   return out;
 }
 
+// The composition a reading belongs to (a named bani, a salok collection or
+// a Vaar, else its raag), in three languages. It is added to the reading's
+// tags and lexical terms so a question naming the composition can find it;
+// the embedded interpretation is unchanged.
+type Title={en:string;hi:string;pa:string};
+const noteTitles:Record<string,Title>={
+  'Salok Mahalla 9':{en:'Salok Mahalla 9',hi:'सलोक महला ९',pa:'ਸਲੋਕ ਮਹਲਾ ੯'},
+  'Saloks of Sheikh Farid Ji':{en:'Saloks of Sheikh Farid Ji',hi:'शेख फ़रीद जी के सलोक',pa:'ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਲੋਕ'},
+  'Asa ki Vaar':{en:'Asa ki Vaar',hi:'आसा की वार',pa:'ਆਸਾ ਦੀ ਵਾਰ'},
+  'Saloks of Bhagat Kabir Ji':{en:'Saloks of Bhagat Kabir Ji',hi:'भगत कबीर जी के सलोक',pa:'ਭਗਤ ਕਬੀਰ ਜੀ ਦੇ ਸਲੋਕ'}
+};
+const generic=new Set(terms('sahib raag rag ji of ki da de di saloks salok mahalla bhagat guru sheikh sri the and shabad kirtan सलोक साहिब राग जी की के महला शबद कीर्तन ਸਾਹਿਬ ਰਾਗ ਜੀ ਦੀ ਦੇ ਸਲੋਕ ਮਹਲਾ ਸ਼ਬਦ ਕੀਰਤਨ'));
+async function compositions(c:Catalogue,s:Source){
+  const {sourceSections}=await import(new URL('../../sources/index.ts',import.meta.url).href) as {sourceSections:Record<string,[string,...unknown[]]>};
+  const {sectionTitle}=await import(new URL('../../sources/titles.ts',import.meta.url).href) as {sectionTitle:(id:string,en:string)=>Title};
+  const byLine=new Map<string,Title>();
+  // Specific banis win over Rehras, which reuses their occurrences.
+  const order=['rehraas-sahib','shabad-hazare','kirtan-sohila','anand-sahib','sukhmani-sahib','japji-sahib'];
+  for(const id of order){
+    const p=(s.corpus.prayers as {id:string;lineIds:string[];title:Title}[]).find(x=>x.id===id);
+    for(const l of p?.lineIds??[])byLine.set(l,p!.title);
+  }
+  const notesTitle=new Map(noteFiles().map(({name,file})=>[NOTE_EDITION+':'+name.replace(/\.json$/,''),noteTitles[file.composition]]));
+  return (r:Reading):Title|undefined=>{
+    if(notesTitle.get(r.source))return notesTitle.get(r.source);
+    if(byLine.has(r.witness))return byLine.get(r.witness);
+    const section=c.rows[r.witness_seq-1].section_id;
+    return sourceSections[section]?sectionTitle(section,String(sourceSections[section][0])):undefined;
+  };
+}
+
 export async function readingsFor(c:Catalogue,s?:Source){
   s??=await published();
-  const all=[...aids(c,s),...await course(c),...focus(c),...notes(c),...units(c)];
+  const titled=await compositions(c,s);
+  const all=[...aids(c,s),...await course(c),...focus(c),...notes(c),...units(c)].map(r=>{
+    const title=titled(r);
+    if(!title)return r;
+    const words=terms([title.en,title.hi,title.pa].join(' ')).filter(w=>!generic.has(w));
+    return {...r,tags:[...r.tags,'composition:'+title.en,...words.map(w=>'title:'+w)],terms:[...new Set([...r.terms,...words])]};
+  });
   const seen=new Set<string>();
   for(const r of all){
     const key=r.id+'|'+r.lang;

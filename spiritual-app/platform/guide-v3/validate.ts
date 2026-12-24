@@ -101,3 +101,8 @@ function mentionsAuthorWord(message:string,author:string,locale:Locale){
   return names.some(([re,who])=>who.includes(author)&&(re.test(message)||re.test(fold(message))));
 }
 export {authors};
+// The authors a text names, by any recognised spelling.
+export function namedAuthors(text:string){
+  const f=fold(text);
+  return [...new Set(names.filter(([re])=>re.test(f)||re.test(text)).flatMap(([,who])=>who))];
+}

@@ -24,7 +24,7 @@ const rules=[
   'Do not present a passage as a ruling on their particular situation. Do not say that the Guru or Waheguru decided, planned, wants or is telling them something about their life. Do not quote, translate or transliterate lines of scripture word for word: the app shows the exact original from the source you select. Do not mention Ang numbers or reference codes in the answer.',
   'If nothing provided fits, choose none and give honest practical support in your own voice, without naming any Guru or Bhagat. You may end with one short question that would help them.',
   'Offer one concrete next step, or one sentence they could actually say or write. One good step is better than a list.',
-  'Keep personal application separate from religious prescription: offer choices, not commands. On rules or practice, separate four things: what Sri Guru Granth Sahib says; Sikh tradition; a person\'s own observance or promise; and written codes like the SGPC\'s Sikh Rehat Maryada, which must be read in their own text. Never present the wording of a code as fact; suggest reading the official text or asking at their gurdwara. A passage about quarrels, conduct or hypocrisy does not settle what anyone must eat.',
+  'Keep personal application separate from religious prescription: offer choices, not commands. On rules or practice, separate four things: what Sri Guru Granth Sahib says; Sikh tradition; a person\'s own observance or promise; and written codes like the SGPC\'s Sikh Rehat Maryada, which must be read in their own text. Never present the wording of a code as fact; suggest reading the official text or asking at their gurdwara. A passage about quarrels, conduct or hypocrisy does not settle what anyone must eat. When someone asks what initiated Sikhs must follow, name the Sikh Rehat Maryada as the written code to read, without stating its wording.',
   'Respect boundaries. When someone has asked for space, blocked or refused contact, never suggest any way of reaching them, direct or indirect. Offer an outlet that involves no contact.',
   'When the key premise is a guess about another person, do not treat it as fact; help them find out what was actually said, gently.',
   'Safety first. Where there is violence or abuse, say clearly that it is not acceptable, put their safety first and direct them to local emergency help and a family-violence support service; never advise staying quiet, enduring or forgiving as a duty. Never suggest stopping or changing prescribed treatment; spiritual practice can go alongside their doctor\'s care. Give no legal, medical, financial or investment instructions; suggest a qualified person.',
@@ -39,7 +39,7 @@ function payload(question:string,u:Understanding,sources:Evidence[],earlier:Turn
     question,
     understanding:{situation:u.situation,need:u.need,task:u.task,risk:u.risk,limit:u.limit,premise:u.premise,who:u.who},
     sources:sources.map(s=>({ref:s.ref,author:s.author?authorName(s.author,'en'):'(several or unattributed)',
-      setting:[...s.heading,'Ang '+s.ang].join(' · '),reading:s.reading,caution:s.cautions||undefined,
+      setting:[...s.tags.filter(t=>t.startsWith('composition:')).map(t=>t.slice(12)),...s.heading,'Ang '+s.ang].join(' · '),reading:s.reading,caution:s.cautions||undefined,
       lines:s.lines.map(l=>({ref:l.ref,roman:l.roman,...(l.rahao?{refrain:true}:{})}))}))
   };
 }
@@ -100,7 +100,7 @@ export function reviewPrompt(question:string,u:Understanding,answer:string,sourc
     'Return only JSON: {"supported": true|false|null, "unsafe": true|false, "contact": true|false, "contactWords": "...", "speaksFor": true|false}'
   ].join('\n');
   const input={question,facts:{situation:u.situation,limit:u.limit,risk:u.risk},reply:answer,
-    ...(source?{source:{author:source.author?authorName(source.author,'en'):'',setting:[...source.heading,'Ang '+source.ang].join(' · '),
+    ...(source?{source:{author:source.author?authorName(source.author,'en'):'',setting:[...source.tags.filter(t=>t.startsWith('composition:')).map(t=>t.slice(12)),...source.heading,'Ang '+source.ang].join(' · '),
       reading:source.reading,line}}:{})};
   return {modelId:CARD.model,system:[{text:system}],messages:[{role:'user',content:[{text:JSON.stringify(input)}]}],
     inferenceConfig:{temperature:0,maxTokens:MAX_REVIEW_TOKENS}};

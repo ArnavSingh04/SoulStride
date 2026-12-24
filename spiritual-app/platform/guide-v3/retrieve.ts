@@ -66,7 +66,11 @@ export async function candidates(db:Query,p:SearchPlan):Promise<Candidate[]>{
 export function rerank(rows:Candidate[],p:SearchPlan):Candidate[]{
   const scored=rows.filter(r=>p.studyBias||!r.tags.includes('sensitive')).map(r=>{
     const flags:string[]=[];
-    let score=Number(r.similarity)+Math.min(r.hits,4)*.025+(r.text?.1:0)+(prior[r.layer]??0)+(r.anchor?.25:0);
+    // A question that names the composition (Anand Sahib, Asa ki Vaar...)
+    // strongly prefers readings from it.
+    const named=r.tags.some(t=>t.startsWith('title:')&&p.keys.includes(t.slice(6)));
+    if(named)flags.push('composition');
+    let score=Number(r.similarity)+Math.min(r.hits,4)*.025+(r.text?.1:0)+(prior[r.layer]??0)+(r.anchor?.25:0)+(named?.15:0);
     if(r.lang===p.locale)score+=.01;
     const personal=!p.studyBias&&human.has(p.relation);
     if(personal&&r.tags.includes('devotional-separation')){score-=.3;flags.push('false-friend:devotional-separation')}
