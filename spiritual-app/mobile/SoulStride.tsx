@@ -10,6 +10,7 @@ import {localDay} from './model';
 import {wallClock} from './calendar';
 import {Button,Status,T,UI,useUI,type Icon,type Theme} from './ui';
 import {colors,isPalette} from './theme';
+import {systemBars} from './bars';
 import {useDevice,type Device} from './device';
 import {Guide} from './guide';
 import {Lesson} from './Lesson';
@@ -47,6 +48,11 @@ export default function SoulStride(){
   useEffect(()=>{Appearance.setColorScheme(appearance==='system'?null:appearance)},[appearance]);
   const system=useColorScheme();
   const dark=appearance==='dark'||(appearance!=='light'&&system==='dark');
+  useEffect(()=>{
+    systemBars(dark);
+    const sub=AppState.addEventListener('change',state=>{if(state==='active')systemBars(dark)});
+    return ()=>sub.remove();
+  },[dark]);
   const high=!!s?.contrast,locale=s?.locale??'en',name=isPalette(s?.palette)?s.palette:'teal';
   const [systemCalm,setCalm]=useState(false);
   useEffect(()=>{
