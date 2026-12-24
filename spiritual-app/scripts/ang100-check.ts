@@ -59,7 +59,8 @@ export function checkUnit(u:Unit,file=''){
     for(const k of u.origins)if(!allowed.has(k))issues.push(where+'origin '+k+' does not belong to an excerpted group');
   }
   // Authoring diagnostics, not gates. Inspect each before release.
-  let asked=0,lonely=0,lonelyKey=0,pairs=0,longest=0;
+  let asked=0,lonely=0,lonelyKey=0,pairs=0,longest=0,named=0,namedKey=0;
+  const devotional=/\b(Waheguru|Naam|Gurbani|Guru|Ardas|simran|prayer|pray|paath|Japji|kirtan|shabad)\b/i;
   for(const v of views){
     for(const q of [...v.exercises,v.recall]){
       const len=q.options.map(o=>o.text.length),key=q.options.find(o=>o.id===q.correctId)!;
@@ -71,12 +72,15 @@ export function checkUnit(u:Unit,file=''){
       if(key.text.length===Math.max(...len))longest++;
       const questions=q.options.filter(o=>/[?？]\s*[”"’']?\s*$/u.test(o.text));
       if(questions.length===1){lonely++;if(questions[0].id===q.correctId)lonelyKey++;}
+      const pious=q.options.filter(o=>devotional.test(o.text));
+      if(pious.length===1){named++;if(pious[0].id===q.correctId)namedKey++;}
       for(const o of q.options)if(o.id!==q.correctId&&/how I(’|')ll know Waheguru/i.test(o.text))
         notes.push(`${u.id}/${v.stage}/${q.id}: recognisable distractor pattern`);
     }
     if(v.stage==='child'&&v.locale==='en'&&words(v.scene)>90)notes.push(`${u.id}/child: long scene (${words(v.scene)} words)`);
   }
-  if(lonely>=3&&lonelyKey/lonely>0.6)notes.push(`${u.id}: the only question-form option is the key in ${lonelyKey}/${lonely} English items`);
+  if(lonely>=2&&lonelyKey/lonely>0.6)notes.push(`${u.id}: the only question-form option is the key in ${lonelyKey}/${lonely} English items`);
+  if(named>=2&&namedKey/named>0.6)notes.push(`${u.id}: the only option with devotional wording is the key in ${namedKey}/${named} English items`);
   if(asked&&pairs/asked>0.5)notes.push(`${u.id}: ${pairs}/${asked} English items have only two options`);
   if(asked>=6&&longest/asked>0.6)notes.push(`${u.id}: key is the longest option in ${longest}/${asked} English items`);
   return {issues,notes,groups:[...groups]};
