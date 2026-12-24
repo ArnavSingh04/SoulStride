@@ -372,9 +372,12 @@ def offline(t: Tour):
     t.maybe('return-current')
     t.online(False)
     try:
-        t.tap('strand-siree', scroll=True)
-        time.sleep(.6)
         secs = [n for n in t.screen() if smoke.name(n).startswith('section-siree')]
+        if not secs:
+            t.tap('strand-siree', scroll=True)
+            time.sleep(.6)
+            t.swipe(steps=2)
+            secs = [n for n in t.screen() if smoke.name(n).startswith('section-siree')]
         t.tapnode(secs[-1], .8)
         nodes = [n for n in t.screen() if smoke.name(n).startswith('node-')]
         t.tapnode(nodes[-1], 2.5)
@@ -382,6 +385,58 @@ def offline(t: Tour):
         t.key('BACK')
     finally:
         t.online(True)
+
+
+def reminder(t: Tour):
+    """A real routine reminder, to see the status bar and shade icon."""
+    t.home()
+    t.tap('tab-routine')
+    t.tap('add-slot')
+    h, m, sec = map(int, t.shell('date', '+%H:%M:%S').split(':'))
+    m += 2 if sec < 40 else 3
+    h, m = (h + m // 60) % 24, m % 60
+    t.set_clock(h, m)
+    t.tap('remind')
+    t.tap('save-slot', True)
+    for key in ('permission_allow_button', 'Allow'):
+        if t.maybe(key, 1.0):
+            break
+    t.shot('42-routine-reminder-set')
+    t.key('HOME')
+    deadline = time.time() + 240
+    while time.time() < deadline:
+        if APP in t.shell('cmd', 'notification', 'list'):
+            break
+        time.sleep(10)
+    time.sleep(3)
+    t.shell('cmd', 'statusbar', 'expand-notifications')
+    time.sleep(2)
+    data = t.adb('exec-out', 'screencap', '-p')
+    (t.out / '43-reminder-shade.png').write_bytes(data)
+    t.shell('cmd', 'statusbar', 'collapse')
+    t.launch('tab-home')
+
+
+def sources(t: Tour):
+    """Every source link has a one-step route back to where it was opened."""
+    t.tap('tab-learn')
+    t.maybe('return-current')
+    nodes = [n for n in t.screen() if smoke.name(n).startswith('node-') and n.get('selected') != 'true']
+    t.tapnode(nodes[-1], 1.0)
+    t.tap('preview-source', delay=1.5)
+    t.find('reader-back', tries=10)
+    t.shot('19-learn-source-open')
+    t.tap('reader-back', delay=1.0)
+    t.find('preview-source', tries=6)
+    t.shot('19-learn-source-back')
+    t.key('BACK')
+    t.home()
+    t.tap('today-context', scroll=True, delay=1.5)
+    t.find('reader-back', tries=10)
+    t.shot('38-daily-line-source')
+    t.key('BACK')
+    time.sleep(.8)
+    t.shot('38-daily-line-back')
 
 
 def locale(t: Tour, lang):
@@ -453,6 +508,10 @@ def main():
             t.home()
         t.step('dark', dark)
         t.settings_for(False, 1.0)
+    if run('sources'):
+        t.step('sources', lambda: sources(t))
+    if run('reminder'):
+        t.step('reminder', lambda: reminder(t))
     if run('offline'):
         t.step('offline', lambda: offline(t))
     if run('night'):
