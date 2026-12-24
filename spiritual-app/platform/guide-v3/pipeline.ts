@@ -13,7 +13,7 @@ import {urgency,type Incoming,type Index} from '../guide-v2/intent';
 import {validEmbedding,type Embed} from '../guide-v2/titan';
 import {understandPrompt,readUnderstanding,type Understanding,type Turn} from './understand';
 import {candidates,expand,rerank,shortlist,type Evidence} from './retrieve';
-import {findLine,foundMessage,places,repeatedMessage} from './lookup';
+import {findInQuestion,findLine,foundMessage,places,repeatedMessage,type Hit} from './lookup';
 import {readDraft,readReview,reviewPrompt,writePrompt,type Correction,type Draft} from './answer';
 import {check} from './validate';
 
@@ -78,8 +78,8 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
         return {reply:await finish(tx,pending,direct((kind==='crisis'?crisis:kind==='danger'?danger:live)[loc]))};
       // A quoted line can be located without any model call.
       const scope=scopeOf(req);
-      if(quoted.test(req.question)){
-        const hit=await locate(tx,index.build,scope,(req.question.match(/["“«]([^"”»]+)["”»]/u)?.[1])??req.question,loc,false);
+      if(quoted.test(req.question)&&!/(?:mean|meaning|explain|context)|ਅਰਥ|ਮਤਲਬ|ਪ੍ਰਸੰਗ|ਸਮਝਾ|अर्थ|मतलब|समझा|प्रसंग/iu.test(req.question)){
+        const hit=reply(await findInQuestion(tx,index.build,scope,req.question),loc);
         if(hit)return {reply:await finish(tx,pending,hit)};
       }
       const lease=await meter.reserveLocked(tx,subject,requestId,'guide');
@@ -112,11 +112,14 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
     if(u.risk==='self_harm')return done(direct(crisis[loc]));
 
     // 2. Exact location or quotation of a named line.
-    let lookupMiss=false;
-    if((u.task==='lookup'||u.task==='quote')&&u.line){
-      const hit=await locate(db,index.build,scope,u.line,loc,u.task==='quote');
-      if(hit)return done(hit);
-      lookupMiss=!hit;
+    // A named line may also anchor a study or personal question.
+    let lookupMiss=false,named:string|undefined;
+    if(u.line||u.task==='lookup'||u.task==='quote'&&quoted.test(req.question)){
+      const hits=u.line?await findLine(db,index.build,scope,u.line):await findInQuestion(db,index.build,scope,req.question);
+      const found=reply(hits,loc);
+      if(found&&(u.task==='lookup'||u.task==='quote'))return done(found);
+      if(found?.citations.length)named=found.citations[0].lineId;
+      lookupMiss=!hits.length&&(u.task==='lookup'||u.task==='quote')&&!!u.line;
     }
 
     // 3. Retrieve readings on the user's words and the underlying concern.
@@ -135,7 +138,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
       const plan={build:index.build,scope,vectors:vectors.map(v=>v.vector),
         keys:[...new Set([...keywords(req.question),...keywords(u.search.join(' '))])].slice(0,48),
         relation:u.who,task:u.task+' '+u.need+' '+u.situation,locale:loc,
-        anchor:u.prev?anchor:undefined,studyBias:u.task==='study'};
+        anchor:named??(u.prev?anchor:undefined),studyBias:u.task==='study'};
       const ranked=rerank(await candidates(db,plan),plan);
       sources=await expand(db,index.build,shortlist(ranked,u.task==='study'?3:4));
       trace({stage:'retrieve',candidates:sources.map(s=>s.witness),
@@ -209,12 +212,10 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
 }
 
 // Report a unique occurrence; ask for help on several places; undefined if none.
-async function locate(db:Query,build:number,scope:string,text:string,locale:Locale,quote:boolean):Promise<GuideReply|undefined>{
-  const hits=await findLine(db,build,scope,text);
+function reply(hits:Hit[],locale:Locale):GuideReply|undefined{
   const {body,passages,angs}=places(hits);
   if(!body.length)return undefined;
   if(passages.length>1)return repeatedMessage(angs,locale);
   const first=body[0];
-  const reply=foundMessage({lineId:first.id,quote:first.original},first.ang,locale,first.passage,body.length-1);
-  return reply;
+  return foundMessage({lineId:first.id,quote:first.original},first.ang,locale,first.passage,body.length-1);
 }

@@ -200,3 +200,10 @@ test('a schema 2 pointer keeps the v2 pipeline',{timeout:60000},async t=>{
   await guide(db,user,ask('Is eating meat wrong?'),s.provider,()=>new Date());
   assert.equal(s.calls.understand+s.calls.write,0);
 });
+
+test('line candidates trim cue words around a quoted or Gurmukhi line',async()=>{
+  const {lineCandidates}=await import('../guide-v3/lookup');
+  assert.ok(lineCandidates('ਇਹ ਪੰਕਤੀ ਕਿੱਥੇ ਆਉਂਦੀ ਹੈ: ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ').includes('ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ'));
+  assert.ok(lineCandidates('ਕਿੱਥੇ ਆਉਂਦਾ ਹੈ ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ').includes('ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ'));
+  assert.ok(lineCandidates('Is “the one who works hard is blessed” in Gurbani?').includes('the one who works hard is blessed'));
+});

@@ -55,3 +55,26 @@ export function repeatedMessage(angs:number[],locale:Locale){
     pa:'ਇਹ ਸ਼ਬਦ ਇਕ ਤੋਂ ਵੱਧ ਥਾਂ ਆਉਂਦੇ ਹਨ, ਜਿਵੇਂ ਅੰਗ '+list+'। ਤੁਹਾਨੂੰ ਕਿਹੜਾ ਅੰਗ ਜਾਂ ਨੇੜਲੇ ਸ਼ਬਦ ਯਾਦ ਹਨ?'
   }[locale]};
 }
+
+// Candidate spans of a question that may be the line itself: quoted text,
+// text after a colon, and runs of Gurmukhi or Latin words with leading and
+// trailing cue words trimmed. Only a unique stored match is ever reported.
+export function lineCandidates(question:string){
+  const out=new Set<string>();
+  const quote=question.match(/["“«‘']([^"”»’']{6,})["”»’']/u)?.[1];
+  if(quote)out.add(quote);
+  const after=question.split(/[:：]/u).at(-1)?.trim();
+  if(after&&after!==question.trim())out.add(after);
+  for(const run of question.match(/(?:[਀-੿]+[\s।॥]*){4,}/gu)??[]){
+    const w=run.trim().split(/\s+/u);
+    for(let i=0;i<=Math.min(4,w.length-4);i++)for(let j=w.length;j>=Math.max(i+4,w.length-3);j--)out.add(w.slice(i,j).join(' '));
+  }
+  return [...out].slice(0,24);
+}
+export async function findInQuestion(db:Query,build:number,scope:string,question:string){
+  for(const text of lineCandidates(question)){
+    const hits=await findLine(db,build,scope,text);
+    if(hits.length)return hits;
+  }
+  return [];
+}
