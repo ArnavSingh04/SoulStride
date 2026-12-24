@@ -29,6 +29,8 @@ The [lesson audit](AUDIT.md) of all 166 lessons in 2.9.0 found course-wide tells
 - **Recall in the same plot.** The `@` recall moves to a genuinely different setting and tests transfer of the insight.
 - **Repeated people and plots.** Grandparents, cousins, aunts, housemates, the name Noor, credit theft and gift-as-debt plots are already overused. Vary relationships, places, work, faiths, abilities and family shapes; vary names (Sikh, Punjabi, Hindi-speaking and other names) and genders.
 - **Gendered Hindi and Punjabi.** 127 of 232 Hindi variants used masculine-only first-person forms while the English was neutral. Balance protagonists’ genders across stages and lessons and keep each language natural.
+- **Devotional-word cue.** If the key is the only option that says Waheguru, Naam, Guru, prayer or paath, the word finds the answer. Let distractors use devotional language too (devotion misapplied is a real temptation), and never score a spoken prayer as the only right response.
+- **Echoing the teaching.** A question that names the passage’s image, or a key that repeats the `read` text, can be solved by matching. Test the insight in the person’s own terms.
 - **Word lookups.** Never ask the learner to find a word or position in the Gurmukhi. Someone who hides Gurmukhi must be able to answer everything.
 
 ## Files
