@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24",
+  "baseline": {
+    "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
+    "branch": "codex/soulstride-next-20261214",
+    "teaching": {"version": "2.9.0", "manifest": "5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a", "lessons": 166, "profiles": 1992, "inventory": 185, "occurrences": 2035},
+    "android": {"build": 120, "apkSha256": "40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00", "package": "com.soulstride.spiritualapp.preview"},
+    "staging": {"alias": 37, "recorded": "2026-12-15", "liveVerified": false}
+  },
+  "integration": {"branch": "claude/ang100-20261224", "worktree": "C:/ss2412/int", "pushed": false},
+  "target": {"lastOccurrence": "sg.101.HQW4", "order": 4040, "closingGroup": "group.8Q6", "next": "sg.101.V15C"},
+  "curriculum": {
+    "units": {"total": 237, "rewrite": 91, "new": 146},
+    "authored": [],
+    "reviewed": [],
+    "integrated": [],
+    "firstUnresolved": "sg.14.6QG7",
+    "lastCompleteAng": 13
+  },
+  "workstreams": {
+    "course": "not started",
+    "lessons": "not started",
+    "live": "not started",
+    "access": "not started",
+    "guide": "not started",
+    "design": "not started",
+    "baseline": "not started",
+    "release": "not started"
+  },
+  "lastSuccessfulCommand": "node scripts/ang100-plan.cjs --write",
+  "next": "Create owner worktrees and start parallel owners; calibration batch japji.33, siree.44, group.0T7"
+}

@@ -1,0 +1,54 @@
+# Ang 100 run journal
+
+Durable, non-secret record of the Ang 100 release run requested on 24 December 2026 (Sydney). The governing brief is the owner’s *SoulStride · Claude Code implementation brief* (kept outside Git). Machine-readable state: [ang100-progress.json](ang100-progress.json). Update both at every integrated batch and before any context compaction. On resuming, reconcile these files with `git log`, `git worktree list`, the remote branch and the actual artifacts before continuing.
+
+## Baseline (frozen 24 December 2026)
+
+- Repository `ArnavSingh04/SoulStride`, Git root `Desktop/SoulStride-1` with worktrees. Newest verified work: `codex/soulstride-next-20261214` = `origin/integration/family-preview` = `57bd63def7cfd54f1cfdfc6184079133846c0ef4`. Every newer-looking local branch (`codex/ss1412-guide`, `-reader`, `-live`, `e2b8563`) is patch-equivalent to commits already in this tip (`git cherry` shows only `-`). Remote fetch on 24 December showed no newer tips. `main` is the old pre-preview app and is not a baseline.
+- Integration branch `claude/ang100-20261224` from `57bd63d`, worktree `C:/ss2412/int`. `node_modules` are junctions to `C:/ss1412/app` (same lockfile).
+- Reproduced locally: `npm run pack:build` gives Teaching 2.9.0 manifest `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`, review digest `32b97e39…`, 166 lessons, 1,992 profiles, 456 segments. The brief’s appendix check passes unchanged: 166 lessons, 2,035 mapped occurrences, 2,005 additional through the closing shabad, 146 groups to review. `node scripts/review-choices-v2.cjs` passes.
+- Machine: 16 cores, 32 GB RAM. Drive C had 4.1 GB free at start. Reclaimed space by deleting regenerable `node_modules` in stale 13–14 December worktrees and five superseded clean-install emulators (`SSClean103`–`SSClean107`). Kept SS1412Compact, SS1412Normal, SSPreview, SSRoot108, SSClean108 and every APK, signing file and snapshot.
+- AWS profile `soulstride` resolves to account 056235108029 (role session). GitHub CLI signed in as `arnav-unlshd`. Railway CLI present.
+
+## Definition of done (from the brief)
+
+1. Teaching 3.0.0: every occurrence 1–4,040 (through `sg.101.HQW4`, closing `group.8Q6`) owned once in an append-only inventory; per-unit and per-Ang decisions; no deferred lesson in scope; 12 profiles per playable lesson; independent blind review; editorial release proof report; old clients validate and roll back.
+2. Follow Live across all of SGGS with honest corpus, recognition and installed-app evidence, separate denominators.
+3. Guide usable after a fresh install without an invitation, scoped anonymous identity, shared A$10 per member per month ceiling across Guide and Live, frozen held-out evaluation.
+4. Android design: themes, icon, Learn navigation, before/after screenshots.
+5. Tests, staging deployment of verified components, signed private APK above build 120 with the preview signer, Play readiness checklist. No public publication.
+
+## Work owners
+
+| Area | Owner | Worktree / branch |
+|---|---|---|
+| Integration, schemas, journal, builds, remote writes | lead | `C:/ss2412/int` · `claude/ang100-20261224` |
+| Teaching 3.0.0 compiler, inventory, gates, reports | curriculum platform | `C:/ss2412/course` · `claude/ang100-course` |
+| Lesson writing and blind review | curriculum editor and writers | `C:/ss2412/lessons` · `claude/ang100-lessons` |
+| Follow Live | live owner | `C:/ss2412/live` · `claude/ang100-live` |
+| Anonymous access, consent, metering, reporting | access owner | `C:/ss2412/access` · `claude/ang100-access` |
+| Guide retrieval, answers, evaluation | guide owner | `C:/ss2412/guide` · `claude/ang100-guide` |
+| Android design and branding | design owner | `C:/ss2412/design` · `claude/ang100-design` |
+| Read-only live baseline | verifier | `C:/ss2412/int` (read-only) |
+
+## Shared contracts
+
+- Authoring contract and decision-map format: [curriculum/ang100/AUTHORING.md](curriculum/ang100/AUTHORING.md). Unit plan: [curriculum/ang100/plan.json](curriculum/ang100/plan.json) from `node scripts/ang100-plan.cjs --write`. Author check: `node --import tsx scripts/ang100-check.ts <files>`.
+- New inventory rows: one per new source group, ID = plan `primary` (`siree.<CODE>` / `maajh.<CODE>`), appended after the 185 archive rows in source order. Rewrites keep earlier IDs as origins.
+- Metering: Guide and cloud Live share one reservation ledger per subject (member or anonymous identity) with the existing A$10 per UTC month ceiling. The access owner owns `platform/{auth,member,meter}.ts` and route registration in `platform/api.ts`. Others call the exported meter functions.
+
+## Source intervals
+
+| Interval | Orders | Status |
+|---|---|---|
+| Japji Sahib, So Dar, So Purakh, Sohila | 1–587 | 58 authored stories in 2.9.0, under audit |
+| Siree Raag Angs 14–50 (91 units) | 588–2,035 | 108 deferred 2.7.0 stories, to rewrite |
+| Siree Raag Ang 50 → Raag Maajh Ang 101 (146 units) | 2,036–4,040 | unmapped, to author. First: `group.0T7` `sg.50.KKS0` |
+
+## Log
+
+- **24 Dec 2026** · Baseline frozen, disk reclaimed, integration branch created, unit plan and author check added.
+
+## Next concrete job
+
+Commit contracts, create owner worktrees, start owners in parallel, run the calibration batch (`japji.33`, `siree.44`, `group.0T7`).
