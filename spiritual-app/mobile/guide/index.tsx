@@ -10,9 +10,10 @@ import {locate} from '../reading';
 import {Bar,Aa,Link} from '../Controls';
 import {Divider,Item,Sheet,Tool} from '../reader/controls';
 import {Button,T,font,useUI} from '../ui';
-import {client,expired,type Session,type ReferenceRetry,type Fault} from './client';
+import {client,type Session,type ReferenceRetry,type Fault} from './client';
 import {active,answerContext,canDeliver,continuation,conversation,expiresIn,offerFollowUp,received,recent,starters,withoutQuestion,type Conversation,type Exchange} from './conversation';
-import {CloudChoice,Invitation,Notice,fault} from './Account';
+import {CloudChoice,Notice,Restricted,fault} from './Account';
+import {ReportAnswer,type Reported} from './Report';
 import {readDraft,writeDraft} from './session';
 import {guideCitation} from './citation';
 
@@ -20,9 +21,13 @@ type Props={device:Device;open:Open;openAa:()=>void;settings:()=>void;toRead:()=
 type Work={controller:AbortController;owner:Session;thread:string;request:string;posted:boolean};
 type Pending={thread:string;request:string;question:string;started:number;reference:ReferenceRetry};
 export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Props){
-  const {s,session}=device;
+  // An adult's first question uses this phone's own Guide ID, created when
+  // they allow questions. A family account keeps its own renewable session.
+  const {s}=device;
+  const access=device.guide,session=access.session;
   const {t,lang,p}=useUI();
-  const [sheet,set]=useState<'invitation'|'cloud'|'clear'>();
+  const [sheet,set]=useState<'cloud'|'clear'>();
+  const [reporting,report]=useState<Reported>();
   const [draft,write]=useState('');
   const [turns,add]=useState<Exchange[]>([]);
   const [busy,wait]=useState(false);
@@ -32,10 +37,9 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   const focusReply=useRef<string|undefined>(undefined);
   const current=useRef<Work|undefined>(undefined);
   const managed=!!session?.managed||s.stage==='child';
-  const [blocked,deny]=useState<Session>();
   const [withdrawn,lock]=useState<Session>();
-  const signed=!!session&&!expired(session)&&blocked!==session;
-  const allowed=signed&&session!==withdrawn&&session.cloud&&(!managed||session.managed)&&s.consent===2&&!s.revocationPending;
+  const signed=!!session&&access.usable;
+  const allowed=signed&&session!==withdrawn&&session.cloud&&(!managed||session.managed)&&access.consent&&!access.pending;
   const [loading,restore]=useState(!managed&&allowed);
   const [checking,verify]=useState(false);
   const [expiredChat,notice]=useState(false);
@@ -118,9 +122,8 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   }
   const ask=async(raw:string,more=false)=>{
     const question=raw.trim();
-    if(!question||busy||current.current||loading)return;
-    if(!session||expired(session)||blocked===session){set('invitation');return}
-    if(!allowed||gate.current!==session){set('cloud');return}
+    if(!question||busy||current.current||loading||access.kind==='restricted')return;
+    if(!session||!allowed||gate.current!==session){set('cloud');return}
     const context=withoutQuestion(thread.current);
     const now=Date.now();
     if(!active(context,now,true)){reset(true);return}
@@ -140,6 +143,8 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       if(!managed)update(question);
     }
     try{
+      // Renews the bearer in place when it is close to expiry. Same session object.
+      await access.fresh();
       const response=saved?await saved.reference.verify(session,controller.signal):
         await client.send(session,{...profile(s),dailyMinutes:undefined,hideOriginal:hideOriginal(s),
           requestId:request,threadId:context.id,question,remember:false,scope:'sggs',...extra,
@@ -175,15 +180,17 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
         // The server refused the approval. Close the local gate before
         // waiting for storage. A managed user must return to parental setup.
         gate.current=undefined;sourceCheck.current=undefined;lock(session);
-        const stored=await device.save({...s,consent:0});
+        const stored=access.kind==='member'?await device.save({...s,consent:0}):await access.withdraw().then(()=>true,()=>false);
         if(stored){
           try{await writeDraft(session,'')}catch{if(alive.current&&!gate.current)warn('storage');return}
           if(alive.current)lock(owner=>owner===session?undefined:owner);
         }
       }else if(problem==='expired'){
-        // A revoked token can be rejected before the device clock expires.
-        // Stop exposing the old session without deleting its local progress.
-        deny(session);sourceCheck.current=undefined;set('invitation');
+        // A bearer can be refused before the device clock says it expired.
+        // Renew silently and offer a manual retry. No sign-in screen.
+        sourceCheck.current=undefined;
+        void access.fresh(true).catch(()=>{});
+        warn('expired');
       }else if(problem==='conflict'){
         reset(false);warn('conflict');
       }else if(saved&&!['mismatch','invalid','question'].includes(problem)){
@@ -202,7 +209,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
     set(undefined);
     const id=thread.current.id;
     reset(false);update('');
-    if(signed)try{await client.erase(session,id)}
+    if(signed)try{await access.fresh();await client.erase(session,id)}
     catch(e){if(alive.current&&gate.current===session)warn(fault(e))}
   };
   const options=managed?[
@@ -272,6 +279,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
             {!!preview?.attribution&&<T size={13} color={p.soft}>{preview.attribution}</T>}
           </Pressable>;
         })}
+        {allowed&&<Link id={'report-'+exchange.id} icon="flag-outline" label={t('Report this answer','इस जवाब की शिकायत करें','ਇਸ ਜਵਾਬ ਦੀ ਸ਼ਿਕਾਇਤ ਕਰੋ')} action={()=>report(exchange)}/>}
       </View>)}
       {allowed&&!managed&&window.unanswered?.include&&<View style={{gap:6}}>
         {bubble(window.unanswered.question)}
@@ -283,7 +291,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       </View></>}
       {issue&&<View style={{gap:6}}>
         <Notice code={issue}/>
-        {failed&&!['limit','expired','blocked','conflict','mismatch','question'].includes(issue)&&<Link id="retry" label={issue==='reference'?checkLabel:t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ')} icon="refresh" action={()=>void ask(failed)}/>}
+        {failed&&!['limit','blocked','conflict','mismatch','question'].includes(issue)&&<Link id="retry" label={issue==='reference'?checkLabel:t('Try again','फिर कोशिश करें','ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ')} icon="refresh" action={()=>void ask(failed)}/>}
         {allowed&&!managed&&issue==='unavailable'&&window.unanswered&&<Link id="follow-unanswered"
           label={t('Keep this question for a follow-up','अगले सवाल के साथ यह भी भेजें','ਅਗਲੇ ਸਵਾਲ ਨਾਲ ਇਹ ਵੀ ਭੇਜੋ')}
           action={()=>{
@@ -297,9 +305,9 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       </View>}
       {allowed&&managed&&turns.length>0&&!busy&&<>{aiNotice}{suggest}</>}
       {!allowed&&<View style={{gap:12}}>
-        {!signed?<><T color={p.soft}>{t('Use your private invitation to ask. Reading and lessons are open to guests.','निजी निमंत्रण से सवाल पूछें। अतिथि पढ़ और सीख सकते हैं।','ਨਿੱਜੀ ਸੱਦੇ ਨਾਲ ਪੁੱਛੋ। ਮਹਿਮਾਨ ਪੜ੍ਹ ਤੇ ਸਿੱਖ ਸਕਦੇ ਹਨ।')}</T>
-          <Button id="join" icon="key-outline" label={t('Use invitation','निमंत्रण से जुड़ें','ਸੱਦੇ ਨਾਲ ਜੁੜੋ')} action={()=>set('invitation')}/></>:
-          session!==withdrawn&&session.cloud&&(!managed||session.managed)?<Button id="allow-cloud" icon="cloud-outline" label={s.revocationPending?t('Finish turning off questions','ऑनलाइन सवाल बंद करना पूरा करें','ਆਨਲਾਈਨ ਸਵਾਲ ਬੰਦ ਕਰਨਾ ਪੂਰਾ ਕਰੋ'):t('Set up online questions','ऑनलाइन सवाल शुरू करें','ਆਨਲਾਈਨ ਸਵਾਲ ਸ਼ੁਰੂ ਕਰੋ')} action={()=>set('cloud')}/>:<Notice code="blocked"/>}
+        {access.kind==='restricted'?<Restricted child={managed}/>:
+          access.blocked||signed&&(session===withdrawn||!session.cloud||managed&&!session.managed)?<Notice code="blocked"/>:
+          <Button id="allow-cloud" icon="cloud-outline" label={access.pending?t('Finish turning off questions','ऑनलाइन सवाल बंद करना पूरा करें','ਆਨਲਾਈਨ ਸਵਾਲ ਬੰਦ ਕਰਨਾ ਪੂਰਾ ਕਰੋ'):t('Set up online questions','ऑनलाइन सवाल शुरू करें','ਆਨਲਾਈਨ ਸਵਾਲ ਸ਼ੁਰੂ ਕਰੋ')} action={()=>set('cloud')}/>}
         <Link id="guide-read" icon="book-outline" label={t('Read a passage','अंश पढ़ें','ਅੰਸ਼ ਪੜ੍ਹੋ')} action={toRead}/>
       </View>}
     </ScrollView>
@@ -319,8 +327,8 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       {managed&&busy&&<Button id="cancel-turn" icon="stop" label={cancel} action={stop}/>}
       {!compact&&aiNotice}
     </View>}
-    {sheet==='invitation'&&<Invitation device={device} close={()=>set(undefined)}/>}
     {sheet==='cloud'&&<CloudChoice device={device} close={()=>set(undefined)}/>}
+    {reporting&&<ReportAnswer guide={access} answer={reporting} close={()=>report(undefined)}/>}
     {sheet==='clear'&&<Sheet title={clearLabel} close={()=>set(undefined)}>
       <View style={{padding:16,gap:12}}>
         <T>{t('Remove this conversation and draft?','यह बातचीत और अधूरा सवाल हटाएँ?','ਇਹ ਗੱਲਬਾਤ ਤੇ ਅਧੂਰਾ ਸਵਾਲ ਹਟਾਉਣੇ ਹਨ?')}</T>

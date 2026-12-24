@@ -7,17 +7,15 @@ import {changeProfile} from './model';
 import {Button,T,languages,useUI} from './ui';
 import {Bar,Group,languageName,Options,Toggle} from './Controls';
 import {Divider,Item,Sheet} from './reader/controls';
-import {CloudChoice,Invitation,Notice} from './guide/Account';
-import {client,expired} from './guide/client';
-import {writeDraft} from './guide/session';
+import {CloudChoice,DeleteData,Invitation,Notice} from './guide/Account';
 import {audio} from './live/native';
 import notices from './font-notices.json';
 import speechNotices from './speech-notices.json';
 
-type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit';
+type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit'|'delete';
 type Props={device:Device;back:()=>void;openAa:()=>void;routine:()=>void;live:()=>void};
 export function Settings({device,back,openAa,routine,live}:Props){
-  const {s,save,session,setSession,course,syncStatus,synchronize,canClaim,channelState,refresh}=device;
+  const {s,save,session,guide,course,syncStatus,synchronize,canClaim,channelState,refresh}=device;
   const {lang,p,t,language,settings,stages:labels}=useUI();
   const [sheet,show]=useState<Panel>();
   const [warn,problem]=useState(false);
@@ -26,11 +24,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const logout=async()=>{
     if(!session)return;
     try{
-      if(s.revocationPending)await device.finishRevoke();
-      if(!expired(session))await client.signOut(session).catch(()=>problem(true));
-      await writeDraft(session,'').catch(()=>{});
       audio?.stop();
-      await setSession();
+      if(!await device.signOut())problem(true);
       close();
     }catch{problem(true)}
   };
@@ -38,8 +33,9 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const context=t('Story setting','कहानी का परिवेश','ਕਹਾਣੀ ਦਾ ਮਾਹੌਲ');
   const credits=t('Sources and credits','स्रोत और श्रेय','ਸਰੋਤ ਤੇ ਸਿਹਰਾ');
   const fonts=t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ');
-  const invitation=t('Use invitation','निमंत्रण से जुड़ें','ਸੱਦੇ ਨਾਲ ਜੁੜੋ');
+  const invitation=t('Family invitation','परिवार निमंत्रण','ਪਰਿਵਾਰਕ ਸੱਦਾ');
   const privacy=t('Online Guide','ऑनलाइन मार्गदर्शन','ਆਨਲਾਈਨ ਸੇਧ');
+  const erase=guide.kind==='member'?t('Delete account data','खाते का डेटा हटाएँ','ਖਾਤੇ ਦਾ ਡਾਟਾ ਮਿਟਾਓ'):t('Delete Guide data','मार्गदर्शन का डेटा हटाएँ','ਸੇਧ ਦਾ ਡਾਟਾ ਮਿਟਾਓ');
   const signOut=t('Sign out','साइन आउट','ਸਾਈਨ ਆਉਟ');
   const speech=t('Microphone permission','माइक्रोफ़ोन की अनुमति','ਮਾਈਕ ਦੀ ਇਜਾਜ਼ਤ');
   const transfer=t('Bring in guest lessons','अतिथि के पाठ जोड़ें','ਮਹਿਮਾਨ ਦੇ ਸਬਕ ਜੋੜੋ');
@@ -56,7 +52,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const anon=t('Guest','अतिथि','ਮਹਿਮਾਨ');
   const managed=t('Parent managed','अभिभावक की देखरेख में','ਮਾਪਿਆਂ ਦੀ ਦੇਖਭਾਲ ਹੇਠ');
   const complete=t('lessons complete','पाठ पूरे','ਸਬਕ ਪੂਰੇ');
-  const online=session&&!expired(session);
+  // A usable or silently renewable invited session.
+  const online=!!session&&guide.kind==='member';
   return <View style={{flex:1}}>
     <Bar title={settings} onBack={back}/>
     <ScrollView contentContainerStyle={{paddingBottom:32}}>
@@ -81,15 +78,15 @@ export function Settings({device,back,openAa,routine,live}:Props){
       </Group>
       <Divider/>
       <Group label={t('Account and privacy','खाता और गोपनीयता','ਖਾਤਾ ਤੇ ਨਿੱਜਤਾ')}>
-        {!online&&<Item id="account" label={invitation} detail={session?t('Session expired','सत्र समाप्त','ਸੈਸ਼ਨ ਮੁੱਕ ਗਿਆ'):undefined} icon="key-outline" onPress={()=>show('signin')}/>}
-        {session&&<>
-          {online&&session.cloud&&<>
-            <Item id="sync" label={syncText} icon="sync-outline" onPress={()=>void synchronize()}/>
-            {canClaim&&<Item id="transfer" label={transfer} icon="cloud-upload-outline" onPress={()=>show('transfer')}/>}
-            {(!s.managed||session.managed)&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={s.revocationPending?t('Off · Waiting to clear online','बंद · ऑनलाइन हटाना बाकी','ਬੰਦ · ਆਨਲਾਈਨ ਹਟਾਉਣਾ ਬਾਕੀ'):s.consent===2?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
-          </>}
-          <Item id="sign-out" label={signOut} icon="log-out-outline" onPress={()=>show('logout')}/>
+        {guide.kind!=='restricted'&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={guide.pending?t('Off · Waiting to clear online','बंद · ऑनलाइन हटाना बाकी','ਬੰਦ · ਆਨਲਾਈਨ ਹਟਾਉਣਾ ਬਾਕੀ'):guide.consent?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
+        {(guide.kind==='member'||guide.kind==='anonymous'&&(!!guide.session||guide.blocked))&&
+          <Item id="delete-data" label={erase} icon="trash-outline" onPress={()=>show('delete')}/>}
+        {online&&session?.cloud&&<>
+          <Item id="sync" label={syncText} icon="sync-outline" onPress={()=>void synchronize()}/>
+          {canClaim&&<Item id="transfer" label={transfer} icon="cloud-upload-outline" onPress={()=>show('transfer')}/>}
         </>}
+        {!online&&<Item id="account" label={invitation} detail={t('Optional','वैकल्पिक','ਚੋਣਵਾਂ')} icon="key-outline" onPress={()=>show('signin')}/>}
+        {session&&<Item id="sign-out" label={signOut} icon="log-out-outline" onPress={()=>show('logout')}/>}
         <Item id="microphone" icon="mic-outline" label={speech} onPress={()=>show('permit')}/>
         {!s.managed&&<Item id="live-choices" icon="radio-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} onPress={live}/>}
         {installed&&<Item id="remove-speech" icon="trash-outline" label={t('Remove speech model','आवाज़ का मॉडल हटाएँ','ਆਵਾਜ਼ ਦਾ ਮਾਡਲ ਹਟਾਓ')} detail="184 MB"
@@ -105,6 +102,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
     </ScrollView>
     {sheet==='signin'&&<Invitation device={device} close={close}/>}
     {sheet==='cloud'&&<CloudChoice device={device} close={close}/>}
+    {sheet==='delete'&&<DeleteData device={device} close={close}/>}
     {sheet==='language'&&<Sheet title={language} close={close}><ScrollView>
       {locales.map(locale=><Item key={locale} id={'lang-'+locale} label={languages[locale]+(lang===locale?'':' · '+languageName(locale,lang))} selected={lang===locale}
         onPress={async()=>{if(await save(changeProfile(s,{locale})))close()}}/>)}
