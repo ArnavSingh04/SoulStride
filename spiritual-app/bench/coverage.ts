@@ -29,8 +29,9 @@ export function damage(text:string,rate:number,random:()=>number){
 }
 const words=(s:string)=>s.replace(/[॥।੦-੯0-9]/g,' ').split(/\s+/).filter(Boolean);
 
-export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
+export function coverage(options:{stride?:number;quick?:boolean}={}){
   const stride=options.stride??1;
+  const opts=options;
   const rows:SourceRow[]=rowsFromPages(pageText);
   const asset=encodeCorpus(rows);
   const live=new LiveCorpus(JSON.parse(JSON.stringify(asset)));
@@ -47,7 +48,7 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
     roman:{trials:0,exact:0},
     nearMiss:{trials:0,exact:0,inTop3:0},
     repetition:{trials:0,exact:0},
-    ambiguous:{groups:0,tiedAtTop:0,trackerLocks:0,disambiguated:0,disambiguationTrials:0},
+    ambiguous:{groups:0,tiedAtTop:0,trackerLocks:0,adjacentCopyLocks:0,disambiguated:0,wrongLocks:0,disambiguationTrials:0},
     outOfCorpus:{sequences:0,falseLocks:0,tentativeShown:0,observations:0},
     searchMs:{median:0,p95:0}
   };
@@ -94,7 +95,8 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
     if(!options.length)continue;
     result.distinct.angsWithFragment++;
     let covered=false;
-    const picks=[options[0],options[Math.floor(options.length/2)],options[options.length-1]].filter((v,i,x)=>x.indexOf(v)===i);
+    const picks=(opts.quick?[options[Math.floor(options.length/2)]]:
+      [options[0],options[Math.floor(options.length/2)],options[options.length-1]]).filter((v,i,x)=>x.indexOf(v)===i);
     for(const i of picks){
       const w=words(rows[i].original);
       const fragment=w.slice(1).join(' '); // join after the first word
@@ -137,7 +139,9 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
   // following distinct line chooses the right copy.
   const groups=new Map<string,number[]>();
   live.keys.forEach((k,i)=>{if(counts.get(k)!>1&&consonantKey(k).length>=8)groups.set(k,[...(groups.get(k)??[]),i])});
+  let g=0;
   for(const [key,places] of groups){
+    if(opts.quick&&g++%3)continue;
     result.ambiguous.groups++;
     const top=matcher.searchKey(key,12);
     if(top.length>1&&top[0].score===top[1].score&&places.includes(top[0].line)&&places.includes(top[1].line))
@@ -145,7 +149,10 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
     const tracker=new Tracker(matcher);
     let locked=false;
     for(let n=0;n<3;n++)if(tracker.observe(key).state==='locked')locked=true;
-    if(locked)result.ambiguous.trackerLocks++;
+    // Two copies a line or two apart in one shabad are the same place on screen.
+    const adjacentCopies=places.every(p=>live.group[p]===live.group[places[0]]&&Math.abs(p-places[0])<=3);
+    if(locked&&adjacentCopies)result.ambiguous.adjacentCopyLocks++;
+    else if(locked)result.ambiguous.trackerLocks++;
     // Disambiguate with the next line where it differs between copies.
     const target=places[0];
     const next=target+1;
@@ -155,6 +162,7 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
       const s=tracker.observe(live.keys[next]);
       const s2=s.state==='locked'?s:tracker.observe(live.keys[next]);
       if(s2.state==='locked'&&s2.line===next)result.ambiguous.disambiguated++;
+      else if(s2.state==='locked'&&!(live.group[s2.line]===live.group[next]&&Math.abs(s2.line-next)<=3))result.ambiguous.wrongLocks++;
     }
   }
   // 5. Out of corpus: Sri Dasam Granth and Ardas sequences (not SGGS), generic
@@ -162,7 +170,7 @@ export function coverage(options:{stride?:number;log?:(s:string)=>void}={}){
   const sequences:string[][]=[];
   for(const prayer of reader.prayers.filter(p=>['jaap-sahib','tav-prasad-savaiye','chaupai-sahib','ardas'].includes(p.id))){
     const lines=prayer.lineIds.map(id=>lineById(id)!).filter(l=>!l.ang);
-    for(let s=0;s+4<=lines.length;s+=4)sequences.push(lines.slice(s,s+4).map(l=>l.original));
+    for(let s=0;s+4<=lines.length;s+=opts.quick?16:4)sequences.push(lines.slice(s,s+4).map(l=>l.original));
   }
   sequences.push(['ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ','ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ','ਸਤਿਨਾਮ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ','ਸਤਿਨਾਮ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ','ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਿਹ']);
   sequences.push(['ਬੋਲੇ ਸੋ ਨਿਹਾਲ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ','ਧੰਨ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਮਹਾਰਾਜ','ਸੰਗਤ ਜੀ ਹੁਣ ਅਸੀਂ ਅਗਲਾ ਸ਼ਬਦ ਸਰਵਣ ਕਰਾਂਗੇ','ਅੱਜ ਲੰਗਰ ਦੋ ਵਜੇ ਵਰਤਾਇਆ ਜਾਵੇਗਾ']);

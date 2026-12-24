@@ -5,10 +5,11 @@ import {existsSync,mkdirSync,writeFileSync} from 'node:fs';
 import {join,resolve} from 'node:path';
 import {queryKey} from '../shared/live/phonetic';
 
-const [folder,outDir]=process.argv.slice(2).map(p=>resolve(p));
+const [folder,outDir]=process.argv.slice(2,4).map(p=>resolve(p));
+const extra=process.argv.slice(4).filter(a=>a==='--reverse');
 if(!folder||!outDir)throw Error('usage: local.ts <operator folder> <fresh private dir>');
 if(outDir.toLowerCase().startsWith(resolve('..').toLowerCase())||existsSync(outDir))throw Error('Fresh private folder outside Git');
-const child=spawn('py',['-3.14','-B','-X','utf8','bench/local_cues.py',folder],{stdio:['ignore','pipe','inherit']});
+const child=spawn('py',['-3.14','-B','-X','utf8','bench/local_cues.py',folder,...extra],{stdio:['ignore','pipe','inherit']});
 const rows:[number,string,number][]=[];
 createInterface({input:child.stdout}).on('line',line=>{
   const [ms,cue,cpu]=JSON.parse(line);

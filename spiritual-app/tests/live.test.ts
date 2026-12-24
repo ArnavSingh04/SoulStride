@@ -63,3 +63,33 @@ test('all four source sequences expose unmodified occurrence indices to the lab 
     assert.equal(matcher.match(lines[at],2000).accepted,at);
   }
 });
+
+// Proof of the Preview 120 boundary (kept in alignment.ts for reproducibility):
+// the optional 184 MB model decodes unconstrained Gurmukhi, but the session
+// built its aligner from spoken.lineIds, so only Japji could ever match.
+test('baseline: the Preview 120 aligner was limited to Japji lines; the recogniser itself is unconstrained',async()=>{
+  const {readFileSync}=await import('node:fs');
+  const files=readFileSync('modules/live/android/src/main/java/app/soulstride/live/ModelFiles.kt','utf8');
+  assert.match(files,/"model\.int8\.onnx", 184311219L/);
+  assert.match(files,/"edge-vocab\.json", 2658L/);
+  const decoder=readFileSync('modules/live/android/src/main/java/app/soulstride/live/Recognizer.kt','utf8');
+  // Greedy CTC over 257 classes with blank 256: no lexicon, grammar or Japji prior.
+  assert.match(decoder,/for \(j in 0\.\.256\)/);
+  assert.doesNotMatch(decoder,/japji|lineIds|lexicon/i);
+  const {getAng}=await import('../sources/reader');
+  const other=getAng(1000)[1].original;
+  const old=new Alignment(verses);
+  assert.equal(old.match(other,1000).accepted,undefined);
+  assert.equal(old.match(other,2000).accepted,undefined);
+  const {pageText}=await import('../sources/pages');
+  const {encodeCorpus,rowsFromPages,LiveCorpus}=await import('../shared/live/corpus');
+  const {Matcher}=await import('../shared/live/matcher');
+  const {Tracker}=await import('../shared/live/tracker');
+  const {queryKey}=await import('../shared/live/phonetic');
+  const live=new LiveCorpus(encodeCorpus(rowsFromPages(pageText)));
+  const tracker=new Tracker(new Matcher(live));
+  tracker.observe(queryKey(other));
+  const s=tracker.observe(queryKey(other));
+  assert.equal(s.state,'locked');
+  assert.equal(live.id(s.line),getAng(1000)[1].id);
+});

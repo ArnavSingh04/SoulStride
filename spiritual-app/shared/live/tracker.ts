@@ -23,8 +23,8 @@ export type TrackerOptions={
   lostAfter:number;       // informative misses before global search reopens
 };
 export const defaults:TrackerOptions={
-  minScore:0.5,minLocal:0.62,minConsonants:6,infoFull:20,keep:0.6,
-  lockEvidence:1.0,lockMargin:0.5,lockInfo:15,lockHits:2,tentativeEvidence:0.35,
+  minScore:0.6,minLocal:0.62,minConsonants:6,infoFull:20,keep:0.6,
+  lockEvidence:1.0,lockMargin:0.5,lockInfo:15,lockHits:2,tentativeEvidence:0.8,
   switchMargin:0.6,switchRounds:2,lostAfter:8
 };
 type Hypothesis={id:number;line:number;evidence:number;hits:number;misses:number;info:number;lastScore:number};
@@ -66,9 +66,9 @@ export class Tracker{
   private transition(from:number,to:number){
     const c=this.matcher.corpus;
     const d=to-from;
-    if(d>=1&&d<=3)return 1;
-    if(d===0)return 0.9;
     const same=c.group[from]===c.group[to];
+    if(d>=1&&d<=3)return same?1:0.7;
+    if(d===0)return 0.9;
     if(same&&d>3&&d<=12)return 0.6;
     if(same&&d<0&&d>=-40)return this.isRahao(to)?0.8:0.6;
     // Continuing into the following shabad, possibly across an Ang.
@@ -100,6 +100,10 @@ export class Tracker{
         const w=this.transition(h.line,c.line);
         if(w*c.score>weight*(best?.score??0)){best=c;weight=w}
       }
+      // Hearing the same words again is a repetition, not a move to a nearby
+      // identical copy: stay when the current line fits about as well.
+      const here=found.find(c=>c.line===h.line);
+      if(here&&best&&best!==here&&here.score>=best.score-0.02){best=here;weight=0.9}
       if(best&&weight>0){
         h.evidence=h.evidence*o.keep+weight*best.score*this.informative(best);
         h.line=best.line;h.hits++;h.misses=0;h.info+=best.info;h.lastScore=best.score;
@@ -144,9 +148,13 @@ export class Tracker{
         fresh=true;
         if(L.line!==this.display){event='advance';this.display=L.line}
       }
-      // A different place must lead clearly, repeatedly, while the lock is missing.
+      // A different place must lead clearly, repeatedly, while the lock is
+      // missing, and must itself be unambiguous: a refrain heard after a jump
+      // fits every copy equally and cannot choose one of them.
+      const rival=best&&rivalOf(best);
       if(best&&best!==L&&this.distinct(best.line,L.line)&&best.misses===0&&L.misses>0&&
-         best.hits>=o.lockHits&&best.evidence>=o.lockEvidence&&best.evidence-L.evidence>=o.switchMargin){
+         best.hits>=o.lockHits&&best.evidence>=o.lockEvidence&&best.evidence-L.evidence>=o.switchMargin&&
+         best.info>=o.lockInfo&&(!rival||rival===L||best.evidence-rival.evidence>=o.lockMargin)){
         this.challenger=this.challengerId===best.id?this.challenger+1:1;
         this.challengerId=best.id;
         if(this.challenger>=o.switchRounds){

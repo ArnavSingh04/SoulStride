@@ -15,6 +15,7 @@ def main():
     p.add_argument('folder', type=Path)
     p.add_argument('--window', type=int, default=4)
     p.add_argument('--hop', type=int, default=1)
+    p.add_argument('--reverse', action='store_true', help='Derived negative: the recording reversed in time')
     args = p.parse_args()
     import numpy as np
     import onnxruntime as ort
@@ -27,6 +28,8 @@ def main():
     model = ort.InferenceSession(checked(args.folder / 'model.onnx', MODEL_SHA), sess_options=config,
                                  providers=['CPUExecutionProvider'])
     values = np.frombuffer(pcm, dtype='<i2').astype(np.float32) / 32768.
+    if args.reverse:
+        values = values[::-1].copy()
     out = sys.stdout
     for t in range(args.window, len(values) // 16000 + 1, args.hop):
         window = values[(t - args.window) * 16000:t * 16000]

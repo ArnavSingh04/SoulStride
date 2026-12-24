@@ -1,5 +1,5 @@
 import type {LiveCorpus} from './corpus';
-import {consonantKey,queryKey,shingle} from './phonetic';
+import {queryKey,shingle} from './phonetic';
 
 // Candidate retrieval over every canonical SGGS occurrence, then local
 // sequence alignment. Exact identity matters here: semantic similarity would
@@ -22,17 +22,22 @@ export type Candidate={
 const letters='bcdgjklmnprstvy';
 const code=new Int8Array(128).fill(-1);
 for(let i=0;i<letters.length;i++)code[letters.charCodeAt(i)]=i+1;
-function gramCodes(consonants:string):number[]{
-  const out:number[]=[];
-  for(let i=0;i+shingle<=consonants.length;i++){
-    let v=0,ok=true;
-    for(let j=0;j<shingle;j++){
-      const c=code[consonants.charCodeAt(i+j)]??-1;
-      if(c<0){ok=false;break}
-      v=v*16+c;
-    }
-    if(ok)out.push(v);
+// Consonant 4-gram codes of a skeleton in one pass (same result as
+// shingles(consonantKey(key))): vowels and h are skipped, repeats collapse.
+function eachGram(key:string,visit:(gram:number)=>void){
+  let v=0,have=0,prev=-1;
+  for(let i=0;i<key.length;i++){
+    const ch=key.charCodeAt(i);
+    const c=ch<128?code[ch]:-1;
+    if(c<0||c===prev)continue;
+    prev=c;
+    v=((v<<4)|c)&0xffff;
+    if(++have>=shingle)visit(v);
   }
+}
+function gramCodes(key:string):number[]{
+  const out:number[]=[];
+  eachGram(key,g=>out.push(g));
   return out;
 }
 const vowel=(c:number)=>c===97||c===101||c===105||c===111||c===117;
@@ -50,20 +55,19 @@ export class Matcher{
     const n=corpus.count;
     if(n>65536)throw Error('Index assumes at most 65,536 occurrences');
     this.maxDf=Math.max(8,Math.floor(n*(options.maxShare??0.03)));
-    this.anchors=options.anchors??24;
+    this.anchors=options.anchors??16;
     this.context=options.context??2;
+    // Two passes over the keys with a per-gram stamp instead of per-line sets:
+    // count each gram once per line, then fill the postings.
     const counts=new Uint32Array(65537);
-    const perLine:number[][]=new Array(n);
-    for(let i=0;i<n;i++){
-      const grams=[...new Set(gramCodes(consonantKey(corpus.keys[i])))];
-      perLine[i]=grams;
-      for(const g of grams)counts[g+1]++;
-    }
+    const stamp=new Int32Array(65536).fill(-1);
+    for(let i=0;i<n;i++)eachGram(corpus.keys[i],g=>{if(stamp[g]!==i){stamp[g]=i;counts[g+1]++}});
     for(let g=1;g<=65536;g++)counts[g]+=counts[g-1];
     this.offsets=counts;
     this.postings=new Uint16Array(counts[65536]);
     const fill=counts.slice(0,65536);
-    for(let i=0;i<n;i++)for(const g of perLine[i])this.postings[fill[g]++]=i;
+    stamp.fill(-1);
+    for(let i=0;i<n;i++)eachGram(corpus.keys[i],g=>{if(stamp[g]!==i){stamp[g]=i;this.postings[fill[g]++]=i}});
     this.acc=new Float32Array(n);
     this.bytes=this.offsets.byteLength+this.postings.byteLength+this.acc.byteLength;
   }
@@ -75,7 +79,7 @@ export class Matcher{
   }
   searchKey(key:string,limit=8):Candidate[]{
     const n=this.corpus.count;
-    const grams=[...new Set(gramCodes(consonantKey(key)))];
+    const grams=[...new Set(gramCodes(key))];
     const acc=this.acc;
     const touched:number[]=[];
     for(const g of grams){
@@ -92,6 +96,9 @@ export class Matcher{
     // A heard phrase may straddle two lines: score each anchor with its best neighbour.
     const ranked=touched.map(i=>[i,acc[i]+0.8*Math.max(i>0?acc[i-1]:0,i+1<n?acc[i+1]:0)] as [number,number])
       .sort((a,b)=>b[1]-a[1]).slice(0,this.anchors);
+    // Anchors far weaker than the best cannot win the alignment; skip them.
+    const floor=ranked.length?ranked[0][1]*0.3:0;
+    while(ranked.length>4&&ranked[ranked.length-1][1]<floor)ranked.pop();
     const out=new Map<number,Candidate>();
     for(const [anchor] of ranked){
       const c=this.align(key,anchor);
@@ -147,12 +154,15 @@ export class Matcher{
     }
     if(bi<0)return;
     const matched=new Map<number,number>();
-    let i=bi,j=bj,qStart=bj;
+    let i=bi,j=bj,qStart=bj,reach=-1;
     while(i>0&&j>0&&D[i*w+j]!==0){
       const d=D[i*w+j];
       if(d===1){
         const a=text.charCodeAt(i-1);
-        if(a===query.charCodeAt(j-1))matched.set(owner[i-1],(matched.get(owner[i-1])??0)+(vowel(a)?1:2));
+        if(a===query.charCodeAt(j-1)){
+          matched.set(owner[i-1],(matched.get(owner[i-1])??0)+(vowel(a)?1:2));
+          reach=Math.max(reach,i-1);
+        }
         qStart=j-1;i--;j--;
       }else if(d===2)i--;
       else{qStart=j-1;j--}
@@ -164,6 +174,12 @@ export class Matcher{
       if((matched.get(l)??0)>=Math.max(4,0.35*total)){if(first<0)first=l;last=l}
     }
     if(last<0){first=owner[Math.max(0,i-1)];last=owner[bi-1]}
+    // A completed line followed by more speech: the reciter is on the next line
+    // of the same shabad. The end of a shabad does not imply the next one.
+    let lineEnd=0;
+    for(let l=lo;l<=last;l++)lineEnd+=keys[l].length;
+    const beyond=reach>=lineEnd-2&&reach<lineEnd&&m-bj>=3&&last+1<count&&this.corpus.group[last+1]===this.corpus.group[last];
+    if(beyond)last++;
     let aligned=0;
     for(let k=qStart;k<bj;k++)aligned+=vowel(query.charCodeAt(k))?1:2;
     return {line:last,start:first,score:best/possible,local:aligned?best/aligned:0,info:0,length:m};
