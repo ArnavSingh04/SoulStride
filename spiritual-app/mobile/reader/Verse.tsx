@@ -50,7 +50,7 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
       {at.seq==='rehraas-sahib'&&<T size={14} color={p.soft}>{t('Shabad OS Rehras Sahib (S.). Your family’s order may differ.',
         'Shabad OS रहरास साहिब (स.)। आपके परिवार का क्रम अलग हो सकता है।',
         'Shabad OS ਰਹਰਾਸਿ ਸਾਹਿਬ (ਸ.)। ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਦਾ ਕ੍ਰਮ ਵੱਖਰਾ ਹੋ ਸਕਦਾ ਹੈ।')}</T>}
-      <T size={13} color={p.soft}>{t('Pronunciation guides are approximate. The plain-language notes are one possible reading.',
+      <T size={14} color={p.soft}>{t('Pronunciation guides are approximate. The plain-language notes are one possible reading.',
         'उच्चारण केवल मदद के लिए है। सरल भाव समझने का एक नज़रिया है।',
         'ਉਚਾਰਨ ਸਿਰਫ਼ ਮਦਦ ਲਈ ਹੈ। ਸੌਖਾ ਭਾਵ ਸਮਝਣ ਦਾ ਇੱਕ ਨਜ਼ਰੀਆ ਹੈ।')}</T>
     </ScrollView>

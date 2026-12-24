@@ -56,7 +56,7 @@ export function Library({s,open,openAa,onLive}:Props){
                 paddingVertical:8,flexDirection:'row',alignItems:'center',gap:10,backgroundColor:pressed?p.mint:'transparent'})}>
               <View style={{flex:1}}>
                 <T size={17} heavy>{title}</T>
-                {!!more&&<T size={13} color={p.soft}>{start}</T>}
+                {!!more&&<T size={14} color={p.soft}>{start}</T>}
               </View>
               {!more&&<Ionicons name="chevron-forward" color={p.soft} size={18}/>}
             </Pressable>

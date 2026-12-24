@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Concept D · Open path. An open book whose gutter becomes a path
+       leading up to the rising sun: reading as a daily stride. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground">
+    <path d="M42 47 A12 12 0 0 1 66 47 Z" fill="url(#sun)"/>
+    <path d="M29 55.5c10.5-2.2 18.8-.6 25 3.8 6.2-4.4 14.5-6 25-3.8v20.5c-10.5-2-18.8-.4-25 4-6.2-4.4-14.5-6-25-4z" fill="#FFF4D6"/>
+    <path d="M54 59.3V80" stroke="#06332F" stroke-width="2.2"/>
+    <path d="M54 80c-1.8-5 2.6-8.2 0-12.6-1.6-2.8 1.4-5.4 0-8.1" fill="none" stroke="#94D6C6" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

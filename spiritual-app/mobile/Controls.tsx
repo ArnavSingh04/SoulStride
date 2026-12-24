@@ -44,7 +44,7 @@ export function Toggle({label,detail,id,checked,onChange,disabled=false}:{label:
     testID={id} style={({pressed})=>({paddingHorizontal:16,paddingVertical:8,gap:10,minHeight:52,alignItems:'center',
       flexDirection:'row',backgroundColor:pressed?p.mint:'transparent',opacity:disabled?0.62:1})}
     disabled={disabled} onPress={()=>onChange(!checked)}>
-    <View style={{flex:1}}><T heavy size={15}>{label}</T>{detail&&<T size={13} color={p.soft}>{detail}</T>}</View>
+    <View style={{flex:1}}><T heavy size={15}>{label}</T>{detail&&<T size={14} color={p.soft}>{detail}</T>}</View>
     <View pointerEvents="none" importantForAccessibility="no-hide-descendants">
       <Switch value={checked} thumbColor={checked?p.on:p.card} trackColor={{false:p.soft,true:p.action}}/>
     </View>
@@ -75,7 +75,7 @@ export function Layers({s,line,credit=false}:{s:State;line:Line;credit?:boolean}
     {resolveLayers(line,s).map((l,i)=><View key={l.kind} style={{gap:3}}>
       <T size={l.size} linespace={l.kind==='fallback'?1.38:i===0?s.gap:Math.max(1.45,s.gap-.13)}
         color={l.kind==='fallback'?p.soft:i===0?p.ink:l.kind==='meaning'||l.kind==='translation'?p.soft:p.action}>{l.text}</T>
-      {!!l.attribution&&(credit||l.kind==='translation')&&<T size={12} color={p.soft}>{l.attribution}</T>}
+      {!!l.attribution&&(credit||l.kind==='translation')&&<T size={13} color={p.soft}>{l.attribution}</T>}
     </View>)}
   </View>;
 }
@@ -120,7 +120,7 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
         label={expanded?t('Hide sample','उदाहरण छिपाएँ','ਮਿਸਾਲ ਲੁਕਾਓ'):t('Show sample','उदाहरण देखें','ਮਿਸਾਲ ਵੇਖੋ')}
         onPress={()=>expand(!expanded)}/>}
       {(!compact||expanded)&&<View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
-        <T color={p.action} size={13} heavy>{translated?t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28'):
+        <T color={p.action} size={14} heavy>{translated?t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28'):
           t('Sample · Japji Sahib, opening','उदाहरण · जपुजी साहिब, आरंभ','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਆਰੰਭ')}</T>
         {valid?<Layers s={{...s,...draft}} line={lineById(translated?'jp.292':'jp.003')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
       </View>}
