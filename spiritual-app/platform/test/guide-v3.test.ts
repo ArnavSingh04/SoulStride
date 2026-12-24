@@ -62,11 +62,11 @@ test('imagery tags catch devotional separation and the rerank demotes it for hum
   assert.ok(imageryTags([line('ik')],'The bride grieves when her beloved goes abroad').includes('devotional-separation'));
   assert.deepEqual(imageryTags([line('man jeetai jag jeet')],'Mastering your mind'),[]);
   const base={lang:'en',layer:'aid',source:'x',first_seq:1,last_seq:1,witness_seq:1,author:'',ang:1,reading:'',cautions:'',hits:0,
-    text:false,anchor:false,score:0,flags:[]} as const;
+    text:false,anchor:false,score:0} as const;
   const rows:Candidate[]=[
-    {...base,id:'aid:a',passage:'a',witness:'a',tags:['devotional-separation','bride-imagery'],similarity:.62},
-    {...base,id:'aid:b',passage:'b',witness:'b',tags:[],similarity:.48},
-    {...base,id:'note:c',passage:'c',witness:'c',tags:['sensitive'],similarity:.7}
+    {...base,flags:[],id:'aid:a',passage:'a',witness:'a',tags:['devotional-separation','bride-imagery'],similarity:.62},
+    {...base,flags:[],id:'aid:b',passage:'b',witness:'b',tags:[],similarity:.48},
+    {...base,flags:[],id:'note:c',passage:'c',witness:'c',tags:['sensitive'],similarity:.7}
   ];
   const plan={build:1,scope:'sggs',vectors:[],keys:[],task:'personal',locale:'en' as const};
   const human=rerank(rows,{...plan,relation:'romantic'});
@@ -107,7 +107,7 @@ async function schema3(db:Awaited<ReturnType<typeof fresh>>,schema=3){
   const keep=c.rows.filter(r=>['group.HH3','group.RBL','japji.1'].includes(r.passage));
   const {rows:[b]}=await db.query(`INSERT INTO soul.guide_builds(revision,manifest) VALUES ($1,$2::jsonb) RETURNING build`,
     [String(schema).repeat(64),JSON.stringify({schema,lines:60555,model:'amazon.titan-embed-text-v2:0',dimensions})]);
-  const build=Number(b.build);
+  const build=Number((b as {build:number}).build);
   for(const r of keep)await db.query(`INSERT INTO soul.guide_lines(build,seq,id,ang,author,edition,passage,group_id,section_id,original,roman,deva,heading,rahao,searchable,initials)
     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,'')`,[build,r.seq,r.id,r.ang,r.author,r.edition,r.passage,r.group_id,r.section_id,
       r.original,r.roman,r.deva,r.heading,r.rahao,[r.original,r.roman,r.deva].map(literalKey).join('|')]);
@@ -158,9 +158,9 @@ test('v3 answers with a bound citation, settles every receipt and keeps v2 for m
   assert.deepEqual(r.citations,[{lineId:witness.id,quote:witness.original}]);
   assert.equal(r.budget?.heldMicros,0);assert.ok((r.budget?.spentMicros??0)>0);
   assert.deepEqual([good.calls.understand,good.calls.embed,good.calls.write,good.calls.review,good.calls.v2],[1,2,1,1,0]);
-  const {rows:[usage]}=await db.query(`SELECT status,units FROM soul.usage WHERE subject=$1`,[user.subject]);
+  const usage=(await db.query(`SELECT status,units FROM soul.usage WHERE subject=$1`,[user.subject])).rows[0] as {status:string;units:Record<string,unknown>};
   assert.equal(usage.status,'settled');
-  assert.ok((usage.units as {route?:unknown;review?:unknown;embedding?:number}).route&&(usage.units as {review?:unknown}).review);
+  assert.ok(usage.units.route&&usage.units.review);
   // A contact suggestion after a limit is corrected once, then answered without a source.
   const blocked=stub({understand:understanding({limit:'blocked',who:'romantic'}),write:[
     '{"answer":"You could message her from a friend’s phone to explain, briefly and kindly.","source":"none"}',

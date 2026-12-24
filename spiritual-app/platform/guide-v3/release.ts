@@ -16,7 +16,7 @@
 //   ... tsx guide-v3/release.ts activate <target> <expected current>
 import {cpSync,existsSync,readFileSync,rmSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {CARD} from '../pricing';
+import {CARD,cost} from '../pricing';
 import {catalogue} from '../guide-v2/catalogue';
 import {cachePath,estimate,fill,readCache} from '../guide-v2/cache';
 import {titan,type Embedding} from '../guide-v2/titan';
@@ -84,6 +84,40 @@ async function main(){
       writeFileSync(join(privateDir(),'verify-'+p.revision+'.json'),JSON.stringify(out,null,1));
       console.log(JSON.stringify({candidate:p.revision,readings:(verified as {readings?:number}).readings,falseFriends:report.falseFriends.summary,
         coverage:report.coverage.summary,rollback:'ok'},null,1));
+    }finally{await db.close()}
+    return;
+  }
+  if(cmd==='reconcile'){
+    // An embedding whose acknowledgement was lost stays reserved and is never
+    // replayed automatically. After the operator has checked the provider
+    // metrics, release those keys for one more dispatch. Their possible
+    // charge is reported so it can be added to the spend record.
+    if(process.env.SS_GUIDE_RECONCILE!=='after-review')throw Error('Explicit reconciliation opt-in required');
+    const path=cachePath(privateDir());
+    const cache=readCache(path);
+    const {appendFileSync}=await import('node:fs');
+    const {digest}=await import('../db');
+    for(const key of cache.unknown){
+      const value={key,state:'throttled' as const};
+      appendFileSync(path,JSON.stringify([value,digest(JSON.stringify(value))])+'\n');
+    }
+    console.log({released:cache.unknown.size,upperBoundMicroAUDEach:cost({embedding:8192,input:0,output:0})});
+    return;
+  }
+  if(cmd==='local'){
+    // A private evaluation database: the verified base copy plus the
+    // candidate, staged, verified and active. Never used for staging.
+    const out=process.argv[5];
+    if(!hex.test(a)||!b||!out)throw Error('Base revision, base PGlite directory and output directory required');
+    const p=await prepare(vectors(a));
+    rmSync(out,{recursive:true,force:true});
+    cpSync(b,out,{recursive:true});
+    const db=await localDatabase(out);
+    try{
+      await stageIndex(db,p);
+      console.log(await verifyIndex(db,p.revision));
+      await activate(db,p.revision,await activeRevision(db));
+      console.log({active:await activeRevision(db)});
     }finally{await db.close()}
     return;
   }
