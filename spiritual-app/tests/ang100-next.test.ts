@@ -5,6 +5,7 @@ import {compileNext,next,type NextBuild} from '../curriculum/life/next';
 import {project} from '../curriculum/life/project';
 import {throughAng100} from '../curriculum/life/scope';
 import {units} from '../curriculum/life/units';
+import {published29} from '../curriculum/life/published';
 import type {Unit} from '../curriculum/life/author';
 import {sections} from '../curriculum/ang100/sections';
 import {byAng,occurrences} from '../curriculum/ang100/coverage';
@@ -28,7 +29,7 @@ const projectNext=(b:NextBuild)=>project({version:next.version,previous:next.pre
 const full=compileNext({mode:'release',lessons:all,decisions:maps});
 
 test('with no new lessons the staged successor is the 2.9.0 course with its gaps named',()=>{
-  const b=compileNext({lessons:units,decisions:new Map()});
+  const b=compileNext({lessons:published29,decisions:new Map()});
   a.deepEqual(b.objectives,released.objectives);
   a.deepEqual(b.teaching,released.teaching);
   a.equal(b.shippedNew,0);

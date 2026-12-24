@@ -2,7 +2,7 @@ import {variantFor,type Objective} from '../../shared/v1';
 import type {InventoryRow} from '../../shared/teaching';
 import type {Unit} from './author';
 import type {Story} from './compile';
-import {units} from './units';
+import {published29 as units} from './published';
 
 // Build-only. A prior credit, a source excerpt and a teaching are three
 // different things. Never infer how much has been taught from a count of IDs.
