@@ -35,6 +35,12 @@ jobs:
       - run: node scripts/review-choices-v2.cjs
       - run: node scripts/review-choices-delta.cjs
       - run: node scripts/ledger.cjs --v2 --candidate
+      - run: node scripts/appendix-check.cjs
+      # The Ang 100 successor (2.10.0), staged with the lessons present.
+      - run: npx tsx scripts/course-next.ts
+      - run: node scripts/appendix-check.cjs --dist dist/next
+      - run: node scripts/review-choices-v2.cjs --dist dist/next
+      - run: node scripts/ledger.cjs --v2 --dist dist/next --candidate
       - run: node --import tsx scripts/audit-reader.cjs
       - run: node scripts/review-choices.cjs
       - if: steps.plan.outputs.sources == 'true'
