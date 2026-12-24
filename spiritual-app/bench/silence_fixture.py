@@ -12,6 +12,9 @@ EXCERPT = (90, 180)
 # (onset within the excerpt in seconds, inserted silence in seconds):
 # starts of jp.042, jp.052 and jp.062 in the provisional annotations.
 PAUSES = ((10.5, 3), (40.8, 10), (68.75, 30))
+# FFmpeg 9.0.2 decode of the pinned Ogg, 24 December 2026.
+SHA256 = '5a80e3d595136d8d381a4451e9eedcc7cb41ed415d0b393b7e672cc8679729f6'
+END_MS = 133000
 
 
 def timeline():
@@ -47,6 +50,8 @@ def main():
     if target.is_relative_to(ROOT.parent) or target.exists():
         raise ValueError('Choose a new private lab directory outside Git')
     pcm = edit(audio(a.source))
+    if len(pcm) != END_MS * 32 or hashlib.sha256(pcm).hexdigest() != SHA256:
+        raise ValueError('Unexpected edit. Check the original asset and FFmpeg build.')
     target.mkdir(parents=True)
     (target / 'evaluation.pcm').write_bytes(pcm)
     (target / 'pause.once').touch(exist_ok=False)

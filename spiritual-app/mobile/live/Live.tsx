@@ -255,7 +255,7 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     {lab&&<>
       <View accessible testID="lab-timing" accessibilityLabel={JSON.stringify(stats.current)} style={{height:2}}/>
       <View accessible testID="lab-history" accessibilityLabel={JSON.stringify(history.current)} style={{height:2}}/>
-      <View accessible testID="lab-position" accessibilityLabel={JSON.stringify([view.session,current?.index??-1,displayCode[display],current?.id??''])} style={{height:2}}/>
+      <View accessible testID="lab-position" accessibilityLabel={JSON.stringify([view.session,current?.index??-1,displayCode[display]])} style={{height:2}}/>
     </>}
     {audio&&!managed&&supported&&<View style={{padding:16,paddingTop:8,flexDirection:'row',alignItems:'center',gap:8}}>
       {on&&mode!=='auto'&&<View style={{maxWidth:'37%'}}><Link id="rejoin" label={rejoin} action={release}/></View>}
