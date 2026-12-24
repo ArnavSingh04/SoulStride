@@ -1,0 +1,57 @@
+{
+  "group": "group.AJW",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ghar 6, Ang 51 (closing numbers 4/24/94). It follows group.WJD, which ends by blessing the soul-bride who loves her Husband Lord, and precedes group.741 (gather the wealth of Hari, worship the True Guru, give up all vices). Stanza 1: the One alone is the Cause of causes, who made every form; mind, meditate on that One, the support (aadhaar) of all. Rahao: dwell on the Guru’s feet in the mind; give up all cleverness (sagal siaanapaa) and attach loving attention (liv) to the true Word. Stanza 2: grief, anguish and fear do not take hold when the Guru’s mantra is in the heart; people have worn themselves out with millions of efforts, yet without the Guru none has crossed over. Stanza 3: seeing the Guru’s darshan, the mind gains its support (saadhaarai) and all wrongs depart; the speaker is a sacrifice to those who fall at the Guru’s feet. Stanza 4: in holy company the true Name of Hari comes to dwell in the mind; Nanak calls very fortunate those whose minds hold this love (bhaau). The movement runs from the One who supports all, through the Rahao’s laying-down of the mind’s own devices in favour of loving attention to the Word, to fear loosening, humility at the Guru’s feet and love settling in company. The aadhaar of stanza 1 and the saadhaarai of stanza 3 frame the question of what the mind leans on.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "AJW.1",
+      "insight": "The Rahao asks for a whole laying-down: give up all cleverness, the mind’s own devices for securing itself and crossing over, and in its place hold the Guru’s feet in mind (humble refuge) and rest loving attention in the true Word. One reading hears in “all” even the clever use of holy things: a shabad looped as a guarantee, a prayer or seva offered as a deal.",
+      "evidence": ["sg.51.FGQ6", "sg.51.EKZZ"],
+      "misunderstanding": "That thinking, skill, planning or preparation is condemned; or that the Word is one more, cleverer technique to add to the plan.",
+      "change": "When fear starts building cleverer plans, stop rehearsing and manoeuvring, let attention rest in the Word, and do the plain next thing without an angle.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.2",
+      "insight": "Grief, anguish and fear do not take hold where the Guru’s mantra lives in the heart; millions of self-made efforts only wear a person out and do not carry anyone across.",
+      "evidence": ["sg.51.4ASK", "sg.51.0BRE"],
+      "misunderstanding": "That holding the Guru’s mantra guarantees nothing hard will happen, or that effort and practice are pointless.",
+      "change": "Notice the exhaustion of plan after plan; keep honest effort, but let fear loosen through where attention rests rather than through a cleverer scheme.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.3",
+      "insight": "Because one Cause stands behind every form and is the support of all, the frightened mind need not make its own contrivances its support; stanza 3 says the mind gains its support in the Guru.",
+      "evidence": ["sg.51.ANZ5", "sg.51.RWU5", "sg.51.RCD1"],
+      "misunderstanding": "That this is fatalism in which nothing we do matters.",
+      "change": "Ask what I am leaning on right now, and loosen the belief that everything depends on my own control.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.4",
+      "insight": "Humility before the Guru and holy company are where the Name settles; the shabad honours those who bow and calls fortunate those whose minds hold this love, in contrast to technique.",
+      "evidence": ["sg.51.M3SL", "sg.51.ZD3D", "sg.51.NQ7P"],
+      "misunderstanding": "That bowing is a ritual that earns merit by itself, or that company and love can be produced by hooks and incentives.",
+      "change": "Admit not knowing how, drop the strategy, and give time to company where the Name is loved rather than to devices that draw people in.",
+      "lesson": "siree.AJW"
+    }
+  ],
+  "lines": [
+    {"from": "sg.51.0XDZ", "to": "sg.51.0XDZ", "role": "heading", "lesson": "siree.AJW",
+     "why": "Siree Raag, Mahalla 5, Ghar 6 heading. It names Guru Arjan Dev Ji, whom every read credits, and opens Ghar 6 after the bride shabad WJD."},
+    {"from": "sg.51.ANZ5", "to": "sg.51.RWU5", "role": "support", "lesson": "siree.AJW",
+     "why": "The Cause of causes and support of all. Given in every read as the ground for setting down one’s own schemes; behind the young take and today (“what am I leaning on?”) and the Cause/support line of the insight."},
+    {"from": "sg.51.FGQ6", "to": "sg.51.EKZZ", "role": "focus", "lesson": "siree.AJW",
+     "why": "Rahao: the Guru’s feet in mind, give up all cleverness, loving attention on the true Word. The centre of every stage: the child’s diary plans, the teen’s looped shabad and ankle story, the young woman’s card-and-cover-story juggling and the father’s sticky-note strategy, with devotional levers (prayer as plan, seva as deal, ardaas to make the plan work) tested as part of “all” cleverness."},
+    {"from": "sg.51.4ASK", "to": "sg.51.0BRE", "role": "focus", "lesson": "siree.AJW",
+     "why": "Fear does not take hold with the Guru’s mantra in the heart; millions of efforts do not carry anyone across. Taught in the kirtan on the roti line, the teen’s “counting plays” notice, the plain sorry and the recall where paath is not a score a friend can fail. No story resolves by a plan succeeding."},
+    {"from": "sg.51.RCD1", "to": "sg.51.M3SL", "role": "support", "lesson": "siree.AJW",
+     "why": "Seeing the Guru the mind gains support; the speaker honours those who fall at the Guru’s feet. Given in the adult read as the text. The lesson does not equate a father’s plain “I didn’t know how to say it” with bowing at the Guru’s feet; that key only sets the cleverness down. Darshan is not built on."},
+    {"from": "sg.51.ZD3D", "to": "sg.51.NQ7P", "role": "support", "lesson": "siree.AJW",
+     "why": "In holy company the Name settles; fortunate are those whose minds hold this love. In the young and adult reads; behind the langar kitchen kirtan item and the adult recall, where four children singing with someone who loves kirtan are weighed against a prize draw."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,67 @@
+{
+  "group": "group.6CH",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Angs 52–53 (closing numbers 4/30/100). Stanza 1 addresses the saints as brothers: release comes through the true Name; serving at the Guru’s feet, the Name of Hari is the pilgrimage; such people are honoured in the Court hereafter, and the one with no place is given a place. Rahao: brother, true is the service of the True Guru; when the True Guru is pleased, the Perfect, Unseen, Unfathomable One is found. Stanza 2: I am a sacrifice to the True Guru who gave the true Name; night and day praise the True One and sing His virtues; truth is my food and truth my clothing, and true is the Name of the True One. Stanza 3: the Guru, the form that bears every fruit, is not forgotten with any breath or morsel; none is seen as great as the Guru; remember Him through all eight watches; when He looks with grace, the true Name, treasure of virtues, is received. Stanza 4: Guru and the Transcendent are one, pervading all; those with it written beforehand meditate on the Name; Nanak, in the Guru’s refuge one neither dies nor comes and goes. The movement runs from where release and cleansing are found (the Name, not a far-off pilgrimage), through the Rahao’s service and the Guru’s pleasure, into the most ordinary units of life (food, clothing, breath, morsel, the eight watches), and ends in grace and refuge. It follows group.LN4 (shabad 29/99: worship the Guru as the Transcendent, the Guru as pilgrimage and giver, “may I never forget Hari; this soul, body and breath are Yours”) and precedes Guru Nanak Dev Ji’s first Siree Raag ashtapadi (group.G6Z). Sahib Singh reads “serving the Guru’s feet” as setting self-conceit aside and living under the Guru’s guidance, and “those so written” as the accumulated pull of past deeds; readings differ on “sach khaana sach painanaa” (the Name as nourishment and covering, or truthful living and conduct).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=52",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=53",
+    "https://www.gurugranthdarpan.net/0052.html",
+    "https://www.gurugranthdarpan.net/0053.html"
+  ],
+  "insights": [
+    {
+      "id": "6CH.1",
+      "insight": "The Name is the pilgrimage and the placeless find a place. Release and standing come through the true Name received at the Guru’s feet, not through first reaching a holy place, a holy day or the right standing.",
+      "evidence": ["sg.52.0R24", "sg.52.2PSA", "sg.52.00PU"],
+      "misunderstanding": "That the shabad dismisses gurdwaras, historic sites and sangat, or, the other way round, that a place before the Guru must first be earned by fluency, status or a successful trip.",
+      "change": "Turn to the Name where I am, keep visiting and learning as gifts rather than gates, and offer the same welcome to others who feel they have no place.",
+      "lesson": "siree.6CH"
+    },
+    {
+      "id": "6CH.2",
+      "insight": "True is the service of the True Guru, and the One is found when the Guru is pleased. Service and remembrance are not payment, and the Name is received by grace.",
+      "evidence": ["sg.53.1CBX", "sg.53.N846", "sg.53.1W2J"],
+      "misunderstanding": "That seva, vows, recitation quotas or extra effort oblige a result, a feeling or a place.",
+      "change": "Serve and remember without bargaining; let a missed feeling, a lost race or a missed Sunday leave the service intact.",
+      "lesson": "siree.6CH"
+    },
+    {
+      "id": "6CH.3",
+      "insight": "The true Name becomes food and clothing, and the Guru is not forgotten with any breath or morsel through all eight watches. Remembrance is the staple of ordinary hours, not an occasion kept for special days, and it flows from gratitude to the Guru who gave the Name.",
+      "evidence": ["sg.53.WPTA", "sg.53.CLAR", "sg.53.GLVN", "sg.53.BXPG", "sg.53.LTS4"],
+      "misunderstanding": "That “every breath and bite” is a quota of constant recitation, or that only Gurpurab, the diwan hall or free Sundays count.",
+      "change": "Let a breath, a meal, a climb, a shift or a night drive carry remembrance without counting it, and do not let that daily remembrance replace sangat.",
+      "lesson": "siree.6CH"
+    },
+    {
+      "id": "6CH.4",
+      "insight": "Guru and the Transcendent are one, pervading all; those with it written beforehand meditate on the Name; in the Guru’s refuge there is no dying and coming and going. The refuge is present everywhere and received by grace.",
+      "evidence": ["sg.53.VD51", "sg.53.A90J", "sg.53.GDMY"],
+      "misunderstanding": "That “those so written” is a closed list (“it isn’t written for me”), or that the closing line is a threat.",
+      "change": "Treat the Guru’s refuge as present in the pool, the cab and the sickroom, and never use the line about what is written to rule oneself or anyone else out.",
+      "lesson": "siree.6CH"
+    }
+  ],
+  "lines": [
+    {"from": "sg.52.CSDH", "to": "sg.52.CSDH", "role": "heading", "lesson": "siree.6CH",
+     "why": "Siree Raag, Mahalla 5 heading. Names Guru Arjan Dev Ji, credited in every read field."},
+    {"from": "sg.52.0R24", "to": "sg.52.0R24", "role": "support", "lesson": "siree.6CH",
+     "why": "Address to the saints as brothers and the claim that release comes through the true Name. Given in the teen, young adult and adult reads as the frame for the pilgrimage line."},
+    {"from": "sg.52.2PSA", "to": "sg.52.00PU", "role": "focus", "lesson": "siree.6CH",
+     "why": "The Name of Hari is the pilgrimage, serving at the Guru’s feet, and the placeless given a place. Second excerpt; carries the teen’s foggy summit (“again” and “type” rivals), the young man told to learn Gurmukhi first, the adult’s Sunday “guilt” rival and the recalls about Siddharth and Sukhwinder."},
+    {"from": "sg.53.1CBX", "to": "sg.53.N846", "role": "focus", "lesson": "siree.6CH",
+     "why": "Rahao: true is the service of the True Guru, and the One is found when the Guru is pleased. Opening excerpt; tested against deals and proving in teen.hill “deal”, young.sunday “rota”, adult.road “loop” and adult.hip “useful”."},
+    {"from": "sg.53.WPTA", "to": "sg.53.CLAR", "role": "support", "lesson": "siree.6CH",
+     "why": "Devotion to the Guru who gave the true Name and praise night and day. Behind the child’s “remember who gave you the food” key and the gratitude framing of remembrance; not excerpted."},
+    {"from": "sg.53.GLVN", "to": "sg.53.LTS4", "role": "focus", "lesson": "siree.6CH",
+     "why": "Truth as food and clothing, the Guru not forgotten with breath or morsel, the eight watches. Third excerpt and the practical centre: the child’s bus stop and dinner, the teen’s climb and school hill, the adult’s night hours and town signs, and every recall."},
+    {"from": "sg.53.1W2J", "to": "sg.53.1W2J", "role": "support", "lesson": "siree.6CH",
+     "why": "By grace the true Name, treasure of virtues, is received. Ends the teen and young adult reads, and stands behind the adult “loop” feedback on the Guru’s pleasure; keeps remembrance from becoming self-effort or a wage."},
+    {"from": "sg.53.VD51", "to": "sg.53.VD51", "role": "support", "lesson": "siree.6CH",
+     "why": "Guru and the Transcendent are one, pervading all. Named in the adult read; underlies the child’s pool, the adult’s cab and the “fence round the Name” feedback in young.link."},
+    {"from": "sg.53.A90J", "to": "sg.53.A90J", "role": "context", "lesson": "siree.6CH",
+     "why": "Those with it written beforehand meditate on the Name. Not taught directly; its misreading as exclusion is answered in the teen’s “isn’t written for me” rival and in the caution."},
+    {"from": "sg.53.GDMY", "to": "sg.53.GDMY", "role": "context", "lesson": "siree.6CH",
+     "why": "Nanak in the Guru’s refuge neither dies nor comes and goes. Closing frame, quoted in the adult read without being turned into a threat or a promise."}
+  ],
+  "gaps": []
+}

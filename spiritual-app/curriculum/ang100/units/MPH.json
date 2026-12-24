@@ -1,0 +1,65 @@
+{
+  "group": "group.MPH",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ang 51 (closing numbers 4/26/96). The shabad names one place after another where people are caught in between (mandhe). Stanza 1: the whole world is caught between bad deeds and good deeds (dukrit, sukrit); the devotee stands apart from both, and rare is the one who knows this. Rahao: the Master pervades everyone; what can I say, what can I hear, Master? You are the great, all-knowing Being. Stanza 2: whoever is caught between honour and insult (maan abhimaan; Darpan glosses abhimaan as apmaan, some translations read pride) is not a servant; O saints, rare, one among crores, is the one who sees the one Source (tat, glossed by Darpan as the root Lord) in all alike. Stanza 3: speaking, and getting oneself spoken of, is a road to reputation (keerat karalaa, karalaa glossed as path, in Darpan; another translation reads it as talk that people take for praise of the Lord, so the lesson marks this as one reading); rare is the Gurmukh freed from mere talk. Stanza 4: liberation and its opposite (gat avigat) no longer come into view; Nanak has received the gift of the dust of the saints’ feet. The movement strips away, one by one, the accounts the self keeps, even in spiritual life, with the rahao’s all-pervading, all-knowing Master as their ground. It follows group.741 (siree.741: truth, contentment and compassion, giving up self and becoming the dust of all) and precedes group.FYG (siree.FYG: speaking and having it spoken is easy, accepting Your Will is hard), which returns to the phrase kehan kahaavan.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "MPH.1",
+      "insight": "The whole world lives inside the reckoning of bad and good deeds; the devotee stands apart from both tallies. Devotion is not a better score but freedom from living by the score, which is different from ceasing to care about right and wrong.",
+      "evidence": ["sg.51.B647", "sg.51.AULK"],
+      "misunderstanding": "That good and bad conduct stop mattering to a devotee, or that the devotee simply keeps a better account than others.",
+      "change": "Notice the count I keep of my own good deeds or someone else’s faults, and put it down while going on doing good.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.2",
+      "insight": "The rahao grounds the shabad: the Master is contained in everyone and knows everything, so there is nothing to argue or prove before the One, and the fitting response is wonder and quiet rather than presenting one’s record.",
+      "evidence": ["sg.51.EMAH", "sg.51.XX0K"],
+      "misunderstanding": "That the pause is resignation or a refusal to speak at all, or that Waheguru’s knowing is a better scoreboard for my deeds.",
+      "change": "Let the fact that nothing is hidden turn into quiet instead of into a private account of deposits with Waheguru.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.3",
+      "insight": "One driven by honour and insult is not yet a servant; the rare one sees the one Source in all alike, including the rival who took my place and the critic who hurt me.",
+      "evidence": ["sg.51.QQ4E", "sg.51.YLAE"],
+      "misunderstanding": "That one should be indifferent to how people are treated, pretend a wrong did not happen, or that being hurt disqualifies someone from serving.",
+      "change": "Serve where I am placed whether praised or slighted, and meet the person I was competing with or wronged by as carrying the same Source.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.4",
+      "insight": "Speaking about the spiritual, and being spoken of, can quietly become a road to reputation; the Gurmukh is freed from mere talk, not from speech.",
+      "evidence": ["sg.51.NRJ0", "sg.51.DEG4"],
+      "misunderstanding": "That speaking about faith or teaching others is wrong, or that the faithful should hide their practice.",
+      "change": "Notice when sharing my practice has become about being the one people come to, and speak plainly and briefly, or listen.",
+      "lesson": "siree.MPH"
+    },
+    {
+      "id": "MPH.5",
+      "insight": "In one reading even the calculation of one’s own liberation drops out of view; what is received is the saints’ dust, humility given as a gift.",
+      "evidence": ["sg.51.79WG", "sg.51.7YYQ"],
+      "misunderstanding": "That liberation is unimportant, or that humility means erasing oneself.",
+      "change": "Stop treating service as deposits towards a spiritual reward, and receive humility rather than measure it.",
+      "lesson": "siree.MPH"
+    }
+  ],
+  "lines": [
+    {"from": "sg.51.3DJG", "to": "sg.51.3DJG", "role": "heading", "lesson": "siree.MPH",
+     "why": "Siree Raag Mahalla 5 heading; names Guru Arjan Dev Ji, whom every read field credits, and marks the next shabad after siree.741."},
+    {"from": "sg.51.B647", "to": "sg.51.AULK", "role": "focus", "lesson": "siree.MPH",
+     "why": "The world caught between bad and good deeds and the devotee apart from both: the governing ledger. Taught in the child’s back-page count (with a quit option that guards against reading it as moral indifference), the adult’s twelve years against Tarsem’s post and the dasvandh recall."},
+    {"from": "sg.51.EMAH", "to": "sg.51.XX0K", "role": "focus", "lesson": "siree.MPH",
+     "why": "Rahao: the Master in everyone, and what can I say or hear before the all-knowing One. Rendered in every read; tested in the adult ‘account with Waheguru’ option, whose feedback affirms that nothing is hidden while declining to make Waheguru a scorekeeper, and behind each ‘same Source in him too’ feedback."},
+    {"from": "sg.51.QQ4E", "to": "sg.51.YLAE", "role": "focus", "lesson": "siree.MPH",
+     "why": "Honour and insult; the rare one who sees the one Source in all. The social test: the teen moved to the sinks and helping Yuvraj, the corridor recall, Danish at swimming, Kritika’s message and the kit bag handover to Tarsem."},
+    {"from": "sg.51.NRJ0", "to": "sg.51.DEG4", "role": "support", "lesson": "siree.MPH",
+     "why": "Speaking and being spoken of as a road to reputation; freedom from mere talk. Rendered as one reading in the young and adult reads and taught through the young Friday answer and poster question, with feedback that speaking about faith is not the problem; the child’s ‘tell Mrs Dhillon’ and the dasvandh blurted as proof echo it."},
+    {"from": "sg.51.79WG", "to": "sg.51.7YYQ", "role": "support", "lesson": "siree.MPH",
+     "why": "No calculation of liberation; the gift of the saints’ dust. Given as one reading in the adult read and as humility received in the young read, and named in the adult ‘account’ feedback so service is not taught as deposits towards a reward."}
+  ],
+  "gaps": []
+}

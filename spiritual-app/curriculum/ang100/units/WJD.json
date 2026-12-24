@@ -1,0 +1,52 @@
+{
+  "group": "group.WJD",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, Angs 50–51 (closing numbers 4/23/93). Four couplets and a Rahao in the bride idiom, placed straight after the herder on a borrowed pasture (group.0T7) and before the call to set cleverness down at the Guru’s feet (group.AJW). Stanza 1: the body-bride lives at ease only as long as her companion stays; when the companion rises and leaves, she mingles with dust. Rahao, in the speaker’s own voice: the mind has turned in bairaag, which Sahib Singh glosses as love, with an eagerness to see the Beloved’s darshan; ‘blessed is Your place’, which Sahib Singh reads as ‘blessed is the body in which You dwell’. Stanza 2 repeats the pattern in social terms: while the spouse (kant) lives in the house everyone says ‘ji, ji’; once he rises and goes, no one asks after you. Sahib Singh takes the companion and the kant as the soul within the body; other translations hear the Husband Lord dwelling in it. Stanza 3 gives the counsel: in this parents’ home (peeearrai, this world) serve the Spouse, and live at ease in the in-laws’ home (saahurarrai, the hereafter); meeting the Guru, learn chaj achaar, the knack and conduct of living, and pain will never cling. Stanza 4: everyone must go to that home, everyone is to be sent off as a bride is at the muklava; Nanak calls blessed the brides who love their Spouse. The movement runs from dependence on a departing companion, through longing rather than dread, to learning the conduct of love now, and ends in love rather than fear.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0050.html",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "WJD.1",
+      "insight": "The ‘ji, ji’ follows the presence in the house, not the house: the honour given to the body-bride belongs to the one who dwells in her, and it falls silent when he goes. Applied, respect that comes with a badge, a chair, a title or someone else’s skill is not mine to build on.",
+      "evidence": ["sg.50.5HHL", "sg.50.V8MN"],
+      "misunderstanding": "That people’s respect is fake and should be despised, or that the respect I am given now is mine and is what I will take with me.",
+      "change": "Notice what the ‘ji’ is following; enjoy it without building on it, and when it goes neither chase it back nor despise the people who gave it.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.2",
+      "insight": "This life is the parents’ home in which the bride serves the Spouse and, meeting the Guru, learns chaj achaar, the conduct of love; what is learned here is what she brings to the Spouse’s home. The time the departed ‘ji’ frees is time for that learning: serving, being a beginner, staying in the sangat as no one in particular.",
+      "evidence": ["sg.50.9647", "sg.50.FV4H"],
+      "misunderstanding": "That the lines prescribe how real brides, daughters or daughters-in-law should behave, or that serving now is a payment for comfort later.",
+      "change": "Learn now, from the Guru and in the sangat, the conduct of love, as a beginner and without waiting for a title or for someone else to keep doing it for me.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.3",
+      "insight": "The Rahao is longing, not dismissal: seeing how much depends on the one who will leave turns the mind toward the Beloved’s presence, and in Sahib Singh’s reading the body is blessed precisely because the Lord dwells in it.",
+      "evidence": ["sg.50.NTAU", "sg.50.J3BP"],
+      "misunderstanding": "That bairaag here means coldness toward life or toward the people around us, or contempt for the body.",
+      "change": "Let the sting of a silence turn into longing for the Beloved and into learning, rather than into bitterness or withdrawal.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.4",
+      "insight": "The body’s ease lasts while its companion stays, and everyone is to be sent; the shabad answers this shared departure with love, calling blessed the brides who love their Spouse, not with dread.",
+      "evidence": ["sg.50.T86P", "sg.50.HMRW", "sg.50.DN46", "sg.51.F6J1"],
+      "misunderstanding": "That the dust and the sending-off are meant to frighten, or to disparage the body and the household.",
+      "change": "Hold the body, the household and their honours as a home for love rather than something to fear losing.",
+      "lesson": "siree.WJD"
+    }
+  ],
+  "lines": [
+    {"from": "sg.50.UFED", "to": "sg.50.UFED", "role": "heading", "lesson": "siree.WJD", "why": "Siree Raag Mahalla 5 heading."},
+    {"from": "sg.50.T86P", "to": "sg.50.HMRW", "role": "support", "lesson": "siree.WJD", "why": "The body-bride at ease only while her companion stays sets up the dependence that the Rahao and the ‘ji, ji’ stanza answer; every read gives it as text, gently and without fear."},
+    {"from": "sg.50.NTAU", "to": "sg.50.J3BP", "role": "focus", "lesson": "siree.WJD", "why": "Rahao: longing to see the Beloved, ‘blessed is Your place’ (Sahib Singh: the body in which You dwell). Second excerpt; it turns the dependence into longing rather than bitterness, which the cynical rivals test."},
+    {"from": "sg.50.5HHL", "to": "sg.50.FV4H", "role": "focus", "lesson": "siree.WJD", "why": "First excerpt and anchor: ‘ji, ji’ while the spouse is home and silence when he goes, then the counsel to serve in the parents’ home and learn chaj achaar from the Guru. The four stories (a borrowed ‘water team’, an academy badge, ‘Vakeel sahib ji’, a sarpanch’s chair) apply exactly this pair."},
+    {"from": "sg.50.DN46", "to": "sg.51.F6J1", "role": "support", "lesson": "siree.WJD", "why": "Everyone is sent; blessed are the brides who love the Spouse. Read in place as the shared horizon and the closing blessing, keeping love rather than dread as the answer."}
+  ],
+  "gaps": []
+}
