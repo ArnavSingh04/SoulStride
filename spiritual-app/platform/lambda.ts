@@ -8,6 +8,9 @@ import {integrityConfig} from './integrity';
 const secrets=new SecretsManagerClient({region:CARD.region,maxAttempts:2});
 let connection:ReturnType<typeof postgres>|undefined,refresh=0,integrity=integrityConfig();
 import {contentStore} from './packs';
+import {liveCapability,liveFlag,liveWindow,type LiveDeps} from './live';
+import {liveAccess} from './live-access';
+import {transcribeRecogniser} from './transcribe';
 const invoke=bedrock(),store=contentStore(process.env.SS_PACK_BUCKET!);
 export async function handler(event:APIGatewayProxyEventV2){
   try{
@@ -20,10 +23,10 @@ export async function handler(event:APIGatewayProxyEventV2){
       await connection?.close();connection=next;refresh=Date.now()+300000;
     }
     const path=event.requestContext.http.path, binary=path==='/v2/live/window';
-    // Live wiring after merging platform/live.ts (see LIVE-INTERFACE.md):
-    //   live:{capability:()=>liveCapability(deps),window:(input,now)=>liveWindow(deps,input,now)}
-    //   with deps={enabled:liveFlag(),access:liveAccess(connection),recogniser:transcribeRecogniser(),minimumSeconds:CARD.minimumSeconds}
-    const outcome=await api(connection,invoke,undefined,store,{integrity})({method:event.requestContext.http.method,
+    // Cloud Live stays unavailable unless SS_LIVE_CLOUD=transcribe (see LIVE-INTERFACE.md).
+    const enabled=liveFlag();
+    const deps:LiveDeps={enabled,access:liveAccess(connection),recogniser:enabled?transcribeRecogniser():undefined,minimumSeconds:CARD.minimumSeconds};
+    const outcome=await api(connection,invoke,undefined,store,{integrity,live:{capability:()=>liveCapability(deps),window:(input,now)=>liveWindow(deps,input,now)}})({method:event.requestContext.http.method,
       path,ip:event.requestContext.http.sourceIp,
       bearer:event.headers.authorization,guest:event.headers['x-guest-claim'],
       // PCM must stay binary. Every other body is UTF-8 JSON.

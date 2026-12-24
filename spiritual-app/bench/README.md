@@ -1,5 +1,7 @@
 # Follow Live • private Android preview
 
+> **Ang 100 update (24 December 2026).** Follow Live now listens across all 60,555 SGGS occurrences without a selected text. The Japji-only description below is the Preview 115/120 record. Current design, the three proofs with separate denominators, the cloud decision and what remains unverified: [ANYWHERE.md](ANYWHERE.md). Installed-app runs: [INSTALLED.md](INSTALLED.md).
+
 An adult can open **Live**, opt in, download an approximately 184 MB Punjabi model and then choose **Listen**. Android asks for microphone permission at that point. With spoken Japji Sahib selected, a repeated match can show a **possible** line in the learner’s reading layers. **Last matched** keeps that place in view during pauses. A quieter highlight means there is no fresh suggestion. The microphone indicator and Stop timer show whether listening continues.
 
 Scroll to read at your own pace. Pin the current line or tap an adjacent one to correct it. **Follow again** returns to a fresh suggestion if one exists, otherwise the text stays as it is until the next confirmed match. **Stop and search** ends listening before opening manual search. Other prayers always use manual navigation. An interruption or Stop leaves the readable place on screen. Choose **Resume** to start a new session.
