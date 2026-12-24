@@ -48,6 +48,11 @@ Durable, non-secret record of the Ang 100 release run requested on 24 December 2
 ## Log
 
 - **24 Dec 2026** · Baseline frozen, disk reclaimed, integration branch created, unit plan and author check added.
+- **24 Dec 2026** · Owners started (course, live, access, guide, design, verifier, auditor, three mappers, three calibration writers, Play readiness).
+  - Play readiness (`bb32062`): packaging nearly ready (target API 36, all 44 native libs 16 KB-aligned); production blocked by no production backend, privacy policy, AI-answer reporting, deletion, Families duties. Preview 120 accepts only `^2\.\d+\.\d+$` editions (shared/v2.ts:43).
+  - Lesson audit (`b8f0a1d`): 58 authored → 37 keep, 21 revise; 108 deferred → all rewrite (74 revise, 32 combine into 16, 2 split). Course-wide cues now in AUTHORING.md and the author check.
+  - Live baseline (`8628662`, merged `2c62b61`): staging serves exactly the 15 Dec release (alias 37, code `c42bdee7…`, Teaching 2.9.0 `5dc80b17…` fallback 2.8.0 `8147798a…`, course channel 2.7.0, Guide build 1 rev `64d2c715…` with 60,555 lines and 5,731 embeddings). Stack template still on 18 (drift). **Amazon Transcribe is denied by an AWS Organizations policy** for the account. No DB export newer than 14 Dec. v37 archive copied to `%LOCALAPPDATA%/SoulStride/archive/api/operator-c37.zip` (SHA-256 `c42bdee7…`).
+  - First calibration lesson `siree.0T7` written (0 issues, 0 notes). Mapper for Angs 75–101: 107 units, 100 proposed lessons.
 
 ## Next concrete job
 
