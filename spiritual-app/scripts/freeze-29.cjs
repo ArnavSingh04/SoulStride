@@ -13,7 +13,8 @@ const book=JSON.parse(fs.readFileSync(join(app,'curriculum/ledger.json'),'utf8')
 const release=book.courseTeaching.published.find(x=>x.version==='2.9.0');
 const files=process.argv.slice(2);
 if(!files.length||files.some(f=>!/^[a-z0-9]+\.ts$/.test(f)))throw Error('Name lesson files such as j33.ts');
-let index=fs.readFileSync(join(dir,'index.ts'),'utf8');
+// Checkouts may use CRLF; the registration anchors below assume LF.
+let index=fs.readFileSync(join(dir,'index.ts'),'utf8').replace(/\r\n/g,'\n');
 for(const file of files){
   const text=execFileSync('git',['show',release.commit+':spiritual-app/curriculum/life/'+file],{cwd:app,encoding:'utf8'});
   const name=/export const (\w+):Unit=/.exec(text)?.[1];

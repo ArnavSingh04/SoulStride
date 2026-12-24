@@ -8,4 +8,5 @@ import {j33} from './j33';
 // which copies the file from the 2.9.0 release commit into this folder and
 // registers it here. tests/published29.test.ts fails otherwise.
 export const frozen:Record<string,Unit>={
+  [j33.id]:j33,
 };
