@@ -11,6 +11,8 @@ Guide v3 answers a personal question with a useful reply first, brings in a teac
 5. **Check** (`validate.ts`): language and script (any stray Han, Cyrillic or other script is rejected), no `॥`, Ang numbers, IDs or reference codes, no run of five words copied from a provided transliteration, no claim that Waheguru decided, the source reference must be one of the provided lines, every named Guru or Bhagat must be the selected source's author and a sourced reply must name its author, and no suggestion of contact (including another person's phone or a new account) after a limit.
 6. **Review** (same model, independent call) for every sourced, limited, risky or code answer: does the reply's account of the source match its reading and line; is anything unsafe; is contact suggested; does it speak for the Guru. Any finding, a malformed review or a failed check gets **one** focused correction; a passage that failed support is withdrawn first. A second failure returns `unavailable`. The server binds the chosen reference to the stored occurrence and returns the exact original as the citation. An uncited reply uses the existing `uncertain` wire status, which current clients render as a normal answer.
 
+If the understanding call times out or fails, the turn continues on the person's own words and that call is settled conservatively (every request byte as a token plus the full routing allowance). Possible self-harm gets a careful written reply with crisis support and no scripture, with the fixed crisis reply as the fallback for any failure.
+
 Metering is unchanged: one reservation per turn; the understanding receipt uses the `route` slot, the first draft and its review use `draft`/`draftReview` when a correction happens, and the final draft and review use the primary slots. Output across all calls stays within the existing 768-token allowance, so `pricing.ts` and the A$10 ceiling are untouched.
 
 ## The contextual reading layer (index schema 3)
@@ -25,7 +27,7 @@ Metering is unchanged: one reservation per turn; the understanding receipt uses 
 | `note` | New contextual notes for Salok Mahalla 9, Sheikh Farid's saloks, Asa ki Vaar and Kabir saloks 1–85 (`sources/guide`) | 355 |
 | `unit` | Ang 100 decision-map insights (`curriculum/ang100/units/*.json`) once authored; only insights a lesson actually teaches | 0 at this build |
 
-Every reading is tagged automatically for `bride-imagery`, `devotional-separation` and `death-imagery` from the Roman text and the interpretation, and receives an explicit caution. `concerns` are search hints and never reach the writer. Readings are interpretation, never quotation; the original always comes from `soul.guide_lines`.
+Every reading also carries its composition (a named bani, salok collection or Vaar, else its raag) in three languages as tags and lexical terms; a question naming the composition gets a rerank bonus and the writer sees it in the setting. Every reading is tagged automatically for `bride-imagery`, `devotional-separation` and `death-imagery` from the Roman text and the interpretation, and receives an explicit caution. `concerns` are search hints and never reach the writer. Readings are interpretation, never quotation; the original always comes from `soul.guide_lines`.
 
 ## Build, verify and switch (lead)
 
