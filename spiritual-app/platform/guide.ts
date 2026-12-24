@@ -15,6 +15,7 @@ import {assess,failureClass} from './guide-v2/validation';
 export {acceptable} from './guide-v2/validation';
 import {imagery} from './guide-v2/vocabulary';
 import {validEmbedding} from './guide-v2/titan';
+import {guideV3} from './guide-v3/pipeline';
 
 const request=z.strictObject({
   requestId:identifier,threadId:identifier,question:z.string().trim().min(1).max(750),
@@ -180,6 +181,14 @@ export async function guide(db:DB,user:Identity,body:unknown,provider:Provider,c
     }
     return {...reply,budget:await meter.budgetLocked(tx,subject)};
   };
+  // Index schema 3 selects the v3 answer pipeline for unmanaged profiles.
+  // Managed profiles keep their fixed presets on the v2 path. Moving the
+  // pointer back to a schema 2 build restores v2 for everyone.
+  if(!user.managed&&provider.v3){
+    let index;
+    try{index=await activeIndex(db)}catch{return fallback('unavailable')}
+    if(index?.schema===3)return guideV3({db,user,req,provider:provider.v3,clock,begin,meter,index,authorize,monitored,finish,fallback});
+  }
   try{
     const turn=await db.transaction(async tx=>{
       await lock(tx,subject);
