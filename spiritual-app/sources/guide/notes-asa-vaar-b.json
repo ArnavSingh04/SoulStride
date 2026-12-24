@@ -1,0 +1,741 @@
+{
+  "edition": "ss-guide-notes-1",
+  "composition": "Asa ki Vaar",
+  "credit": "SoulStride provisional contextual notes, drafted with Claude Code against the pinned Gurmukhi and cross-checked with published readings; not scholarly or native-speaker reviewed",
+  "entries": [
+    {
+      "witness": "sg.469.SGQW",
+      "from": "sg.469.CC79",
+      "to": "sg.469.67CM",
+      "original": "ਅਗੈ ਜਾਤਿ ਨ ਜੋਰੁ ਹੈ ਅਗੈ ਜੀਉ ਨਵੇ ॥",
+      "reading": "Guru Nanak Dev Ji closes the saloks before the eleventh pauri. One reading takes the opening to say that what the True One has ordained will surely come to pass, since the True One watches over all; another reads it as hidden wrongdoing coming to light. Everyone leaps and strives, yet only what the Creator does happens. Beyond this life caste and force carry no weight, for one meets beings to whom such claims mean nothing. Only those whose honour is accepted when the account is reckoned are truly good.",
+      "concerns": "relying on family status or caste, using power or influence to get ahead, striving hard and feeling things are out of my control, wanting to be judged fairly, worrying about reputation and honour",
+      "cautions": "Rejects caste and force as measures of worth before God; it does not make human effort pointless or say outcomes excuse wrongdoing. Not a statement about any community today, and not a threat about the afterlife.",
+      "tags": [
+        "caste",
+        "hukam",
+        "pride",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.469.HU5Y",
+      "from": "sg.469.6KQ1",
+      "to": "sg.469.T8YM",
+      "original": "ਧੁਰਿ ਕਰਮੁ ਜਿਨਾ ਕਉ ਤੁਧੁ ਪਾਇਆ ਤਾ ਤਿਨੀ ਖਸਮੁ ਧਿਆਇਆ ॥",
+      "reading": "In the eleventh pauri Guru Nanak Dev Ji addresses the Creator directly. Those to whom grace was given from the very start are the ones who remember the Master; creatures hold nothing in their own power, and the world was made in many forms. Some are drawn into union, others are left to wander from Him. Where He makes Himself understood, He is known through the Guru's grace, and such a person merges into Truth with natural ease (sahaj).",
+      "concerns": "feeling unable to pray or focus, wondering why some people find faith easily, frustration at having little control, seeking guidance from the Guru, wanting inner ease and steadiness",
+      "cautions": "Speaks of grace as the source of devotion; it does not say anyone is condemned or that people should stop trying. It should not be used to judge others as unchosen or to excuse one's own neglect.",
+      "tags": [
+        "grace",
+        "hukam",
+        "guru",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.469.LHJ7",
+      "from": "sg.469.NAD0",
+      "to": "sg.469.K9PD",
+      "original": "ਦੁਖੁ ਦਾਰੂ ਸੁਖੁ ਰੋਗੁ ਭਇਆ ਜਾ ਸੁਖੁ ਤਾਮਿ ਨ ਹੋਈ ॥",
+      "reading": "This salok by Guru Nanak Dev Ji is unusual in carrying a rahaau, a pause line, like a hymn. It opens with a reversal: suffering becomes the medicine and comfort the illness. One common reading is that in comfort the Lord is forgotten while hardship turns a person back to Him; another reads the line as saying that once true inner peace comes, the pain is gone. The Guru then owns that the doing is the Creator's, not his own, offers himself to the One dwelling in creation, whose end cannot be found, whose light is in all beings, and whose praise carries a person across.",
+      "concerns": "going through hard times, feeling that suffering has a purpose, comfort making me complacent, forgetting God when life is easy, illness and recovery, feeling I am not in control, wonder at nature",
+      "cautions": "Pain as medicine is about turning inward, never a reason to withhold help, comfort or medical treatment from someone suffering, and it does not say suffering is deserved or good in itself. Comfort is not condemned, only forgetfulness.",
+      "tags": [
+        "sorrow-and-joy",
+        "illness",
+        "haumai",
+        "creation",
+        "wonder",
+        "grace"
+      ]
+    },
+    {
+      "witness": "sg.469.102P",
+      "from": "sg.469.LPM7",
+      "to": "sg.469.6N8Y",
+      "original": "ਸਰਬ ਸਬਦੰ ਏਕ ਸਬਦੰ ਜੇ ਕੋ ਜਾਣੈ ਭੇਉ ॥",
+      "reading": "Guru Angad Ji lists the duties the society of his time assigned to each group: for the yogi, the pursuit of knowledge; for the Brahmin, the Vedas; for the Khatri, valour; for the Shudra, serving others. Then he turns the list around: the duty of all is one, remembering the One. Whoever grasps this secret, he says in Nanak's name, he is that person's servant, and such a person is like the Immaculate Lord. The salok moves from divided roles to a single shared calling.",
+      "concerns": "feeling defined by my job or social role, caste or class expectations, wondering what my true duty is, people on different religious paths, finding common ground with others",
+      "cautions": "Describes the caste duties of its time in order to point beyond them to one shared duty; it does not endorse caste roles or rank anyone by birth, and it is not a critique of any community today.",
+      "tags": [
+        "caste",
+        "naam",
+        "humility",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.469.BPQJ",
+      "from": "sg.469.7MQX",
+      "to": "sg.469.ENTD",
+      "original": "ਏਕ ਕ੍ਰਿਸਨੰ ਸਰਬ ਦੇਵਾ ਦੇਵ ਦੇਵਾ ਤ ਆਤਮਾ ॥",
+      "reading": "A short salok by Guru Angad Ji using names familiar to his hearers. Names such as Krishna and Vasudev are taken here to point to the one all-pervading Lord, the inner soul of all the gods and of the gods of gods. Whoever understands this secret, he says in Nanak's name, he is that person's servant; such a person has become like the Immaculate One. It pairs with the previous salok: many roles and many names, one reality behind them.",
+      "concerns": "different names for God across religions, interfaith conversations, wondering whether other traditions worship the same God, finding the divine within",
+      "cautions": "Uses traditional names to point to the One; it does not endorse worship of a particular deity nor dismiss any tradition. Readings of these terms vary, so this is one reading.",
+      "tags": [
+        "devotion",
+        "humility",
+        "wonder"
+      ]
+    },
+    {
+      "witness": "sg.469.AQXM",
+      "from": "sg.469.SMS7",
+      "to": "sg.469.AQXM",
+      "original": "ਗਿਆਨ ਕਾ ਬਧਾ ਮਨੁ ਰਹੈ ਗੁਰ ਬਿਨੁ ਗਿਆਨੁ ਨ ਹੋਇ ॥੫॥",
+      "reading": "A two-line salok by Guru Nanak Dev Ji built on a clay pot. Water is held steady inside a pot, yet the pot itself could not be made without water. In the same way the mind is held steady by spiritual understanding, and that understanding does not arise without the Guru. The image shows a mutual dependence: the restless mind needs a container, and that container is shaped by the Guru's wisdom.",
+      "concerns": "a restless or scattered mind, needing structure to stay focused, looking for a teacher or guidance, why learning from the Guru matters",
+      "cautions": "Here the Guru means the source of spiritual wisdom in Sikh teaching; the salok does not demand blind obedience to any human teacher or dismiss learning from other sources.",
+      "tags": [
+        "guru",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.469.B47Z",
+      "from": "sg.469.8BF6",
+      "to": "sg.469.6CXR",
+      "original": "ਪੜਿਆ ਹੋਵੈ ਗੁਨਹਗਾਰੁ ਤਾ ਓਮੀ ਸਾਧੁ ਨ ਮਾਰੀਐ ॥",
+      "reading": "In the twelfth pauri Guru Nanak Dev Ji weighs learning against conduct. If an educated person does wrong, it is not the unlettered person of good life who is punished for it; one is known by the work one actually does. Do not play the kind of game that ends in losing at the Divine court. Learned and unlettered alike are judged hereafter on their lives, and one who goes by self-will is struck down there. Another reading takes the opening as: a learned wrongdoer should not make the simple saint feel small.",
+      "concerns": "feeling inferior for lack of education, educated people behaving badly, being judged by qualifications, character over credentials, choices with long-term consequences",
+      "cautions": "Does not belittle education or praise ignorance; it says learning without good conduct counts for nothing. Being struck down is an image of the consequence of self-will, not a threat to frighten anyone.",
+      "tags": [
+        "honest-living",
+        "pride",
+        "humility",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.470.WVMZ",
+      "from": "sg.470.CRZ2",
+      "to": "sg.470.NALP",
+      "original": "ਨਾਨਕ ਮੇਰੁ ਸਰੀਰ ਕਾ ਇਕੁ ਰਥੁ ਇਕੁ ਰਥਵਾਹੁ ॥",
+      "reading": "Guru Nanak Dev Ji pictures the human body, the finest of bodies, as a chariot with a driver, and says both change from age to age, as the wise understand. In Satjug the chariot is contentment and dharma drives it; in Treta it is continence (jat) driven by strength; in Duapar it is austerity driven by truth; in Kaljug the chariot is fire and falsehood holds the reins. One reading, common in Sikh commentary, takes the ages as states of human conduct rather than fixed eras.",
+      "concerns": "what drives my life, feeling consumed by craving or anger, living in a dishonest time, contentment versus restlessness, choosing my values",
+      "cautions": "Describes the drift of values across the ages; it is not a prediction of doom, and it does not say anyone is trapped by, or excused by, the age they live in.",
+      "tags": [
+        "time",
+        "contentment",
+        "truth",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.470.GZ5U",
+      "from": "sg.470.PYH7",
+      "to": "sg.470.E2XY",
+      "original": "ਭਾਉ ਭਗਤਿ ਕਰਿ ਨੀਚੁ ਸਦਾਏ ॥",
+      "reading": "Guru Nanak Dev Ji surveys four Vedas and four ages. The Sama calls the Lord white-robed and people lived in truth; the Rig says He pervades all, Ram's Name is supreme among gods and taking it removes wrongs; with the Yajur comes Krishna of the Yadavas, Chandravali, the Parijat tree and Brindaban; in Kaljug the Atharva rises, God is called Khuda and Allah, and blue-clad Turk and Pathan rule prevails. People read each scripture and reach their own views. The point: liberation comes through loving devotion and humility.",
+      "concerns": "different religions and scriptures, changing ideas of God over time, religious disputes, humility in faith, interfaith understanding",
+      "cautions": "Describes how dominant names and scriptures shifted with the times; it does not mock any scripture, deity or faith, and does not rank religions. Its point is humble love over any particular label.",
+      "tags": [
+        "devotion",
+        "humility",
+        "time",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.470.HPE6",
+      "from": "sg.470.C8U1",
+      "to": "sg.470.YQYL",
+      "original": "ਸਤਿਗੁਰੂ ਹੈ ਬੋਹਿਥਾ ਵਿਰਲੈ ਕਿਨੈ ਵੀਚਾਰਿਆ ॥",
+      "reading": "In the thirteenth pauri Guru Nanak Dev Ji offers himself to the True Guru, through whom the Master came to be cherished. The Guru gave teaching like a healing salve of wisdom for the eyes, and with these same eyes the world is now seen as it is. Traders who leave the Master and attach themselves to something else sink. The True Guru is a ship, though few reflect on it; in grace He carries people across.",
+      "concerns": "gratitude for a teacher or mentor, seeing life more clearly, feeling I am sinking or drowning in distractions, needing guidance through a hard time",
+      "cautions": "Praises the Guru as the guide to the Divine; it does not say other people are doomed, and drowning is an image of lost direction, not a threat.",
+      "tags": [
+        "guru",
+        "grace",
+        "attachment",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.470.Z0QP",
+      "from": "sg.470.2V78",
+      "to": "sg.470.MN82",
+      "original": "ਮਿਠਤੁ ਨੀਵੀ ਨਾਨਕਾ ਗੁਣ ਚੰਗਿਆਈਆ ਤਤੁ ॥",
+      "reading": "Guru Nanak Dev Ji points to the silk-cotton tree, tall, straight and massive. Birds come to it with hope and leave disappointed: its fruit is tasteless, its flowers smell rank, its leaves are no use. Sweetness and humility, he says, are the essence of every virtue. Yet everyone bows to themselves and no one to another. On a balance the pan that sinks is the heavier one. But bowing alone proves nothing: a wrongdoer, like a deer hunter, may bow twice as low, and bowing the head is useless when the heart is impure.",
+      "concerns": "being impressive but unhelpful, humility, speaking sweetly, false humility or flattery, people who bow for their own gain, pride in appearance or status",
+      "cautions": "Praises sincere humility, not self-abasement; it does not ask anyone to submit to mistreatment, and the hunter image warns against manipulative bowing rather than judging people who show respect.",
+      "tags": [
+        "humility",
+        "pride",
+        "speech",
+        "hypocrisy"
+      ]
+    },
+    {
+      "witness": "sg.470.MJYC",
+      "from": "sg.470.ECMT",
+      "to": "sg.470.NXEX",
+      "original": "ਸਭਿ ਫੋਕਟ ਨਿਸਚਉ ਕਰਮੰ ॥",
+      "reading": "Guru Nanak Dev Ji describes a religious performer of his time: reading books and arguing over evening rites, worshipping stones, sitting still in trance like a heron watching for fish, lies in the mouth dressed up as fine ornament, reciting the threefold Gayatri three times a day, rosary at the neck, mark on the forehead, two dhotis and a head cloth. If one knew the way of God, he says, all these rites would be seen as empty. Meditate with steady faith; without the True Guru the way is not found.",
+      "concerns": "religious show without sincerity, rituals that feel empty, outward signs of faith, arguing about religion, looking holy while being dishonest",
+      "cautions": "A critique of ritual performed as show alongside falsehood, not of any person, priest or community today. Its point is that God is found through faith and the Guru; it is not a licence to mock anyone's devotions.",
+      "tags": [
+        "ritual-critique",
+        "hypocrisy",
+        "guru",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.470.Z03K",
+      "from": "sg.470.AQ2T",
+      "to": "sg.471.GS16",
+      "original": "ਮੰਦਾ ਚੰਗਾ ਆਪਣਾ ਆਪੇ ਹੀ ਕੀਤਾ ਪਾਵਣਾ ॥",
+      "reading": "In the fourteenth pauri Guru Nanak Dev Ji reminds that fine clothes and good looks are left behind when one leaves the world. Each receives the fruit of their own good and bad deeds. One who gave orders at will here must walk a narrow path hereafter; going on naked, stripped of all display, the person looks truly fearful and regrets the wrongs done. The pauri sets the vanity of appearance and power against the reckoning of conduct.",
+      "concerns": "vanity about looks or clothes, abusing authority, regret over past wrongs, thinking about death, consequences of my actions",
+      "cautions": "Uses the afterlife imagery of its time to stress responsibility for conduct; it is not meant to frighten, and does not say that regret cannot lead to change.",
+      "tags": [
+        "death-imagery",
+        "impermanence",
+        "pride",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.471.LYZ8",
+      "from": "sg.471.463X",
+      "to": "sg.471.KDZP",
+      "original": "ਦਇਆ ਕਪਾਹ ਸੰਤੋਖੁ ਸੂਤੁ ਜਤੁ ਗੰਢੀ ਸਤੁ ਵਟੁ ॥",
+      "reading": "Guru Nanak Dev Ji answers the ceremony of the janeu, the sacred thread; Sikh tradition links this salok to his refusal of the thread as a boy. Make compassion the cotton, contentment the thread, self-restraint the knots and truth the twist: that is a thread for the soul, and if the pandit has it, let him put it on. It never breaks, is never soiled, burnt or lost; blessed are those who wear it. The cotton thread, bought for a few cowries and put on in the ritual square with a whispered teaching, falls away at death, and the person leaves without it.",
+      "concerns": "rituals versus character, compassion, contentment, self-control, honesty, what makes a person truly religious, coming-of-age ceremonies",
+      "cautions": "A critique of the sacred thread ritual as a mark of holiness, not of Brahmins, Hindus or any community today; it does not mock those who wear it but asks for virtues no ritual can supply.",
+      "tags": [
+        "ritual-critique",
+        "contentment",
+        "truth",
+        "purity"
+      ]
+    },
+    {
+      "witness": "sg.471.NV51",
+      "from": "sg.471.97FT",
+      "to": "sg.471.NV51",
+      "original": "ਨਾਨਕ ਤਗੁ ਨ ਤੁਟਈ ਜੇ ਤਗਿ ਹੋਵੈ ਜੋਰੁ ॥੨॥",
+      "reading": "Guru Nanak Dev Ji continues on the sacred thread. A person may commit countless thefts, adulteries, lies and abuses, and countless frauds and hidden wrongs against others day and night, while the cotton thread twisted by the Brahmin stays on. At the ceremony a goat is cooked and eaten and everyone declares the thread put on; when it wears out it is thrown away and another is worn. If the thread had real strength, he says, it would not break. A cotton thread cannot hold conduct in check.",
+      "concerns": "religious symbols that do not change behaviour, hypocrisy, wrongdoing hidden behind respectability, what really holds a person to goodness",
+      "cautions": "Critiques reliance on a ritual thread, not the people who wear it or any community today; the mention of the feast describes the ceremony and is not a teaching about diet.",
+      "tags": [
+        "ritual-critique",
+        "hypocrisy",
+        "honest-living"
+      ]
+    },
+    {
+      "witness": "sg.471.43H1",
+      "from": "sg.471.0VVJ",
+      "to": "sg.471.3DZR",
+      "original": "ਨਾਇ ਮੰਨਿਐ ਪਤਿ ਊਪਜੈ ਸਾਲਾਹੀ ਸਚੁ ਸੂਤੁ ॥",
+      "reading": "A short salok by Guru Nanak Dev Ji giving the alternative to the cotton thread. Honour arises from accepting the Name, and praise of the Lord is the true thread. Such a thread is worn in the Divine court, and it never breaks. The salok completes the argument of the thread saloks around it.",
+      "concerns": "what gives lasting honour, true signs of faith, devotion over ritual, praising God",
+      "cautions": "Offers Naam and praise as the lasting thread; it does not belittle anyone's ceremonies and makes no promise of worldly honour.",
+      "tags": [
+        "naam",
+        "devotion",
+        "ritual-critique"
+      ]
+    },
+    {
+      "witness": "sg.471.994K",
+      "from": "sg.471.NLB4",
+      "to": "sg.471.994K",
+      "original": "ਮਨਿ ਅੰਧਾ ਨਾਉ ਸੁਜਾਣੁ ॥੪॥",
+      "reading": "Guru Nanak Dev Ji addresses the thread-wearing pandit. There is no thread on his sense organs, and none on the nerves of the body, in one reading, or none restraining him toward women, in another, so his beard is disgraced daily. No thread binds the feet, hands, tongue or eyes. Without a thread himself he twists threads for others, takes fees to perform weddings, and brings out a horoscope to show people their way. Hear and see this wonder, he says: blind in mind, yet called wise.",
+      "concerns": "self-control of the senses, guarding what I look at or say, religious leaders who do not practise what they preach, charging money for religion, astrology and horoscopes",
+      "cautions": "A critique of ritual authority without self-discipline, not of any priest or community today. Readings of the word for women or nerves differ, so the line should not be used to make claims about women.",
+      "tags": [
+        "ritual-critique",
+        "hypocrisy",
+        "self-reflection",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.471.P5C0",
+      "from": "sg.471.9ACT",
+      "to": "sg.471.KGR4",
+      "original": "ਸੋ ਸੇਵਕੁ ਸੇਵਾ ਕਰੇ ਜਿਸ ਨੋ ਹੁਕਮੁ ਮਨਾਇਸੀ ॥",
+      "reading": "In the fifteenth pauri Guru Nanak Dev Ji turns from ritual to service. When the Master is kind and gracious, He has His own work done through a person. The true servant is the one whom He moves to accept the Hukam. By accepting the Hukam one is approved and reaches the Master's mansion; doing what pleases the Master, one receives the fruit the heart longs for and goes to the Divine court robed in honour.",
+      "concerns": "wanting to serve, accepting what life brings, surrendering my will, finding purpose in work, wanting my efforts to be accepted",
+      "cautions": "Acceptance of Hukam is surrender to the Divine will, not obedience to any human who claims authority, and it does not ask anyone to tolerate mistreatment.",
+      "tags": [
+        "hukam",
+        "service",
+        "grace",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.471.JT2J",
+      "from": "sg.471.847M",
+      "to": "sg.471.N7V7",
+      "original": "ਛੋਡੀਲੇ ਪਾਖੰਡਾ ॥",
+      "reading": "Guru Nanak Dev Ji addresses officials of his day who served foreign rulers. They levy tax on cows and Brahmins, yet trust cow-dung plaster to carry them across; they wear dhoti, forehead mark and rosary while living on the grain of those they call mlechh, impure outsiders; they worship in private but publicly read the rulers' books and follow their ways. Give up this hypocrisy, he says; through the Name you will cross over. The target is a double life lived for gain and out of fear.",
+      "concerns": "living a double life, compromising my values for a job, hypocrisy at work and in religion, being one person in public and another in private",
+      "cautions": "Critiques the double standards of particular officials in a historical setting, not Hindus, Muslims or any community today, and not anyone who works under authority.",
+      "tags": [
+        "hypocrisy",
+        "ritual-critique",
+        "naam",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.472.WFBX",
+      "from": "sg.471.YR1X",
+      "to": "sg.472.WFBX",
+      "original": "ਸੁਚਿ ਹੋਵੈ ਤਾ ਸਚੁ ਪਾਈਐ ॥੨॥",
+      "reading": "Guru Nanak Dev Ji sketches a corrupt order. Rulers who devour people say their prayers; clerks who wield the knife of oppression wear the sacred thread; Brahmins sound the conch in their homes and share the same taste. Capital and trade are false, they live by lies, and modesty and dharma are far off. Marked brow, ochre cloth, knife in hand, they butcher the world. They take the rulers' food yet guard their cooking square, crying do not touch, our food will be defiled, while body and mind stay unclean. Purity comes by meditating on Truth.",
+      "concerns": "corruption and exploitation, religious people who harm others, obsession with ritual cleanliness, hypocrisy about food and purity, honest earning",
+      "cautions": "Aimed at the exploiters and collaborators of its time, not at Muslims, Hindus, Brahmins or any community today. The lines on food expose double standards about purity; they are not a ruling on diet or meat.",
+      "tags": [
+        "hypocrisy",
+        "purity",
+        "ritual-critique",
+        "honest-living",
+        "diet"
+      ]
+    },
+    {
+      "witness": "sg.472.PSN0",
+      "from": "sg.472.R6DZ",
+      "to": "sg.472.HRR3",
+      "original": "ਨਦਰਿ ਉਪਠੀ ਜੇ ਕਰੇ ਸੁਲਤਾਨਾ ਘਾਹੁ ਕਰਾਇਦਾ ॥",
+      "reading": "In the sixteenth pauri Guru Nanak Dev Ji says the Lord holds every being within His mind, watches over them and moves them under His gaze. He gives greatness and has deeds done; greatest of the great, with a vast world, He sets each one to their task. If He turns His gaze away, sultans are made like grass, and they may beg from door to door and receive no alms. Worldly power rests entirely on His grace.",
+      "concerns": "fear of losing status, people in power, a fall from success, worry about the future, staying humble when things go well",
+      "cautions": "Describes the Lord's sovereignty over worldly power; it does not say people who are poor or begging have lost God's favour, nor celebrate anyone's downfall.",
+      "tags": [
+        "hukam",
+        "grace",
+        "pride",
+        "impermanence",
+        "wealth"
+      ]
+    },
+    {
+      "witness": "sg.472.1XQH",
+      "from": "sg.472.3C6A",
+      "to": "sg.472.1XQH",
+      "original": "ਨਾਨਕ ਅਗੈ ਸੋ ਮਿਲੈ ਜਿ ਖਟੇ ਘਾਲੇ ਦੇਇ ॥੧॥",
+      "reading": "Guru Nanak Dev Ji takes up offerings made for ancestors through a priest. If a thief robs a house and gives the stolen goods as an offering for his ancestors, the goods are recognised in the next world and the ancestors are made out to be thieves; the hands of the go-between who carried the offering are cut off. Such is the justice. What reaches beyond, he says, is only what one earns by one's own labour and gives.",
+      "concerns": "giving charity from dishonest money, honouring parents or ancestors, honest earning and generosity, religious donations",
+      "cautions": "Critiques ancestral offerings made from ill-gotten wealth and the priestly brokering of them, not anyone who remembers their ancestors today; the cut hands are an image of justice, not a call to punish anyone.",
+      "tags": [
+        "honest-living",
+        "ritual-critique",
+        "family",
+        "wealth"
+      ]
+    },
+    {
+      "witness": "sg.472.4Z4G",
+      "from": "sg.472.ZKCV",
+      "to": "sg.472.4Z4G",
+      "original": "ਸੂਚੇ ਸੇਈ ਨਾਨਕਾ ਜਿਨ ਮਨਿ ਵਸਿਆ ਸੋਇ ॥੨॥",
+      "reading": "Guru Nanak Dev Ji uses a comparison drawn from the purity beliefs of his hearers: just as a woman's monthly cycle returns again and again, falsehood keeps returning to the mouth of the false, who are disgraced day after day. Those who sit down after merely washing the body are not called pure; the pure are those in whose mind the Lord dwells. The salok moves purity from the body to the mind.",
+      "concerns": "feeling pure or impure, washing rituals, lying out of habit, what real cleanliness means, inner versus outer purity",
+      "cautions": "Uses a period image familiar to its hearers to describe recurring falsehood; it does not teach that women or menstruation are impure, and the saloks that follow reject ritual impurity outright. The impurity named is lying.",
+      "tags": [
+        "purity",
+        "women",
+        "truth",
+        "speech"
+      ]
+    },
+    {
+      "witness": "sg.472.80WA",
+      "from": "sg.472.GCEA",
+      "to": "sg.472.8G3M",
+      "original": "ਕਰਿ ਫੁਰਮਾਇਸਿ ਖਾਇਆ ਵੇਖਿ ਮਹਲਤਿ ਮਰਣੁ ਵਿਸਾਰਿਆ ॥",
+      "reading": "In the seventeenth pauri Guru Nanak Dev Ji paints the life of the powerful: saddled horses swift as wind, harems adorned in every colour, houses, pavilions and towers where they settle making a great show. They do whatever pleases the mind but do not understand the Lord, and so they lose. Eating at their command and gazing at their mansions, they forget death. Then old age comes, and youth is lost.",
+      "concerns": "luxury and status, forgetting mortality, getting older, losing youth, materialism, ambition",
+      "cautions": "Not a condemnation of comfort or of anyone wealthy; it warns against forgetting the Lord and death amid display. Ageing is described, not mocked.",
+      "tags": [
+        "wealth",
+        "impermanence",
+        "death-imagery",
+        "pride",
+        "maya"
+      ]
+    },
+    {
+      "witness": "sg.472.2TTQ",
+      "from": "sg.472.5Y3U",
+      "to": "sg.472.KZES",
+      "original": "ਜੇ ਕਰਿ ਸੂਤਕੁ ਮੰਨੀਐ ਸਭ ਤੈ ਸੂਤਕੁ ਹੋਇ ॥",
+      "reading": "Guru Nanak Dev Ji takes on sootak, the belief that a birth or death makes a household ritually impure for a time. If one accepts sootak, he says, it is everywhere: there are worms in cow-dung and firewood, no grain is without life, and water, the first life, makes all things green. How can sootak be kept out when it is already in the kitchen? Impurity is not removed this way; only spiritual wisdom washes it off.",
+      "concerns": "rules about impurity after a birth or death, mourning customs, feeling unclean, family pressure over purity rules, new mothers being kept apart",
+      "cautions": "Challenges the idea of ritual impurity by showing it cannot be consistently kept; it is a critique of the belief, not of any family or community that observes it, and it does not reject ordinary hygiene.",
+      "tags": [
+        "purity",
+        "ritual-critique",
+        "creation"
+      ]
+    },
+    {
+      "witness": "sg.472.0EDF",
+      "from": "sg.472.CQS8",
+      "to": "sg.472.YQB2",
+      "original": "ਮਨ ਕਾ ਸੂਤਕੁ ਲੋਭੁ ਹੈ ਜਿਹਵਾ ਸੂਤਕੁ ਕੂੜੁ ॥",
+      "reading": "Guru Nanak Dev Ji redefines impurity. The impurity of the mind is greed and of the tongue is falsehood; of the eyes it is gazing at another's wife, another's wealth and beauty; of the ears it is taking in slander and gossip. People like this, one reading says, though they may look as fair as swans, are bound and led to the city of Jam. Real defilement lies in what we crave, say, look at and listen to.",
+      "concerns": "greed, lying, lustful looking, envy of others' wealth, listening to gossip, guarding my eyes and ears, what really makes me unclean",
+      "cautions": "Names inner faults as the real impurity; the image of Jam conveys the bondage these faults bring, not a threat. It does not label any person or group as impure.",
+      "tags": [
+        "purity",
+        "greed",
+        "speech",
+        "death-imagery",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.472.FEL9",
+      "from": "sg.472.Q7ZK",
+      "to": "sg.472.PWYA",
+      "original": "ਜੰਮਣੁ ਮਰਣਾ ਹੁਕਮੁ ਹੈ ਭਾਣੈ ਆਵੈ ਜਾਇ ॥",
+      "reading": "Guru Nanak Dev Ji concludes the sootak saloks. All such impurity is an illusion that clings to those attached to duality. Birth and death are the Hukam; by the Divine will beings come and go. Eating and drinking are pure, since the Lord provides sustenance to all. Those who understand this through the Guru are touched by no sootak. Birth, death and food are placed within the Divine order rather than treated as sources of defilement.",
+      "concerns": "impurity rules around birth, death or food, fear after a death in the family, accepting birth and death, guilt or anxiety about eating",
+      "cautions": "Rejects ritual impurity as a belief, not the people who hold it; it does not dismiss grief over a death or ordinary care about food and hygiene.",
+      "tags": [
+        "purity",
+        "ritual-critique",
+        "hukam",
+        "diet",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.473.9VHK",
+      "from": "sg.473.KT1N",
+      "to": "sg.473.EE1B",
+      "original": "ਕਰਿ ਹੁਕਮੁ ਮਸਤਕਿ ਹਥੁ ਧਰਿ ਵਿਚਹੁ ਮਾਰਿ ਕਢੀਆ ਬੁਰਿਆਈਆ ॥",
+      "reading": "In the eighteenth pauri Guru Nanak Dev Ji praises the True Guru as great, holding the greatest virtues. When the Lord brings one to the Guru, those virtues come into view; when it pleases Him, they settle in the mind. By His order, with a hand placed on the forehead, the evils within are struck down and driven out. When the Lord is pleased, the nine treasures are found.",
+      "concerns": "wanting to overcome bad habits, gratitude to the Guru, feeling blessed, inner change, feeling protected",
+      "cautions": "Describes change as a gift of grace through the Guru; it does not promise instant transformation or worldly treasure, and does not excuse a person from effort.",
+      "tags": [
+        "guru",
+        "grace",
+        "hukam"
+      ]
+    },
+    {
+      "witness": "sg.473.GQRG",
+      "from": "sg.473.J3LD",
+      "to": "sg.473.DRXM",
+      "original": "ਜਿਤੁ ਮੁਖਿ ਨਾਮੁ ਨ ਊਚਰਹਿ ਬਿਨੁ ਨਾਵੈ ਰਸ ਖਾਹਿ ॥",
+      "reading": "Guru Nanak Dev Ji follows a man who keeps strict food purity: he cleans himself, sits in a purified place, is served food no one has touched, eats and starts reciting verses. Yet the food ends up cast into a foul place; whose fault is that? Grain, water, fire and salt are honoured as deities, ghee is added as a fifth, and the dish is holy, but joined to a body that does wrong it becomes something spat upon. The mouth that does not speak the Name and enjoys flavours without it is what is truly defiled.",
+      "concerns": "rules about pure food or kitchens, eating mindlessly, gratitude before meals, ritual cleanliness versus inner life",
+      "cautions": "Critiques ritual food purity as a substitute for inner purity, not anyone's cooking customs or community today. It does not dismiss hygiene or say that eating is wrong.",
+      "tags": [
+        "purity",
+        "ritual-critique",
+        "diet",
+        "naam",
+        "hypocrisy"
+      ]
+    },
+    {
+      "witness": "sg.473.VWSU",
+      "from": "sg.473.YGAL",
+      "to": "sg.473.0V76",
+      "original": "ਸੋ ਕਿਉ ਮੰਦਾ ਆਖੀਐ ਜਿਤੁ ਜੰਮਹਿ ਰਾਜਾਨ ॥",
+      "reading": "Right after the saloks on impurity, Guru Nanak Dev Ji defends women. In woman one is conceived and from woman born; through woman come engagement, marriage and friendship, and the path of life goes on. When a wife dies another is sought, and through woman the bonds of family are formed. Why call her bad, he asks, from whom even kings are born? Woman is born of woman, and no one exists without her; only the One True Lord is beyond her. The mouth that ever praises the Lord is fortunate, and such faces shine in the True Court.",
+      "concerns": "women being looked down on, respect for mothers, gender prejudice, feeling devalued as a woman, impurity beliefs about women and childbirth",
+      "cautions": "Rejects contempt for women in a society that treated them as impure or lesser; it does not limit a woman's worth to childbirth, marriage or her relation to men. Its address to men reflects its audience, not a ranking.",
+      "tags": [
+        "women",
+        "purity",
+        "family"
+      ]
+    },
+    {
+      "witness": "sg.473.4XBW",
+      "from": "sg.473.6YH0",
+      "to": "sg.473.DHG8",
+      "original": "ਮੰਦਾ ਕਿਸੈ ਨ ਆਖੀਐ ਪੜਿ ਅਖਰੁ ਏਹੋ ਬੁਝੀਐ ॥",
+      "reading": "In the nineteenth pauri Guru Nanak Dev Ji says everyone calls things their own, and the one free of that claim is rare enough to be singled out. Each person's account is settled by their own deeds. Since no one gets to stay in this world, why waste life in pride? Speak ill of no one; read and grasp this lesson. And do not get entangled in quarrels with a fool.",
+      "concerns": "possessiveness, pride, speaking badly about others, gossip, arguing with stubborn people, online arguments, walking away from pointless fights",
+      "cautions": "Advises against slander and futile quarrels; it does not forbid standing up for what is right or naming harm, and it is not a reason to label people fools.",
+      "tags": [
+        "speech",
+        "pride",
+        "impermanence",
+        "attachment",
+        "anger"
+      ]
+    },
+    {
+      "witness": "sg.473.04GR",
+      "from": "sg.473.0G6S",
+      "to": "sg.473.175D",
+      "original": "ਨਾਨਕ ਫਿਕੈ ਬੋਲਿਐ ਤਨੁ ਮਨੁ ਫਿਕਾ ਹੋਇ ॥",
+      "reading": "Guru Nanak Dev Ji warns about fikaa speech, words that are harsh, dry and without love. Speaking this way makes body and mind harsh too; the speaker becomes known as harsh and gets a harsh name. Such a person is cast out of the Divine court and disgraced, called a fool and punished with shoes, an image of public humiliation in the idiom of the time.",
+      "concerns": "harsh words in an argument, being rude or cold, regretting what I said, speaking sweetly, being known as unkind, how my words shape my mind",
+      "cautions": "A warning about habitual harsh speech, not a reason to shame people who are blunt, shy or struggling; the punishments are idioms of disgrace and do not justify humiliating anyone.",
+      "tags": [
+        "speech",
+        "anger",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.473.GU0V",
+      "from": "sg.473.U3GE",
+      "to": "sg.473.GM2C",
+      "original": "ਜਿਨੑ ਪਟੁ ਅੰਦਰਿ ਬਾਹਰਿ ਗੁਦੜੁ ਤੇ ਭਲੇ ਸੰਸਾਰਿ ॥",
+      "reading": "Guru Nanak Dev Ji contrasts two kinds of people. Many are false within yet keep up an honourable face; bathing at the sixty-eight pilgrim places will not remove their filth. Good are those who are silk within and rags outside: they love the Lord and long to see Him; in that love they laugh, weep and fall silent, caring for no one but the true Husband, waiting at His door and eating what He gives. There is one court and one pen, where all of us meet; there accounts are taken and wrongdoers are pressed like oilseed.",
+      "concerns": "keeping up appearances, image versus character, humble people with rich inner lives, emotional devotion, crying or laughing in prayer, accountability",
+      "cautions": "Values inner sincerity over image; it does not praise poverty or neglect, and does not judge anyone by their clothes. The oil-press image concerns accountability, not a wish for anyone's suffering.",
+      "tags": [
+        "hypocrisy",
+        "devotion",
+        "purity",
+        "bride-imagery",
+        "truth"
+      ]
+    },
+    {
+      "witness": "sg.474.Q1GP",
+      "from": "sg.474.Z5NY",
+      "to": "sg.474.V5J1",
+      "original": "ਜਿਸ ਕੇ ਜੀਅ ਪਰਾਣ ਹਹਿ ਕਿਉ ਸਾਹਿਬੁ ਮਨਹੁ ਵਿਸਾਰੀਐ ॥",
+      "reading": "In the twentieth pauri Guru Nanak Dev Ji says the Lord made creation and set His power within it, watching it like pieces on a chaupar board, some still in play and some safely home. Whoever has come will leave; each one's turn arrives. Why then forget the Master to whom our soul and breath belong? With our own hands, while there is time, let us set our own affairs right.",
+      "concerns": "remembering mortality, procrastination, taking responsibility for my life, gratitude for being alive, forgetting God in a busy life",
+      "cautions": "Death here is a reminder to live well, not a cause for dread; setting one's affairs right means remembrance and right action, not self-reliance apart from grace.",
+      "tags": [
+        "death-imagery",
+        "impermanence",
+        "time",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.474.G7L1",
+      "from": "sg.474.D38Z",
+      "to": "sg.474.YS0B",
+      "original": "ਨਾਨਕ ਆਸਕੁ ਕਾਂਢੀਐ ਸਦ ਹੀ ਰਹੈ ਸਮਾਇ ॥",
+      "reading": "Guru Angad Ji asks what kind of love it is that turns aside to another. The true lover, he says, is the one who stays absorbed in the Beloved always. One who welcomes the good as good and sours when bad comes is not a lover at all; such a person is keeping accounts, trading in love for a return.",
+      "concerns": "conditional love, loving God only when things go well, faith shaken by hardship, keeping score in relationships, steady devotion",
+      "cautions": "Speaks of love for the Divine; it does not ask anyone to stay in a harmful human relationship or to pretend that bad things are good.",
+      "tags": [
+        "devotion",
+        "equanimity",
+        "surrender",
+        "sorrow-and-joy"
+      ]
+    },
+    {
+      "witness": "sg.474.LUKA",
+      "from": "sg.474.LD2B",
+      "to": "sg.474.ZFEP",
+      "original": "ਸਲਾਮੁ ਜਬਾਬੁ ਦੋਵੈ ਕਰੇ ਮੁੰਢਹੁ ਘੁਥਾ ਜਾਇ ॥",
+      "reading": "In two lines Guru Angad Ji describes one who both bows to the Master and talks back, accepting the Divine will at one moment and disputing it the next. Such a person has gone astray from the very start; both gestures are false, and neither finds a place.",
+      "concerns": "inconsistent faith, saying yes but meaning no, accepting God's will only partly, complaining in prayer",
+      "cautions": "Concerns the devotee's posture before the Divine will; it is not about obeying people, and it does not forbid honest questions, lament or seeking understanding.",
+      "tags": [
+        "surrender",
+        "hukam",
+        "hypocrisy",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.474.TNUU",
+      "from": "sg.474.Y6VF",
+      "to": "sg.474.AQAK",
+      "original": "ਮੰਦਾ ਮੂਲਿ ਨ ਕੀਚਈ ਦੇ ਲੰਮੀ ਨਦਰਿ ਨਿਹਾਲੀਐ ॥",
+      "reading": "In the twenty-first pauri Guru Nanak Dev Ji urges always cherishing the Master whose service brings peace. Why do the kind of deed whose result we must bear ourselves? Do no evil at all; look ahead with long sight. Play the game so that you do not lose before the Master, and put your effort into what brings real gain.",
+      "concerns": "thinking before acting, long-term consequences, temptation to cut corners, making good choices, planning a life well",
+      "cautions": "Encourages foresight and right action; it does not say every misfortune comes from one's own deeds, nor make goodness merely a matter of profit.",
+      "tags": [
+        "self-reflection",
+        "honest-living",
+        "service"
+      ]
+    },
+    {
+      "witness": "sg.474.6TUY",
+      "from": "sg.474.ARG7",
+      "to": "sg.474.Z2PQ",
+      "original": "ਆਪੁ ਗਵਾਇ ਸੇਵਾ ਕਰੇ ਤਾ ਕਿਛੁ ਪਾਏ ਮਾਨੁ ॥",
+      "reading": "Guru Angad Ji uses the picture of a servant. One who serves while full of pride and argument, and talks a great deal, does not win the Master's pleasure. One who sets the self aside and then serves gains some honour. The one who is truly devoted meets the One they are devoted to, and that devotion is accepted.",
+      "concerns": "serving with ego, volunteering for recognition, arguing at work, humility in seva, wanting appreciation",
+      "cautions": "About serving the Divine without ego; it does not tell workers to accept abuse or stay silent about unfair treatment by employers.",
+      "tags": [
+        "service",
+        "haumai",
+        "pride",
+        "humility"
+      ]
+    },
+    {
+      "witness": "sg.474.SLG9",
+      "from": "sg.474.7C2Q",
+      "to": "sg.474.JGHG",
+      "original": "ਜੋ ਜੀਇ ਹੋਇ ਸੁ ਉਗਵੈ ਮੁਹ ਕਾ ਕਹਿਆ ਵਾਉ ॥",
+      "reading": "Guru Angad Ji says whatever is in the heart is what grows; words from the mouth are only wind. Someone sows poison and asks for nectar; look, he says, at what kind of justice that would be. Inner intention, not talk, is what bears fruit.",
+      "concerns": "saying the right things but not meaning them, intentions versus words, expecting good results from bad actions, sincerity",
+      "cautions": "About the fruit of inner intention; it does not say that all suffering is self-sown or that words never matter.",
+      "tags": [
+        "speech",
+        "truth",
+        "self-reflection",
+        "hypocrisy"
+      ]
+    },
+    {
+      "witness": "sg.474.DX3G",
+      "from": "sg.474.W4SR",
+      "to": "sg.474.VVP3",
+      "original": "ਨਾਲਿ ਇਆਣੇ ਦੋਸਤੀ ਕਦੇ ਨ ਆਵੈ ਰਾਸਿ ॥",
+      "reading": "Guru Angad Ji observes that friendship with an ignorant, immature person never comes out right, since such a person acts only as far as they understand; test it and see. One reading carries this inward: one thing can settle into a vessel only when the other is taken out, so the old nature must go for the Lord to dwell. Commands do not work with the Master; only humble prayer does. Practising falsehood makes one false, while praise of the Lord brings blossoming.",
+      "concerns": "friendships that keep going wrong, choosing friends, trying to change someone, making room for good habits, praying instead of demanding, honesty",
+      "cautions": "Not a licence to look down on people as fools or to cut off anyone who is struggling or young; it speaks of the limits of a bond without shared understanding.",
+      "tags": [
+        "sangat",
+        "truth",
+        "humility",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.474.T6AN",
+      "from": "sg.474.0MR2",
+      "to": "sg.474.T6AN",
+      "original": "ਪਾਣੀ ਅੰਦਰਿ ਲੀਕ ਜਿਉ ਤਿਸ ਦਾ ਥਾਉ ਨ ਥੇਹੁ ॥੪॥",
+      "reading": "In two lines Guru Angad Ji compares friendship with the ignorant, and affection for the powerful or great, to a line drawn on water: it leaves no place and no trace. One reading is that both bonds lack shared ground and so cannot last.",
+      "concerns": "friendships that fade, trying to win favour with powerful people, one-sided relationships, shallow connections",
+      "cautions": "Describes fragile bonds; it does not forbid friendship across differences, does not call any particular person ignorant, and does not say respect for elders is empty.",
+      "tags": [
+        "sangat",
+        "impermanence",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.474.8263",
+      "from": "sg.474.VQVH",
+      "to": "sg.474.MRCL",
+      "original": "ਹੋਇ ਇਆਣਾ ਕਰੇ ਕੰਮੁ ਆਣਿ ਨ ਸਕੈ ਰਾਸਿ ॥",
+      "reading": "Guru Angad Ji notes that when an ignorant person takes on a task, they cannot bring it to a good end; even if they get half of one thing right, they spoil the next. In the flow of the Vaar, one reading also applies the ignorant one to the self-willed mind acting without the Guru's wisdom.",
+      "concerns": "repeated mistakes, acting without understanding, doing things in a rush, self-will, needing guidance for a task",
+      "cautions": "Not a judgement on anyone's intelligence or a reason to belittle learners or children; one reading turns it on one's own self-willed mind.",
+      "tags": [
+        "self-reflection",
+        "guru",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.474.WVUX",
+      "from": "sg.474.84LK",
+      "to": "sg.474.WVUX",
+      "original": "ਨਾਨਕ ਹੁਕਮੁ ਨ ਚਲਈ ਨਾਲਿ ਖਸਮ ਚਲੈ ਅਰਦਾਸਿ ॥੨੨॥",
+      "reading": "In the twenty-second pauri Guru Nanak Dev Ji uses the image of a servant in a lord's household. A servant who walks in the Master's will gains great honour and double wages; one who sets himself up as the Master's equal earns displeasure, loses all his wages and is publicly disgraced. Praise the One whose gifts we eat. With the Master commands do not work; only prayer does.",
+      "concerns": "humility before God, making demands in prayer, gratitude for what I have, ego toward authority, arrogance",
+      "cautions": "Uses the household imagery of its era to describe the soul before God; it does not endorse beating or exploiting workers, or ask anyone to submit to abusive authority.",
+      "tags": [
+        "hukam",
+        "surrender",
+        "humility",
+        "pride",
+        "service"
+      ]
+    },
+    {
+      "witness": "sg.475.1TGB",
+      "from": "sg.474.DKP7",
+      "to": "sg.475.1TGB",
+      "original": "ਨਾਨਕ ਸਾ ਕਰਮਾਤਿ ਸਾਹਿਬ ਤੁਠੈ ਜੋ ਮਿਲੈ ॥੧॥",
+      "reading": "Guru Angad Ji asks what sort of gift it is that one gets by one's own doing or demand. The true blessing, he says, is what comes when the Master is pleased. Grace cannot be seized; it is received.",
+      "concerns": "earning versus receiving, entitlement, gratitude, blessings in life, trying to force spiritual progress",
+      "cautions": "Distinguishes grace from achievement; it does not discourage effort, work or asking in prayer.",
+      "tags": [
+        "grace",
+        "humility",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.475.YV54",
+      "from": "sg.475.1M3N",
+      "to": "sg.475.YV54",
+      "original": "ਨਾਨਕ ਸੇਵਕੁ ਕਾਢੀਐ ਜਿ ਸੇਤੀ ਖਸਮ ਸਮਾਇ ॥੨॥",
+      "reading": "Guru Angad Ji asks what kind of service it is that does not take away fear of the Master. The true servant, he says, is the one who merges with the Master. One reading: service done in love dissolves fear and distance until the servant becomes one with the One served.",
+      "concerns": "serving out of fear, anxiety in faith, wanting a closer relationship with God, love rather than dread",
+      "cautions": "Readings of the first line differ; it does not dismiss reverence for God, and it speaks of devotional service, not human employment.",
+      "tags": [
+        "service",
+        "fear",
+        "devotion",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.475.1CDA",
+      "from": "sg.475.ETC9",
+      "to": "sg.475.H8KA",
+      "original": "ਆਪਿ ਕਰਾਏ ਕਰੇ ਆਪਿ ਹਉ ਕੈ ਸਿਉ ਕਰੀ ਪੁਕਾਰ ॥",
+      "reading": "In the twenty-third pauri Guru Nanak Dev Ji says the Lord's limits cannot be found. He brings about creation and then destruction. Some wear chains around their necks while others ride many fine horses. He causes and He does; to whom else could one complain? The One who made creation also takes care of it.",
+      "concerns": "inequality and unfairness in life, why some suffer and others prosper, feeling powerless, complaining to God, trust",
+      "cautions": "Places all life within the Divine order; it does not say people in chains deserve them, does not justify injustice, and does not forbid working against suffering.",
+      "tags": [
+        "hukam",
+        "sorrow-and-joy",
+        "surrender",
+        "creation"
+      ]
+    },
+    {
+      "witness": "sg.475.KZ71",
+      "from": "sg.475.GL03",
+      "to": "sg.475.MRZU",
+      "original": "ਆਪੇ ਭਾਂਡੇ ਸਾਜਿਅਨੁ ਆਪੇ ਪੂਰਣੁ ਦੇਇ ॥",
+      "reading": "Guru Nanak Dev Ji says the Lord fashions the vessels and Himself fills them. Some hold milk, while others stay set on the fire; some lie down to sleep on soft quilts, while others stand guard over them. Those on whom He casts His gracious glance, He adorns. Beings are vessels whose share of comfort and hardship lies with the Maker.",
+      "concerns": "comparing my life to others, why some have it easy, working hard while others rest, hardship and comfort, hoping for grace",
+      "cautions": "Observes unequal conditions as part of the Divine order; it does not say the comfortable are more favoured or the struggling less worthy, and it does not justify inequality.",
+      "tags": [
+        "grace",
+        "hukam",
+        "sorrow-and-joy",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.475.SS3G",
+      "from": "sg.475.BS7G",
+      "to": "sg.475.SS3G",
+      "original": "ਕਿਸ ਨੋ ਕਹੀਐ ਨਾਨਕਾ ਸਭੁ ਕਿਛੁ ਆਪੇ ਆਪਿ ॥੨॥",
+      "reading": "Guru Angad Ji adds that the Lord Himself fashions the world, acts in it and keeps it in its place. Creating beings within it, He watches over establishing and disestablishing them. To whom should one speak, he asks, when everything is the Lord Himself?",
+      "concerns": "feeling that nobody is listening, wanting someone to blame, accepting God's will, wonder at creation",
+      "cautions": "A statement of the Lord's all-pervading presence; it does not say human choices or responsibility are meaningless.",
+      "tags": [
+        "creation",
+        "hukam",
+        "wonder",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.475.8L9N",
+      "from": "sg.475.UJDP",
+      "to": "sg.475.714G",
+      "original": "ਸੋ ਕਰਤਾ ਕਾਦਰ ਕਰੀਮੁ ਦੇ ਜੀਆ ਰਿਜਕੁ ਸੰਬਾਹਿ ॥",
+      "reading": "The final pauri of the Vaar. Guru Nanak Dev Ji says the greatness of the Great One cannot be put into words. The Creator, all-powerful and merciful, provides sustenance to all beings. Each does the work He placed before them from the start. Apart from the One there is no other place to go; He does what pleases His will. The closing word sudh is traditionally understood as a mark that the text was checked and found correct.",
+      "concerns": "worry about provision and livelihood, trust in God, finding my calling, feeling there is nowhere else to turn, closing reflection on Asa ki Vaar",
+      "cautions": "Trust in the Provider does not mean neglecting work or need; doing the assigned work is not fatalism or a reason to accept injustice.",
+      "tags": [
+        "hukam",
+        "grace",
+        "creation",
+        "wonder",
+        "surrender"
+      ]
+    }
+  ]
+}
