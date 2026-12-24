@@ -77,7 +77,7 @@ function Preview({s,entry,course,recap}:{s:State;entry:Entry;course:CourseManife
     {copy===undefined?<T size={16} color={p.soft}>{t('Loading the preview…','झलक खुल रही है…','ਝਲਕ ਖੁੱਲ੍ਹ ਰਹੀ ਹੈ…')}</T>:
       copy?<T size={16}>{copy}</T>:<View style={{flexDirection:'row',gap:space.sm,alignItems:'center'}}>
         <Ionicons name="cloud-offline-outline" size={18} color={p.soft}/>
-        <View style={{flex:1}}><T size={15} color={p.soft}>{t('Connect to read the preview. The passage and lesson list work offline.','झलक के लिए इंटरनेट से जुड़ें। अंश और सूची ऑफ़लाइन भी खुलते हैं।','ਝਲਕ ਲਈ ਇੰਟਰਨੈੱਟ ਨਾਲ ਜੁੜੋ। ਅੰਸ਼ ਤੇ ਸੂਚੀ ਆਫ਼ਲਾਈਨ ਵੀ ਖੁੱਲ੍ਹਦੇ ਹਨ।')}</T></View>
+        <View style={{flex:1}}><T size={15} color={p.soft}>{t('Connect to read the preview. Your path and progress stay on this phone.','झलक के लिए इंटरनेट से जुड़ें। आपका रास्ता और प्रगति इसी फ़ोन पर रहते हैं।','ਝਲਕ ਲਈ ਇੰਟਰਨੈੱਟ ਨਾਲ ਜੁੜੋ। ਤੁਹਾਡਾ ਰਾਹ ਤੇ ਤਰੱਕੀ ਇਸੇ ਫ਼ੋਨ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ।')}</T></View>
       </View>}
   </View>;
 }
