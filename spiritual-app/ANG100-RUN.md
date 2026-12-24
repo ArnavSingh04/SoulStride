@@ -12,7 +12,7 @@ Durable, non-secret record of the Ang 100 release run requested on 24 December 2
 
 ## Definition of done (from the brief)
 
-1. Teaching 3.0.0: every occurrence 1–4,040 (through `sg.101.HQW4`, closing `group.8Q6`) owned once in an append-only inventory; per-unit and per-Ang decisions; no deferred lesson in scope; 12 profiles per playable lesson; independent blind review; editorial release proof report; old clients validate and roll back.
+1. Teaching 2.10.0 (working label 3.0.0): every occurrence 1–4,040 (through `sg.101.HQW4`, closing `group.8Q6`) owned once in an append-only inventory; per-unit and per-Ang decisions; no deferred lesson in scope; 12 profiles per playable lesson; independent blind review; editorial release proof report; old clients validate and roll back.
 2. Follow Live across all of SGGS with honest corpus, recognition and installed-app evidence, separate denominators.
 3. Guide usable after a fresh install without an invitation, scoped anonymous identity, shared A$10 per member per month ceiling across Guide and Live, frozen held-out evaluation.
 4. Android design: themes, icon, Learn navigation, before/after screenshots.
@@ -23,7 +23,7 @@ Durable, non-secret record of the Ang 100 release run requested on 24 December 2
 | Area | Owner | Worktree / branch |
 |---|---|---|
 | Integration, schemas, journal, builds, remote writes | lead | `C:/ss2412/int` · `claude/ang100-20261224` |
-| Teaching 3.0.0 compiler, inventory, gates, reports | curriculum platform | `C:/ss2412/course` · `claude/ang100-course` |
+| Teaching 2.10.0 (working label 3.0.0) compiler, inventory, gates, reports | curriculum platform | `C:/ss2412/course` · `claude/ang100-course` |
 | Lesson writing and blind review | curriculum editor and writers | `C:/ss2412/lessons` · `claude/ang100-lessons` |
 | Follow Live | live owner | `C:/ss2412/live` · `claude/ang100-live` |
 | Anonymous access, consent, metering, reporting | access owner | `C:/ss2412/access` · `claude/ang100-access` |
@@ -48,6 +48,11 @@ Durable, non-secret record of the Ang 100 release run requested on 24 December 2
 ## Log
 
 - **24 Dec 2026** · Baseline frozen, disk reclaimed, integration branch created, unit plan and author check added.
+- **24 Dec 2026** · Owners started (course, live, access, guide, design, verifier, auditor, three mappers, three calibration writers, Play readiness).
+  - Play readiness (`bb32062`): packaging nearly ready (target API 36, all 44 native libs 16 KB-aligned); production blocked by no production backend, privacy policy, AI-answer reporting, deletion, Families duties. Preview 120 accepts only `^2\.\d+\.\d+$` editions (shared/v2.ts:43).
+  - Lesson audit (`b8f0a1d`): 58 authored → 37 keep, 21 revise; 108 deferred → all rewrite (74 revise, 32 combine into 16, 2 split). Course-wide cues now in AUTHORING.md and the author check.
+  - Live baseline (`8628662`, merged `2c62b61`): staging serves exactly the 15 Dec release (alias 37, code `c42bdee7…`, Teaching 2.9.0 `5dc80b17…` fallback 2.8.0 `8147798a…`, course channel 2.7.0, Guide build 1 rev `64d2c715…` with 60,555 lines and 5,731 embeddings). Stack template still on 18 (drift). **Amazon Transcribe is denied by an AWS Organizations policy** for the account. No DB export newer than 14 Dec. v37 archive copied to `%LOCALAPPDATA%/SoulStride/archive/api/operator-c37.zip` (SHA-256 `c42bdee7…`).
+  - First calibration lesson `siree.0T7` written (0 issues, 0 notes). Mapper for Angs 75–101: 107 units, 100 proposed lessons.
 
 ## Next concrete job
 

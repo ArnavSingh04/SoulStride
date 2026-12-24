@@ -10,11 +10,15 @@ export class Denied extends Error {constructor(public code:number){super('Reques
 export async function lock(tx:Query,subject:string) {
   await tx.query('SELECT pg_advisory_xact_lock(hashtextextended($1,0))',[subject]);
 }
-export async function limited(tx:Query,group:string,id:string,max:number,at:Date) {
-  const bucket=group+':'+digest(id)+':'+Math.floor(at.valueOf()/60000);
+// Fixed windows. The one-minute bucket keeps its original key and expiry.
+// The identifier is hashed, so addresses and subjects never appear in a key.
+export async function limited(tx:Query,group:string,id:string,max:number,at:Date,windowMs=60000) {
+  const slot=Math.floor(at.valueOf()/windowMs);
+  const bucket=group+':'+digest(id)+':'+(windowMs===60000?'':windowMs+'/')+slot;
+  const expires=windowMs===60000?at.valueOf()+120000:(slot+1)*windowMs+60000;
   const {rows}=await tx.query(`INSERT INTO soul.limits VALUES ($1,1,$2)
      ON CONFLICT(bucket) DO UPDATE SET count=soul.limits.count+1
-     WHERE soul.limits.count < $3 RETURNING count`,[bucket,new Date(at.valueOf()+120000),max]);
+     WHERE soul.limits.count < $3 RETURNING count`,[bucket,new Date(expires),max]);
   if(!rows.length)throw new Denied(429);
 }
 export function postgres(secret:Secret){

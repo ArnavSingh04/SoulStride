@@ -17,6 +17,24 @@ This is the shared contract for every writer, reviewer and integrator working on
 - English, Hindi and Punjabi are each written naturally, not word-for-word. Hindi in Devanagari, Punjabi in Gurmukhi. Match semantic keys, option order and answer identities across languages (the parser enforces this). Use ’ and “ ” typographic quotes consistently with the existing files. Never use `|` inside a field.
 - A learner who hides Gurmukhi must be able to finish. Never ask the learner to read Gurmukhi or match spellings.
 
+## Audit findings every writer must avoid
+
+The [lesson audit](AUDIT.md) of all 166 lessons in 2.9.0 found course-wide tells. Do not repeat them.
+
+- **Question-mark cue.** When exactly one option is phrased as a question, it was the key in 89% of items. Mix question-form options among keys and distractors, or avoid them.
+- **One decision type.** 80% of items offered only lines of speech, which turned passages into etiquette coaching. Vary the decision: what to do, what to stop doing, what to notice, how to read a situation, what to prioritise, what to let go of, what to ask of oneself. Speech is one kind among many.
+- **Two options by default.** 87% of items had two options. Use three credible options in most adult, young and teen items and in many child items.
+- **Learnable distractors.** Never reuse a recognisable wrong-answer pattern such as “that’s how I’ll know Waheguru…”. Wrong options must not state the misconception as doctrine so plainly that matching the `read` finds the key.
+- **One misconception for four stories.** The `mistake` must fit every stage’s story. If it doesn’t, the stages are teaching different things — fix the stories.
+- **Recall in the same plot.** The `@` recall moves to a genuinely different setting and tests transfer of the insight.
+- **Repeated people and plots.** Grandparents, cousins, aunts, housemates, the name Noor, credit theft and gift-as-debt plots are already overused. Vary relationships, places, work, faiths, abilities and family shapes; vary names (Sikh, Punjabi, Hindi-speaking and other names) and genders.
+- **Gendered Hindi and Punjabi.** 127 of 232 Hindi variants used masculine-only first-person forms while the English was neutral. Balance protagonists’ genders across stages and lessons and keep each language natural.
+- **Devotional-word cue.** If the key is the only option that says Waheguru, Naam, Guru, prayer or paath, the word finds the answer. Let distractors use devotional language too (devotion misapplied is a real temptation), and never score a spoken prayer as the only right response.
+- **Echoing the teaching.** A question that names the passage’s image, or a key that repeats the `read` text, can be solved by matching. Test the insight in the person’s own terms.
+- **Solvable by ordinary decency.** If plain kindness, manners or common-sense advice picks the key, the rivals are not credible. Each rival should be something a thoughtful, decent person might genuinely choose, so only the passage’s insight separates them.
+- **Over-correction.** “The key is never the longest” and “the only devotional option is always wrong” are cues too. Let length, devotional wording and question form fall on keys and rivals alike.
+- **Word lookups.** Never ask the learner to find a word or position in the Gurmukhi. Someone who hides Gurmukhi must be able to answer everything.
+
 ## Files
 
 One TypeScript file per lesson:
@@ -45,6 +63,17 @@ One TypeScript file per lesson:
 ```
 
 `lines` runs cover every occurrence of the group in order, exactly once. Roles: `focus` (excerpted and taught), `support` (taught as evidence without being the excerpt), `repeat` (a refrain or repeated line taught elsewhere in the unit), `heading` (raag/mahalla/ghar headings, invocations, numbering-only lines), `context` (read in place but not the teaching’s centre). `why` is a short specific rationale. Every insight names its lesson. An insight left untaught has `"lesson": null` and a matching entry in `gaps` with the reason.
+
+## Rules the compiler enforces
+
+See [RELEASE.md](RELEASE.md). The edition ships as Teaching 2.10.0 on the existing pointer, so every installed Preview 120 receives it.
+
+1. One author per lesson across all excerpts. In the Siree Raag Vaar a salok and its pauri are by different Gurus and need separate lessons; consecutive saloks by the same Guru can share one.
+2. A lesson that claims several groups must excerpt at least one line in each of them.
+3. A lesson whose ID is a source identity (`siree.<CODE>`, a prior `siree.N`) must list that ID in `origins`.
+4. Every new lesson sets `topic` (one of listen, trust, belong, praise, wonder, practice, courage, humble, giving, time, truth).
+5. A published 2.9.0 story keeps its first excerpt (`focus[0]`).
+6. Before editing a published 2.9.0 lesson file in place (curriculum/life/*.ts), the lead freezes it with `node scripts/freeze-29.cjs <file>.ts`.
 
 ## Check before handing over
 

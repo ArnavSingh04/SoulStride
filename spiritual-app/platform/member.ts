@@ -2,21 +2,24 @@ import {z} from 'zod';
 import {type DB,Denied,digest,lock} from './db';
 import {type Identity,identifier} from './auth';
 
+// `adult` is the reader's own statement that they are 18 or older. An
+// anonymous identity needs it to turn questions on. It has no parent path.
 const settings=z.strictObject({version:z.literal(2),allow:z.boolean(),parent:z.boolean(),
-  approval:z.string().regex(/^[a-zA-Z0-9_-]{43}$/).optional()});
+  approval:z.string().regex(/^[a-zA-Z0-9_-]{43}$/).optional(),adult:z.boolean().optional()});
 export async function consent(db:DB,user:Identity,at:Date,body?:unknown){
   const action=body===undefined?null:settings.parse(body);
   const {subject,tokenHash,managed}=user;
   return db.transaction(async tx=>{
     await lock(tx,subject);
-    const {rows:[member]}=await tx.query(`SELECT m.managed,m.cloud,m.invite_hash,
+    const {rows:[member]}=await tx.query(`SELECT m.managed,m.cloud,m.invite_hash,m.kind,
       coalesce(c.approved AND c.version=2 AND (NOT m.managed OR c.visit_hash=$2),false) AS enabled
       FROM soul.members m JOIN soul.sessions s USING(subject)
       LEFT JOIN soul.guide_consent c USING(subject)
       WHERE m.subject=$1 AND s.token_hash=$2 AND m.active AND m.expires>$3 AND s.expires>$3`,[subject,tokenHash,at]);
     if(!member||member.managed!==managed)throw new Denied(401);
     if(!action)return {version:2,allow:Boolean(member.enabled&&member.cloud)};
-    if(action.allow&&(!member.cloud||action.parent!==managed||
+    const anonymous=member.kind==='anonymous';
+    if(action.allow&&(!member.cloud||action.parent!==managed||anonymous&&(action.adult!==true||action.approval)||
       managed&&(!action.approval||member.invite_hash!==digest(action.approval))))throw new Denied(403);
     await tx.query(`INSERT INTO soul.guide_consent(subject,version,approved,visit_hash,changed)
       VALUES($1,2,$2,$3,$4) ON CONFLICT(subject) DO UPDATE SET version=2,approved=excluded.approved,
@@ -30,7 +33,7 @@ const records=z.strictObject({reviews:z.array(z.strictObject({objectiveId:identi
 export async function repeats(db:DB,user:Identity,body:unknown,guest?:string){
   const {reviews}=records.parse(body);
   const {subject,managed}=user;
-  if(!user.cloud||managed&&guest!==undefined)throw new Denied(403);
+  if(!user.cloud||managed&&guest!==undefined||user.kind==='anonymous')throw new Denied(403);
   return db.transaction(async tx=>{
     await lock(tx,subject);
     if(guest!==undefined){

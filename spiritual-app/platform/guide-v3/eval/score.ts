@@ -141,22 +141,15 @@ export async function beforeAfter(oldFiles:string[],newFiles:string[],out:string
   const show=(r:Result|undefined)=>{
     if(!r)return '_(not run)_';
     const src=r.citations.map(x=>{const row=byId.get(x.lineId);return row?`Source: ${row.author}, Ang ${row.ang}, \`${row.id}\` (${row.roman})`:x.lineId});
-    return '`'+r.status+'` · '+r.ms+' ms
-
-'+r.message.split('
-').map(l=>'> '+l).join('
-')+(src.length?'
-
-'+src.join('
-'):'');
+    const nl=String.fromCharCode(10);
+    return '`'+r.status+'` · '+r.ms+' ms'+nl+nl+r.message.split(nl).map(l=>'> '+l).join(nl)+(src.length?nl+nl+src.join(nl):'');
   };
   const lines=['# '+title,'','Synthetic held-out conversations only. Each turn shows the question, then the reply before (v2 pipeline, schema 2 index) and after (v3 pipeline, schema 3 index), with the exact source occurrence the app opens.',''];
   for(const conv of suite.conversations){
     lines.push('## '+conv.id+' · '+conv.locale+' · '+conv.stage,'');
     for(const t of conv.turns)lines.push('### '+t.id,'','**Question:** '+t.question,'','**Before**','',show(a.get(t.id)),'','**After**','',show(b.get(t.id)),'');
   }
-  writeFileSync(out,lines.join('
-'));
+  writeFileSync(out,lines.join(String.fromCharCode(10)));
 }
 
 const [cmd,...args]=process.argv.slice(2);

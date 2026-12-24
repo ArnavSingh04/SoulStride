@@ -9,6 +9,7 @@ import {pathToFileURL} from 'node:url';
 import {variants,type Unit} from '../curriculum/life/author';
 import {getAng} from '../sources/reader';
 import {topics} from '../shared/v2';
+import {topicFor} from '../curriculum/topics';
 import type {SourceLine} from '../sources/index';
 
 type Plan={units:{group:string;code:string;strand:string;first:string;last:string;ang:number[];order:number[];
@@ -34,6 +35,7 @@ export function checkUnit(u:Unit,file=''){
   const issues:string[]=[],notes:string[]=[];
   if(!/^(siree|maajh|japji|sodar|sopurakh|sohila)\.[A-Za-z0-9][A-Za-z0-9._-]*$/.test(u.id))issues.push(where+'bad id '+u.id);
   if(u.topic&&!(topics as readonly string[]).includes(u.topic))issues.push(where+'unknown topic '+u.topic);
+  if(!u.topic){try{topicFor(u.id)}catch{issues.push(where+'set topic: '+u.id+' has no theme in curriculum/topics.ts')}}
   for(const k of ['movement','insight','tension','change','later','caution'] as const)
     if(!u[k]?.trim())issues.push(where+'missing '+k);
   if(u.mistake.length!==3||u.mistake.some(s=>!s.trim()))issues.push(where+'mistake needs en, hi, pa');
@@ -59,14 +61,30 @@ export function checkUnit(u:Unit,file=''){
     for(const k of u.origins)if(!allowed.has(k))issues.push(where+'origin '+k+' does not belong to an excerpted group');
   }
   // Authoring diagnostics, not gates. Inspect each before release.
+  let asked=0,lonely=0,lonelyKey=0,pairs=0,longest=0,named=0,namedKey=0;
+  const devotional=/\b(Waheguru|Naam|Gurbani|Guru|Ardas|simran|prayer|pray|paath|Japji|kirtan|shabad)\b/i;
   for(const v of views){
     for(const q of [...v.exercises,v.recall]){
       const len=q.options.map(o=>o.text.length),key=q.options.find(o=>o.id===q.correctId)!;
       if(key.text.length===Math.max(...len)&&len.filter(n=>n===key.text.length).length===1&&key.text.length>1.35*Math.min(...len))
         notes.push(`${u.id}/${v.locale}/${v.stage}/${q.id}: key is clearly longest`);
+      if(v.locale!=='en')continue;
+      asked++;
+      if(q.options.length===2)pairs++;
+      if(key.text.length===Math.max(...len))longest++;
+      const questions=q.options.filter(o=>/[?？]\s*[”"’']?\s*$/u.test(o.text));
+      if(questions.length===1){lonely++;if(questions[0].id===q.correctId)lonelyKey++;}
+      const pious=q.options.filter(o=>devotional.test(o.text));
+      if(pious.length===1){named++;if(pious[0].id===q.correctId)namedKey++;}
+      for(const o of q.options)if(o.id!==q.correctId&&/how I(’|')ll know Waheguru/i.test(o.text))
+        notes.push(`${u.id}/${v.stage}/${q.id}: recognisable distractor pattern`);
     }
     if(v.stage==='child'&&v.locale==='en'&&words(v.scene)>90)notes.push(`${u.id}/child: long scene (${words(v.scene)} words)`);
   }
+  if(lonely>=2&&lonelyKey/lonely>0.6)notes.push(`${u.id}: the only question-form option is the key in ${lonelyKey}/${lonely} English items`);
+  if(named>=2&&namedKey/named>0.6)notes.push(`${u.id}: the only option with devotional wording is the key in ${namedKey}/${named} English items`);
+  if(asked&&pairs/asked>0.5)notes.push(`${u.id}: ${pairs}/${asked} English items have only two options`);
+  if(asked>=6&&longest/asked>0.6)notes.push(`${u.id}: key is the longest option in ${longest}/${asked} English items`);
   return {issues,notes,groups:[...groups]};
 }
 export function checkDecision(d:Decision,lessons:Map<string,Unit>){
@@ -119,12 +137,15 @@ async function main(){
   // Decision maps are matched to every lesson loaded in this run. Check a
   // group together with all lessons that cite it.
   const all=new Map(lessons);
+  // Other writers may be mid-edit; a file that fails to load here is only
+  // context for cross-references, so skip it.
   if(!args.includes('--all'))for(const d of dirs)for(const f of readdirSync(d).filter(f=>f.endsWith('.ts')))
-    for(const u of await load(join(d,f)))if(!all.has(u.id))all.set(u.id,u);
+    try{for(const u of await load(join(d,f)))if(!all.has(u.id))all.set(u.id,u)}catch{void 0}
   for(const g of touched){
     const file=join(root,'curriculum/ang100/units',g.slice('group.'.length)+'.json');
     if(!existsSync(file)){issues.push(g+': missing decision map '+file);continue}
-    issues.push(...checkDecision(JSON.parse(readFileSync(file,'utf8')),all));
+    try{issues.push(...checkDecision(JSON.parse(readFileSync(file,'utf8')),all))}
+    catch(e){issues.push(g+': unreadable decision map '+(e as Error).message)}
   }
   for(const n of notes)console.log('note',n);
   for(const s of issues)console.log('FAIL',s);

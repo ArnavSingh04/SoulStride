@@ -9,9 +9,11 @@ const sha=data=>createHash('sha256').update(data).digest('hex');
 const profiles=['en','hi','pa'].flatMap(language=>['child','teen','young','adult'].map(stage=>language+'.'+stage));
 const compare=s=>s.normalize('NFC').toLowerCase().replace(/[\p{P}\p{Z}\p{Cf}\s]+/gu,' ').trim();
 
-function loadEdition(root='dist'){
-  const raw=fs.readFileSync(join(root,'v2','manifest.json'));
-  const projection=fs.readFileSync(join(root,'course-v2.json'));
+// root is a build directory: dist (2.9.0) or dist/next (the Ang 100 successor).
+// read can serve the same layout from memory or from a hosted download.
+function loadEdition(root='dist',read=path=>fs.readFileSync(join(root,path))){
+  const raw=read('v2/manifest.json');
+  const projection=read('course-v2.json');
   const manifest=JSON.parse(raw),pack=JSON.parse(projection);
   const digest=sha(raw),reviewDigest=sha(projection);
   if(manifest.schema!==2||pack.schema!==2||manifest.version!==pack.version||manifest.previous!==pack.previous||
@@ -37,7 +39,7 @@ function loadEdition(root='dist'){
   const pages=new Map();
   for(const [key,meta] of Object.entries(manifest.chunks)){
     if(!/^[0-9a-f]{64}$/.test(meta.sha256))throw Error('Invalid digest for '+key);
-    const bytes=fs.readFileSync(join(root,'v2','objects',meta.sha256+'.json'));
+    const bytes=read('v2/objects/'+meta.sha256+'.json');
     if(bytes.length!==meta.bytes||sha(bytes)!==meta.sha256)throw Error('Block mismatch '+key);
     const block=JSON.parse(bytes);
     if(block.key!==key||block.schema!==2)throw Error('Block identity mismatch '+key);
@@ -76,7 +78,7 @@ function loadEdition(root='dist'){
     if(rows.join('\n')!==o.quote||canonical.get(o.lineIds[0]).page!==o.ang)throw Error('Changed quotation or anchor '+o.id);
   }
   if(manifest.teaching){
-    const archive=fs.readFileSync(join(root,'archive-2.7.json'));
+    const archive=read('archive-2.7.json');
     if(sha(archive)!=='fa13f7ef6281f8a565a0516c20ccebde75729d45234924a10396a769c397edd4')throw Error('Unverified 2.7.0 archive');
     const prior=JSON.parse(archive).objectives;
     const identity=prior.map(({id,passageId,author,ang,lineIds})=>({id,passageId,author,ang,lineIds}));
@@ -89,7 +91,7 @@ function loadEdition(root='dist'){
         throw Error('Missing or foreign source '+o.id);
     }
     if(retired.size)throw Error('Unmapped progress');
-    const seed=JSON.parse(fs.readFileSync(join(root,'v2','seed.json')));
+    const seed=JSON.parse(read('v2/seed.json'));
     if(seed.digest!==digest||!isDeepStrictEqual(seed.manifest,manifest))throw Error('Different device manifest');
     for(let page=1;page<=13;page++)if(seed.pages[page]!==pages.get(page))throw Error('Changed local Ang');
     const first=['japji.28','japji.mool','japji.time','japji.1.walk','japji.2','japji.3.voices'];
@@ -175,14 +177,17 @@ function report(data){
     Math.max(s.chars.longest,s.words.longest,s.chars.shortest,s.words.shortest)>s.chance+10).map(([key])=>key);
   return {version:pack.version,digest,reviewDigest,slices,investigate,near,rows};
 }
-module.exports={loadEdition,measure,inspect,stats,report};
+// node scripts/review-choices-v2.cjs [--dist dist/next]
+const dist=(args=process.argv)=>args.includes('--dist')?args[args.indexOf('--dist')+1]:'dist';
+module.exports={loadEdition,measure,inspect,stats,report,dist};
 if(require.main===module){
-  const data=loadEdition();
+  const root=dist();
+  const data=loadEdition(root);
   const book=JSON.parse(fs.readFileSync('curriculum/ledger.json'));
   const locked=(data.manifest.teaching?book.courseTeaching:book.courseV2)?.published?.find(entry=>entry.version===data.pack.version);
   if(locked&&(locked.sha256!==data.digest||locked.reviewDigest!==data.reviewDigest))throw Error('Published edition changed');
   const audit=report(data);
-  fs.writeFileSync('dist/choice-review-v2.json',JSON.stringify(audit,null,2)+'\n');
+  fs.writeFileSync(join(root,'choice-review-v2.json'),JSON.stringify(audit,null,2)+'\n');
   console.log({version:audit.version,digest:audit.digest,all:audit.slices['all/any/any'],
     application:audit.slices['all/any/application'],near:audit.near.length,investigate:audit.investigate.length});
 }

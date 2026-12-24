@@ -15,9 +15,11 @@ function registerTeaching(book,data,index){
   const locked=prior?.published.find(x=>x.version===pack.version);
   if(locked&&(locked.sha256!==digest||locked.reviewDigest!==reviewDigest))throw Error('Published teaching edition changed');
   if(!locked&&pack.previous!==(prior??frozen).version)throw Error('Wrong teaching predecessor');
+  // From 2.10.0 the inventory may grow, append-only, by whole course-map
+  // groups in source order (checked below); the 2.7.0 rows never change.
   const rows=pack.teaching.inventory;
-  if(rows.length!==frozen.objectives.length)throw Error('Unexpected source expansion');
-  const old=rows.map((r,i)=>{
+  if(rows.length<frozen.objectives.length)throw Error('Unexpected source contraction');
+  const old=rows.slice(0,frozen.objectives.length).map((r,i)=>{
     const e=frozen.objectives[i];
     if(e.id!==r.id||e.passage!==r.passageId||JSON.stringify(e.lineIds)!==JSON.stringify(r.lineIds))
       throw Error('Inventory mismatch '+r.id);
@@ -30,7 +32,9 @@ function registerTeaching(book,data,index){
     if(unit.id!==id||span.length!==unit.count||span[0]!==unit.first||span.at(-1)!==unit.last)
       throw Error('Incomplete or misplaced group '+id);
   }
-  const remaining=new Set(old);
+  for(const r of rows.slice(old.length))
+    if(!/^(siree|maajh)\.[A-Z0-9]+$/.test(r.id)||r.id.split('.')[1]!==r.passageId.slice('group.'.length))throw Error('Unexpected new source identity '+r.id);
+  const remaining=new Set(rows.map(r=>r.id));
   const objectives=pack.objectives.map(o=>{
     const {spans,context,origins,archived}=o.focus;
     for(const id of origins)if(!remaining.delete(id))throw Error('Progress claimed twice '+id);
@@ -46,7 +50,8 @@ function registerTeaching(book,data,index){
   const audit=report(data);
   const refs=objectives.flatMap(o=>o.spans.flat());
   return {schema:1,version:pack.version,sha256:digest,reviewDigest,previous:pack.previous,
-    inventory:frozen.sha256,next:index.rows[released.length]?.first,claims:[],published:prior?.published??[],
+    inventory:frozen.sha256,next:index.rows[released.length]?.first??(released.length===index.rows.length?index.next:undefined),
+    claims:[],published:prior?.published??[],
     occurrences:rows.reduce((n,o)=>n+o.lineIds.length,0),distinctExcerptLines:new Set(refs).size,
     excerptReferences:refs.length,archived:objectives.filter(o=>o.archived).length,
     editorial:{scope:'curriculum/life/README.md',all:audit.slices['all/any/any'],application:audit.slices['all/any/application'],
@@ -107,11 +112,14 @@ function register(book,data,index){
     objectives};
 }
 
-function run(args){
-  const ledger='curriculum/ledger.json',input=fs.readFileSync(ledger),book=JSON.parse(input);
+// node scripts/ledger.cjs --v2 [--dist dist/next] (--candidate | <commit> <build> <next>)
+function run(input){
+  const at=input.indexOf('--dist'),root=at<0?'dist':input[at+1];
+  const args=at<0?input:[...input.slice(0,at),...input.slice(at+2)];
+  const ledger='curriculum/ledger.json',bytes=fs.readFileSync(ledger),book=JSON.parse(bytes);
   const index=JSON.parse(fs.readFileSync('sources/course-map/map.json'));
   const [commit,build,next]=args;
-  const data=loadEdition(),edition=register(book,data,index);
+  const data=loadEdition(root),edition=register(book,data,index);
   const channel=data.pack.teaching?'courseTeaching':'courseV2';
   const draft=commit==='--candidate';
   if(!draft){
@@ -127,11 +135,11 @@ function run(args){
       commit,build:Number(build),objectives:edition.objectives.length,variants:edition.objectives.length*12});
     edition.contentCommit=current?.commit??commit;
     book[channel]=edition;
-    if(sha(input)!==sha(fs.readFileSync(ledger)))throw Error('Concurrent update');
+    if(sha(bytes)!==sha(fs.readFileSync(ledger)))throw Error('Concurrent update');
     fs.writeFileSync(ledger+'.new',JSON.stringify(book,null,2)+'\n',{flag:'wx'});
     fs.renameSync(ledger+'.new',ledger);
   }else{
-    fs.writeFileSync('dist/ledger-v2-candidate.json',JSON.stringify({draft,edition},null,2)+'\n');
+    fs.writeFileSync(root+'/ledger-v2-candidate.json',JSON.stringify({draft,edition},null,2)+'\n');
   }
   console.log({draft,version:edition.version,sha256:edition.sha256,occurrences:edition.occurrences,
     objectives:edition.objectives.length,next:edition.next});
