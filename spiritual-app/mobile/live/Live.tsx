@@ -1,5 +1,5 @@
 import React,{useCallback,useEffect,useLayoutEffect,useRef,useState} from 'react';
-import {AppState,Linking,PermissionsAndroid,ScrollView,View} from 'react-native';
+import {AppState,Linking,PermissionsAndroid,ScrollView,Share,View} from 'react-native';
 import {useKeepAwake} from 'expo-keep-awake';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type {State} from '../model';
@@ -39,7 +39,8 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
   const [installed,ready]=useState(()=>!!audio?.available());
   const [afterConsent,requestDownload]=useState(false);
   const [focus,refocus]=useState(0);
-  const [sheet,show]=useState<'search'|'opt'>();
+  const [sheet,show]=useState<'search'|'opt'|'review'>();
+  const [verdicts,judge]=useState<Record<number,'right'|'wrong'|'unsure'>>({});
   const [cloudReady,offerCloud]=useState(false);
   const [page,setPage]=useState<{ang:number;state:'loading'|'ready'|'missing'}>();
   const stats=useRef<number[][]>([]);
@@ -206,6 +207,10 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
       {!installed&&!useCloud&&!pending&&<T size={14} color={p.soft}>{t('One download · 184 MB. Your voice stays on this phone.','एक बार 184 MB डाउनलोड। आवाज़ फ़ोन पर ही रहेगी।','ਇੱਕ ਵਾਰ 184 MB ਡਾਊਨਲੋਡ। ਆਵਾਜ਼ ਫ਼ੋਨ ਉੱਤੇ ਹੀ ਰਹੇਗੀ।')}</T>}
     </>;
   const find=<Item id="correct-live" icon="search-outline" label={search} onPress={manual}/>;
+  const report=follow.report();
+  const review=!on&&!pending&&!managed&&report.moments.length>0&&
+    <Item id="review-live" icon="checkmark-done-outline" label={t('Help test: check this session','परीक्षण में मदद: यह सत्र जाँचें','ਟੈਸਟ ਵਿੱਚ ਮਦਦ: ਇਹ ਸੈਸ਼ਨ ਜਾਂਚੋ')}
+      onPress={()=>{judge({});show('review')}}/>;
   const reading=current&&(page?.state==='loading'||page?.state==='missing')&&page.ang===ang?
     <View style={{padding:16,gap:8}}>
       <T size={16}>{page.state==='loading'?t('Opening','खोल रहे हैं','ਖੋਲ੍ਹ ਰਹੇ ਹਾਂ')+' '+angLabel(page.ang,lang)+'…':
@@ -230,6 +235,7 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
             <Link id="pin" label={pinLabel} action={()=>choose(current)}/>)}
         </View>
         {find}
+        {review}
       </ReadingWindow>}
     </View>:<ScrollView contentContainerStyle={{paddingHorizontal:16,paddingVertical:on?6:16,gap:on?10:16}}>
       {!on&&<View style={{flexDirection:'row',gap:12,alignItems:'center'}}>
@@ -244,6 +250,7 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
       {!on&&!pending&&<T size={16}>{details}</T>}
       {status}
       {find}
+      {review}
     </ScrollView>}
     {lab&&<>
       <View accessible testID="lab-timing" accessibilityLabel={JSON.stringify(stats.current)} style={{height:2}}/>
@@ -260,6 +267,30 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
       {on&&mode!=='browsing'&&<Tool id="search-live" label={search} icon="search-outline" onPress={manual}/>}
     </View>}
     {sheet==='search'&&<SearchSheet s={s} select={choose} close={()=>show(undefined)}/>}
+    {sheet==='review'&&<Sheet title={t('Check this session','यह सत्र जाँचें','ਇਹ ਸੈਸ਼ਨ ਜਾਂਚੋ')} close={()=>show(undefined)}>
+      <ScrollView contentContainerStyle={{padding:18,gap:12}}>
+        <T>{t('Were these places right? Sharing sends only line IDs, times and your answers through the app you choose. No audio or words.',
+          'क्या ये जगहें सही थीं? साझा करने पर केवल पंक्ति ID, समय और आपके उत्तर जाते हैं। आवाज़ या शब्द नहीं।',
+          'ਕੀ ਇਹ ਥਾਵਾਂ ਸਹੀ ਸਨ? ਸਾਂਝਾ ਕਰਨ ਨਾਲ ਸਿਰਫ਼ ਪੰਕਤੀ ID, ਸਮਾਂ ਤੇ ਤੁਹਾਡੇ ਜਵਾਬ ਜਾਂਦੇ ਹਨ। ਆਵਾਜ਼ ਜਾਂ ਸ਼ਬਦ ਨਹੀਂ।')}</T>
+        {report.moments.map((m,i)=>{
+          const line=lineById(m.id);
+          const when=Math.floor(m.at/60)+':'+String(Math.floor(m.at%60)).padStart(2,'0');
+          const where=[line?.ang?angLabel(line.ang,lang):m.id,sourceOf(line,lang)?.raag].filter(Boolean).join(' · ');
+          return <View key={i} style={{gap:6}}>
+            <T size={15} heavy>{when+' · '+where+(m.kind==='pin'?' · '+t('your pin','आपका पिन','ਤੁਹਾਡਾ ਪਿੰਨ'):'')}</T>
+            <View style={{flexDirection:'row',gap:8,flexWrap:'wrap'}}>
+              {(['right','wrong','unsure'] as const).map(v=><Tool key={v} id={'verdict-'+i+'-'+v} chosen={verdicts[i]===v}
+                label={v==='right'?t('Right','सही','ਸਹੀ'):v==='wrong'?t('Wrong','ग़लत','ਗ਼ਲਤ'):t('Not sure','पता नहीं','ਪਤਾ ਨਹੀਂ')}
+                icon={v==='right'?'checkmark':v==='wrong'?'close':'help'} onPress={()=>judge(x=>({...x,[i]:v}))}/>)}
+            </View>
+          </View>;
+        })}
+        <Button id="share-review" icon="share-outline" label={t('Share numbers','संख्याएँ साझा करें','ਅੰਕੜੇ ਸਾਂਝੇ ਕਰੋ')} action={()=>{
+          void Share.share({message:JSON.stringify({...report,verdicts:report.moments.map((_,i)=>verdicts[i]??null),
+            stage:s.stage,locale:lang})}).catch(()=>{});
+        }}/>
+      </ScrollView>
+    </Sheet>}
     {sheet==='opt'&&<Sheet title={t('Listen and follow','सुनें और साथ पढ़ें','ਸੁਣੋ ਤੇ ਨਾਲ ਪੜ੍ਹੋ')} close={()=>show(undefined)}>
       <ScrollView contentContainerStyle={{padding:18,gap:12}}>
         <T>{t('While you choose Listen, the microphone hears the room and the app looks for the matching line in Sri Guru Granth Sahib Ji. It shows only the verified text, never a guess of the words. Listening stops when you tap Stop, leave this screen or after one hour.',

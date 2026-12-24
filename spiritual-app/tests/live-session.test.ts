@@ -369,3 +369,16 @@ test('cloud route: grant passed once, reconnecting softens only the highlight, r
   assert.equal(view().status,'refused');
   assert.deepEqual(cancelled,[session,second]);
 });
+
+test('tester review keeps only occurrence IDs and seconds for the last session',()=>{
+  const {controller,start,cue,find,time}=phone();
+  start();find();
+  time(7000);controller.pin(at(35));
+  controller.stop();
+  const r=controller.report();
+  assert.deepEqual(r,{schema:1,route:'device',seconds:7,moments:[{at:5,id:'jp.005',kind:'lock'},{at:7,id:'jp.036',kind:'pin'}]});
+  assert.ok(!JSON.stringify(r).match(/[\u0a00-\u0a7f]/));
+  void cue;
+  controller.clear();
+  assert.deepEqual(controller.report().moments,[]);
+});

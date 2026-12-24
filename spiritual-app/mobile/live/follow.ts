@@ -17,6 +17,9 @@ type Mode='auto'|'pinned'|'browsing';
 type Device=Pick<Engine,'listen'|'download'|'cancel'|'elapsed'|'listenCloud'>;
 export type Cloud={endpoint:string;grant:string;session:string};
 export type Heard={index:number;accepted?:number;state:FollowState['state'];event?:FollowState['event']};
+// Private tester review: occurrence IDs and seconds only, kept in memory for
+// the last session and shared only if the tester chooses to.
+export type Moment={at:number;id:string;kind:'lock'|'switch'|'pin'};
 const sggs=(id:string)=>/^(jp\.\d{3}|sg\.\d{1,4}\.[A-Z0-9]{4})$/.test(id);
 
 // A session owns no navigation or storage. It retains occurrence IDs and
@@ -42,6 +45,8 @@ export class FollowSession {
   private lastWindow=-1;
   private lastCapture=-1;
   private percent=0;
+  private moments:Moment[]=[];
+  private lastSeconds=0;
 
   constructor(private device?:Device|null,private engine:()=>Matcher=()=>sggsMatcher()){}
   private now(){return this.device?.elapsed()??0}
@@ -67,9 +72,11 @@ export class FollowSession {
     this.lastMatched=undefined;
     this.manual=false;
     this.mode='auto';
+    this.moments=[];
   }
   stop(status:Status='stopped'){
     const running=this.session;
+    if(this.status==='listening')this.lastSeconds=Math.floor((this.now()-this.started)/1000);
     this.session=-1;
     this.generation++;
     this.fresh=undefined;
@@ -118,6 +125,7 @@ export class FollowSession {
       const at=this.place&&matcher.corpus.indexOf(this.place.id);
       if(this.manual&&at!==undefined&&at>=0)this.tracker.hint(at);
       this.route=cloud?'cloud':'device';
+      this.moments=[];this.lastSeconds=0;
       this.status='preparing';
       this.started=this.now();
       this.session=cloud?this.device!.listenCloud!(cloud.endpoint,cloud.grant,cloud.session):this.device!.listen();
@@ -181,6 +189,8 @@ export class FollowSession {
     const maybe=state.state==='tentative'&&state.tentative?.places===1?targetFor(corpus,state.tentative.line):undefined;
     this.tentative=maybe?{target:maybe,places:1}:undefined;
     if(target)this.lastMatched=target;
+    if(target&&(state.event==='lock'||state.event==='switch')&&this.moments.length<200)
+      this.moments.push({at:Math.round((capturedAt-this.started)/100)/10,id:target.id,kind:state.event});
     if(target&&this.mode==='auto'){this.place=target;this.manual=false}
     return {index:state.tentative?.line??state.line,accepted:target?state.line:undefined,state:state.state,event:state.event};
   }
@@ -197,6 +207,8 @@ export class FollowSession {
     // A correction is a strong prior for the tracker, which new evidence can
     // still overturn. An in-flight answer from before the pin is ignored.
     if(target.seq!==this.place?.seq||target.index!==this.place.index){
+      if(this.status==='listening'&&this.moments.length<200)
+        this.moments.push({at:Math.round((this.now()-this.started)/100)/10,id:target.id,kind:'pin'});
       this.manual=true;
       this.fresh=undefined;
       const at=this.tracker?.matcher.corpus.indexOf(target.id)??-1;
@@ -212,6 +224,9 @@ export class FollowSession {
     if(this.fresh){this.place=this.fresh.target;this.manual=false}
     else if(!this.supported){this.place=this.lastMatched;this.manual=false}
     // Otherwise continue reading the same line until new evidence arrives.
+  }
+  report(){
+    return {schema:1 as const,route:this.route,seconds:this.lastSeconds,moments:[...this.moments]};
   }
   view(){
     const now=this.now();
