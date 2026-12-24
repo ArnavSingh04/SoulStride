@@ -79,3 +79,34 @@ export function byAng(list:Occurrence[],build:NextBuild){
   }
   return [...out.values()].sort((a,b)=>a.ang-b.ang);
 }
+export type UnitRow={unit:string;title:string;angs:[number,number];occurrences:number;roles:Record<Role,number>;
+  derived:boolean;status:'decided'|'derived'|'pending-rewrite'|'pending-new'|'undecided';lessons:string[];
+  archived:string[];insights:number;untaught:number;author:string};
+export function byUnit(list:Occurrence[],build:NextBuild):UnitRow[]{
+  const plan=new Map(build.plan.units.map(u=>[u.group,u]));
+  const shipped=new Set(build.teaching.inventory.map(r=>r.passageId));
+  const out=new Map<string,UnitRow>();
+  for(const o of list){
+    const u=plan.get(o.unit);
+    let row=out.get(o.unit);
+    if(!row){
+      const d=build.decisions.get(o.unit);
+      const decided=build.decided.has(o.unit);
+      const status=!u?'derived':decided?'decided':!shipped.has(o.unit)?'pending-new':
+        build.objectives.some(x=>x.focus.archived&&x.passageId===o.unit)?'pending-rewrite':'undecided';
+      row={unit:o.unit,title:build.title(o.unit).en,angs:[o.ang,o.ang],occurrences:0,
+        roles:Object.fromEntries(roles.map(r=>[r,0])) as Record<Role,number>,derived:!u,status,lessons:[],archived:[],
+        insights:decided?d!.insights.filter(s=>s.lesson).length:0,untaught:decided?d!.insights.filter(s=>!s.lesson).length:0,
+        author:u?.author??''};
+      out.set(o.unit,row);
+    }
+    row.angs[1]=o.ang;row.occurrences++;row.roles[o.role]++;
+    for(const l of o.lessons)if(!row.lessons.includes(l))row.lessons.push(l);
+    for(const l of o.archived)if(!row.archived.includes(l))row.archived.push(l);
+  }
+  // Derived units count each authored lesson whose excerpt starts there as one
+  // teaching, since 2.9.0 has no per-unit decision maps.
+  for(const row of out.values())if(row.derived)
+    row.insights=build.objectives.filter(x=>!x.focus.archived&&list.find(o=>o.id===x.lineIds[0])?.unit===row.unit).length;
+  return [...out.values()];
+}
