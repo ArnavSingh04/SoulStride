@@ -30,7 +30,7 @@ async function pull(){
       const {rows}=await tx.query('SELECT input_hash,embedding::text AS v FROM soul.guide_spans WHERE build=$1 AND embedding IS NOT NULL',[build]);
       const vectors:Record<string,number[]>={};
       for(const r of rows)vectors[String(r.input_hash)]=JSON.parse(String(r.v));
-      return {revision,build,manifest:b.manifest,counts,lines,pointer,builds,vectors};
+      return {revision,build,manifest:b.manifest as {model:string;dimensions:number},counts,lines:lines as {n:number;angs:number;passages:number},pointer,builds,vectors};
     });
     const counts:Record<string,number>={lines:result.lines.n,angs:result.lines.angs,passages:result.lines.passages};
     for(const c of result.counts as {kind:string;n:number;vectors:number}[]){counts[c.kind]=c.n;counts[c.kind+'Vectors']=c.vectors}
