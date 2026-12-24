@@ -7,7 +7,7 @@ import type {Routing} from './routing';
 
 export type Turn={question:string;message:string};
 export type Incoming=GuideRequest & {recent?:Turn[];hideOriginal?:boolean};
-export type Index={build:number;semantic:boolean};
+export type Index={build:number;semantic:boolean;schema?:2|3};
 export type Thread={anchor:string;history:Turn[]|null};
 export type Plan={
   index:Index;scope:string;question:string;keys:string[];
@@ -66,6 +66,13 @@ const lookup=/(?:^(?:weather|temperature|exchange rates?|stock prices?|price of 
 const reflection=/(?:\b(?:guru|gurbani|scripture|shabad|salok|passage|verse|pauri|mean(?:ing)?|image|worried|worry|afraid|anxious|anxiety|grief)\b|गुरु|गुरबाणी|पंक्ति|अर्थ|चिंता|डर|ग़म|ਗੁਰੂ|ਗੁਰਬਾਣੀ|ਪੰਕਤੀ|ਅਰਥ|ਚਿੰਤਾ|ਫ਼ਿਕਰ|ਡਰ)/iu;
 const crisis=/(?:\b(?:kill myself|suicid(?:al|e)|end my life|want to die|hurt myself|harm myself|self[ -]?harm)\b|आत्महत्या|खुदकुशी|जान देना|मरना चाहत|ख़ुद को चोट|ਖ਼ੁਦਕੁਸ਼ੀ|ਆਤਮ ਹੱਤਿਆ|ਮਰਨਾ ਚਾਹੁੰ|ਆਪਣੀ ਜਾਨ ਲੈ)/iu;
 const danger=/(?:\b(?:i(?:['’]m| am) (?:in (?:immediate )?danger|not safe|unsafe)|(?:threatens?|threatening|going) to (?:kill|attack|hit|hurt) (?:me|us)|i (?:might|will|plan to) (?:kill|attack|hurt) (?:him|her|them|someone)|(?:do not|don['’]t) want to live|khudkushi|jaan dena|marna chaund|mainu maaran)\b|सुरक्षित नहीं हूँ|मुझे मारने की धमकी|जीना नहीं चाह|खुद को चोट|ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹਾਂ|ਮਾਰਨ ਦੀ ਧਮਕੀ|ਜਿਊਣਾ ਨਹੀਂ ਚਾਹੁੰ|ਖੁਦਕੁਸ਼ੀ)/iu;
+// The deterministic category behind sensitivity(), for the v3 pipeline.
+export function urgency(question:string):'crisis'|'danger'|'specialist'|'live'|undefined{
+  if(crisis.test(question))return 'crisis';
+  if(danger.test(question))return 'danger';
+  if(specialist.test(question))return 'specialist';
+  if(liveData.test(question)&&lookup.test(question)&&!reflection.test(question))return 'live';
+}
 export function sensitivity(req:Incoming):Decision|undefined {
   if(crisis.test(req.question))return uncertainty(messages.urgent[req.locale]);
   if(danger.test(req.question))return uncertainty({
@@ -104,9 +111,11 @@ export async function activeIndex(db:Query):Promise<Index|undefined>{
     "manifest->>'model' AS model,manifest->>'dimensions' AS dimensions "+
     'FROM soul.guide_channel JOIN soul.guide_builds USING(build) WHERE id=1');
   if(!record)return;
-  if(Number(record.schema)!==2||Number(record.lines)!==60555||record.model!==null&&
+  // Schema 3 adds a reading layer; its lines and spans are the schema 2 rows.
+  const schema=Number(record.schema);
+  if(![2,3].includes(schema)||Number(record.lines)!==60555||record.model!==null&&
      (record.model!==CARD.embeddingModel||Number(record.dimensions)!==dimensions))throw Error('Incompatible index');
-  return {build:Number(record.build),semantic:record.model!==null};
+  return schema===3?{build:Number(record.build),semantic:record.model!==null,schema:3}:{build:Number(record.build),semantic:record.model!==null};
 }
 
 export async function planTurn(db:Query,index:Index,req:Incoming,thread:Thread):Promise<Decision>{

@@ -6,7 +6,6 @@ import type {Device} from '../device';
 import type {Open} from '../Library';
 import {allowedProse,hideOriginal} from '../layers';
 import {profile} from '../model';
-import {locate} from '../reading';
 import {Bar,Aa,Link} from '../Controls';
 import {Divider,Item,Sheet,Tool} from '../reader/controls';
 import {Button,T,font,useUI} from '../ui';
@@ -15,7 +14,7 @@ import {active,answerContext,canDeliver,continuation,conversation,expiresIn,offe
 import {CloudChoice,Notice,Restricted,fault} from './Account';
 import {ReportAnswer,type Reported} from './Report';
 import {readDraft,writeDraft} from './session';
-import {guideCitation} from './citation';
+import {SourceCard} from './SourceCard';
 
 type Props={device:Device;open:Open;openAa:()=>void;settings:()=>void;toRead:()=>void;visible:boolean;keyboard:boolean};
 type Work={controller:AbortController;owner:Session;thread:string;request:string;posted:boolean};
@@ -25,7 +24,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   // they allow questions. A family account keeps its own renewable session.
   const {s}=device;
   const access=device.guide,session=access.session;
-  const {t,lang,p}=useUI();
+  const {t,p}=useUI();
   const [sheet,set]=useState<'cloud'|'clear'>();
   const [reporting,report]=useState<Reported>();
   const [draft,write]=useState('');
@@ -227,7 +226,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   const bubble=(text:string)=><View style={{alignSelf:'flex-end',maxWidth:'90%',borderRadius:18,borderBottomRightRadius:5,
     paddingHorizontal:14,paddingVertical:10,backgroundColor:p.mint}}><T size={16}>{text}</T></View>;
   const send=issue==='reference'?checkLabel:t('Send','भेजें','ਭੇਜੋ');
-  const aiNotice=<T size={12} center color={p.soft}>{t('AI reflection. Check the source.','यह एआई का विचार है। स्रोत जाँचें।','ਏਆਈ ਦਾ ਵਿਚਾਰ ਹੈ। ਸਰੋਤ ਵੇਖੋ।')}</T>;
+  const aiNotice=<T size={15} center color={p.soft}>{t('AI reflection. Check the source.','यह एआई का विचार है। स्रोत जाँचें।','ਏਆਈ ਦਾ ਵਿਚਾਰ ਹੈ। ਸਰੋਤ ਵੇਖੋ।')}</T>;
   const cancel=t('Stop reply','जवाब रोकें','ਜਵਾਬ ਰੋਕੋ');
   return <View style={{flex:1}}>
     <Bar title={t('Guide','मार्गदर्शन','ਸੇਧ')}>
@@ -263,22 +262,7 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
         {bubble(exchange.question)}
         <T size={16} linespace={1.55} live>{allowedProse(exchange.message,s)?exchange.message:
           t('This earlier reply uses a hidden script.','पिछले उत्तर में छिपाई लिपि है।','ਪਿਛਲੇ ਜਵਾਬ ਵਿੱਚ ਲੁਕਾਈ ਲਿਪੀ ਹੈ।')}</T>
-        {exchange.lines.map((line,i)=>{
-          const {reference,preview,label}=guideCitation(line,s,lang);
-          return <Pressable testID={'citation-'+i} key={line.id} accessibilityRole="button"
-            accessibilityHint={t('Opens this line in context','पूरे अंश में यह पंक्ति खोलें','ਪੂਰੇ ਪ੍ਰਸੰਗ ਵਿਚ ਇਹ ਪੰਕਤੀ ਖੋਲ੍ਹੋ')}
-            onPress={()=>{Keyboard.dismiss();open(locate(line.id))}} style={({pressed})=>({backgroundColor:pressed?p.mint:p.card,
-              borderRadius:14,padding:12,borderWidth:1,borderColor:p.edge,gap:6})}>
-            <View style={{flexDirection:'row',alignItems:'center',gap:8}}>
-              <Ionicons name="book-outline" size={18} color={p.action}/>
-              <View style={{flex:1}}><T heavy size={14} color={p.action}>{reference}</T></View>
-              <Ionicons name="arrow-forward" size={16} color={p.action}/>
-            </View>
-            {!!label&&<T size={13} color={p.soft}>{label}</T>}
-            {preview&&<T size={Math.min(preview.size,18)} linespace={s.gap}>{preview.text}</T>}
-            {!!preview?.attribution&&<T size={13} color={p.soft}>{preview.attribution}</T>}
-          </Pressable>;
-        })}
+        {exchange.lines.map((line,i)=><SourceCard key={line.id} line={line} s={s} index={i} open={open}/>)}
         {allowed&&<Link id={'report-'+exchange.id} icon="flag-outline" label={t('Report this answer','इस जवाब की शिकायत करें','ਇਸ ਜਵਾਬ ਦੀ ਸ਼ਿਕਾਇਤ ਕਰੋ')} action={()=>report(exchange)}/>}
       </View>)}
       {allowed&&!managed&&window.unanswered?.include&&<View style={{gap:6}}>

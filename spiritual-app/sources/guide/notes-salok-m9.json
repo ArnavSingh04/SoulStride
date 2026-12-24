@@ -1,0 +1,830 @@
+{
+  "edition": "ss-guide-notes-1",
+  "composition": "Salok Mahalla 9",
+  "credit": "SoulStride provisional contextual notes, drafted with Claude Code against the pinned Gurmukhi and cross-checked with published readings; not scholarly or native-speaker reviewed",
+  "entries": [
+    {
+      "witness": "sg.1426.5P84",
+      "from": "sg.1426.CVCZ",
+      "to": "sg.1426.5P84",
+      "original": "ਕਹੁ ਨਾਨਕ ਹਰਿ ਭਜੁ ਮਨਾ ਜਿਹ ਬਿਧਿ ਜਲ ਕਉ ਮੀਨੁ ॥੧॥",
+      "reading": "Guru Tegh Bahadur Ji opens this sequence of saloks by addressing his own mind: a life in which the virtues of Gobind, the Divine, are never sung passes without its purpose. The remedy is to dwell on Hari the way a fish lives in water, where water is not an occasional visit but the medium of its whole life. The image presents remembrance (simran) as something as natural and necessary as breath, rather than a ritual kept for special occasions.",
+      "concerns": "feeling life is passing without meaning, wanting a steady spiritual practice, what loving remembrance looks like, meaning of the fish and water image, starting a daily simran habit",
+      "cautions": "Does not condemn anyone's life as worthless or judge others; it is self-address to the mind. The fish image describes closeness and dependence, not a demand for constant formal recitation at the expense of duties.",
+      "tags": [
+        "naam",
+        "devotion",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1426.8G8U",
+      "from": "sg.1426.8G8U",
+      "to": "sg.1426.PSYM",
+      "original": "ਬਿਖਿਅਨ ਸਿਉ ਕਾਹੇ ਰਚਿਓ ਨਿਮਖ ਨ ਹੋਹਿ ਉਦਾਸੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji asks the mind why it stays absorbed in bikhia, the poison-like pull of sensual and material pleasures, without turning away from them even for a moment. He urges remembrance of Hari so that the noose of Jam, the messenger of death, does not fall. In one common reading the noose stands for spiritual bondage, the grip on a life tied wholly to passing pleasures, which remembrance loosens.",
+      "concerns": "feeling hooked on distractions or pleasures, struggling to step back from habits, wanting inner detachment, compulsive consumption, fear of death",
+      "cautions": "The death imagery is spiritual, not a threat or prediction. Udaas here means inner detachment, not withdrawal from family, work or ordinary enjoyment. Not a diagnosis of addiction or a substitute for help with it.",
+      "tags": [
+        "maya",
+        "attachment",
+        "death-imagery",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1426.HCV5",
+      "from": "sg.1426.HCV5",
+      "to": "sg.1426.6GPB",
+      "original": "ਤਰਨਾਪੋ ਇਉ ਹੀ ਗਇਓ ਲੀਓ ਜਰਾ ਤਨੁ ਜੀਤਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji observes that youth slipped away just like that, almost unnoticed, and old age has now taken over the body. Addressing the mind, he urges it to remember Hari because the span of life (audh) is steadily running out. The point is not regret for its own sake but urgency: the time for remembrance is the very time that is already passing.",
+      "concerns": "realizing youth has gone, getting older, feeling the years were wasted, birthday or midlife reflection, sense that time is running out",
+      "cautions": "Not a lament against aging or a claim that older people have failed. Does not say it is too late; the call is to turn now. Avoid using it to make an elderly or ill person feel ashamed.",
+      "tags": [
+        "old-age",
+        "time",
+        "impermanence",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1426.X6MU",
+      "from": "sg.1426.X6MU",
+      "to": "sg.1426.66AX",
+      "original": "ਬਿਰਧਿ ਭਇਓ ਸੂਝੈ ਨਹੀ ਕਾਲੁ ਪਹੂਚਿਓ ਆਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji pictures someone grown old who still does not grasp their situation, while kaal, the end of life, has already drawn near. He calls such a person bavra, crazed or heedless, and asks why they do not meditate on Bhagvan even now. The address is a sharp wake-up call to the mind, using the nearness of the end of life as spiritual imagery for urgency.",
+      "concerns": "old age without spiritual focus, denial about aging, putting off what matters, procrastinating on faith, facing mortality",
+      "cautions": "The death imagery is a spiritual wake-up call, not a prediction about any person. The word heedless addresses the inattentive mind and should not be used to insult elders or the dying.",
+      "tags": [
+        "old-age",
+        "death-imagery",
+        "time",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1426.QEL8",
+      "from": "sg.1426.1GQF",
+      "to": "sg.1426.QEL8",
+      "original": "ਇਨ ਮੈ ਕਛੁ ਸੰਗੀ ਨਹੀ ਨਾਨਕ ਸਾਚੀ ਜਾਨਿ ॥੫॥",
+      "reading": "Guru Tegh Bahadur Ji names wealth, spouse (dara) and all property, the things a person regards as their own, and says none of them goes along as a true companion. He asks that this be taken as certain truth. The salok concerns where security and identity are placed: possessions and even dear relationships belong to this passing world, while what endures is the bond with the Divine.",
+      "concerns": "attachment to possessions, identity tied to wealth, fear of losing what one owns, thinking about what we leave behind, possessiveness in relationships",
+      "cautions": "Does not tell anyone to neglect or abandon spouse, family or financial duties; love and responsibility remain. It warns against possessive clinging and treating people as property, not that relationships are worthless.",
+      "tags": [
+        "wealth",
+        "family",
+        "attachment",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1426.C042",
+      "from": "sg.1426.2BH7",
+      "to": "sg.1426.C042",
+      "original": "ਕਹੁ ਨਾਨਕ ਤਿਹ ਜਾਨੀਐ ਸਦਾ ਬਸਤੁ ਤੁਮ ਸਾਥਿ ॥੬॥",
+      "reading": "Guru Tegh Bahadur Ji describes Hari as the one who lifts up the fallen, removes fear, and is the protector of those who have no protector. He then asks the listener to recognize this One as always dwelling with them. The salok moves from praise of Divine qualities to nearness: the refuge of the helpless is not distant but constantly present.",
+      "concerns": "feeling alone or unprotected, feeling unworthy after mistakes, fear and insecurity, having no one to turn to, wanting God to feel close",
+      "cautions": "Does not promise that outward danger will vanish, and does not replace practical help and support from people. The refuge here is spiritual presence; it should not be used to dismiss someone's need for real-world protection.",
+      "tags": [
+        "grace",
+        "fear",
+        "helplessness",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1426.BDU3",
+      "from": "sg.1426.BDU3",
+      "to": "sg.1426.M3YB",
+      "original": "ਤਨੁ ਧਨੁ ਜਿਹ ਤੋ ਕਉ ਦੀਓ ਤਾਂ ਸਿਉ ਨੇਹੁ ਨ ਕੀਨ ॥",
+      "reading": "Guru Tegh Bahadur Ji tells the mind that it never loved the One who gave it body and wealth. Calling the person bavra, heedless, he asks why they now waver in helpless misery (deen). One reading: when hardship comes, the person who forgot the Giver in good times is left shaken without an inner anchor. The salok links remembrance in good times with steadiness in hard ones.",
+      "concerns": "feeling shaken in a crisis, forgetting gratitude when things were good, turning to God only in trouble, panic when circumstances change",
+      "cautions": "Not a claim that hardship is punishment for ingratitude, and not a reason to blame someone who is struggling. It invites reflection on one's own relationship with the Giver.",
+      "tags": [
+        "helplessness",
+        "devotion",
+        "self-reflection",
+        "wealth"
+      ]
+    },
+    {
+      "witness": "sg.1426.695N",
+      "from": "sg.1426.695N",
+      "to": "sg.1426.25VM",
+      "original": "ਤਨੁ ਧਨੁ ਸੰਪੈ ਸੁਖ ਦੀਓ ਅਰੁ ਜਿਹ ਨੀਕੇ ਧਾਮ ॥",
+      "reading": "Guru Tegh Bahadur Ji lists the gifts a person has received: body, wealth, possessions, comfort and fine dwellings. Addressing the mind, he asks why it does not remember Raam, the all-pervading Lord who gave all of these. The salok turns the ordinary comforts of life into a reason for remembrance and gratitude rather than forgetfulness.",
+      "concerns": "gratitude for comforts, a comfortable life that feels spiritually empty, taking blessings for granted, enjoying success without forgetting its source",
+      "cautions": "Does not condemn comfort, homes or wealth, nor promise them as a reward for devotion. The point is remembering the Giver, not rejecting the gifts.",
+      "tags": [
+        "wealth",
+        "grace",
+        "naam",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.1426.DX06",
+      "from": "sg.1426.DX06",
+      "to": "sg.1426.ZSH9",
+      "original": "ਸਭ ਸੁਖ ਦਾਤਾ ਰਾਮੁ ਹੈ ਦੂਸਰ ਨਾਹਿਨ ਕੋਇ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that Raam alone is the giver of every comfort and joy; there is no second. Addressing the mind, he says that through remembering that One, gat, spiritual release or the highest state, is attained. The salok names the Divine as the single source of well-being and remembrance as the way toward it.",
+      "concerns": "looking for happiness in many places, relying on people or things for peace, what brings lasting peace, meaning of gat or liberation",
+      "cautions": "Does not dismiss doctors, friends or practical help as useless; it speaks of the ultimate source of comfort. Not a promise of particular worldly outcomes from prayer.",
+      "tags": [
+        "naam",
+        "grace",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.1427.0RWM",
+      "from": "sg.1427.3DMV",
+      "to": "sg.1427.0RWM",
+      "original": "ਕਹੁ ਨਾਨਕ ਸੁਨੁ ਰੇ ਮਨਾ ਅਉਧ ਘਟਤ ਹੈ ਨੀਤ ॥੧੦॥",
+      "reading": "Guru Tegh Bahadur Ji calls the listener friend and urges meditation on the One through whose remembrance gat, liberation, is reached. Addressing the mind, he adds that the span of life is shrinking every day. The salok pairs the warm tone of friendship with a steady reminder that each day spent is one less to spend.",
+      "concerns": "making time count, a daily reminder of mortality, procrastination, wanting to begin a spiritual practice, time slipping by",
+      "cautions": "Meant as encouragement, not to induce anxiety about death. Not to be used to frighten someone who is ill or grieving with talk of time running out.",
+      "tags": [
+        "time",
+        "impermanence",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1427.D2JK",
+      "from": "sg.1427.MXRP",
+      "to": "sg.1427.D2JK",
+      "original": "ਜਿਹ ਤੇ ਉਪਜਿਓ ਨਾਨਕਾ ਲੀਨ ਤਾਹਿ ਮੈ ਮਾਨੁ ॥੧੧॥",
+      "reading": "Guru Tegh Bahadur Ji addresses the clever and wise listener: know that this body is put together from the five elements. In one reading, the body dissolves back into the elements it came from; in another, the person merges back into the One from whom they arose. Either way the salok asks the mind to hold the body lightly and remember its origin and return.",
+      "concerns": "pride in appearance or intelligence, thinking about what happens after death, accepting mortality, attachment to the body, where we come from",
+      "cautions": "Does not devalue the body or discourage caring for health. It speaks of origin and return in spiritual terms, not as a detailed doctrine of the afterlife to argue over.",
+      "tags": [
+        "body",
+        "impermanence",
+        "humility"
+      ]
+    },
+    {
+      "witness": "sg.1427.38UE",
+      "from": "sg.1427.38UE",
+      "to": "sg.1427.NY49",
+      "original": "ਘਟ ਘਟ ਮੈ ਹਰਿ ਜੂ ਬਸੈ ਸੰਤਨ ਕਹਿਓ ਪੁਕਾਰਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji says the saints have proclaimed aloud that Hari dwells in every heart. Addressing the mind, he urges meditation on that indwelling One, and with it the crossing of bhau nidhi, the fearsome ocean of worldly existence. The salok joins an inward truth, the Divine in everyone, to a practice, remembrance, and to the image of safe passage across rough water.",
+      "concerns": "seeing God in everyone, respect for all people, feeling overwhelmed by life, getting through hard times, where God is found",
+      "cautions": "Does not say outward troubles will disappear; the ocean image is spiritual. Recognizing the Divine in every heart calls for respect, and is not an excuse to tolerate abuse.",
+      "tags": [
+        "naam",
+        "devotion",
+        "fear"
+      ]
+    },
+    {
+      "witness": "sg.1427.MFZW",
+      "from": "sg.1427.MFZW",
+      "to": "sg.1427.2H36",
+      "original": "ਸੁਖੁ ਦੁਖੁ ਜਿਹ ਪਰਸੈ ਨਹੀ ਲੋਭੁ ਮੋਹੁ ਅਭਿਮਾਨੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji describes a person whom pleasure and pain do not grip, and who is untouched by greed (lobh), attachment (moh) and pride (abhimaan). Addressing the mind, he says such a person is a living image of Bhagvan. The salok begins a run of portraits of the liberated and wise, presenting inner freedom from these pulls as the sign of the Divine in a human life.",
+      "concerns": "staying steady through ups and downs, letting go of greed and ego, what a spiritually mature person looks like, emotional balance",
+      "cautions": "Does not say a spiritual person feels nothing or should suppress emotions; it describes not being ruled by them. Not a standard for judging others as unspiritual.",
+      "tags": [
+        "equanimity",
+        "greed",
+        "attachment",
+        "pride",
+        "sorrow-and-joy"
+      ]
+    },
+    {
+      "witness": "sg.1427.R074",
+      "from": "sg.1427.R074",
+      "to": "sg.1427.D6BL",
+      "original": "ਉਸਤਤਿ ਨਿੰਦਿਆ ਨਾਹਿ ਜਿਹਿ ਕੰਚਨ ਲੋਹ ਸਮਾਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji describes a person on whom praise and slander have no hold, and who regards gold and iron as the same. Addressing the mind, he says to know such a person as mukt, liberated. The gold and iron image captures inner freedom from valuing things and people by price or status, and from being moved by others' opinions.",
+      "concerns": "being criticized or gossiped about, needing approval, being hurt by praise or blame, obsession with money and status, worry about reputation",
+      "cautions": "Not advice to ignore fair feedback or to be careless with money and responsibilities. Equanimity here is inner steadiness, not indifference toward people.",
+      "tags": [
+        "equanimity",
+        "speech",
+        "wealth",
+        "pride"
+      ]
+    },
+    {
+      "witness": "sg.1427.9YAA",
+      "from": "sg.1427.9YAA",
+      "to": "sg.1427.XP4Z",
+      "original": "ਹਰਖੁ ਸੋਗੁ ਜਾ ਕੈ ਨਹੀ ਬੈਰੀ ਮੀਤ ਸਮਾਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji describes a person who is not carried off by elation (harakh) or grief (sog), and who regards enemy and friend alike. Addressing the mind, he says to recognize such a person as mukt, liberated. The salok continues the portrait of inner freedom: a steadiness that does not swing with events and does not divide people into those to love and those to hate.",
+      "concerns": "moods swinging with circumstances, holding grudges, dealing with rivals or enemies, staying balanced through good and bad news, treating people fairly",
+      "cautions": "Does not forbid grieving or rejoicing, and does not say a grieving person is spiritually lacking. Seeing enemy and friend alike is not a demand to stay close to someone who causes harm.",
+      "tags": [
+        "equanimity",
+        "sorrow-and-joy",
+        "friendship",
+        "forgiveness"
+      ]
+    },
+    {
+      "witness": "sg.1427.NB48",
+      "from": "sg.1427.NB48",
+      "to": "sg.1427.5GVA",
+      "original": "ਭੈ ਕਾਹੂ ਕਉ ਦੇਤ ਨਹਿ ਨਹਿ ਭੈ ਮਾਨਤ ਆਨ ॥",
+      "reading": "Guru Tegh Bahadur Ji describes a person who puts fear into no one and who also fears no one else. Addressing the mind, he says such a person should be called giani, one with true spiritual understanding. The salok pairs two freedoms, refusing to intimidate and refusing to be intimidated, so that wisdom shows itself as fearless gentleness rather than learning or status.",
+      "concerns": "being intimidated or bullied, fear of authority, not wanting to dominate others, courage with kindness, fear of being judged, standing firm without aggression",
+      "cautions": "Does not ask anyone to ignore real danger or stay in an unsafe situation. Fearlessness here is inner and paired with non-harm; it does not justify aggression or recklessness.",
+      "tags": [
+        "fear",
+        "courage",
+        "humility",
+        "strength"
+      ]
+    },
+    {
+      "witness": "sg.1427.9GBG",
+      "from": "sg.1427.9GBG",
+      "to": "sg.1427.M1K9",
+      "original": "ਜਿਹਿ ਬਿਖਿਆ ਸਗਲੀ ਤਜੀ ਲੀਓ ਭੇਖ ਬੈਰਾਗ ॥",
+      "reading": "Guru Tegh Bahadur Ji speaks of one who has given up all bikhia, the poisonous pull of maya and its vices, and has taken on the garb of bairaag, detachment. Addressing the mind, he calls such a person blessed with good fortune. One reading, consistent with Gurbani's wider critique of outward guises, takes this garb as inner: a life clothed in detachment from vice, not an ascetic costume or leaving the household.",
+      "concerns": "giving up harmful habits, wanting a simpler life, meaning of detachment in Sikhi, letting go of greed and lust, feeling blessed after change",
+      "cautions": "Does not endorse renunciate robes, monastic withdrawal or abandoning family. Good fortune here is spiritual, not a promise of worldly luck.",
+      "tags": [
+        "maya",
+        "attachment",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1427.DFPD",
+      "from": "sg.1427.DFPD",
+      "to": "sg.1427.MHEJ",
+      "original": "ਜਿਹਿ ਮਾਇਆ ਮਮਤਾ ਤਜੀ ਸਭ ਤੇ ਭਇਓ ਉਦਾਸੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji speaks of one who has let go of maya and mamta, the sense of mine-ness and possessiveness, and has become inwardly detached from everything. Addressing the mind, he says Brahm, the Divine, makes its home in that heart. The salok presents letting go of possessiveness as making room within for the Divine.",
+      "concerns": "possessiveness, clinging to people or things, making space for spiritual life, letting go of control, materialism",
+      "cautions": "Detachment here is inner, not abandoning family, home or responsibilities. Does not say people who own property cannot be spiritual.",
+      "tags": [
+        "maya",
+        "attachment",
+        "equanimity"
+      ]
+    },
+    {
+      "witness": "sg.1427.3AVA",
+      "from": "sg.1427.3AVA",
+      "to": "sg.1427.Q6YC",
+      "original": "ਜਿਹਿ ਪ੍ਰਾਨੀ ਹਉਮੈ ਤਜੀ ਕਰਤਾ ਰਾਮੁ ਪਛਾਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji speaks of the person who has given up haumai, self-centred ego, and recognized Raam as the Creator, the real doer. Such a person, he says, is mukt, liberated, and he asks the mind to accept this as true. Letting go of ego and seeing the Creator behind all things are presented as one movement.",
+      "concerns": "ego getting in the way, needing to take credit, wanting to control everything, recognizing a higher power, humility in success",
+      "cautions": "Giving up ego does not mean low self-worth or self-hatred. Recognizing the Creator as doer is not a reason to stop taking responsibility for one's own actions.",
+      "tags": [
+        "haumai",
+        "humility",
+        "hukam",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1427.NZN1",
+      "from": "sg.1427.NZN1",
+      "to": "sg.1427.N87E",
+      "original": "ਭੈ ਨਾਸਨ ਦੁਰਮਤਿ ਹਰਨ ਕਲਿ ਮੈ ਹਰਿ ਕੋ ਨਾਮੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that in Kalyug, the present dark age, the Naam of Hari is what destroys fear and removes durmat, a distorted and ill-directed mind. Whoever meditates on it night and day finds their undertakings become fruitful. One reading takes fruitful in a spiritual sense: a life aligned with the Naam bears true fruit, whatever its outward results.",
+      "concerns": "anxiety and fear, negative or confused thinking, poor decisions, wanting a clear mind, living through troubled times, wanting life to bear fruit",
+      "cautions": "Not a promise of worldly success, wealth or that every plan will work. Not a substitute for medical or psychological care for anxiety.",
+      "tags": [
+        "naam",
+        "fear",
+        "strength"
+      ]
+    },
+    {
+      "witness": "sg.1427.6CJL",
+      "from": "sg.1427.6CJL",
+      "to": "sg.1427.LXHQ",
+      "original": "ਜਿਹਬਾ ਗੁਨ ਗੋਬਿੰਦ ਭਜਹੁ ਕਰਨ ਸੁਨਹੁ ਹਰਿ ਨਾਮੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji asks that the tongue sing the virtues of Gobind and the ears hear the Naam of Hari. Addressing the mind, he says one who does so does not fall into the dwelling of Jam, the messenger of death. The salok enlists speech and hearing in remembrance, and uses the house of Jam as spiritual imagery for the bondage from which remembrance frees a person.",
+      "concerns": "using speech well, choosing what to listen to, kirtan and listening to Gurbani, filling the mind with better input, fear of death",
+      "cautions": "The house of Jam is spiritual imagery, not a literal threat. Does not exclude people who cannot sing or hear; the point is turning one's faculties toward the Divine.",
+      "tags": [
+        "speech",
+        "naam",
+        "death-imagery",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1427.2GC1",
+      "from": "sg.1427.UMC6",
+      "to": "sg.1427.2GC1",
+      "original": "ਕਹੁ ਨਾਨਕ ਆਪਨ ਤਰੈ ਅਉਰਨ ਲੇਤ ਉਧਾਰ ॥੨੨॥",
+      "reading": "Guru Tegh Bahadur Ji speaks of the person who gives up mamta (possessiveness), greed, attachment and ahankar (ego-pride). Such a person, he says, crosses over the world-ocean and also carries others across. The salok shows that inner freedom is not private: one released from these pulls becomes a help and example to others.",
+      "concerns": "being a good influence, helping others through example, letting go of greed and ego, leading with humility, parenting by example",
+      "cautions": "Does not set anyone up as a saviour figure or make anyone responsible for others' spiritual lives. The emphasis is on one's own inner work first.",
+      "tags": [
+        "greed",
+        "attachment",
+        "pride",
+        "service"
+      ]
+    },
+    {
+      "witness": "sg.1427.V0DJ",
+      "from": "sg.1427.V0DJ",
+      "to": "sg.1427.JTHD",
+      "original": "ਜਿਉ ਸੁਪਨਾ ਅਰੁ ਪੇਖਨਾ ਐਸੇ ਜਗ ਕਉ ਜਾਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji asks the listener to see the world like a dream and a passing show. Nothing in it is lasting, he says, apart from Bhagvan. The dream image does not deny that experiences happen, but points to how quickly they pass and how little they hold compared to the eternal One.",
+      "concerns": "clinging to how things are, life feeling unreal, nothing seems to last, perspective on worldly troubles, chasing appearances",
+      "cautions": "Does not say people, suffering or responsibilities are illusions to ignore. Not a reason to dismiss someone's pain as unreal.",
+      "tags": [
+        "impermanence",
+        "maya"
+      ]
+    },
+    {
+      "witness": "sg.1427.SVSB",
+      "from": "sg.1427.CKXJ",
+      "to": "sg.1427.SVSB",
+      "original": "ਕੋਟਨ ਮੈ ਨਾਨਕ ਕੋਊ ਨਾਰਾਇਨੁ ਜਿਹ ਚੀਤਿ ॥੨੪॥",
+      "reading": "Guru Tegh Bahadur Ji observes that night and day, for the sake of maya, a person keeps wavering and running about without rest. Among millions, he says, only a rare one keeps Narayan, the Divine, in their consciousness. The salok describes the restless chase after wealth and things, and how uncommon a settled, God-centred mind is.",
+      "concerns": "restlessness about money, constant financial worry, overwork, always chasing more, feeling unsettled, being one of few who put faith first",
+      "cautions": "Does not condemn earning a living or honest work. Saying such people are rare is a call to the self, not a reason to look down on others.",
+      "tags": [
+        "maya",
+        "wealth",
+        "greed",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1427.Q1DK",
+      "from": "sg.1427.Q1DK",
+      "to": "sg.1427.LS4E",
+      "original": "ਜੈਸੇ ਜਲ ਤੇ ਬੁਦਬੁਦਾ ਉਪਜੈ ਬਿਨਸੈ ਨੀਤ ॥",
+      "reading": "Guru Tegh Bahadur Ji compares the world to bubbles on water, forming and bursting all the time. In the same way, he tells his friend the listener, the creation has been made. The image captures both the beauty and the brevity of all forms: they rise from the water and return into it.",
+      "concerns": "everything changing, loss and endings, accepting impermanence, how short-lived things are, perspective on the brevity of life",
+      "cautions": "Not meant to make life seem meaningless or to hurry anyone through grief. The image speaks of transience, not worthlessness.",
+      "tags": [
+        "impermanence",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1427.MLRL",
+      "from": "sg.1427.MLRL",
+      "to": "sg.1427.UQ4N",
+      "original": "ਪ੍ਰਾਨੀ ਕਛੂ ਨ ਚੇਤਈ ਮਦਿ ਮਾਇਆ ਕੈ ਅੰਧੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says the person blinded by the intoxication of maya keeps nothing of the Divine in mind. Without remembrance of Hari, the noose of Jam, the messenger of death, falls on them. The image of drunkenness shows how material pursuit dulls awareness; the noose is spiritual imagery for a life left bound and unfree.",
+      "concerns": "being consumed by work or money, losing sight of what matters, intoxicated by success, too distracted for spiritual life",
+      "cautions": "The noose of Jam is spiritual imagery, not a prediction of anyone's death or a threat of punishment. Not to be used to frighten someone who is unwell.",
+      "tags": [
+        "maya",
+        "death-imagery",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1427.Q6AC",
+      "from": "sg.1427.Q6AC",
+      "to": "sg.1427.DXGR",
+      "original": "ਜਉ ਸੁਖ ਕਉ ਚਾਹੈ ਸਦਾ ਸਰਨਿ ਰਾਮ ਕੀ ਲੇਹ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that whoever longs for lasting peace should take the refuge of Raam. Addressing the mind, he adds that the human body is hard to obtain. The salok holds together the search for happiness and the preciousness of human life: this life is a rare opportunity, and peace is found in the Divine sanctuary.",
+      "concerns": "searching for happiness, wanting peace of mind, appreciating being alive, feeling potential is being wasted, finding refuge",
+      "cautions": "Not a promise that suffering will end or life will be easy. The preciousness of human life is a call to use it well, not grounds for guilt.",
+      "tags": [
+        "surrender",
+        "contentment",
+        "body",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1427.48JC",
+      "from": "sg.1427.48JC",
+      "to": "sg.1427.JBCJ",
+      "original": "ਮਾਇਆ ਕਾਰਨਿ ਧਾਵਹੀ ਮੂਰਖ ਲੋਗ ਅਜਾਨ ॥",
+      "reading": "Guru Tegh Bahadur Ji observes that foolish, unknowing people run here and there for the sake of maya. Without remembrance of Hari, he says, life simply runs out in vain. The salok contrasts restless running after wealth with a life anchored in remembrance.",
+      "concerns": "the rat race, chasing money, burnout, feeling life is being wasted, busy without purpose",
+      "cautions": "Does not condemn hard work or providing for a family. Foolish names heedlessness, not a label to throw at others.",
+      "tags": [
+        "maya",
+        "wealth",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1428.A1T0",
+      "from": "sg.1427.320R",
+      "to": "sg.1428.A1T0",
+      "original": "ਹਰਿ ਜਨ ਹਰਿ ਅੰਤਰੁ ਨਹੀ ਨਾਨਕ ਸਾਚੀ ਮਾਨੁ ॥੨੯॥",
+      "reading": "Guru Tegh Bahadur Ji says that the person who meditates night and day should be known as a form of Raam. Between Hari and the devotee of Hari there is no difference, he says, asking that this be accepted as true. The salok describes how complete remembrance draws a person so close that their life reflects the Divine.",
+      "concerns": "what a true devotee is, closeness to God, being transformed by practice, honouring spiritual people",
+      "cautions": "Does not make any living person an object of worship or a figure beyond question. Not a claim anyone should make about themselves.",
+      "tags": [
+        "devotion",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1428.WZY5",
+      "from": "sg.1428.WZY5",
+      "to": "sg.1428.8UJJ",
+      "original": "ਮਨੁ ਮਾਇਆ ਮੈ ਫਧਿ ਰਹਿਓ ਬਿਸਰਿਓ ਗੋਬਿੰਦ ਨਾਮੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says the mind is caught fast in maya and has forgotten the Naam of Gobind. Without remembrance of Hari, he asks, what use is such a life? The image is of being snared, and the question is a call to examine what one's life is for.",
+      "concerns": "feeling trapped by material concerns, purpose of life, losing spiritual focus, too busy for God",
+      "cautions": "Does not say any person's life is useless. It is a rhetorical question to one's own mind, not a judgment on people who are struggling or depressed.",
+      "tags": [
+        "maya",
+        "naam",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1428.392V",
+      "from": "sg.1428.392V",
+      "to": "sg.1428.2UU0",
+      "original": "ਪ੍ਰਾਨੀ ਰਾਮੁ ਨ ਚੇਤਈ ਮਦਿ ਮਾਇਆ ਕੈ ਅੰਧੁ ॥",
+      "reading": "Closely echoing an earlier salok in the sequence, Guru Tegh Bahadur Ji says that the person blinded by the intoxication of maya does not remember Raam. Without meditation on Hari, the noose of Jam, death's messenger, falls on them. The repetition presses the warning home: intoxication with things leaves a person unaware of the Divine and spiritually bound.",
+      "concerns": "repetition as emphasis in Gurbani, wealth making one forget God, being blinded by success or greed",
+      "cautions": "The noose is spiritual imagery for bondage, not a threat or literal prediction about anyone.",
+      "tags": [
+        "maya",
+        "death-imagery",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1428.GP1L",
+      "from": "sg.1428.GP1L",
+      "to": "sg.1428.4GEC",
+      "original": "ਸੁਖ ਮੈ ਬਹੁ ਸੰਗੀ ਭਏ ਦੁਖ ਮੈ ਸੰਗਿ ਨ ਕੋਇ ॥",
+      "reading": "Guru Tegh Bahadur Ji observes that in happy times many people gather as companions, but in suffering no one stays alongside. Addressing the mind, he urges remembrance of Hari, who will be the helper at the end. The salok speaks honestly about fair-weather companionship and points to the One who does not leave.",
+      "concerns": "friends disappearing in hard times, feeling abandoned, fair-weather friends, loneliness in suffering, who to rely on",
+      "cautions": "Does not say all friends are false or that people cannot be trusted. Not a reason to withdraw from relationships or refuse human support.",
+      "tags": [
+        "friendship",
+        "sorrow-and-joy",
+        "devotion",
+        "helplessness",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1428.FGBT",
+      "from": "sg.1428.EPRD",
+      "to": "sg.1428.FGBT",
+      "original": "ਕਹੁ ਨਾਨਕ ਹਰਿ ਭਜੁ ਮਨਾ ਨਿਰਭੈ ਪਾਵਹਿ ਬਾਸੁ ॥੩੩॥",
+      "reading": "Guru Tegh Bahadur Ji says the soul has wandered birth after birth, and the dread of Jam, death's messenger, has never left it. Addressing the mind, he urges remembrance of Hari, through which one comes to dwell in fearlessness, with the Fearless One. The salok answers a deep, long-standing fear not with reassurance about circumstances but with a place to live.",
+      "concerns": "fear of death, deep-rooted anxiety, wanting inner peace, fear that will not go away, meaning of nirbhau or fearlessness",
+      "cautions": "Not a substitute for care for anxiety. The imagery of death and repeated births is spiritual and should not be used to frighten anyone.",
+      "tags": [
+        "fear-of-death",
+        "death-imagery",
+        "naam",
+        "courage"
+      ]
+    },
+    {
+      "witness": "sg.1428.09RX",
+      "from": "sg.1428.09RX",
+      "to": "sg.1428.81YR",
+      "original": "ਜਤਨ ਬਹੁਤੁ ਮੈ ਕਰਿ ਰਹਿਓ ਮਿਟਿਓ ਨ ਮਨ ਕੋ ਮਾਨੁ ॥",
+      "reading": "Here Guru Tegh Bahadur Ji speaks in the first person: many efforts have been made, yet the pride of the mind has not gone. Caught in durmat, a misguided mind, he prays to Bhagvan to protect and save. The salok is a candid admission that ego is not removed by one's own effort alone, and it turns to grace.",
+      "concerns": "trying hard but failing to change, struggling with ego or pride, feeling stuck in bad habits, needing help beyond oneself, praying for help",
+      "cautions": "Does not say effort is useless, only that effort alone is not enough without grace. Not a reason for despair or self-condemnation.",
+      "tags": [
+        "haumai",
+        "pride",
+        "grace",
+        "surrender",
+        "humility"
+      ]
+    },
+    {
+      "witness": "sg.1428.CCE4",
+      "from": "sg.1428.CCE4",
+      "to": "sg.1428.KWV5",
+      "original": "ਬਾਲ ਜੁਆਨੀ ਅਰੁ ਬਿਰਧਿ ਫੁਨਿ ਤੀਨਿ ਅਵਸਥਾ ਜਾਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji names the three stages of life: childhood, youth and old age. Without remembrance of Hari, he says, all of them should be understood as passing in vain. The salok invites seeing every stage of life, not only the later years, as the time for remembrance.",
+      "concerns": "stages of life, teaching children about faith, spiritual life while young, reflecting on the phases of one's life",
+      "cautions": "Not a claim that a child's or young person's life is wasted. Does not say it is ever too late to begin.",
+      "tags": [
+        "time",
+        "old-age",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1428.C987",
+      "from": "sg.1428.4XF6",
+      "to": "sg.1428.C987",
+      "original": "ਨਾਨਕ ਸਮਿਓ ਰਮਿ ਗਇਓ ਅਬ ਕਿਉ ਰੋਵਤ ਅੰਧ ॥੩੬॥",
+      "reading": "Guru Tegh Bahadur Ji says that what ought to have been done was not done, because the person was caught in the snare of greed. Now the time has gone by, so why weep, blind one? The blindness is spiritual, and the sharp question pushes the listener to act while time remains rather than mourn the chance later.",
+      "concerns": "regret over missed chances, greed costing what matters, wishing one had acted sooner, procrastination",
+      "cautions": "Not to be used against someone mourning a loss or past mistakes. Blind is a spiritual metaphor, not a comment on disability. The aim is to act now, not to shame.",
+      "tags": [
+        "greed",
+        "time",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1428.YQ3X",
+      "from": "sg.1428.3X2Q",
+      "to": "sg.1428.YQ3X",
+      "original": "ਨਾਨਕ ਮੂਰਤਿ ਚਿਤ੍ਰ ਜਿਉ ਛਾਡਿਤ ਨਾਹਿਨ ਭੀਤਿ ॥੩੭॥",
+      "reading": "Guru Tegh Bahadur Ji tells his friend the listener that the mind is so absorbed in maya it cannot get out. It is like a figure painted on a wall, which cannot leave the wall it is painted on. The image shows how deeply the mind can be fixed to material attachment, as if it were part of the surface itself.",
+      "concerns": "feeling unable to change, deep attachment, habits that will not let go, stuck in materialism",
+      "cautions": "Describes how hard detachment is, not that change is impossible. Not a verdict of hopelessness on any person.",
+      "tags": [
+        "maya",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.1428.08CU",
+      "from": "sg.1428.08CU",
+      "to": "sg.1428.RZPN",
+      "original": "ਨਰ ਚਾਹਤ ਕਛੁ ਅਉਰ ਅਉਰੈ ਕੀ ਅਉਰੈ ਭਈ ॥",
+      "reading": "Guru Tegh Bahadur Ji observes that a person wants one thing, and something else entirely comes about. While they keep scheming to deceive and cheat others, the noose falls round their own neck. One reading takes the noose as death arriving while the person is still plotting; another as being caught in one's own schemes. Both show how plans built on deceit miss what is real.",
+      "concerns": "plans not working out, life not going as expected, temptation to cheat or manipulate, dishonesty in business, scheming",
+      "cautions": "Not a curse or a promise that anyone will be punished. Plans going wrong is not proof that someone was deceitful.",
+      "tags": [
+        "honest-living",
+        "hukam",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1428.CBAN",
+      "from": "sg.1428.MDUA",
+      "to": "sg.1428.CBAN",
+      "original": "ਕਹੁ ਨਾਨਕ ਸੁਨਿ ਰੇ ਮਨਾ ਹਰਿ ਭਾਵੈ ਸੋ ਹੋਇ ॥੩੯॥",
+      "reading": "Guru Tegh Bahadur Ji notes that people make many efforts to secure happiness and none to bring sorrow, yet sorrow still comes. Addressing the mind, he says that whatever pleases Hari is what happens. The salok speaks of Hukam, the Divine order, and the limits of human control, inviting acceptance rather than anxious grasping.",
+      "concerns": "things not going to plan, trying to control outcomes, accepting what happens, why suffering comes, learning to let go",
+      "cautions": "Does not say suffering is deserved, or that one should stop trying to improve things. Not a reason to accept injustice or abuse passively.",
+      "tags": [
+        "hukam",
+        "surrender",
+        "sorrow-and-joy"
+      ]
+    },
+    {
+      "witness": "sg.1428.NHPV",
+      "from": "sg.1428.NHPV",
+      "to": "sg.1428.ATWR",
+      "original": "ਜਗਤੁ ਭਿਖਾਰੀ ਫਿਰਤੁ ਹੈ ਸਭ ਕੋ ਦਾਤਾ ਰਾਮੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji pictures the whole world going about as a beggar, while Raam is the giver to all. Addressing the mind, he urges remembrance of that One, through which one's tasks are brought to completion. The salok places every human need before a single generous Giver.",
+      "concerns": "asking for help, feeling needy, depending on others, praying for one's needs, humility in asking",
+      "cautions": "Not a guarantee that every wish will be granted. One reading takes completion as the fulfilment of life's true purpose rather than worldly success.",
+      "tags": [
+        "grace",
+        "humility",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1428.R5K9",
+      "from": "sg.1428.R5K9",
+      "to": "sg.1428.R2PA",
+      "original": "ਝੂਠੈ ਮਾਨੁ ਕਹਾ ਕਰੈ ਜਗੁ ਸੁਪਨੇ ਜਿਉ ਜਾਨੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji asks why anyone takes pride in what is false, in the sense of passing, and asks the listener to see the world as a dream. None of this is truly yours, he declares. The salok cuts at pride rooted in possessions and status.",
+      "concerns": "pride in possessions or status, showing off, feeling superior, ownership and letting go",
+      "cautions": "Does not permit neglecting what one is responsible for. Does not say people or their pain are unreal.",
+      "tags": [
+        "pride",
+        "impermanence",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.1428.NJ31",
+      "from": "sg.1428.NJ31",
+      "to": "sg.1428.X9DF",
+      "original": "ਗਰਬੁ ਕਰਤੁ ਹੈ ਦੇਹ ਕੋ ਬਿਨਸੈ ਛਿਨ ਮੈ ਮੀਤ ॥",
+      "reading": "Guru Tegh Bahadur Ji tells his friend the listener that people take pride in the body, which can perish in an instant. But the person who has spoken the praise of Hari has, he says, won the world. The salok sets the fragility of physical pride against the lasting victory of devotion.",
+      "concerns": "vanity about looks or fitness, body image, pride in physical strength, what real success is",
+      "cautions": "Does not discourage caring for health or the body. Winning the world is spiritual, not a promise of fame or power.",
+      "tags": [
+        "body",
+        "pride",
+        "impermanence",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1428.3GKJ",
+      "from": "sg.1428.3GKJ",
+      "to": "sg.1428.11UU",
+      "original": "ਜਿਹ ਘਟਿ ਸਿਮਰਨੁ ਰਾਮ ਕੋ ਸੋ ਨਰੁ ਮੁਕਤਾ ਜਾਨੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that the person in whose heart the simran, remembrance, of Raam lives should be known as liberated. Between such a person and Hari there is no difference, he says; accept this as true. The salok echoes an earlier one in the sequence and stresses the inward heart over outward signs.",
+      "concerns": "what liberation means, inner remembrance, closeness to God, spirituality in everyday life",
+      "cautions": "Not a claim anyone should make about themselves, and not a basis for deifying living people.",
+      "tags": [
+        "naam",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1428.RV93",
+      "from": "sg.1428.RV93",
+      "to": "sg.1428.U4R6",
+      "original": "ਏਕ ਭਗਤਿ ਭਗਵਾਨ ਜਿਹ ਪ੍ਰਾਨੀ ਕੈ ਨਾਹਿ ਮਨਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that a person whose mind holds no devotion to the One Bhagvan should regard their body as like that of a pig or a dog. The harsh comparison, drawn from images of the time, is a rebuke meant to jolt the mind: without devotion, human life loses what sets it apart.",
+      "concerns": "meaning of harsh images in Gurbani, what makes human life distinct, life without devotion",
+      "cautions": "Not to be used to insult or dehumanize anyone, including non-believers. The next salok uses the dog positively, so the image concerns heedlessness, not human worth.",
+      "tags": [
+        "devotion",
+        "body",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1428.VH7H",
+      "from": "sg.1428.VH7H",
+      "to": "sg.1428.UT9M",
+      "original": "ਸੁਆਮੀ ਕੋ ਗ੍ਰਿਹੁ ਜਿਉ ਸਦਾ ਸੁਆਨ ਤਜਤ ਨਹੀ ਨਿਤ ॥",
+      "reading": "Guru Tegh Bahadur Ji gives the image of a dog that never leaves its master's house. In just that way, he says, meditate on Hari with a single mind and one-pointed attention. The faithful dog becomes a picture of loyal, unwavering devotion.",
+      "concerns": "loyalty, staying committed to a practice, focus and consistency, meaning of the dog image",
+      "cautions": "Loyalty here is to the Divine, not a call to stay with an abusive person or employer. Single-minded focus does not mean neglecting duties.",
+      "tags": [
+        "devotion",
+        "patience",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1428.5FBT",
+      "from": "sg.1428.5FBT",
+      "to": "sg.1428.P9CD",
+      "original": "ਤੀਰਥ ਬਰਤ ਅਰੁ ਦਾਨ ਕਰਿ ਮਨ ਮੈ ਧਰੈ ਗੁਮਾਨੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that one who goes on pilgrimages, keeps fasts and gives charity but nurses pride in the mind gains nothing from it. It is like an elephant's bath: washed clean, it soon throws dust over itself again. The salok critiques ritual and good deeds done with ego.",
+      "concerns": "doing good deeds for show, pride in charity, religious rituals, hypocrisy, ego in volunteering",
+      "cautions": "Does not condemn charity or giving; the critique is of pride. Not a reason to stop doing good or to judge others' motives.",
+      "tags": [
+        "ritual-critique",
+        "pride",
+        "haumai",
+        "service"
+      ]
+    },
+    {
+      "witness": "sg.1428.NH6N",
+      "from": "sg.1428.NH6N",
+      "to": "sg.1428.PGFM",
+      "original": "ਸਿਰੁ ਕੰਪਿਓ ਪਗ ਡਗਮਗੇ ਨੈਨ ਜੋਤਿ ਤੇ ਹੀਨ ॥",
+      "reading": "Guru Tegh Bahadur Ji paints old age bluntly: the head shakes, the feet stagger, and the eyes lose their light. Even in this state, he says, the person has not become absorbed in the sweet essence of Hari. The salok uses the visible signs of aging as a call to turn inward while one still can.",
+      "concerns": "aging body, frailty in old age, caring for elderly parents, spiritual life in later years",
+      "cautions": "Not a mockery of the elderly or disabled. Does not say older people are spiritually lost; it urges turning toward the Divine at any stage.",
+      "tags": [
+        "old-age",
+        "body",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1429.UEBN",
+      "from": "sg.1429.UEBN",
+      "to": "sg.1429.7YTR",
+      "original": "ਨਿਜ ਕਰਿ ਦੇਖਿਓ ਜਗਤੁ ਮੈ ਕੋ ਕਾਹੂ ਕੋ ਨਾਹਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji says he has tried the world by treating it as his own, and found that no one truly belongs to anyone. Only devotion to Hari is steady, he says; keep that in the mind. One reading hears this as a lesson drawn from lived experience rather than a cynical rule about people.",
+      "concerns": "disappointment in people, relationships not lasting, feeling let down by family or friends, what is lasting",
+      "cautions": "Does not say love or relationships are worthless or that people should not be trusted. Not a reason to cut off family.",
+      "tags": [
+        "attachment",
+        "family",
+        "friendship",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1429.CHVQ",
+      "from": "sg.1429.BS92",
+      "to": "sg.1429.CHVQ",
+      "original": "ਕਹਿ ਨਾਨਕ ਥਿਰੁ ਨਾ ਰਹੈ ਜਿਉ ਬਾਲੂ ਕੀ ਭੀਤਿ ॥੪੯॥",
+      "reading": "Guru Tegh Bahadur Ji tells his friend the listener to understand that the whole made world is false, in the sense of passing. It does not stay firm, he says, like a wall made of sand. The image shows how worldly structures and plans wear away.",
+      "concerns": "plans collapsing, instability, things that were built not lasting, insecurity about the future",
+      "cautions": "False here means transient, not that people or suffering do not matter. Not an argument against building a life.",
+      "tags": [
+        "impermanence",
+        "maya"
+      ]
+    },
+    {
+      "witness": "sg.1429.2G6B",
+      "from": "sg.1429.2G6B",
+      "to": "sg.1429.MSFT",
+      "original": "ਰਾਮੁ ਗਇਓ ਰਾਵਨੁ ਗਇਓ ਜਾ ਕਉ ਬਹੁ ਪਰਵਾਰੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji recalls that Raam, the epic king, passed away, and so did Raavan with his great family. Nothing is permanent, he says; the world is like a dream. Even legendary figures, good or evil, with power and many kin, are subject to the same passing.",
+      "concerns": "even great people die, power and family do not prevent death, fame does not last, perspective on status",
+      "cautions": "Does not equate the virtue of Raam and Raavan; it speaks of shared mortality. Not to be used to downplay grief over a loved one.",
+      "tags": [
+        "impermanence",
+        "death-imagery",
+        "family"
+      ]
+    },
+    {
+      "witness": "sg.1429.KYJQ",
+      "from": "sg.1429.KYJQ",
+      "to": "sg.1429.FKND",
+      "original": "ਚਿੰਤਾ ਤਾ ਕੀ ਕੀਜੀਐ ਜੋ ਅਨਹੋਨੀ ਹੋਇ ॥",
+      "reading": "Guru Tegh Bahadur Ji reflects on worry. In one reading, worry fits only what would never normally happen; since passing away is simply the way of the world and nothing stays fixed, anxiety over it is misplaced. Another reading hears it as people growing anxious at the unexpected, while the world's way is that nothing is stable. Either way it sets worry against the steady fact of change.",
+      "concerns": "worry and anxiety, fear of change, anxious about the future, accepting mortality, overthinking",
+      "cautions": "Does not dismiss grief or tell a grieving person not to feel. Not a substitute for care for anxiety. It invites perspective, not suppression.",
+      "tags": [
+        "impermanence",
+        "equanimity",
+        "fear",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1429.7C65",
+      "from": "sg.1429.7C65",
+      "to": "sg.1429.AAV4",
+      "original": "ਜੋ ਉਪਜਿਓ ਸੋ ਬਿਨਸਿ ਹੈ ਪਰੋ ਆਜੁ ਕੈ ਕਾਲਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that whatever has come into being will perish, today or tomorrow. So, he urges, sing the virtues of Hari and leave all janjaal, the tangles that bind the mind. The certainty of passing becomes the reason to let go of what entangles.",
+      "concerns": "simplifying life, letting go of distractions, mortality as motivation, feeling overcommitted and tangled up",
+      "cautions": "Does not ask anyone to abandon duties or family. Not to be used to frighten someone with talk of death.",
+      "tags": [
+        "impermanence",
+        "attachment",
+        "naam",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1429.31ZA",
+      "from": "sg.1429.31ZA",
+      "to": "sg.1429.PG76",
+      "original": "ਬਲੁ ਛੁਟਕਿਓ ਬੰਧਨ ਪਰੇ ਕਛੂ ਨ ਹੋਤ ਉਪਾਇ ॥",
+      "reading": "Marked as a dohra, this salok speaks in the first person: strength has gone, bonds have closed in, and no remedy works. Now, says Guru Tegh Bahadur Ji, Hari alone is the shelter; help, as You helped the elephant. This recalls the Puranic Gaj, an elephant seized in the water who called on God when its strength failed. One reading takes the bonds as those of maya; tradition also links the salok to the Guru's captivity.",
+      "concerns": "feeling powerless, at the end of one's strength, trapped in a situation, nothing working, praying in desperation",
+      "cautions": "Does not promise rescue from every danger, and does not ask anyone to stop seeking practical help or safety.",
+      "tags": [
+        "helplessness",
+        "surrender",
+        "grace",
+        "strength"
+      ]
+    },
+    {
+      "witness": "sg.1429.6HHQ",
+      "from": "sg.1429.V024",
+      "to": "sg.1429.6HHQ",
+      "original": "ਨਾਨਕ ਸਭੁ ਕਿਛੁ ਤੁਮਰੈ ਹਾਥ ਮੈ ਤੁਮ ਹੀ ਹੋਤ ਸਹਾਇ ॥੫੪॥",
+      "reading": "Following directly on the previous salok, this one, attributed here to Guru Tegh Bahadur Ji, speaks from the other side: strength has come, the bonds have broken, and every means becomes possible. Everything rests in Your hands, it says; You alone are the helper. It answers helplessness with renewed strength credited wholly to the Divine.",
+      "concerns": "regaining strength after hardship, recovery, courage returning, gratitude after a crisis, confidence rooted in faith",
+      "cautions": "Not a promise that strength returns on a set timeline or as a reward one earns. Not a reason to abandon practical effort.",
+      "tags": [
+        "strength",
+        "courage",
+        "grace",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1429.01LW",
+      "from": "sg.1429.01LW",
+      "to": "sg.1429.60ZF",
+      "original": "ਸੰਗ ਸਖਾ ਸਭਿ ਤਜਿ ਗਏ ਕੋਊ ਨ ਨਿਬਹਿਓ ਸਾਥਿ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that companions and friends have all gone, and no one has stood by to the end. In this hardship, he says, the one support is Raghunath, the Lord. The salok speaks from abandonment and finds a support that does not depend on anyone staying.",
+      "concerns": "being abandoned by friends, loneliness in a crisis, betrayal, no one to lean on, faith in hard times",
+      "cautions": "Does not say people are untrustworthy or that human support should not be sought. Not a reason to isolate oneself.",
+      "tags": [
+        "friendship",
+        "helplessness",
+        "surrender",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1429.L63U",
+      "from": "sg.1429.L63U",
+      "to": "sg.1429.52FC",
+      "original": "ਨਾਮੁ ਰਹਿਓ ਸਾਧੂ ਰਹਿਓ ਰਹਿਓ ਗੁਰੁ ਗੋਬਿੰਦੁ ॥",
+      "reading": "Guru Tegh Bahadur Ji says that the Naam remains, the saintly ones remain, and Gur Gobind, the Guru and the Divine, remains. The second line has two readings: how rare in this world are those who have truly meditated on the Guru's mantra; or, whoever has meditated on the Guru's teaching also endures. Either way, amid all that passes, the Naam and those joined to it last.",
+      "concerns": "what lasts after we are gone, legacy, finding something permanent, meaning of the Guru's mantra",
+      "cautions": "Not a claim that any formula works like magic. Does not say those who do not chant are condemned.",
+      "tags": [
+        "naam",
+        "guru",
+        "sangat",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1429.1RTH",
+      "from": "sg.1429.1RTH",
+      "to": "sg.1429.ATZ1",
+      "original": "ਰਾਮ ਨਾਮੁ ਉਰ ਮੈ ਗਹਿਓ ਜਾ ਕੈ ਸਮ ਨਹੀ ਕੋਇ ॥",
+      "reading": "Guru Tegh Bahadur Ji closes the sequence by saying the Naam of Raam has been held fast in the heart, and nothing equals it. Through its remembrance, he says, hardship is removed and Your darshan, the vision of the Divine, is received. After many reminders of what passes, the final salok rests in what has been found.",
+      "concerns": "peace after hardship, finding refuge in prayer, meaning of darshan, what faith gives",
+      "cautions": "Not a guarantee that troubles will vanish; one reading takes the ending of hardship as inner. Not a substitute for practical help.",
+      "tags": [
+        "naam",
+        "grace",
+        "devotion"
+      ]
+    }
+  ]
+}

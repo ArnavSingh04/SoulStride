@@ -10,6 +10,7 @@ import {checkVocabulary,observation,personalReading} from './guide-v2/observatio
 import {authorName} from '../sources/titles';
 import {inspectAlternative,judgement,reviewInstructions,stepsFor,type Review} from './guide-v2/review';
 import type {GuideReply,Locale} from '../shared/v1';
+import type {V3Provider} from './guide-v3/pipeline';
 
 export const providerIssues=['truncated','filtered','unexpected_stop','missing_tool','extra_tool',
   'invalid_shape','missing_answer','invalid_support','invalid_teaching','invalid_scope','missing_clarification','invalid_clarification','missing_personal_line','unexpected_personal_line',
@@ -21,6 +22,8 @@ export {judgement};
 type Verify=(req:Incoming,source:Reading,answer:GuideReply,signal:AbortSignal)=>Promise<Review>;
 export type Provider=((req:Incoming,source:Reading,signal:AbortSignal,generation?:Generation)=>Promise<Output>)&{
   embed?:Embed;verify?:Verify;route?:(plan:Plan,signal:AbortSignal)=>Promise<Routed>;
+  // Guide v3 calls, used only when the active index has schema 3.
+  v3?:V3Provider;
 };
 
 export function speaker(source:Context,lang:Locale){
@@ -458,6 +461,7 @@ export function bedrock():Provider {
     return completion(reply,req,source,!request.toolConfig);
   };
   provider.embed=titan(client);
+  provider.v3={converse:(input,signal)=>client.send(new ConverseCommand(input),{abortSignal:signal}),embed:provider.embed};
   provider.route=async(plan,signal)=>{
     const route=await client.send(new ConverseCommand(routePrompt(plan)),{abortSignal:signal});
     return readRoute(route);

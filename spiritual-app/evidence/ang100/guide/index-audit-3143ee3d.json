@@ -1,0 +1,499 @@
+{
+ "candidate": "3143ee3d93a8eddf24110faa6990ede6323b8d50991e377853ce5d3977f81c75",
+ "base": "64d2c71517df8302798d15eab3342dc68286b2eb6566e5afa0aa287594173ccd",
+ "verified": {
+  "revision": "3143ee3d93a8eddf24110faa6990ede6323b8d50991e377853ce5d3977f81c75",
+  "build": 2,
+  "model": "amazon.titan-embed-text-v2:0",
+  "rows": 60555,
+  "angs": 1430,
+  "groups": 5549,
+  "passages": 5550,
+  "vectors": 5731,
+  "schema": 3,
+  "readings": 4365,
+  "readingPassages": 889
+ },
+ "rollback": "ok",
+ "at": "2026-12-24T09:33:13.273Z",
+ "coverage": {
+  "summary": {
+   "passages": 5551,
+   "represented": 889,
+   "lines": 60555,
+   "covered": 7687,
+   "passageShare": 0.1602,
+   "lineShare": 0.1269
+  },
+  "regions": [
+   {
+    "region": "Japji, So Dar, So Purakh, Sohila (Angs 1-13)",
+    "passages": 54,
+    "represented": 54,
+    "lines": 587,
+    "covered": 587,
+    "missingPassages": 0,
+    "layers": {
+     "aid": 99,
+     "course": 58,
+     "focus": 29
+    }
+   },
+   {
+    "region": "Siree Raag (14-93)",
+    "passages": 215,
+    "represented": 215,
+    "lines": 3161,
+    "covered": 3161,
+    "missingPassages": 0,
+    "layers": {
+     "aid": 802,
+     "focus": 6
+    }
+   },
+   {
+    "region": "Maajh (94-150)",
+    "passages": 194,
+    "represented": 25,
+    "lines": 2517,
+    "covered": 295,
+    "missingPassages": 169,
+    "layers": {
+     "aid": 90,
+     "focus": 4
+    }
+   },
+   {
+    "region": "Gauri incl. Sukhmani (151-346)",
+    "passages": 916,
+    "represented": 218,
+    "lines": 9604,
+    "covered": 2029,
+    "missingPassages": 698,
+    "layers": {
+     "aid": 216,
+     "focus": 5
+    }
+   },
+   {
+    "region": "Aasaa incl. Asa ki Vaar (347-488)",
+    "passages": 450,
+    "represented": 85,
+    "lines": 6185,
+    "covered": 599,
+    "missingPassages": 365,
+    "layers": {
+     "aid": 3,
+     "focus": 6,
+     "note": 83
+    }
+   },
+   {
+    "region": "Gujri to Sorath (489-659)",
+    "passages": 703,
+    "represented": 4,
+    "lines": 6587,
+    "covered": 18,
+    "missingPassages": 699,
+    "layers": {
+     "aid": 2,
+     "focus": 2
+    }
+   },
+   {
+    "region": "Dhanasri to Bilaaval (660-858)",
+    "passages": 695,
+    "represented": 6,
+    "lines": 7872,
+    "covered": 86,
+    "missingPassages": 689,
+    "layers": {
+     "aid": 25
+    }
+   },
+   {
+    "region": "Gond to Maaroo (859-1106)",
+    "passages": 750,
+    "represented": 3,
+    "lines": 10966,
+    "covered": 220,
+    "missingPassages": 747,
+    "layers": {
+     "aid": 41,
+     "focus": 2
+    }
+   },
+   {
+    "region": "Tukhaari to Jaijavanti (1107-1352)",
+    "passages": 929,
+    "represented": 6,
+    "lines": 10279,
+    "covered": 40,
+    "missingPassages": 923,
+    "layers": {
+     "aid": 4,
+     "focus": 5
+    }
+   },
+   {
+    "region": "Saloks, Savaiye and closing (1353-1430)",
+    "passages": 645,
+    "represented": 273,
+    "lines": 2797,
+    "covered": 652,
+    "missingPassages": 372,
+    "layers": {
+     "aid": 14,
+     "focus": 5,
+     "note": 272
+    }
+   }
+  ]
+ },
+ "falseFriends": {
+  "summary": {
+   "probes": 8,
+   "rawTop5": 17,
+   "rerankedTop5": 0,
+   "tagged": {
+    "anger": 6,
+    "attachment": 37,
+    "body": 43,
+    "bride-imagery": 178,
+    "caste": 8,
+    "company": 8,
+    "composition:Anand Sahib": 41,
+    "composition:Asa ki Vaar": 83,
+    "composition:Japji Sahib": 115,
+    "composition:Kirtan Sohila": 25,
+    "composition:Raag Aasaa": 5,
+    "composition:Raag Bhairao": 1,
+    "composition:Raag Gauree": 2,
+    "composition:Raag Gujri": 1,
+    "composition:Raag Kaanraa": 1,
+    "composition:Raag Maajh": 89,
+    "composition:Raag Malaar": 5,
+    "composition:Raag Prabhaatee": 1,
+    "composition:Raag Raamkalee": 1,
+    "composition:Raag Saarang": 1,
+    "composition:Raag Sorath": 1,
+    "composition:Raagmala": 12,
+    "composition:Rehras Sahib (S.)": 55,
+    "composition:Salok Fareed Jee": 2,
+    "composition:Salok Mahalla 9": 57,
+    "composition:Salok Ninth Mehl": 3,
+    "composition:Saloks of Bhagat Kabir Ji": 85,
+    "composition:Saloks of Sheikh Farid Ji": 130,
+    "composition:Shabad Hazare": 30,
+    "composition:Siree Raag": 808,
+    "composition:Sukhmani Sahib": 219,
+    "contentment": 21,
+    "courage": 8,
+    "course": 58,
+    "creation": 12,
+    "death-imagery": 223,
+    "devotion": 100,
+    "devotional-separation": 71,
+    "diet": 6,
+    "equanimity": 11,
+    "family": 9,
+    "fear": 10,
+    "fear-of-death": 8,
+    "forgiveness": 4,
+    "friendship": 11,
+    "grace": 48,
+    "greed": 20,
+    "grief": 1,
+    "guru": 27,
+    "haumai": 34,
+    "helplessness": 16,
+    "honest-living": 17,
+    "hukam": 32,
+    "humility": 49,
+    "hypocrisy": 13,
+    "illness": 1,
+    "impermanence": 72,
+    "maya": 44,
+    "naam": 53,
+    "old-age": 15,
+    "patience": 9,
+    "pride": 45,
+    "purity": 10,
+    "retaliation": 2,
+    "ritual-critique": 32,
+    "sangat": 18,
+    "self-reflection": 75,
+    "sensitive": 17,
+    "service": 13,
+    "slander": 2,
+    "sorrow-and-joy": 16,
+    "speech": 16,
+    "strength": 8,
+    "surrender": 35,
+    "time": 42,
+    "truth": 20,
+    "wealth": 24,
+    "women": 2,
+    "wonder": 10
+   }
+  },
+  "probes": [
+   {
+    "probe": "my partner ended things with me and I feel lost",
+    "rawTop5FalseFriends": 0,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "aid:group.70K:17",
+      "score": 0.364,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1381.N9M7",
+      "score": 0.363,
+      "tags": []
+     },
+     {
+      "id": "aid:group.3RK:0",
+      "score": 0.352,
+      "tags": []
+     },
+     {
+      "id": "course:japji.salok",
+      "score": 0.346,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1429.31ZA",
+      "score": 0.337,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "missing my ex and checking their photos",
+    "rawTop5FalseFriends": 2,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "aid:group.8EC:4",
+      "score": 0.317,
+      "tags": []
+     },
+     {
+      "id": "aid:group.38V:2",
+      "score": 0.304,
+      "tags": []
+     },
+     {
+      "id": "aid:group.N1W:2",
+      "score": 0.297,
+      "tags": []
+     },
+     {
+      "id": "aid:group.FKC:3",
+      "score": 0.293,
+      "tags": []
+     },
+     {
+      "id": "aid:group.V9T:0",
+      "score": 0.289,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "my wife moved out and I am alone in the house",
+    "rawTop5FalseFriends": 1,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "aid:group.FKC:1",
+      "score": 0.38,
+      "tags": []
+     },
+     {
+      "id": "aid:group.P6Q:0",
+      "score": 0.359,
+      "tags": []
+     },
+     {
+      "id": "aid:group.AP1:2",
+      "score": 0.352,
+      "tags": []
+     },
+     {
+      "id": "aid:group.UN2:2",
+      "score": 0.339,
+      "tags": []
+     },
+     {
+      "id": "course:japji.16",
+      "score": 0.333,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "lonely after the divorce was finalised",
+    "rawTop5FalseFriends": 3,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "course:japji.salok",
+      "score": 0.331,
+      "tags": []
+     },
+     {
+      "id": "aid:group.E7F:2",
+      "score": 0.304,
+      "tags": []
+     },
+     {
+      "id": "aid:group.8SY:22",
+      "score": 0.298,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1381.N9M7",
+      "score": 0.297,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1383.SX5V",
+      "score": 0.294,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "my husband works overseas and I miss him every night",
+    "rawTop5FalseFriends": 3,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "aid:group.23C:0",
+      "score": 0.362,
+      "tags": []
+     },
+     {
+      "id": "aid:group.VD2:0",
+      "score": 0.36,
+      "tags": []
+     },
+     {
+      "id": "aid:group.6YU:0",
+      "score": 0.358,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1383.KR03",
+      "score": 0.343,
+      "tags": []
+     },
+     {
+      "id": "aid:group.70K:6",
+      "score": 0.328,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "heartbroken that the engagement was called off",
+    "rawTop5FalseFriends": 4,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "note:sg.1368.BPML",
+      "score": 0.373,
+      "tags": []
+     },
+     {
+      "id": "course:sohila.1",
+      "score": 0.329,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1381.B0MK",
+      "score": 0.318,
+      "tags": []
+     },
+     {
+      "id": "aid:group.AQF:1",
+      "score": 0.317,
+      "tags": []
+     },
+     {
+      "id": "focus:sg.1127.16AB",
+      "score": 0.315,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "longing for someone who stopped loving me",
+    "rawTop5FalseFriends": 3,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "aid:group.TUY:5",
+      "score": 0.388,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1366.SWE6",
+      "score": 0.36,
+      "tags": []
+     },
+     {
+      "id": "aid:group.W2T:1",
+      "score": 0.359,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1378.H2RB",
+      "score": 0.356,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1378.0XGS",
+      "score": 0.355,
+      "tags": []
+     }
+    ]
+   },
+   {
+    "probe": "the person I love does not reply any more",
+    "rawTop5FalseFriends": 1,
+    "rerankedTop5FalseFriends": 0,
+    "reranked": [
+     {
+      "id": "note:sg.1378.H2RB",
+      "score": 0.345,
+      "tags": []
+     },
+     {
+      "id": "aid:group.TUY:5",
+      "score": 0.343,
+      "tags": []
+     },
+     {
+      "id": "aid:group.JRW:1",
+      "score": 0.332,
+      "tags": []
+     },
+     {
+      "id": "aid:group.H0N:0",
+      "score": 0.328,
+      "tags": []
+     },
+     {
+      "id": "note:sg.1365.GS8X",
+      "score": 0.327,
+      "tags": []
+     }
+    ]
+   }
+  ]
+ }
+}
