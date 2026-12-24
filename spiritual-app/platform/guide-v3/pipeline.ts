@@ -7,11 +7,11 @@ import type {GuideReply,Locale} from '../../shared/v1';
 import {Denied,lock,type DB,type Query} from '../db';
 import type {Identity} from '../auth';
 import type {Meter} from '../meter';
-import {consumed,cost,MAX_BEFORE_REVIEW,MAX_TOKENS,type GuideUnits} from '../pricing';
+import {consumed,cost,MAX_BEFORE_REVIEW,MAX_ROUTING_TOKENS,MAX_TOKENS,type GuideUnits} from '../pricing';
 import {keywords} from '../guide-v2/terms';
 import {urgency,type Incoming,type Index} from '../guide-v2/intent';
 import {validEmbedding,type Embed} from '../guide-v2/titan';
-import {understandPrompt,readUnderstanding,type Understanding,type Turn} from './understand';
+import {understandPrompt,readUnderstanding,type Understanding,type Understood,type Turn} from './understand';
 import {candidates,expand,rerank,shortlist,type Evidence} from './retrieve';
 import {findInQuestion,findLine,foundMessage,places,repeatedMessage,type Hit} from './lookup';
 import {readDraft,readReview,reviewPrompt,writePrompt,type Correction,type Draft} from './answer';
@@ -102,10 +102,22 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
 
     // 1. Understand the turn in its conversation.
     stage='route';
-    const understood=await monitored(db,user,pending,clock,remaining(6500),async signal=>
-      readUnderstanding(await provider.converse(understandPrompt(req.question,earlier,req.pendingQuestion),signal)));
-    units.route={input:understood.input,output:understood.output};
-    cost(units);
+    // The understanding is an aid. If it times out or fails, continue on the
+    // person's own words and settle the lost call conservatively: every
+    // request byte counted as a token plus the full routing allowance.
+    const routePrompt=understandPrompt(req.question,earlier,req.pendingQuestion);
+    let understood:Understood;
+    try{
+      understood=await monitored(db,user,pending,clock,remaining(6500),async signal=>
+        readUnderstanding(await provider.converse(routePrompt,signal)));
+      units.route={input:understood.input,output:understood.output};
+      cost(units);
+    }catch(error){
+      if(error instanceof Denied)throw error;
+      understood={input:NaN,output:NaN};
+      units.route={input:Buffer.byteLength(JSON.stringify(routePrompt)),output:MAX_ROUTING_TOKENS};
+      trace({stage:'understand-lost',detail:{name:error instanceof Error?error.name:'Error'}});
+    }
     await still();
     const u=understood.value??fallbackUnderstanding(req.question);
     trace({stage:'understand',detail:{...u,parsed:!!understood.value,ms:Date.now()-begin,tokens:understood.output}});

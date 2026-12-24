@@ -238,3 +238,9 @@ test('quotation requests may give the selected line; Indic spellings of an autho
   const word=check({answer:'ਮੀਟਿੰਗ ਤੋਂ ਬਾਅਦ ਇੱਕ ਪਲ ਰੁਕੋ ਅਤੇ ਇੱਕ ਸ਼ਬਦ ਉੱਤੇ ਧਿਆਨ ਲਾਓ ਜੋ ਤੁਹਾਨੂੰ ਸ਼ਾਂਤੀ ਦੇਵੇ।',source:'A1'},s,u(),'pa');
   assert.ok(!('issue' in word)&&!word.line);
 });
+
+test('a reply that reproduces a provided line is bound to that exact line',()=>{
+  const s=[evidence()];
+  const r=check({answer:'The words are maas maas kar moorakh, a salok about a quarrel over meat. Read it slowly tonight.',source:'none'},s,u({task:'quote'}),'en');
+  assert.ok(!('issue' in r)&&r.line?.id==='sg.1289.7F9X');
+});

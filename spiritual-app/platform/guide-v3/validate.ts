@@ -62,7 +62,18 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
   if(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Thai}]/u.test(message))return {issue:'script'};
   if(speaksFor.test(message))return {issue:'speaks-for'};
   let line:Line|undefined,source:Evidence|undefined;
-  const ref=d.source.trim();
+  let ref=d.source.trim();
+  // A reply that reproduces a provided line (four or more of its words in
+  // order) is bound to that exact line, so a quotation always has its card.
+  if(/^none$/i.test(ref)){
+    const said=' '+words(message).join(' ')+' ';
+    const quoted=sources.flatMap(s=>s.lines).find(l=>{
+      const w=words(l.roman.replace(/\|[^|]*\|/g,' '));
+      return w.length>=4&&said.includes(' '+w.slice(0,4).join(' ')+' ');
+    });
+    if(quoted)ref=quoted.ref;
+  }
+  const boundByQuote=ref!==d.source.trim();
   if(!/^none$/i.test(ref)&&sources.length){
     // A bare passage letter means that reading's own witness line.
     source=/^[A-D]$/.test(ref)?sources.find(s=>s.ref===ref):sources.find(s=>s.lines.some(l=>l.ref===ref));
@@ -83,7 +94,7 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
   const named=names.filter(([re])=>re.test(folded)||re.test(message)).flatMap(([,who])=>who);
   if(named.length){
     if(!source||!source.author||named.some(n=>n!==source!.author))return {issue:'attribution'};
-  }else if(source&&source.author&&!mentionsAuthorWord(message,source.author,locale)){
+  }else if(source&&source.author&&!boundByQuote&&!mentionsAuthorWord(message,source.author,locale)){
     // A reply that never mentions scripture does not need the card: deliver
     // it uncited rather than attaching a source it does not use.
     if(scriptural.test(message))return {issue:'attribution'};
