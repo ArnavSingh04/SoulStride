@@ -14,7 +14,7 @@ export type State={
   schema:1; locale?:Locale; stage?:Stage; ready:boolean; dailyMinutes?:number;
   theme:'system'|'light'|'dark'; size:number; gap:number; roman:boolean; script:boolean; language:Locale;
   preferencesVersion?:2; original:boolean; meaning:boolean; translation:boolean; companion:number;
-  consent?:number; revocationPending?:boolean; privateAudio?:boolean; managed?:boolean; contrast?:boolean; reduceMotion?:boolean;
+  consent?:number; revocationPending?:boolean; privateAudio?:boolean; cloudAudio?:boolean; managed?:boolean; contrast?:boolean; reduceMotion?:boolean;
   palette?:PaletteName;
   linear?:boolean; strand?:string; pendingReviews?:Repeat[]; parked?:Record<string,Step>;
   step?:Step; done:Record<string,Completion>; pending:ProgressEvent[];

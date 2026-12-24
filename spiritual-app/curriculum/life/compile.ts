@@ -6,7 +6,7 @@ import {topicFor} from '../topics';
 import {revise} from '../revision';
 import {validatePack} from '../validate';
 import {courseCorpus} from '../v2/extended';
-import {units} from './units';
+import {published29 as units} from './published';
 import {variants} from './author';
 
 export type Story=Objective&{focus:Focus};

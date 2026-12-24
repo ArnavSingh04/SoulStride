@@ -25,7 +25,11 @@ export const CARD=Object.freeze({
   effective:'2026-12-11T00:00:00Z',expires:'2027-01-10T00:00:00Z',
   // Sydney SKU G5Z77SJV36KW79WS is US$0.000026004 per 1,000 tokens
   // (AmazonBedrock catalog 20261211204013). Round 26.004 up to 27.
-  embedding:27,second:166700, usdPer10000Aud:6494, fxBasisPoints:1000
+  embedding:27,second:166700, usdPer10000Aud:6494, fxBasisPoints:1000,
+  // Transcribe standard streaming bills whole seconds with no minimum
+  // (aws.amazon.com/transcribe/pricing, checked 24 December 2026). A Live
+  // window settles at least this many seconds if AWS ever adds one.
+  minimumSeconds:0
 } as const);
 export const CAP=10_000_000;
 export const MAX_TOKENS=768;

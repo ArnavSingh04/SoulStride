@@ -1,5 +1,91 @@
 # SoulStride staging API · family preview 120
 
+## Anonymous access and spending (Ang 100)
+
+Status on branch `claude/ang100-access`: implemented and tested locally (PGlite and Node). **Not deployed.** Migration [005-access.sql](005-access.sql) is additive and idempotent. The sections further down describe the deployed Preview 120 service and remain accurate for it.
+
+### Flows before this change
+
+| Flow | Behaviour at Preview 120 |
+| --- | --- |
+| Reader grant | `POST /v2/access {}` → random 900 s token hashed in `soul.guest_access`, 18 per minute per address. Only content and search routes accept it. No identity, no paid work. |
+| Invitation | `POST /v1/session {invite}` (8 per minute per address) → opaque bearer in `soul.sessions` for one day or until membership expiry. No renewal: expiry sent the app back to the invitation field. |
+| Consent | `GET/POST /v2/consent` version 2 in `soul.guide_consent`. A managed approval is bound to the exact bearer (`visit_hash`). Withdrawal deletes threads. |
+| Guide | `POST /v2/guide`: bearer → 8 per minute → subject advisory lock → authorise session, cloud flag, managed flag, consent, thread generation and cancellation → rotate generation → retrieve → reserve → commit → mark sent → provider calls re-authorised every 1.4 s → settle → re-authorise and save. |
+| Managed | Exact on-screen presets only, child stage, no recent turns, no saved history, 384 answer tokens. |
+| Meter | `soul.usage` per subject and request ID: `held → sent → settled`, `sent` past deadline → `unknown` (still counted), `held` past deadline → `expired` (not counted). A$10 per subject per UTC month. A reused request ID is 409. No aggregate pool, concurrency or daily ceiling. |
+| Phone | One SecureStore session decided both the local profile and Guide. The Guide empty state and the `expired` error asked for the invitation. |
+
+### Design
+
+- **Anonymous identity.** After the reader allows questions and states they are 18 or older, the phone creates 32 random bytes in SecureStore (Keystore backed; `allowBackup:false`) and sends them once over HTTPS to `POST /v2/identity`. The service stores only `sha256("soulstride-device:"+secret)` in `soul.devices` and creates a `soul.members` row with `kind='anonymous'`, `cloud=true`, `managed=false` and a pool, through the definer function `soul.create_anonymous`. The runtime login still cannot update member flags. The reply is a one-hour bearer in `soul.sessions`. The phone renews with `{secret,renew:true}` five minutes before expiry; a renewal never creates an identity. A lost registration reply is retried with the same secret (stored before the request) and returns the same subject. Idle identities expire after 180 days of no renewal and are erased by `prune`.
+- **Invited members.** Optional. A valid invitation session binds the phone's own credential (`POST /v2/identity/device`), so the one-day session renews silently. Sign-out retires that credential. A managed (parent) profile keeps per-visit approval and gets no renewable credential and no anonymous fallback. An expired legacy session without a credential leaves the local profile and lessons untouched; the Guide uses the phone's anonymous identity instead of asking for the invitation.
+- **Separation.** Anonymous and member subjects never merge. Consent, threads, usage and allowance stay with each subject. Anonymous identities cannot sync progress (`/v1/progress`, `/v2/reviews` → 403), cannot use `/v1/guide`, never keep saved history (`remember` is forced off) and are refused for `teen` or `child` stages before any thread, hold or provider call. Guest progress moves to a member only through the existing explicit guest claim.
+- **Consent.** Anonymous consent requires `adult:true` and has no parent path. Cloud Live has its own consent (`/v2/live/consent`). Withdrawal deletes Guide threads (or Live sessions); offline withdrawal stays pending on the phone and blocks questions until the server confirms.
+- **Deletion.** `DELETE /v2/account {confirm:"delete"}` runs `soul.erase_member`: threads, Guide and Live consent, Live sessions, bearers, devices, progress, reviews and guest claims are deleted and the subject is retired (an invitation can never sign in again). Usage rows (amounts and token or second counts, no text) stay for the shared ceilings and are pruned after 13 months.
+- **Reports.** `POST /v2/reports` stores the answer as shown, its line IDs, reason, optional note, language, whether the reporter is managed and whether the request ID matched one of the reporter's own Guide requests. No subject, question, bearer, device or address. Kept 365 days. Operators review with `npm run admin -- reports` and resolve with `npm run admin -- review <id> dismissed|actioned "<note>"`.
+- **App integrity.** `SS_INTEGRITY` is `optional` by default. A Play Integrity token (standard request, `requestHash = sha256("soulstride-identity:"+secret)`) is decrypted and verified locally with the Play Console response keys ([integrity.ts](integrity.ts), `jose`). `PLAY_RECOGNIZED` with a Play certificate, or `UNRECOGNIZED_VERSION` signed only by the preview certificate (the signed-sideload path), plus `MEETS_DEVICE_INTEGRITY`, within five minutes, joins the larger `anonymous` pool. No token joins the `preview` pool. A token that fails verification is refused, never downgraded. `required` refuses installs without a verdict (use it for a Play listing).
+
+### Threat model
+
+| Threat | Control | What remains |
+| --- | --- | --- |
+| Reinstall or data reset to multiply spend | Issuance 6 per hour and 20 per day per address; 60 unverified and 500 verified new identities per day service-wide; every anonymous hold also counts against pool ceilings (all anonymous A$60 a month and A$15 a day; unverified A$40 a month) under one pool lock; Play Integrity for store builds | Someone with many addresses can create identities up to the daily totals and exhaust a pool. That is an availability loss for anonymous users until the next day or month, never extra spend. Members are outside the pools. |
+| Concurrent or replayed requests | Subject advisory lock, pool lock (always after the subject lock), at most 3 open holds per subject and 12 across anonymous identities, unique request ID per subject, cancellation tombstones | None for spend. Excess requests get 429 or 409. |
+| Lost provider receipts, retries, long streams | Reserve before spending; `sent` holds stay counted after the deadline as `unknown`; late receipts reconcile; identical receipts settle idempotently, different ones are refused; a hold can be released only before dispatch, or by server code that proves no connection; Live windows ≤ 6 s with no socket outliving a request | Unknown holds count at the full bound until reconciled by `report`. |
+| Stolen bearer | One-hour lifetime, at most 4 per subject, hashed at rest, never in URLs or logs | Use for up to an hour. |
+| Stolen device secret | Only in SecureStore on the phone and as a namespaced hash on the server; renew-only flag; operator `revoke` returns 403 to renewals and is never replaced automatically | A rooted phone can leak its own secret. The holder gets that identity's allowance only. |
+| Impersonation and cross-use | Subject comes only from the bearer; thread, consent, cancellation and history queries are keyed by it; invitation and device hashes use different namespaces; `/v1/session` accepts invitations only | None found in tests. |
+| Children | Adult statement for anonymous consent, teen and child stages refused server-side, managed profiles unchanged | Age is self-stated. Without sign-in the service cannot verify it. |
+| Runtime compromise | Runtime login cannot update member flags, read reports or execute anything beyond three definer functions | It can still mint sessions, as before. |
+
+**What cannot be identified without sign-in.** The service cannot tell that two installs, two phones or a reinstall belong to the same person, and cannot see a person's age. The A$10 monthly ceiling is therefore per identity, not per human: a person who reinstalls gets a new identity and a new allowance, limited only by the issuance totals and pool ceilings above. Two people sharing a phone share one identity and its allowance. Addresses are used only as hashed, expiring rate-limit keys (at most one day plus a minute) and are never stored with an identity. No name, email, phone number, advertising ID or Android ID is collected.
+
+### Routes added or changed
+
+| Route | Caller and result |
+| --- | --- |
+| `POST /v2/identity` | Public. `{secret, renew?, integrity?}` → `{token,subject,expiresAt,managed,cloud,anonymous}`. 12 per minute per address. 401 unknown on renew, 403 revoked or integrity refused, 429 issuance. |
+| `POST /v2/identity/device` | Invited adult bearer. `{secret}` → `{ok,expiresAt}`. 403 managed, 409 anonymous or another subject's secret. |
+| `DELETE /v2/account` | Any bearer. `{confirm:"delete"}` → `{ok}`. 20 per hour per address. |
+| `POST /v2/reports` | Any bearer. `{reason,locale,answer,lineIds?,requestId?,note?}` → `{ok,id}`. 10 per day per subject, 30 per address. |
+| `GET/POST /v2/live/consent` | Any bearer. `{version:1,allow,adult?}` → `{version:1,allow}`. 403 managed, or anonymous without `adult`. |
+| `GET /v2/live`, `POST /v2/live/window` | Delegated to the Live owner's handlers when injected in `lambda.ts`; otherwise `unavailable` / 503. The window route receives raw bytes before the 32 KiB JSON check. |
+| `POST /v2/consent` | Adds `adult` (required for anonymous allow). |
+| `POST /v2/guide` | Anonymous: adults only, no `remember`, 30 per minute per address, 150 per day per subject, pools. Members unchanged. |
+| `DELETE /v1/session` | Also retires the invited phone's credential. |
+| `POST /v1/session` | Invited members only (`kind='invite'`). |
+
+All limits live in [limits.ts](limits.ts). Configuration can only lower them (`SS_POOL_MONTH_MICROS`, `SS_POOL_DAY_MICROS`, `SS_POOL_PREVIEW_MONTH_MICROS`, `SS_ISSUE_ANONYMOUS_DAY`, `SS_ISSUE_PREVIEW_DAY`, `SS_ISSUE_PER_IP_DAY`, `SS_INFLIGHT_ANONYMOUS`, `SS_LIVE_SERVICE_PER_MINUTE`). A malformed value becomes 0. Raising any ceiling is a reviewed code change. The per-subject `CAP` in [pricing.ts](pricing.ts) is unchanged at A$10.
+
+### Live metering ([LIVE-INTERFACE.md](LIVE-INTERFACE.md) from the Live owner)
+
+[live-access.ts](live-access.ts) implements `LiveAccess`: `subject` (bearer, 20 windows per minute per subject, 300 per minute service-wide, adult and cloud-audio eligibility), `reserve` (consent and profile rechecked under the subject lock, one current session per subject, one hour per session from its first window, request ID `live:<session>:<seq>`, hold of the window's seconds against the shared A$10 and pools, marked dispatched at once so a lost receipt stays counted; deadline 15 s), `settle` (idempotent, `{seconds}`), `release` (only when the provider was provably not contacted), `revoke` and `limits`. The meter is generic over `kind: 'guide' | 'live'`: `reserve(subject,id,kind,{seconds}?)`, `send`, `settle`, `release`, `budget`. `CARD.minimumSeconds` is 0 (AWS bills standard streaming per second with no minimum, checked 24 December 2026). Managed or operator changes to a member revoke Live consent by trigger.
+
+### Expected monthly cost
+
+From [estimate.ts](estimate.ts) (`node --import tsx estimate.ts`, asserted in `test/estimate.test.ts`) with card `au-20261211.3` (Qwen 3 235B, Titan V2, Transcribe Sydney US$0.0001667 per second, USD 0.6494 per AUD plus 10%). On 24 December 2026 the newest Sydney catalogues (`AmazonBedrock/20261223182958`, `transcribe/20261121010841`) list the same rates, so the card was not changed; it still expires on 10 January 2027 and must be renewed with fresh FX before then.
+
+| Per person per month | Cloud Live | Guide | Total of A$10 |
+| --- | --- | --- | --- |
+| 4 one-hour Sundays + 60 questions | A$4.07 | A$0.34 | A$4.41 |
+| 4 one-hour Sundays + 300 questions | A$4.07 | A$1.71 | A$5.77 |
+| 5 one-hour Sundays + 60 questions | A$5.08 | A$0.34 | A$5.42 |
+| 5 one-hour Sundays + 300 questions | A$5.08 | A$1.71 | A$6.79 |
+
+One Live hour is A$1.0166. A Guide turn is modelled at A$0.0057 (routing, one embedding, one answer and one review), above the measured mean of A$0.0013 per attempt. Ten full Live hours in a month would exceed the ceiling; the meter then refuses the next window rather than raising the cap.
+
+**Fixed hosting, separate from the allowance.** For a five-person preview (about 7,500 requests a month): AWS about US$0.51 (A$0.79) a month, mostly the Secrets Manager secret (US$0.40) plus Lambda ARM, HTTP API, CloudWatch Logs and S3 at Sydney list prices (`AWSLambda/20261210235912`, `AmazonApiGateway/20261210175445`, `AWSSecretsManager/20261210175428`, `AmazonCloudWatch/20261217171758`, `AmazonS3/20261214230727`). Railway bills the workspace plan: US$5 Hobby (A$7.70) or US$20 Pro (A$30.80) a month, with light Postgres usage inside the included credit. The workspace's actual plan and invoices were not visible to this run. Tax, the Play developer fee and the optional on-device model download are excluded.
+
+### Deployment for the lead (staging only)
+
+1. Confirm the account, region, stack, current alias (37) and Railway IDs as in [OPERATIONS.md](../OPERATIONS.md). Take the usual encrypted recovery export.
+2. From `platform`, with the staging migration config: `npm.cmd run admin -- access-migrate`. It applies 005 and fails unless the runtime login can write devices, reports and Live tables but cannot read reports, insert or update members, and the definer functions are not public. 005 is safe under the running handler: older code ignores the new columns and tables, and its inserts satisfy the new constraints.
+3. `npm.cmd test` and `npm.cmd run build`, then package and deploy through the reviewed change set (reconcile the template's alias drift first). No template change is needed: `/v2/{proxy+}` already routes the new paths. Optional variables: `SS_INTEGRITY` (default `optional`), the lowering variables above. For a Play listing: `SS_INTEGRITY=required`, `SS_PLAY_PACKAGE`, `SS_PLAY_CERTIFICATES`, `SS_PREVIEW_CERTIFICATES`, and `playIntegrityDecryptionKey`/`playIntegrityVerificationKey` in the existing secret JSON.
+4. Smoke on staging with a disposable install or script: `/v2/identity`, `/v2/consent` with `adult:true`, one `/v2/guide`, one `/v2/reports`, `DELETE /v2/account`. Then `npm.cmd run admin -- report` (pool figures, open reports) and `npm.cmd run admin -- reports`.
+5. Schedule `npm.cmd run admin -- prune` daily as before; it now also erases idle anonymous identities and expired reports.
+6. Rollback: move the alias back to the prior version. Keep 005 (additive). The older handler has no `/v2/identity` but would still answer existing anonymous bearers without pool checks, so also run `UPDATE soul.members SET active=false WHERE kind='anonymous'` as the operator (each remains bounded by A$10 until then). Never drop the new tables.
+
 ## Verified 15 December 2026 · Preview 120
 
 The dedicated Sydney API’s `preview` alias is on published version **37**. Mobile and service source are pinned to `9d955f10cbe2000967c6cc7b1765ea597d222183`. The two compiled server bundles agreed. The qualified Lambda archive SHA-256 is `c42bdee709a851da156588c85c164b2146fe3edcbbb1a1227d73602ba6f0da16`. Compare the decoded AWS CodeSha256 against the archive, never against a source tree or the unpacked file. Both the qualified function and the live API passed 35 requests including guest isolation, sign-in, consent, cancellation, logout, prior content access, continuity, reader windows, Roman search and rejection of an unknown digest. [Actual responses and limitations](../evidence/120/GUIDE.md).

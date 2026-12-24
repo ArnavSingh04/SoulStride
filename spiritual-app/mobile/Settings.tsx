@@ -8,17 +8,15 @@ import {Button,Meter,T,languages,useUI} from './ui';
 import {Bar,Group,languageName} from './Controls';
 import {AppearanceSettings} from './Appearance';
 import {Divider,Item,Sheet} from './reader/controls';
-import {CloudChoice,Invitation,Notice} from './guide/Account';
-import {client,expired} from './guide/client';
-import {writeDraft} from './guide/session';
+import {CloudChoice,DeleteData,Invitation,Notice} from './guide/Account';
 import {audio} from './live/native';
 import notices from './font-notices.json';
 import speechNotices from './speech-notices.json';
 
-type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit';
+type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit'|'delete';
 type Props={device:Device;back:()=>void;openAa:()=>void;routine:()=>void;live:()=>void};
 export function Settings({device,back,openAa,routine,live}:Props){
-  const {s,save,session,setSession,course,syncStatus,synchronize,canClaim,channelState,refresh}=device;
+  const {s,save,session,guide,course,syncStatus,synchronize,canClaim,channelState,refresh}=device;
   const {lang,p,t,language,settings,stages:labels}=useUI();
   const [sheet,show]=useState<Panel>();
   const [warn,problem]=useState(false);
@@ -27,11 +25,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const logout=async()=>{
     if(!session)return;
     try{
-      if(s.revocationPending)await device.finishRevoke();
-      if(!expired(session))await client.signOut(session).catch(()=>problem(true));
-      await writeDraft(session,'').catch(()=>{});
       audio?.stop();
-      await setSession();
+      if(!await device.signOut())problem(true);
       close();
     }catch{problem(true)}
   };
@@ -39,8 +34,9 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const context=t('Story setting','कहानी का परिवेश','ਕਹਾਣੀ ਦਾ ਮਾਹੌਲ');
   const credits=t('Sources and credits','स्रोत और श्रेय','ਸਰੋਤ ਤੇ ਸਿਹਰਾ');
   const fonts=t('Font licences','फ़ॉन्ट लाइसेंस','ਫੌਂਟ ਲਾਇਸੈਂਸ');
-  const invitation=t('Use invitation','निमंत्रण से जुड़ें','ਸੱਦੇ ਨਾਲ ਜੁੜੋ');
+  const invitation=t('Family invitation','परिवार निमंत्रण','ਪਰਿਵਾਰਕ ਸੱਦਾ');
   const privacy=t('Online Guide','ऑनलाइन मार्गदर्शन','ਆਨਲਾਈਨ ਸੇਧ');
+  const erase=guide.kind==='member'?t('Delete account data','खाते का डेटा हटाएँ','ਖਾਤੇ ਦਾ ਡਾਟਾ ਮਿਟਾਓ'):t('Delete Guide data','मार्गदर्शन का डेटा हटाएँ','ਸੇਧ ਦਾ ਡਾਟਾ ਮਿਟਾਓ');
   const signOut=t('Sign out','साइन आउट','ਸਾਈਨ ਆਉਟ');
   const speech=t('Microphone permission','माइक्रोफ़ोन की अनुमति','ਮਾਈਕ ਦੀ ਇਜਾਜ਼ਤ');
   const transfer=t('Bring in guest lessons','अतिथि के पाठ जोड़ें','ਮਹਿਮਾਨ ਦੇ ਸਬਕ ਜੋੜੋ');
@@ -57,7 +53,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
   const anon=t('Guest','अतिथि','ਮਹਿਮਾਨ');
   const managed=t('Parent managed','अभिभावक की देखरेख में','ਮਾਪਿਆਂ ਦੀ ਦੇਖਭਾਲ ਹੇਠ');
   const complete=t('lessons complete','पाठ पूरे','ਸਬਕ ਪੂਰੇ');
-  const online=session&&!expired(session);
+  // A usable or silently renewable invited session.
+  const online=!!session&&guide.kind==='member';
   return <View style={{flex:1}}>
     <Bar title={settings} onBack={back}/>
     <ScrollView contentContainerStyle={{paddingBottom:32}}>
@@ -77,19 +74,19 @@ export function Settings({device,back,openAa,routine,live}:Props){
       <AppearanceSettings s={s} save={save}/>
       <Divider/>
       <Group label={t('Account and privacy','खाता और गोपनीयता','ਖਾਤਾ ਤੇ ਨਿੱਜਤਾ')}>
-        {!online&&<Item id="account" label={invitation} detail={session?t('Session expired','सत्र समाप्त','ਸੈਸ਼ਨ ਮੁੱਕ ਗਿਆ'):undefined} icon="key-outline" onPress={()=>show('signin')}/>}
-        {session&&<>
-          {online&&session.cloud&&<>
-            <Item id="sync" label={syncText} icon="sync-outline" onPress={()=>void synchronize()}/>
-            {canClaim&&<Item id="transfer" label={transfer} icon="cloud-upload-outline" onPress={()=>show('transfer')}/>}
-            {(!s.managed||session.managed)&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={s.revocationPending?t('Off · Waiting to clear online','बंद · ऑनलाइन हटाना बाकी','ਬੰਦ · ਆਨਲਾਈਨ ਹਟਾਉਣਾ ਬਾਕੀ'):s.consent===2?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
-          </>}
-          <Item id="sign-out" label={signOut} icon="log-out-outline" onPress={()=>show('logout')}/>
+        {guide.kind!=='restricted'&&<Item id="cloud-choice" label={privacy} icon="chatbubble-outline" detail={guide.pending?t('Off · Waiting to clear online','बंद · ऑनलाइन हटाना बाकी','ਬੰਦ · ਆਨਲਾਈਨ ਹਟਾਉਣਾ ਬਾਕੀ'):guide.consent?t('On','चालू','ਚਾਲੂ'):t('Off','बंद','ਬੰਦ')} onPress={()=>show('cloud')}/>}
+        {(guide.kind==='member'||guide.kind==='anonymous'&&(!!guide.session||guide.blocked))&&
+          <Item id="delete-data" label={erase} icon="trash-outline" onPress={()=>show('delete')}/>}
+        {online&&session?.cloud&&<>
+          <Item id="sync" label={syncText} icon="sync-outline" onPress={()=>void synchronize()}/>
+          {canClaim&&<Item id="transfer" label={transfer} icon="cloud-upload-outline" onPress={()=>show('transfer')}/>}
         </>}
+        {!online&&<Item id="account" label={invitation} detail={t('Optional','वैकल्पिक','ਚੋਣਵਾਂ')} icon="key-outline" onPress={()=>show('signin')}/>}
+        {session&&<Item id="sign-out" label={signOut} icon="log-out-outline" onPress={()=>show('logout')}/>}
         <Item id="microphone" icon="mic-outline" label={speech} onPress={()=>show('permit')}/>
         {!s.managed&&<Item id="live-choices" icon="radio-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} onPress={live}/>}
         {installed&&<Item id="remove-speech" icon="trash-outline" label={t('Remove speech model','आवाज़ का मॉडल हटाएँ','ਆਵਾਜ਼ ਦਾ ਮਾਡਲ ਹਟਾਓ')} detail="184 MB"
-          onPress={()=>{audio?.removeModel();present(false);void save({...s,privateAudio:false})}}/>}
+          onPress={()=>{audio?.removeModel();present(false);void save({...s,privateAudio:false,cloudAudio:false})}}/>}
       </Group>
       <Divider/>
       <Group label={t('About SoulStride','SoulStride के बारे में','SoulStride ਬਾਰੇ')}>
@@ -101,6 +98,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
     </ScrollView>
     {sheet==='signin'&&<Invitation device={device} close={close}/>}
     {sheet==='cloud'&&<CloudChoice device={device} close={close}/>}
+    {sheet==='delete'&&<DeleteData device={device} close={close}/>}
     {sheet==='language'&&<Sheet title={language} close={close}><ScrollView>
       {locales.map(locale=><Item key={locale} id={'lang-'+locale} label={languages[locale]+(lang===locale?'':' · '+languageName(locale,lang))} selected={lang===locale}
         onPress={async()=>{if(await save(changeProfile(s,{locale})))close()}}/>)}
@@ -110,7 +108,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
       {stages.map(stage=><Item key={stage} id={'stage-'+stage} label={labels[stage][0]} detail={labels[stage][1]} selected={s.stage===stage}
         onPress={async()=>{
           if(stage==='child')audio?.stop();
-          if(await save({...changeProfile(s,{stage}),managed:stage==='child',consent:stage==='child'?0:s.consent,privateAudio:false}))close();
+          if(await save({...changeProfile(s,{stage}),managed:stage==='child',consent:stage==='child'?0:s.consent,privateAudio:false,cloudAudio:false}))close();
         }}/>)}
     </ScrollView></Sheet>}
     {sheet==='logout'&&<Sheet title={signOut} close={close}>
@@ -130,8 +128,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
         <T>{t('Listening stops when you leave Live. Audio stays on this device. You can withdraw permission in Android settings.',
           'इस स्क्रीन से बाहर जाने पर सुनना बंद होता है। आवाज़ फ़ोन पर रहती है। एंड्रॉइड में अनुमति हटा सकते हैं।',
           'ਸਕ੍ਰੀਨ ਛੱਡਦਿਆਂ ਸੁਣਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ। ਆਵਾਜ਼ ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਰਹਿੰਦੀ ਹੈ। ਐਂਡਰਾਇਡ ਵਿੱਚ ਇਜਾਜ਼ਤ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ।')}</T>
-        {s.privateAudio&&<Button id="withdraw" secondary label={t('Turn off listening','सुनना बंद करें','ਸੁਣਨਾ ਬੰਦ ਕਰੋ')}
-          action={()=>{audio?.stop();void save({...s,privateAudio:false});close()}}/>}
+        {(s.privateAudio||s.cloudAudio)&&<Button id="withdraw" secondary label={t('Turn off listening','सुनना बंद करें','ਸੁਣਨਾ ਬੰਦ ਕਰੋ')}
+          action={()=>{audio?.stop();void save({...s,privateAudio:false,cloudAudio:false});close()}}/>}
         <Button id="open-system" icon="settings-outline" label={t('Android settings','एंड्रॉइड सेटिंग्स','ਐਂਡਰਾਇਡ ਸੈਟਿੰਗਾਂ')}
           action={()=>{audio?.stop();void Linking.openSettings().catch(()=>problem(true));close()}}/>
       </ScrollView>

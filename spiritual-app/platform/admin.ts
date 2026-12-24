@@ -10,6 +10,10 @@ import {contentStore,stage} from './packs';
 import {z} from 'zod';
 import {link} from './link';
 import {CAP,CARD,current} from './pricing';
+import {limits} from './limits';
+import {poolBalance} from './meter';
+import {pruneAccess} from './identity';
+import {openReports,resolveReport} from './reports';
 
 const [cmd,arg,extra]=process.argv.slice(2);
 const repo=resolve(fileURLToPath(new URL('../../',import.meta.url)));
@@ -42,20 +46,50 @@ try{
         coalesce(sum(hold) FILTER(WHERE status IN ('held','sent','unknown')),0) reserved,
         count(*) FILTER(WHERE status='unknown' OR (status IN ('held','sent') AND deadline<=now())) uncertain
         FROM soul.usage WHERE month=$1 GROUP BY subject) totals`,[new Date().toISOString().slice(0,7)]);
+    const pool=await poolBalance(db,new Date()), cap=limits().pool;
+    const {rows:[access]}=await db.query(`SELECT
+      (SELECT count(*)::int FROM soul.members WHERE kind='anonymous' AND active) AS anonymous_identities,
+      (SELECT count(*)::int FROM soul.reports WHERE status='open') AS open_reports`);
     const warnings=[
       Number(usage.reconcile)>0&&'Reconcile stale or uncertain reservations',
       Number(usage.peak_micros)>=CAP*0.8&&'Member above 80 percent of monthly ceiling',
+      (pool.monthMicros>=cap.month*0.8||pool.previewMicros>=cap.previewMonth*0.8)&&'Anonymous pool above 80 percent of its monthly ceiling',
+      pool.dayMicros>=cap.day*0.8&&'Anonymous pool above 80 percent of today’s ceiling',
+      Number(access.open_reports)>0&&'Review open Guide reports',
       Number(overview.connections)>=8&&'Runtime connection headroom below three',
       Number(overview.expired_threads)>0&&'Prune expired conversations',
       (!overview.indexed||!overview.edition)&&'Check release and index',
       (!current(new Date())||Date.parse(CARD.expires)<Date.now()+7*86400000)&&'Recheck provider rates and FX'
     ].filter(Boolean);
-    console.log(JSON.stringify({...overview,...usage,warnings}));
+    console.log(JSON.stringify({...overview,...usage,...access,pool:{...pool,ceilings:cap},warnings}));
     if(warnings.length)process.exitCode=2;
   }
   else if(cmd==='migrate'){
     await db.query(readFileSync(new URL('./001.sql',import.meta.url),'utf8'));
     console.log((await db.query("SELECT extversion FROM pg_extension WHERE extname='vector'")).rows);
+  }else if(cmd==='access-migrate'){
+    // Additive 005. Then prove the runtime login gained only what it needs.
+    await db.query(readFileSync(new URL('./005-access.sql',import.meta.url),'utf8'));
+    const {rows:[caps]}=await db.query(`SELECT
+      has_table_privilege('soulstride_runtime','soul.devices','INSERT') AS devices,
+      has_table_privilege('soulstride_runtime','soul.reports','INSERT') AS report,
+      has_table_privilege('soulstride_runtime','soul.reports','SELECT') AS read_reports,
+      has_table_privilege('soulstride_runtime','soul.live_consent','INSERT') AS live_consent,
+      has_table_privilege('soulstride_runtime','soul.live_sessions','DELETE') AS live_sessions,
+      has_table_privilege('soulstride_runtime','soul.members','UPDATE') AS member_update,
+      has_table_privilege('soulstride_runtime','soul.members','INSERT') AS member_insert,
+      has_function_privilege('soulstride_runtime','soul.create_anonymous(uuid,text,text,timestamptz,timestamptz)','EXECUTE') AS create_anonymous,
+      has_function_privilege('soulstride_runtime','soul.erase_member(uuid,timestamptz)','EXECUTE') AS erase,
+      has_function_privilege('public','soul.erase_member(uuid,timestamptz)','EXECUTE') AS public_erase`);
+    if(!caps.devices||!caps.report||caps.read_reports||!caps.live_consent||!caps.live_sessions||caps.member_update||caps.member_insert||
+       !caps.create_anonymous||!caps.erase||caps.public_erase)throw Error('Grant check');
+    console.log(caps);
+  }else if(cmd==='reports'){
+    // Operator review of in-app Guide reports. Output goes to this console only.
+    console.log(JSON.stringify(await openReports(db,Number(arg??50)),null,1));
+  }else if(cmd==='review'){
+    if(!await resolveReport(db,arg,extra,process.argv[5],new Date()))throw Error('No open report');
+    console.log('Report',extra);
   }else if(cmd==='seed')console.log(await seed(db,await published()));
   else if(cmd==='invite'){
     if(!['adult','managed'].includes(arg))throw Error('adult or managed required');
@@ -85,6 +119,8 @@ try{
     await link(db,claim,keys);
   }else if(cmd==='prune'){
     for(const name of ['limits','threads','sessions'])await db.query('DELETE FROM soul.'+name+' WHERE expires<=now()');
+    // Requires 005. Erases idle anonymous identities and expired reports.
+    console.log(await pruneAccess(db,new Date()));
   }else if(cmd==='publish'){
     const bytes=readFileSync(arg);
     const pack=JSON.parse(bytes.toString('utf8'));
