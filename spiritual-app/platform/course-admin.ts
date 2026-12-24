@@ -8,7 +8,9 @@ import {pathFor} from './content';
 
 const [command,sha,target,expected]=process.argv.slice(2);
 async function main(){
-  const dir=fileURLToPath(new URL('../dist/v2/',import.meta.url));
+  // SS_COURSE_BUILD=next stages the Ang 100 successor built in dist/next/v2.
+  // It uses the same teaching pointer; only the build directory differs.
+  const dir=fileURLToPath(new URL(process.env.SS_COURSE_BUILD==='next'?'../dist/next/v2/':'../dist/v2/',import.meta.url));
   const activeChannel=(q:Parameters<typeof status>[0])=>status(q,true);
   if(!['plan','stage','activate','status','migrate','verify'].includes(command))throw Error('Choose command');
   if(command==='plan'){
