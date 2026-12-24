@@ -1,5 +1,8 @@
 'use strict';
-// node scripts/teaching-review.cjs [--release]
+// node scripts/teaching-review.cjs [--release] [--through-sohila | --through-ang100] [--dist dist/next]
+// --through-ang100 is the release scope of the Ang 100 edition (2.10.0, built in
+// dist/next): no archive lesson and every occurrence through sg.101.HQW4
+// (order 4,040) read in at least one authored lesson.
 // Read the hash-checked device projection. A staged run names any unchanged
 // 2.7 lessons. For this edition use --release --through-sohila to require
 // every early story rewritten and all 108 Siree objectives unchanged.
@@ -8,7 +11,8 @@
 const fs=require('node:fs');
 const {createHash}=require('node:crypto');
 const {isDeepStrictEqual:equal}=require('node:util');
-const {loadEdition,inspect,stats}=require('./review-choices-v2.cjs');
+const {loadEdition,inspect,stats,dist}=require('./review-choices-v2.cjs');
+const {join}=require('node:path');
 require('tsx/cjs');
 const {validateManifest}=require('../shared/v2.ts');
 const {preservesAnswers}=require('../curriculum/validate.ts');
@@ -320,7 +324,7 @@ function lengthAudit(rows,fresh,fail,warn){
   return {slices:results,biggestGaps:examples.slice(0,12)};
 }
 
-function audit(data,archive,{release=false,throughSohila=false}={}){
+function audit(data,archive,{release=false,throughSohila=false,throughAng100=false}={}){
   const {pack,manifest,digest,reviewDigest}=data;
   validateManifest(manifest);
   // inspect enforces the existing key, hidden script and distinct option checks
@@ -361,6 +365,12 @@ function audit(data,archive,{release=false,throughSohila=false}={}){
     scope=require('../curriculum/life/scope.ts').throughSohila(archive.objectives,pack.objectives);
     if(coverage.occurrences!==2035||context.size+scope.deferredOccurrences!==coverage.occurrences)
       fail('scopeDrift',pack.version,{size:context.size});
+  }else if(throughAng100){
+    const last=inventory.at(-1).lineIds.at(-1);
+    if(legacy.length)fail('unfinishedArchive',pack.version,{remaining:legacy.length});
+    if(coverage.occurrences!==4040||last!=='sg.101.HQW4'||context.size!==4040)
+      fail('scopeDrift',pack.version,{occurrences:coverage.occurrences,last,read:context.size});
+    scope={through:last,occurrences:coverage.occurrences,read:context.size};
   }else if(release&&legacy.length)fail('unfinishedArchive',pack.version,{remaining:legacy.length});
   for(const issues of [failures,flags])issues.answerLengthCue?.examples.sort((a,b)=>b.gain-a.gain);
   const passed=!Object.keys(failures).length;
@@ -377,18 +387,19 @@ function audit(data,archive,{release=false,throughSohila=false}={}){
     ]};
 }
 function main(){
-  const data=loadEdition();
+  const root=dist(),data=loadEdition(root);
   const ledger=JSON.parse(fs.readFileSync('curriculum/ledger.json','utf8'));
   const release=process.argv.includes('--release');
   const locked=(data.manifest.teaching?ledger.courseTeaching:ledger.courseV2)?.published?.find(e=>e.version===data.pack.version);
   if(locked&&(locked.sha256!==data.digest||locked.reviewDigest!==data.reviewDigest))throw Error('Published edition changed');
-  const archive=data.manifest.teaching?JSON.parse(fs.readFileSync('dist/archive-2.7.json','utf8')):data.pack;
-  const result=audit(data,archive,{release,throughSohila:process.argv.includes('--through-sohila')});
-  fs.writeFileSync('dist/teaching-review.json',JSON.stringify(result,null,2)+'\n');
+  const archive=data.manifest.teaching?JSON.parse(fs.readFileSync(join(root,'archive-2.7.json'),'utf8')):data.pack;
+  const throughAng100=process.argv.includes('--through-ang100');
+  const result=audit(data,archive,{release:release||throughAng100,throughSohila:process.argv.includes('--through-sohila'),throughAng100});
+  fs.writeFileSync(join(root,'teaching-review.json'),JSON.stringify(result,null,2)+'\n');
   const count=issues=>sum(Object.values(issues).map(x=>x.count));
   const {rewritten:r,remainingArchive,version,flags,failures}=result;
   console.log('Teaching '+version+' · '+r.lessons+' authored lessons, '+r.variants+' variants, '+r.questions+
-    ' questions · '+remainingArchive+' archive lessons remain · '+count(failures)+' blockers, '+count(flags)+' flags · dist/teaching-review.json');
+    ' questions · '+remainingArchive+' archive lessons remain · '+count(failures)+' blockers, '+count(flags)+' flags · '+join(root,'teaching-review.json'));
   for(const [kind,issue] of Object.entries(failures))console.error('  '+kind+' × '+issue.count+' · '+issue.examples[0].ref);
   if(!result.passed)process.exitCode=1;
 }

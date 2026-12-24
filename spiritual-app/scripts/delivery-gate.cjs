@@ -70,7 +70,25 @@ function secure(bucket){
       aws('s3api','get-bucket-location','--bucket',bucket,'--query','LocationConstraint','--output','text')!==awsRegion)
     throw Error('Storage protection or region');
 }
+// The hosted teaching edition normally equals the APK's bundled seed. With
+// SS_HOSTED_EDITION=<manifest sha256> the active edition may be a successor
+// (e.g. 2.10.0 built in dist/next) that the APK must accept over its seed,
+// checked with the same validator the device runs.
+function hostedEdition(info){
+  const hosted=process.env.SS_HOSTED_EDITION??info.edition;
+  if(!/^[a-f0-9]{64}$/.test(hosted))throw Error('SS_HOSTED_EDITION must be a manifest SHA-256');
+  return hosted;
+}
+function acceptOverSeed(m,info){
+  require('tsx/cjs');
+  const {validateManifest}=require('../shared/v2.ts');
+  const seed=JSON.parse(fs.readFileSync(path.join(root,'dist','v2','seed.json'),'utf8'));
+  if(seed.digest!==info.edition||seed.manifest.version!==info.course)throw Error('Local seed differs from the APK');
+  validateManifest(m,seed.manifest);
+  validateManifest(seed.manifest,m);
+}
 async function channel(origin,info){
+  const hosted=hostedEdition(info);
   const opt={redirect:'error',credentials:'omit',signal:AbortSignal.timeout(30000)};
   const access=await fetch(origin+'/v2/access',{...opt,method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
   if(!access.ok)throw Error('Guest service offline');
@@ -84,11 +102,13 @@ async function channel(origin,info){
   const classic=JSON.parse(await get('current'));
   if(classic.sha256!=='5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef')throw Error('115 channel drift');
   const d=JSON.parse(await get('teaching'));
-  if(d.sha256!==info.edition)throw Error('Course version mismatch');
+  if(d.sha256!==hosted)throw Error('Course version mismatch');
   const bytes=await get('objects/'+d.sha256);
-  if(bytes.length!==d.bytes||digest(bytes)!==info.edition)throw Error('Damaged hosted manifest');
+  if(bytes.length!==d.bytes||digest(bytes)!==hosted)throw Error('Damaged hosted manifest');
   const m=JSON.parse(bytes);
-  if(m.version!==info.course||m.schema!==2||m.teaching?.schema!==1)throw Error('Unsupported edition');
+  if(m.schema!==2||m.teaching?.schema!==1)throw Error('Unsupported edition');
+  if(hosted===info.edition){if(m.version!==info.course)throw Error('Unsupported edition')}
+  else acceptOverSeed(m,info);
   for(const key of ['ang.1','ang.1429',...['en','hi','pa'].map(x=>'lesson.0.'+x+'.young')]){
     const part=m.chunks[key];
     const raw=await get('objects/'+part.sha256);
@@ -114,7 +134,9 @@ async function gate(build,commit){
   if(!/^[1-9]\d*$/.test(alias)||Number(alias)<4||(recovered&&alias!==recovered))throw Error('Check staging API version');
   const env={...process.env,AWS_PROFILE:'soulstride',AWS_REGION:awsRegion,SS_PACK_BUCKET:api.PackBucket,
     SS_TARGET:'soulstride-staging',SS_STAGE_CONFIG:path.join(dir,'staging-secrets','migration.json')};
-  run(process.execPath,['--import','tsx','course-admin.ts','verify',info.edition],path.join(root,'platform'),env);
+  const hosted=hostedEdition(info);
+  run(process.execPath,['--import','tsx','course-admin.ts','verify',hosted],path.join(root,'platform'),
+    hosted===info.edition?env:{...env,SS_COURSE_BUILD:'next'});
   await channel(origin,info);
   if(recovered&&verifyRecovery('soulstride-staging-api')!==alias)throw Error('API target changed');
   console.log('Signed APK, active edition and private content match',info.bytes,'bytes. API',alias);
