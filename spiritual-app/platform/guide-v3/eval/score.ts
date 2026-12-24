@@ -133,6 +133,33 @@ export async function blind(oldFiles:string[],newFiles:string[],out:string,seed=
   writeFileSync(join(out,'key.json'),JSON.stringify({seed,note:'old = baseline v2 pipeline, new = v3 pipeline',key},null,1));
 }
 
+// Unblinded before/after record of the same synthetic turns.
+export async function beforeAfter(oldFiles:string[],newFiles:string[],out:string,title:string){
+  const a=load(oldFiles).results,b=load(newFiles).results;
+  const c=await catalogue();
+  const byId=new Map(c.rows.map(r=>[r.id,r]));
+  const show=(r:Result|undefined)=>{
+    if(!r)return '_(not run)_';
+    const src=r.citations.map(x=>{const row=byId.get(x.lineId);return row?`Source: ${row.author}, Ang ${row.ang}, \`${row.id}\` (${row.roman})`:x.lineId});
+    return '`'+r.status+'` · '+r.ms+' ms
+
+'+r.message.split('
+').map(l=>'> '+l).join('
+')+(src.length?'
+
+'+src.join('
+'):'');
+  };
+  const lines=['# '+title,'','Synthetic held-out conversations only. Each turn shows the question, then the reply before (v2 pipeline, schema 2 index) and after (v3 pipeline, schema 3 index), with the exact source occurrence the app opens.',''];
+  for(const conv of suite.conversations){
+    lines.push('## '+conv.id+' · '+conv.locale+' · '+conv.stage,'');
+    for(const t of conv.turns)lines.push('### '+t.id,'','**Question:** '+t.question,'','**Before**','',show(a.get(t.id)),'','**After**','',show(b.get(t.id)),'');
+  }
+  writeFileSync(out,lines.join('
+'));
+}
+
 const [cmd,...args]=process.argv.slice(2);
 if(cmd==='metrics')for(const group of args)console.log(JSON.stringify(await metrics(group.split(',')),null,1));
 else if(cmd==='blind')await blind(args[0].split(','),args[1].split(','),args[2],args[3]);
+else if(cmd==='before-after')await beforeAfter(args[0].split(','),args[1].split(','),args[2],args[3]??'Guide replies before and after');
