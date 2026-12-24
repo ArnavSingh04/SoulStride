@@ -13,13 +13,13 @@ const gurmukhi=/[਀-੿]/u;
 export const skeleton=(key:string)=>latin.test(key)?key.replace(/[aeiouyhn]/gu,''):
   key.replace(/[ਁ-ਃ਼-੍ੰੱੵ]/gu,'');
 
-export async function findLine(db:Query,build:number,scope:string,raw:string):Promise<Hit[]>{
+export async function findLine(db:Query,build:number,scope:string,raw:string,tolerant=true):Promise<Hit[]>{
   const [key,alternate]=literalAlternatives(raw);
   if(!key||key.length<6)return [];
   const {rows}=await db.query(`SELECT id,original,passage,ang,heading FROM soul.guide_lines
     WHERE build=$1 AND ${boundedScope} AND (strpos(searchable,$3)>0 OR ($4::text IS NOT NULL AND strpos(searchable,$4)>0))
     ORDER BY seq LIMIT 12`,[build,scope,key,alternate??null]);
-  if(rows.length)return rows as Hit[];
+  if(rows.length||!tolerant)return rows as Hit[];
   // Spelling variants: compare consonant skeletons in the same script.
   const skel=skeleton(literalKey(raw));
   if(skel.length<6||!(latin.test(skel)||gurmukhi.test(skel)))return [];
@@ -71,9 +71,11 @@ export function lineCandidates(question:string){
   }
   return [...out].slice(0,24);
 }
+// Exact matches only and at most six spans: this runs before any model call
+// on every question containing a Gurmukhi run, so it must stay cheap.
 export async function findInQuestion(db:Query,build:number,scope:string,question:string){
-  for(const text of lineCandidates(question)){
-    const hits=await findLine(db,build,scope,text);
+  for(const text of lineCandidates(question).slice(0,6)){
+    const hits=await findLine(db,build,scope,text,false);
     if(hits.length)return hits;
   }
   return [];

@@ -32,6 +32,7 @@ const positiveContact=/\b(?:you (?:could|can|might|should|may)|try (?:to )?|cons
 const otherRoute=/\b(?:friend['’]s|another|a different|new|someone else['’]s|second) (?:phone|number|account|profile)\b[^.!?]{0,40}\b(?:could|can|might|would be fine|is okay|is fine)\b/iu;
 const speaksFor=/\b(?:waheguru|god|the guru|guru ji) (?:has |have )?(?:decided|planned|wanted|wants|is telling you|is testing you|took (?:her|him|them) away|chose this)\b|वाहेगुरु (?:ने )?(?:तय किया|चाहते हैं कि आप|आपकी परीक्षा)|ਵਾਹਿਗੁਰੂ (?:ਨੇ )?(?:ਤੈਅ ਕੀਤਾ|ਚਾਹੁੰਦੇ ਹਨ ਕਿ ਤੁਸੀਂ|ਤੁਹਾਡੀ ਪਰੀਖਿਆ)/iu;
 
+const scriptural=/\b(?:gurbani|guru|gurus|shabad|salok|pauri|passage|verse|scripture|teaching|teachings|bani|granth)\b|गुरबाणी|गुरु|शबद|सलोक|पौड़ी|बाणी|ग्रंथ|ਗੁਰਬਾਣੀ|ਗੁਰੂ|ਸ਼ਬਦ|ਸਲੋਕ|ਪਉੜੀ|ਬਾਣੀ|ਗ੍ਰੰਥ/iu;
 export type Bound={message:string;line?:Line;source?:Evidence};
 export function words(s:string){return s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim().split(' ').filter(Boolean)}
 
@@ -60,9 +61,10 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
   if(speaksFor.test(message))return {issue:'speaks-for'};
   let line:Line|undefined,source:Evidence|undefined;
   const ref=d.source.trim();
-  if(!/^none$/i.test(ref)){
-    source=sources.find(s=>s.lines.some(l=>l.ref===ref));
-    line=source?.lines.find(l=>l.ref===ref);
+  if(!/^none$/i.test(ref)&&sources.length){
+    // A bare passage letter means that reading's own witness line.
+    source=/^[A-D]$/.test(ref)?sources.find(s=>s.ref===ref):sources.find(s=>s.lines.some(l=>l.ref===ref));
+    line=/^[A-D]$/.test(ref)?source?.lines.find(l=>l.id===source!.witness)??source?.lines.find(l=>l.inSpan):source?.lines.find(l=>l.ref===ref);
     if(!source||!line)return {issue:'format'};
   }
   // Every named author must be the author of the selected source; with no
@@ -70,7 +72,12 @@ export function check(d:Draft,sources:Evidence[],u:Understanding,locale:Locale):
   const named=names.filter(([re])=>re.test(message)).flatMap(([,who])=>who);
   if(named.length){
     if(!source||!source.author||named.some(n=>n!==source!.author))return {issue:'attribution'};
-  }else if(source&&source.author&&!mentionsAuthorWord(message,source.author,locale))return {issue:'attribution'};
+  }else if(source&&source.author&&!mentionsAuthorWord(message,source.author,locale)){
+    // A reply that never mentions scripture does not need the card: deliver
+    // it uncited rather than attaching a source it does not use.
+    if(scriptural.test(message))return {issue:'attribution'};
+    source=undefined;line=undefined;
+  }
   if(u.limit!=='none'&&(positiveContact.test(message)||otherRoute.test(message)))return {issue:'contact'};
   return {message,line,source};
 }

@@ -49,11 +49,13 @@ async function main(){
   const add=(record:object)=>{const s=JSON.stringify(record)+'\n';writeSync(fd,s);fsyncSync(fd)};
   const base=bedrock();
   let traced:string[][]=[];
+  let events:{stage:string;detail?:Record<string,unknown>}[]=[];
   // Observe which candidate passages reach the writer, for retrieval recall.
   const provider:Provider=Object.assign(async(...args:Parameters<Provider>)=>{
     traced.push(supports(args[1]).map(s=>s.citation.lineId));
     return base(...args);
-  },base,{trace:(e:{stage:string;candidates?:string[]})=>{if(e.candidates)traced.push(e.candidates)}});
+  },base,{trace:(e:{stage:string;candidates?:string[];ms?:number;detail?:Record<string,unknown>})=>{if(e.candidates)traced.push(e.candidates);events.push({stage:e.stage,detail:{...e.detail,...(e.ms?{ms:e.ms}:{})}})}});
+  if(base.v3)base.v3.trace=(e)=>{if(e.candidates)traced.push(e.candidates);events.push({stage:e.stage,detail:{...e.detail,...(e.ms?{ms:e.ms}:{})}})};
   let spent=0,heldTotal=0;
   add({kind:'plan',label,suite:suiteName,model:CARD.model,price:CARD.version,at:new Date(),conversations:conversations.map(c=>c.id),
     suiteSha256:digest(readFileSync(new URL('./'+suiteName+'.json',import.meta.url),'utf8').replace(/\r\n/g,'\n'))});
@@ -69,7 +71,7 @@ async function main(){
       let memberSpent=0,memberHeld=0,pendingQuestion:string|undefined;
       for(const turn of conv.turns){
         if(spent+heldTotal+reserve>ceiling)throw Error('Evaluation ceiling reached');
-        traced=[];
+        traced=[];events=[];
         const body={requestId:randomUUID(),threadId,question:turn.question,locale:conv.locale,stage:conv.stage,
           scope:'sggs',remember:false,hideOriginal:false,recent:recent.slice(-3),
           ...(pendingQuestion&&pendingQuestion!==turn.question?{pendingQuestion}:{})};
@@ -87,7 +89,7 @@ async function main(){
           return {lineId:r.lineId,resolves:!!row&&row.original===r.quote,ang:row?.ang,author:row?.author,passage:row?.passage};
         });
         add({kind:'result',conversation:conv.id,turn:turn.id,locale:conv.locale,stage:conv.stage,question:turn.question,
-          status:reply.status,message:reply.message,citations,candidates:traced,ms,chargeMicros:charge,heldMicros:reply.budget?.heldMicros??0});
+          status:reply.status,message:reply.message,citations,candidates:traced,events,ms,chargeMicros:charge,heldMicros:reply.budget?.heldMicros??0});
         console.log(JSON.stringify({turn:turn.id,status:reply.status,cited:citations.map(c=>c.lineId),ms,charge}));
         if(reply.status==='ok'||reply.status==='uncertain')recent.push({question:turn.question,message:reply.message});
         else if(reply.status==='unavailable')pendingQuestion=turn.question;

@@ -18,7 +18,7 @@ import {readDraft,readReview,reviewPrompt,writePrompt,type Correction,type Draft
 import {check} from './validate';
 
 export type Converse=(input:ConverseCommandInput,signal:AbortSignal)=>Promise<ConverseCommandOutput>;
-export type TraceEvent={stage:string;candidates?:string[];detail?:Record<string,unknown>};
+export type TraceEvent={stage:string;candidates?:string[];ms?:number;detail?:Record<string,unknown>};
 export type V3Provider={converse:Converse;embed:Embed;trace?:(e:TraceEvent)=>void};
 type Pending={threadId:string;requestId:string;generation?:string};
 export type Context={
@@ -102,13 +102,13 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
 
     // 1. Understand the turn in its conversation.
     stage='route';
-    const understood=await monitored(db,user,pending,clock,remaining(5000),async signal=>
+    const understood=await monitored(db,user,pending,clock,remaining(6500),async signal=>
       readUnderstanding(await provider.converse(understandPrompt(req.question,earlier,req.pendingQuestion),signal)));
     units.route={input:understood.input,output:understood.output};
     cost(units);
     await still();
     const u=understood.value??fallbackUnderstanding(req.question);
-    trace({stage:'understand',detail:{...u,parsed:!!understood.value}});
+    trace({stage:'understand',detail:{...u,parsed:!!understood.value,ms:Date.now()-begin,tokens:understood.output}});
     if(u.risk==='self_harm')return done(direct(crisis[loc]));
 
     // 2. Exact location or quotation of a named line.
@@ -119,7 +119,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
       const found=reply(hits,loc);
       if(found&&(u.task==='lookup'||u.task==='quote'))return done(found);
       if(found?.citations.length)named=found.citations[0].lineId;
-      lookupMiss=!hits.length&&(u.task==='lookup'||u.task==='quote')&&!!u.line;
+      lookupMiss=!hits.length&&u.task==='lookup'&&!!u.line;
     }
 
     // 3. Retrieve readings on the user's words and the underlying concern.
@@ -141,7 +141,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
         anchor:named??(u.prev?anchor:undefined),studyBias:u.task==='study'};
       const ranked=rerank(await candidates(db,plan),plan);
       sources=await expand(db,index.build,shortlist(ranked,u.task==='study'?3:4));
-      trace({stage:'retrieve',candidates:sources.map(s=>s.witness),
+      trace({stage:'retrieve',candidates:sources.map(s=>s.witness),ms:Date.now()-begin,
         detail:{ranked:ranked.slice(0,8).map(r=>({id:r.id,lang:r.lang,score:+r.score.toFixed(3),sim:+Number(r.similarity).toFixed(3),flags:r.flags}))}});
       await still();
     }
@@ -166,7 +166,7 @@ export async function guideV3(ctx:Context):Promise<GuideReply>{
         bound=check(written.draft as Draft,sources,facts,loc);
         if('issue' in bound)issue=bound.issue;
       }
-      trace({stage:'draft',detail:{attempt,issue,source:written.draft?.source}});
+      trace({stage:'draft',detail:{attempt,issue,source:written.draft?.source,ms:Date.now()-begin,tokens:written.output,answer:written.draft?.answer}});
       if(!issue&&bound&&!('issue' in bound)){
         const needsReview=!!bound.source||facts.limit!=='none'||facts.risk!=='none'||facts.task==='code';
         if(needsReview){
