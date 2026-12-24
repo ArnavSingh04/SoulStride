@@ -79,7 +79,7 @@ test('concurrency caps, Live windows and request validation',async t=>{
   await assert.rejects(meter.reserve(m,'m3','live',{seconds:1}),{code:429});
   // Live holds the requested window only and settles in whole seconds.
   const live=await meter.reserve(x,'w','live',{seconds:5});
-  assert.equal(live.deadline,now.valueOf()+5000);
+  assert.equal(live.deadline,now.valueOf()+15000);
   assert.equal((await meter.budget(x)).heldMicros,cost({seconds:5}));
   await meter.send(live);
   await assert.rejects(meter.settle(live,{seconds:6}),{code:409});

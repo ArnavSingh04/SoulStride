@@ -107,6 +107,8 @@ Repeat the guarded replacement install on a **different** AVD seeded on 115 with
 
 ## Private accounts and guest data
 
+From the Ang 100 access change (not yet deployed), no invitation is needed for Guide. An adult allows questions, confirms 18+, and the phone registers its own anonymous Guide ID. Family invitations become optional, renew silently on their phone and keep managed (parent) profiles as described below. Limits, threat model, deletion, reports and the deployment order are in [platform/README.md](platform/README.md#anonymous-access-and-spending-ang-100). The paragraph below describes Preview 120.
+
 The owner invitation remains in protected local storage. Each person needs their own invitation. Use the Guide tab, enter the invitation in the protected field and choose whether to allow questions. Never submit a real invitation to a test account. Invited progress is separate. Importing the eligible guest events takes an explicit confirmation. Signing out returns to that device’s guest. The invitation represents an account and can outlive the one-day session. Keep recovery materials private.
 
 The staging API, downloads origin and inference run in Sydney. The dedicated database is in Singapore. [Account operations](platform/README.md) and [the phone privacy notes](mobile/guide/README.md) detail the boundaries for guest data, revocation, recent replies, optional sync and managed profiles. Public reading and lesson access uses a short-lived guest grant. No database or model key is embedded.

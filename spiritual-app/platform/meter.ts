@@ -83,7 +83,9 @@ export class Meter{
          pool==='preview'&&p.previewMicros+amount>cap.previewMonth)throw new Denied(402);
       if(p.inflight>=this.limits.inflightAnonymous)throw new Denied(429);
     }
-    const deadline=Math.min(now.valueOf()+(service==='live'?seconds*1000:25000),
+    // A Live hold covers its own seconds of audio; its deadline leaves the
+    // whole MAX_SEC for the provider to answer before it counts as unknown.
+    const deadline=Math.min(now.valueOf()+(service==='live'?MAX_SEC*1000:25000),
       Date.parse(balance.resetAt),Date.parse(CARD.expires));
     if(deadline-now.valueOf()<1000)throw new Denied(503);
     await tx.query(`INSERT INTO soul.usage(subject,request_id,service,month,price_version,hold,status,deadline,pool,reserved)
@@ -98,11 +100,13 @@ export class Meter{
     if(!result.rows.length||lease.deadline<=this.clock().valueOf())throw new Denied(409);
   }
   // A hold that was never dispatched (cancelled or refused before sending)
-  // stops counting at once instead of at its deadline. A sent hold stays.
-  async release(lease:Lease){
+  // stops counting at once instead of at its deadline. A sent hold stays,
+  // unless server code that marked it sent up front can prove the provider
+  // was never contacted (`unsent`), for example a refused connection.
+  async release(lease:Lease,unsent=false){
     const result=await this.db.query(`UPDATE soul.usage SET status='expired'
-      WHERE subject=$1 AND request_id=$2 AND service=$3 AND status='held' RETURNING hold`,
-      [lease.subject,lease.id,lease.service]);
+      WHERE subject=$1 AND request_id=$2 AND service=$3 AND (status='held' OR $4 AND status IN ('sent','unknown'))
+      RETURNING hold`,[lease.subject,lease.id,lease.service,unsent]);
     return result.rows.length>0;
   }
   // Idempotent: the same receipt settles to the same amount. A different

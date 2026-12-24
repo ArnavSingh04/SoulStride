@@ -60,6 +60,33 @@ CREATE TABLE IF NOT EXISTS soul.reports (
 );
 CREATE INDEX IF NOT EXISTS reports_open ON soul.reports(created) WHERE status='open';
 
+-- Cloud Live: explicit, revocable cloud-audio consent, separate from Guide
+-- consent, and one row per listening session for the one-hour and
+-- one-at-a-time rules. No audio, transcript or cue is stored anywhere.
+CREATE TABLE IF NOT EXISTS soul.live_consent (
+  subject uuid PRIMARY KEY REFERENCES soul.members,
+  approved boolean NOT NULL,
+  adult boolean NOT NULL,
+  changed timestamptz NOT NULL
+);
+CREATE TABLE IF NOT EXISTS soul.live_sessions (
+  subject uuid NOT NULL REFERENCES soul.members,
+  session text NOT NULL CHECK (session ~ '^[A-Za-z0-9_-]{16,64}$'),
+  started timestamptz NOT NULL,
+  last timestamptz NOT NULL,
+  PRIMARY KEY (subject,session)
+);
+CREATE OR REPLACE FUNCTION soul.invalidate_live() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  UPDATE soul.live_consent SET approved=false,changed=now() WHERE subject=NEW.subject;
+  DELETE FROM soul.live_sessions WHERE subject=NEW.subject;
+  RETURN NEW;
+END $$;
+CREATE OR REPLACE TRIGGER invalidate_live_on_access_change
+  AFTER UPDATE OF active, managed, cloud ON soul.members
+  FOR EACH ROW WHEN ((OLD.active,OLD.managed,OLD.cloud) IS DISTINCT FROM (NEW.active,NEW.managed,NEW.cloud))
+  EXECUTE FUNCTION soul.invalidate_live();
+
 -- The runtime login cannot update member flags. These definer functions are
 -- its only way to create an anonymous member, extend one, or erase personal data.
 CREATE OR REPLACE FUNCTION soul.create_anonymous(p_subject uuid, p_secret text, p_pool text,
@@ -94,6 +121,8 @@ BEGIN
   IF NOT EXISTS (SELECT 1 FROM soul.members WHERE subject=p_subject) THEN RETURN false; END IF;
   DELETE FROM soul.threads WHERE subject=p_subject;
   DELETE FROM soul.guide_consent WHERE subject=p_subject;
+  DELETE FROM soul.live_consent WHERE subject=p_subject;
+  DELETE FROM soul.live_sessions WHERE subject=p_subject;
   DELETE FROM soul.sessions WHERE subject=p_subject;
   DELETE FROM soul.devices WHERE subject=p_subject;
   DELETE FROM soul.progress WHERE subject=p_subject;
@@ -105,7 +134,8 @@ BEGIN
   RETURN true;
 END $$;
 
-REVOKE ALL ON soul.devices, soul.reports FROM PUBLIC;
+REVOKE ALL ON soul.devices, soul.reports, soul.live_consent, soul.live_sessions FROM PUBLIC;
+GRANT SELECT,INSERT,UPDATE,DELETE ON soul.live_consent, soul.live_sessions TO soul_api;
 REVOKE ALL ON FUNCTION soul.create_anonymous(uuid,text,text,timestamptz,timestamptz) FROM PUBLIC;
 REVOKE ALL ON FUNCTION soul.extend_anonymous(uuid,timestamptz,timestamptz) FROM PUBLIC;
 REVOKE ALL ON FUNCTION soul.erase_member(uuid,timestamptz) FROM PUBLIC;

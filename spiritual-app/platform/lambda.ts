@@ -19,10 +19,16 @@ export async function handler(event:APIGatewayProxyEventV2){
       integrity=integrityConfig(process.env,{decryptionKey:secret.playIntegrityDecryptionKey,verificationKey:secret.playIntegrityVerificationKey});
       await connection?.close();connection=next;refresh=Date.now()+300000;
     }
+    const path=event.requestContext.http.path, binary=path==='/v2/live/window';
+    // Live wiring after merging platform/live.ts (see LIVE-INTERFACE.md):
+    //   live:{capability:()=>liveCapability(deps),window:(input,now)=>liveWindow(deps,input,now)}
+    //   with deps={enabled:liveFlag(),access:liveAccess(connection),recogniser:transcribeRecogniser(),minimumSeconds:CARD.minimumSeconds}
     const outcome=await api(connection,invoke,undefined,store,{integrity})({method:event.requestContext.http.method,
-      path:event.requestContext.http.path,ip:event.requestContext.http.sourceIp,
+      path,ip:event.requestContext.http.sourceIp,
       bearer:event.headers.authorization,guest:event.headers['x-guest-claim'],
-      body:event.isBase64Encoded?Buffer.from(event.body??'','base64').toString('utf8'):event.body});
+      // PCM must stay binary. Every other body is UTF-8 JSON.
+      ...(binary?{bytes:Buffer.from(event.body??'',event.isBase64Encoded?'base64':'utf8'),headers:event.headers}:
+        {body:event.isBase64Encoded?Buffer.from(event.body??'','base64').toString('utf8'):event.body})});
     console.info('api status',outcome.statusCode);
     return outcome;
   }catch{

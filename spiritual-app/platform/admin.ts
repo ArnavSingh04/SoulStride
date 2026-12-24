@@ -74,12 +74,14 @@ try{
       has_table_privilege('soulstride_runtime','soul.devices','INSERT') AS devices,
       has_table_privilege('soulstride_runtime','soul.reports','INSERT') AS report,
       has_table_privilege('soulstride_runtime','soul.reports','SELECT') AS read_reports,
+      has_table_privilege('soulstride_runtime','soul.live_consent','INSERT') AS live_consent,
+      has_table_privilege('soulstride_runtime','soul.live_sessions','DELETE') AS live_sessions,
       has_table_privilege('soulstride_runtime','soul.members','UPDATE') AS member_update,
       has_table_privilege('soulstride_runtime','soul.members','INSERT') AS member_insert,
       has_function_privilege('soulstride_runtime','soul.create_anonymous(uuid,text,text,timestamptz,timestamptz)','EXECUTE') AS create_anonymous,
       has_function_privilege('soulstride_runtime','soul.erase_member(uuid,timestamptz)','EXECUTE') AS erase,
       has_function_privilege('public','soul.erase_member(uuid,timestamptz)','EXECUTE') AS public_erase`);
-    if(!caps.devices||!caps.report||caps.read_reports||caps.member_update||caps.member_insert||
+    if(!caps.devices||!caps.report||caps.read_reports||!caps.live_consent||!caps.live_sessions||caps.member_update||caps.member_insert||
        !caps.create_anonymous||!caps.erase||caps.public_erase)throw Error('Grant check');
     console.log(caps);
   }else if(cmd==='reports'){

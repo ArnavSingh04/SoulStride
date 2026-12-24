@@ -11,11 +11,21 @@ import {bindDevice,erase,identify,signOut} from './identity';
 import {integrityConfig,type IntegrityConfig} from './integrity';
 import {limits as configured,type Limits} from './limits';
 import {submitReport} from './reports';
+import {liveConsent} from './live-access';
 import type {Provider} from './provider';
 
-type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string};
+// `bytes` and `headers` are only read for the binary Live window route.
+type Input={method:string;path:string;ip:string;bearer?:string;body?:string;guest?:string;
+  bytes?:Buffer;headers?:Record<string,string|undefined>};
 type Response={statusCode:number;headers:Record<string,string>;body:string;isBase64Encoded?:boolean};
-export type Options={integrity?:IntegrityConfig;limits?:Limits};
+// The Live owner's handlers (platform/live.ts) are injected by lambda.ts:
+// window = liveWindow(deps,...) and capability = liveCapability(deps), with
+// deps.access = liveAccess(db). Absent, cloud Live reports unavailable.
+export type LiveRoutes={
+  capability:()=>unknown;
+  window:(input:{bearer?:string;bytes?:Buffer;session?:string;seq?:string;rate?:string},now:Date)=>Promise<{statusCode:number;body:string}>;
+};
+export type Options={integrity?:IntegrityConfig;limits?:Limits;live?:LiveRoutes};
 const respond=(data:unknown,code=200):Response=>({statusCode:code,
   headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'},body:JSON.stringify(data)});
 const field=(payload:unknown,key:string)=>payload&&typeof payload==='object'&&!Array.isArray(payload)?(payload as Record<string,unknown>)[key]:undefined;
@@ -24,6 +34,15 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
   return async(input:Input):Promise<Response>=>{
     try{
       const {method,path,body='',ip,bearer,guest}=input;
+      // Binary PCM window: dispatched before the JSON size limit, never logged.
+      if(method==='POST'&&path==='/v2/live/window'){
+        if(!options.live)return respond({error:'unavailable'},503);
+        const h=input.headers??{};
+        const r=await options.live.window({bearer,bytes:input.bytes,session:h['x-live-session'],seq:h['x-live-seq'],rate:h['x-live-rate']},clock());
+        return {...respond(null,r.statusCode),body:r.body};
+      }
+      if(method==='GET'&&path==='/v2/live')
+        return respond(options.live?options.live.capability():{cloud:'unavailable',windowSeconds:0,sessionSeconds:0,sampleRate:16000});
       if(Buffer.byteLength(body)>32768)throw new Denied(413);
       if(method==='GET'&&path==='/health'){
         const {rows}=await db.query('SELECT 1 FROM soul.evidence LIMIT 1');
@@ -62,6 +81,8 @@ export function api(db:DB,provider:Provider,clock:()=>Date=()=>new Date(),store?
       if(method==='POST'&&path==='/v2/reviews')return respond(await repeats(db,user,payload,guest));
       if(path==='/v2/consent'&&(method==='POST'||method==='GET'))
         return respond(await consent(db,user,clock(),method==='POST'?payload??null:undefined));
+      if(path==='/v2/live/consent'&&(method==='POST'||method==='GET'))
+        return respond(await liveConsent(db,user,clock(),method==='POST'?payload??null:undefined));
       if(method==='POST'&&(path==='/v2/guide'||path==='/v1/guide')){
         if(anonymous){
           // Adults only, explicit v2 consent only, no saved history. A

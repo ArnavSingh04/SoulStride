@@ -10,6 +10,7 @@ export type Limits={
   guidePerIpMinute:number; guidePerDay:number;
   reportsPerDay:number; reportsPerIpDay:number; erasePerIpHour:number;
   inflightPerSubject:number; inflightAnonymous:number;
+  live:{windowSeconds:number;sessionSeconds:number;concurrentSessions:number;windowsPerMinute:number;servicePerMinute:number;idleSeconds:number};
   pool:{month:number;day:number;previewMonth:number};
 };
 export const CEILINGS:Readonly<Limits>=Object.freeze({
@@ -26,6 +27,11 @@ export const CEILINGS:Readonly<Limits>=Object.freeze({
   reportsPerDay:10, reportsPerIpDay:30, erasePerIpHour:20,
   // Holds that may be awaiting a provider at the same moment.
   inflightPerSubject:3, inflightAnonymous:12,
+  // Cloud Live (platform/LIVE-INTERFACE.md): windows of at most 6 s, one
+  // listening session at a time per subject, one hour per session. Twelve
+  // contiguous 5 s windows a minute leave room for a reconnect. A session
+  // counts as current while its last window is under idleSeconds old.
+  live:{windowSeconds:6,sessionSeconds:3600,concurrentSessions:1,windowsPerMinute:20,servicePerMinute:300,idleSeconds:15},
   // Every anonymous identity together, Guide and Live combined. The preview
   // pool (installs without a verified integrity verdict) has its own smaller
   // ceiling inside the anonymous total.
@@ -43,7 +49,7 @@ function lower(env:Env,name:string,ceiling:number){
 }
 export function limits(env:Env=process.env):Limits{
   const c=CEILINGS;
-  return {...c,
+  return {...c,live:{...c.live,servicePerMinute:lower(env,'SS_LIVE_SERVICE_PER_MINUTE',c.live.servicePerMinute)},
     issuePerIpDay:lower(env,'SS_ISSUE_PER_IP_DAY',c.issuePerIpDay),
     issuePerDay:{anonymous:lower(env,'SS_ISSUE_ANONYMOUS_DAY',c.issuePerDay.anonymous),
       preview:lower(env,'SS_ISSUE_PREVIEW_DAY',c.issuePerDay.preview)},

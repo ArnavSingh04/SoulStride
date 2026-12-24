@@ -303,8 +303,44 @@ test('pruning erases idle anonymous identities, expired reports and spent tombst
   assert.equal(await count(db,'SELECT count(*) AS n FROM soul.members WHERE subject=$1',[used.subject]),0);
 });
 
+test('migration 005 is additive and idempotent over existing members, sessions, consent and usage',{timeout:120000},async t=>{
+  const {PGlite}=await import('@electric-sql/pglite');
+  const {vector}=await import('@electric-sql/pglite-pgvector');
+  const {readFileSync}=await import('node:fs');
+  const {authenticate}=await import('../auth');
+  const {Meter}=await import('../meter');
+  const {CARD}=await import('../pricing');
+  const db=new PGlite({extensions:{vector}});
+  t.after(()=>db.close());
+  for(const file of ['001.sql','003-content.sql','004-teaching.sql'])await db.exec(readFileSync(new URL('../'+file,import.meta.url),'utf8'));
+  // A preview 120 database: an invited member with a live session, consent, progress and spending.
+  const {subject,invite}=await member(db);
+  const token=randomBytes(32).toString('base64url');
+  const {digest}=await import('../db');
+  await db.query("INSERT INTO soul.sessions VALUES($1,$2,'2027-01-01')",[digest(token),subject]);
+  await db.query("INSERT INTO soul.guide_consent VALUES($1,2,true,NULL,$2)",[subject,date]);
+  await db.query("INSERT INTO soul.progress VALUES($1,'japji.28','complete','e1',$2,80)",[subject,date]);
+  await db.query(`INSERT INTO soul.usage VALUES($1,'old','guide','2026-12',$2,500,120,'settled',$3,'{"input":1,"output":1}')`,[subject,CARD.version,date]);
+  const before=await db.query<Record<string,unknown>>('SELECT * FROM soul.members');
+  const access=readFileSync(new URL('../005-access.sql',import.meta.url),'utf8');
+  await db.exec(access);await db.exec(access);
+  const after=await db.query<Record<string,unknown>>('SELECT * FROM soul.members');
+  assert.deepEqual(after.rows.map(r=>({...r,kind:undefined,pool:undefined})),before.rows.map(r=>({...r,kind:undefined,pool:undefined})));
+  assert.equal(after.rows[0].kind,'invite');assert.equal(after.rows[0].pool,null);
+  await db.exec('SET ROLE soul_api');
+  const user=await authenticate(db,'Bearer '+token,date);
+  assert.equal(user.kind,'invite');
+  assert.equal((await new Meter(db,()=>date).budget(subject)).spentMicros,120);
+  const handle=api(db,async()=>{throw Error()},()=>date,undefined,{limits:limits({})});
+  const signIn=await handle({method:'POST',path:'/v1/session',ip:'x',body:JSON.stringify({invite})});
+  assert.equal(signIn.statusCode,200);
+  const consent=await handle({method:'GET',path:'/v2/consent',ip:'x',bearer:'Bearer '+token});
+  assert.equal(JSON.parse(consent.body).allow,true);
+  assert.equal((await db.query<{n:number}>('SELECT count(*)::int AS n FROM soul.progress')).rows[0].n,1);
+});
+
 test('limits can only be lowered by configuration',()=>{
-  assert.deepEqual(limits({}),{...CEILINGS,issuePerDay:{...CEILINGS.issuePerDay},pool:{...CEILINGS.pool}});
+  assert.deepEqual(limits({}),{...CEILINGS,issuePerDay:{...CEILINGS.issuePerDay},pool:{...CEILINGS.pool},live:{...CEILINGS.live}});
   const lowered=limits({SS_POOL_MONTH_MICROS:'5000000',SS_POOL_DAY_MICROS:'99000000',SS_ISSUE_PREVIEW_DAY:'abc',SS_INFLIGHT_ANONYMOUS:'-1'});
   assert.equal(lowered.pool.month,5_000_000);
   assert.equal(lowered.pool.day,CEILINGS.pool.day);
