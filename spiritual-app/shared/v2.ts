@@ -40,7 +40,11 @@ export const lessonKey = (entry:Entry,p:Profile)=>'lesson.'+entry.batch+'.'+view
 export const angStart = (a:number)=>1+Math.floor((a-1)/windowWidth)*windowWidth;
 export const angKey = (a:number)=>'ang.'+angStart(a);
 export const digestPattern=/^[0-9a-f]{64}$/;
-const edition=/^2\.\d{1,5}\.\d{1,5}$/;
+// The major version names the channel a client asked for. Preview 120 and
+// earlier accept only 2.x and never request a 3.x edition (see teachingMajor).
+export const teachingMajor=3;
+const edition=/^[23]\.\d{1,5}\.\d{1,5}$/;
+export const editionRank=(s:string)=>s.split('.').reduce((n,part)=>n*100000+Number(part),0);
 const id=/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$/;
 const sourceId=/^(?:jp\.\d{3}|sg\.\d{1,4}\.[A-Z0-9]+)$/;
 const validText=(x:unknown):x is string=>typeof x==='string'&&!!x.trim()&&x.length<=4800&&!/[\u0000-\u0008\u000b-\u001f\u007f\u202a-\u202e\ufffd]/.test(x);
@@ -84,8 +88,7 @@ export function validateManifest(m:CourseManifest,prior?:CourseManifest) {
   checkTeaching(m,sourceId);
   if(prior){
     const rollback=prior.previous===m.version;
-    const rank=(s:string)=>Number(s.split('.')[1])*100000+Number(s.split('.')[2]);
-    insist(rollback||rank(m.version)>=rank(prior.version));
+    insist(rollback||editionRank(m.version)>=editionRank(prior.version));
     if(prior.teaching||m.teaching)checkContinuity(m,prior,rollback);
     else{
       const old=new Map(prior.catalog.map(e=>[e.id,e]));

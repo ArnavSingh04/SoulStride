@@ -1,18 +1,23 @@
 import {variantFor,type Objective} from '../../shared/v1';
+import type {InventoryRow} from '../../shared/teaching';
+import type {Unit} from './author';
 import type {Story} from './compile';
 import {units} from './units';
 
 // Build-only. A prior credit, a source excerpt and a teaching are three
 // different things. Never infer how much has been taught from a count of IDs.
 const title=(o:Objective)=>variantFor(o,{locale:'en',stage:'young'})!.title;
-export function editorial(archive:Objective[],objectives:Story[]){
+// A successor also passes its full lesson registry and the new inventory
+// rows appended after the archive. Without them this is the 2.9.0 report.
+export function editorial(archive:Objective[],objectives:Story[],manuscripts:Unit[]=units,added:InventoryRow[]=[]){
   const source=new Map(archive.map(o=>[o.id,o]));
+  const fresh=new Map(added.map(r=>[r.id,r]));
   const target=new Map<string,Story>();
-  const authors=new Map(units.map(u=>[u.id,u]));
+  const authors=new Map(manuscripts.map(u=>[u.id,u]));
   const inFocus=new Set<string>(),surrounding=new Set<string>();
   const stories=objectives.flatMap(o=>{
     for(const k of o.focus.origins){
-      if(target.has(k)||!source.has(k))throw Error('Invalid editorial claim '+k);
+      if(target.has(k)||!source.has(k)&&!fresh.has(k))throw Error('Invalid editorial claim '+k);
       target.set(k,o);
     }
     const manuscript=authors.get(o.id);
@@ -37,13 +42,21 @@ export function editorial(archive:Objective[],objectives:Story[]){
     return {id:old.id,oldTitle:title(old),passage:old.passageId,decision,into:unit.id,
       title:title(unit),anchor:unit.lineIds[0],focus,occurrences:old.lineIds.length};
   });
+  const appended=added.map(row=>{
+    const unit=target.get(row.id);
+    if(!unit||row.lineIds.some(k=>!unit.focus.context.includes(k)))throw Error('Missing source context '+row.id);
+    return {id:row.id,oldTitle:'',passage:row.passageId,decision:row.id===unit.id?'added' as const:'combine' as const,
+      into:unit.id,title:title(unit),anchor:unit.lineIds[0],focus:row.lineIds.filter(k=>unit.lineIds.includes(k)),
+      occurrences:row.lineIds.length};
+  });
   const combined=decisions.filter(d=>d.decision==='combine').length;
   const pending=decisions.filter(d=>d.decision==='pending').length;
   const counts={prior:decisions.length,reviewed:decisions.length-pending,pending,combined,
     rewritten:decisions.length-pending-combined,stories:stories.length,
     combinedStories:stories.filter(s=>s.origins.length>1).length,
     variants:objectives.reduce((n,o)=>n+(o.focus.archived?0:o.variants.length),0),
-    inventory:archive.reduce((n,o)=>n+o.lineIds.length,0),focus:inFocus.size,
-    contextOnly:[...surrounding].filter(k=>!inFocus.has(k)).length};
-  return {counts,decisions,stories};
+    inventory:[...archive,...added].reduce((n,o)=>n+o.lineIds.length,0),focus:inFocus.size,
+    contextOnly:[...surrounding].filter(k=>!inFocus.has(k)).length,
+    ...(added.length?{added:added.length,addedMerged:appended.filter(d=>d.decision==='combine').length}:{})};
+  return {counts,decisions:[...decisions,...appended],stories};
 }
