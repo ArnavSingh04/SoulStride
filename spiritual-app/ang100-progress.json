@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "baseline": {
     "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
     "branch": "codex/soulstride-next-20261214",
@@ -20,13 +20,15 @@
     "staging": {
       "alias": 37,
       "recorded": "2026-12-15",
-      "liveVerified": false
+      "liveVerified": true,
+      "verifiedBy": "8628662 (evidence/ang100/baseline-live.md)"
     }
   },
   "integration": {
     "branch": "claude/ang100-20261224",
     "worktree": "C:/ss2412/int",
-    "pushed": false
+    "pushed": true,
+    "remote": "origin/claude/ang100-20261224"
   },
   "target": {
     "lastOccurrence": "sg.101.HQW4",
@@ -40,54 +42,152 @@
       "rewrite": 91,
       "new": 146
     },
-    "authored": [],
-    "reviewed": [],
+    "authored": [
+      "japji.33",
+      "siree.44",
+      "siree.0T7",
+      "siree.WJD",
+      "siree.AJW",
+      "siree.741",
+      "siree.MPH",
+      "siree.FYG",
+      "siree.26Z",
+      "siree.LN4",
+      "siree.6CH",
+      "siree.G6Z",
+      "siree.G6Z.giver",
+      "siree.9BG",
+      "siree.9BG.awake",
+      "siree.3V9",
+      "siree.BFC",
+      "siree.22S",
+      "siree.LA0",
+      "siree.1",
+      "siree.2",
+      "siree.3",
+      "siree.3.lowly",
+      "siree.4",
+      "siree.5",
+      "siree.6",
+      "siree.7",
+      "siree.7.belonging",
+      "siree.8",
+      "siree.9",
+      "siree.10",
+      "siree.11",
+      "siree.12",
+      "siree.13",
+      "siree.14"
+    ],
+    "reviewed": [
+      "japji.33",
+      "siree.44",
+      "siree.0T7",
+      "siree.WJD",
+      "siree.AJW",
+      "siree.741",
+      "siree.MPH",
+      "siree.FYG",
+      "siree.26Z",
+      "siree.LN4",
+      "siree.6CH",
+      "siree.G6Z",
+      "siree.G6Z.giver",
+      "siree.9BG",
+      "siree.9BG.awake",
+      "siree.3V9",
+      "siree.BFC",
+      "siree.22S",
+      "siree.LA0",
+      "siree.1",
+      "siree.2",
+      "siree.3",
+      "siree.3.lowly",
+      "siree.4",
+      "siree.5",
+      "siree.6",
+      "siree.7",
+      "siree.7.belonging",
+      "siree.8",
+      "siree.9",
+      "siree.10",
+      "siree.11",
+      "siree.12",
+      "siree.13",
+      "siree.14"
+    ],
     "integrated": [],
     "firstUnresolved": "sg.14.6QG7",
     "lastCompleteAng": 13,
     "calibration": {
-      "japji.33": "review: revise (36/36 blind); fixing",
-      "siree.44": "review: revise (36/36 blind); fixing",
-      "siree.0T7": "review: revise (42/42 blind); fixing"
+      "japji.33": "pass (second blind solve 36/36)",
+      "siree.44": "pass (36/36)",
+      "siree.0T7": "pass (42/42)"
     },
     "batches": {
       "N1": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_14f44457-e4d",
-        "jobs": [
-          "WJD",
-          "AJW",
-          "741",
-          "MPH",
-          "FYG",
-          "26Z",
-          "LN4",
-          "6CH",
-          "G6Z",
-          "9BG",
-          "3V9",
-          "BFC",
-          "22S",
-          "LA0"
-        ]
+        "commit": "b9b5084",
+        "angs": "50-57"
+      },
+      "R1": {
+        "status": "done",
+        "runId": "wf_4bc8bb85-ebe",
+        "commit": "823c2f8",
+        "angs": "14-19"
+      },
+      "N2": {
+        "status": "running",
+        "runId": "wf_eef0c746-d70",
+        "angs": "57-68"
+      },
+      "R2": {
+        "status": "running",
+        "runId": "wf_b5729de7-880",
+        "angs": "19-25"
       }
     },
     "drafts": {
-      "new": 146,
-      "rewrite": "in progress"
+      "units": 237,
+      "proposedLessons": 243,
+      "commit": "a0041c2"
+    },
+    "edition": {
+      "version": "2.10.0",
+      "pointer": "existing teaching channel",
+      "proof": "tests/preview120.test.ts"
+    },
+    "remaining": {
+      "jobs": 183,
+      "lessons": 209,
+      "japjiToSohilaRevisions": 20
     }
   },
   "workstreams": {
-    "course": "not started",
-    "lessons": "calibration fixing; batch N1 running",
-    "live": "not started",
-    "access": "not started",
-    "guide": "not started",
-    "design": "not started",
-    "baseline": "done (8628662)",
+    "course": "merged df95406",
+    "lessons": "batches N2/R2 running",
+    "live": "merged 4e12664",
+    "access": "merged 1366f4a; 005 applied on staging",
+    "guide": "merged f6d9d5a (v3 inert until index switch; 006 not applied)",
+    "design": "resumed",
+    "baseline": "done 8628662",
     "release": "not started",
-    "play": "checklist done (bb32062)"
+    "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "node scripts/ang100-plan.cjs --write",
-  "next": "When N1 completes: inspect results, commit lessons, launch next new-range batches and rewrite-range batches once rewrite drafts finish."
+  "lastSuccessfulCommand": "Workflow N2/R2 launched; npm run admin -- access-migrate (staging)",
+  "next": "Merge design; apply 006, deploy API v38 with template reconciliation and rollback to 37; build signed APK 121 from integration; continue lesson batches in source order.",
+  "staging": {
+    "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
+    "migrations": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005-access"
+    ],
+    "alias": 37,
+    "teaching": "2.9.0",
+    "guideIndex": "64d2c715…"
+  }
 }
