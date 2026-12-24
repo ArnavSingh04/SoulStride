@@ -150,9 +150,12 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
     else study({entry:e,review:false,resume:!!s.parked?.[e.id+'/study'],again:false});
   };
   const choose=async(chosen?:string)=>{
-    if(await save({...s,strand:chosen})){toggle(false);list.current?.scrollToOffset({offset:0,animated:motion})}
+    if(await save({...s,strand:chosen})){toggle(false);toTop()}
   };
-  const toTop=()=>list.current?.scrollToOffset({offset:0,animated:motion});
+  // Android can coalesce the last scroll event of a fling or a programmatic
+  // scroll, so also settle the sticky bar when movement ends.
+  const track=(y:number)=>setDistant(y>header.current-24);
+  const toTop=()=>{list.current?.scrollToOffset({offset:0,animated:motion});setDistant(false)};
   const card=<View onLayout={e=>{header.current=e.nativeEvent.layout.height}} style={{paddingHorizontal:space.lg,paddingBottom:space.sm,gap:space.md}}>
     <View testID="unit" style={{padding:space.lg,borderRadius:radius.xl,backgroundColor:p.mint,gap:6}}>
       <View style={{flexDirection:'row',alignItems:'center',gap:6}}>
@@ -242,7 +245,8 @@ function Journey({course,s,save,entries,today,study,read,active,linked,testPath}
     </Bar>
     <FlatList ref={list} data={rows} extraData={[s.done,s.step,current,lang]} testID="journey" keyExtractor={r=>r.kind==='lesson'?'l'+r.i:r.kind==='section'?'s'+r.sec.key:'c'+r.c.strand}
       ListHeaderComponent={card} renderItem={renderRow} initialNumToRender={14} maxToRenderPerBatch={12} windowSize={9}
-      onScroll={({nativeEvent:e})=>setDistant(e.contentOffset.y>header.current-24)} scrollEventThrottle={120}
+      onScroll={({nativeEvent:e})=>track(e.contentOffset.y)} scrollEventThrottle={120}
+      onScrollEndDrag={({nativeEvent:e})=>track(e.contentOffset.y)} onMomentumScrollEnd={({nativeEvent:e})=>track(e.contentOffset.y)}
       ListFooterComponent={<View style={{height:space.xl}}/>}/>
     {distant&&<View style={{paddingHorizontal:space.lg,paddingTop:space.sm,paddingBottom:10,borderTopWidth:1,borderColor:p.edge,flexDirection:narrow?'column':'row',gap:space.sm}}>
       <View style={{flex:narrow?undefined:1}}><Button id="return-current" secondary icon="arrow-up" action={toTop} label={t('Up next','आगे','ਅਗਲਾ')}/></View>
