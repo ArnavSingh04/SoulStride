@@ -93,7 +93,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
         <Item id="microphone" icon="mic-outline" label={speech} onPress={()=>show('permit')}/>
         {!s.managed&&<Item id="live-choices" icon="radio-outline" label={t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ')} onPress={live}/>}
         {installed&&<Item id="remove-speech" icon="trash-outline" label={t('Remove speech model','आवाज़ का मॉडल हटाएँ','ਆਵਾਜ਼ ਦਾ ਮਾਡਲ ਹਟਾਓ')} detail="184 MB"
-          onPress={()=>{audio?.removeModel();present(false);void save({...s,privateAudio:false})}}/>}
+          onPress={()=>{audio?.removeModel();present(false);void save({...s,privateAudio:false,cloudAudio:false})}}/>}
       </Group>
       <Divider/>
       <Group label={t('About SoulStride','SoulStride के बारे में','SoulStride ਬਾਰੇ')}>
@@ -114,7 +114,7 @@ export function Settings({device,back,openAa,routine,live}:Props){
       {stages.map(stage=><Item key={stage} id={'stage-'+stage} label={labels[stage][0]} detail={labels[stage][1]} selected={s.stage===stage}
         onPress={async()=>{
           if(stage==='child')audio?.stop();
-          if(await save({...changeProfile(s,{stage}),managed:stage==='child',consent:stage==='child'?0:s.consent,privateAudio:false}))close();
+          if(await save({...changeProfile(s,{stage}),managed:stage==='child',consent:stage==='child'?0:s.consent,privateAudio:false,cloudAudio:false}))close();
         }}/>)}
     </ScrollView></Sheet>}
     {sheet==='logout'&&<Sheet title={signOut} close={close}>
@@ -134,8 +134,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
         <T>{t('Listening stops when you leave Live. Audio stays on this device. You can withdraw permission in Android settings.',
           'इस स्क्रीन से बाहर जाने पर सुनना बंद होता है। आवाज़ फ़ोन पर रहती है। एंड्रॉइड में अनुमति हटा सकते हैं।',
           'ਸਕ੍ਰੀਨ ਛੱਡਦਿਆਂ ਸੁਣਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ। ਆਵਾਜ਼ ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਰਹਿੰਦੀ ਹੈ। ਐਂਡਰਾਇਡ ਵਿੱਚ ਇਜਾਜ਼ਤ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ।')}</T>
-        {s.privateAudio&&<Button id="withdraw" secondary label={t('Turn off listening','सुनना बंद करें','ਸੁਣਨਾ ਬੰਦ ਕਰੋ')}
-          action={()=>{audio?.stop();void save({...s,privateAudio:false});close()}}/>}
+        {(s.privateAudio||s.cloudAudio)&&<Button id="withdraw" secondary label={t('Turn off listening','सुनना बंद करें','ਸੁਣਨਾ ਬੰਦ ਕਰੋ')}
+          action={()=>{audio?.stop();void save({...s,privateAudio:false,cloudAudio:false});close()}}/>}
         <Button id="open-system" icon="settings-outline" label={t('Android settings','एंड्रॉइड सेटिंग्स','ਐਂਡਰਾਇਡ ਸੈਟਿੰਗਾਂ')}
           action={()=>{audio?.stop();void Linking.openSettings().catch(()=>problem(true));close()}}/>
       </ScrollView>

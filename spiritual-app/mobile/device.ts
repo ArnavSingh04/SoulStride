@@ -90,7 +90,7 @@ export function useDevice(){
       if(auth){
         // A managed approval is bound to exactly one token. A fresh sign-in
         // never inherits that visit's approval or a grant from another device.
-        if(auth.managed)state={...state,stage:'child',managed:true,privateAudio:false,consent:0};
+        if(auth.managed)state={...state,stage:'child',managed:true,privateAudio:false,cloudAudio:false,consent:0};
         if(state.consent===2&&(!auth.cloud||state.revocationPending||!await client.consent(auth).catch(()=>false))){
           state={...state,consent:0};
         }

@@ -3,15 +3,19 @@ import {AppState,Linking,PermissionsAndroid,ScrollView,View} from 'react-native'
 import {useKeepAwake} from 'expo-keep-awake';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type {State} from '../model';
-import {positionLabel,titleFor,type Target} from '../reading';
+import {angLabel,pageOf,positionLabel,titleFor,type Target} from '../reading';
 import type {Open} from '../Library';
 import {Bar,Aa,Link,type Save} from '../Controls';
 import {Item,Sheet,Tool} from '../reader/controls';
 import {SearchSheet} from '../reader/SearchSheet';
 import {Button,T,useUI} from '../ui';
+import {ensureAng} from '../../sources/pages';
+import {lineById} from '../../sources/reader';
 import {audio,type Pulse} from './native';
-import {FollowSession,spoken as prayer,type LiveView} from './follow';
+import {FollowSession,type LiveView} from './follow';
 import {ReadingWindow} from './ReadingWindow';
+import {cloudProvider} from './cloud';
+import {releaseMatcher,sourceOf} from './sggs';
 
 type Props={s:State;save:Save;open:Open;openAa:()=>void;close:()=>void;active:boolean};
 const mic=PermissionsAndroid.PERMISSIONS.RECORD_AUDIO;
@@ -36,20 +40,31 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
   const [afterConsent,requestDownload]=useState(false);
   const [focus,refocus]=useState(0);
   const [sheet,show]=useState<'search'|'opt'>();
+  const [cloudReady,offerCloud]=useState(false);
+  const [page,setPage]=useState<{ang:number;state:'loading'|'ready'|'missing'}>();
   const stats=useRef<number[][]>([]);
   const history=useRef<number[][]>([]);
   const analysed=useRef([0,0,0,0,0]);
   const managed=s.stage==='child'||!!s.managed;
-  const {on,status:state,seconds,current,display,mode,percent,supported}=view;
+  const {on,status:state,seconds,current,display,mode,percent,supported,route,reconnecting,tentative}=view;
   const refresh=useCallback(()=>render(follow.view()),[follow]);
   const stop=()=>{follow.stop();refresh()};
-  useLayoutEffect(()=>()=>follow.clear(),[follow]);
+  useLayoutEffect(()=>()=>{follow.clear();releaseMatcher()},[follow]);
   useLayoutEffect(()=>{
-    follow.access(active,!managed&&!!s.privateAudio);
+    follow.access(active,!managed&&!!(s.privateAudio||s.cloudAudio));
     if(active)ready(!!audio?.available());
     if(!active||managed){show(undefined);requestDownload(false)}
     refresh();
-  },[follow,refresh,active,managed,s.privateAudio]);
+  },[follow,refresh,active,managed,s.privateAudio,s.cloudAudio]);
+  // Cloud listening is offered only when this build can upload, a grant
+  // provider exists and the server says the service is actually available.
+  useEffect(()=>{
+    const provider=cloudProvider();
+    if(!active||managed||!audio?.listenCloud||!provider){offerCloud(false);return}
+    let live=true;
+    provider.available().then(ok=>{if(live)offerCloud(ok)},()=>{if(live)offerCloud(false)});
+    return ()=>{live=false};
+  },[active,managed]);
   useEffect(()=>{
     if(!afterConsent||!s.privateAudio)return;
     requestDownload(false);
@@ -57,6 +72,18 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
       follow.download();refresh();
     }
   },[afterConsent,follow,refresh,active,managed,s.privateAudio]);
+  // A matched SGGS line opens on its Ang. The Reader fetches and verifies the
+  // page; until then the screen names the place but shows no guessed text.
+  const ang=current&&pageOf(current.seq);
+  useEffect(()=>{
+    if(!ang)return;
+    let live=true;
+    if(lineById(current!.id)){setPage({ang,state:'ready'});return}
+    setPage({ang,state:'loading'});
+    ensureAng(ang).then(()=>{if(live){setPage({ang,state:lineById(current!.id)?'ready':'missing'})}},
+      ()=>{if(live)setPage({ang,state:'missing'})});
+    return ()=>{live=false};
+  },[ang,current]);
   useEffect(()=>{
     const process=(pulse:Pulse)=>{
       if(pulse.session<0||pulse.session!==follow.view().session)return;
@@ -66,7 +93,7 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
         // Numeric traces in the private, prerecorded build only. Keep the
         // recogniser result separate from the held or manually pinned line.
         const {value,millis}=pulse;
-        stats.current.push([value,millis,m.index,Math.round(m.score*100),Math.round(m.margin*100),m.accepted??-1]);
+        stats.current.push([value,millis,m.index,m.state==='locked'?2:m.state==='tentative'?1:0,0,m.accepted??-1]);
         history.current.push([value,next.current?.index??-1,displayCode[next.display]]);
         if(stats.current.length>90){stats.current.shift();history.current.shift()}
         const [count,hits,total,,peak]=analysed.current;
@@ -88,10 +115,14 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     return ()=>clearTimeout(timer);
   },[follow,refresh,view]);
 
+  const useCloud=!!s.cloudAudio&&cloudReady&&!installed;
   const listen=async()=>{
     if(!audio||managed||!active||!supported||AppState.currentState!=='active')return;
-    if(!s.privateAudio){show('opt');return}
-    if(!audio.available()){follow.download();refresh();return}
+    if(!s.privateAudio&&!s.cloudAudio){show('opt');return}
+    if(!useCloud&&!audio.available()){
+      if(s.privateAudio){follow.download();refresh()}else show('opt');
+      return;
+    }
     const ticket=follow.ask();
     if(ticket===undefined)return;
     refresh();
@@ -100,7 +131,12 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
       allowed=lab||await PermissionsAndroid.check(mic)||
         await PermissionsAndroid.request(mic)===PermissionsAndroid.RESULTS.GRANTED;
     }catch{/* Permission remains off. */}
-    if(follow.permit(ticket,allowed,AppState.currentState==='active')){
+    let grant;
+    if(allowed&&useCloud){
+      try{grant=await cloudProvider()?.grant()}catch{/* No grant, no cloud session. */}
+      if(!grant){follow.permit(ticket,true,false);refresh();return}
+    }
+    if(follow.permit(ticket,allowed,AppState.currentState==='active',grant)){
       stats.current=[];history.current=[];analysed.current=[0,0,0,0,0];
     }
     refresh();
@@ -112,15 +148,19 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     t('Resume','फिर सुनें','ਫੇਰ ਸੁਣੋ'):t('Listen','सुनें','ਸੁਣੋ');
   const title=t('Follow Live','साथ पढ़ें','ਨਾਲ ਪੜ੍ਹੋ');
   const download=t('Download speech model','आवाज़ का मॉडल डाउनलोड करें','ਆਵਾਜ਼ ਦਾ ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰੋ');
-  const finding=t('Finding your place…','पंक्ति खोज रहे हैं…','ਪੰਕਤੀ ਲੱਭ ਰਹੇ ਹਾਂ…');
+  const finding=t('Listening anywhere in Sri Guru Granth Sahib Ji…','श्री गुरु ग्रंथ साहिब जी में कहीं भी सुन रहे हैं…','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਕਿਤੇ ਵੀ ਸੁਣ ਰਹੇ ਹਾਂ…');
 
   const pending=state==='preparing'||state==='downloading'||state==='asking';
   const icon=on?'radio':pending?'time-outline':'mic-outline';
   const messages:Partial<Record<LiveView['status'],string>>={
-    listening:t('Listening on this device','फ़ोन पर सुन रहे हैं','ਫ਼ੋਨ ਉੱਤੇ ਸੁਣ ਰਹੇ ਹਾਂ'),
+    listening:route==='cloud'?t('Listening · speech service','सुन रहे हैं · आवाज़ सेवा','ਸੁਣ ਰਹੇ ਹਾਂ · ਆਵਾਜ਼ ਸੇਵਾ'):
+      t('Listening on this device','फ़ोन पर सुन रहे हैं','ਫ਼ੋਨ ਉੱਤੇ ਸੁਣ ਰਹੇ ਹਾਂ'),
     stopped:t('Listening stopped','सुनना बंद है','ਸੁਣਨਾ ਬੰਦ ਹੈ'),
     ended:t('Listening ended','सुनना बंद हुआ','ਸੁਣਨਾ ਬੰਦ ਹੋ ਗਿਆ'),
     interrupted:t('Listening paused','सुनना रुका है','ਸੁਣਨਾ ਰੁਕਿਆ ਹੈ'),
+    limit:t('Listening through the speech service is used up for this month. You can still search and read.',
+      'इस महीने आवाज़ सेवा से सुनना पूरा हो गया। आप फिर भी खोजकर पढ़ सकते हैं।','ਇਸ ਮਹੀਨੇ ਆਵਾਜ਼ ਸੇਵਾ ਨਾਲ ਸੁਣਨਾ ਪੂਰਾ ਹੋ ਗਿਆ। ਤੁਸੀਂ ਫਿਰ ਵੀ ਲੱਭ ਕੇ ਪੜ੍ਹ ਸਕਦੇ ਹੋ।'),
+    refused:t('Listening through the speech service is off for this profile.','इस प्रोफ़ाइल के लिए आवाज़ सेवा बंद है।','ਇਸ ਪ੍ਰੋਫ਼ਾਈਲ ਲਈ ਆਵਾਜ਼ ਸੇਵਾ ਬੰਦ ਹੈ।'),
     denied:t('Microphone access is off. You can still find a line by hand.','माइक्रोफ़ोन बंद है। आप ख़ुद पंक्ति खोज सकते हैं।','ਮਾਈਕ ਬੰਦ ਹੈ। ਆਪ ਪੰਕਤੀ ਲੱਭ ਸਕਦੇ ਹੋ।'),
     ready:t('Ready. Tap Listen to begin.','तैयार है। सुनें दबाएँ।','ਤਿਆਰ ਹੈ। ਸੁਣੋ ਦਬਾਓ।'),
     unsupported:t('This phone can’t run the speech model.','इस फ़ोन पर आवाज़ का मॉडल नहीं चल सकता।','ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਆਵਾਜ਼ ਦਾ ਮਾਡਲ ਨਹੀਂ ਚੱਲ ਸਕਦਾ।'),
@@ -129,35 +169,49 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     preparing:t('Preparing to listen…','सुनने की तैयारी…','ਸੁਣਨ ਦੀ ਤਿਆਰੀ…'),
     asking:t('Waiting for permission','अनुमति का इंतज़ार','ਇਜਾਜ਼ਤ ਦੀ ਉਡੀਕ')
   };
-  const details=t('For spoken Japji Sahib. A possible line appears only after repeated matches. Check it before you follow. Singing and other prayers need manual search.',
-    'बोले हुए जपुजी साहिब के लिए। बार-बार मेल होने पर संभावित पंक्ति दिखती है। पहले जाँचें। गायन और अन्य पाठ के लिए ख़ुद खोजें।',
-    'ਬੋਲੇ ਜਪੁਜੀ ਸਾਹਿਬ ਲਈ। ਵਾਰ ਵਾਰ ਮੇਲ ਹੋਣ ਉੱਤੇ ਸੰਭਾਵੀ ਪੰਕਤੀ ਦਿਸੇਗੀ। ਪਹਿਲਾਂ ਵੇਖੋ। ਕੀਰਤਨ ਤੇ ਹੋਰ ਪਾਠ ਲਈ ਆਪ ਲੱਭੋ।');
+  const details=t('Start anywhere in Sri Guru Granth Sahib Ji, spoken or sung. A place opens only after several lines agree, and a refrain shared by many shabads waits for the next line. Check it before you follow. Recognition is experimental.',
+    'श्री गुरु ग्रंथ साहिब जी में कहीं से भी शुरू करें, पाठ या कीर्तन। कई पंक्तियों के मेल के बाद ही जगह खुलती है। कई शबदों में आने वाली पंक्ति अगली पंक्ति तक रुकती है। पहले जाँचें। पहचान प्रायोगिक है।',
+    'ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਕਿਤੋਂ ਵੀ ਸ਼ੁਰੂ ਕਰੋ, ਪਾਠ ਜਾਂ ਕੀਰਤਨ। ਕਈ ਪੰਕਤੀਆਂ ਦੇ ਮੇਲ ਤੋਂ ਬਾਅਦ ਹੀ ਥਾਂ ਖੁੱਲ੍ਹਦੀ ਹੈ। ਕਈ ਸ਼ਬਦਾਂ ਵਿੱਚ ਆਉਣ ਵਾਲੀ ਪੰਕਤੀ ਅਗਲੀ ਪੰਕਤੀ ਤੱਕ ਉਡੀਕਦੀ ਹੈ। ਪਹਿਲਾਂ ਵੇਖੋ। ਪਛਾਣ ਤਜਰਬਾ ਹੈ।');
   const pinLabel=t('Pin this line','पंक्ति पिन करें','ਪੰਕਤੀ ਪਿੰਨ ਕਰੋ');
 
   const rejoin=on?t('Follow again','फिर साथ पढ़ें','ਫੇਰ ਨਾਲ ਪੜ੍ਹੋ'):t('Release pin','पिन हटाएँ','ਪਿੰਨ ਹਟਾਓ');
   const search=on?t('Stop and search','रोकें और खोजें','ਰੋਕ ਕੇ ਲੱਭੋ'):t('Find a line by hand','ख़ुद पंक्ति खोजें','ਆਪ ਪੰਕਤੀ ਲੱਭੋ');
   const label={
-    match:t('Possible match','संभावित मेल','ਸੰਭਾਵੀ ਮੇਲ'),
+    match:t('Following','साथ पढ़ रहे हैं','ਨਾਲ ਪੜ੍ਹ ਰਹੇ ਹਾਂ'),
     held:t('Last matched','पिछला मेल','ਪਿਛਲਾ ਮੇਲ'),
     manual:t('Your place','आपकी जगह','ਤੁਹਾਡੀ ਥਾਂ'),
     pinned:t('Pinned','चुनी पंक्ति','ਚੁਣੀ ਪੰਕਤੀ'),
     browsing:t('Browsing','ख़ुद पढ़ रहे हैं','ਆਪ ਪੜ੍ਹ ਰਹੇ ਹੋ'),
     empty:''
   }[display];
+  const source=current&&page?.state!=='loading'?sourceOf(lineById(current.id),lang):undefined;
+  const where=current&&[label,source?.raag??titleFor(current,lang),source?.author,positionLabel(current,lang)].filter(Boolean).join(' · ');
   const status=managed?
     <T>{t('Listening is off for younger readers. Search and pin a line below.','बच्चों के लिए सुनना बंद है। नीचे पंक्ति खोजकर चुनें।','ਬੱਚਿਆਂ ਲਈ ਸੁਣਨਾ ਬੰਦ ਹੈ। ਹੇਠੋਂ ਪੰਕਤੀ ਲੱਭੋ।')}</T>:
     !audio?<T color={p.error}>{messages.unsupported}</T>:
-    !supported?<T size={14} color={p.soft}>{t('Listening is for spoken Japji Sahib only.','केवल बोले हुए जपुजी साहिब को सुन सकते हैं।','ਸਿਰਫ਼ ਬੋਲ ਕੇ ਪੜ੍ਹੇ ਜਪੁਜੀ ਸਾਹਿਬ ਨੂੰ ਸੁਣ ਸਕਦੇ ਹਾਂ।')}</T>:
+    !supported?<T size={14} color={p.soft}>{t('Listening follows Sri Guru Granth Sahib Ji. Read this prayer by hand.','सुनना श्री गुरु ग्रंथ साहिब जी के साथ चलता है। यह पाठ ख़ुद पढ़ें।','ਸੁਣਨਾ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਨਾਲ ਚੱਲਦਾ ਹੈ। ਇਹ ਪਾਠ ਆਪ ਪੜ੍ਹੋ।')}</T>:
     <>
       {messages[state]&&<View style={{flexDirection:'row',gap:8,alignItems:'center'}}>
-        {on&&<Ionicons name="radio" size={20} color={p.action}/>}
-        <T size={current||on?14:16} live heavy color={on?p.action:p.ink} style={{flex:1}}>{messages[state]}</T>
+        {on&&<Ionicons name={reconnecting?'cloud-offline-outline':'radio'} size={20} color={reconnecting?p.soft:p.action}/>}
+        <T size={current||on?14:16} live heavy color={on&&!reconnecting?p.action:p.ink} style={{flex:1}}>
+          {reconnecting?t('Reconnecting… the text stays here','फिर से जुड़ रहे हैं… पाठ यहीं रहेगा','ਮੁੜ ਜੁੜ ਰਹੇ ਹਾਂ… ਪਾਠ ਇੱਥੇ ਹੀ ਰਹੇਗਾ'):messages[state]}
+        </T>
       </View>}
       {on&&!current&&<T size={18} color={p.soft}>{finding}</T>}
+      {on&&!current&&tentative&&<T size={14} color={p.soft} live>
+        {t('Possible place','संभावित जगह','ਸੰਭਾਵੀ ਥਾਂ')+' · '+(pageOf(tentative.seq)?angLabel(pageOf(tentative.seq)!,lang):positionLabel(tentative,lang))+' · '+
+          t('checking','जाँच रहे हैं','ਜਾਂਚ ਰਹੇ ਹਾਂ')}
+      </T>}
       {state==='denied'&&<Link id="manage-mic" icon="settings-outline" label={t('Android settings','एंड्रॉइड सेटिंग्स','ਐਂਡਰਾਇਡ ਸੈਟਿੰਗਾਂ')} action={()=>void Linking.openSettings().catch(()=>{})}/>}
-      {!installed&&!pending&&<T size={14} color={p.soft}>{t('One download · 184 MB. Your voice stays on this phone.','एक बार 184 MB डाउनलोड। आवाज़ फ़ोन पर ही रहेगी।','ਇੱਕ ਵਾਰ 184 MB ਡਾਊਨਲੋਡ। ਆਵਾਜ਼ ਫ਼ੋਨ ਉੱਤੇ ਹੀ ਰਹੇਗੀ।')}</T>}
+      {!installed&&!useCloud&&!pending&&<T size={14} color={p.soft}>{t('One download · 184 MB. Your voice stays on this phone.','एक बार 184 MB डाउनलोड। आवाज़ फ़ोन पर ही रहेगी।','ਇੱਕ ਵਾਰ 184 MB ਡਾਊਨਲੋਡ। ਆਵਾਜ਼ ਫ਼ੋਨ ਉੱਤੇ ਹੀ ਰਹੇਗੀ।')}</T>}
     </>;
   const find=<Item id="correct-live" icon="search-outline" label={search} onPress={manual}/>;
+  const reading=current&&(page?.state==='loading'||page?.state==='missing')&&page.ang===ang?
+    <View style={{padding:16,gap:8}}>
+      <T size={16}>{page.state==='loading'?t('Opening','खोल रहे हैं','ਖੋਲ੍ਹ ਰਹੇ ਹਾਂ')+' '+angLabel(page.ang,lang)+'…':
+        t('This Ang isn’t on the phone yet. Connect to the internet to show the text.','यह अंग अभी फ़ोन पर नहीं है। पाठ दिखाने के लिए इंटरनेट से जुड़ें।','ਇਹ ਅੰਗ ਹਾਲੇ ਫ਼ੋਨ ਉੱਤੇ ਨਹੀਂ ਹੈ। ਪਾਠ ਵੇਖਣ ਲਈ ਇੰਟਰਨੈੱਟ ਨਾਲ ਜੁੜੋ।')}</T>
+      {find}
+    </View>:null;
   return <View style={{flex:1}}>
     <Bar title={title} onBack={()=>{follow.stop();close()}}><Aa onPress={()=>{if(on||pending)stop();openAa()}}/></Bar>
     {on&&active&&<StayVisible/>}
@@ -167,18 +221,16 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     {current?<View style={{flex:1}}>
       <View style={{paddingHorizontal:16,paddingVertical:6,gap:4}}>
         {status}
-        <T size={14} heavy color={display==='held'||display==='manual'?p.soft:p.action}>
-          {label} · {titleFor(current,lang)} · {positionLabel(current,lang)}
-        </T>
+        <T size={14} heavy color={display==='held'||display==='manual'||reconnecting?p.soft:p.action}>{where}</T>
       </View>
-      <ReadingWindow s={s} current={current} display={display} focus={focus} choose={choose} browse={()=>{follow.browse();refresh()}}>
+      {reading??<ReadingWindow s={s} current={current} display={reconnecting&&display==='match'?'held':display} focus={focus} choose={choose} browse={()=>{follow.browse();refresh()}}>
         <View style={{alignItems:'center',flexDirection:'row',justifyContent:'space-between',gap:8,flexWrap:'wrap'}}>
           <Link id="open-pinned" icon="book-outline" label={t('Open in Read','पाठ में खोलें','ਪਾਠ ਵਿੱਚ ਖੋਲ੍ਹੋ')} action={()=>{if(on||pending)stop();open(current)}}/>
           {!on&&(mode==='pinned'?<Link id="rejoin" label={rejoin} action={release}/>:
             <Link id="pin" label={pinLabel} action={()=>choose(current)}/>)}
         </View>
         {find}
-      </ReadingWindow>
+      </ReadingWindow>}
     </View>:<ScrollView contentContainerStyle={{paddingHorizontal:16,paddingVertical:on?6:16,gap:on?10:16}}>
       {!on&&<View style={{flexDirection:'row',gap:12,alignItems:'center'}}>
         <View style={{height:54,width:54,borderRadius:21,backgroundColor:p.mint,alignItems:'center',justifyContent:'center'}}>
@@ -186,7 +238,7 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
         </View>
         <View style={{flex:1,gap:3}}>
           <T size={14} color={p.action} heavy>{t('Private experiment','निजी प्रयोग','ਨਿੱਜੀ ਤਜਰਬਾ')}</T>
-          <T heading size={20}>{prayer.title[lang]}</T>
+          <T heading size={20}>{t('Sri Guru Granth Sahib Ji','श्री गुरु ग्रंथ साहिब जी','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ')}</T>
         </View>
       </View>}
       {!on&&!pending&&<T size={16}>{details}</T>}
@@ -196,29 +248,42 @@ function LiveScreen({s,save,open,openAa,close,active}:Props){
     {lab&&<>
       <View accessible testID="lab-timing" accessibilityLabel={JSON.stringify(stats.current)} style={{height:2}}/>
       <View accessible testID="lab-history" accessibilityLabel={JSON.stringify(history.current)} style={{height:2}}/>
-      <View accessible testID="lab-position" accessibilityLabel={JSON.stringify([view.session,current?.index??-1,displayCode[display]])} style={{height:2}}/>
+      <View accessible testID="lab-position" accessibilityLabel={JSON.stringify([view.session,current?.index??-1,displayCode[display],current?.id??''])} style={{height:2}}/>
     </>}
     {audio&&!managed&&supported&&<View style={{padding:16,paddingTop:8,flexDirection:'row',alignItems:'center',gap:8}}>
       {on&&mode!=='auto'&&<View style={{maxWidth:'37%'}}><Link id="rejoin" label={rejoin} action={release}/></View>}
       {on&&mode!=='pinned'&&<Tool id="pin" label={pinLabel} icon="pin-outline" disabled={!current} onPress={()=>{if(current)choose(current)}}/>}
       <View style={{flex:1}}>
         {pending||on?<Button id="stop-live" icon="stop" label={t('Stop','रोकें','ਰੋਕੋ')+(on?' · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'')} action={stop}/>:
-          <Button id="listen" icon={installed?'mic-outline':'download-outline'} label={installed?listenLabel:download} action={listen}/>}
+          <Button id="listen" icon={installed||useCloud?'mic-outline':'download-outline'} label={installed||useCloud||!s.privateAudio?listenLabel:download} action={listen}/>}
       </View>
       {on&&mode!=='browsing'&&<Tool id="search-live" label={search} icon="search-outline" onPress={manual}/>}
     </View>}
     {sheet==='search'&&<SearchSheet s={s} select={choose} close={()=>show(undefined)}/>}
-    {sheet==='opt'&&<Sheet title={t('Listen privately','निजी रूप से सुनें','ਨਿੱਜੀ ਤੌਰ ਤੇ ਸੁਣੋ')} close={()=>show(undefined)}>
+    {sheet==='opt'&&<Sheet title={t('Listen and follow','सुनें और साथ पढ़ें','ਸੁਣੋ ਤੇ ਨਾਲ ਪੜ੍ਹੋ')} close={()=>show(undefined)}>
       <ScrollView contentContainerStyle={{padding:18,gap:12}}>
-        <T>{t('Download the Punjabi model from Hugging Face over Wi-Fi. Tap Listen afterwards to grant microphone access. The model runs here. No audio or transcripts are saved or sent. Stop any time. Listening also ends if you leave or after one hour.',
-          'वाई-फ़ाई से Hugging Face का पंजाबी मॉडल डाउनलोड करें। फिर सुनें पर टैप करके माइक्रोफ़ोन की अनुमति दें। आवाज़ या उसके शब्द न सहेजे जाते हैं न भेजे जाते हैं। कभी भी रोकें। बाहर जाने पर या एक घंटे बाद यह रुक जाएगा।',
-          'ਵਾਈ-ਫਾਈ ਉੱਤੇ Hugging Face ਤੋਂ ਪੰਜਾਬੀ ਮਾਡਲ ਲਵੋ। ਫੇਰ ਸੁਣੋ ਦਬਾ ਕੇ ਮਾਈਕ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਆਵਾਜ਼ ਜਾਂ ਸ਼ਬਦ ਕਿਤੇ ਨਹੀਂ ਭੇਜੇ ਜਾਂ ਸੰਭਾਲੇ ਜਾਂਦੇ। ਕਦੇ ਵੀ ਰੋਕੋ। ਬਾਹਰ ਜਾਣ ਜਾਂ ਇੱਕ ਘੰਟੇ ਬਾਅਦ ਇਹ ਰੁਕ ਜਾਵੇਗਾ।')}</T>
-        <Button id="opt-live" label={installed?t('Allow','अनुमति दें','ਇਜਾਜ਼ਤ ਦਿਓ'):download+' · 184 MB'} icon={installed?'checkmark':'download-outline'} action={async()=>{
+        <T>{t('While you choose Listen, the microphone hears the room and the app looks for the matching line in Sri Guru Granth Sahib Ji. It shows only the verified text, never a guess of the words. Listening stops when you tap Stop, leave this screen or after one hour.',
+          'सुनें चुनने पर माइक्रोफ़ोन कमरे की आवाज़ सुनता है और ऐप श्री गुरु ग्रंथ साहिब जी में मिलती पंक्ति खोजता है। यह केवल प्रमाणित पाठ दिखाता है, शब्दों का अनुमान नहीं। रोकें दबाने, यह स्क्रीन छोड़ने या एक घंटे बाद सुनना बंद हो जाता है।',
+          'ਸੁਣੋ ਚੁਣਨ ਉੱਤੇ ਮਾਈਕ ਕਮਰੇ ਦੀ ਆਵਾਜ਼ ਸੁਣਦਾ ਹੈ ਤੇ ਐਪ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਵਿੱਚ ਮਿਲਦੀ ਪੰਕਤੀ ਲੱਭਦੀ ਹੈ। ਇਹ ਸਿਰਫ਼ ਪ੍ਰਮਾਣਿਤ ਪਾਠ ਵਿਖਾਉਂਦੀ ਹੈ, ਸ਼ਬਦਾਂ ਦਾ ਅੰਦਾਜ਼ਾ ਨਹੀਂ। ਰੋਕੋ ਦਬਾਉਣ, ਇਹ ਸਕਰੀਨ ਛੱਡਣ ਜਾਂ ਇੱਕ ਘੰਟੇ ਬਾਅਦ ਸੁਣਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।')}</T>
+        <T size={15} heavy>{t('On this phone','इसी फ़ोन पर','ਇਸੇ ਫ਼ੋਨ ਉੱਤੇ')}</T>
+        <T size={15}>{t('Download the Punjabi model (184 MB) from Hugging Face over Wi-Fi. Audio and recognised words stay on the phone and are never saved.',
+          'वाई-फ़ाई से Hugging Face का पंजाबी मॉडल (184 MB) डाउनलोड करें। आवाज़ और पहचाने शब्द फ़ोन पर ही रहते हैं और सहेजे नहीं जाते।',
+          'ਵਾਈ-ਫਾਈ ਉੱਤੇ Hugging Face ਤੋਂ ਪੰਜਾਬੀ ਮਾਡਲ (184 MB) ਲਵੋ। ਆਵਾਜ਼ ਤੇ ਪਛਾਣੇ ਸ਼ਬਦ ਫ਼ੋਨ ਉੱਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ ਤੇ ਸੰਭਾਲੇ ਨਹੀਂ ਜਾਂਦੇ।')}</T>
+        <Button id="opt-live" label={installed?t('Allow on this phone','इस फ़ोन पर अनुमति दें','ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਇਜਾਜ਼ਤ ਦਿਓ'):download+' · 184 MB'} icon={installed?'checkmark':'download-outline'} action={async()=>{
           if(await save({...s,privateAudio:true})){
             show(undefined);
             if(!installed)requestDownload(true);
           }
         }}/>
+        {cloudReady&&<>
+          <T size={15} heavy>{t('Without a download','बिना डाउनलोड','ਬਿਨਾਂ ਡਾਊਨਲੋਡ')}</T>
+          <T size={15}>{t('Send audio in short pieces to the SoulStride speech service (Amazon Transcribe, Sydney) only while you listen. SoulStride does not save audio or words. Uses mobile data and this month’s shared allowance.',
+            'सुनते समय ही आवाज़ छोटे टुकड़ों में SoulStride आवाज़ सेवा (Amazon Transcribe, सिडनी) को भेजें। SoulStride आवाज़ या शब्द नहीं सहेजता। मोबाइल डेटा और इस महीने की साझा सीमा लगती है।',
+            'ਸੁਣਨ ਵੇਲੇ ਹੀ ਆਵਾਜ਼ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ SoulStride ਆਵਾਜ਼ ਸੇਵਾ (Amazon Transcribe, ਸਿਡਨੀ) ਨੂੰ ਭੇਜੋ। SoulStride ਆਵਾਜ਼ ਜਾਂ ਸ਼ਬਦ ਨਹੀਂ ਸੰਭਾਲਦਾ। ਮੋਬਾਈਲ ਡਾਟਾ ਤੇ ਇਸ ਮਹੀਨੇ ਦੀ ਸਾਂਝੀ ਹੱਦ ਲੱਗਦੀ ਹੈ।')}</T>
+          <Button id="opt-cloud" secondary label={t('Allow the speech service','आवाज़ सेवा की अनुमति दें','ਆਵਾਜ਼ ਸੇਵਾ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ')} icon="cloud-outline" action={async()=>{
+            if(await save({...s,cloudAudio:true}))show(undefined);
+          }}/>
+        </>}
       </ScrollView>
     </Sheet>}
   </View>;
