@@ -4,30 +4,90 @@
   "baseline": {
     "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
     "branch": "codex/soulstride-next-20261214",
-    "teaching": {"version": "2.9.0", "manifest": "5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a", "lessons": 166, "profiles": 1992, "inventory": 185, "occurrences": 2035},
-    "android": {"build": 120, "apkSha256": "40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00", "package": "com.soulstride.spiritualapp.preview"},
-    "staging": {"alias": 37, "recorded": "2026-12-15", "liveVerified": false}
+    "teaching": {
+      "version": "2.9.0",
+      "manifest": "5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a",
+      "lessons": 166,
+      "profiles": 1992,
+      "inventory": 185,
+      "occurrences": 2035
+    },
+    "android": {
+      "build": 120,
+      "apkSha256": "40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00",
+      "package": "com.soulstride.spiritualapp.preview"
+    },
+    "staging": {
+      "alias": 37,
+      "recorded": "2026-12-15",
+      "liveVerified": false
+    }
   },
-  "integration": {"branch": "claude/ang100-20261224", "worktree": "C:/ss2412/int", "pushed": false},
-  "target": {"lastOccurrence": "sg.101.HQW4", "order": 4040, "closingGroup": "group.8Q6", "next": "sg.101.V15C"},
+  "integration": {
+    "branch": "claude/ang100-20261224",
+    "worktree": "C:/ss2412/int",
+    "pushed": false
+  },
+  "target": {
+    "lastOccurrence": "sg.101.HQW4",
+    "order": 4040,
+    "closingGroup": "group.8Q6",
+    "next": "sg.101.V15C"
+  },
   "curriculum": {
-    "units": {"total": 237, "rewrite": 91, "new": 146},
+    "units": {
+      "total": 237,
+      "rewrite": 91,
+      "new": 146
+    },
     "authored": [],
     "reviewed": [],
     "integrated": [],
     "firstUnresolved": "sg.14.6QG7",
-    "lastCompleteAng": 13
+    "lastCompleteAng": 13,
+    "calibration": {
+      "japji.33": "review: revise (36/36 blind); fixing",
+      "siree.44": "review: revise (36/36 blind); fixing",
+      "siree.0T7": "review: revise (42/42 blind); fixing"
+    },
+    "batches": {
+      "N1": {
+        "status": "running",
+        "runId": "wf_14f44457-e4d",
+        "jobs": [
+          "WJD",
+          "AJW",
+          "741",
+          "MPH",
+          "FYG",
+          "26Z",
+          "LN4",
+          "6CH",
+          "G6Z",
+          "9BG",
+          "3V9",
+          "BFC",
+          "22S",
+          "LA0"
+        ]
+      }
+    },
+    "drafts": {
+      "new": 146,
+      "rewrite": "in progress"
+    }
   },
   "workstreams": {
     "course": "not started",
-    "lessons": "not started",
+    "lessons": "calibration fixing; batch N1 running",
     "live": "not started",
     "access": "not started",
     "guide": "not started",
     "design": "not started",
-    "baseline": "not started",
-    "release": "not started"
+    "baseline": "done (8628662)",
+    "release": "not started",
+    "play": "checklist done (bb32062)"
   },
   "lastSuccessfulCommand": "node scripts/ang100-plan.cjs --write",
-  "next": "Create owner worktrees and start parallel owners; calibration batch japji.33, siree.44, group.0T7"
+  "next": "When N1 completes: inspect results, commit lessons, launch next new-range batches and rewrite-range batches once rewrite drafts finish."
 }
