@@ -17,6 +17,20 @@ This is the shared contract for every writer, reviewer and integrator working on
 - English, Hindi and Punjabi are each written naturally, not word-for-word. Hindi in Devanagari, Punjabi in Gurmukhi. Match semantic keys, option order and answer identities across languages (the parser enforces this). Use ’ and “ ” typographic quotes consistently with the existing files. Never use `|` inside a field.
 - A learner who hides Gurmukhi must be able to finish. Never ask the learner to read Gurmukhi or match spellings.
 
+## Audit findings every writer must avoid
+
+The [lesson audit](AUDIT.md) of all 166 lessons in 2.9.0 found course-wide tells. Do not repeat them.
+
+- **Question-mark cue.** When exactly one option is phrased as a question, it was the key in 89% of items. Mix question-form options among keys and distractors, or avoid them.
+- **One decision type.** 80% of items offered only lines of speech, which turned passages into etiquette coaching. Vary the decision: what to do, what to stop doing, what to notice, how to read a situation, what to prioritise, what to let go of, what to ask of oneself. Speech is one kind among many.
+- **Two options by default.** 87% of items had two options. Use three credible options in most adult, young and teen items and in many child items.
+- **Learnable distractors.** Never reuse a recognisable wrong-answer pattern such as “that’s how I’ll know Waheguru…”. Wrong options must not state the misconception as doctrine so plainly that matching the `read` finds the key.
+- **One misconception for four stories.** The `mistake` must fit every stage’s story. If it doesn’t, the stages are teaching different things — fix the stories.
+- **Recall in the same plot.** The `@` recall moves to a genuinely different setting and tests transfer of the insight.
+- **Repeated people and plots.** Grandparents, cousins, aunts, housemates, the name Noor, credit theft and gift-as-debt plots are already overused. Vary relationships, places, work, faiths, abilities and family shapes; vary names (Sikh, Punjabi, Hindi-speaking and other names) and genders.
+- **Gendered Hindi and Punjabi.** 127 of 232 Hindi variants used masculine-only first-person forms while the English was neutral. Balance protagonists’ genders across stages and lessons and keep each language natural.
+- **Word lookups.** Never ask the learner to find a word or position in the Gurmukhi. Someone who hides Gurmukhi must be able to answer everything.
+
 ## Files
 
 One TypeScript file per lesson:

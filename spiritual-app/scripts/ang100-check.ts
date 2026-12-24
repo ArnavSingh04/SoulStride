@@ -59,14 +59,26 @@ export function checkUnit(u:Unit,file=''){
     for(const k of u.origins)if(!allowed.has(k))issues.push(where+'origin '+k+' does not belong to an excerpted group');
   }
   // Authoring diagnostics, not gates. Inspect each before release.
+  let asked=0,lonely=0,lonelyKey=0,pairs=0,longest=0;
   for(const v of views){
     for(const q of [...v.exercises,v.recall]){
       const len=q.options.map(o=>o.text.length),key=q.options.find(o=>o.id===q.correctId)!;
       if(key.text.length===Math.max(...len)&&len.filter(n=>n===key.text.length).length===1&&key.text.length>1.35*Math.min(...len))
         notes.push(`${u.id}/${v.locale}/${v.stage}/${q.id}: key is clearly longest`);
+      if(v.locale!=='en')continue;
+      asked++;
+      if(q.options.length===2)pairs++;
+      if(key.text.length===Math.max(...len))longest++;
+      const questions=q.options.filter(o=>/[?？]\s*[”"’']?\s*$/u.test(o.text));
+      if(questions.length===1){lonely++;if(questions[0].id===q.correctId)lonelyKey++;}
+      for(const o of q.options)if(o.id!==q.correctId&&/how I(’|')ll know Waheguru/i.test(o.text))
+        notes.push(`${u.id}/${v.stage}/${q.id}: recognisable distractor pattern`);
     }
     if(v.stage==='child'&&v.locale==='en'&&words(v.scene)>90)notes.push(`${u.id}/child: long scene (${words(v.scene)} words)`);
   }
+  if(lonely>=3&&lonelyKey/lonely>0.6)notes.push(`${u.id}: the only question-form option is the key in ${lonelyKey}/${lonely} English items`);
+  if(asked&&pairs/asked>0.5)notes.push(`${u.id}: ${pairs}/${asked} English items have only two options`);
+  if(asked>=6&&longest/asked>0.6)notes.push(`${u.id}: key is the longest option in ${longest}/${asked} English items`);
   return {issues,notes,groups:[...groups]};
 }
 export function checkDecision(d:Decision,lessons:Map<string,Unit>){
