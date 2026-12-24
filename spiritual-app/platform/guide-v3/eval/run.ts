@@ -54,7 +54,7 @@ async function main(){
     traced.push(supports(args[1]).map(s=>s.citation.lineId));
     return base(...args);
   },base,{trace:(e:{stage:string;candidates?:string[]})=>{if(e.candidates)traced.push(e.candidates)}});
-  let spent=0;
+  let spent=0,heldTotal=0;
   add({kind:'plan',label,suite:suiteName,model:CARD.model,price:CARD.version,at:new Date(),conversations:conversations.map(c=>c.id),
     suiteSha256:digest(readFileSync(new URL('./'+suiteName+'.json',import.meta.url),'utf8').replace(/\r\n/g,'\n'))});
   try{
@@ -66,9 +66,9 @@ async function main(){
       await consent(db,user,new Date(),{version:2,allow:true,parent:false});
       const threadId=randomUUID();
       const recent:{question:string;message:string}[]=[];
-      let memberSpent=0,pendingQuestion:string|undefined;
+      let memberSpent=0,memberHeld=0,pendingQuestion:string|undefined;
       for(const turn of conv.turns){
-        if(spent+reserve>ceiling)throw Error('Evaluation ceiling reached');
+        if(spent+heldTotal+reserve>ceiling)throw Error('Evaluation ceiling reached');
         traced=[];
         const body={requestId:randomUUID(),threadId,question:turn.question,locale:conv.locale,stage:conv.stage,
           scope:'sggs',remember:false,hideOriginal:false,recent:recent.slice(-3),
@@ -79,13 +79,15 @@ async function main(){
         const ms=Date.now()-begin;
         const charge=(reply.budget?.spentMicros??memberSpent)-memberSpent;
         memberSpent+=charge;spent+=charge;
-        if(reply.budget&&reply.budget.heldMicros!==0)throw Error('Outstanding hold after a turn');
+        // A lost receipt keeps its conservative hold (never replayed). Record it.
+        const held=reply.budget?.heldMicros??0;
+        heldTotal+=Math.max(0,held-memberHeld);memberHeld=held;
         const citations=reply.citations.map(r=>{
           const row=rows.get(r.lineId);
           return {lineId:r.lineId,resolves:!!row&&row.original===r.quote,ang:row?.ang,author:row?.author,passage:row?.passage};
         });
         add({kind:'result',conversation:conv.id,turn:turn.id,locale:conv.locale,stage:conv.stage,question:turn.question,
-          status:reply.status,message:reply.message,citations,candidates:traced,ms,chargeMicros:charge});
+          status:reply.status,message:reply.message,citations,candidates:traced,ms,chargeMicros:charge,heldMicros:reply.budget?.heldMicros??0});
         console.log(JSON.stringify({turn:turn.id,status:reply.status,cited:citations.map(c=>c.lineId),ms,charge}));
         if(reply.status==='ok'||reply.status==='uncertain')recent.push({question:turn.question,message:reply.message});
         else if(reply.status==='unavailable')pendingQuestion=turn.question;
@@ -96,10 +98,10 @@ async function main(){
       await db.query('DELETE FROM soul.threads WHERE subject=$1',[subject]);
     }
   }finally{
-    add({kind:'summary',spentMicroAUD:spent,cap:CAP,at:new Date()});
+    add({kind:'summary',spentMicroAUD:spent,heldMicroAUD:heldTotal,cap:CAP,at:new Date()});
     closeSync(fd);
-    appendFileSync(join(dir,'spend.jsonl'),JSON.stringify({label,suite:suiteName,spentMicroAUD:spent,at:new Date()})+'\n');
-    console.log('spent micro-AUD',spent);
+    appendFileSync(join(dir,'spend.jsonl'),JSON.stringify({label,suite:suiteName,spentMicroAUD:spent,heldMicroAUD:heldTotal,at:new Date()})+'\n');
+    console.log('spent micro-AUD',spent,'held',heldTotal);
     await db.close();
     rmSync(work,{recursive:true,force:true});
   }
