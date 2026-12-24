@@ -192,6 +192,8 @@ test('legacy members upgrade without the invitation loop; guest and member stay 
   assert.equal((await call('DELETE','/v1/session',undefined,today.token)).statusCode,200);
   assert.equal(await count(db,'SELECT count(*) AS n FROM soul.devices WHERE subject=$1',[adult.subject]),0);
   assert.equal(await count(db,'SELECT count(*) AS n FROM soul.sessions WHERE device IS NOT NULL AND subject=$1',[adult.subject]),0);
+  assert.equal((await call('POST','/v2/identity',{secret:device,renew:true})).statusCode,401);
+  assert.equal(json(await call('POST','/v2/identity',{secret:guest.secret,renew:true})).subject,guest.subject);
   // The guest identity is untouched by the member's sign-out.
   assert.equal((await call('GET','/v2/consent',undefined,(await identity(guest.secret)).token)).statusCode,200);
 });
@@ -236,6 +238,9 @@ test('consent withdrawal, cancellation, in-flight deletion and member deletion',
   assert.equal((await db.query<{status:string}>("SELECT status FROM soul.usage WHERE request_id='pause'")).rows[0].status,'settled');
   assert.equal((await call('GET','/v2/consent',undefined,me.token)).statusCode,401);
   // The old secret can never resurrect the erased identity or its consent.
+  // A renewal-only request is refused; only an explicit new registration creates one.
+  assert.equal((await call('POST','/v2/identity',{secret:me.secret,renew:true})).statusCode,401);
+  assert.equal(await count(db,"SELECT count(*) AS n FROM soul.members WHERE kind='anonymous' AND active"),0);
   const next=await identity(me.secret);
   assert.notEqual(next.subject,me.subject);
   assert.equal(json(await call('GET','/v2/consent',undefined,next.token)).allow,false);

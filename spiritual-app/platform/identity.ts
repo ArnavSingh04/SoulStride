@@ -12,7 +12,9 @@ import type {Limits} from './limits';
 // identities, and a reinstall is a new identity (see limits.ts and README).
 const secret=z.string().regex(/^[A-Za-z0-9_-]{43}$/);
 export const deviceHash=(value:string)=>digest('soulstride-device:'+value);
-const registration=z.strictObject({secret,integrity:z.string().min(20).max(16384).optional()});
+// `renew` asks for an existing credential only. A routine renewal never
+// mints a different identity when the old one was erased, pruned or retired.
+const registration=z.strictObject({secret,integrity:z.string().min(20).max(16384).optional(),renew:z.literal(true).optional()});
 export type Grant={token:string;subject:string;expiresAt:string;managed:boolean;cloud:boolean;anonymous:boolean};
 
 async function mint(tx:Query,subject:string,device:string,now:Date,until:Date,limits:Limits){
@@ -50,7 +52,7 @@ async function renewLocked(tx:Query,hash:string,now:Date,limits:Limits):Promise<
 // with the same secret and returns a fresh bearer for the same subject.
 export async function identify(db:DB,body:unknown,ip:string,now:Date,integrity:IntegrityConfig,limits:Limits):Promise<Grant>{
   await limited(db,'identity',ip,limits.identityPerIpMinute,now);
-  const {secret:value,integrity:token}=registration.parse(body);
+  const {secret:value,integrity:token,renew}=registration.parse(body);
   const hash=deviceHash(value);
   // One transaction under the device lock: concurrent retries of the same
   // secret wait, then renew. A refused creation rolls back its counters.
@@ -58,6 +60,7 @@ export async function identify(db:DB,body:unknown,ip:string,now:Date,integrity:I
     await lock(tx,'device:'+hash);
     const known=await renewLocked(tx,hash,now,limits);
     if(known)return known;
+    if(renew)throw new Denied(401);
     const pool=await checkIntegrity(integrity,token,value,now);
     await limited(tx,'issue-hour',ip,limits.issuePerIpHour,now,3600000);
     await limited(tx,'issue-day',ip,limits.issuePerIpDay,now,86400000);

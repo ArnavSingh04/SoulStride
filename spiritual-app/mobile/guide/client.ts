@@ -6,7 +6,12 @@ import {apiBase,baseAddress} from '../endpoint';
 import { corpus } from '../../sources';
 import { lineById, searchKey, searchLines } from '../../sources/reader';
 
-export type Session = {subject:string; token:string; expiresAt:string; managed:boolean; cloud:boolean};
+// `anonymous` marks a scoped device identity (no invitation, adults only).
+// A renewable session object is updated in place, so screens that compare
+// sessions by identity keep their conversation across a token renewal.
+export type Session = {subject:string; token:string; expiresAt:string; managed:boolean; cloud:boolean; anonymous?:boolean};
+export type ReportReason='harmful'|'incorrect'|'source'|'offensive'|'other';
+export type Report={reason:ReportReason; locale:'en'|'hi'|'pa'; answer:string; lineIds:string[]; requestId?:string; note?:string};
 export type Scope = 'sggs' | 'japji';
 export type Turn = {question:string; message:string; lines:Line[]; uncertain:boolean};
 export type Fault = 'offline'|'unavailable'|'timeout'|'expired'|'rate'|'limit'|'conflict'|'invalid'|'blocked'|'mismatch'|'storage'|'reference'|'question';
@@ -30,7 +35,8 @@ export {apiBase,baseAddress};
 
 export function parseSession(v:unknown):Session {
   check(object(v)&&credential(v.token)&&uuid(v.subject)&&timestamp(v.expiresAt));
-  return {subject:v.subject,token:v.token,expiresAt:v.expiresAt,managed:v.managed===true,cloud:v.cloud===true};
+  return {subject:v.subject,token:v.token,expiresAt:v.expiresAt,managed:v.managed===true,cloud:v.cloud===true,
+    ...(v.anonymous===true?{anonymous:true}:{})};
 }
 export function expired(session:Session) {return Date.parse(session.expiresAt)<=Date.now()}
 
@@ -77,7 +83,7 @@ export type ReferenceRetry={verify:(owner:Session,abort:AbortSignal)=>Promise<Re
 export type Answer=ReturnType<typeof reply>|{turn?:undefined;failure:'reference';budget?:undefined;reference:ReferenceRetry};
 export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng) {
   const endpoint=baseAddress(base);
-  async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string,abort?:AbortSignal) {
+  async function call(path:string,method:'GET'|'POST'|'DELETE',session?:Session,data?:unknown,claim?:string,abort?:AbortSignal):Promise<unknown> {
     check(endpoint,'offline');
     const headers:Record<string,string>={Accept:'application/json','Cache-Control':'no-store'};
     if(session){
@@ -107,9 +113,36 @@ export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng
     }finally{clearTimeout(timer);abort?.removeEventListener('abort',cancel)}
   }
   return {
+    // Optional: an existing invited member only. Never required for Guide.
     async signIn(invite:string) {
       check(credential(invite));
       return parseSession(await call('/v1/session','POST',undefined,{invite}));
+    },
+    // Exchanges this phone's own secret for a short-lived bearer. `renew`
+    // never creates an identity. A refusal maps to expired (401) or blocked (403).
+    async identity(secret:string,options:{renew?:boolean;integrity?:string}={}) {
+      check(credential(secret));
+      const v=parseSession(await call('/v2/identity','POST',undefined,{secret,
+        ...(options.renew?{renew:true}:{}),...(options.integrity?{integrity:options.integrity}:{})}));
+      return v;
+    },
+    // An invited adult's phone binds its own renewable credential once.
+    async bind(s:Session,secret:string){
+      check(credential(secret)&&!s.anonymous&&!s.managed,'blocked');
+      const v=await call('/v2/identity/device','POST',s,{secret});
+      check(object(v)&&v.ok===true,'unavailable');
+    },
+    // Deletes this identity or account and its server data. Irreversible.
+    async deleteAccount(s:Session){
+      const v=await call('/v2/account','DELETE',s,{confirm:'delete'});
+      check(object(v)&&v.ok===true,'unavailable');
+    },
+    async report(s:Session,r:Report){
+      check(text(r.answer,2000)&&r.lineIds.length<=8&&r.lineIds.every(id)&&(r.requestId===undefined||id(r.requestId))&&
+        (r.note===undefined||r.note.trim().length<=500),'invalid');
+      const v=await call('/v2/reports','POST',s,{reason:r.reason,locale:r.locale,answer:r.answer,lineIds:r.lineIds,
+        ...(r.requestId?{requestId:r.requestId}:{}),...(r.note?.trim()?{note:r.note.trim()}:{})});
+      check(object(v)&&v.ok===true,'unavailable');
     },
     async signOut(s:Session){await call('/v1/session','DELETE',s)},
     async budget(s:Session){return budget(await call('/v1/budget','GET',s))},
@@ -134,13 +167,15 @@ export function makeClient(base:string,transport:typeof fetch,loadPage=ensureAng
       }
       return all;
     },
-    async consent(s:Session,allow?:boolean,parent=false,approval?:string){
-      const v=await call('/v2/consent',allow===undefined?'GET':'POST',s,allow===undefined?undefined:{version:2,allow,parent,...(approval?{approval}:{})});
+    // `adult` is the reader's own statement, required for an anonymous identity.
+    async consent(s:Session,allow?:boolean,parent=false,approval?:string,adult=false){
+      const v=await call('/v2/consent',allow===undefined?'GET':'POST',s,allow===undefined?undefined:{version:2,allow,parent,
+        ...(approval?{approval}:{}),...(adult&&allow?{adult:true}:{})});
       check(object(v)&&typeof v.allow==='boolean'&&v.version===2);
       return v.allow;
     },
     async send(s:Session,req:GuideRequest&{scope:Scope},signal:AbortSignal,checking?:()=>void):Promise<Answer>{
-      check(s.cloud&&!(req.stage==='child'&&!s.managed),'blocked');
+      check(s.cloud&&!(req.stage==='child'&&!s.managed)&&!(s.anonymous&&req.stage==='teen'),'blocked');
       check(id(req.threadId)&&id(req.requestId)&&text(req.question),'question');
       const safe=s.managed?{...req,stage:'child',remember:false,recent:undefined,pendingQuestion:undefined}:
         req.remember===false?req:{...req,pendingQuestion:undefined};
