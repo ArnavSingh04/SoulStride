@@ -1,0 +1,61 @@
+{
+ "group": "group.GXW",
+ "read": "Siree Raag, Mahalla 3, shabad 13 of Guru Amar Das Ji in the Raag (46 overall), following shabad 45 where the self-willed leave nectar for poison and drown without water. Stanza 1: the deeds of the self-willed (manmukh karam) are like the adornment on the body of a forsaken bride; her Husband does not come to her bed, day after day she is wretched, and she finds neither His mansion nor even the door of His house. The rahao turns to the listener: brother, meditate on the Name with a single mind; remain joined with the company of the saints and, chanting the Lord’s Name, find peace. Stanza 2: the Guru-facing (Gurmukh) are ever happy brides who keep the Beloved enshrined in the heart; they speak sweetly and walk bowing low, and the Husband delights in them; radiant are those with boundless love for the Guru. Stanza 3: by perfect fortune, when destiny awakens, the True Guru is met; pain and doubt are cut away within and peace is obtained; whoever walks in the Guru’s will meets no pain. Stanza 4: in the Guru’s will is nectar, found with ease; those to whom it is given drink it and lose ego from within; Nanak, through the Guru the Name is meditated on and union with the True One comes. Shabad 47 continues the bride image: knowing the Husband as her own, she offers body and mind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=31",
+  "https://www.gurugranthdarpan.net/0031.html"
+ ],
+ "insights": [
+  {
+   "id": "GXW.1",
+   "insight": "Self-willed deeds, even good or religious ones, are like a forsaken bride’s adornment: they look right, yet the Beloved does not come and the doer is left frustrated day after day without finding the door. The trouble is not the deed but whose will runs it.",
+   "evidence": ["sg.31.9EPL", "sg.31.8S1X", "sg.31.VAT1"],
+   "misunderstanding": "If what I am doing is good, doing it my way is fine and a kind tone covers the rest; or, the contrast is about how a bride or wife ought to dress.",
+   "change": "Notice when a good thing I keep doing keeps leaving me frustrated, and ask whose plan it serves.",
+   "lesson": "siree.46"
+  },
+  {
+   "id": "GXW.2",
+   "insight": "The rahao keeps the turn from self-will from becoming a technique: a single-minded Name, remembered in the company of the holy. Devotion harnessed to my own plan is itself divided.",
+   "evidence": ["sg.31.VDYD", "sg.31.7CL8"],
+   "misunderstanding": "Remembrance and prayer can be put to work for my plan, or practised alone as a private discipline.",
+   "change": "Bring a worry to sangat and to the Name instead of a new argument; let the One, not my plan, be at the centre.",
+   "lesson": "siree.46"
+  },
+  {
+   "id": "GXW.3",
+   "insight": "The Gurmukh holds the Beloved in the heart, and it shows as sweet speech that walks bowed: kindness that can say what is true and still bend and be changed, unlike courtesy that closes a door.",
+   "evidence": ["sg.31.1NBY", "sg.31.M73G", "sg.31.P6ZE"],
+   "misunderstanding": "Sweet speech means agreeable words or flattery; humility means silence, giving up one’s voice or submitting to another’s control; the image is a rule for wives.",
+   "change": "Let a gentle word carry the truth and leave room: say the worry once, let an objection reach the decision, let someone else lead.",
+   "lesson": "siree.46"
+  },
+  {
+   "id": "GXW.4",
+   "insight": "Walking in the Guru’s will frees one from the inner torment of self-will, and in that will is nectar received with ease, not won by more strain, as ego is lost.",
+   "evidence": ["sg.31.373D", "sg.31.RE7H", "sg.31.0ZEY"],
+   "misunderstanding": "Following the Guru’s will promises an easy life, or means obeying whatever another person wants.",
+   "change": "Set down the plan I keep forcing and stop measuring care by whether it goes my way.",
+   "lesson": "siree.46"
+  },
+  {
+   "id": "GXW.5",
+   "insight": "Meeting the True Guru is grace: by perfect fortune pain and doubt are cut away within, and through the Guru the Name brings union with the True One.",
+   "evidence": ["sg.31.SGQ3", "sg.31.1LDU", "sg.31.3KVL"],
+   "misunderstanding": "Destiny makes effort irrelevant, or those who have not yet found peace are fated to be without it.",
+   "change": "Stay open to guidance as a gift rather than an achievement.",
+   "lesson": "siree.46"
+  }
+ ],
+ "lines": [
+  {"from": "sg.31.LLKB", "to": "sg.31.LLKB", "role": "heading", "lesson": "siree.46", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+  {"from": "sg.31.9EPL", "to": "sg.31.7CL8", "role": "focus", "lesson": "siree.46", "why": "Self-willed deeds as a forsaken bride’s adornment, the daily frustration and the door never found, then the rahao on a single-minded Name in holy company: the diagnosis and the turn every stage applies, from a buddy who takes over to a lunch-club founder who thanks and votes."},
+  {"from": "sg.31.1NBY", "to": "sg.31.M73G", "role": "focus", "lesson": "siree.46", "why": "The Gurmukh keeps the Beloved in the heart; sweet speech with a bowed walk is the lived test in every decision: does my kindness leave room to be changed?"},
+  {"from": "sg.31.P6ZE", "to": "sg.31.P6ZE", "role": "support", "lesson": "siree.46", "why": "Radiance from boundless love for the Guru grounds the bowed walk in love rather than technique; it is evidence for insight GXW.3 and kept in the movement, though no stage read quotes it."},
+  {"from": "sg.31.SGQ3", "to": "sg.31.1LDU", "role": "context", "lesson": "siree.46", "why": "Meeting the True Guru by fortune and grace, pain and doubt cut away; read in place in the young and adult reads, taught as grace rather than fatalism."},
+  {"from": "sg.31.373D", "to": "sg.31.RE7H", "role": "focus", "lesson": "siree.46", "why": "Walking in the Guru’s will meets no inner pain and holds nectar found with ease: the contrast to forcing one’s own plan, read as freedom from inner torment, not a promise of an easy life."},
+  {"from": "sg.31.0ZEY", "to": "sg.31.0ZEY", "role": "support", "lesson": "siree.46", "why": "Those who drink it lose ego from within; the young and adult reads tie the ease to ego falling away."},
+  {"from": "sg.31.3KVL", "to": "sg.31.3KVL", "role": "support", "lesson": "siree.46", "why": "Nanak’s close, Naam through the Guru and union with the True One, ends the teen read and anchors the take-aways in remembrance."}
+ ],
+ "gaps": []
+}

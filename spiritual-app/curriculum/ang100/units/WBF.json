@@ -1,0 +1,70 @@
+{
+  "group": "group.WBF",
+  "read": "Siree Raag, Mahalla 3, shabad 10 (43 in the Raag), by Guru Amar Das Ji, on Ang 30. It follows shabad 42, which ends with the one Giver of all who forgives and gives as He pleases and is found through the Guru, and precedes shabad 44, whose pause asks us to stay in the True One. Stanza 1: serve the True Master, who gives true greatness (sach vaddiaaee); by the Guru’s grace the One dwells in the mind and drives ego far away; this running mind (dhaavat) comes to rest only when He Himself casts His glance of grace (nadar). Rahao: brother (bhaaee re), as one turned to the Guru, meditate on the Name of Har; the treasure of the Name dwells in the mind for ever and one finds a place (thaau) in the Mansion (mahalee). Stanza 2 is the opposite picture: the self-willed (manmukh) are blind in mind and body and have no shelter and no resting place (tthaur na tthaau); they wander through many births like a crow in a deserted house (jiau sunyain ghar kaau); through the Guru’s teaching the heart is lit (ghatt chaananaa) and through the Word the Name is found. Stanza 3: the poison of the three qualities is blindness and attachment to Maya is pitch darkness; the greedy serve another (an kau sevade) while the Vedas are read and loudly proclaimed; consumed in that poison they reach neither this shore nor the far one. Stanza 4: in attachment to Maya they forget the Father who sustains the world (jagat pitaa pratipaal); without the Guru all are unaware and bound by death; Nanak, through the Guru’s teaching they are saved, cherishing (samaal) the True Name. The shabad turns on two places: the empty house the restless mind keeps entering, and the place in the Mansion that the indwelling Name gives, with grace, not effort, as what brings the running to rest.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=30",
+    "https://www.gurugranthdarpan.net/0030.html"
+  ],
+  "insights": [
+    {
+      "id": "WBF.1",
+      "insight": "The running mind comes to rest only when the One looks with grace. It is not stilled by gripping it harder, by penalties or restarts, or by a perfect performance, and its running is no verdict on the person.",
+      "evidence": ["sg.30.HEMA", "sg.30.CQLB"],
+      "misunderstanding": "A wandering mind must be forced still by effort, rules or penalties, and if it keeps wandering I am simply no good at this.",
+      "change": "Drop the penalty, the restart and the self-verdict; keep coming back, and leave the settling to grace.",
+      "lesson": "siree.43"
+    },
+    {
+      "id": "WBF.2",
+      "insight": "Without a resting place the mind keeps flying back into places that hold nothing for it, like a crow in a deserted house, in and out, again and again. Each extra check, look or replay is another lap of the same empty room.",
+      "evidence": ["sg.30.JHK8", "sg.30.VEC2"],
+      "misunderstanding": "The next check, look or replay will finally settle me; or, taken literally, the crow says something about houses or homes.",
+      "change": "Notice the empty room the mind keeps returning to and stop feeding it.",
+      "lesson": "siree.43"
+    },
+    {
+      "id": "WBF.3",
+      "insight": "The pause offers a place: through the Guru, the treasure of the Name comes to dwell in the mind and the mind finds its place. The Guru’s teaching lights the heart and the Word brings the Name. The Name is somewhere to rest, not a fast-forward button or a wall against thoughts.",
+      "evidence": ["sg.30.ECXA", "sg.30.4EDV", "sg.30.33FW"],
+      "misunderstanding": "Remembering the Name is a tool to skip time, block thoughts or switch the mind off, and it has failed if the mind still runs.",
+      "change": "Turn to the Name through the Guru’s Word as often as the mind runs, as a place to come back to.",
+      "lesson": "siree.43"
+    },
+    {
+      "id": "WBF.4",
+      "insight": "Serving the True Master brings true greatness, which is the Master’s to give; by the Guru’s grace the One dwells in the mind and ego is driven away. Greatness claimed for one’s own discipline feeds the running it was meant to cure.",
+      "evidence": ["sg.30.36ND", "sg.30.CQLB"],
+      "misunderstanding": "Spiritual discipline earns a greatness that is mine to display.",
+      "change": "Refuse the label of being impressive and tell the truth about one’s own wandering mind.",
+      "lesson": "siree.43"
+    },
+    {
+      "id": "WBF.5",
+      "insight": "In the darkness of the three qualities and attachment to Maya, scripture can be read aloud while greed is being served. One reading for a learner today: recitation can quietly be turned into a deal for an outcome, and the remedy is to drop the deal, not the reading.",
+      "evidence": ["sg.30.YV75", "sg.30.UD3Q", "sg.30.UYPT"],
+      "misunderstanding": "Either recitation done for a hoped-for result is worthless and should stop, or a perfect recitation will buy the result.",
+      "change": "Notice the deal, let it go, and keep reading for its own sake.",
+      "lesson": "siree.43"
+    },
+    {
+      "id": "WBF.6",
+      "insight": "Attachment to Maya makes people forget the Father who sustains the world; without the Guru one is unaware, and through the Guru’s teaching one is saved by cherishing the True Name. Remembering the Sustainer does not cancel responsibility: it lifts the belief that everything rests on me.",
+      "evidence": ["sg.30.0BRX", "sg.30.XCJF", "sg.30.0RJF"],
+      "misunderstanding": "Either prayer will pay my bills, or caring about money is itself attachment to Maya; or else it is all on me.",
+      "change": "Pay what is mine to pay and remember who sustains the world, and help others put down the weight of ‘all on me’.",
+      "lesson": "siree.43"
+    }
+  ],
+  "lines": [
+    {"from": "sg.30.PDXH", "to": "sg.30.PDXH", "role": "heading", "lesson": "siree.43", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji; every read names the Guru and the Raag."},
+    {"from": "sg.30.36ND", "to": "sg.30.CQLB", "role": "support", "lesson": "siree.43", "why": "True greatness is the True Master’s gift and grace drives ego away; the young read opens with these lines and the ‘elite’ decision and its feedback rest on them."},
+    {"from": "sg.30.HEMA", "to": "sg.30.33FW", "role": "focus", "lesson": "siree.43", "why": "The excerpt carries the whole teaching: the running mind rests only by grace, the pause gives the Name as a treasure and a place, the self-willed have no resting place and circle like a crow in a deserted house, and the Guru’s teaching lights the heart. Every stage’s read renders all of it."},
+    {"from": "sg.30.YV75", "to": "sg.30.YV75", "role": "context", "lesson": "siree.43", "why": "The three qualities and Maya’s darkness frame the line on recitation; read in place but not taught on its own."},
+    {"from": "sg.30.UD3Q", "to": "sg.30.UD3Q", "role": "support", "lesson": "siree.43", "why": "Recitation serving greed; the teen read paraphrases it and the teen ‘deal’ decision applies it, offered as one reading, without disparaging the Vedas or telling her to stop reading."},
+    {"from": "sg.30.UYPT", "to": "sg.30.UYPT", "role": "context", "lesson": "siree.43", "why": "Neither shore: completes stanza 3 and is read in place."},
+    {"from": "sg.30.0BRX", "to": "sg.30.0BRX", "role": "support", "lesson": "siree.43", "why": "Forgetting the Father who sustains the world; the adult read cites it, and the adult bills decision and the budget recall apply it without promising provision or calling money unspiritual."},
+    {"from": "sg.30.XCJF", "to": "sg.30.XCJF", "role": "context", "lesson": "siree.43", "why": "Without the Guru, unaware and bound by death; spiritual imagery read in place and deliberately not used as a threat."},
+    {"from": "sg.30.0RJF", "to": "sg.30.0RJF", "role": "support", "lesson": "siree.43", "why": "The close, saved through the Guru’s teaching by cherishing the True Name, ends the adult read and grounds the turn back to the Name."}
+  ],
+  "gaps": []
+}

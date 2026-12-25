@@ -1,0 +1,64 @@
+{
+  "group": "group.1V7",
+  "read": "Siree Raag, Mahalla 3, Ang 29: Guru Amar Das Ji’s seventh shabad in the Raag (40 overall), between the shabad that reasons with a lazy mind about a treasure always within reach (siree.39) and the one about hope filling the mind and detachment at home (siree.41). Stanza 1: the Lord’s Name is an ocean of peace, found by the Guru-facing; remembering it day and night one merges in it with ease, the inner self absorbed in the True One and the tongue singing the Lord’s virtues. Rahao: brother, the world is in pain through doojaa bhaau, love given to something other than the One; in the Guru’s sanctuary peace is found, remembering the Name day and night. Stanza 2: no filth sticks to the true, and the mind that remembers the Lord is pure; through the Guru the Word is recognised and one merges in the nectar Name; the Guru’s wisdom is lit like a blazing lamp and the darkness of not-knowing goes. Stanza 3: the self-willed are soiled, full of ego, craving and vice; without the Word the filth does not come off and they die and are born again, ruined; caught up in a passing game (dhaatur baajee) they reach neither this shore nor the other. Stanza 4: for the Guru-facing, love for the Lord’s Name is chanting, austerity and self-discipline; they always remember the one Name of the Creator; Nanak, remember the Name, the support of all beings. The shabad ends where it began, on the Name, now as the support of every being rather than an ocean one finds.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=29",
+    "https://www.gurugranthdarpan.net/0029.html"
+  ],
+  "insights": [
+    {
+      "id": "1V7.1",
+      "insight": "The Rahao traces the world’s pain to doojaa bhaau, love given to something other than the One, and places peace in the Guru’s sanctuary with the Name remembered day and night, not in the hard thing first being sorted out.",
+      "evidence": ["sg.29.3CF3", "sg.29.2AD5"],
+      "misunderstanding": "Peace means the hard thing has been sorted out; until it is, there is none to be had.",
+      "change": "Turn to the Name in the Guru’s sanctuary while the situation is still hard, instead of postponing peace until it is fixed.",
+      "lesson": "siree.40"
+    },
+    {
+      "id": "1V7.2",
+      "insight": "A mind full of ego and craving, caught up in a passing game, reaches neither this shore nor the other: chasing the fix or managing between sides leaves a person in mid-river.",
+      "evidence": ["sg.29.UV05", "sg.29.D5UK", "sg.29.FHJ7"],
+      "misunderstanding": "If I keep working at the passing situation, I will get across and then be at peace.",
+      "change": "Notice where chasing a fix, waiting, or standing between two sides has left me with neither the thing nor peace.",
+      "lesson": "siree.40"
+    },
+    {
+      "id": "1V7.3",
+      "insight": "The Name is an ocean of peace, found through the Guru; remembered day and night it settles the mind with ease. The ocean is large enough to hold grief and longing as well.",
+      "evidence": ["sg.29.U8YM", "sg.29.1R1J", "sg.29.JVAS"],
+      "misunderstanding": "The refuge is only for days when I already feel fine.",
+      "change": "Bring the missing, the worry or the exhaustion into remembrance rather than waiting for them to pass.",
+      "lesson": "siree.40"
+    },
+    {
+      "id": "1V7.4",
+      "insight": "No filth sticks to the true; through the Guru the Word is recognised, and the Guru’s wisdom, lit like a blazing lamp, takes away the darkness of not-knowing.",
+      "evidence": ["sg.29.WF19", "sg.29.212Y", "sg.29.GHGE"],
+      "misunderstanding": "Clarity and purity come from my own effort to clean myself up.",
+      "change": "Let the Guru’s Word show what I could not see.",
+      "lesson": null
+    },
+    {
+      "id": "1V7.5",
+      "insight": "For the Guru-facing, love for the Name is itself chanting, austerity and discipline; the one Name of the Creator is the support of all beings, so I am not the one who must hold everyone up.",
+      "evidence": ["sg.29.K0YQ", "sg.29.7KFS", "sg.29.3T8W"],
+      "misunderstanding": "If I love someone, holding them up is entirely on me.",
+      "change": "Love and help without becoming anyone’s only support; leave to the One what only the One holds, and let others help.",
+      "lesson": "siree.40"
+    }
+  ],
+  "lines": [
+    {"from": "sg.29.SLH7", "to": "sg.29.SLH7", "role": "heading", "lesson": "siree.40", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+    {"from": "sg.29.U8YM", "to": "sg.29.U8YM", "role": "focus", "lesson": "siree.40", "why": "The Name as an ocean of peace found through the Guru: the image every read opens with and the child’s ‘room for tears beside a wide sea’."},
+    {"from": "sg.29.1R1J", "to": "sg.29.JVAS", "role": "support", "lesson": "siree.40", "why": "Day-and-night remembrance merging in the Name with ease; named in the adult read and behind the anadin of the Akhand Paath scene."},
+    {"from": "sg.29.3CF3", "to": "sg.29.2AD5", "role": "focus", "lesson": "siree.40", "why": "Rahao: the world in pain through doojaa bhaau, and peace in the Guru’s sanctuary with the Name day and night; the lesson’s centre in every stage."},
+    {"from": "sg.29.WF19", "to": "sg.29.GHGE", "role": "context", "lesson": "siree.40", "why": "Purity of the true and the Guru’s blazing lamp; read in place and named in the adult read, but not developed (see gaps)."},
+    {"from": "sg.29.UV05", "to": "sg.29.D5UK", "role": "support", "lesson": "siree.40", "why": "Ego and craving as the stain that keeps the mind in the passing game; the teen, young and adult reads name ego and craving (the child read keeps only the passing game), and the rebirth line is left untaught and contemplative."},
+    {"from": "sg.29.FHJ7", "to": "sg.29.FHJ7", "role": "focus", "lesson": "siree.40", "why": "Caught up in the passing game, neither this shore nor the other: the mid-river picture of the sulking last afternoon, the 2 a.m. calls, the colic hunt and the hallway."},
+    {"from": "sg.29.K0YQ", "to": "sg.29.7KFS", "role": "support", "lesson": "siree.40", "why": "Love for the Name as the real discipline; the one Name of the Creator. Named in the young and adult reads."},
+    {"from": "sg.29.3T8W", "to": "sg.29.3T8W", "role": "focus", "lesson": "siree.40", "why": "The Name as the support of all beings: Papa at sea and the boy at home, Seerat as well as her friend, both estranged children held by the same Name."}
+  ],
+  "gaps": [
+    {"ids": ["sg.29.WF19", "sg.29.212Y", "sg.29.GHGE"], "why": "The purity of the true and the Guru’s lamp are read in place (the adult read names the lamp) but not taught as their own insight. Developing them alongside the rahao would split the lesson, and a story about getting clean risks turning into moral self-improvement; a later lesson on Guru Amar Das Ji’s light and filth imagery could take them up."}
+  ]
+}
