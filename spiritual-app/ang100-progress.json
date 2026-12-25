@@ -138,14 +138,33 @@
         "angs": "14-19"
       },
       "N2": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_eef0c746-d70",
+        "commit": "1ec3e0a",
         "angs": "57-68"
       },
       "R2": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_b5729de7-880",
+        "commit": "261d0ba",
         "angs": "19-25"
+      },
+      "R3": {
+        "status": "done",
+        "runId": "wf_df930e9f-71d",
+        "commit": "2bb5a7f",
+        "angs": "25-32"
+      },
+      "N3": {
+        "status": "interrupted (spend limit, nothing cached); relaunch",
+        "runId": "wf_cf4d7216-fab",
+        "angs": "68-81"
+      },
+      "V1": {
+        "status": "running",
+        "runId": "wf_d8f04f50-6b2",
+        "script": "scripts/workflows/revise-batch.workflow.js",
+        "lessons": 20
       }
     },
     "drafts": {
@@ -162,6 +181,18 @@
       "jobs": 183,
       "lessons": 209,
       "japjiToSohilaRevisions": 20
+    },
+    "lessonCount": {
+      "newOrRewritten": 87,
+      "note": "calibration 3 + N1 16 + R1 16 + R2 17 + N2 19 + R3 16"
+    },
+    "stagedEdition": {
+      "version": "2.10.0",
+      "digest": "aa592bcc… (before R3)",
+      "lessons": 192,
+      "archived": 64,
+      "through": "sg.68.PWTE",
+      "activated": false
     }
   },
   "workstreams": {
@@ -172,11 +203,11 @@
     "guide": "merged f6d9d5a (v3 inert until index switch; 006 not applied)",
     "design": "resumed",
     "baseline": "done 8628662",
-    "release": "not started",
+    "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "Workflow N2/R2 launched; npm run admin -- access-migrate (staging)",
-  "next": "Merge design; apply 006, deploy API v38 with template reconciliation and rollback to 37; build signed APK 121 from integration; continue lesson batches in source order.",
+  "lastSuccessfulCommand": "git push origin claude/ang100-lessons (2bb5a7f); Workflow V1 launched",
+  "next": "After V1: relaunch N3 (wf_cf4d7216-fab) then continue R4/N4 in source order; when QA reports, fix defects, rebuild 12x if needed, publish private installer; stage+activate interim 2.10.0 after verification.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -189,5 +220,25 @@
     "alias": 37,
     "teaching": "2.9.0",
     "guideIndex": "64d2c715…"
+  },
+  "release": {
+    "apk": {
+      "build": 121,
+      "sha256": "c3a3a2c11dd855d1aa2f1384a81b113ce333b234959b7c958545c776e7b61010",
+      "commit": "6ba66bf",
+      "installed": false,
+      "qa": "running"
+    },
+    "staging": {
+      "alias": 38,
+      "previous": 37,
+      "guideIndex": "3143ee3d… (rollback 64d2c715…)",
+      "teaching": "2.9.0",
+      "migrations": [
+        "005-access",
+        "006-guide-readings"
+      ],
+      "cfnDrift": "unreconciled; change set refused (aws login credentials)"
+    }
   }
 }
