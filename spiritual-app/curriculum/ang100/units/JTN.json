@@ -1,0 +1,55 @@
+{
+ "group": "group.JTN",
+ "read": "Shabad 15 of Siree Raag, by Guru Nanak Dev Ji, Angs 19–20, between shabad 14 (the body’s death shows what “I” and “mine” are worth; let enmity and possessiveness die now) and shabad 16 (the boat of truth; keep me as You will). Stanza 1 describes a mind caught in maya: the body burnt down to dust, the mind rusted like iron slag by attachment, faults turned into attackers and falsehood sounding its horn; without the Shabad one wanders, and a divided mind (dubidha) sinks a whole boatload (one reading: crowds of people; Darpan: the whole household of the senses). The rahao: mind, cross over through the Word with your attention fixed on it; whoever has not grasped the Name through the Guru keeps dying, being born, coming and going. Stanza 2 defines purity: call that body pure (soochaa) in which the True Name dwells; the body is steeped in reverence (bhai) for the True One, its tongue relishes truth, and under the True One’s gracious glance the burning does not return. Stanza 3 gives a brief account of creation: air from the True One, water from air, the three worlds from water, and the One’s light merged in every heart; “nirmal mailaa naa theeai” is read as the Pure One never being stained (SriGranth) or as the one dyed in the Word staying unstained (Darpan), and those dyed in the Word gain honour. Stanza 4 ends in grace: when the One looks with favour, the mind is content in truth, the five elements are dyed in reverence and true light is in the mind; Nanak, faults fade and the Guru keeps that person’s honour.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.gurugranthdarpan.net/0019.html",
+  "https://www.gurugranthdarpan.net/0020.html"
+ ],
+ "insights": [
+  {
+   "id": "JTN.1",
+   "insight": "A body is called pure because the True Name dwells in it, steeped in reverence, its tongue relishing truth. Purity is not a surface of clean hands, a clean record, the right habits or a healthy body, though washing, discipline and practical care keep their place.",
+   "evidence": ["sg.19.D91J", "sg.19.P6DF", "sg.19.4NTZ"],
+   "misunderstanding": "Pure means clean on the outside, so anyone stained, me included, should keep their distance until they are spotless.",
+   "change": "Bring myself as I am to the Word with truth on my tongue, keeping practical care and discipline without treating them as the measure: the child tells the truth before Rehras, the teen goes to make the parshad, the adult keeps her place in the jatha.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.2",
+   "insight": "Without the Word a mind pulled two ways wanders and sinks; its faults turn on it and falsehood sounds its own horn. The rahao asks the mind to cross by fixing attention on the Word, not to arrive already across.",
+   "evidence": ["sg.19.D4SH", "sg.19.MG3U", "sg.19.3QX9", "sg.19.GUJ3", "sg.19.LL66"],
+   "misunderstanding": "Crossing comes by scrubbing myself clean first, by penance, or by staying away from the Word until I am worthy of it.",
+   "change": "Return attention to the Word again and again, without waiting for a cleaner mind and without using extra practice as a scrubbing brush.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.3",
+   "insight": "From the True One came air, water and the three worlds, and the One’s light is merged in every heart; the Pure is not stained, and those dyed in the Word gain honour. So no one’s inner state can be read off a stain, a habit, a record or a mark on the skin.",
+   "evidence": ["sg.19.JV9Y", "sg.19.WHCE", "sg.19.E32Q"],
+   "misunderstanding": "Some people, by what they have done, how they live or how they look, are shut out from the light; or the creation stanza is a science lesson.",
+   "change": "Stop grading what is inside anyone, myself included: give Kian a glow, serve the guard like everyone, decline to rank Ffion, and take the chair beside the man in handcuffs.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.4",
+   "insight": "By grace the mind is content in truth, faults fade and the Guru keeps one’s honour; faults are not paid off by penance and honour is not won by polishing an image.",
+   "evidence": ["sg.19.6XHD", "sg.20.VXDY", "sg.20.PUSL"],
+   "misunderstanding": "A fault must be paid off before I can come near, and my honour depends on showing everyone I have changed.",
+   "change": "Own what happened without turning seva or parshad into payment or display, and leave honour in the Guru’s keeping.",
+   "lesson": "siree.15"
+  }
+ ],
+ "lines": [
+  {"from": "sg.19.YE2H", "to": "sg.19.YE2H", "role": "heading", "lesson": "siree.15", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+  {"from": "sg.19.D4SH", "to": "sg.19.MG3U", "role": "support", "lesson": "siree.15", "why": "Body burnt to dust, mind rusted by attachment, faults turned attacker and falsehood’s horn: the state the rahao answers. Read in the teen, young and adult profiles as the condition of a mind, not as punishment or illness."},
+  {"from": "sg.19.3QX9", "to": "sg.19.P6DF", "role": "focus", "lesson": "siree.15", "why": "Excerpt: the divided mind sinking the boatload, the rahao on crossing by the Word with attention fixed, and the definition of a pure body as one in which the True Name dwells, steeped in reverence, its tongue relishing truth. Every profile turns on it: Ekroop’s hands, the parshad flour, the four o’clock list and the place in the jatha."},
+  {"from": "sg.19.4NTZ", "to": "sg.19.4NTZ", "role": "support", "lesson": "siree.15", "why": "Under the True One’s gracious glance the burning does not return; rendered in the adult read as part of the pure body’s description."},
+  {"from": "sg.19.JV9Y", "to": "sg.19.JV9Y", "role": "context", "lesson": "siree.15", "why": "Air from the True One, water from air: the opening of the brief creation account, read in place in the young and adult profiles and not taught as cosmology."},
+  {"from": "sg.19.WHCE", "to": "sg.19.E32Q", "role": "focus", "lesson": "siree.15", "why": "Excerpt: the One’s light merged in every heart, the Pure never stained (named as one reading where it matters) and honour for those dyed in the Word; carried by Kian’s glow, the guard in the third row, Ffion, Bikram’s tattoo and the clinic chair."},
+  {"from": "sg.19.6XHD", "to": "sg.20.VXDY", "role": "context", "lesson": "siree.15", "why": "Grace settles the mind in truth, the five elements dyed in reverence and true light in the mind; summarised in the adult read as the way the shabad closes."},
+  {"from": "sg.20.PUSL", "to": "sg.20.PUSL", "role": "focus", "lesson": "siree.15", "why": "Excerpt: faults fade and the Guru keeps honour; the teen’s penance and big-handful options and the adult read are answered from it."}
+ ],
+ "gaps": []
+}

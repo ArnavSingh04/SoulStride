@@ -1,0 +1,71 @@
+{
+ "group": "group.DHQ",
+ "read": "Guru Nanak Dev Ji addresses his own mind in Siree Raag (Mahalla 1, shabad 19). Stanza 1: this foolish mind is greedy; it clings to greed and is drawn ever further into it. The one turned from the One (saakat) is not soaked by the Shabad and, with a crooked understanding, keeps coming and going; if the holy True Guru is met, the treasure of virtues is found. The rahao: mind, give up haumai and pride; serve the Lord-Guru, the pool, and you will receive honour in the court. Stanza 2: remember the Lord’s Name day and night and, as Gurmukh, know the Lord as your wealth; all comforts lie in the Lord’s essence, understanding comes in the gathering of the saintly, and the one to whom the True Guru gave the Name serves day and night. Stanza 3, in harsh images: like a dog one practises falsehood and burns in slandering the Guru; lost in doubt there is great suffering, and death threshes one like grain on the threshing floor; the manmukh finds no peace, the Gurmukh a wondrous peace. Stanza 4: here we wear ourselves out in our affairs, but only a true account is accepted; the Lord is the friend (one reading: of the one who serves the Guru; another: the One whom the Guru serves) and the Guru’s way of living is foremost; Nanak asks never to forget the Name, and the True One’s grace sets the mark. It follows group.6JP (the detached mind at home) and precedes group.4U1 (forgetting the Beloved for an instant).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21",
+  "https://www.gurugranthdarpan.net/0021.html"
+ ],
+ "insights": [
+  {
+   "id": "DHQ.1",
+   "insight": "Greed feeds on itself: a gain does not settle the wanting but attaches it to the next thing.",
+   "evidence": ["sg.21.3R10"],
+   "misunderstanding": "Once I have a bit more, the wanting will settle.",
+   "change": "Notice the moment a gain goes flat and the eye moves to the next target, and stop treating the next target as the cure.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.2",
+   "insight": "A mind caught in greed can be right beside the Shabad and stay dry; meeting the True Guru opens a different treasure, of virtues.",
+   "evidence": ["sg.21.FGSV", "sg.21.65LS"],
+   "misunderstanding": "Being present at kirtan or paath is the same as being soaked by it.",
+   "change": "Notice where attention actually goes in sangat or paath, and clear room for one line to land.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.3",
+   "insight": "The rahao turns from greed to haumai and pride (one reading, not stated in the line: what props greed up) and answers them with service of the Guru as a pool to step into; honour is left to the court of the True One, not to rank among people.",
+   "evidence": ["sg.21.DTPT", "sg.21.J5QZ"],
+   "misunderstanding": "The cure for greed is either a firmer limit or throwing the good thing away; service can be a way to gain standing.",
+   "change": "Ask what pride the “more” is feeding, keep the good activity without the running total, and serve where nothing comes back to me.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.4",
+   "insight": "Through the Guru the Lord is recognised as wealth; comfort lies in that essence, and understanding grows in the company of the saintly.",
+   "evidence": ["sg.21.DKKP", "sg.21.J5HC", "sg.21.SDSD"],
+   "misunderstanding": "Spiritual wealth is a nice phrase that changes nothing about how I spend my mornings.",
+   "change": "Give back to sangat and remembrance some of the time the “more” had taken.",
+   "lesson": "siree.19"
+  },
+  {
+   "id": "DHQ.5",
+   "insight": "Falsehood and slander of the Guru leave a life lost in doubt and deep suffering; the self-willed find no peace, the Guru-facing a wondrous one.",
+   "evidence": ["sg.21.JGKB", "sg.21.332L", "sg.21.C02H"],
+   "misunderstanding": "The dog and threshing images are labels for other people or threats to frighten the reader.",
+   "change": "Read the images as the shabad’s strong picture of suffering, and look at my own falsehood rather than anyone else’s.",
+   "lesson": null
+  },
+  {
+   "id": "DHQ.6",
+   "insight": "Amid the affairs we wear ourselves out in, only a true account is accepted; the prayer is never to forget the Name.",
+   "evidence": ["sg.21.EPMK", "sg.21.JPJP", "sg.21.DHBV"],
+   "misunderstanding": "The records people keep of me, a donor board or a total, are the account that counts.",
+   "change": "Let the written lists be what they are and leave honour with the One who keeps the true account.",
+   "lesson": "siree.19"
+  }
+ ],
+ "lines": [
+  {"from": "sg.21.U5G4", "to": "sg.21.U5G4", "role": "heading", "lesson": "siree.19", "why": "Siree Raag Mahalla 1 heading; every read names Guru Nanak Dev Ji."},
+  {"from": "sg.21.3R10", "to": "sg.21.J5QZ", "role": "focus", "lesson": "siree.19", "why": "The greedy mind drawn further into greed and dry to the Shabad, the treasure found in the True Guru, and the rahao on giving up haumai and pride and serving the Guru-pool: the shells, the kirtan heard without a single line, the short-let empire and the donor board all turn on these lines."},
+  {"from": "sg.21.DKKP", "to": "sg.21.DKKP", "role": "focus", "lesson": "siree.19", "why": "Knowing the Lord as wealth through the Guru: the reads set it against the totals each protagonist is keeping."},
+  {"from": "sg.21.J5HC", "to": "sg.21.SDSD", "role": "support", "lesson": "siree.19", "why": "Comfort in the Lord’s essence and understanding in the company of the saintly back the young adult’s lost Sunday sangat and the teen’s seva at the uniform swap."},
+  {"from": "sg.21.JGKB", "to": "sg.21.C02H", "role": "context", "lesson": "siree.19", "why": "The dog, slander and threshing-floor images are glossed once in the adult read as the shabad’s picture of suffering, not applied to any character and not used as a threat."},
+  {"from": "sg.21.EPMK", "to": "sg.21.EPMK", "role": "focus", "lesson": "siree.19", "why": "Wearing ourselves out in affairs while only a true account is accepted: the young adult’s changeover Sundays and the adult’s donor board, a written list set beside the true account."},
+  {"from": "sg.21.JPJP", "to": "sg.21.JPJP", "role": "context", "lesson": "siree.19", "why": "The Lord as friend and the Guru’s way of living as foremost; readings differ on who serves whom, so it is noted in the movement rather than taught."},
+  {"from": "sg.21.DHBV", "to": "sg.21.DHBV", "role": "support", "lesson": "siree.19", "why": "Nanak’s prayer never to forget the Name closes the adult read and underlies the take and today lines that return attention to remembrance."}
+ ],
+ "gaps": [
+  {"ids": ["sg.21.JGKB", "sg.21.332L", "sg.21.C02H"], "why": "Stanza 3 is read in place (glossed in the adult read) but not applied in a decision: turning the dog and threshing images onto a modern character risks making them labels or threats, and siree.4 (group.STK) already teaches turning harsh words on one’s own lies and slander."}
+ ]
+}

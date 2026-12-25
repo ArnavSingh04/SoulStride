@@ -1,0 +1,49 @@
+{
+ "group": "group.VYY",
+ "read": "Guru Nanak Dev Ji, Siree Raag, third ghar, shabad 26 (Ang 23). It follows shabad 25 (group 9GV), where the One is every part of love, and precedes shabad 27 (group MHK), which draws the same farm again in the idiom of Islam; here Guru Nanak speaks in the idiom of Hindu devotion familiar to many of his listeners. Stanza 1: make this body the field and deeds the seed, and irrigate it with the water of Saaringpaani, the Lord (Sahib Singh: the water of His Name); let the mind be the farmer, make Hari sprout in the heart, and so reach nirbaan, the state free of desire. Rahao: fool, why take pride in maya? Father, sons, wife and mother will not be your companions at the end. Stanza 2: pull out the poisonous vices and wickedness as a farmer pulls weeds; leaving them, the self turns to single-minded meditation; when jap, tap and sanjam (remembrance, discipline and restraint) stand guard over the field, the lotus opens and its honey drips. Stanza 3 is read in more than one way. Sahib Singh takes the twenty-seven as all the lunar days, that is every day on which the Name is gathered, the three as the stages of life (childhood, youth, old age) through which death is kept in mind, and the ten and eighteen as the Vedas and Shastras with the Puranas, in which the Infinite is recognised; another common translation reads the body’s faculties brought under control and the Infinite seen in every direction and in all creation. Nanak says that in this way the One carries across. The shabad moves from the farm, through the pause on pride and the limit of kin, to weeding and guarding, and ends on remembrance kept every day of a whole life.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "VYY.1",
+   "insight": "The body is the field, deeds the seed, the Name the water and the mind the farmer who makes the Lord sprout in the heart: inner life is one’s own to cultivate, patiently, and cannot be inherited, bought or borrowed.",
+   "evidence": ["sg.23.AYSX", "sg.23.0Q6G"],
+   "misunderstanding": "What my family owns, gives or does, or someone else’s practice, already grows in me, so I need not farm my own field.",
+   "change": "Take up a small daily piece of my own farming, a deed or a few minutes of remembrance, instead of leaning on someone else’s seed.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.2",
+   "insight": "The Rahao asks why I take pride in maya when father, sons, wife and mother cannot be companions at the end. It questions resting pride and final reliance on possessions, a name or kin; it does not question loving them or being helped by them.",
+   "evidence": ["sg.23.FM0W", "sg.23.LAFX"],
+   "misunderstanding": "Either family is worthless and help should be refused, or a family’s gift, name or standing counts as my own growth.",
+   "change": "Keep loving and accepting help while no longer resting pride or final security on possessions, a family name or relatives.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.3",
+   "insight": "Vices are pulled like weeds, and remembrance, discipline and restraint stand guard over the field until the lotus opens and honey flows. Weeds come back, so the farmer keeps tending.",
+   "evidence": ["sg.23.YGPG", "sg.23.L97U"],
+   "misunderstanding": "One promise pulls a weed for good; a weed coming back means the practice has failed; or a temper or a pride simply runs in the blood.",
+   "change": "Own the weed as mine, expect it to return, pull it again, and let remembrance and restraint keep watch.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.4",
+   "insight": "Remembrance is gathered every day through every stage of life with death kept in view, and the Infinite is recognised throughout; Nanak says the One carries such a person across. One reading takes the numbers as lunar days, life stages and scriptures; others read them differently.",
+   "evidence": ["sg.23.4PWD", "sg.23.7MM8"],
+   "misunderstanding": "The numbers are an astrological or calendrical rule, or remembrance can wait for a later stage of life such as retirement.",
+   "change": "Begin daily remembrance in the stage of life I am in now rather than when life settles.",
+   "lesson": "siree.26"
+  }
+ ],
+ "lines": [
+  {"from": "sg.23.PBSQ", "to": "sg.23.PBSQ", "role": "heading", "lesson": "siree.26", "why": "Siree Raag Mahalla 1, Ghar 3 heading naming Guru Nanak Dev Ji; read in place, not taught."},
+  {"from": "sg.23.AYSX", "to": "sg.23.LAFX", "role": "focus", "lesson": "siree.26", "why": "Body as field, deeds as seed, the Lord’s Name as water, the mind as farmer, and the Rahao questioning pride in maya when no relative can be a companion at the end: the first excerpt, carrying every stage’s turn from the family’s pots, temper, husband’s Rehras or houses to the learner’s own field, with help still welcome."},
+  {"from": "sg.23.YGPG", "to": "sg.23.L97U", "role": "focus", "lesson": "siree.26", "why": "Weeding vices, with remembrance, discipline and restraint on guard until the lotus opens: the second excerpt, carrying the teen’s temper, the young wife’s snap straight after Rehras and the landlord’s heat at the bank, where the weed returns and is pulled again."},
+  {"from": "sg.23.4PWD", "to": "sg.23.7MM8", "role": "context", "lesson": "siree.26", "why": "Daily remembrance through every stage of life with death in view, and the Infinite recognised throughout. Read differently by Sahib Singh and other translators, so the young and adult reads name it as contested and the numbers are never taught as a calendar; its ‘every day, in every stage’ grounds the adult’s ten minutes now instead of ‘when I retire properly’."}
+ ],
+ "gaps": []
+}
