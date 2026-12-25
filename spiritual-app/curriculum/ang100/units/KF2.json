@@ -1,0 +1,83 @@
+{
+  "group": "group.KF2",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3: the second ashtapadi of Guru Amar Das Ji in the raag (॥੮॥੨॥੧੯॥, the nineteenth ashtapadi of Siree Raag). Verse 1: those who act from ego are struck by Death’s rod (Sahib Singh glosses karam here as prescribed religious works done with the pride of doing them); those who serve the True Guru come through, lovingly attuned to Hari. The rahao: mind, as Gurmukh remember the Name; those for whom the Creator wrote it from the beginning merge in the Name through the Guru’s teaching. Verse 2: without the True Guru trust (parateet) does not come and love for the Name does not take hold; there is no peace even in dreams, one sleeps absorbed in pain. Verse 3: even if one says “Hari, Hari” a great deal and longs greatly, kirat, what has been done, is not erased; the devotees who accepted Hari’s will (bhaanaa) were accepted at the door. Most translations take the repeating and longing as one’s own; Sahib Singh reads the longing as ours for a self-willed person to take up the Name, whose past deeds’ effect is not erased by it, which ties verse 3 to verse 4. Verse 4: the Guru firmly implants the Word with love, yet without grace it cannot be received; a poison plant watered a hundred times with nectar still bears poison fruit. Verse 5: those who love the True Guru are true and pure; they live the Guru’s will and leave the poison of ego and vice. Verse 6: by no stubborn-minded (manhatth) method is anyone released, search the Simritis and Shastras; meeting the company of the holy and practising the Guru’s Word, they come through. Verse 7: Hari’s Name is a treasure without end or limit; those Gurmukhs are beautiful on whom the Creator has grace. Verse 8: Nanak, the Giver is One, there is no other; by the Guru’s grace it is obtained, received through karam (grace). The movement runs from ego’s action and its reckoning, through the limits of the self’s own repeating, longing and forcing, to acceptance of the will, the company of the holy and grace. It follows 70Q (one becomes like what one is dyed in) and precedes HEK, which again names manhatth deeds as daily ruin.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=65",
+    "https://www.gurugranthdarpan.net/0065.html"
+  ],
+  "insights": [
+    {
+      "id": "KF2.1",
+      "insight": "Saying “Hari, Hari” a great deal and longing hard do not wipe out what has been done; the devotees are those who accept the will. Readings differ on whose longing it is (one’s own, or ours for someone else); both agree that longing and repeating do not wipe out kirat. Applied: prayer and repetition used as a lever to make something un-happen miss what the devotee does, which is to let what was done stand and accept what follows.",
+      "evidence": ["sg.65.M15F", "sg.65.Y0D1"],
+      "misunderstanding": "That repetition or prayer is useless, that kirat is fate or a fixed sentence, or that consequences are God’s punishment.",
+      "change": "A person trying to make ardas, paath, apology or effort cancel what they did can let it stand, accept what follows, tell the truth and make what repair is possible.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.2",
+      "insight": "No stubborn scheme of the mind sets anyone free; people come through by joining the company of the holy and living the Guru’s Word. Applied: forcing alone, even through devout or responsible effort, gives way to living the Word among others.",
+      "evidence": ["sg.65.1PK4", "sg.65.9WPN"],
+      "misunderstanding": "That effort, discipline or scripture are worthless, or that any group of people is the sadh sangat.",
+      "change": "A person can notice when practice or effort has become private forcing, and come back among others with the Guru’s Word in the middle.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.3",
+      "insight": "The pause affirms remembering the Name as Gurmukh, and the close places the gift with the One Giver and the Guru’s grace. This frames verses three and six so that devotion is redirected, not devalued.",
+      "evidence": ["sg.65.5D9G", "sg.65.Q68U", "sg.65.28N9", "sg.65.4Z1A"],
+      "misunderstanding": "That “written from the beginning” excludes some people, or that the shabad discourages simran.",
+      "change": "A person can keep remembering the Name while letting go of using it as a lever, and receive what comes as gift.",
+      "lesson": "siree.KF2"
+    },
+    {
+      "id": "KF2.4",
+      "insight": "Action from ego meets its reckoning, while serving the True Guru and attunement to Hari carry one across.",
+      "evidence": ["sg.65.6R45", "sg.65.MVQ2"],
+      "misunderstanding": "That Death’s rod is a literal threat of divine punishment.",
+      "change": "A person can see ego-driven action as binding and service as freeing.",
+      "lesson": null
+    },
+    {
+      "id": "KF2.5",
+      "insight": "Without the True Guru trust does not come and love of the Name does not take hold; even sleep brings no peace.",
+      "evidence": ["sg.65.V55Z", "sg.65.4ESY"],
+      "misunderstanding": "That anxiety or poor sleep is a spiritual failure.",
+      "change": "A person can seek trust in the Guru’s company rather than in their own reassurance.",
+      "lesson": null
+    },
+    {
+      "id": "KF2.6",
+      "insight": "The Guru implants the Word with love, yet it is received only by grace; nectar poured over an unchanged root still yields poison fruit. Those who love the Guru live the Guru’s will and leave ego’s poison.",
+      "evidence": ["sg.65.0SMZ", "sg.65.PJAJ", "sg.65.1ZT7", "sg.65.U2FU"],
+      "misunderstanding": "That some people are poison by nature and beyond change, or that purity means perfection.",
+      "change": "A person can let the Word be planted within rather than applied on the surface.",
+      "lesson": null
+    },
+    {
+      "id": "KF2.7",
+      "insight": "Hari’s Name is a treasure without limit, and the Gurmukhs are made beautiful by the Creator’s grace.",
+      "evidence": ["sg.65.V4H3", "sg.65.PUNF"],
+      "misunderstanding": "That beauty or standing comes from one’s own merit.",
+      "change": "A person can treat the Name as an inexhaustible gift rather than a reward earned.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.65.EEML", "to": "sg.65.EEML", "role": "heading", "lesson": "siree.KF2", "why": "Siree Raag, Mahalla 3 heading."},
+    {"from": "sg.65.6R45", "to": "sg.65.MVQ2", "role": "context", "lesson": "siree.KF2", "why": "The opening contrast of ego-driven deeds and service of the True Guru frames the shabad; named in the young and adult reads as an image of being called to account, not as a threat."},
+    {"from": "sg.65.5D9G", "to": "sg.65.Q68U", "role": "support", "lesson": "siree.KF2", "why": "The rahao, remember the Name as Gurmukh, is cited in every read so that verses three and six redirect devotion rather than devalue it; “written from the beginning” is left untaught as exclusion."},
+    {"from": "sg.65.V55Z", "to": "sg.65.4ESY", "role": "context", "lesson": "siree.KF2", "why": "No trust or love of the Name without the True Guru, no peace in sleep: read in place but not applied, to avoid treating anxiety or sleeplessness as failure."},
+    {"from": "sg.65.M15F", "to": "sg.65.Y0D1", "role": "focus", "lesson": "siree.KF2", "why": "Much saying of “Hari, Hari” and longing do not erase kirat; the devotees who accepted the will were accepted. The centre of every stage: prayer, apology or effort used to make something un-happen. The adult read gives both readings of whose longing it is."},
+    {"from": "sg.65.0SMZ", "to": "sg.65.U2FU", "role": "context", "lesson": "siree.KF2", "why": "The Word implanted by grace, the poison plant watered with nectar and those who live the Guru’s will: read in place; the poison image is kept out of the stories so it is never a label for a person."},
+    {"from": "sg.65.1PK4", "to": "sg.65.9WPN", "role": "focus", "lesson": "siree.KF2", "why": "No stubborn-minded method frees anyone; joining the company of the holy and living the Guru’s Word saves. Applied as moving from private forcing to living the Word among others."},
+    {"from": "sg.65.V4H3", "to": "sg.65.PUNF", "role": "context", "lesson": "siree.KF2", "why": "The endless treasure of the Name and Gurmukhs made beautiful by grace: read in place as the shabad’s turn toward grace."},
+    {"from": "sg.65.28N9", "to": "sg.65.4Z1A", "role": "support", "lesson": "siree.KF2", "why": "The One Giver and grace close the shabad; cited in the adult read and take so the gift stays the Giver’s, not the reward of effort."}
+  ],
+  "gaps": [
+    {"ids": ["sg.65.6R45", "sg.65.MVQ2"], "why": "KF2.4: the Death’s rod contrast is named only as context; developing it into a decision would need careful handling of judgement imagery without fear, better done in a lesson whose focus is the opening verse."},
+    {"ids": ["sg.65.V55Z", "sg.65.4ESY"], "why": "KF2.5: applying sleeplessness and lack of peace risks reading anxiety as spiritual failure; left to optional study."},
+    {"ids": ["sg.65.0SMZ", "sg.65.PJAJ", "sg.65.1ZT7", "sg.65.U2FU"], "why": "KF2.6: the poison plant watered with nectar is sensitive (it can be misheard as a verdict on people) and the grace of the implanted Word would pull the lesson away from its centre; kept out of the stories and noted in the caution."},
+    {"ids": ["sg.65.V4H3", "sg.65.PUNF"], "why": "KF2.7: the treasure of the Name and the beauty of Gurmukhs are read as context only; one lesson on this unit keeps a single teaching."}
+  ]
+}
