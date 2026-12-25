@@ -23,15 +23,15 @@ scene It’s the last week of the summer holidays. Mr Osei’s plum tree is so f
 + lift | Lift Tilly up so she can pick a big one for herself. | When you stop racing, you can see the tree is full. Tilly picks her own big plum, just like you.
 read Guru Nanak Dev Ji sang this at the end of a long song in Siree Raag. The whole song says the One is too great for any words. At the end, Guru Ji sings about the One who gives. The One doesn’t need to ask anyone before making something or giving something. The One looks at everyone kindly. The One doesn’t love people more because of their family or their group, even when some people think they’re higher than others. Being great is a gift only the Great One can give, and the One can put things right in a blink. Then Guru Ji says: everyone keeps saying “more, more!”, thinking about what they’ll get. But what a Giver the One is! The One has given so much that nobody can count it. And Guru Nanak sings: Your stores never run out, not in any age.
 ? wall | On the wall outside, Leo tips the plums out of his T-shirt. “Thirty-four! I win. How many did you get?” | What do you do?
-- count | Count yours out loud, one by one. You might beat him. | Counting is fun, and maybe you did win. But now the plums are points, and nobody is thinking about where they came from.
 - give | Give Leo a few of yours, so he wins and stops going on. | That’s generous, and it would end the boasting. But it still turns the plums into a score. You’ve just let him win it.
 + gate | Run back to the gate and tell Mr Osei his plums are the best ever. | Leo is counting what he got. You remember who gave. There were plenty for all of you.
+- count | Count yours out loud, one by one. You might beat him. | Counting is fun, and maybe you did win. But now the plums are points, and nobody is thinking about where they came from.
 take When I start grabbing or counting, I can look up and see how much has been given, to me and to everyone.
 today Next time you hear yourself thinking “more, more!”, stop and spot three things you’ve already been given today.
 @ puppy | Your best friend Elif has a new puppy called Biscuit. All week she talks about nothing else. You’ve asked for a puppy for two whole years. | What could you do?
++ visit | Ask Elif if you can come and meet Biscuit on Saturday. | Her puppy takes nothing away from you. You get to enjoy Biscuit with her.
 - small | Tell her puppies are loads of work and chew everything. | It’s true, puppies are hard work, and saying so might make you feel better. But really it’s a way of making her present smaller.
 - mum | Tell your mum Elif got one, so now it’s your turn. | Asking for a puppy is fine. But this time you’re asking because Elif got one, as if her puppy had used up yours.
-+ visit | Ask Elif if you can come and meet Biscuit on Saturday. | Her puppy takes nothing away from you. You get to enjoy Biscuit with her.
 `,`
 # सबके लिए आलूबुख़ारे
 scene गर्मी की छुट्टियों का आख़िरी हफ़्ता है। ओसेई अंकल का आलूबुख़ारे का पेड़ इतना लदा है कि फल टप-टप फ़ुटपाथ पर गिर रहे हैं। वे अपने गेट से झुककर कहते हैं, “बच्चो! जितने चाहो, ले लो!” तुम्हारा दोस्त लियो पहले ही एक डाल खींच रहा है। “जल्दी, बड़े वाले तोड़ लो, वरना ख़त्म हो जाएँगे! छोटे बच्चे पिचके वाले ले लेंगे।” पड़ोस की चार साल की टिली सबसे नीची डाल की तरफ़ उछल-उछलकर हाथ बढ़ा रही है।
@@ -41,15 +41,15 @@ scene गर्मी की छुट्टियों का आख़िर�
 + lift | टिली को ऊपर उठाओ, ताकि वो ख़ुद एक बड़ा वाला तोड़ सके। | दौड़ रुकते ही दिखता है कि पेड़ भरा हुआ है। टिली अपना बड़ा आलूबुख़ारा ख़ुद तोड़ती है, बिल्कुल तुम्हारी तरह।
 read गुरु नानक देव जी ने ये सिरी राग के एक लंबे गीत के आख़िर में गाया। पूरा गीत कहता है कि वो एक इतने बड़े हैं कि कोई भी शब्द काफ़ी नहीं। आख़िर में गुरु जी देने वाले के बारे में गाते हैं। उस एक को कुछ बनाने या कुछ देने से पहले किसी से पूछना नहीं पड़ता। वो सबको प्यार की नज़र से देखते हैं। वो किसी को उसके परिवार या उसके समूह की वजह से ज़्यादा प्यार नहीं करते, चाहे कुछ लोग ख़ुद को दूसरों से ऊँचा समझें। बड़ाई ऐसा तोहफ़ा है जो सिर्फ़ वो बड़ा ही दे सकता है, और वो पलक झपकते सब ठीक कर सकते हैं। फिर गुरु जी कहते हैं: सब “और, और!” कहते रहते हैं, ये सोचकर कि उन्हें क्या मिलेगा। पर वो कितने बड़े दाता हैं! उन्होंने इतना दिया है कि कोई गिन नहीं सकता। और गुरु नानक गाते हैं: तुम्हारे भंडार कभी ख़त्म नहीं होते, किसी भी युग में नहीं।
 ? wall | बाहर दीवार पर लियो अपनी टी-शर्ट से सारे आलूबुख़ारे उलट देता है। “चौंतीस! मैं जीता। तुम्हारे कितने हैं?” | तुम क्या करती हो?
-- count | अपने वाले ज़ोर-ज़ोर से, एक-एक करके गिनो। शायद तुम जीत जाओ। | गिनना मज़ेदार है, और शायद तुम सच में जीत जाओ। पर अब आलूबुख़ारे नंबर बन गए हैं, और किसी को याद नहीं कि वे आए कहाँ से।
 - give | अपने कुछ लियो को दे दो, ताकि वो जीत जाए और चुप हो जाए। | ये दिल खोलकर देना है, और डींगें भी रुक जाएँगी। पर आलूबुख़ारे फिर भी स्कोर ही रहे। तुमने बस उसे जीतने दिया।
 + gate | दौड़कर गेट पर जाओ और ओसेई अंकल से कहो, “सबसे मीठे थे!” | लियो गिन रहा है कि उसे क्या मिला। तुम्हें याद है कि दिया किसने। सबके लिए ढेर सारे थे।
+- count | अपने वाले ज़ोर-ज़ोर से, एक-एक करके गिनो। शायद तुम जीत जाओ। | गिनना मज़ेदार है, और शायद तुम सच में जीत जाओ। पर अब आलूबुख़ारे नंबर बन गए हैं, और किसी को याद नहीं कि वे आए कहाँ से।
 take जब मैं झपटने या गिनने लगूँ, तो ऊपर देख सकती हूँ कि कितना कुछ दिया गया है, मुझे भी और सबको भी।
 today अगली बार जब मन में “और, और!” आए, तो रुककर तीन ऐसी चीज़ें ढूँढो जो आज तुम्हें पहले ही मिल चुकी हैं।
 @ puppy | तुम्हारी पक्की सहेली एलिफ़ के घर नया पिल्ला आया है, नाम है बिस्किट। पूरे हफ़्ते वो बस उसी की बातें करती है। तुम दो साल से पिल्ला माँग रही हो। | तुम क्या कर सकती हो?
++ visit | एलिफ़ से पूछो कि क्या तुम शनिवार को बिस्किट से मिलने आ सकती हो। | उसके पिल्ले से तुम्हारा कुछ नहीं घटता। तुम उसके साथ मिलकर बिस्किट का मज़ा ले सकती हो।
 - small | उससे कहो कि पिल्ले बहुत काम करवाते हैं और सब कुछ चबा जाते हैं। | ये सच है कि पिल्ला सँभालना मेहनत का काम है, और ये कहकर शायद तुम्हें थोड़ा अच्छा लगे। पर असल में ये उसके तोहफ़े को छोटा करने का तरीक़ा है।
 - mum | मम्मी से कहो कि एलिफ़ को मिल गया, अब तुम्हारी बारी है। | पिल्ला माँगना ठीक है। पर इस बार तुम इसलिए माँग रही हो क्योंकि एलिफ़ को मिला, जैसे उसके पिल्ले ने तुम्हारा वाला ख़त्म कर दिया हो।
-+ visit | एलिफ़ से पूछो कि क्या तुम शनिवार को बिस्किट से मिलने आ सकती हो। | उसके पिल्ले से तुम्हारा कुछ नहीं घटता। तुम उसके साथ मिलकर बिस्किट का मज़ा ले सकती हो।
 `,`
 # ਸਾਰਿਆਂ ਲਈ ਆਲੂਬੁਖ਼ਾਰੇ
 scene ਗਰਮੀਆਂ ਦੀਆਂ ਛੁੱਟੀਆਂ ਦਾ ਆਖ਼ਰੀ ਹਫ਼ਤਾ ਏ। ਓਸੇਈ ਅੰਕਲ ਦਾ ਆਲੂਬੁਖ਼ਾਰਿਆਂ ਦਾ ਰੁੱਖ ਐਨਾ ਲੱਦਿਆ ਏ ਕਿ ਫਲ ਟੱਪ-ਟੱਪ ਫੁੱਟਪਾਥ ’ਤੇ ਡਿੱਗ ਰਹੇ ਨੇ। ਉਹ ਆਪਣੇ ਗੇਟ ਤੋਂ ਝੁਕ ਕੇ ਆਖਦੇ ਨੇ, “ਬੱਚਿਓ! ਜਿੰਨੇ ਮਰਜ਼ੀ ਲੈ ਲਓ!” ਤੇਰਾ ਦੋਸਤ ਲੀਓ ਪਹਿਲਾਂ ਈ ਇਕ ਟਾਹਣੀ ਖਿੱਚ ਰਿਹਾ ਏ। “ਛੇਤੀ, ਵੱਡੇ ਵਾਲੇ ਤੋੜ ਲੈ, ਨਹੀਂ ਤਾਂ ਮੁੱਕ ਜਾਣਗੇ! ਨਿੱਕੇ ਬੱਚੇ ਪਿਚਕੇ ਹੋਏ ਲੈ ਲੈਣਗੇ।” ਗੁਆਂਢ ਦੀ ਚਾਰ ਸਾਲਾਂ ਦੀ ਟਿਲੀ ਸਭ ਤੋਂ ਨੀਵੀਂ ਟਾਹਣੀ ਵੱਲ ਉੱਛਲ-ਉੱਛਲ ਕੇ ਹੱਥ ਵਧਾ ਰਹੀ ਏ।
@@ -59,15 +59,15 @@ scene ਗਰਮੀਆਂ ਦੀਆਂ ਛੁੱਟੀਆਂ ਦਾ ਆਖ਼ਰ�
 + lift | ਟਿਲੀ ਨੂੰ ਉੱਤੇ ਚੁੱਕ, ਤਾਂ ਜੋ ਉਹ ਆਪ ਇਕ ਵੱਡਾ ਵਾਲਾ ਤੋੜ ਸਕੇ। | ਦੌੜ ਰੁਕਦਿਆਂ ਈ ਦਿਸਦਾ ਏ ਕਿ ਰੁੱਖ ਭਰਿਆ ਪਿਆ ਏ। ਟਿਲੀ ਆਪਣਾ ਵੱਡਾ ਆਲੂਬੁਖ਼ਾਰਾ ਆਪ ਤੋੜਦੀ ਏ, ਬਿਲਕੁਲ ਤੇਰੇ ਵਾਂਗ।
 read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸਿਰੀ ਰਾਗ ਦੇ ਇਕ ਲੰਮੇ ਗੀਤ ਦੇ ਅਖ਼ੀਰ ’ਚ ਗਾਇਆ। ਸਾਰਾ ਗੀਤ ਆਖਦਾ ਏ ਕਿ ਉਹ ਇਕ ਐਨਾ ਵੱਡਾ ਏ ਕਿ ਕੋਈ ਵੀ ਸ਼ਬਦ ਪੂਰਾ ਨਹੀਂ ਪੈਂਦਾ। ਅਖ਼ੀਰ ’ਚ ਗੁਰੂ ਜੀ ਦੇਣ ਵਾਲੇ ਬਾਰੇ ਗਾਉਂਦੇ ਨੇ। ਉਸ ਇਕ ਨੂੰ ਕੁਝ ਬਣਾਉਣ ਜਾਂ ਕੁਝ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸੇ ਨੂੰ ਪੁੱਛਣਾ ਨਹੀਂ ਪੈਂਦਾ। ਉਹ ਸਭ ਨੂੰ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਨਾਲ ਵੇਖਦਾ ਏ। ਉਹ ਕਿਸੇ ਨੂੰ ਉਹਦੇ ਟੱਬਰ ਜਾਂ ਉਹਦੇ ਟੋਲੇ ਕਰਕੇ ਵੱਧ ਪਿਆਰ ਨਹੀਂ ਕਰਦਾ, ਭਾਵੇਂ ਕੁਝ ਲੋਕ ਆਪਣੇ ਆਪ ਨੂੰ ਦੂਜਿਆਂ ਤੋਂ ਉੱਚਾ ਸਮਝਣ। ਵਡਿਆਈ ਇਕ ਅਜਿਹਾ ਤੋਹਫ਼ਾ ਏ ਜਿਹੜਾ ਸਿਰਫ਼ ਉਹ ਵੱਡਾ ਈ ਦੇ ਸਕਦਾ ਏ, ਤੇ ਉਹ ਅੱਖ ਝਮਕਦਿਆਂ ਸਭ ਠੀਕ ਕਰ ਸਕਦਾ ਏ। ਫੇਰ ਗੁਰੂ ਜੀ ਆਖਦੇ ਨੇ: ਸਾਰੇ “ਹੋਰ, ਹੋਰ!” ਆਖੀ ਜਾਂਦੇ ਨੇ, ਇਹ ਸੋਚ ਕੇ ਕਿ ਉਹਨਾਂ ਨੂੰ ਕੀ ਮਿਲੂ। ਪਰ ਉਹ ਕਿੱਡਾ ਵੱਡਾ ਦਾਤਾ ਏ! ਉਹਨੇ ਐਨਾ ਦਿੱਤਾ ਏ ਕਿ ਕੋਈ ਗਿਣ ਨਹੀਂ ਸਕਦਾ। ਤੇ ਗੁਰੂ ਨਾਨਕ ਗਾਉਂਦੇ ਨੇ: ਤੇਰੇ ਭੰਡਾਰ ਕਦੇ ਨਹੀਂ ਮੁੱਕਦੇ, ਕਿਸੇ ਵੀ ਜੁਗ ’ਚ ਨਹੀਂ।
 ? wall | ਬਾਹਰ ਕੰਧ ’ਤੇ ਲੀਓ ਆਪਣੀ ਟੀ-ਸ਼ਰਟ ’ਚੋਂ ਸਾਰੇ ਆਲੂਬੁਖ਼ਾਰੇ ਉਲਟਾ ਦਿੰਦਾ ਏ। “ਚੌਂਤੀ! ਮੈਂ ਜਿੱਤ ਗਿਆ। ਤੇਰੇ ਕਿੰਨੇ ਨੇ?” | ਤੂੰ ਕੀ ਕਰਦੀ ਏਂ?
-- count | ਆਪਣੇ ਵਾਲੇ ਉੱਚੀ-ਉੱਚੀ, ਇਕ-ਇਕ ਕਰਕੇ ਗਿਣ। ਸ਼ਾਇਦ ਤੂੰ ਜਿੱਤ ਜਾਵੇਂ। | ਗਿਣਨਾ ਮਜ਼ੇਦਾਰ ਏ, ਤੇ ਸ਼ਾਇਦ ਤੂੰ ਸੱਚੀਂ ਜਿੱਤ ਜਾਵੇਂ। ਪਰ ਹੁਣ ਆਲੂਬੁਖ਼ਾਰੇ ਨੰਬਰ ਬਣ ਗਏ ਨੇ, ਤੇ ਕਿਸੇ ਨੂੰ ਚੇਤਾ ਨਹੀਂ ਕਿ ਉਹ ਆਏ ਕਿੱਥੋਂ।
 - give | ਆਪਣੇ ਕੁਝ ਲੀਓ ਨੂੰ ਦੇ ਦੇ, ਤਾਂ ਜੋ ਉਹ ਜਿੱਤ ਜਾਵੇ ਤੇ ਚੁੱਪ ਕਰ ਜਾਵੇ। | ਇਹ ਖੁੱਲ੍ਹੇ ਦਿਲ ਨਾਲ ਦੇਣਾ ਏ, ਤੇ ਫੜਾਂ ਵੀ ਰੁਕ ਜਾਣਗੀਆਂ। ਪਰ ਆਲੂਬੁਖ਼ਾਰੇ ਫੇਰ ਵੀ ਸਕੋਰ ਈ ਰਹੇ। ਤੂੰ ਬਸ ਉਹਨੂੰ ਜਿੱਤਣ ਦਿੱਤਾ।
 + gate | ਭੱਜ ਕੇ ਗੇਟ ’ਤੇ ਜਾ ਤੇ ਓਸੇਈ ਅੰਕਲ ਨੂੰ ਆਖ, “ਸਭ ਤੋਂ ਮਿੱਠੇ ਸੀ!” | ਲੀਓ ਗਿਣ ਰਿਹਾ ਏ ਕਿ ਉਹਨੂੰ ਕੀ ਮਿਲਿਆ। ਤੈਨੂੰ ਚੇਤਾ ਏ ਕਿ ਦਿੱਤਾ ਕਿਹਨੇ। ਸਾਰਿਆਂ ਲਈ ਢੇਰ ਸਾਰੇ ਸੀ।
+- count | ਆਪਣੇ ਵਾਲੇ ਉੱਚੀ-ਉੱਚੀ, ਇਕ-ਇਕ ਕਰਕੇ ਗਿਣ। ਸ਼ਾਇਦ ਤੂੰ ਜਿੱਤ ਜਾਵੇਂ। | ਗਿਣਨਾ ਮਜ਼ੇਦਾਰ ਏ, ਤੇ ਸ਼ਾਇਦ ਤੂੰ ਸੱਚੀਂ ਜਿੱਤ ਜਾਵੇਂ। ਪਰ ਹੁਣ ਆਲੂਬੁਖ਼ਾਰੇ ਨੰਬਰ ਬਣ ਗਏ ਨੇ, ਤੇ ਕਿਸੇ ਨੂੰ ਚੇਤਾ ਨਹੀਂ ਕਿ ਉਹ ਆਏ ਕਿੱਥੋਂ।
 take ਜਦੋਂ ਮੈਂ ਝਪਟਣ ਜਾਂ ਗਿਣਨ ਲੱਗਾਂ, ਤਾਂ ਉੱਤੇ ਵੇਖ ਸਕਦੀ ਆਂ ਕਿ ਕਿੰਨਾ ਕੁਝ ਦਿੱਤਾ ਗਿਆ ਏ, ਮੈਨੂੰ ਵੀ ਤੇ ਸਾਰਿਆਂ ਨੂੰ ਵੀ।
 today ਅਗਲੀ ਵਾਰ ਜਦੋਂ ਮਨ ’ਚ “ਹੋਰ, ਹੋਰ!” ਆਵੇ, ਤਾਂ ਰੁਕ ਕੇ ਤਿੰਨ ਅਜਿਹੀਆਂ ਚੀਜ਼ਾਂ ਲੱਭੀਂ ਜਿਹੜੀਆਂ ਅੱਜ ਤੈਨੂੰ ਪਹਿਲਾਂ ਈ ਮਿਲ ਚੁੱਕੀਆਂ ਨੇ।
 @ puppy | ਤੇਰੀ ਪੱਕੀ ਸਹੇਲੀ ਐਲਿਫ਼ ਦੇ ਘਰ ਨਵਾਂ ਕਤੂਰਾ ਆਇਆ ਏ, ਨਾਂ ਏ ਬਿਸਕੁਟ। ਸਾਰਾ ਹਫ਼ਤਾ ਉਹ ਬਸ ਉਹਦੀਆਂ ਈ ਗੱਲਾਂ ਕਰਦੀ ਏ। ਤੂੰ ਦੋ ਸਾਲਾਂ ਤੋਂ ਕਤੂਰਾ ਮੰਗ ਰਹੀ ਏਂ। | ਤੂੰ ਕੀ ਕਰ ਸਕਦੀ ਏਂ?
++ visit | ਐਲਿਫ਼ ਨੂੰ ਪੁੱਛ ਕਿ ਕੀ ਤੂੰ ਸ਼ਨੀਵਾਰ ਨੂੰ ਬਿਸਕੁਟ ਨੂੰ ਮਿਲਣ ਆ ਸਕਦੀ ਏਂ। | ਉਹਦੇ ਕਤੂਰੇ ਨਾਲ ਤੇਰਾ ਕੁਝ ਨਹੀਂ ਘਟਦਾ। ਤੂੰ ਉਹਦੇ ਨਾਲ ਰਲ ਕੇ ਬਿਸਕੁਟ ਦਾ ਮਜ਼ਾ ਲੈ ਸਕਦੀ ਏਂ।
 - small | ਉਹਨੂੰ ਆਖ ਕਿ ਕਤੂਰੇ ਬਹੁਤ ਕੰਮ ਕਰਵਾਉਂਦੇ ਨੇ ਤੇ ਸਭ ਕੁਝ ਚੱਬ ਜਾਂਦੇ ਨੇ। | ਇਹ ਸੱਚ ਏ ਕਿ ਕਤੂਰਾ ਸਾਂਭਣਾ ਮਿਹਨਤ ਦਾ ਕੰਮ ਏ, ਤੇ ਇਹ ਆਖ ਕੇ ਸ਼ਾਇਦ ਤੈਨੂੰ ਥੋੜ੍ਹਾ ਚੰਗਾ ਲੱਗੇ। ਪਰ ਅਸਲ ’ਚ ਇਹ ਉਹਦੇ ਤੋਹਫ਼ੇ ਨੂੰ ਛੋਟਾ ਕਰਨ ਦਾ ਤਰੀਕਾ ਏ।
 - mum | ਮੰਮੀ ਨੂੰ ਆਖ ਕਿ ਐਲਿਫ਼ ਨੂੰ ਮਿਲ ਗਿਆ, ਹੁਣ ਤੇਰੀ ਵਾਰੀ ਏ। | ਕਤੂਰਾ ਮੰਗਣਾ ਠੀਕ ਏ। ਪਰ ਐਤਕੀਂ ਤੂੰ ਇਸ ਕਰਕੇ ਮੰਗ ਰਹੀ ਏਂ ਕਿਉਂਕਿ ਐਲਿਫ਼ ਨੂੰ ਮਿਲਿਆ, ਜਿਵੇਂ ਉਹਦੇ ਕਤੂਰੇ ਨੇ ਤੇਰਾ ਵਾਲਾ ਮੁਕਾ ਦਿੱਤਾ ਹੋਵੇ।
-+ visit | ਐਲਿਫ਼ ਨੂੰ ਪੁੱਛ ਕਿ ਕੀ ਤੂੰ ਸ਼ਨੀਵਾਰ ਨੂੰ ਬਿਸਕੁਟ ਨੂੰ ਮਿਲਣ ਆ ਸਕਦੀ ਏਂ। | ਉਹਦੇ ਕਤੂਰੇ ਨਾਲ ਤੇਰਾ ਕੁਝ ਨਹੀਂ ਘਟਦਾ। ਤੂੰ ਉਹਦੇ ਨਾਲ ਰਲ ਕੇ ਬਿਸਕੁਟ ਦਾ ਮਜ਼ਾ ਲੈ ਸਕਦੀ ਏਂ।
 `),
     teen:story(`
 # In the blood
@@ -78,13 +78,13 @@ scene Your dad, and his dad before him, played tabla for kirtan. You’ve played
 = Honestly, both at once. | Both can be true together. You don’t have to sort it out yet.
 read These are the last verses of Guru Nanak Dev Ji’s first ashtapadi in Siree Raag, on Ang 53, a hymn that has been praising a One no words can hold. Now it turns to the Giver. The One makes and unmakes, gives and takes back, without asking anyone’s advice, and looks on everyone with grace. No varan, no social class or caste, wins the One’s favour; one reading hears the line as: one class can’t bear it when another is made great. Greatness is in the Great One’s hands, given to whoever the One pleases, and by Hukam the One can set a life right without a moment’s delay. Then: everyone keeps saying “more, more”, thinking of what they’ll get. How great a Giver should we call the One, who has given beyond counting? Nanak, Your stores never run short, age after age.
 ? dad | At the Gurpurab, Manroop sets up. Her hands shake as she tunes. Beside you, Dad murmurs, “Watch. She’ll rush the tempo.” | What do you do?
-- quiet | Say nothing. It’s her night, and a row with Dad won’t help her. | Keeping the peace on a big night makes sense. But Dad’s “in the blood” goes unanswered, and part of you was glad to hear it.
 - join | Offer to sit beside her and play along, so the shabad doesn’t fall apart. | It’s a generous offer, and you are good. But it quietly takes the place back, as if her turn only counts if someone from a tabla family holds it up.
 + dad | Whisper, “She was asked, Dad. Playing kirtan doesn’t belong to our family.” | You don’t pretend you weren’t disappointed. But you won’t let birth decide who gets to play for the sangat.
+- quiet | Say nothing. It’s her night, and a row with Dad won’t help her. | Keeping the peace on a big night makes sense. But Dad’s “in the blood” goes unanswered, and part of you was glad to hear it.
 ? sunday | After the diwan Bhai Kulwant Singh finds you. “Could you play for Asa di Vaar on Sunday? It starts at five in the morning, and the sangat’s usually small.” | What do you say?
++ yes | “Yes. I’ll set two alarms.” | You take the morning as it is, a chance to play for the sangat, not a step towards something bigger.
 - later | “Maybe another time. I’d rather wait for a big diwan.” | Wanting your playing to be heard is understandable. But you’re weighing the chance by how much it gets you.
 - deal | “Sure. Does that mean I’ll get to play at Vaisakhi?” | Hoping for more is natural. But now your yes has a price tag: this morning is just a step towards the next thing.
-+ yes | “Yes. I’ll set two alarms.” | You take the morning as it is, a chance to play for the sangat, not a step towards something bigger.
 take Someone else being given a turn isn’t taken from me, and it isn’t my family’s to hand out. I can play what I’m given without counting.
 today When you catch yourself measuring a chance by how big it is, ask what has already been given in it.
 @ mock | Mr Briggs reads out the maths mock results. Top mark: Ola, who arrived from Lagos eight months ago and mostly sits on her own. You got a lot less than you hoped. Behind you someone mutters, “She must have seen the paper.” | What do you do?
@@ -100,13 +100,13 @@ scene तुम्हारे पापा, और उनसे पहले �
 = सच कहूँ तो, दोनों एक साथ। | दोनों बातें एक साथ सच हो सकती हैं। अभी सुलझाना ज़रूरी नहीं।
 read ये सिरी राग में गुरु नानक देव जी की पहली अष्टपदी के आख़िरी पद हैं, अंग 53 पर। ये शबद अब तक उस एक की तारीफ़ कर रहा था जिसे कोई शब्द समा नहीं सकता। अब ये दाता की तरफ़ मुड़ता है। वो एक बनाते हैं और मिटाते हैं, देते हैं और वापस लेते हैं, किसी से सलाह लिए बिना, और सबको मेहर की नज़र से देखते हैं। कोई वर्ण, कोई जाति या वर्ग, उनकी ख़ुशी नहीं पाता; एक व्याख्या इस पंक्ति को ऐसे सुनती है: एक वर्ग से बर्दाश्त नहीं होता जब दूसरे को बड़ा किया जाता है। बड़ाई उस बड़े के हाथ में है, जिसे चाहें उसे देते हैं, और अपने हुकम से वे पल भर की देर किए बिना किसी की ज़िंदगी सँवार देते हैं। फिर: हर कोई “और, और” कहता रहता है, ये सोचकर कि उसे क्या मिलेगा। उस दाता को कितना बड़ा कहें, जिसने गिनती से परे दिया है? नानक, तेरे भंडार युगों-युगों तक कभी कम नहीं होते।
 ? dad | गुरपुरब पर मनरूप तबला सजाती है। सुर मिलाते हुए उसके हाथ काँप रहे हैं। तुम्हारे बगल में पापा बुदबुदाते हैं, “देखना। ये लय तेज़ कर देगी।” | तुम क्या करते हो?
-- quiet | कुछ मत कहो। आज उसकी रात है, और पापा से बहस करके उसका कोई भला नहीं होगा। | बड़ी रात पर शांति रखना समझ में आता है। पर पापा का “ख़ून में” बिना जवाब के रह जाता है, और तुम्हारे अंदर का एक हिस्सा उसे सुनकर ख़ुश भी हुआ था।
 - join | उसके पास बैठकर साथ में बजाने की पेशकश करो, ताकि शबद बीच में बिखर न जाए। | ये दिल से की गई पेशकश है, और तुम अच्छा बजाते भी हो। पर इससे चुपचाप जगह वापस ले ली जाती है, जैसे उसकी बारी तभी गिनी जाए जब तबले वाले परिवार का कोई उसे सँभाले।
 + dad | धीरे से कहो, “उसे बुलाया गया है, पापा। कीर्तन में बजाना हमारी जागीर नहीं।” | तुम ये नहीं जताते कि तुम्हें बुरा नहीं लगा। पर तुम जन्म को ये तय नहीं करने देते कि संगत के लिए कौन बजाएगा।
+- quiet | कुछ मत कहो। आज उसकी रात है, और पापा से बहस करके उसका कोई भला नहीं होगा। | बड़ी रात पर शांति रखना समझ में आता है। पर पापा का “ख़ून में” बिना जवाब के रह जाता है, और तुम्हारे अंदर का एक हिस्सा उसे सुनकर ख़ुश भी हुआ था।
 ? sunday | दीवान के बाद भाई कुलवंत सिंह तुम्हें ढूँढते हुए आते हैं। “रविवार को आसा दी वार में तबला बजाओगे? सुबह पाँच बजे शुरू होती है, और संगत अक्सर थोड़ी ही होती है।” | तुम क्या कहते हो?
++ yes | “हाँ जी। मैं दो अलार्म लगा लूँगा।” | तुम उस सुबह को वैसे ही लेते हो जैसी वो है: संगत के लिए बजाने का एक मौक़ा, किसी बड़ी चीज़ की सीढ़ी नहीं।
 - later | “फिर कभी। मैं किसी बड़े दीवान का इंतज़ार करना चाहूँगा।” | ये चाहना समझ में आता है कि तुम्हारा बजाना सुना जाए। पर तुम इस मौक़े को इस बात से तौल रहे हो कि इससे तुम्हें कितना मिलेगा।
 - deal | “ज़रूर। तो क्या फिर वैसाखी पर मुझे बजाने को मिलेगा?” | और की उम्मीद रखना स्वाभाविक है। पर अब तुम्हारी हाँ पर दाम की पर्ची लग गई है: ये सुबह बस अगली चीज़ तक पहुँचने की सीढ़ी बन गई।
-+ yes | “हाँ जी। मैं दो अलार्म लगा लूँगा।” | तुम उस सुबह को वैसे ही लेते हो जैसी वो है: संगत के लिए बजाने का एक मौक़ा, किसी बड़ी चीज़ की सीढ़ी नहीं।
 take किसी और को मौक़ा मिलना मुझसे छीना जाना नहीं है, और ये मेरे परिवार के बाँटने की चीज़ भी नहीं। जो मुझे मिला है, उसे मैं बिना गिने बजा सकता हूँ।
 today जब तुम किसी मौक़े को इस बात से नापने लगो कि वो कितना बड़ा है, तो पूछो कि उसमें पहले से क्या दिया जा चुका है।
 @ mock | ब्रिग्स सर मैथ्स के मॉक के नतीजे पढ़कर सुनाते हैं। सबसे ज़्यादा नंबर: ओला, जो आठ महीने पहले लागोस से आई है और ज़्यादातर अकेली बैठती है। तुम्हारे नंबर उम्मीद से काफ़ी कम आए हैं। पीछे से कोई बुदबुदाता है, “इसने ज़रूर पेपर पहले देख लिया होगा।” | तुम क्या करते हो?
@@ -122,13 +122,13 @@ scene ਤੇਰੇ ਪਾਪਾ, ਤੇ ਉਹਨਾਂ ਤੋਂ ਪਹਿਲ�
 = ਸੱਚ ਆਖਾਂ ਤਾਂ, ਦੋਵੇਂ ਇੱਕੋ ਵੇਲੇ। | ਦੋਵੇਂ ਗੱਲਾਂ ਇੱਕੋ ਵੇਲੇ ਸੱਚ ਹੋ ਸਕਦੀਆਂ ਨੇ। ਅਜੇ ਸੁਲਝਾਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।
 read ਇਹ ਸਿਰੀ ਰਾਗ ਵਿਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਪਹਿਲੀ ਅਸ਼ਟਪਦੀ ਦੇ ਆਖ਼ਰੀ ਬੰਦ ਨੇ, ਅੰਗ 53 ’ਤੇ। ਇਹ ਸ਼ਬਦ ਹੁਣ ਤੱਕ ਉਸ ਇਕ ਦੀ ਸਿਫ਼ਤ ਕਰ ਰਿਹਾ ਸੀ ਜਿਹਨੂੰ ਕੋਈ ਸ਼ਬਦ ਸਮਾ ਨਹੀਂ ਸਕਦਾ। ਹੁਣ ਇਹ ਦਾਤੇ ਵੱਲ ਮੁੜਦਾ ਏ। ਉਹ ਇਕ ਬਣਾਉਂਦਾ ਤੇ ਢਾਹੁੰਦਾ ਏ, ਦਿੰਦਾ ਤੇ ਵਾਪਸ ਲੈਂਦਾ ਏ, ਕਿਸੇ ਤੋਂ ਸਲਾਹ ਪੁੱਛੇ ਬਿਨਾਂ, ਤੇ ਸਭ ਨੂੰ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਨਾਲ ਵੇਖਦਾ ਏ। ਕੋਈ ਵਰਨ, ਕੋਈ ਜਾਤ ਜਾਂ ਜਮਾਤ, ਉਹਨੂੰ ਨਹੀਂ ਭਾਉਂਦੀ; ਇਕ ਵਿਆਖਿਆ ਇਸ ਤੁਕ ਨੂੰ ਇੰਜ ਸੁਣਦੀ ਏ: ਇਕ ਜਮਾਤ ਤੋਂ ਜਰਿਆ ਨਹੀਂ ਜਾਂਦਾ ਜਦੋਂ ਦੂਜੀ ਨੂੰ ਵੱਡਾ ਕੀਤਾ ਜਾਂਦਾ ਏ। ਵਡਿਆਈਆਂ ਉਸ ਵੱਡੇ ਦੇ ਹੱਥ ’ਚ ਨੇ, ਜਿਹਨੂੰ ਚਾਹੇ ਦਿੰਦਾ ਏ, ਤੇ ਆਪਣੇ ਹੁਕਮ ਨਾਲ ਉਹ ਪਲ ਦੀ ਢਿੱਲ ਕੀਤੇ ਬਿਨਾਂ ਕਿਸੇ ਦੀ ਜ਼ਿੰਦਗੀ ਸਵਾਰ ਦਿੰਦਾ ਏ। ਫੇਰ: ਹਰ ਕੋਈ “ਹੋਰ, ਹੋਰ” ਆਖੀ ਜਾਂਦਾ ਏ, ਇਹ ਸੋਚ ਕੇ ਕਿ ਉਹਨੂੰ ਕੀ ਮਿਲੂ। ਉਸ ਦਾਤੇ ਨੂੰ ਕਿੱਡਾ ਵੱਡਾ ਆਖੀਏ, ਜਿਹਨੇ ਗਿਣਤੀ ਤੋਂ ਪਰੇ ਦਿੱਤਾ ਏ? ਨਾਨਕ, ਤੇਰੇ ਭੰਡਾਰ ਜੁਗਾਂ-ਜੁਗਾਂ ਤੱਕ ਕਦੇ ਨਹੀਂ ਘਟਦੇ।
 ? dad | ਗੁਰਪੁਰਬ ’ਤੇ ਮਨਰੂਪ ਤਬਲਾ ਸਜਾਉਂਦੀ ਏ। ਸੁਰ ਮਿਲਾਉਂਦਿਆਂ ਉਹਦੇ ਹੱਥ ਕੰਬ ਰਹੇ ਨੇ। ਤੇਰੇ ਨਾਲ ਬੈਠੇ ਪਾਪਾ ਹੌਲੀ ਜਿਹੀ ਆਖਦੇ ਨੇ, “ਵੇਖੀਂ। ਇਹ ਲੈਅ ਕਾਹਲੀ ਕਰ ਦੇਊ।” | ਤੂੰ ਕੀ ਕਰਦਾ ਏਂ?
-- quiet | ਕੁਝ ਨਾ ਆਖ। ਅੱਜ ਉਹਦੀ ਰਾਤ ਏ, ਤੇ ਪਾਪਾ ਨਾਲ ਬਹਿਸ ਕਰਕੇ ਉਹਦਾ ਕੋਈ ਭਲਾ ਨਹੀਂ ਹੋਣਾ। | ਵੱਡੀ ਰਾਤ ’ਤੇ ਸ਼ਾਂਤੀ ਰੱਖਣੀ ਸਮਝ ਆਉਂਦੀ ਏ। ਪਰ ਪਾਪਾ ਦਾ “ਖ਼ੂਨ ’ਚ” ਬਿਨਾਂ ਜਵਾਬ ਰਹਿ ਜਾਂਦਾ ਏ, ਤੇ ਤੇਰੇ ਅੰਦਰ ਦਾ ਇਕ ਹਿੱਸਾ ਇਹ ਸੁਣ ਕੇ ਖ਼ੁਸ਼ ਵੀ ਹੋਇਆ ਸੀ।
 - join | ਉਹਦੇ ਕੋਲ ਬਹਿ ਕੇ ਨਾਲ ਵਜਾਉਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰ, ਤਾਂ ਜੋ ਸ਼ਬਦ ਖਿੰਡ ਨਾ ਜਾਵੇ। | ਇਹ ਦਿਲੋਂ ਕੀਤੀ ਪੇਸ਼ਕਸ਼ ਏ, ਤੇ ਤੂੰ ਵਜਾਉਂਦਾ ਵੀ ਚੰਗਾ ਏਂ। ਪਰ ਇਸ ਨਾਲ ਚੁੱਪ-ਚਾਪ ਥਾਂ ਵਾਪਸ ਲੈ ਲਈ ਜਾਂਦੀ ਏ, ਜਿਵੇਂ ਉਹਦੀ ਵਾਰੀ ਤਾਂ ਈ ਗਿਣੀ ਜਾਵੇ ਜੇ ਤਬਲੇ ਵਾਲੇ ਟੱਬਰ ਦਾ ਕੋਈ ਉਹਨੂੰ ਸਾਂਭੇ।
 + dad | ਹੌਲੀ ਜਿਹੀ ਆਖ, “ਉਹਨੂੰ ਸੱਦਿਆ ਗਿਆ ਏ, ਪਾਪਾ। ਕੀਰਤਨ ’ਚ ਵਜਾਉਣਾ ਸਾਡੇ ਟੱਬਰ ਦੀ ਜਗੀਰ ਨਹੀਂ।” | ਤੂੰ ਇਹ ਨਹੀਂ ਜਤਾਉਂਦਾ ਕਿ ਤੈਨੂੰ ਬੁਰਾ ਨਹੀਂ ਲੱਗਿਆ। ਪਰ ਤੂੰ ਜਨਮ ਨੂੰ ਇਹ ਤੈਅ ਨਹੀਂ ਕਰਨ ਦਿੰਦਾ ਕਿ ਸੰਗਤ ਲਈ ਕੌਣ ਵਜਾਊ।
+- quiet | ਕੁਝ ਨਾ ਆਖ। ਅੱਜ ਉਹਦੀ ਰਾਤ ਏ, ਤੇ ਪਾਪਾ ਨਾਲ ਬਹਿਸ ਕਰਕੇ ਉਹਦਾ ਕੋਈ ਭਲਾ ਨਹੀਂ ਹੋਣਾ। | ਵੱਡੀ ਰਾਤ ’ਤੇ ਸ਼ਾਂਤੀ ਰੱਖਣੀ ਸਮਝ ਆਉਂਦੀ ਏ। ਪਰ ਪਾਪਾ ਦਾ “ਖ਼ੂਨ ’ਚ” ਬਿਨਾਂ ਜਵਾਬ ਰਹਿ ਜਾਂਦਾ ਏ, ਤੇ ਤੇਰੇ ਅੰਦਰ ਦਾ ਇਕ ਹਿੱਸਾ ਇਹ ਸੁਣ ਕੇ ਖ਼ੁਸ਼ ਵੀ ਹੋਇਆ ਸੀ।
 ? sunday | ਦੀਵਾਨ ਮਗਰੋਂ ਭਾਈ ਕੁਲਵੰਤ ਸਿੰਘ ਤੈਨੂੰ ਲੱਭਦੇ ਆਉਂਦੇ ਨੇ। “ਐਤਵਾਰ ਨੂੰ ਆਸਾ ਦੀ ਵਾਰ ’ਚ ਤਬਲਾ ਵਜਾਏਂਗਾ? ਸਵੇਰੇ ਪੰਜ ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦੀ ਏ, ਤੇ ਸੰਗਤ ਅਕਸਰ ਥੋੜ੍ਹੀ ਈ ਹੁੰਦੀ ਏ।” | ਤੂੰ ਕੀ ਆਖਦਾ ਏਂ?
++ yes | “ਹਾਂ ਜੀ। ਮੈਂ ਦੋ ਅਲਾਰਮ ਲਾ ਲਊਂਗਾ।” | ਤੂੰ ਉਸ ਸਵੇਰ ਨੂੰ ਉਂਜ ਈ ਲੈਂਦਾ ਏਂ ਜਿਵੇਂ ਉਹ ਏ: ਸੰਗਤ ਲਈ ਵਜਾਉਣ ਦਾ ਇਕ ਮੌਕਾ, ਕਿਸੇ ਵੱਡੀ ਚੀਜ਼ ਦੀ ਪੌੜੀ ਨਹੀਂ।
 - later | “ਫੇਰ ਕਦੇ ਸਹੀ। ਮੈਂ ਕਿਸੇ ਵੱਡੇ ਦੀਵਾਨ ਦੀ ਉਡੀਕ ਕਰਨੀ ਚਾਹਾਂਗਾ।” | ਇਹ ਚਾਹੁਣਾ ਸਮਝ ਆਉਂਦਾ ਏ ਕਿ ਤੇਰਾ ਵਜਾਉਣਾ ਸੁਣਿਆ ਜਾਵੇ। ਪਰ ਤੂੰ ਇਸ ਮੌਕੇ ਨੂੰ ਇਸ ਗੱਲ ਨਾਲ ਤੋਲ ਰਿਹਾ ਏਂ ਕਿ ਇਹਦੇ ’ਚੋਂ ਤੈਨੂੰ ਕਿੰਨਾ ਮਿਲੂ।
 - deal | “ਜ਼ਰੂਰ। ਤਾਂ ਫੇਰ ਕੀ ਵਿਸਾਖੀ ’ਤੇ ਮੈਨੂੰ ਵਜਾਉਣ ਨੂੰ ਮਿਲੂ?” | ਹੋਰ ਦੀ ਆਸ ਰੱਖਣੀ ਕੁਦਰਤੀ ਏ। ਪਰ ਹੁਣ ਤੇਰੀ ਹਾਂ ’ਤੇ ਮੁੱਲ ਦੀ ਪਰਚੀ ਲੱਗ ਗਈ ਏ: ਇਹ ਸਵੇਰ ਬਸ ਅਗਲੀ ਚੀਜ਼ ਤੱਕ ਪਹੁੰਚਣ ਦੀ ਪੌੜੀ ਬਣ ਗਈ।
-+ yes | “ਹਾਂ ਜੀ। ਮੈਂ ਦੋ ਅਲਾਰਮ ਲਾ ਲਊਂਗਾ।” | ਤੂੰ ਉਸ ਸਵੇਰ ਨੂੰ ਉਂਜ ਈ ਲੈਂਦਾ ਏਂ ਜਿਵੇਂ ਉਹ ਏ: ਸੰਗਤ ਲਈ ਵਜਾਉਣ ਦਾ ਇਕ ਮੌਕਾ, ਕਿਸੇ ਵੱਡੀ ਚੀਜ਼ ਦੀ ਪੌੜੀ ਨਹੀਂ।
 take ਕਿਸੇ ਹੋਰ ਨੂੰ ਮੌਕਾ ਮਿਲਣਾ ਮੇਰੇ ਤੋਂ ਖੋਹਿਆ ਜਾਣਾ ਨਹੀਂ, ਤੇ ਇਹ ਮੇਰੇ ਟੱਬਰ ਦੇ ਵੰਡਣ ਦੀ ਚੀਜ਼ ਵੀ ਨਹੀਂ। ਜੋ ਮੈਨੂੰ ਮਿਲਿਆ ਏ, ਉਹ ਮੈਂ ਬਿਨਾਂ ਗਿਣੇ ਵਜਾ ਸਕਦਾ ਆਂ।
 today ਜਦੋਂ ਤੂੰ ਕਿਸੇ ਮੌਕੇ ਨੂੰ ਇਸ ਗੱਲ ਨਾਲ ਮਿਣਨ ਲੱਗੇਂ ਕਿ ਉਹ ਕਿੱਡਾ ਵੱਡਾ ਏ, ਤਾਂ ਪੁੱਛੀਂ ਕਿ ਉਹਦੇ ’ਚ ਪਹਿਲਾਂ ਈ ਕੀ ਦਿੱਤਾ ਜਾ ਚੁੱਕਾ ਏ।
 @ mock | ਬ੍ਰਿਗਜ਼ ਸਰ ਮੈਥਸ ਦੇ ਮੌਕ ਦੇ ਨਤੀਜੇ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਂਦੇ ਨੇ। ਸਭ ਤੋਂ ਵੱਧ ਨੰਬਰ: ਓਲਾ, ਜਿਹੜੀ ਅੱਠ ਮਹੀਨੇ ਪਹਿਲਾਂ ਲਾਗੋਸ ਤੋਂ ਆਈ ਏ ਤੇ ਬਹੁਤਾ ਕੱਲੀ ਬਹਿੰਦੀ ਏ। ਤੇਰੇ ਨੰਬਰ ਆਸ ਨਾਲੋਂ ਕਾਫ਼ੀ ਘੱਟ ਆਏ ਨੇ। ਪਿੱਛੋਂ ਕੋਈ ਬੁੜਬੁੜਾਉਂਦਾ ਏ, “ਇਹਨੇ ਜ਼ਰੂਰ ਪੇਪਰ ਪਹਿਲਾਂ ਵੇਖ ਲਿਆ ਹੋਣਾ।” | ਤੂੰ ਕੀ ਕਰਦਾ ਏਂ?
@@ -140,68 +140,68 @@ today ਜਦੋਂ ਤੂੰ ਕਿਸੇ ਮੌਕੇ ਨੂੰ ਇਸ ਗੱ�
 # The younger one first
 scene Your younger sister Manjot has just got engaged, and your parents’ house is packed for the roka. You’re twenty-nine, three years older than her. In front of everyone, Mrs Bains from your parents’ street squeezes your hand. “The younger one first! Never mind, beta. We’ll all do ardas that your turn comes soon.” A few people laugh. Across the room, Manjot glances over at you.
 ? hand | Mrs Bains is still holding your hand, waiting for an answer. | What do you do?
++ cross | Thank her for the ardas, then go and stand beside Manjot for the photos. | You don’t have to answer the queue. Manjot’s engagement isn’t your loss, and today you can be part of it.
 - joke | Laugh along: “Then ask Waheguru to send me a tall one, please.” | It keeps the room light, and it’s quick. But now you’re standing in the queue too, as if Manjot’s day had put you behind.
 - kitchen | Smile, take your hand back and help in the kitchen till she’s gone. | Taking some space is fair, and nobody would blame you. But you’ve let her line decide that today is about what you haven’t got.
-+ cross | Thank her for the ardas, then go and stand beside Manjot for the photos. | You don’t have to answer the queue. Manjot’s engagement isn’t your loss, and today you can be part of it.
 read These are the closing verses of Guru Nanak Dev Ji’s first ashtapadi in Siree Raag, on Ang 53. The hymn has said that no words reach how great the One is. Now it turns to the Giver. The One makes and unmakes, gives and takes back, without asking anyone’s advice, and gives to whoever the One pleases. No varan, no caste or class, wins the One’s favour; another reading hears the line as: one class can’t bear it when another is raised. Greatness is in the Great One’s hands, and by Hukam the One sets a life right without a moment’s delay. Then: everyone says “more, more” (in another reading, “so great, so great”), with an eye on what they’ll get. How great a Giver should we call the One, who has gone on giving beyond counting? Nanak, Your stores never run short, age after age.
 ? dad | That night Dad says quietly, “People will talk. Maybe we keep the engagement party small until your rishta is fixed too.” | What do you say?
 - agree | “Maybe that’s best, Dad. There’d be fewer questions for all of us.” | Fewer questions would be a relief, and Dad is trying to protect you. But it shrinks Manjot’s joy to keep the order of birth looking right.
 - start | “Then start looking for someone for me now, so the talk stops.” | Wanting a partner is real, and asking for one isn’t wrong. But this rush comes from the queue, as if her news had to be matched.
 + full | “Please don’t shrink it for my sake. Make it as big as she wants.” | Her good news isn’t taken from you, and it doesn’t have to wait for your turn. You let it be hers, in full.
 ? list | At the engagement party a month later, you catch yourself scanning the room: who asked about you, who didn’t, who looked sorry for you. | What do you do with that list?
-- keep | Keep it in your head, so you know who to steer clear of at the wedding. | Protecting yourself from hurtful comments makes sense. But keeping score keeps you at the edge of your sister’s day.
 - out | Step outside for twenty minutes until the dancing’s over. | A break can help when it’s all too much. But it’s the list sending you out, not the party.
 + drop | Let the list go, and get up and dance. | The counting was the “more, more” talking. The day has room for you, and you can be in it.
+- keep | Keep it in your head, so you know who to steer clear of at the wedding. | Protecting yourself from hurtful comments makes sense. But keeping score keeps you at the edge of your sister’s day.
 take My sister’s joy isn’t taken from me, and no order of birth decides whose turn it is. I can let her good news be hers and drop the count.
 today Next time someone’s good news makes you think “what about me?”, stay with their news for one more minute.
 @ phd | Your school friend Hira posts that she’s been accepted onto a PhD, in the department that turned you down two years ago. The post is already full of hearts. | What do you do?
++ call | Ring her and ask her to tell you all about it. | Her place takes nothing from you. You get to share her joy instead of counting what you didn’t get.
 - mute | Mute her for a while, so it doesn’t sting every time you open the app. | Protecting your peace is reasonable. But muting her treats her news as something taken from you.
 - reapply | Look up their deadline tonight and start a new application. | Applying again might be right one day. But tonight the push comes from her news, as if her place had used up yours.
-+ call | Ring her and ask her to tell you all about it. | Her place takes nothing from you. You get to share her joy instead of counting what you didn’t get.
 `,`
 # छोटी पहले
 scene आपकी छोटी बहन मनजोत की अभी-अभी सगाई पक्की हुई है, और रोके के लिए मम्मी-पापा का घर भरा हुआ है। आप उनतीस की हैं, उससे तीन साल बड़ी। सबके सामने, मम्मी-पापा की गली वाली मिसेज़ बैंस आपका हाथ दबाती हैं। “छोटी पहले! कोई बात नहीं, बेटा। हम सब अरदास करेंगे कि तुम्हारी बारी भी जल्दी आए।” कुछ लोग हँस पड़ते हैं। कमरे के उस पार से मनजोत आपकी तरफ़ देखती है।
 ? hand | मिसेज़ बैंस ने अब भी आपका हाथ थाम रखा है, जवाब के इंतज़ार में। | आप क्या करती हैं?
++ cross | अरदास के लिए शुक्रिया कहिए, और फ़ोटो के लिए मनजोत के पास जा खड़ी होइए। | आपको क़तार का जवाब देने की ज़रूरत नहीं। मनजोत की सगाई आपका नुक़सान नहीं, और आज आप उसका हिस्सा बन सकती हैं।
 - joke | हँसकर कहिए, “फिर वाहेगुरु से कहिएगा कि मेरे लिए कोई लंबा-सा भेजें।” | माहौल हल्का रहता है, और बात जल्दी निपट जाती है। पर अब आप भी क़तार में खड़ी हो गईं, जैसे मनजोत के दिन ने आपको पीछे कर दिया हो।
 - kitchen | मुस्कुराकर हाथ छुड़ाइए, और जब तक वे चली न जाएँ, रसोई में हाथ बँटाइए। | थोड़ी दूरी लेना ठीक है, और कोई आपको दोष नहीं देगा। पर आपने उनकी बात को ये तय करने दिया कि आज का दिन उस बारे में है जो आपके पास नहीं है।
-+ cross | अरदास के लिए शुक्रिया कहिए, और फ़ोटो के लिए मनजोत के पास जा खड़ी होइए। | आपको क़तार का जवाब देने की ज़रूरत नहीं। मनजोत की सगाई आपका नुक़सान नहीं, और आज आप उसका हिस्सा बन सकती हैं।
 read ये सिरी राग में गुरु नानक देव जी की पहली अष्टपदी के आख़िरी पद हैं, अंग 53 पर। शबद अब तक कह चुका है कि कोई भी शब्द उस एक की बड़ाई तक नहीं पहुँचता। अब ये दाता की तरफ़ मुड़ता है। वो एक बनाते और मिटाते हैं, देते और वापस लेते हैं, किसी से सलाह लिए बिना, और जिसे चाहें उसे देते हैं। कोई वर्ण, कोई जाति या वर्ग, उनकी ख़ुशी नहीं पाता; एक और व्याख्या में: एक वर्ग से सहा नहीं जाता जब दूसरे को ऊपर उठाया जाता है। बड़ाई उस बड़े के हाथ में है, और अपने हुकम से वे पल भर की देर किए बिना किसी की ज़िंदगी सँवार देते हैं। फिर: हर कोई “और, और” कहता है (एक और व्याख्या में, “बहुत बड़े, बहुत बड़े”), नज़र इस पर कि उसे क्या मिलेगा। उस दाता को कितना बड़ा कहें, जो गिनती से परे देते ही जा रहे हैं? नानक, तेरे भंडार युगों-युगों तक कभी कम नहीं होते।
 ? dad | उस रात पापा धीरे से कहते हैं, “लोग बातें बनाएँगे। शायद सगाई की पार्टी छोटी ही रखें, जब तक तुम्हारा रिश्ता भी पक्का न हो जाए।” | आप क्या कहती हैं?
 - agree | “शायद यही ठीक है, पापा। हम सबसे सवाल कम पूछे जाएँगे।” | सवाल कम हों तो राहत मिलेगी, और पापा आपको बचाना चाहते हैं। पर इससे मनजोत की ख़ुशी सिकुड़ जाती है, सिर्फ़ इसलिए कि जन्म का क्रम ठीक दिखे।
 - start | “तो फिर मेरे लिए अभी से कोई ढूँढना शुरू कर दीजिए, ताकि बातें बंद हों।” | जीवनसाथी की चाह सच्ची है, और उसके लिए कहना ग़लत नहीं। पर ये जल्दबाज़ी क़तार से आ रही है, जैसे उसकी ख़बर की बराबरी करनी ज़रूरी हो।
 + full | “मेरी वजह से इसे छोटा मत कीजिए। जितनी बड़ी वो चाहे, उतनी कीजिए।” | उसकी ख़ुशख़बरी आपसे छीनी नहीं गई, और उसे आपकी बारी का इंतज़ार नहीं करना है। आप उसे पूरा का पूरा उसका रहने देती हैं।
 ? list | एक महीने बाद सगाई की पार्टी में आप ख़ुद को कमरे में नज़र दौड़ाते पाती हैं: किसने आपके बारे में पूछा, किसने नहीं, किसने तरस खाती नज़र से देखा। | उस लिस्ट का आप क्या करती हैं?
-- keep | उसे दिमाग़ में रखिए, ताकि शादी में पता हो कि किससे बचना है। | चुभती बातों से ख़ुद को बचाना समझ में आता है। पर हिसाब रखना आपको बहन के दिन के किनारे पर ही रखता है।
 - out | नाच-गाना ख़त्म होने तक बीस मिनट बाहर चली जाइए। | जब सब कुछ ज़्यादा लगे, तो थोड़ा ब्रेक मदद करता है। पर आपको बाहर पार्टी नहीं, वो लिस्ट भेज रही है।
 + drop | लिस्ट को जाने दीजिए, और उठकर नाचिए। | ये गिनती वही “और, और” बोल रही थी। दिन में आपके लिए भी जगह है, और आप उसमें शामिल हो सकती हैं।
+- keep | उसे दिमाग़ में रखिए, ताकि शादी में पता हो कि किससे बचना है। | चुभती बातों से ख़ुद को बचाना समझ में आता है। पर हिसाब रखना आपको बहन के दिन के किनारे पर ही रखता है।
 take मेरी बहन की ख़ुशी मुझसे छीनी नहीं गई, और जन्म का कोई क्रम तय नहीं करता कि बारी किसकी है। मैं उसकी ख़ुशख़बरी को उसका रहने दे सकती हूँ, और गिनती छोड़ सकती हूँ।
 today अगली बार जब किसी की ख़ुशख़बरी पर मन कहे “और मेरा क्या?”, तो उसकी ख़बर के साथ एक मिनट और रुकिए।
 @ phd | आपकी स्कूल की सहेली हीरा पोस्ट करती है कि उसे पीएचडी में दाख़िला मिल गया है, उसी डिपार्टमेंट में जिसने दो साल पहले आपको मना कर दिया था। पोस्ट पर पहले ही दिल ही दिल हैं। | आप क्या करती हैं?
++ call | उसे फ़ोन कीजिए और कहिए कि सब कुछ खुलकर बताए। | उसकी सीट से आपका कुछ नहीं घटता। आप गिनने के बजाय उसकी ख़ुशी में शामिल हो सकती हैं।
 - mute | कुछ दिन के लिए उसे म्यूट कर दीजिए, ताकि ऐप खोलते ही चुभन न हो। | अपना सुकून बचाना वाजिब है। पर उसे म्यूट करना उसकी ख़बर को ऐसे लेना है जैसे वो आपसे कुछ छीनकर आई हो।
 - reapply | आज रात ही उनकी डेडलाइन देखिए और नई एप्लिकेशन शुरू कर दीजिए। | दोबारा अप्लाई करना कभी ठीक हो सकता है। पर आज रात ये धक्का उसकी ख़बर से आ रहा है, जैसे उसकी सीट ने आपकी वाली ख़त्म कर दी हो।
-+ call | उसे फ़ोन कीजिए और कहिए कि सब कुछ खुलकर बताए। | उसकी सीट से आपका कुछ नहीं घटता। आप गिनने के बजाय उसकी ख़ुशी में शामिल हो सकती हैं।
 `,`
 # ਛੋਟੀ ਪਹਿਲਾਂ
 scene ਤੁਹਾਡੀ ਛੋਟੀ ਭੈਣ ਮਨਜੋਤ ਦੀ ਹੁਣੇ-ਹੁਣੇ ਮੰਗਣੀ ਪੱਕੀ ਹੋਈ ਏ, ਤੇ ਰੋਕੇ ਲਈ ਮੰਮੀ-ਪਾਪਾ ਦਾ ਘਰ ਭਰਿਆ ਪਿਆ ਏ। ਤੁਸੀਂ ਉਨੱਤੀ ਸਾਲਾਂ ਦੇ ਹੋ, ਉਹਦੀ ਤਿੰਨ ਸਾਲ ਵੱਡੀ ਭੈਣ। ਸਾਰਿਆਂ ਸਾਹਮਣੇ, ਮੰਮੀ-ਪਾਪਾ ਦੀ ਗਲੀ ਵਾਲੇ ਮਿਸਿਜ਼ ਬੈਂਸ ਤੁਹਾਡਾ ਹੱਥ ਘੁੱਟਦੇ ਨੇ। “ਛੋਟੀ ਪਹਿਲਾਂ! ਕੋਈ ਗੱਲ ਨਹੀਂ, ਪੁੱਤ। ਅਸੀਂ ਸਾਰੇ ਅਰਦਾਸ ਕਰਾਂਗੇ ਕਿ ਤੇਰੀ ਵਾਰੀ ਵੀ ਛੇਤੀ ਆਵੇ।” ਕੁਝ ਲੋਕ ਹੱਸ ਪੈਂਦੇ ਨੇ। ਕਮਰੇ ਦੇ ਦੂਜੇ ਪਾਸਿਓਂ ਮਨਜੋਤ ਤੁਹਾਡੇ ਵੱਲ ਵੇਖਦੀ ਏ।
 ? hand | ਮਿਸਿਜ਼ ਬੈਂਸ ਨੇ ਅਜੇ ਵੀ ਤੁਹਾਡਾ ਹੱਥ ਫੜਿਆ ਹੋਇਆ ਏ, ਜਵਾਬ ਦੀ ਉਡੀਕ ’ਚ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
++ cross | ਅਰਦਾਸ ਲਈ ਸ਼ੁਕਰੀਆ ਆਖੋ, ਤੇ ਫ਼ੋਟੋਆਂ ਲਈ ਮਨਜੋਤ ਦੇ ਕੋਲ ਜਾ ਖੜ੍ਹੋ। | ਤੁਹਾਨੂੰ ਕਤਾਰ ਦਾ ਜਵਾਬ ਦੇਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਮਨਜੋਤ ਦੀ ਮੰਗਣੀ ਤੁਹਾਡਾ ਘਾਟਾ ਨਹੀਂ, ਤੇ ਅੱਜ ਤੁਸੀਂ ਉਹਦਾ ਹਿੱਸਾ ਬਣ ਸਕਦੇ ਹੋ।
 - joke | ਹੱਸ ਕੇ ਆਖੋ, “ਫੇਰ ਵਾਹਿਗੁਰੂ ਨੂੰ ਆਖਿਓ ਕਿ ਮੇਰੇ ਲਈ ਕੋਈ ਲੰਮਾ ਜਿਹਾ ਭੇਜੇ।” | ਮਾਹੌਲ ਹੌਲਾ ਰਹਿੰਦਾ ਏ, ਤੇ ਗੱਲ ਛੇਤੀ ਮੁੱਕ ਜਾਂਦੀ ਏ। ਪਰ ਹੁਣ ਤੁਸੀਂ ਵੀ ਕਤਾਰ ’ਚ ਖੜ੍ਹ ਗਏ, ਜਿਵੇਂ ਮਨਜੋਤ ਦੇ ਦਿਨ ਨੇ ਤੁਹਾਨੂੰ ਪਿੱਛੇ ਕਰ ਦਿੱਤਾ ਹੋਵੇ।
 - kitchen | ਮੁਸਕਰਾ ਕੇ ਹੱਥ ਛੁਡਾਓ, ਤੇ ਜਦ ਤੱਕ ਉਹ ਚਲੇ ਨਾ ਜਾਣ, ਰਸੋਈ ’ਚ ਹੱਥ ਵਟਾਓ। | ਥੋੜ੍ਹੀ ਵਿੱਥ ਲੈਣੀ ਠੀਕ ਏ, ਤੇ ਕੋਈ ਤੁਹਾਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦੇਊ। ਪਰ ਤੁਸੀਂ ਉਹਨਾਂ ਦੀ ਗੱਲ ਨੂੰ ਇਹ ਤੈਅ ਕਰਨ ਦਿੱਤਾ ਕਿ ਅੱਜ ਦਾ ਦਿਨ ਉਸ ਬਾਰੇ ਏ ਜੋ ਤੁਹਾਡੇ ਕੋਲ ਨਹੀਂ।
-+ cross | ਅਰਦਾਸ ਲਈ ਸ਼ੁਕਰੀਆ ਆਖੋ, ਤੇ ਫ਼ੋਟੋਆਂ ਲਈ ਮਨਜੋਤ ਦੇ ਕੋਲ ਜਾ ਖੜ੍ਹੋ। | ਤੁਹਾਨੂੰ ਕਤਾਰ ਦਾ ਜਵਾਬ ਦੇਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਮਨਜੋਤ ਦੀ ਮੰਗਣੀ ਤੁਹਾਡਾ ਘਾਟਾ ਨਹੀਂ, ਤੇ ਅੱਜ ਤੁਸੀਂ ਉਹਦਾ ਹਿੱਸਾ ਬਣ ਸਕਦੇ ਹੋ।
 read ਇਹ ਸਿਰੀ ਰਾਗ ਵਿਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਪਹਿਲੀ ਅਸ਼ਟਪਦੀ ਦੇ ਆਖ਼ਰੀ ਬੰਦ ਨੇ, ਅੰਗ 53 ’ਤੇ। ਸ਼ਬਦ ਹੁਣ ਤੱਕ ਆਖ ਚੁੱਕਾ ਏ ਕਿ ਕੋਈ ਵੀ ਸ਼ਬਦ ਉਸ ਇਕ ਦੀ ਵਡਿਆਈ ਤੱਕ ਨਹੀਂ ਅੱਪੜਦਾ। ਹੁਣ ਇਹ ਦਾਤੇ ਵੱਲ ਮੁੜਦਾ ਏ। ਉਹ ਇਕ ਬਣਾਉਂਦਾ ਤੇ ਢਾਹੁੰਦਾ ਏ, ਦਿੰਦਾ ਤੇ ਵਾਪਸ ਲੈਂਦਾ ਏ, ਕਿਸੇ ਤੋਂ ਸਲਾਹ ਪੁੱਛੇ ਬਿਨਾਂ, ਤੇ ਜਿਹਨੂੰ ਚਾਹੇ ਦਿੰਦਾ ਏ। ਕੋਈ ਵਰਨ, ਕੋਈ ਜਾਤ ਜਾਂ ਜਮਾਤ, ਉਹਨੂੰ ਨਹੀਂ ਭਾਉਂਦੀ; ਇਕ ਹੋਰ ਵਿਆਖਿਆ ’ਚ: ਇਕ ਜਮਾਤ ਤੋਂ ਜਰਿਆ ਨਹੀਂ ਜਾਂਦਾ ਜਦੋਂ ਦੂਜੀ ਨੂੰ ਉੱਚਾ ਕੀਤਾ ਜਾਂਦਾ ਏ। ਵਡਿਆਈਆਂ ਉਸ ਵੱਡੇ ਦੇ ਹੱਥ ’ਚ ਨੇ, ਤੇ ਆਪਣੇ ਹੁਕਮ ਨਾਲ ਉਹ ਪਲ ਦੀ ਢਿੱਲ ਕੀਤੇ ਬਿਨਾਂ ਕਿਸੇ ਦੀ ਜ਼ਿੰਦਗੀ ਸਵਾਰ ਦਿੰਦਾ ਏ। ਫੇਰ: ਹਰ ਕੋਈ “ਹੋਰ, ਹੋਰ” ਆਖਦਾ ਏ (ਇਕ ਹੋਰ ਵਿਆਖਿਆ ’ਚ, “ਬਹੁਤ ਵੱਡਾ, ਬਹੁਤ ਵੱਡਾ”), ਨਜ਼ਰ ਇਸ ’ਤੇ ਕਿ ਉਹਨੂੰ ਕੀ ਮਿਲੂ। ਉਸ ਦਾਤੇ ਨੂੰ ਕਿੱਡਾ ਵੱਡਾ ਆਖੀਏ, ਜਿਹੜਾ ਗਿਣਤੀ ਤੋਂ ਪਰੇ ਦੇਈ ਜਾ ਰਿਹਾ ਏ? ਨਾਨਕ, ਤੇਰੇ ਭੰਡਾਰ ਜੁਗਾਂ-ਜੁਗਾਂ ਤੱਕ ਕਦੇ ਨਹੀਂ ਘਟਦੇ।
 ? dad | ਉਸ ਰਾਤ ਪਾਪਾ ਹੌਲੀ ਜਿਹੀ ਆਖਦੇ ਨੇ, “ਲੋਕ ਗੱਲਾਂ ਬਣਾਉਣਗੇ। ਸ਼ਾਇਦ ਮੰਗਣੀ ਦੀ ਪਾਰਟੀ ਛੋਟੀ ਈ ਰੱਖੀਏ, ਜਦ ਤੱਕ ਤੇਰਾ ਰਿਸ਼ਤਾ ਵੀ ਪੱਕਾ ਨਾ ਹੋ ਜਾਵੇ।” | ਤੁਸੀਂ ਕੀ ਆਖਦੇ ਹੋ?
 - agree | “ਸ਼ਾਇਦ ਇਹੀ ਠੀਕ ਏ, ਪਾਪਾ। ਸਾਡੇ ਸਾਰਿਆਂ ਤੋਂ ਸਵਾਲ ਘੱਟ ਪੁੱਛੇ ਜਾਣਗੇ।” | ਸਵਾਲ ਘੱਟ ਹੋਣ ਤਾਂ ਸੁਖ ਮਿਲੂ, ਤੇ ਪਾਪਾ ਤੁਹਾਨੂੰ ਬਚਾਉਣਾ ਚਾਹੁੰਦੇ ਨੇ। ਪਰ ਇਸ ਨਾਲ ਮਨਜੋਤ ਦੀ ਖ਼ੁਸ਼ੀ ਸੁੰਗੜ ਜਾਂਦੀ ਏ, ਬਸ ਇਸ ਲਈ ਕਿ ਜਨਮ ਦੀ ਤਰਤੀਬ ਠੀਕ ਦਿਸੇ।
 - start | “ਤਾਂ ਫੇਰ ਮੇਰੇ ਲਈ ਹੁਣੇ ਤੋਂ ਕੋਈ ਲੱਭਣਾ ਸ਼ੁਰੂ ਕਰ ਦਿਓ, ਤਾਂ ਜੋ ਗੱਲਾਂ ਬੰਦ ਹੋਣ।” | ਜੀਵਨ ਸਾਥੀ ਦੀ ਚਾਹ ਸੱਚੀ ਏ, ਤੇ ਉਹਦੇ ਲਈ ਆਖਣਾ ਗ਼ਲਤ ਨਹੀਂ। ਪਰ ਇਹ ਕਾਹਲੀ ਕਤਾਰ ’ਚੋਂ ਆ ਰਹੀ ਏ, ਜਿਵੇਂ ਉਹਦੀ ਖ਼ਬਰ ਦੀ ਬਰਾਬਰੀ ਕਰਨੀ ਜ਼ਰੂਰੀ ਹੋਵੇ।
 + full | “ਮੇਰੇ ਕਰਕੇ ਇਹਨੂੰ ਛੋਟਾ ਨਾ ਕਰੋ। ਜਿੱਡੀ ਵੱਡੀ ਉਹ ਚਾਹੇ, ਓਡੀ ਕਰੋ।” | ਉਹਦੀ ਖ਼ੁਸ਼ਖ਼ਬਰੀ ਤੁਹਾਡੇ ਤੋਂ ਖੋਹੀ ਨਹੀਂ ਗਈ, ਤੇ ਉਹਨੂੰ ਤੁਹਾਡੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਨੀ ਪੈਣੀ। ਤੁਸੀਂ ਉਹਨੂੰ ਪੂਰੀ ਦੀ ਪੂਰੀ ਉਹਦੀ ਰਹਿਣ ਦਿੰਦੇ ਹੋ।
 ? list | ਇਕ ਮਹੀਨੇ ਮਗਰੋਂ ਮੰਗਣੀ ਦੀ ਪਾਰਟੀ ’ਚ ਤੁਸੀਂ ਆਪਣੇ ਆਪ ਨੂੰ ਕਮਰੇ ’ਚ ਨਜ਼ਰ ਘੁਮਾਉਂਦਿਆਂ ਫੜਦੇ ਹੋ: ਕਿਹਨੇ ਤੁਹਾਡੇ ਬਾਰੇ ਪੁੱਛਿਆ, ਕਿਹਨੇ ਨਹੀਂ, ਕਿਹਨੇ ਤਰਸ ਵਾਲੀ ਨਜ਼ਰ ਨਾਲ ਵੇਖਿਆ। | ਉਸ ਲਿਸਟ ਦਾ ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
-- keep | ਉਹਨੂੰ ਦਿਮਾਗ਼ ’ਚ ਰੱਖੋ, ਤਾਂ ਜੋ ਵਿਆਹ ’ਤੇ ਪਤਾ ਹੋਵੇ ਕਿ ਕਿਹਤੋਂ ਬਚਣਾ ਏ। | ਚੁਭਵੀਆਂ ਗੱਲਾਂ ਤੋਂ ਆਪਣੇ ਆਪ ਨੂੰ ਬਚਾਉਣਾ ਸਮਝ ਆਉਂਦਾ ਏ। ਪਰ ਹਿਸਾਬ ਰੱਖਣਾ ਤੁਹਾਨੂੰ ਭੈਣ ਦੇ ਦਿਨ ਦੇ ਕੰਢੇ ’ਤੇ ਈ ਰੱਖਦਾ ਏ।
 - out | ਨੱਚਣਾ-ਗਾਉਣਾ ਮੁੱਕਣ ਤੱਕ ਵੀਹ ਮਿੰਟ ਬਾਹਰ ਚਲੇ ਜਾਓ। | ਜਦੋਂ ਸਭ ਕੁਝ ਬਹੁਤਾ ਲੱਗੇ, ਤਾਂ ਥੋੜ੍ਹੀ ਬਰੇਕ ਮਦਦ ਕਰਦੀ ਏ। ਪਰ ਤੁਹਾਨੂੰ ਬਾਹਰ ਪਾਰਟੀ ਨਹੀਂ, ਉਹ ਲਿਸਟ ਭੇਜ ਰਹੀ ਏ।
 + drop | ਲਿਸਟ ਨੂੰ ਜਾਣ ਦਿਓ, ਤੇ ਉੱਠ ਕੇ ਨੱਚੋ। | ਇਹ ਗਿਣਤੀ ਉਹੀ “ਹੋਰ, ਹੋਰ” ਬੋਲ ਰਹੀ ਸੀ। ਦਿਨ ’ਚ ਤੁਹਾਡੇ ਲਈ ਵੀ ਥਾਂ ਏ, ਤੇ ਤੁਸੀਂ ਉਹਦੇ ’ਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹੋ।
+- keep | ਉਹਨੂੰ ਦਿਮਾਗ਼ ’ਚ ਰੱਖੋ, ਤਾਂ ਜੋ ਵਿਆਹ ’ਤੇ ਪਤਾ ਹੋਵੇ ਕਿ ਕਿਹਤੋਂ ਬਚਣਾ ਏ। | ਚੁਭਵੀਆਂ ਗੱਲਾਂ ਤੋਂ ਆਪਣੇ ਆਪ ਨੂੰ ਬਚਾਉਣਾ ਸਮਝ ਆਉਂਦਾ ਏ। ਪਰ ਹਿਸਾਬ ਰੱਖਣਾ ਤੁਹਾਨੂੰ ਭੈਣ ਦੇ ਦਿਨ ਦੇ ਕੰਢੇ ’ਤੇ ਈ ਰੱਖਦਾ ਏ।
 take ਮੇਰੀ ਭੈਣ ਦੀ ਖ਼ੁਸ਼ੀ ਮੇਰੇ ਤੋਂ ਖੋਹੀ ਨਹੀਂ ਗਈ, ਤੇ ਜਨਮ ਦੀ ਕੋਈ ਤਰਤੀਬ ਤੈਅ ਨਹੀਂ ਕਰਦੀ ਕਿ ਵਾਰੀ ਕਿਹਦੀ ਏ। ਮੈਂ ਉਹਦੀ ਖ਼ੁਸ਼ਖ਼ਬਰੀ ਨੂੰ ਉਹਦੀ ਰਹਿਣ ਦੇ ਸਕਦੀ ਆਂ, ਤੇ ਗਿਣਤੀ ਛੱਡ ਸਕਦੀ ਆਂ।
 today ਅਗਲੀ ਵਾਰ ਜਦੋਂ ਕਿਸੇ ਦੀ ਖ਼ੁਸ਼ਖ਼ਬਰੀ ’ਤੇ ਮਨ ਆਖੇ “ਤੇ ਮੇਰਾ ਕੀ?”, ਤਾਂ ਉਹਦੀ ਖ਼ਬਰ ਨਾਲ ਇਕ ਮਿੰਟ ਹੋਰ ਰੁਕਿਓ।
 @ phd | ਤੁਹਾਡੀ ਸਕੂਲ ਵੇਲੇ ਦੀ ਸਹੇਲੀ ਹੀਰਾ ਪੋਸਟ ਕਰਦੀ ਏ ਕਿ ਉਹਨੂੰ ਪੀਐਚਡੀ ’ਚ ਦਾਖ਼ਲਾ ਮਿਲ ਗਿਆ ਏ, ਉਸੇ ਡਿਪਾਰਟਮੈਂਟ ’ਚ ਜਿਹਨੇ ਦੋ ਸਾਲ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਨਾਂਹ ਕਰ ਦਿੱਤੀ ਸੀ। ਪੋਸਟ ’ਤੇ ਪਹਿਲਾਂ ਈ ਦਿਲ ਈ ਦਿਲ ਨੇ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
++ call | ਉਹਨੂੰ ਫ਼ੋਨ ਕਰੋ ਤੇ ਆਖੋ ਕਿ ਸਭ ਕੁਝ ਖੋਲ੍ਹ ਕੇ ਦੱਸੇ। | ਉਹਦੀ ਸੀਟ ਨਾਲ ਤੁਹਾਡਾ ਕੁਝ ਨਹੀਂ ਘਟਦਾ। ਤੁਸੀਂ ਗਿਣਨ ਦੀ ਥਾਂ ਉਹਦੀ ਖ਼ੁਸ਼ੀ ’ਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹੋ।
 - mute | ਕੁਝ ਦਿਨਾਂ ਲਈ ਉਹਨੂੰ ਮਿਊਟ ਕਰ ਦਿਓ, ਤਾਂ ਜੋ ਐਪ ਖੋਲ੍ਹਦਿਆਂ ਈ ਚੋਭ ਨਾ ਲੱਗੇ। | ਆਪਣਾ ਸਕੂਨ ਬਚਾਉਣਾ ਵਾਜਬ ਏ। ਪਰ ਉਹਨੂੰ ਮਿਊਟ ਕਰਨਾ ਉਹਦੀ ਖ਼ਬਰ ਨੂੰ ਇੰਜ ਲੈਣਾ ਏ ਜਿਵੇਂ ਉਹ ਤੁਹਾਡੇ ਤੋਂ ਕੁਝ ਖੋਹ ਕੇ ਆਈ ਹੋਵੇ।
 - reapply | ਅੱਜ ਰਾਤ ਈ ਉਹਨਾਂ ਦੀ ਡੈੱਡਲਾਈਨ ਵੇਖੋ ਤੇ ਨਵੀਂ ਅਰਜ਼ੀ ਸ਼ੁਰੂ ਕਰ ਦਿਓ। | ਮੁੜ ਅਪਲਾਈ ਕਰਨਾ ਕਦੇ ਠੀਕ ਹੋ ਸਕਦਾ ਏ। ਪਰ ਅੱਜ ਰਾਤ ਇਹ ਧੱਕਾ ਉਹਦੀ ਖ਼ਬਰ ’ਚੋਂ ਆ ਰਿਹਾ ਏ, ਜਿਵੇਂ ਉਹਦੀ ਸੀਟ ਨੇ ਤੁਹਾਡੀ ਵਾਲੀ ਮੁਕਾ ਦਿੱਤੀ ਹੋਵੇ।
-+ call | ਉਹਨੂੰ ਫ਼ੋਨ ਕਰੋ ਤੇ ਆਖੋ ਕਿ ਸਭ ਕੁਝ ਖੋਲ੍ਹ ਕੇ ਦੱਸੇ। | ਉਹਦੀ ਸੀਟ ਨਾਲ ਤੁਹਾਡਾ ਕੁਝ ਨਹੀਂ ਘਟਦਾ। ਤੁਸੀਂ ਗਿਣਨ ਦੀ ਥਾਂ ਉਹਦੀ ਖ਼ੁਸ਼ੀ ’ਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹੋ।
 `),
     adult:story(`
 # Whose field
@@ -212,15 +212,15 @@ read These are the closing verses of Guru Nanak Dev Ji’s first ashtapadi in Si
 - merit | “Fair play to them. They worked harder than any of us.” | You speak up for them, and it’s true they worked hard. But you’re still arguing inside the ranking, as if they had to out-work everyone to be allowed a good crop.
 + wheat | “Good wheat is good wheat, whoever’s family grew it.” | You don’t pretend the sting isn’t there. But you won’t let caste decide whose harvest counts as a gift.
 ? bhog | A week later Gurdial’s family hold an Akhand Paath at home to give thanks for the harvest, and invite the whole village. Bachittar says he’ll go for the bhog but won’t eat the langar there. Several men nod. | What do you do?
-- early | Go to the bhog, congratulate them warmly, and leave before langar. | You honour their thanksgiving and avoid a quarrel with neighbours you’ll farm beside for years. But leaving before langar says, quietly, that their food is beneath you.
 - flour | Send your son with a sack of flour for the langar, and stay home this time. | Their langar gets a real gift, and you stay out of the village talk. But the sack of flour takes your place in the pangat.
 + sit | Go, and sit down in the pangat to eat with everyone else. | Guru Nanak sang that no caste wins the One’s favour. Eating from their langar, you treat their harvest as a gift, not a mistake to keep at a distance.
+- early | Go to the bhog, congratulate them warmly, and leave before langar. | You honour their thanksgiving and avoid a quarrel with neighbours you’ll farm beside for years. But leaving before langar says, quietly, that their food is beneath you.
 take The good that comes to someone else isn’t taken from me, and it isn’t my caste’s or my family’s to rank. I can let the sting pass and honour what the Giver has given.
 today This week, when someone’s good fortune stings, say one good thing about it out loud, without adding “but”.
 @ photo | At your daughter Taranjit’s wedding, the photographer lines up “important guests” for the family picture: the MLA, the sarpanch, your brothers-in-law. Sohan, who has worked your fields for twenty years and carried Taranjit on his shoulders when she was small, stands at the back of the crowd. | What do you do?
++ call | Call Sohan forward to stand beside you and Taranjit in the family picture. | Honour isn’t a guest list. You let Sohan stand where twenty years of his life already are.
 - later | Leave the picture as it is, and have one taken with the farm workers afterwards. | It keeps the photographer’s list and still honours Sohan in a way. But it puts him in a second picture, as if honour came in ranks.
 - plate | Make sure Sohan’s family are served first at the meal instead. | A warm honour, and it avoids a fuss in front of the MLA. But it keeps him out of the family picture, as if that frame belonged to the important.
-+ call | Call Sohan forward to stand beside you and Taranjit in the family picture. | Honour isn’t a guest list. You let Sohan stand where twenty years of his life already are.
 `,`
 # किसका खेत
 scene मोगा के पास गेहूँ की कटाई चल रही है। इस साल आपकी फ़सल बरसों में सबसे अच्छी हुई है, पर शाम को पीपल के नीचे की बैठक में सारी बात गुरदयाल के खेत की हो रही है। उसके परिवार ने, जिसे गाँव के कुछ लोग आज भी जाति की वजह से नीचा समझते हैं, पिछले बसंत चार एकड़ ठेके पर लिए थे, और उनका गेहूँ पूरे गाँव में सबसे भारी निकला। बचित्तर हँसता है, “इस बार तो बारिश भी अपनी औक़ात भूल गई।” बाकी आदमी हँस पड़ते हैं। आपके अंदर भी कुछ चुभता है: आपका गेहूँ अच्छा था, पर उसका और अच्छा।
@@ -230,15 +230,15 @@ read ये सिरी राग में गुरु नानक देव
 - merit | “मानना पड़ेगा। उन्होंने हम सबसे ज़्यादा मेहनत की है।” | आप उनके पक्ष में बोलते हैं, और ये सच है कि उन्होंने मेहनत की। पर आप अब भी ऊँच-नीच के अंदर ही बहस कर रहे हैं, जैसे अच्छी फ़सल पाने के लिए उन्हें सबसे ज़्यादा मेहनत करनी ज़रूरी थी।
 + wheat | “अच्छा गेहूँ अच्छा गेहूँ है, चाहे किसी भी परिवार ने उगाया हो।” | आप ये नहीं जताते कि चुभन नहीं है। पर आप जाति को ये तय नहीं करने देते कि किसकी फ़सल देन मानी जाए।
 ? bhog | एक हफ़्ते बाद गुरदयाल का परिवार फ़सल के शुक्राने में घर पर अखंड पाठ रखवाता है, और पूरे गाँव को बुलाता है। बचित्तर कहता है कि वो भोग पर जाएगा, पर वहाँ लंगर नहीं खाएगा। कई आदमी सिर हिलाते हैं। | आप क्या करते हैं?
-- early | भोग पर जाइए, दिल से बधाई दीजिए, और लंगर से पहले निकल आइए। | आप उनके शुक्राने का आदर करते हैं, और उन पड़ोसियों से झगड़ा टालते हैं जिनके साथ बरसों खेती करनी है। पर लंगर से पहले निकलना चुपचाप कह देता है कि उनका खाना आपसे नीचा है।
 - flour | बेटे के हाथ लंगर के लिए आटे की बोरी भेज दीजिए, और इस बार ख़ुद घर रहिए। | उनके लंगर को सच्चा तोहफ़ा मिलता है, और आप गाँव की बातों से बचे रहते हैं। पर पंगत में आपकी जगह आटे की बोरी ले लेती है।
 + sit | जाइए, और सबके साथ पंगत में बैठकर लंगर खाइए। | गुरु नानक ने गाया कि कोई जाति उस एक की ख़ुशी नहीं पाती। उनके लंगर से खाकर आप उनकी फ़सल को देन मानते हैं, दूर रखी जाने वाली कोई ग़लती नहीं।
+- early | भोग पर जाइए, दिल से बधाई दीजिए, और लंगर से पहले निकल आइए। | आप उनके शुक्राने का आदर करते हैं, और उन पड़ोसियों से झगड़ा टालते हैं जिनके साथ बरसों खेती करनी है। पर लंगर से पहले निकलना चुपचाप कह देता है कि उनका खाना आपसे नीचा है।
 take जो भला किसी और को मिलता है, वो मुझसे छीना नहीं गया, और उसे ऊँचा-नीचा आँकना मेरी जाति या मेरे परिवार का काम नहीं। मैं चुभन को गुज़र जाने दे सकता हूँ, और दाता की दी हुई देन का आदर कर सकता हूँ।
 today इस हफ़्ते जब किसी की ख़ुशक़िस्मती चुभे, तो उसके बारे में एक अच्छी बात ज़ोर से कहिए, बिना “लेकिन” जोड़े।
 @ photo | आपकी बेटी तरनजीत की शादी में फ़ोटोग्राफ़र परिवार की तस्वीर के लिए “ख़ास मेहमानों” को लाइन में खड़ा कर रहा है: विधायक, सरपंच, आपके जीजा और साले। सोहन, जो बीस साल से आपके खेतों में काम करता है और तरनजीत को बचपन में कंधों पर घुमाता था, भीड़ में सबसे पीछे खड़ा है। | आप क्या करते हैं?
++ call | सोहन को आगे बुलाइए, और परिवार की तस्वीर में अपने और तरनजीत के बगल में खड़ा कीजिए। | मान कोई मेहमानों की लिस्ट नहीं। आप सोहन को वहाँ खड़ा करते हैं जहाँ उसकी ज़िंदगी के बीस साल पहले से हैं।
 - later | तस्वीर जैसी है वैसी रहने दीजिए, और बाद में खेत के कामगारों के साथ एक अलग तस्वीर खिंचवाइए। | फ़ोटोग्राफ़र की लिस्ट भी बनी रहती है, और सोहन का एक तरह से मान भी होता है। पर इससे वो दूसरी तस्वीर में चला जाता है, जैसे मान दर्जों में आता हो।
 - plate | उसके बजाय ध्यान रखिए कि खाने पर सोहन के परिवार को सबसे पहले परोसा जाए। | ये गर्मजोशी भरा मान है, और विधायक के सामने कोई हंगामा भी नहीं होता। पर सोहन परिवार की तस्वीर से बाहर रहता है, जैसे वो फ़्रेम सिर्फ़ ख़ास लोगों का हो।
-+ call | सोहन को आगे बुलाइए, और परिवार की तस्वीर में अपने और तरनजीत के बगल में खड़ा कीजिए। | मान कोई मेहमानों की लिस्ट नहीं। आप सोहन को वहाँ खड़ा करते हैं जहाँ उसकी ज़िंदगी के बीस साल पहले से हैं।
 `,`
 # ਕਿਹਦਾ ਖੇਤ
 scene ਮੋਗੇ ਲਾਗੇ ਕਣਕ ਦੀ ਵਾਢੀ ਚੱਲ ਰਹੀ ਏ। ਐਤਕੀਂ ਤੁਹਾਡੀ ਫ਼ਸਲ ਵਰ੍ਹਿਆਂ ’ਚ ਸਭ ਤੋਂ ਵਧੀਆ ਹੋਈ ਏ, ਪਰ ਸ਼ਾਮ ਨੂੰ ਪਿੱਪਲ ਹੇਠ ਸੱਥ ’ਚ ਸਾਰੀ ਗੱਲ ਗੁਰਦਿਆਲ ਦੇ ਖੇਤ ਦੀ ਹੋ ਰਹੀ ਏ। ਉਹਦੇ ਟੱਬਰ ਨੇ, ਜਿਹਨੂੰ ਪਿੰਡ ਦੇ ਕੁਝ ਲੋਕ ਅਜੇ ਵੀ ਜਾਤ ਕਰਕੇ ਨੀਵਾਂ ਸਮਝਦੇ ਨੇ, ਪਿਛਲੀ ਬਹਾਰ ’ਚ ਚਾਰ ਕਿੱਲੇ ਠੇਕੇ ’ਤੇ ਲਏ ਸੀ, ਤੇ ਉਹਨਾਂ ਦੀ ਕਣਕ ਸਾਰੇ ਪਿੰਡ ’ਚ ਸਭ ਤੋਂ ਭਾਰੀ ਨਿਕਲੀ। ਬਚਿੱਤਰ ਹੱਸਦਾ ਏ, “ਐਤਕੀਂ ਤਾਂ ਮੀਂਹ ਵੀ ਆਪਣੀ ਔਕਾਤ ਭੁੱਲ ਗਿਆ।” ਬਾਕੀ ਬੰਦੇ ਹੱਸ ਪੈਂਦੇ ਨੇ। ਤੁਹਾਡੇ ਅੰਦਰ ਵੀ ਕੁਝ ਚੁਭਦਾ ਏ: ਤੁਹਾਡੀ ਕਣਕ ਚੰਗੀ ਸੀ, ਪਰ ਉਹਦੀ ਹੋਰ ਵੀ ਚੰਗੀ।
@@ -248,15 +248,15 @@ read ਇਹ ਸਿਰੀ ਰਾਗ ਵਿਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ
 - merit | “ਮੰਨਣਾ ਪਊ। ਉਹਨਾਂ ਨੇ ਸਾਡੇ ਸਾਰਿਆਂ ਨਾਲੋਂ ਵੱਧ ਮਿਹਨਤ ਕੀਤੀ ਏ।” | ਤੁਸੀਂ ਉਹਨਾਂ ਦੇ ਪੱਖ ’ਚ ਬੋਲਦੇ ਹੋ, ਤੇ ਇਹ ਸੱਚ ਏ ਕਿ ਉਹਨਾਂ ਨੇ ਮਿਹਨਤ ਕੀਤੀ। ਪਰ ਤੁਸੀਂ ਅਜੇ ਵੀ ਊਚ-ਨੀਚ ਦੇ ਅੰਦਰ ਈ ਬਹਿਸ ਕਰ ਰਹੇ ਹੋ, ਜਿਵੇਂ ਚੰਗੀ ਫ਼ਸਲ ਲੈਣ ਲਈ ਉਹਨਾਂ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਮਿਹਨਤ ਕਰਨੀ ਜ਼ਰੂਰੀ ਸੀ।
 + wheat | “ਚੰਗੀ ਕਣਕ ਚੰਗੀ ਕਣਕ ਏ, ਭਾਵੇਂ ਕਿਸੇ ਵੀ ਟੱਬਰ ਨੇ ਉਗਾਈ ਹੋਵੇ।” | ਤੁਸੀਂ ਇਹ ਨਹੀਂ ਜਤਾਉਂਦੇ ਕਿ ਚੋਭ ਹੈ ਈ ਨਹੀਂ। ਪਰ ਤੁਸੀਂ ਜਾਤ ਨੂੰ ਇਹ ਤੈਅ ਨਹੀਂ ਕਰਨ ਦਿੰਦੇ ਕਿ ਕਿਹਦੀ ਫ਼ਸਲ ਦਾਤ ਮੰਨੀ ਜਾਵੇ।
 ? bhog | ਇਕ ਹਫ਼ਤੇ ਮਗਰੋਂ ਗੁਰਦਿਆਲ ਦਾ ਟੱਬਰ ਫ਼ਸਲ ਦੇ ਸ਼ੁਕਰਾਨੇ ’ਚ ਘਰ ਅਖੰਡ ਪਾਠ ਰਖਵਾਉਂਦਾ ਏ, ਤੇ ਸਾਰੇ ਪਿੰਡ ਨੂੰ ਸੱਦਦਾ ਏ। ਬਚਿੱਤਰ ਆਖਦਾ ਏ ਕਿ ਉਹ ਭੋਗ ’ਤੇ ਤਾਂ ਜਾਊ, ਪਰ ਉੱਥੇ ਲੰਗਰ ਨਹੀਂ ਛਕੂ। ਕਈ ਬੰਦੇ ਸਿਰ ਹਿਲਾਉਂਦੇ ਨੇ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
-- early | ਭੋਗ ’ਤੇ ਜਾਓ, ਦਿਲੋਂ ਵਧਾਈ ਦਿਓ, ਤੇ ਲੰਗਰ ਤੋਂ ਪਹਿਲਾਂ ਮੁੜ ਆਓ। | ਤੁਸੀਂ ਉਹਨਾਂ ਦੇ ਸ਼ੁਕਰਾਨੇ ਦਾ ਆਦਰ ਕਰਦੇ ਹੋ, ਤੇ ਉਹਨਾਂ ਗੁਆਂਢੀਆਂ ਨਾਲ ਝਗੜਾ ਟਾਲਦੇ ਹੋ ਜਿਹਨਾਂ ਨਾਲ ਵਰ੍ਹਿਆਂ ਤੱਕ ਖੇਤੀ ਕਰਨੀ ਏ। ਪਰ ਲੰਗਰ ਤੋਂ ਪਹਿਲਾਂ ਮੁੜਨਾ ਚੁੱਪ-ਚਾਪ ਆਖ ਦਿੰਦਾ ਏ ਕਿ ਉਹਨਾਂ ਦਾ ਖਾਣਾ ਤੁਹਾਡੇ ਨਾਲੋਂ ਨੀਵਾਂ ਏ।
 - flour | ਪੁੱਤ ਦੇ ਹੱਥ ਲੰਗਰ ਲਈ ਆਟੇ ਦੀ ਬੋਰੀ ਭੇਜ ਦਿਓ, ਤੇ ਐਤਕੀਂ ਆਪ ਘਰ ਰਹੋ। | ਉਹਨਾਂ ਦੇ ਲੰਗਰ ਨੂੰ ਸੱਚਾ ਤੋਹਫ਼ਾ ਮਿਲਦਾ ਏ, ਤੇ ਤੁਸੀਂ ਪਿੰਡ ਦੀਆਂ ਗੱਲਾਂ ਤੋਂ ਬਚੇ ਰਹਿੰਦੇ ਹੋ। ਪਰ ਪੰਗਤ ’ਚ ਤੁਹਾਡੀ ਥਾਂ ਆਟੇ ਦੀ ਬੋਰੀ ਲੈ ਲੈਂਦੀ ਏ।
 + sit | ਜਾਓ, ਤੇ ਸਾਰਿਆਂ ਨਾਲ ਪੰਗਤ ’ਚ ਬਹਿ ਕੇ ਲੰਗਰ ਛਕੋ। | ਗੁਰੂ ਨਾਨਕ ਨੇ ਗਾਇਆ ਕਿ ਕੋਈ ਜਾਤ ਉਸ ਇਕ ਨੂੰ ਨਹੀਂ ਭਾਉਂਦੀ। ਉਹਨਾਂ ਦੇ ਲੰਗਰ ’ਚੋਂ ਛਕ ਕੇ ਤੁਸੀਂ ਉਹਨਾਂ ਦੀ ਫ਼ਸਲ ਨੂੰ ਦਾਤ ਮੰਨਦੇ ਹੋ, ਦੂਰ ਰੱਖਣ ਵਾਲੀ ਕੋਈ ਉਕਾਈ ਨਹੀਂ।
+- early | ਭੋਗ ’ਤੇ ਜਾਓ, ਦਿਲੋਂ ਵਧਾਈ ਦਿਓ, ਤੇ ਲੰਗਰ ਤੋਂ ਪਹਿਲਾਂ ਮੁੜ ਆਓ। | ਤੁਸੀਂ ਉਹਨਾਂ ਦੇ ਸ਼ੁਕਰਾਨੇ ਦਾ ਆਦਰ ਕਰਦੇ ਹੋ, ਤੇ ਉਹਨਾਂ ਗੁਆਂਢੀਆਂ ਨਾਲ ਝਗੜਾ ਟਾਲਦੇ ਹੋ ਜਿਹਨਾਂ ਨਾਲ ਵਰ੍ਹਿਆਂ ਤੱਕ ਖੇਤੀ ਕਰਨੀ ਏ। ਪਰ ਲੰਗਰ ਤੋਂ ਪਹਿਲਾਂ ਮੁੜਨਾ ਚੁੱਪ-ਚਾਪ ਆਖ ਦਿੰਦਾ ਏ ਕਿ ਉਹਨਾਂ ਦਾ ਖਾਣਾ ਤੁਹਾਡੇ ਨਾਲੋਂ ਨੀਵਾਂ ਏ।
 take ਜਿਹੜਾ ਭਲਾ ਕਿਸੇ ਹੋਰ ਨੂੰ ਮਿਲਦਾ ਏ, ਉਹ ਮੇਰੇ ਤੋਂ ਖੋਹਿਆ ਨਹੀਂ ਗਿਆ, ਤੇ ਉਹਨੂੰ ਉੱਚਾ-ਨੀਵਾਂ ਆਂਕਣਾ ਮੇਰੀ ਜਾਤ ਜਾਂ ਮੇਰੇ ਟੱਬਰ ਦਾ ਕੰਮ ਨਹੀਂ। ਮੈਂ ਚੋਭ ਨੂੰ ਲੰਘ ਜਾਣ ਦੇ ਸਕਦਾ ਆਂ, ਤੇ ਦਾਤੇ ਦੀ ਦਿੱਤੀ ਦਾਤ ਦਾ ਆਦਰ ਕਰ ਸਕਦਾ ਆਂ।
 today ਇਸ ਹਫ਼ਤੇ ਜਦੋਂ ਕਿਸੇ ਦੀ ਚੰਗੀ ਕਿਸਮਤ ਚੁਭੇ, ਤਾਂ ਉਹਦੇ ਬਾਰੇ ਇਕ ਚੰਗੀ ਗੱਲ ਉੱਚੀ ਆਖਿਓ, ਬਿਨਾਂ “ਪਰ” ਜੋੜੇ।
 @ photo | ਤੁਹਾਡੀ ਧੀ ਤਰਨਜੀਤ ਦੇ ਵਿਆਹ ’ਚ ਫ਼ੋਟੋਗ੍ਰਾਫ਼ਰ ਟੱਬਰ ਦੀ ਤਸਵੀਰ ਲਈ “ਖ਼ਾਸ ਮਹਿਮਾਨਾਂ” ਨੂੰ ਕਤਾਰ ’ਚ ਖੜ੍ਹਾ ਕਰ ਰਿਹਾ ਏ: ਐਮਐਲਏ, ਸਰਪੰਚ, ਤੁਹਾਡੇ ਜੀਜੇ ਤੇ ਸਾਲੇ। ਸੋਹਣ, ਜਿਹੜਾ ਵੀਹ ਸਾਲਾਂ ਤੋਂ ਤੁਹਾਡੇ ਖੇਤਾਂ ’ਚ ਕੰਮ ਕਰਦਾ ਏ ਤੇ ਤਰਨਜੀਤ ਨੂੰ ਨਿੱਕੀ ਹੁੰਦੀ ਨੂੰ ਮੋਢਿਆਂ ’ਤੇ ਘੁਮਾਉਂਦਾ ਸੀ, ਭੀੜ ’ਚ ਸਭ ਤੋਂ ਪਿੱਛੇ ਖੜ੍ਹਾ ਏ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
++ call | ਸੋਹਣ ਨੂੰ ਅੱਗੇ ਸੱਦੋ, ਤੇ ਟੱਬਰ ਦੀ ਤਸਵੀਰ ’ਚ ਆਪਣੇ ਤੇ ਤਰਨਜੀਤ ਦੇ ਨਾਲ ਖੜ੍ਹਾ ਕਰੋ। | ਮਾਣ ਕੋਈ ਮਹਿਮਾਨਾਂ ਦੀ ਲਿਸਟ ਨਹੀਂ। ਤੁਸੀਂ ਸੋਹਣ ਨੂੰ ਉੱਥੇ ਖੜ੍ਹਾ ਕਰਦੇ ਹੋ ਜਿੱਥੇ ਉਹਦੀ ਜ਼ਿੰਦਗੀ ਦੇ ਵੀਹ ਸਾਲ ਪਹਿਲਾਂ ਈ ਨੇ।
 - later | ਤਸਵੀਰ ਜਿਵੇਂ ਏ ਉਂਜ ਈ ਰਹਿਣ ਦਿਓ, ਤੇ ਮਗਰੋਂ ਖੇਤ ਦੇ ਕਾਮਿਆਂ ਨਾਲ ਇਕ ਵੱਖਰੀ ਤਸਵੀਰ ਖਿਚਵਾਓ। | ਫ਼ੋਟੋਗ੍ਰਾਫ਼ਰ ਦੀ ਲਿਸਟ ਵੀ ਬਣੀ ਰਹਿੰਦੀ ਏ, ਤੇ ਸੋਹਣ ਦਾ ਇਕ ਤਰ੍ਹਾਂ ਮਾਣ ਵੀ ਹੁੰਦਾ ਏ। ਪਰ ਇਸ ਨਾਲ ਉਹ ਦੂਜੀ ਤਸਵੀਰ ’ਚ ਚਲਾ ਜਾਂਦਾ ਏ, ਜਿਵੇਂ ਮਾਣ ਦਰਜਿਆਂ ’ਚ ਆਉਂਦਾ ਹੋਵੇ।
 - plate | ਉਹਦੀ ਥਾਂ ਧਿਆਨ ਰੱਖੋ ਕਿ ਰੋਟੀ ਵੇਲੇ ਸੋਹਣ ਦੇ ਟੱਬਰ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਵਰਤਾਇਆ ਜਾਵੇ। | ਇਹ ਨਿੱਘਾ ਮਾਣ ਏ, ਤੇ ਐਮਐਲਏ ਸਾਹਮਣੇ ਕੋਈ ਰੌਲਾ ਵੀ ਨਹੀਂ ਪੈਂਦਾ। ਪਰ ਸੋਹਣ ਟੱਬਰ ਦੀ ਤਸਵੀਰ ਤੋਂ ਬਾਹਰ ਰਹਿੰਦਾ ਏ, ਜਿਵੇਂ ਉਹ ਫ਼ਰੇਮ ਸਿਰਫ਼ ਖ਼ਾਸ ਲੋਕਾਂ ਦਾ ਹੋਵੇ।
-+ call | ਸੋਹਣ ਨੂੰ ਅੱਗੇ ਸੱਦੋ, ਤੇ ਟੱਬਰ ਦੀ ਤਸਵੀਰ ’ਚ ਆਪਣੇ ਤੇ ਤਰਨਜੀਤ ਦੇ ਨਾਲ ਖੜ੍ਹਾ ਕਰੋ। | ਮਾਣ ਕੋਈ ਮਹਿਮਾਨਾਂ ਦੀ ਲਿਸਟ ਨਹੀਂ। ਤੁਸੀਂ ਸੋਹਣ ਨੂੰ ਉੱਥੇ ਖੜ੍ਹਾ ਕਰਦੇ ਹੋ ਜਿੱਥੇ ਉਹਦੀ ਜ਼ਿੰਦਗੀ ਦੇ ਵੀਹ ਸਾਲ ਪਹਿਲਾਂ ਈ ਨੇ।
 `),
   },
 };

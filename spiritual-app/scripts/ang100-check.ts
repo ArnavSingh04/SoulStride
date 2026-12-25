@@ -60,6 +60,16 @@ export function checkUnit(u:Unit,file=''){
     const allowed=new Set(units.flatMap(p=>[...p!.prior,...(p!.kind==='new'?[p!.primary]:[])]));
     for(const k of u.origins)if(!allowed.has(k))issues.push(where+'origin '+k+' does not belong to an excerpted group');
   }
+  // Gates the published validator applies (curriculum/validate.ts).
+  const script={en:/[a-z]/i,hi:/[ऄ-ह]/,pa:/[ਅ-ਹ]/};
+  const positions:number[]=[];
+  for(const v of views){
+    for(const k of ['title','scene','explanation','goal','reflection','misconception'] as const)
+      if(!v[k]?.trim()||!script[v.locale].test(v[k]))issues.push(`${where}${v.locale}.${v.stage} ${k} needs words in its own script`);
+    for(const q of [...v.exercises,v.recall])positions.push(q.options.findIndex(o=>o.id===q.correctId));
+  }
+  for(const n of new Set(positions))if(positions.length>=12&&positions.filter(i=>i===n).length/positions.length>0.85)
+    issues.push(where+'key sits at authored option '+(n+1)+' in over 85% of items; vary the order of + and - rows (all three languages alike)');
   // Authoring diagnostics, not gates. Inspect each before release.
   let asked=0,lonely=0,lonelyKey=0,pairs=0,longest=0,named=0,namedKey=0;
   const devotional=/\b(Waheguru|Naam|Gurbani|Guru|Ardas|simran|prayer|pray|paath|Japji|kirtan|shabad)\b/i;

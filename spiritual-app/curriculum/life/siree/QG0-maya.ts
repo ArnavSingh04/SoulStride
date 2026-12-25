@@ -25,15 +25,15 @@ read Guru Amar Das Ji sang this shabad in Siree Raag. In the middle, Guru Ji ask
 - vivek | “Yes, in Vivek. He cheated, and cheating is definitely Maya.” | Maybe he started early, maybe not. But looking for Maya in Vivek stops you seeing what pulled you.
 + me | “Yes. Losing made me so cross that I called Vivek a cheat.” | That’s just what Guru Ji describes: a cross feeling tied you up, and you acted from “me”. Seeing it is where it starts to loosen.
 ? fix | Dad asks, “So what now?” | What do you do?
-- quit | Stop racing for good, so you never get that cross again. | Giving up your money felt good, so giving up racing feels like the answer too. But the cross feeling wasn’t inside the race. It would find you at Ludo or in the playground.
 - sorry | Say sorry to Waheguru at bedtime. Then it’s all sorted. | Talking to Waheguru is good, and you can do it tonight. But Vivek is the one who was called a cheat, and saying sorry to him is part of it too.
 + knock | Ride to Vivek’s, say sorry, and ask for a rematch. | You don’t have to give up racing, or promise never to mind losing. You’ve seen what the cross feeling made you do, and now you’re putting it right.
+- quit | Stop racing for good, so you never get that cross again. | Giving up your money felt good, so giving up racing feels like the answer too. But the cross feeling wasn’t inside the race. It would find you at Ludo or in the playground.
 take Maya isn’t just money. It’s when a big feeling grabs me and I act from “me, me”. I can notice it and put things right.
 today Ask someone to read Guru Ji’s question with you: “What is Maya? What does Maya do?” Then think about your day.
 @ prize | Your friend Petra says Maya means “rich people with big cars”. Then her painting doesn’t win the art prize. She says she’s never painting again and rips it in half. | What could you say?
++ feel | “That’s the hurt of losing talking. Please don’t stop painting.” | You don’t blame the painting or the prize. You point at what’s really pulling her, and you stand by her while it passes.
 - cars | “Don’t worry. You’re not rich, so it can’t be Maya.” | You want to cheer her up. But Guru Ji’s Maya isn’t about being rich. It’s about a feeling grabbing hold and pulling us about.
 - quit | “Good idea. If painting makes you this sad, just stop.” | You don’t want her to hurt again. But the painting isn’t the trap. Giving it up wouldn’t untie the sad, cross feeling that’s pulling her.
-+ feel | “That’s the hurt of losing talking. Please don’t stop painting.” | You don’t blame the painting or the prize. You point at what’s really pulling her, and you stand by her while it passes.
 `,`
 # मुझमें माया नहीं
 scene रविवार को गुरमत क्लास में बहनजी ने पूछा, “माया क्या है?” तुमने झट से हाथ उठाया: “पैसा!” तुमने अभी-अभी अपने जन्मदिन के सारे पैसे गोलक में, यानी गुरुद्वारे के दान वाले डिब्बे में, डाले थे, तो तुम्हें लगा कि तुम माया से बिलकुल आज़ाद हो। उसी दोपहर पार्क के चारों ओर साइकिल रेस में विवेक तुमसे एक पहिये से जीत गया। तुम चिल्लाए, “तुमने पहले शुरू किया! चीटर!” और उसके बिना घर चले आए। अब तुम अपने बिस्तर पर लेटे हो, अब भी ग़ुस्से में।
@@ -43,15 +43,15 @@ read गुरु अमर दास जी ने ये शबद सिर�
 - vivek | “हाँ, विवेक में। उसने चीटिंग की, और चीटिंग तो पक्का माया है।” | हो सकता है उसने पहले शुरू किया हो, हो सकता है नहीं। पर विवेक में माया ढूँढने से तुम ये नहीं देख पाते कि तुम्हें किसने खींचा।
 + me | “हाँ। हारकर मुझे इतना ग़ुस्सा आया कि मैंने विवेक को चीटर कह दिया।” | गुरु जी ठीक यही बताते हैं: ग़ुस्से ने तुम्हें बाँध लिया, और तुमने “मैं” से काम किया। इसे देख लेना ही वो जगह है जहाँ से ये ढीला होना शुरू होता है।
 ? fix | पापा पूछते हैं, “तो अब?” | तुम क्या करोगे?
-- quit | हमेशा के लिए रेस लगाना छोड़ दो, ताकि फिर कभी इतना ग़ुस्सा न आए। | पैसे दे देने से अच्छा लगा था, तो रेस छोड़ना भी जवाब लगता है। पर ग़ुस्सा रेस के अंदर नहीं था। वो तुम्हें लूडो में या खेल के मैदान में ढूँढ लेगा।
 - sorry | सोने से पहले वाहेगुरु से सॉरी कह दो। बस, फिर सब ठीक हो जाएगा। | वाहेगुरु से बात करना अच्छा है, और तुम आज रात कर सकते हो। पर चीटर तो विवेक को कहा गया था, और उससे सॉरी कहना भी इसका हिस्सा है।
 + knock | विवेक के घर जाओ, सॉरी कहो, और दोबारा रेस के लिए पूछो। | तुम्हें न रेस छोड़नी है, न ये वादा करना है कि कभी बुरा नहीं लगेगा। तुमने देख लिया कि ग़ुस्से ने क्या करवाया, और अब तुम उसे ठीक कर रहे हो।
+- quit | हमेशा के लिए रेस लगाना छोड़ दो, ताकि फिर कभी इतना ग़ुस्सा न आए। | पैसे दे देने से अच्छा लगा था, तो रेस छोड़ना भी जवाब लगता है। पर ग़ुस्सा रेस के अंदर नहीं था। वो तुम्हें लूडो में या खेल के मैदान में ढूँढ लेगा।
 take माया सिर्फ़ पैसा नहीं। ये तब है जब कोई बड़ी भावना मुझे पकड़ लेती है और मैं “मैं, मैं” से काम करता हूँ। मैं इसे देख सकता हूँ और बात ठीक कर सकता हूँ।
 today किसी से कहो कि तुम्हारे साथ गुरु जी का सवाल पढ़ें: “माया किसे कहें? माया क्या करती है?” फिर अपने दिन के बारे में सोचो।
 @ prize | तुम्हारी दोस्त पेट्रा कहती है कि माया का मतलब है “बड़ी गाड़ियों वाले अमीर लोग”। फिर उसकी पेंटिंग को आर्ट प्राइज़ नहीं मिलता। वो कहती है कि अब कभी पेंटिंग नहीं करेगी, और उसे फाड़ देती है। | तुम क्या कह सकते हो?
++ feel | “ये हारने का दुख बोल रहा है। प्लीज़ पेंटिंग मत छोड़ो।” | तुम न पेंटिंग को दोष देते हो, न प्राइज़ को। तुम उस चीज़ की ओर इशारा करते हो जो उसे सच में खींच रही है, और जब तक वो गुज़रे, उसके साथ खड़े रहते हो।
 - cars | “चिंता मत करो। तुम अमीर नहीं हो, तो ये माया नहीं हो सकती।” | तुम उसका मन हल्का करना चाहते हो। पर गुरु जी की माया अमीर होने के बारे में नहीं है। वो किसी भावना के पकड़ लेने और हमें इधर-उधर खींचने के बारे में है।
 - quit | “ठीक है। अगर पेंटिंग से इतना दुख होता है, तो छोड़ दो।” | तुम नहीं चाहते कि उसे फिर चोट लगे। पर पेंटिंग फंदा नहीं है। उसे छोड़ने से वो दुखी, ग़ुस्से वाली भावना नहीं खुलेगी जो उसे खींच रही है।
-+ feel | “ये हारने का दुख बोल रहा है। प्लीज़ पेंटिंग मत छोड़ो।” | तुम न पेंटिंग को दोष देते हो, न प्राइज़ को। तुम उस चीज़ की ओर इशारा करते हो जो उसे सच में खींच रही है, और जब तक वो गुज़रे, उसके साथ खड़े रहते हो।
 `,`
 # ਮੇਰੇ ’ਚ ਮਾਇਆ ਨਹੀਂ
 scene ਐਤਵਾਰ ਨੂੰ ਗੁਰਮਤਿ ਕਲਾਸ ’ਚ ਭੈਣਜੀ ਨੇ ਪੁੱਛਿਆ, “ਮਾਇਆ ਕੀ ਏ?” ਤੂੰ ਝੱਟ ਹੱਥ ਖੜ੍ਹਾ ਕੀਤਾ: “ਪੈਸਾ!” ਤੂੰ ਹੁਣੇ-ਹੁਣੇ ਆਪਣੇ ਜਨਮ ਦਿਨ ਦੇ ਸਾਰੇ ਪੈਸੇ ਗੋਲਕ ’ਚ, ਯਾਨੀ ਗੁਰਦੁਆਰੇ ਦੇ ਦਾਨ ਵਾਲੇ ਡੱਬੇ ’ਚ, ਪਾਏ ਸੀ, ਤਾਂ ਤੈਨੂੰ ਲੱਗਿਆ ਕਿ ਤੂੰ ਮਾਇਆ ਤੋਂ ਬਿਲਕੁਲ ਆਜ਼ਾਦ ਏਂ। ਓਸੇ ਦੁਪਹਿਰ ਪਾਰਕ ਦੁਆਲੇ ਸਾਈਕਲ ਰੇਸ ’ਚ ਵਿਵੇਕ ਤੈਥੋਂ ਇਕ ਪਹੀਏ ਨਾਲ ਜਿੱਤ ਗਿਆ। ਤੂੰ ਚੀਕਿਆ, “ਤੂੰ ਪਹਿਲਾਂ ਸ਼ੁਰੂ ਕੀਤਾ! ਚੀਟਰ!” ਤੇ ਉਹਦੇ ਬਿਨਾਂ ਘਰ ਆ ਗਿਆ। ਹੁਣ ਤੂੰ ਆਪਣੇ ਮੰਜੇ ’ਤੇ ਪਿਆ ਏਂ, ਹਾਲੇ ਵੀ ਗੁੱਸੇ ’ਚ।
@@ -61,28 +61,28 @@ read ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿ�
 - vivek | “ਹਾਂ, ਵਿਵੇਕ ’ਚ। ਉਹਨੇ ਚੀਟਿੰਗ ਕੀਤੀ, ਤੇ ਚੀਟਿੰਗ ਤਾਂ ਪੱਕਾ ਮਾਇਆ ਏ।” | ਹੋ ਸਕਦਾ ਏ ਉਹਨੇ ਪਹਿਲਾਂ ਸ਼ੁਰੂ ਕੀਤਾ ਹੋਵੇ, ਹੋ ਸਕਦਾ ਏ ਨਹੀਂ। ਪਰ ਵਿਵੇਕ ’ਚ ਮਾਇਆ ਲੱਭਣ ਨਾਲ ਤੂੰ ਇਹ ਨਹੀਂ ਵੇਖ ਪਾਉਂਦਾ ਕਿ ਤੈਨੂੰ ਕਿਹਨੇ ਖਿੱਚਿਆ।
 + me | “ਹਾਂ। ਹਾਰ ਕੇ ਮੈਨੂੰ ਐਨਾ ਗੁੱਸਾ ਆਇਆ ਕਿ ਮੈਂ ਵਿਵੇਕ ਨੂੰ ਚੀਟਰ ਆਖ ਦਿੱਤਾ।” | ਗੁਰੂ ਜੀ ਬਿਲਕੁਲ ਇਹੀ ਦੱਸਦੇ ਨੇ: ਗੁੱਸੇ ਨੇ ਤੈਨੂੰ ਬੰਨ੍ਹ ਲਿਆ, ਤੇ ਤੂੰ “ਮੈਂ” ਨਾਲ ਕੰਮ ਕੀਤਾ। ਇਹਨੂੰ ਵੇਖ ਲੈਣਾ ਈ ਉਹ ਥਾਂ ਏ ਜਿੱਥੋਂ ਇਹ ਢਿੱਲਾ ਹੋਣਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਏ।
 ? fix | ਪਾਪਾ ਪੁੱਛਦੇ ਨੇ, “ਤਾਂ ਹੁਣ?” | ਤੂੰ ਕੀ ਕਰੇਂਗਾ?
-- quit | ਸਦਾ ਲਈ ਰੇਸ ਲਾਉਣੀ ਛੱਡ ਦੇ, ਤਾਂ ਜੋ ਫੇਰ ਕਦੇ ਐਨਾ ਗੁੱਸਾ ਨਾ ਆਵੇ। | ਪੈਸੇ ਦੇ ਕੇ ਚੰਗਾ ਲੱਗਿਆ ਸੀ, ਤਾਂ ਰੇਸ ਛੱਡਣਾ ਵੀ ਜਵਾਬ ਲੱਗਦਾ ਏ। ਪਰ ਗੁੱਸਾ ਰੇਸ ਦੇ ਅੰਦਰ ਨਹੀਂ ਸੀ। ਉਹ ਤੈਨੂੰ ਲੂਡੋ ’ਚ ਜਾਂ ਖੇਡ ਦੇ ਮੈਦਾਨ ’ਚ ਲੱਭ ਲਊ।
 - sorry | ਸੌਣ ਤੋਂ ਪਹਿਲਾਂ ਵਾਹਿਗੁਰੂ ਨੂੰ ਸੌਰੀ ਆਖ ਦੇ। ਬਸ, ਫੇਰ ਸਭ ਠੀਕ ਹੋ ਜਾਊ। | ਵਾਹਿਗੁਰੂ ਨਾਲ ਗੱਲ ਕਰਨੀ ਚੰਗੀ ਏ, ਤੇ ਤੂੰ ਅੱਜ ਰਾਤ ਕਰ ਸਕਦਾ ਏਂ। ਪਰ ਚੀਟਰ ਤਾਂ ਵਿਵੇਕ ਨੂੰ ਆਖਿਆ ਗਿਆ ਸੀ, ਤੇ ਉਹਨੂੰ ਸੌਰੀ ਆਖਣਾ ਵੀ ਇਹਦਾ ਹਿੱਸਾ ਏ।
 + knock | ਵਿਵੇਕ ਦੇ ਘਰ ਜਾ, ਸੌਰੀ ਆਖ, ਤੇ ਮੁੜ ਰੇਸ ਲਈ ਪੁੱਛ। | ਤੈਨੂੰ ਨਾ ਰੇਸ ਛੱਡਣੀ ਪਈ, ਨਾ ਇਹ ਵਾਅਦਾ ਕਰਨਾ ਪਿਆ ਕਿ ਕਦੇ ਬੁਰਾ ਨਹੀਂ ਲੱਗਣਾ। ਤੂੰ ਵੇਖ ਲਿਆ ਕਿ ਗੁੱਸੇ ਨੇ ਕੀ ਕਰਵਾਇਆ, ਤੇ ਹੁਣ ਤੂੰ ਉਹਨੂੰ ਠੀਕ ਕਰ ਰਿਹਾ ਏਂ।
+- quit | ਸਦਾ ਲਈ ਰੇਸ ਲਾਉਣੀ ਛੱਡ ਦੇ, ਤਾਂ ਜੋ ਫੇਰ ਕਦੇ ਐਨਾ ਗੁੱਸਾ ਨਾ ਆਵੇ। | ਪੈਸੇ ਦੇ ਕੇ ਚੰਗਾ ਲੱਗਿਆ ਸੀ, ਤਾਂ ਰੇਸ ਛੱਡਣਾ ਵੀ ਜਵਾਬ ਲੱਗਦਾ ਏ। ਪਰ ਗੁੱਸਾ ਰੇਸ ਦੇ ਅੰਦਰ ਨਹੀਂ ਸੀ। ਉਹ ਤੈਨੂੰ ਲੂਡੋ ’ਚ ਜਾਂ ਖੇਡ ਦੇ ਮੈਦਾਨ ’ਚ ਲੱਭ ਲਊ।
 take ਮਾਇਆ ਸਿਰਫ਼ ਪੈਸਾ ਨਹੀਂ। ਇਹ ਓਦੋਂ ਏ ਜਦੋਂ ਕੋਈ ਵੱਡਾ ਜਜ਼ਬਾ ਮੈਨੂੰ ਫੜ ਲੈਂਦਾ ਏ ਤੇ ਮੈਂ “ਮੈਂ, ਮੈਂ” ਨਾਲ ਕੰਮ ਕਰਦਾ ਹਾਂ। ਮੈਂ ਇਹਨੂੰ ਵੇਖ ਸਕਦਾ ਹਾਂ ਤੇ ਗੱਲ ਠੀਕ ਕਰ ਸਕਦਾ ਹਾਂ।
 today ਕਿਸੇ ਨੂੰ ਆਖ ਕਿ ਤੇਰੇ ਨਾਲ ਗੁਰੂ ਜੀ ਦਾ ਸਵਾਲ ਪੜ੍ਹਨ: “ਮਾਇਆ ਕਿਸ ਨੂੰ ਆਖੀਏ? ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ?” ਫੇਰ ਆਪਣੇ ਦਿਨ ਬਾਰੇ ਸੋਚ।
 @ prize | ਤੇਰੀ ਦੋਸਤ ਪੈਟਰਾ ਆਖਦੀ ਏ ਕਿ ਮਾਇਆ ਦਾ ਮਤਲਬ ਏ “ਵੱਡੀਆਂ ਗੱਡੀਆਂ ਵਾਲੇ ਅਮੀਰ ਲੋਕ”। ਫੇਰ ਉਹਦੀ ਪੇਂਟਿੰਗ ਨੂੰ ਆਰਟ ਪ੍ਰਾਈਜ਼ ਨਹੀਂ ਮਿਲਦਾ। ਉਹ ਆਖਦੀ ਏ ਕਿ ਹੁਣ ਕਦੇ ਪੇਂਟਿੰਗ ਨਹੀਂ ਕਰਨੀ, ਤੇ ਉਹਨੂੰ ਪਾੜ ਦਿੰਦੀ ਏ। | ਤੂੰ ਕੀ ਆਖ ਸਕਦਾ ਏਂ?
++ feel | “ਇਹ ਹਾਰਨ ਦਾ ਦੁੱਖ ਬੋਲ ਰਿਹਾ ਏ। ਪਲੀਜ਼ ਪੇਂਟਿੰਗ ਨਾ ਛੱਡੀਂ।” | ਤੂੰ ਨਾ ਪੇਂਟਿੰਗ ਨੂੰ ਦੋਸ਼ ਦਿੰਦਾ ਏਂ, ਨਾ ਪ੍ਰਾਈਜ਼ ਨੂੰ। ਤੂੰ ਉਸ ਚੀਜ਼ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਏਂ ਜਿਹੜੀ ਉਹਨੂੰ ਸੱਚੀਂ ਖਿੱਚ ਰਹੀ ਏ, ਤੇ ਜਦ ਤਕ ਉਹ ਲੰਘੇ, ਉਹਦੇ ਨਾਲ ਖੜ੍ਹਾ ਰਹਿੰਦਾ ਏਂ।
 - cars | “ਫ਼ਿਕਰ ਨਾ ਕਰ। ਤੂੰ ਅਮੀਰ ਨਹੀਂ, ਤਾਂ ਇਹ ਮਾਇਆ ਨਹੀਂ ਹੋ ਸਕਦੀ।” | ਤੂੰ ਉਹਦਾ ਮਨ ਹੌਲਾ ਕਰਨਾ ਚਾਹੁੰਦਾ ਏਂ। ਪਰ ਗੁਰੂ ਜੀ ਦੀ ਮਾਇਆ ਅਮੀਰ ਹੋਣ ਬਾਰੇ ਨਹੀਂ। ਉਹ ਕਿਸੇ ਜਜ਼ਬੇ ਦੇ ਫੜ ਲੈਣ ਤੇ ਸਾਨੂੰ ਇਧਰ-ਉਧਰ ਖਿੱਚਣ ਬਾਰੇ ਏ।
 - quit | “ਠੀਕ ਏ। ਜੇ ਪੇਂਟਿੰਗ ਨਾਲ ਐਨਾ ਦੁੱਖ ਹੁੰਦਾ ਏ, ਤਾਂ ਛੱਡ ਦੇ।” | ਤੂੰ ਨਹੀਂ ਚਾਹੁੰਦਾ ਕਿ ਉਹਨੂੰ ਫੇਰ ਸੱਟ ਲੱਗੇ। ਪਰ ਪੇਂਟਿੰਗ ਫਾਹੀ ਨਹੀਂ। ਉਹਨੂੰ ਛੱਡਣ ਨਾਲ ਉਹ ਦੁਖੀ, ਗੁੱਸੇ ਵਾਲਾ ਜਜ਼ਬਾ ਨਹੀਂ ਖੁੱਲ੍ਹਣਾ ਜਿਹੜਾ ਉਹਨੂੰ ਖਿੱਚ ਰਿਹਾ ਏ।
-+ feel | “ਇਹ ਹਾਰਨ ਦਾ ਦੁੱਖ ਬੋਲ ਰਿਹਾ ਏ। ਪਲੀਜ਼ ਪੇਂਟਿੰਗ ਨਾ ਛੱਡੀਂ।” | ਤੂੰ ਨਾ ਪੇਂਟਿੰਗ ਨੂੰ ਦੋਸ਼ ਦਿੰਦਾ ਏਂ, ਨਾ ਪ੍ਰਾਈਜ਼ ਨੂੰ। ਤੂੰ ਉਸ ਚੀਜ਼ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਏਂ ਜਿਹੜੀ ਉਹਨੂੰ ਸੱਚੀਂ ਖਿੱਚ ਰਹੀ ਏ, ਤੇ ਜਦ ਤਕ ਉਹ ਲੰਘੇ, ਉਹਦੇ ਨਾਲ ਖੜ੍ਹਾ ਰਹਿੰਦਾ ਏਂ।
 `),
     teen:story(`
 # Miss No-Maya
 scene Your friends call you Miss No-Maya. Your clothes come from charity shops, you gave your birthday money to a rainforest fund, and you’ve lectured everyone about fast fashion. Since Year 7 you’ve been top in chemistry. Then Ifeoma joined and beat you by two marks in the mock. Last week she was off ill and asked to borrow your notes. You said you’d lost them. They’re in your bag.
 ? where | At lunch Niamh laughs. “You and Maya? You haven’t bought anything new since Year 9.” | Where would you say Maya turned up in your week?
-- shop | Nowhere near me. Maya is shopping, and I’ve stopped. | You really have changed how you shop, and that matters. But if Maya were only shopping, there would be no lie sitting in your bag.
 - rich | In Ifeoma’s family, probably. They can afford tutors. | Maybe they can. But looking for Maya in her family’s money keeps your eyes off your own week.
 + notes | In my bag. Coming second stung, so I lied. | It’s uncomfortable to admit, and it’s honest. Nothing in your wardrobe made you lie; a sting did. Keep that in mind as you read on.
+- shop | Nowhere near me. Maya is shopping, and I’ve stopped. | You really have changed how you shop, and that matters. But if Maya were only shopping, there would be no lie sitting in your bag.
 read Guru Amar Das Ji sang this shabad in Siree Raag, across Angs 66 and 67. Halfway through, he says even siddhas, yogis with great powers, wander lost in Maya, and their stillness won’t settle; it reaches all three worlds. Then he asks outright: “What is Maya called? What does Maya do?” His answer is about the self, not about things: this soul is bound in pain and pleasure, and does its deeds from haumai, ego. Without the Word, doubt doesn’t end and ego doesn’t leave from within. Without love there is no devotion. Through the Word, ego is killed and Maya’s illusion goes, and the one turned to the Guru receives the Name with natural ease.
 ? retake | Ifeoma messages: “Did you ever find the notes? No worries if not. Retake’s on Friday.” | What do you do?
++ truth | Tell her you had them all along, say sorry, and send them. | It’s embarrassing, and she may be cool with you for a while. But you undo what the sting did, instead of covering it with a new story.
 - found | Send them with a quick “Found them!” and leave it there. | She gets the notes, and it’s easier than owning up. But the lie stays put, and the sting that told it is still steering.
 - care | Leave it. You’ve decided to stop caring about rankings, and that’s the real fix. | Deciding not to care sounds like freedom. But a decision can’t pull the ego out, and the lie still sits between you.
-+ truth | Tell her you had them all along, say sorry, and send them. | It’s embarrassing, and she may be cool with you for a while. But you undo what the sting did, instead of covering it with a new story.
 take Maya isn’t only shopping. It’s the sting or the buzz that takes the wheel and acts from ego. The Guru’s Word can show me who’s driving.
 today Before the next result comes in, read the shabad’s question, “What does Maya do?”, and watch what the mark does to you.
 @ voice | Your brother Ranjit, nineteen, deleted Instagram to be “free of Maya”. Now he spends every evening on the phone ranting about his ex’s new boyfriend, and he has sent her two angry voice notes. | What do you notice?
@@ -93,14 +93,14 @@ today Before the next result comes in, read the shabad’s question, “What doe
 # मिस नो-माया
 scene तुम्हारी सहेलियाँ तुम्हें ‘मिस नो-माया’ कहती हैं। तुम्हारे कपड़े चैरिटी शॉप से आते हैं, जन्मदिन के पैसे तुमने वर्षावन बचाने वाले एक फ़ंड को दे दिए, और फ़ास्ट फ़ैशन पर तुम सबको भाषण दे चुकी हो। सातवीं क्लास से तुम केमिस्ट्री में टॉप करती आई हो। फिर इफ़ेओमा आई और मॉक टेस्ट में तुमसे दो नंबर आगे निकल गई। पिछले हफ़्ते वो बीमार थी और उसने तुम्हारे नोट्स माँगे। तुमने कहा कि वो खो गए। वो तुम्हारे बैग में हैं।
 ? where | लंच पर नियाम हँसती है। “तुम और माया? तुमने तो नौवीं से कुछ नया ख़रीदा तक नहीं।” | तुम्हारे हिसाब से इस हफ़्ते माया कहाँ दिखी?
-- shop | कहीं आस-पास भी नहीं। माया ख़रीदारी है, और वो मैं छोड़ चुकी हूँ। | तुमने सच में ख़रीदारी का ढंग बदला है, और वो मायने रखता है। पर अगर माया सिर्फ़ ख़रीदारी होती, तो तुम्हारे बैग में कोई झूठ न पड़ा होता।
 - rich | शायद इफ़ेओमा के परिवार में। वो ट्यूटर रख सकते हैं। | हो सकता है रख सकते हों। पर उसके परिवार के पैसों में माया ढूँढने से तुम्हारी नज़र अपने हफ़्ते से हट जाती है।
 + notes | मेरे बैग में। दूसरे नंबर पर आना चुभा, तो मैंने झूठ बोल दिया। | ये मानना असहज है, और ईमानदार भी। तुम्हारी अलमारी के किसी कपड़े ने झूठ नहीं बुलवाया; एक चुभन ने बुलवाया। आगे पढ़ते हुए ये याद रखना।
+- shop | कहीं आस-पास भी नहीं। माया ख़रीदारी है, और वो मैं छोड़ चुकी हूँ। | तुमने सच में ख़रीदारी का ढंग बदला है, और वो मायने रखता है। पर अगर माया सिर्फ़ ख़रीदारी होती, तो तुम्हारे बैग में कोई झूठ न पड़ा होता।
 read गुरु अमर दास जी ने ये शबद सिरी राग में गाया, अंग 66 और 67 पर। बीच में वो कहते हैं कि बड़ी शक्तियों वाले योगी, सिद्ध, भी माया में भटकते फिरते हैं, और उनकी समाधि नहीं टिकती; माया तीनों लोकों में फैली है। फिर वो सीधा पूछते हैं: “माया किसे कहें? माया क्या करती है?” उनका जवाब चीज़ों के बारे में नहीं, हमारे बारे में है: ये जीव दुख और सुख में बँधा है, और हउमै, यानी अहंकार, से कर्म करता है। शबद के बिना भ्रम नहीं मिटता और अहंकार भीतर से नहीं जाता। प्रीत के बिना भक्ति नहीं होती। शबद से अहंकार मरता है और माया का भ्रम जाता है, और गुरु की ओर मुड़ा इंसान सहज ही नाम पा लेता है।
 ? retake | इफ़ेओमा का मैसेज आता है: “नोट्स मिले क्या? न मिले हों तो कोई बात नहीं। रीटेक शुक्रवार को है।” | तुम क्या करोगी?
++ truth | उसे बताओ कि नोट्स शुरू से तुम्हारे पास थे, सॉरी कहो, और भेज दो। | ये शर्मिंदगी वाला है, और हो सकता है वो कुछ दिन तुमसे रूखी रहे। पर तुम चुभन के किए को उलटती हो, उसे किसी नई कहानी से ढकती नहीं।
 - found | “मिल गए!” लिखकर नोट्स भेज दो, और बात वहीं ख़त्म करो। | उसे नोट्स मिल जाते हैं, और ये सच मानने से आसान है। पर झूठ अपनी जगह रहता है, और जिस चुभन ने उसे बुलवाया, वो अब भी गाड़ी चला रही है।
 - care | रहने दो। तुमने तय कर लिया है कि अब रैंकिंग की परवाह नहीं करोगी, और असली इलाज यही है। | परवाह न करने का फ़ैसला आज़ादी जैसा लगता है। पर कोई फ़ैसला अहंकार को बाहर नहीं खींच सकता, और झूठ अब भी तुम दोनों के बीच पड़ा है।
-+ truth | उसे बताओ कि नोट्स शुरू से तुम्हारे पास थे, सॉरी कहो, और भेज दो। | ये शर्मिंदगी वाला है, और हो सकता है वो कुछ दिन तुमसे रूखी रहे। पर तुम चुभन के किए को उलटती हो, उसे किसी नई कहानी से ढकती नहीं।
 take माया सिर्फ़ ख़रीदारी नहीं। ये वो चुभन या ख़ुशी है जो गाड़ी की स्टीयरिंग पकड़ लेती है और अहंकार से काम करवाती है। गुरु का शबद मुझे दिखा सकता है कि गाड़ी कौन चला रहा है।
 today अगला रिज़ल्ट आने से पहले शबद का सवाल पढ़ो, “माया क्या करती है?”, और देखो कि नंबर तुम्हारे साथ क्या करता है।
 @ voice | तुम्हारे भाई रणजीत ने, जो उन्नीस का है, “माया से आज़ाद” होने के लिए इंस्टाग्राम डिलीट कर दिया। अब वो हर शाम फ़ोन पर अपनी एक्स के नए बॉयफ़्रेंड के बारे में भड़ास निकालता है, और उसे दो ग़ुस्से भरे वॉइस नोट भेज चुका है। | तुम्हें क्या दिखता है?
@@ -111,14 +111,14 @@ today अगला रिज़ल्ट आने से पहले शबद
 # ਮਿਸ ਨੋ-ਮਾਇਆ
 scene ਤੇਰੀਆਂ ਸਹੇਲੀਆਂ ਤੈਨੂੰ ‘ਮਿਸ ਨੋ-ਮਾਇਆ’ ਆਖਦੀਆਂ ਨੇ। ਤੇਰੇ ਕੱਪੜੇ ਚੈਰਿਟੀ ਸ਼ਾਪ ਤੋਂ ਆਉਂਦੇ ਨੇ, ਜਨਮ ਦਿਨ ਦੇ ਪੈਸੇ ਤੂੰ ਬਰਸਾਤੀ ਜੰਗਲ ਬਚਾਉਣ ਵਾਲੇ ਇਕ ਫ਼ੰਡ ਨੂੰ ਦੇ ਦਿੱਤੇ, ਤੇ ਫ਼ਾਸਟ ਫ਼ੈਸ਼ਨ ’ਤੇ ਤੂੰ ਸਾਰਿਆਂ ਨੂੰ ਲੈਕਚਰ ਦੇ ਚੁੱਕੀ ਏਂ। ਸੱਤਵੀਂ ਜਮਾਤ ਤੋਂ ਤੂੰ ਕੈਮਿਸਟਰੀ ’ਚ ਟੌਪ ਕਰਦੀ ਆਈ ਏਂ। ਫੇਰ ਇਫ਼ੀਓਮਾ ਆਈ ਤੇ ਮੌਕ ਟੈਸਟ ’ਚ ਤੈਥੋਂ ਦੋ ਨੰਬਰ ਅੱਗੇ ਲੰਘ ਗਈ। ਪਿਛਲੇ ਹਫ਼ਤੇ ਉਹ ਬਿਮਾਰ ਸੀ ਤੇ ਉਹਨੇ ਤੇਰੇ ਨੋਟਸ ਮੰਗੇ। ਤੂੰ ਆਖਿਆ ਕਿ ਉਹ ਗੁਆਚ ਗਏ। ਉਹ ਤੇਰੇ ਬੈਗ ’ਚ ਨੇ।
 ? where | ਲੰਚ ’ਤੇ ਨੀਆਮ ਹੱਸਦੀ ਏ। “ਤੂੰ ਤੇ ਮਾਇਆ? ਤੂੰ ਤਾਂ ਨੌਵੀਂ ਤੋਂ ਕੁਝ ਨਵਾਂ ਖ਼ਰੀਦਿਆ ਈ ਨਹੀਂ।” | ਤੇਰੇ ਹਿਸਾਬ ਨਾਲ ਇਸ ਹਫ਼ਤੇ ਮਾਇਆ ਕਿੱਥੇ ਦਿਸੀ?
-- shop | ਕਿਤੇ ਨੇੜੇ-ਤੇੜੇ ਵੀ ਨਹੀਂ। ਮਾਇਆ ਖ਼ਰੀਦਦਾਰੀ ਏ, ਤੇ ਉਹ ਮੈਂ ਛੱਡ ਚੁੱਕੀ ਆਂ। | ਤੂੰ ਸੱਚੀਂ ਖ਼ਰੀਦਦਾਰੀ ਦਾ ਢੰਗ ਬਦਲਿਆ ਏ, ਤੇ ਉਹ ਮਾਇਨੇ ਰੱਖਦਾ ਏ। ਪਰ ਜੇ ਮਾਇਆ ਸਿਰਫ਼ ਖ਼ਰੀਦਦਾਰੀ ਹੁੰਦੀ, ਤਾਂ ਤੇਰੇ ਬੈਗ ’ਚ ਕੋਈ ਝੂਠ ਨਾ ਪਿਆ ਹੁੰਦਾ।
 - rich | ਸ਼ਾਇਦ ਇਫ਼ੀਓਮਾ ਦੇ ਟੱਬਰ ’ਚ। ਉਹ ਟਿਊਟਰ ਰੱਖ ਸਕਦੇ ਨੇ। | ਹੋ ਸਕਦਾ ਏ ਰੱਖ ਸਕਦੇ ਹੋਣ। ਪਰ ਉਹਦੇ ਟੱਬਰ ਦੇ ਪੈਸਿਆਂ ’ਚ ਮਾਇਆ ਲੱਭਣ ਨਾਲ ਤੇਰੀ ਨਜ਼ਰ ਆਪਣੇ ਹਫ਼ਤੇ ਤੋਂ ਹਟ ਜਾਂਦੀ ਏ।
 + notes | ਮੇਰੇ ਬੈਗ ’ਚ। ਦੂਜੇ ਨੰਬਰ ’ਤੇ ਆਉਣਾ ਚੁਭਿਆ, ਤਾਂ ਮੈਂ ਝੂਠ ਬੋਲ ਦਿੱਤਾ। | ਇਹ ਮੰਨਣਾ ਔਖਾ ਲੱਗਦਾ ਏ, ਤੇ ਇਮਾਨਦਾਰ ਵੀ ਏ। ਤੇਰੀ ਅਲਮਾਰੀ ਦੇ ਕਿਸੇ ਕੱਪੜੇ ਨੇ ਝੂਠ ਨਹੀਂ ਬੁਲਵਾਇਆ; ਇਕ ਚੁਭਨ ਨੇ ਬੁਲਵਾਇਆ। ਅੱਗੇ ਪੜ੍ਹਦਿਆਂ ਇਹ ਚੇਤੇ ਰੱਖੀਂ।
+- shop | ਕਿਤੇ ਨੇੜੇ-ਤੇੜੇ ਵੀ ਨਹੀਂ। ਮਾਇਆ ਖ਼ਰੀਦਦਾਰੀ ਏ, ਤੇ ਉਹ ਮੈਂ ਛੱਡ ਚੁੱਕੀ ਆਂ। | ਤੂੰ ਸੱਚੀਂ ਖ਼ਰੀਦਦਾਰੀ ਦਾ ਢੰਗ ਬਦਲਿਆ ਏ, ਤੇ ਉਹ ਮਾਇਨੇ ਰੱਖਦਾ ਏ। ਪਰ ਜੇ ਮਾਇਆ ਸਿਰਫ਼ ਖ਼ਰੀਦਦਾਰੀ ਹੁੰਦੀ, ਤਾਂ ਤੇਰੇ ਬੈਗ ’ਚ ਕੋਈ ਝੂਠ ਨਾ ਪਿਆ ਹੁੰਦਾ।
 read ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿਰੀ ਰਾਗ ’ਚ ਗਾਇਆ, ਅੰਗ 66 ਤੇ 67 ’ਤੇ। ਵਿਚਕਾਰ ਉਹ ਆਖਦੇ ਨੇ ਕਿ ਵੱਡੀਆਂ ਸ਼ਕਤੀਆਂ ਵਾਲੇ ਜੋਗੀ, ਸਿੱਧ, ਵੀ ਮਾਇਆ ’ਚ ਭੁੱਲੇ ਫਿਰਦੇ ਨੇ, ਤੇ ਉਹਨਾਂ ਦੀ ਸਮਾਧੀ ਨਹੀਂ ਟਿਕਦੀ; ਮਾਇਆ ਤਿੰਨਾਂ ਲੋਕਾਂ ’ਚ ਪਸਰੀ ਹੋਈ ਏ। ਫੇਰ ਉਹ ਸਿੱਧਾ ਪੁੱਛਦੇ ਨੇ: “ਮਾਇਆ ਕਿਸ ਨੂੰ ਆਖੀਏ? ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ?” ਉਹਨਾਂ ਦਾ ਜਵਾਬ ਚੀਜ਼ਾਂ ਬਾਰੇ ਨਹੀਂ, ਸਾਡੇ ਬਾਰੇ ਏ: ਇਹ ਜੀਵ ਦੁੱਖ ਤੇ ਸੁਖ ’ਚ ਬੱਝਾ ਏ, ਤੇ ਹਉਮੈ ਨਾਲ ਕਰਮ ਕਰਦਾ ਏ। ਸ਼ਬਦ ਬਿਨਾਂ ਭਰਮ ਨਹੀਂ ਮੁੱਕਦਾ ਤੇ ਹਉਮੈ ਅੰਦਰੋਂ ਨਹੀਂ ਜਾਂਦੀ। ਪ੍ਰੀਤ ਬਿਨਾਂ ਭਗਤੀ ਨਹੀਂ ਹੁੰਦੀ। ਸ਼ਬਦ ਨਾਲ ਹਉਮੈ ਮਰਦੀ ਏ ਤੇ ਮਾਇਆ ਦਾ ਭਰਮ ਜਾਂਦਾ ਏ, ਤੇ ਗੁਰੂ ਵੱਲ ਮੁੜਿਆ ਜੀਅ ਸਹਿਜੇ ਈ ਨਾਮ ਪਾ ਲੈਂਦਾ ਏ।
 ? retake | ਇਫ਼ੀਓਮਾ ਦਾ ਮੈਸੇਜ ਆਉਂਦਾ ਏ: “ਨੋਟਸ ਲੱਭੇ? ਨਾ ਲੱਭੇ ਹੋਣ ਤਾਂ ਕੋਈ ਗੱਲ ਨਹੀਂ। ਰੀਟੇਕ ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਏ।” | ਤੂੰ ਕੀ ਕਰੇਂਗੀ?
++ truth | ਉਹਨੂੰ ਦੱਸ ਕਿ ਨੋਟਸ ਸ਼ੁਰੂ ਤੋਂ ਤੇਰੇ ਕੋਲ ਸੀ, ਸੌਰੀ ਆਖ, ਤੇ ਭੇਜ ਦੇ। | ਇਹ ਸ਼ਰਮਿੰਦਗੀ ਵਾਲਾ ਏ, ਤੇ ਹੋ ਸਕਦਾ ਏ ਉਹ ਕੁਝ ਦਿਨ ਤੇਰੇ ਨਾਲ ਰੁੱਖੀ ਰਹੇ। ਪਰ ਤੂੰ ਚੁਭਨ ਦੇ ਕੀਤੇ ਨੂੰ ਉਲਟਾਉਂਦੀ ਏਂ, ਉਹਨੂੰ ਕਿਸੇ ਨਵੀਂ ਕਹਾਣੀ ਨਾਲ ਢਕਦੀ ਨਹੀਂ।
 - found | “ਲੱਭ ਗਏ!” ਲਿਖ ਕੇ ਨੋਟਸ ਭੇਜ ਦੇ, ਤੇ ਗੱਲ ਓਥੇ ਈ ਮੁਕਾ। | ਉਹਨੂੰ ਨੋਟਸ ਮਿਲ ਜਾਂਦੇ ਨੇ, ਤੇ ਇਹ ਸੱਚ ਮੰਨਣ ਨਾਲੋਂ ਸੌਖਾ ਏ। ਪਰ ਝੂਠ ਆਪਣੀ ਥਾਂ ਰਹਿੰਦਾ ਏ, ਤੇ ਜਿਸ ਚੁਭਨ ਨੇ ਉਹ ਬੁਲਵਾਇਆ, ਉਹ ਹਾਲੇ ਵੀ ਸਟੀਅਰਿੰਗ ਫੜੀ ਬੈਠੀ ਏ।
 - care | ਰਹਿਣ ਦੇ। ਤੂੰ ਫ਼ੈਸਲਾ ਕਰ ਲਿਆ ਏ ਕਿ ਹੁਣ ਰੈਂਕਿੰਗ ਦੀ ਪਰਵਾਹ ਨਹੀਂ ਕਰਨੀ, ਤੇ ਅਸਲੀ ਇਲਾਜ ਇਹੀ ਏ। | ਪਰਵਾਹ ਨਾ ਕਰਨ ਦਾ ਫ਼ੈਸਲਾ ਆਜ਼ਾਦੀ ਵਰਗਾ ਲੱਗਦਾ ਏ। ਪਰ ਕੋਈ ਫ਼ੈਸਲਾ ਹਉਮੈ ਨੂੰ ਬਾਹਰ ਨਹੀਂ ਖਿੱਚ ਸਕਦਾ, ਤੇ ਝੂਠ ਹਾਲੇ ਵੀ ਤੁਹਾਡੇ ਦੋਹਾਂ ਵਿਚਾਲੇ ਪਿਆ ਏ।
-+ truth | ਉਹਨੂੰ ਦੱਸ ਕਿ ਨੋਟਸ ਸ਼ੁਰੂ ਤੋਂ ਤੇਰੇ ਕੋਲ ਸੀ, ਸੌਰੀ ਆਖ, ਤੇ ਭੇਜ ਦੇ। | ਇਹ ਸ਼ਰਮਿੰਦਗੀ ਵਾਲਾ ਏ, ਤੇ ਹੋ ਸਕਦਾ ਏ ਉਹ ਕੁਝ ਦਿਨ ਤੇਰੇ ਨਾਲ ਰੁੱਖੀ ਰਹੇ। ਪਰ ਤੂੰ ਚੁਭਨ ਦੇ ਕੀਤੇ ਨੂੰ ਉਲਟਾਉਂਦੀ ਏਂ, ਉਹਨੂੰ ਕਿਸੇ ਨਵੀਂ ਕਹਾਣੀ ਨਾਲ ਢਕਦੀ ਨਹੀਂ।
 take ਮਾਇਆ ਸਿਰਫ਼ ਖ਼ਰੀਦਦਾਰੀ ਨਹੀਂ। ਇਹ ਉਹ ਚੁਭਨ ਜਾਂ ਖ਼ੁਸ਼ੀ ਏ ਜਿਹੜੀ ਸਟੀਅਰਿੰਗ ਫੜ ਲੈਂਦੀ ਏ ਤੇ ਹਉਮੈ ਨਾਲ ਕੰਮ ਕਰਵਾਉਂਦੀ ਏ। ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਮੈਨੂੰ ਵਿਖਾ ਸਕਦਾ ਏ ਕਿ ਗੱਡੀ ਕੌਣ ਚਲਾ ਰਿਹਾ ਏ।
 today ਅਗਲਾ ਨਤੀਜਾ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਸਵਾਲ ਪੜ੍ਹ, “ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ?”, ਤੇ ਵੇਖ ਕਿ ਨੰਬਰ ਤੇਰੇ ਨਾਲ ਕੀ ਕਰਦਾ ਏ।
 @ voice | ਤੇਰੇ ਵੀਰ ਰਣਜੀਤ ਨੇ, ਜਿਹੜਾ ਉੱਨੀਆਂ ਦਾ ਏ, “ਮਾਇਆ ਤੋਂ ਆਜ਼ਾਦ” ਹੋਣ ਲਈ ਇੰਸਟਾਗ੍ਰਾਮ ਡਿਲੀਟ ਕਰ ਦਿੱਤਾ। ਹੁਣ ਉਹ ਹਰ ਸ਼ਾਮ ਫ਼ੋਨ ’ਤੇ ਆਪਣੀ ਐਕਸ ਦੇ ਨਵੇਂ ਬੌਏਫ਼ਰੈਂਡ ਬਾਰੇ ਭੜਾਸ ਕੱਢਦਾ ਏ, ਤੇ ਉਹਨੂੰ ਦੋ ਗੁੱਸੇ ਭਰੇ ਵੌਇਸ ਨੋਟ ਭੇਜ ਚੁੱਕਾ ਏ। | ਤੈਨੂੰ ਕੀ ਦਿਸਦਾ ਏ?
@@ -135,9 +135,9 @@ scene Two years ago you sold your car, gave away most of what you owned and move
 = I’m just tired. | At 1 a.m. almost everything feels bigger than it is.
 read Guru Amar Das Ji sang this shabad in Siree Raag, across Angs 66 and 67. It says Maya clings to all three worlds; even siddhas, adepts who gave up everything, wander deluded, and their absorption won’t settle. Then the question: “What is Maya called? What does Maya do?” The answer describes the self: this soul is bound in pain and pleasure and does its deeds from haumai. Without the Word, doubt doesn’t end and ego doesn’t leave from within. Without love there is no devotion; without the Word, nothing is accepted. Through the Word ego is killed and Maya’s illusion goes, and the one turned to the Guru receives the treasure of the Name with natural ease.
 ? send | Your cursor is on Send. | What do you do with the email?
++ name | Delete it, and admit what wrote it: losing the job still stings. | You don’t send it, you don’t pretend to be above it all, and you don’t decide you’re rotten. You name what bound you. That is the shabad’s own answer to what Maya does, and the place the Word can start its work.
 - send | Send it. You don’t care about money or titles, so this can’t be envy. It’s honesty. | You do care about work being done well. But “I don’t care about titles” is covering a lot here, and this email was written at 1 a.m. by the job you didn’t get.
 - verdict | Delete it. Clearly you’re just a jealous person, and no amount of simple living will fix that. | Facing yourself is honest. But the shabad doesn’t pass verdicts on people. It names a binding, and points to the Word, not to self-contempt.
-+ name | Delete it, and admit what wrote it: losing the job still stings. | You don’t send it, you don’t pretend to be above it all, and you don’t decide you’re rotten. You name what bound you. That is the shabad’s own answer to what Maya does, and the place the Word can start its work.
 ? morning | Next morning you want more than one deleted email. You want this to change. | Where do you start?
 - give | Clear out another twenty things this weekend. Less to own, less Maya. | It has helped before, and your group would cheer. But the shabad’s siddhas gave up everything and were still caught. What wrote the email wasn’t in your cupboards.
 - kirtan | Put kirtan on all day at work, so there’s no room left for replaying Fatima. | Kirtan in your ears is a gift, and it may quieten the replay for a while. But used to drown things out, it covers the sting instead of showing it, and the shabad says ego goes through the Word heard and understood.
@@ -145,9 +145,9 @@ read Guru Amar Das Ji sang this shabad in Siree Raag, across Angs 66 and 67. It 
 take Owning little didn’t free me. The sting still wrote the email. Maya is what binds and drives me, and the Word is what shows it to me and loosens it.
 today When an old hurt starts drafting something, stop. Name the sting, and give it one shabad’s worth of listening before you act.
 @ bangles | At your Sunday group, Sunita says quietly that she has cleared almost everything, but she can’t give away her late mother’s gold bangles. “Does that mean I’m still stuck in Maya?” | What could you say?
-- give | “Those are the ones to let go. Whatever you can’t give up is holding you.” | It’s the rule your group lives by, and it can help. But the shabad doesn’t place Maya in bangles. Loving her mother’s keepsake isn’t the binding it names.
 - keep | “Keep them, but in a drawer, not on your wrists, so they can’t get a hold on you.” | It sounds balanced, and she wouldn’t lose them. But it still treats the bangles as the danger, while the shabad looks at what binds and drives us, and points to the Word.
 + watch | “The bangles aren’t the question. Watch what grabs you and drives what you do.” | You take the shame off a keepsake and point to where the shabad looks: pain and pleasure taking hold, and acting from ego.
+- give | “Those are the ones to let go. Whatever you can’t give up is holding you.” | It’s the rule your group lives by, and it can help. But the shabad doesn’t place Maya in bangles. Loving her mother’s keepsake isn’t the binding it names.
 `,`
 # इक्यासी चीज़ें
 scene दो साल पहले तुमने अपनी गाड़ी बेच दी, ज़्यादातर सामान दे दिया और इक्यासी चीज़ों के साथ एक स्टूडियो फ़्लैट में आ गए। तुम रविवार को सादा जीवन पर एक ग्रुप चलाते हो, और अपने भाई के नए पाँच बेडरूम वाले घर को “माया महल” कहते हो। मार्च में तुम्हारी सहकर्मी फ़ातिमा को वो टीम-लीड की नौकरी मिल गई जिसके लिए तुमने भी अप्लाई किया था। तब से तुम मीटिंग में कही उसकी हर बात मन में दोहराते रहते हो। रात का एक बजा है, और तुमने अभी-अभी HR के लिए एक लंबा ईमेल पूरा किया है, उसकी “ग़लतियों” की सूची के साथ।
@@ -157,9 +157,9 @@ scene दो साल पहले तुमने अपनी गाड़ी
 = बस थक गया हूँ। | रात एक बजे लगभग हर चीज़ अपने असली आकार से बड़ी लगती है।
 read गुरु अमर दास जी ने ये शबद सिरी राग में गाया, अंग 66 और 67 पर। ये कहता है कि माया तीनों लोकों से लिपटी है; सिद्ध भी, यानी सब कुछ त्याग देने वाले योगी, भ्रम में भटकते हैं, और उनकी समाधि नहीं टिकती। फिर सवाल: “माया किसे कहें? माया क्या करती है?” जवाब हमारे अपने बारे में है: ये जीव दुख और सुख में बँधा है और हउमै से कर्म करता है। शबद के बिना भ्रम नहीं मिटता और अहंकार भीतर से नहीं जाता। प्रीत के बिना भक्ति नहीं; शबद के बिना कुछ क़बूल नहीं होता। शबद से अहंकार मरता है और माया का भ्रम जाता है, और गुरु की ओर मुड़ा इंसान सहज ही नाम का ख़ज़ाना पा लेता है।
 ? send | तुम्हारा कर्सर ‘सेंड’ पर है। | ईमेल के साथ तुम क्या करोगे?
++ name | डिलीट कर दो, और मान लो कि इसे किसने लिखा: नौकरी न मिलना अब भी चुभता है। | तुम न इसे भेजते हो, न ये दिखावा करते हो कि तुम इन सबसे ऊपर हो, न ये तय करते हो कि तुम बुरे हो। तुम उस चीज़ का नाम लेते हो जिसने तुम्हें बाँधा। माया क्या करती है, इसका शबद का अपना जवाब यही है, और यहीं से गुरु का शबद अपना काम शुरू कर सकता है।
 - send | भेज दो। तुम्हें पैसे या ओहदों की परवाह नहीं, तो ये जलन नहीं हो सकती। ये ईमानदारी है। | तुम्हें सच में काम के ठीक होने की परवाह है। पर “मुझे ओहदों की परवाह नहीं” यहाँ बहुत कुछ ढक रहा है, और ये ईमेल रात एक बजे उस नौकरी ने लिखा है जो तुम्हें नहीं मिली।
 - verdict | डिलीट कर दो। साफ़ है कि तुम बस एक जलने वाले इंसान हो, और कितना भी सादा जीवन इसे ठीक नहीं करेगा। | ख़ुद का सामना करना ईमानदारी है। पर ये शबद लोगों पर फ़ैसले नहीं सुनाता। ये एक बंधन का नाम लेता है, और गुरु के शबद की ओर इशारा करता है, ख़ुद से नफ़रत की ओर नहीं।
-+ name | डिलीट कर दो, और मान लो कि इसे किसने लिखा: नौकरी न मिलना अब भी चुभता है। | तुम न इसे भेजते हो, न ये दिखावा करते हो कि तुम इन सबसे ऊपर हो, न ये तय करते हो कि तुम बुरे हो। तुम उस चीज़ का नाम लेते हो जिसने तुम्हें बाँधा। माया क्या करती है, इसका शबद का अपना जवाब यही है, और यहीं से गुरु का शबद अपना काम शुरू कर सकता है।
 ? morning | अगली सुबह तुम्हें एक डिलीट किए ईमेल से ज़्यादा चाहिए। तुम चाहते हो कि ये बदले। | शुरुआत कहाँ से करोगे?
 - give | इस वीकेंड बीस चीज़ें और निकाल दो। जितना कम सामान, उतनी कम माया। | पहले इससे मदद मिली है, और तुम्हारा ग्रुप तालियाँ बजाएगा। पर शबद के सिद्धों ने सब कुछ छोड़ दिया था और फिर भी फँसे रहे। जिसने ईमेल लिखा, वो तुम्हारी अलमारियों में नहीं था।
 - kirtan | काम पर दिन भर कीर्तन चला दो, ताकि फ़ातिमा वाली बातें दोहराने की जगह ही न बचे। | कानों में कीर्तन एक दात है, और शायद कुछ देर दोहराना शांत भी हो जाए। पर शोर दबाने के लिए इस्तेमाल हो, तो वो चुभन को दिखाने के बजाय ढक देता है, और शबद कहता है कि अहंकार गुरु के शबद से जाता है, सुना और समझा हुआ।
@@ -167,9 +167,9 @@ read गुरु अमर दास जी ने ये शबद सिर�
 take थोड़ी चीज़ों ने मुझे आज़ाद नहीं किया। ईमेल फिर भी चुभन ने लिखा। माया वो है जो मुझे बाँधती और चलाती है, और गुरु का शबद वो है जो मुझे ये दिखाता है और इसे ढीला करता है।
 today जब कोई पुरानी चोट कुछ लिखने लगे, रुक जाओ। चुभन का नाम लो, और कुछ करने से पहले उसे एक शबद भर सुनने का वक़्त दो।
 @ bangles | तुम्हारे रविवार वाले ग्रुप में सुनीता धीरे से बताती हैं कि उन्होंने लगभग सब कुछ निकाल दिया है, पर अपनी गुज़र चुकी माँ के सोने के कंगन नहीं दे पा रहीं। “क्या इसका मतलब है कि मैं अब भी माया में फँसी हूँ?” | तुम क्या कह सकते हो?
-- give | “वही छोड़ने वाले हैं। जिसे आप छोड़ नहीं पातीं, वही आपको पकड़े है।” | ये तुम्हारे ग्रुप का नियम है, और इससे मदद मिल सकती है। पर शबद माया को कंगनों में नहीं ढूँढता। माँ की निशानी से प्यार वो बंधन नहीं जिसका शबद नाम लेता है।
 - keep | “रख लीजिए, पर कलाई पर नहीं, दराज़ में, ताकि वो आप पर पकड़ न बना पाएँ।” | ये संतुलित लगता है, और उन्हें खोना भी नहीं पड़ता। पर ये फिर भी कंगनों को ही ख़तरा मानता है, जबकि शबद उस चीज़ को देखता है जो हमें बाँधती और चलाती है, और गुरु के शबद की ओर इशारा करता है।
 + watch | “सवाल कंगनों का नहीं। देखिए कि कौन-सी चीज़ आपको पकड़कर आपसे काम करवाती है।” | तुम एक निशानी पर से शर्म हटाते हो, और वहाँ इशारा करते हो जहाँ शबद देखता है: दुख और सुख का पकड़ लेना, और अहंकार से काम करना।
+- give | “वही छोड़ने वाले हैं। जिसे आप छोड़ नहीं पातीं, वही आपको पकड़े है।” | ये तुम्हारे ग्रुप का नियम है, और इससे मदद मिल सकती है। पर शबद माया को कंगनों में नहीं ढूँढता। माँ की निशानी से प्यार वो बंधन नहीं जिसका शबद नाम लेता है।
 `,`
 # ਇਕਾਸੀ ਚੀਜ਼ਾਂ
 scene ਦੋ ਸਾਲ ਪਹਿਲਾਂ ਤੂੰ ਆਪਣੀ ਗੱਡੀ ਵੇਚ ਦਿੱਤੀ, ਬਹੁਤਾ ਸਾਮਾਨ ਦੇ ਦਿੱਤਾ ਤੇ ਇਕਾਸੀ ਚੀਜ਼ਾਂ ਨਾਲ ਇਕ ਸਟੂਡੀਓ ਫ਼ਲੈਟ ’ਚ ਆ ਗਿਆ। ਤੂੰ ਐਤਵਾਰ ਨੂੰ ਸਾਦੇ ਜੀਵਨ ’ਤੇ ਇਕ ਗਰੁੱਪ ਚਲਾਉਂਦਾ ਏਂ, ਤੇ ਆਪਣੇ ਭਰਾ ਦੇ ਨਵੇਂ ਪੰਜ ਬੈੱਡਰੂਮਾਂ ਵਾਲੇ ਘਰ ਨੂੰ “ਮਾਇਆ ਮਹਿਲ” ਆਖਦਾ ਏਂ। ਮਾਰਚ ’ਚ ਤੇਰੀ ਸਾਥਣ ਫ਼ਾਤਿਮਾ ਨੂੰ ਉਹ ਟੀਮ-ਲੀਡ ਦੀ ਨੌਕਰੀ ਮਿਲ ਗਈ ਜਿਹਦੇ ਲਈ ਤੂੰ ਵੀ ਅਪਲਾਈ ਕੀਤਾ ਸੀ। ਓਦੋਂ ਤੋਂ ਤੂੰ ਮੀਟਿੰਗਾਂ ’ਚ ਕਹੀ ਉਹਦੀ ਹਰ ਗੱਲ ਮਨ ’ਚ ਦੁਹਰਾਉਂਦਾ ਰਹਿੰਦਾ ਏਂ। ਰਾਤ ਦਾ ਇਕ ਵੱਜਿਆ ਏ, ਤੇ ਤੂੰ ਹੁਣੇ-ਹੁਣੇ HR ਲਈ ਇਕ ਲੰਮੀ ਈਮੇਲ ਪੂਰੀ ਕੀਤੀ ਏ, ਉਹਦੀਆਂ “ਗ਼ਲਤੀਆਂ” ਦੀ ਲਿਸਟ ਨਾਲ।
@@ -179,9 +179,9 @@ scene ਦੋ ਸਾਲ ਪਹਿਲਾਂ ਤੂੰ ਆਪਣੀ ਗੱਡੀ �
 = ਬਸ ਥੱਕ ਗਿਆ ਹਾਂ। | ਰਾਤ ਦੇ ਇਕ ਵਜੇ ਲਗਭਗ ਹਰ ਚੀਜ਼ ਆਪਣੇ ਅਸਲੀ ਆਕਾਰ ਤੋਂ ਵੱਡੀ ਲੱਗਦੀ ਏ।
 read ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿਰੀ ਰਾਗ ’ਚ ਗਾਇਆ, ਅੰਗ 66 ਤੇ 67 ’ਤੇ। ਇਹ ਆਖਦਾ ਏ ਕਿ ਮਾਇਆ ਤਿੰਨਾਂ ਲੋਕਾਂ ਨੂੰ ਲਪਟੀ ਹੋਈ ਏ; ਸਿੱਧ ਵੀ, ਯਾਨੀ ਸਭ ਕੁਝ ਤਿਆਗ ਦੇਣ ਵਾਲੇ ਜੋਗੀ, ਭੁੱਲੇ ਫਿਰਦੇ ਨੇ, ਤੇ ਉਹਨਾਂ ਦੀ ਸਮਾਧੀ ਨਹੀਂ ਟਿਕਦੀ। ਫੇਰ ਸਵਾਲ: “ਮਾਇਆ ਕਿਸ ਨੂੰ ਆਖੀਏ? ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ?” ਜਵਾਬ ਸਾਡੇ ਆਪਣੇ ਬਾਰੇ ਏ: ਇਹ ਜੀਵ ਦੁੱਖ ਤੇ ਸੁਖ ’ਚ ਬੱਝਾ ਏ ਤੇ ਹਉਮੈ ਨਾਲ ਕਰਮ ਕਰਦਾ ਏ। ਸ਼ਬਦ ਬਿਨਾਂ ਭਰਮ ਨਹੀਂ ਮੁੱਕਦਾ ਤੇ ਹਉਮੈ ਅੰਦਰੋਂ ਨਹੀਂ ਜਾਂਦੀ। ਪ੍ਰੀਤ ਬਿਨਾਂ ਭਗਤੀ ਨਹੀਂ; ਸ਼ਬਦ ਬਿਨਾਂ ਕੁਝ ਥਾਇ ਨਹੀਂ ਪੈਂਦਾ, ਯਾਨੀ ਕਬੂਲ ਨਹੀਂ ਹੁੰਦਾ। ਸ਼ਬਦ ਨਾਲ ਹਉਮੈ ਮਰਦੀ ਏ ਤੇ ਮਾਇਆ ਦਾ ਭਰਮ ਜਾਂਦਾ ਏ, ਤੇ ਗੁਰੂ ਵੱਲ ਮੁੜਿਆ ਜੀਅ ਸਹਿਜੇ ਈ ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਪਾ ਲੈਂਦਾ ਏ।
 ? send | ਤੇਰਾ ਕਰਸਰ ‘ਸੈਂਡ’ ’ਤੇ ਏ। | ਈਮੇਲ ਨਾਲ ਤੂੰ ਕੀ ਕਰੇਂਗਾ?
++ name | ਡਿਲੀਟ ਕਰ ਦੇ, ਤੇ ਮੰਨ ਲੈ ਕਿ ਇਹ ਕਿਹਨੇ ਲਿਖੀ: ਨੌਕਰੀ ਨਾ ਮਿਲਣਾ ਹਾਲੇ ਵੀ ਚੁਭਦਾ ਏ। | ਤੂੰ ਨਾ ਇਹਨੂੰ ਭੇਜਦਾ ਏਂ, ਨਾ ਇਹ ਵਿਖਾਵਾ ਕਰਦਾ ਏਂ ਕਿ ਤੂੰ ਇਹਨਾਂ ਸਭ ਤੋਂ ਉੱਤੇ ਏਂ, ਨਾ ਇਹ ਤੈਅ ਕਰਦਾ ਏਂ ਕਿ ਤੂੰ ਮਾੜਾ ਏਂ। ਤੂੰ ਉਸ ਚੀਜ਼ ਦਾ ਨਾਂ ਲੈਂਦਾ ਏਂ ਜਿਹਨੇ ਤੈਨੂੰ ਬੰਨ੍ਹਿਆ। ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ, ਇਹਦਾ ਸ਼ਬਦ ਦਾ ਆਪਣਾ ਜਵਾਬ ਇਹੀ ਏ, ਤੇ ਇੱਥੋਂ ਈ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਆਪਣਾ ਕੰਮ ਸ਼ੁਰੂ ਕਰ ਸਕਦਾ ਏ।
 - send | ਭੇਜ ਦੇ। ਤੈਨੂੰ ਪੈਸੇ ਜਾਂ ਅਹੁਦਿਆਂ ਦੀ ਪਰਵਾਹ ਨਹੀਂ, ਤਾਂ ਇਹ ਸਾੜਾ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਇਹ ਇਮਾਨਦਾਰੀ ਏ। | ਤੈਨੂੰ ਸੱਚੀਂ ਕੰਮ ਦੇ ਠੀਕ ਹੋਣ ਦੀ ਪਰਵਾਹ ਏ। ਪਰ “ਮੈਨੂੰ ਅਹੁਦਿਆਂ ਦੀ ਪਰਵਾਹ ਨਹੀਂ” ਇੱਥੇ ਬਹੁਤ ਕੁਝ ਢਕ ਰਿਹਾ ਏ, ਤੇ ਇਹ ਈਮੇਲ ਰਾਤ ਦੇ ਇਕ ਵਜੇ ਉਸ ਨੌਕਰੀ ਨੇ ਲਿਖੀ ਏ ਜਿਹੜੀ ਤੈਨੂੰ ਨਹੀਂ ਮਿਲੀ।
 - verdict | ਡਿਲੀਟ ਕਰ ਦੇ। ਸਾਫ਼ ਏ ਕਿ ਤੂੰ ਬਸ ਇਕ ਸੜਨ ਵਾਲਾ ਬੰਦਾ ਏਂ, ਤੇ ਕਿੰਨਾ ਵੀ ਸਾਦਾ ਜੀਵਨ ਇਹਨੂੰ ਠੀਕ ਨਹੀਂ ਕਰਨਾ। | ਆਪਣੇ-ਆਪ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਇਮਾਨਦਾਰੀ ਏ। ਪਰ ਇਹ ਸ਼ਬਦ ਲੋਕਾਂ ’ਤੇ ਫ਼ੈਸਲੇ ਨਹੀਂ ਸੁਣਾਉਂਦਾ। ਇਹ ਇਕ ਬੰਧਨ ਦਾ ਨਾਂ ਲੈਂਦਾ ਏ, ਤੇ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਏ, ਆਪਣੇ-ਆਪ ਨਾਲ ਨਫ਼ਰਤ ਵੱਲ ਨਹੀਂ।
-+ name | ਡਿਲੀਟ ਕਰ ਦੇ, ਤੇ ਮੰਨ ਲੈ ਕਿ ਇਹ ਕਿਹਨੇ ਲਿਖੀ: ਨੌਕਰੀ ਨਾ ਮਿਲਣਾ ਹਾਲੇ ਵੀ ਚੁਭਦਾ ਏ। | ਤੂੰ ਨਾ ਇਹਨੂੰ ਭੇਜਦਾ ਏਂ, ਨਾ ਇਹ ਵਿਖਾਵਾ ਕਰਦਾ ਏਂ ਕਿ ਤੂੰ ਇਹਨਾਂ ਸਭ ਤੋਂ ਉੱਤੇ ਏਂ, ਨਾ ਇਹ ਤੈਅ ਕਰਦਾ ਏਂ ਕਿ ਤੂੰ ਮਾੜਾ ਏਂ। ਤੂੰ ਉਸ ਚੀਜ਼ ਦਾ ਨਾਂ ਲੈਂਦਾ ਏਂ ਜਿਹਨੇ ਤੈਨੂੰ ਬੰਨ੍ਹਿਆ। ਮਾਇਆ ਕੀ ਕਰਦੀ ਏ, ਇਹਦਾ ਸ਼ਬਦ ਦਾ ਆਪਣਾ ਜਵਾਬ ਇਹੀ ਏ, ਤੇ ਇੱਥੋਂ ਈ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਆਪਣਾ ਕੰਮ ਸ਼ੁਰੂ ਕਰ ਸਕਦਾ ਏ।
 ? morning | ਅਗਲੀ ਸਵੇਰ ਤੈਨੂੰ ਇਕ ਡਿਲੀਟ ਕੀਤੀ ਈਮੇਲ ਨਾਲੋਂ ਵੱਧ ਚਾਹੀਦਾ ਏ। ਤੂੰ ਚਾਹੁੰਦਾ ਏਂ ਕਿ ਇਹ ਬਦਲੇ। | ਸ਼ੁਰੂਆਤ ਕਿੱਥੋਂ ਕਰੇਂਗਾ?
 - give | ਇਸ ਵੀਕਐਂਡ ਵੀਹ ਚੀਜ਼ਾਂ ਹੋਰ ਕੱਢ ਦੇ। ਜਿੰਨਾ ਘੱਟ ਸਾਮਾਨ, ਓਨੀ ਘੱਟ ਮਾਇਆ। | ਪਹਿਲਾਂ ਇਹਦੇ ਨਾਲ ਮਦਦ ਮਿਲੀ ਏ, ਤੇ ਤੇਰਾ ਗਰੁੱਪ ਤਾੜੀਆਂ ਮਾਰੂ। ਪਰ ਸ਼ਬਦ ਦੇ ਸਿੱਧਾਂ ਨੇ ਸਭ ਕੁਝ ਛੱਡ ਦਿੱਤਾ ਸੀ ਤੇ ਫੇਰ ਵੀ ਫਸੇ ਰਹੇ। ਜਿਹਨੇ ਈਮੇਲ ਲਿਖੀ, ਉਹ ਤੇਰੀਆਂ ਅਲਮਾਰੀਆਂ ’ਚ ਨਹੀਂ ਸੀ।
 - kirtan | ਕੰਮ ’ਤੇ ਸਾਰਾ ਦਿਨ ਕੀਰਤਨ ਲਾਈ ਰੱਖ, ਤਾਂ ਜੋ ਫ਼ਾਤਿਮਾ ਵਾਲੀਆਂ ਗੱਲਾਂ ਦੁਹਰਾਉਣ ਦੀ ਥਾਂ ਈ ਨਾ ਬਚੇ। | ਕੰਨਾਂ ’ਚ ਕੀਰਤਨ ਇਕ ਦਾਤ ਏ, ਤੇ ਸ਼ਾਇਦ ਕੁਝ ਚਿਰ ਦੁਹਰਾਉਣਾ ਸ਼ਾਂਤ ਵੀ ਹੋ ਜਾਵੇ। ਪਰ ਰੌਲਾ ਦਬਾਉਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਉਹ ਚੁਭਨ ਨੂੰ ਵਿਖਾਉਣ ਦੀ ਥਾਂ ਢਕ ਦਿੰਦਾ ਏ, ਤੇ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਹਉਮੈ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਜਾਂਦੀ ਏ, ਸੁਣੇ ਤੇ ਸਮਝੇ ਹੋਏ ਨਾਲ।
@@ -189,9 +189,9 @@ read ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿ�
 take ਥੋੜ੍ਹੀਆਂ ਚੀਜ਼ਾਂ ਨੇ ਮੈਨੂੰ ਆਜ਼ਾਦ ਨਹੀਂ ਕੀਤਾ। ਈਮੇਲ ਫੇਰ ਵੀ ਚੁਭਨ ਨੇ ਲਿਖੀ। ਮਾਇਆ ਉਹ ਏ ਜਿਹੜੀ ਮੈਨੂੰ ਬੰਨ੍ਹਦੀ ਤੇ ਚਲਾਉਂਦੀ ਏ, ਤੇ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਉਹ ਏ ਜਿਹੜਾ ਮੈਨੂੰ ਇਹ ਵਿਖਾਉਂਦਾ ਏ ਤੇ ਇਹਨੂੰ ਢਿੱਲਾ ਕਰਦਾ ਏ।
 today ਜਦੋਂ ਕੋਈ ਪੁਰਾਣੀ ਸੱਟ ਕੁਝ ਲਿਖਣ ਲੱਗੇ, ਰੁਕ ਜਾ। ਚੁਭਨ ਦਾ ਨਾਂ ਲੈ, ਤੇ ਕੁਝ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਉਹਨੂੰ ਇਕ ਸ਼ਬਦ ਜਿੰਨਾ ਸੁਣਨ ਦਾ ਵੇਲਾ ਦੇ।
 @ bangles | ਤੇਰੇ ਐਤਵਾਰ ਵਾਲੇ ਗਰੁੱਪ ’ਚ ਸੁਨੀਤਾ ਹੌਲੀ ਜਿਹੀ ਦੱਸਦੇ ਨੇ ਕਿ ਉਹਨਾਂ ਨੇ ਤਕਰੀਬਨ ਸਭ ਕੁਝ ਕੱਢ ਦਿੱਤਾ ਏ, ਪਰ ਆਪਣੀ ਗੁਜ਼ਰ ਚੁੱਕੀ ਮਾਂ ਦੇ ਸੋਨੇ ਦੇ ਕੰਗਣ ਨਹੀਂ ਦੇ ਪਾ ਰਹੇ। “ਕੀ ਇਹਦਾ ਮਤਲਬ ਏ ਕਿ ਮੈਂ ਹਾਲੇ ਵੀ ਮਾਇਆ ’ਚ ਫਸੀ ਆਂ?” | ਤੂੰ ਕੀ ਆਖ ਸਕਦਾ ਏਂ?
-- give | “ਓਹੀ ਛੱਡਣ ਵਾਲੇ ਨੇ। ਜਿਹਨੂੰ ਤੁਸੀਂ ਛੱਡ ਨਹੀਂ ਪਾਉਂਦੇ, ਓਹੀ ਤੁਹਾਨੂੰ ਫੜੀ ਬੈਠਾ ਏ।” | ਇਹ ਤੇਰੇ ਗਰੁੱਪ ਦਾ ਅਸੂਲ ਏ, ਤੇ ਇਹਦੇ ਨਾਲ ਮਦਦ ਮਿਲ ਸਕਦੀ ਏ। ਪਰ ਸ਼ਬਦ ਮਾਇਆ ਨੂੰ ਕੰਗਣਾਂ ’ਚ ਨਹੀਂ ਲੱਭਦਾ। ਮਾਂ ਦੀ ਨਿਸ਼ਾਨੀ ਨਾਲ ਪਿਆਰ ਉਹ ਬੰਧਨ ਨਹੀਂ ਜਿਹਦਾ ਸ਼ਬਦ ਨਾਂ ਲੈਂਦਾ ਏ।
 - keep | “ਰੱਖ ਲਓ, ਪਰ ਗੁੱਟ ’ਤੇ ਨਹੀਂ, ਦਰਾਜ਼ ’ਚ, ਤਾਂ ਜੋ ਉਹ ਤੁਹਾਡੇ ’ਤੇ ਪਕੜ ਨਾ ਬਣਾ ਸਕਣ।” | ਇਹ ਸੰਤੁਲਿਤ ਲੱਗਦਾ ਏ, ਤੇ ਉਹਨਾਂ ਨੂੰ ਗੁਆਉਣਾ ਵੀ ਨਹੀਂ ਪੈਂਦਾ। ਪਰ ਇਹ ਫੇਰ ਵੀ ਕੰਗਣਾਂ ਨੂੰ ਈ ਖ਼ਤਰਾ ਮੰਨਦਾ ਏ, ਜਦਕਿ ਸ਼ਬਦ ਉਸ ਚੀਜ਼ ਨੂੰ ਵੇਖਦਾ ਏ ਜਿਹੜੀ ਸਾਨੂੰ ਬੰਨ੍ਹਦੀ ਤੇ ਚਲਾਉਂਦੀ ਏ, ਤੇ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਏ।
 + watch | “ਸਵਾਲ ਕੰਗਣਾਂ ਦਾ ਨਹੀਂ। ਵੇਖੋ ਕਿ ਕਿਹੜੀ ਚੀਜ਼ ਤੁਹਾਨੂੰ ਫੜ ਕੇ ਤੁਹਾਥੋਂ ਕੰਮ ਕਰਵਾਉਂਦੀ ਏ।” | ਤੂੰ ਇਕ ਨਿਸ਼ਾਨੀ ਤੋਂ ਸ਼ਰਮ ਲਾਹੁੰਦਾ ਏਂ, ਤੇ ਓਥੇ ਇਸ਼ਾਰਾ ਕਰਦਾ ਏਂ ਜਿੱਥੇ ਸ਼ਬਦ ਵੇਖਦਾ ਏ: ਦੁੱਖ ਤੇ ਸੁਖ ਦਾ ਫੜ ਲੈਣਾ, ਤੇ ਹਉਮੈ ਨਾਲ ਕੰਮ ਕਰਨਾ।
+- give | “ਓਹੀ ਛੱਡਣ ਵਾਲੇ ਨੇ। ਜਿਹਨੂੰ ਤੁਸੀਂ ਛੱਡ ਨਹੀਂ ਪਾਉਂਦੇ, ਓਹੀ ਤੁਹਾਨੂੰ ਫੜੀ ਬੈਠਾ ਏ।” | ਇਹ ਤੇਰੇ ਗਰੁੱਪ ਦਾ ਅਸੂਲ ਏ, ਤੇ ਇਹਦੇ ਨਾਲ ਮਦਦ ਮਿਲ ਸਕਦੀ ਏ। ਪਰ ਸ਼ਬਦ ਮਾਇਆ ਨੂੰ ਕੰਗਣਾਂ ’ਚ ਨਹੀਂ ਲੱਭਦਾ। ਮਾਂ ਦੀ ਨਿਸ਼ਾਨੀ ਨਾਲ ਪਿਆਰ ਉਹ ਬੰਧਨ ਨਹੀਂ ਜਿਹਦਾ ਸ਼ਬਦ ਨਾਂ ਲੈਂਦਾ ਏ।
 `),
     adult:story(`
 # The wedding I missed
@@ -202,15 +202,15 @@ read Guru Amar Das Ji sang this shabad in Siree Raag, across Angs 66 and 67. It 
 - both | Partly the money, partly that she never listens. Both are fair reasons. | That’s more honest, and the hurt was real. But “both are fair” lets the hurt off; the shabad asks what bound you, not whether you were right.
 + hurt | She ignored my advice, it hurt, and I called the hurt a principle. | It’s hard to say after months of standing firm. But you’ve named what drove the deed: pain, acting from ego, dressed as a stand against Maya.
 ? birthday | Gurjit’s birthday is on Saturday. | What do you do?
-- cheque | Send a warm card and a cheque for the couple, to show there’s no ill will. | It’s generous, and it keeps the peace without a hard conversation. But it uses money to cover what the money was never about.
 - seva | Spend Saturday doing extra seva at the gurdwara, and pray that she softens. | Seva and Ardas are never wasted, and you can bring this to both. But asking her to soften leaves your own part untouched, and the extra seva can become a place to hide.
 + pinni | Do your Ardas, then take pinnis round and tell her why you really stayed away. | It means sitting in her kitchen and owning something that hurts to own. But the ego that stayed away is the thing that steps back, and there’s room for her again.
+- cheque | Send a warm card and a cheque for the couple, to show there’s no ill will. | It’s generous, and it keeps the peace without a hard conversation. But it uses money to cover what the money was never about.
 take I thought Maya was out there, in the horse and the hall. It was in me, in a hurt that called itself a principle. The Word can show me that, and I can still go round.
 today Think of a stand you’re proud of. Ask the shabad’s question of it: is this a value, or a pain doing its deeds from ego?
 @ friend | Your friend Gurdish has stopped coming to the gurdwara. “I’ve been angry with my daughter-in-law for months,” she says. “I’m too full of Maya to sit in the sangat.” | What could you say?
++ come | “Come with the anger. Nobody gets clean before they come.” | You don’t ask her to be free first. You point her to where the shabad says the binding loosens, with her anger, not instead of it.
 - wait | “Then take a break until the anger passes, and come back when you feel clean.” | It respects how she feels, and spares her feeling a fraud. But it asks her to clear the anger before the Word, when the shabad says the Word is how ego goes.
 - hide | “Come, but leave the anger at the door. Nobody needs to know.” | It gets her back through the door. But hiding the anger doesn’t free her of it, and it makes the sangat a place to look fine.
-+ come | “Come with the anger. Nobody gets clean before they come.” | You don’t ask her to be free first. You point her to where the shabad says the binding loosens, with her anger, not instead of it.
 `,`
 # वो शादी जिसमें मैं नहीं गई
 scene आप हमेशा से परिवार में ‘दुनियादारी से ऊपर’ वाली रही हैं। सादा जीवन जीती हैं, पेंशन का दसवाँ हिस्सा दान करती हैं, और हफ़्ते में चार सुबह गुरुद्वारे में सेवा करती हैं। बसंत में आपकी बहन गुरजीत ने अपनी बेटी की शादी पर बेहिसाब पैसा ख़र्च किया: चार दिन, किराये का महल जैसा हॉल, सफ़ेद घोड़ी। जनवरी में आपने उससे कहा था कि रिश्ता जल्दबाज़ी में हो रहा है; अगले ही दिन उसने हॉल बुक कर लिया। आप नहीं गईं। “मैं माया को आशीर्वाद नहीं दूँगी,” आपने उससे कहा था। तब से गुरजीत का फ़ोन नहीं आया। पिछले हफ़्ते एक पड़ोसन ने बताया कि गुरजीत क्या कहती है: “मैंने रिश्ते के बारे में उसकी सलाह नहीं मानी, ये बात उसने कभी माफ़ नहीं की।”
@@ -220,15 +220,15 @@ read गुरु अमर दास जी ने ये शबद सिर�
 - both | कुछ पैसा, कुछ ये कि वो कभी मेरी सुनती ही नहीं। दोनों वजहें जायज़ हैं। | ये ज़्यादा ईमानदार है, और चोट सच्ची थी। पर “दोनों जायज़ हैं” कहकर चोट बच निकलती है; शबद पूछता है कि आपको किसने बाँधा, ये नहीं कि आप सही थीं या नहीं।
 + hurt | उसने मेरी सलाह नहीं मानी, चोट लगी, और मैंने उस चोट को उसूल का नाम दे दिया। | महीनों अड़े रहने के बाद ये कहना कठिन है। पर आपने उस चीज़ का नाम ले लिया जिसने ये करवाया: दुख, अहंकार से कर्म करता हुआ, माया के ख़िलाफ़ खड़े होने का वेश पहनकर।
 ? birthday | शनिवार को गुरजीत का जन्मदिन है। | आप क्या करती हैं?
-- cheque | एक प्यार भरा कार्ड और नए जोड़े के लिए चेक भेज दीजिए, ताकि उसे पता चले कि मन में कुछ नहीं। | ये उदार है, और इससे बिना कठिन बातचीत के शांति बनी रहती है। पर ये पैसे से वो ढकता है जो कभी पैसे के बारे में था ही नहीं।
 - seva | शनिवार गुरुद्वारे में ज़्यादा सेवा कीजिए, और अरदास कीजिए कि उसका मन पिघल जाए। | सेवा और अरदास कभी बेकार नहीं जाते, और आप ये बात दोनों में ला सकती हैं। पर उसके पिघलने की माँग आपके अपने हिस्से को अछूता छोड़ देती है, और ज़्यादा सेवा छिपने की जगह बन सकती है।
 + pinni | अरदास कीजिए, फिर उसकी पसंद की पिन्नियाँ लेकर जाइए और बताइए कि आप असल में क्यों नहीं आईं। | इसका मतलब है उसकी रसोई में बैठकर वो मानना जिसे मानने में चोट लगती है। पर जो अहंकार दूर रहा था, वही पीछे हटता है, और उसके लिए फिर जगह बनती है।
+- cheque | एक प्यार भरा कार्ड और नए जोड़े के लिए चेक भेज दीजिए, ताकि उसे पता चले कि मन में कुछ नहीं। | ये उदार है, और इससे बिना कठिन बातचीत के शांति बनी रहती है। पर ये पैसे से वो ढकता है जो कभी पैसे के बारे में था ही नहीं।
 take मुझे लगा था कि माया बाहर है, घोड़ी और हॉल में। वो मुझमें थी, एक चोट में जिसने ख़ुद को उसूल कहा। गुरु का शबद मुझे ये दिखा सकता है, और मैं अब भी उसके घर जा सकती हूँ।
 today किसी ऐसे रुख़ के बारे में सोचिए जिस पर आपको गर्व है। उससे शबद का सवाल पूछिए: क्या ये कोई मूल्य है, या कोई दुख जो अहंकार से कर्म कर रहा है?
 @ friend | आपकी सहेली गुरदीश ने गुरुद्वारे आना छोड़ दिया है। “महीनों से मैं अपनी बहू से नाराज़ हूँ,” वो कहती है। “मैं इतनी माया से भरी हूँ कि संगत में बैठने लायक़ नहीं।” | आप क्या कह सकती हैं?
++ come | “ग़ुस्से समेत आओ। आने से पहले कोई साफ़ नहीं होता।” | आप उससे ये नहीं माँगतीं कि आने से पहले वो आज़ाद हो जाए। आप उसे उस जगह की ओर ले जाती हैं जहाँ शबद कहता है कि बंधन ढीला होता है, उसके ग़ुस्से के साथ, उसकी जगह नहीं।
 - wait | “तो जब तक ग़ुस्सा न उतरे, थोड़ा रुक जाओ, और जब मन साफ़ लगे तब आना।” | ये उसकी भावना का आदर करता है, और उसे ढोंगी महसूस करने से बचाता है। पर इससे उसे गुरु के शबद से पहले ग़ुस्सा साफ़ करना पड़ता है, जबकि शबद कहता है कि अहंकार गुरु के शबद से ही जाता है।
 - hide | “आ जाओ, पर ग़ुस्सा दरवाज़े पर छोड़ आना। किसी को पता चलने की ज़रूरत नहीं।” | इससे वो दरवाज़े के अंदर तो आ जाती है। पर ग़ुस्सा छिपाने से वो उससे आज़ाद नहीं होती, और संगत ठीक दिखने की जगह बन जाती है।
-+ come | “ग़ुस्से समेत आओ। आने से पहले कोई साफ़ नहीं होता।” | आप उससे ये नहीं माँगतीं कि आने से पहले वो आज़ाद हो जाए। आप उसे उस जगह की ओर ले जाती हैं जहाँ शबद कहता है कि बंधन ढीला होता है, उसके ग़ुस्से के साथ, उसकी जगह नहीं।
 `,`
 # ਉਹ ਵਿਆਹ ਜਿਹਦੇ ’ਚ ਮੈਂ ਨਹੀਂ ਗਈ
 scene ਤੁਸੀਂ ਸਦਾ ਤੋਂ ਟੱਬਰ ’ਚ ‘ਦੁਨੀਆਦਾਰੀ ਤੋਂ ਉੱਤੇ’ ਵਾਲੇ ਰਹੇ ਹੋ। ਸਾਦਾ ਜੀਵਨ ਜੀਂਦੇ ਹੋ, ਪੈਨਸ਼ਨ ’ਚੋਂ ਦਸਵੰਧ ਕੱਢਦੇ ਹੋ, ਤੇ ਹਫ਼ਤੇ ’ਚ ਚਾਰ ਸਵੇਰਾਂ ਗੁਰਦੁਆਰੇ ਸੇਵਾ ਕਰਦੇ ਹੋ। ਬਸੰਤ ’ਚ ਤੁਹਾਡੀ ਭੈਣ ਗੁਰਜੀਤ ਨੇ ਆਪਣੀ ਧੀ ਦੇ ਵਿਆਹ ’ਤੇ ਬੇਹਿਸਾਬ ਪੈਸਾ ਖ਼ਰਚਿਆ: ਚਾਰ ਦਿਨ, ਕਿਰਾਏ ਦਾ ਮਹਿਲ ਵਰਗਾ ਹਾਲ, ਚਿੱਟੀ ਘੋੜੀ। ਜਨਵਰੀ ’ਚ ਤੁਸੀਂ ਉਹਨੂੰ ਆਖਿਆ ਸੀ ਕਿ ਰਿਸ਼ਤਾ ਕਾਹਲੀ ’ਚ ਹੋ ਰਿਹਾ ਏ; ਅਗਲੇ ਈ ਦਿਨ ਉਹਨੇ ਹਾਲ ਬੁੱਕ ਕਰ ਲਿਆ। ਤੁਸੀਂ ਨਹੀਂ ਗਏ। “ਮੈਂ ਮਾਇਆ ਨੂੰ ਅਸੀਸ ਨਹੀਂ ਦੇਣੀ,” ਤੁਸੀਂ ਉਹਨੂੰ ਆਖਿਆ ਸੀ। ਓਦੋਂ ਤੋਂ ਗੁਰਜੀਤ ਦਾ ਫ਼ੋਨ ਨਹੀਂ ਆਇਆ। ਪਿਛਲੇ ਹਫ਼ਤੇ ਇਕ ਗੁਆਂਢਣ ਨੇ ਦੱਸਿਆ ਕਿ ਗੁਰਜੀਤ ਕੀ ਆਖਦੀ ਏ: “ਮੈਂ ਰਿਸ਼ਤੇ ਬਾਰੇ ਉਹਦੀ ਸਲਾਹ ਨਹੀਂ ਮੰਨੀ, ਇਹ ਗੱਲ ਉਹਨੇ ਕਦੇ ਮਾਫ਼ ਨਹੀਂ ਕੀਤੀ।”
@@ -238,15 +238,15 @@ read ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿ�
 - both | ਕੁਝ ਪੈਸਾ, ਕੁਝ ਇਹ ਕਿ ਉਹ ਕਦੇ ਮੇਰੀ ਸੁਣਦੀ ਈ ਨਹੀਂ। ਦੋਵੇਂ ਵਜ੍ਹਾ ਜਾਇਜ਼ ਨੇ। | ਇਹ ਵੱਧ ਇਮਾਨਦਾਰ ਏ, ਤੇ ਸੱਟ ਸੱਚੀ ਸੀ। ਪਰ “ਦੋਵੇਂ ਜਾਇਜ਼ ਨੇ” ਆਖ ਕੇ ਸੱਟ ਬਚ ਨਿਕਲਦੀ ਏ; ਸ਼ਬਦ ਪੁੱਛਦਾ ਏ ਕਿ ਤੁਹਾਨੂੰ ਕਿਹਨੇ ਬੰਨ੍ਹਿਆ, ਇਹ ਨਹੀਂ ਕਿ ਤੁਸੀਂ ਸਹੀ ਸੀ ਜਾਂ ਨਹੀਂ।
 + hurt | ਉਹਨੇ ਮੇਰੀ ਸਲਾਹ ਨਹੀਂ ਮੰਨੀ, ਸੱਟ ਲੱਗੀ, ਤੇ ਮੈਂ ਉਸ ਸੱਟ ਨੂੰ ਅਸੂਲ ਦਾ ਨਾਂ ਦੇ ਦਿੱਤਾ। | ਮਹੀਨਿਆਂ ਤਕ ਅੜੇ ਰਹਿਣ ਤੋਂ ਬਾਅਦ ਇਹ ਆਖਣਾ ਔਖਾ ਏ। ਪਰ ਤੁਸੀਂ ਉਸ ਚੀਜ਼ ਦਾ ਨਾਂ ਲੈ ਲਿਆ ਜਿਹਨੇ ਇਹ ਕਰਵਾਇਆ: ਦੁੱਖ, ਹਉਮੈ ਨਾਲ ਕਰਮ ਕਰਦਾ ਹੋਇਆ, ਮਾਇਆ ਦੇ ਖ਼ਿਲਾਫ਼ ਖੜ੍ਹਨ ਦਾ ਭੇਖ ਪਾ ਕੇ।
 ? birthday | ਸ਼ਨਿੱਚਰਵਾਰ ਨੂੰ ਗੁਰਜੀਤ ਦਾ ਜਨਮ ਦਿਨ ਏ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
-- cheque | ਇਕ ਪਿਆਰ ਭਰਿਆ ਕਾਰਡ ਤੇ ਨਵੀਂ ਜੋੜੀ ਲਈ ਚੈੱਕ ਭੇਜ ਦਿਓ, ਤਾਂ ਜੋ ਉਹਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਮਨ ’ਚ ਕੁਝ ਨਹੀਂ। | ਇਹ ਖੁੱਲ੍ਹਦਿਲੀ ਏ, ਤੇ ਇਸ ਨਾਲ ਔਖੀ ਗੱਲਬਾਤ ਬਿਨਾਂ ਸ਼ਾਂਤੀ ਬਣੀ ਰਹਿੰਦੀ ਏ। ਪਰ ਇਹ ਪੈਸੇ ਨਾਲ ਉਹ ਢਕਦਾ ਏ ਜਿਹੜਾ ਕਦੇ ਪੈਸੇ ਬਾਰੇ ਸੀ ਈ ਨਹੀਂ।
 - seva | ਸ਼ਨਿੱਚਰਵਾਰ ਗੁਰਦੁਆਰੇ ਵੱਧ ਸੇਵਾ ਕਰੋ, ਤੇ ਅਰਦਾਸ ਕਰੋ ਕਿ ਉਹਦਾ ਮਨ ਪਿਘਲ ਜਾਵੇ। | ਸੇਵਾ ਤੇ ਅਰਦਾਸ ਕਦੇ ਬੇਕਾਰ ਨਹੀਂ ਜਾਂਦੇ, ਤੇ ਤੁਸੀਂ ਇਹ ਗੱਲ ਦੋਹਾਂ ’ਚ ਲਿਆ ਸਕਦੇ ਹੋ। ਪਰ ਉਹਦੇ ਪਿਘਲਣ ਦੀ ਮੰਗ ਤੁਹਾਡੇ ਆਪਣੇ ਹਿੱਸੇ ਨੂੰ ਅਛੂਤਾ ਛੱਡ ਦਿੰਦੀ ਏ, ਤੇ ਵੱਧ ਸੇਵਾ ਲੁਕਣ ਦੀ ਥਾਂ ਬਣ ਸਕਦੀ ਏ।
 + pinni | ਅਰਦਾਸ ਕਰੋ, ਫੇਰ ਉਹਦੀ ਪਸੰਦ ਦੀਆਂ ਪਿੰਨੀਆਂ ਲੈ ਕੇ ਜਾਓ ਤੇ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਅਸਲ ’ਚ ਕਿਉਂ ਨਹੀਂ ਆਏ। | ਇਹਦਾ ਮਤਲਬ ਏ ਉਹਦੀ ਰਸੋਈ ’ਚ ਬਹਿ ਕੇ ਉਹ ਮੰਨਣਾ ਜਿਹਨੂੰ ਮੰਨਣ ’ਚ ਸੱਟ ਲੱਗਦੀ ਏ। ਪਰ ਜਿਹੜੀ ਹਉਮੈ ਦੂਰ ਰਹੀ ਸੀ, ਉਹੀ ਪਿੱਛੇ ਹਟਦੀ ਏ, ਤੇ ਉਹਦੇ ਲਈ ਫੇਰ ਥਾਂ ਬਣਦੀ ਏ।
+- cheque | ਇਕ ਪਿਆਰ ਭਰਿਆ ਕਾਰਡ ਤੇ ਨਵੀਂ ਜੋੜੀ ਲਈ ਚੈੱਕ ਭੇਜ ਦਿਓ, ਤਾਂ ਜੋ ਉਹਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਮਨ ’ਚ ਕੁਝ ਨਹੀਂ। | ਇਹ ਖੁੱਲ੍ਹਦਿਲੀ ਏ, ਤੇ ਇਸ ਨਾਲ ਔਖੀ ਗੱਲਬਾਤ ਬਿਨਾਂ ਸ਼ਾਂਤੀ ਬਣੀ ਰਹਿੰਦੀ ਏ। ਪਰ ਇਹ ਪੈਸੇ ਨਾਲ ਉਹ ਢਕਦਾ ਏ ਜਿਹੜਾ ਕਦੇ ਪੈਸੇ ਬਾਰੇ ਸੀ ਈ ਨਹੀਂ।
 take ਮੈਨੂੰ ਲੱਗਦਾ ਸੀ ਮਾਇਆ ਬਾਹਰ ਏ, ਘੋੜੀ ਤੇ ਹਾਲ ’ਚ। ਉਹ ਮੇਰੇ ’ਚ ਸੀ, ਇਕ ਸੱਟ ’ਚ ਜਿਹਨੇ ਆਪਣੇ-ਆਪ ਨੂੰ ਅਸੂਲ ਆਖਿਆ। ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਮੈਨੂੰ ਇਹ ਵਿਖਾ ਸਕਦਾ ਏ, ਤੇ ਮੈਂ ਹਾਲੇ ਵੀ ਉਹਦੇ ਘਰ ਜਾ ਸਕਦੀ ਹਾਂ।
 today ਕਿਸੇ ਅਜਿਹੇ ਸਟੈਂਡ ਬਾਰੇ ਸੋਚੋ ਜਿਹਦੇ ’ਤੇ ਤੁਹਾਨੂੰ ਮਾਣ ਏ। ਉਹਦੇ ਤੋਂ ਸ਼ਬਦ ਦਾ ਸਵਾਲ ਪੁੱਛੋ: ਕੀ ਇਹ ਕੋਈ ਕਦਰ ਏ, ਜਾਂ ਕੋਈ ਦੁੱਖ ਜਿਹੜਾ ਹਉਮੈ ਨਾਲ ਕਰਮ ਕਰ ਰਿਹਾ ਏ?
 @ friend | ਤੁਹਾਡੀ ਸਹੇਲੀ ਗੁਰਦੀਸ਼ ਨੇ ਗੁਰਦੁਆਰੇ ਆਉਣਾ ਛੱਡ ਦਿੱਤਾ ਏ। “ਮਹੀਨਿਆਂ ਤੋਂ ਮੈਂ ਆਪਣੀ ਨੂੰਹ ਨਾਲ ਨਾਰਾਜ਼ ਆਂ,” ਉਹ ਆਖਦੀ ਏ। “ਮੈਂ ਐਨੀ ਮਾਇਆ ਨਾਲ ਭਰੀ ਆਂ ਕਿ ਸੰਗਤ ’ਚ ਬਹਿਣ ਜੋਗੀ ਨਹੀਂ।” | ਤੁਸੀਂ ਕੀ ਆਖ ਸਕਦੇ ਹੋ?
++ come | “ਗੁੱਸੇ ਸਮੇਤ ਆ। ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਕੋਈ ਸਾਫ਼ ਨਹੀਂ ਹੁੰਦਾ।” | ਤੁਸੀਂ ਉਹਦੇ ਤੋਂ ਇਹ ਨਹੀਂ ਮੰਗਦੇ ਕਿ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਆਜ਼ਾਦ ਹੋ ਜਾਵੇ। ਤੁਸੀਂ ਉਹਨੂੰ ਉਸ ਥਾਂ ਵੱਲ ਲੈ ਜਾਂਦੇ ਹੋ ਜਿੱਥੇ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਬੰਧਨ ਢਿੱਲਾ ਹੁੰਦਾ ਏ, ਉਹਦੇ ਗੁੱਸੇ ਨਾਲ, ਉਹਦੀ ਥਾਂ ਨਹੀਂ।
 - wait | “ਤਾਂ ਜਦ ਤਕ ਗੁੱਸਾ ਨਾ ਲੱਥੇ, ਥੋੜ੍ਹਾ ਰੁਕ ਜਾ, ਤੇ ਜਦੋਂ ਮਨ ਸਾਫ਼ ਲੱਗੇ ਓਦੋਂ ਆਈਂ।” | ਇਹ ਉਹਦੇ ਜਜ਼ਬੇ ਦੀ ਕਦਰ ਕਰਦਾ ਏ, ਤੇ ਉਹਨੂੰ ਪਖੰਡੀ ਮਹਿਸੂਸ ਕਰਨ ਤੋਂ ਬਚਾਉਂਦਾ ਏ। ਪਰ ਇਸ ਨਾਲ ਉਹਨੂੰ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਤੋਂ ਪਹਿਲਾਂ ਗੁੱਸਾ ਸਾਫ਼ ਕਰਨਾ ਪੈਂਦਾ ਏ, ਜਦਕਿ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਹਉਮੈ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਈ ਜਾਂਦੀ ਏ।
 - hide | “ਆ ਜਾ, ਪਰ ਗੁੱਸਾ ਬੂਹੇ ’ਤੇ ਛੱਡ ਆਈਂ। ਕਿਸੇ ਨੂੰ ਪਤਾ ਲੱਗਣ ਦੀ ਲੋੜ ਨਹੀਂ।” | ਇਸ ਨਾਲ ਉਹ ਬੂਹੇ ਅੰਦਰ ਤਾਂ ਆ ਜਾਂਦੀ ਏ। ਪਰ ਗੁੱਸਾ ਲੁਕਾਉਣ ਨਾਲ ਉਹ ਉਹਦੇ ਤੋਂ ਆਜ਼ਾਦ ਨਹੀਂ ਹੁੰਦੀ, ਤੇ ਸੰਗਤ ਠੀਕ ਦਿਸਣ ਦੀ ਥਾਂ ਬਣ ਜਾਂਦੀ ਏ।
-+ come | “ਗੁੱਸੇ ਸਮੇਤ ਆ। ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਕੋਈ ਸਾਫ਼ ਨਹੀਂ ਹੁੰਦਾ।” | ਤੁਸੀਂ ਉਹਦੇ ਤੋਂ ਇਹ ਨਹੀਂ ਮੰਗਦੇ ਕਿ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਆਜ਼ਾਦ ਹੋ ਜਾਵੇ। ਤੁਸੀਂ ਉਹਨੂੰ ਉਸ ਥਾਂ ਵੱਲ ਲੈ ਜਾਂਦੇ ਹੋ ਜਿੱਥੇ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਬੰਧਨ ਢਿੱਲਾ ਹੁੰਦਾ ਏ, ਉਹਦੇ ਗੁੱਸੇ ਨਾਲ, ਉਹਦੀ ਥਾਂ ਨਹੀਂ।
 `),
   },
 };

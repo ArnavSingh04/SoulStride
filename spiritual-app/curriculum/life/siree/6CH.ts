@@ -23,15 +23,15 @@ read Guru Arjan Dev Ji wrote this shabad. He says Waheguru’s Name is itself th
 - video | Watch the Gurpurab video every evening until the happy feeling comes back. | That day was wonderful and you want it again. But you’d be chasing one day’s feeling, and Waheguru isn’t kept inside a video.
 + bus | Hum the shabad at the rainy bus stop, as much as you remember. | You might not get the happy shiver. But with no lights, no crowd and no jalebis, the Name still came with you. It’s food for an ordinary day.
 ? bites | At dinner you decide to say “Waheguru” before every single bite. By bite nine your rice is going cold, and Jasleen is giggling and counting along. | What now?
-- count | Keep saying Waheguru and count out loud with Jasleen. Not one bite missed! | You want to do it properly! But now it’s a counting game, and Guru Ji isn’t keeping score.
 - quit | Give up. Waheguru before every bite is too hard for a kid. | It is hard, and it’s good you noticed. But this isn’t a test you pass or fail, and forgetting some bites doesn’t mean it’s not for you.
 + thank | Stop counting and eat slowly, so you can think about who gave you the food. | It feels less impressive than saying it every time. But not forgetting means remembering the Giver, not reaching a number.
+- count | Keep saying Waheguru and count out loud with Jasleen. Not one bite missed! | You want to do it properly! But now it’s a counting game, and Guru Ji isn’t keeping score.
 take Waheguru isn’t only for Gurpurab. I can carry the Name into an ordinary day, in a breath or a bite.
 today At dinner tonight, before your first bite, think about who grew it, who cooked it and who gave it all.
 @ deep | At swimming, your friend Gurnoor is shivering at the edge of the deep end. “I wish we were at the gurdwara,” she whispers. “Waheguru would help me there.” | What could you do?
++ breathe | Breathe with her: in, then out with “Waheguru”, right there by the pool. | It won’t make the water any shallower. But you took the Name to the pool without a trip or a count, and she isn’t alone at the edge.
 - brave | Tell her Waheguru is for gurdwara things. For swimming she just has to be brave. | You want her to find her own courage, and she has some. But Guru Ji asks that the Guru not be forgotten with any breath, and that includes breaths at the pool.
 - hundred | Tell her to say Waheguru a hundred times, so nothing bad can happen. | You want her to feel safe. But it turns the Name into a magic number, and nobody can promise that nothing bad will happen.
-+ breathe | Breathe with her: in, then out with “Waheguru”, right there by the pool. | It won’t make the water any shallower. But you took the Name to the pool without a trip or a count, and she isn’t alone at the edge.
 `,`
 # सैंतालीस दिन
 scene गुरपुरब पर तुमने पहली बार बच्चों के जत्थे के साथ कीर्तन गाया। हर तरफ़ रंग-बिरंगी लाइटें, पूरा हॉल साथ में गा रहा था, और बाद में लंगर में गरमागरम जलेबियाँ। घर लौटते हुए तुमने कहा, “आज वाहेगुरु बिलकुल पास लगे।” अब सोमवार है। कॉर्नफ़्लेक्स। स्पेलिंग टेस्ट। बारिश। तुम फ़्रिज पर एक कैलेंडर बनाते हो और अगले गुरपुरब तक के दिन गिनते हो: सैंतालीस। जसलीन दीदी तुम्हारे कंधे के ऊपर से पढ़ती हैं। “ये किसलिए?” “तब वाहेगुरु फिर से पास होंगे।”
@@ -41,15 +41,15 @@ read गुरु अर्जन देव जी ने ये शबद ल�
 - video | हर शाम गुरपुरब का वीडियो देखो, जब तक वो ख़ुशी वाला एहसास लौट न आए। | वो दिन शानदार था और तुम उसे फिर से चाहते हो। पर तुम एक दिन के एहसास के पीछे भाग रहे होगे, और वाहेगुरु किसी वीडियो में बंद नहीं हैं।
 + bus | बारिश में बस स्टॉप पर वो शबद गुनगुनाओ, जितना याद है। | हो सकता है वैसी ख़ुशी की लहर न उठे। पर न लाइटें, न भीड़, न जलेबियाँ, फिर भी नाम तुम्हारे साथ आया। ये आम दिन का भोजन है।
 ? bites | रात के खाने पर तुम तय करते हो कि हर कौर से पहले “वाहेगुरु” कहोगे। नौवें कौर तक चावल ठंडे होने लगते हैं, और जसलीन दीदी हँसते-हँसते साथ में गिनने लगती हैं। | अब क्या?
-- count | वाहेगुरु कहते रहो और जसलीन दीदी के साथ ज़ोर से गिनो। एक भी कौर न छूटे! | तुम इसे ठीक से करना चाहते हो! पर अब ये गिनती का खेल बन गया है, और गुरु जी कोई स्कोर नहीं रख रहे।
 - quit | छोड़ दो। हर कौर से पहले वाहेगुरु कहना बच्चे के बस का नहीं। | सच में मुश्किल है, और अच्छा है कि तुमने ये देखा। पर ये कोई इम्तिहान नहीं जिसमें पास या फ़ेल हों, और कुछ कौर भूल जाने का मतलब ये नहीं कि ये तुम्हारे लिए नहीं है।
 + thank | गिनती छोड़ो और आराम से खाओ, ताकि सोच सको कि ये खाना किसने दिया। | हर बार कहने जितना शानदार नहीं लगता। पर न भूलने का मतलब है देने वाले को याद रखना, कोई गिनती पूरी करना नहीं।
+- count | वाहेगुरु कहते रहो और जसलीन दीदी के साथ ज़ोर से गिनो। एक भी कौर न छूटे! | तुम इसे ठीक से करना चाहते हो! पर अब ये गिनती का खेल बन गया है, और गुरु जी कोई स्कोर नहीं रख रहे।
 take वाहेगुरु सिर्फ़ गुरपुरब के लिए नहीं हैं। मैं आम दिन में भी नाम साथ रख सकता हूँ, किसी साँस में, किसी कौर में।
 today आज रात खाने में, पहले कौर से पहले सोचो: ये किसने उगाया, किसने पकाया, और ये सब किसने दिया।
 @ deep | तैराकी की क्लास में तुम्हारी दोस्त गुरनूर गहरे पानी के किनारे काँप रही है। “काश हम गुरुद्वारे में होते,” वो धीरे से कहती है। “वहाँ वाहेगुरु मेरी मदद करते।” | तुम क्या कर सकते हो?
++ breathe | उसके साथ साँस लो: अंदर, फिर बाहर छोड़ते हुए “वाहेगुरु”, वहीं पूल के पास। | इससे पानी कम गहरा नहीं होगा। पर तुम बिना किसी यात्रा या गिनती के नाम को पूल तक ले आए, और वो किनारे पर अकेली नहीं है।
 - brave | उससे कहो कि वाहेगुरु गुरुद्वारे वाली बातों के लिए हैं। तैरने के लिए तो बस हिम्मत चाहिए। | तुम चाहते हो कि वो अपनी हिम्मत ख़ुद ढूँढे, और उसमें हिम्मत है भी। पर गुरु जी कहते हैं कि गुरु को किसी साँस के साथ न भूलें, और पूल वाली साँसें भी उनमें शामिल हैं।
 - hundred | उससे कहो कि सौ बार वाहेगुरु बोले, फिर कुछ बुरा नहीं होगा। | तुम चाहते हो कि वो सुरक्षित महसूस करे। पर इससे नाम एक जादुई गिनती बन जाता है, और कोई वादा नहीं कर सकता कि कुछ बुरा नहीं होगा।
-+ breathe | उसके साथ साँस लो: अंदर, फिर बाहर छोड़ते हुए “वाहेगुरु”, वहीं पूल के पास। | इससे पानी कम गहरा नहीं होगा। पर तुम बिना किसी यात्रा या गिनती के नाम को पूल तक ले आए, और वो किनारे पर अकेली नहीं है।
 `,`
 # ਸੰਤਾਲੀ ਦਿਨ
 scene ਗੁਰਪੁਰਬ ’ਤੇ ਤੂੰ ਪਹਿਲੀ ਵਾਰ ਬੱਚਿਆਂ ਦੇ ਜਥੇ ਨਾਲ ਕੀਰਤਨ ਕੀਤਾ। ਚਾਰੇ ਪਾਸੇ ਰੰਗ-ਬਰੰਗੀਆਂ ਲਾਈਟਾਂ, ਸਾਰਾ ਹਾਲ ਨਾਲ ਗਾ ਰਿਹਾ ਸੀ, ਤੇ ਮਗਰੋਂ ਲੰਗਰ ਵਿਚ ਗਰਮ-ਗਰਮ ਜਲੇਬੀਆਂ। ਘਰ ਮੁੜਦਿਆਂ ਤੂੰ ਆਖਿਆ, “ਅੱਜ ਵਾਹਿਗੁਰੂ ਬਿਲਕੁਲ ਨੇੜੇ ਲੱਗਾ।” ਹੁਣ ਸੋਮਵਾਰ ਏ। ਕੌਰਨਫ਼ਲੇਕਸ। ਸਪੈਲਿੰਗ ਟੈਸਟ। ਮੀਂਹ। ਤੂੰ ਫ਼ਰਿੱਜ ’ਤੇ ਕੈਲੰਡਰ ਬਣਾਉਂਦਾ ਏਂ ਤੇ ਅਗਲੇ ਗੁਰਪੁਰਬ ਤਕ ਦਿਨ ਗਿਣਦਾ ਏਂ: ਸੰਤਾਲੀ। ਜਸਲੀਨ ਦੀਦੀ ਮੋਢੇ ਉੱਤੋਂ ਝਾਤੀ ਮਾਰਦੀ ਏ। “ਇਹ ਕਾਹਦੇ ਲਈ?” “ਉਦੋਂ ਵਾਹਿਗੁਰੂ ਫੇਰ ਨੇੜੇ ਹੋਊ।”
@@ -59,15 +59,15 @@ read ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਉ�
 - video | ਹਰ ਸ਼ਾਮ ਗੁਰਪੁਰਬ ਦੀ ਵੀਡੀਓ ਵੇਖ, ਜਦ ਤਕ ਉਹ ਖ਼ੁਸ਼ੀ ਵਾਲਾ ਅਹਿਸਾਸ ਮੁੜ ਨਾ ਆਵੇ। | ਉਹ ਦਿਨ ਕਮਾਲ ਦਾ ਸੀ ਤੇ ਤੂੰ ਉਹਨੂੰ ਫੇਰ ਚਾਹੁੰਦਾ ਏਂ। ਪਰ ਤੂੰ ਇਕ ਦਿਨ ਦੇ ਅਹਿਸਾਸ ਪਿੱਛੇ ਭੱਜ ਰਿਹਾ ਹੋਵੇਂਗਾ, ਤੇ ਵਾਹਿਗੁਰੂ ਕਿਸੇ ਵੀਡੀਓ ਵਿਚ ਬੰਦ ਨਹੀਂ।
 + bus | ਮੀਂਹ ਵਿਚ ਬੱਸ ਸਟਾਪ ’ਤੇ ਉਹ ਸ਼ਬਦ ਗੁਣਗੁਣਾ, ਜਿੰਨਾ ਚੇਤੇ ਏ। | ਹੋ ਸਕਦਾ ਏ ਉਹੋ ਜਿਹੀ ਖ਼ੁਸ਼ੀ ਦੀ ਲਹਿਰ ਨਾ ਉੱਠੇ। ਪਰ ਨਾ ਲਾਈਟਾਂ, ਨਾ ਭੀੜ, ਨਾ ਜਲੇਬੀਆਂ, ਫੇਰ ਵੀ ਨਾਮ ਤੇਰੇ ਨਾਲ ਆਇਆ। ਇਹ ਆਮ ਦਿਨ ਦਾ ਖਾਣਾ ਏ।
 ? bites | ਰਾਤ ਦੀ ਰੋਟੀ ਵੇਲੇ ਤੂੰ ਮਿੱਥ ਲੈਂਦਾ ਏਂ ਕਿ ਹਰ ਗਰਾਹੀ ਤੋਂ ਪਹਿਲਾਂ “ਵਾਹਿਗੁਰੂ” ਆਖੇਂਗਾ। ਨੌਵੀਂ ਗਰਾਹੀ ਤਕ ਚੌਲ ਠੰਢੇ ਹੋਣ ਲੱਗ ਪੈਂਦੇ ਨੇ, ਤੇ ਜਸਲੀਨ ਦੀਦੀ ਹੱਸਦੀ ਹੋਈ ਨਾਲ ਗਿਣਨ ਲੱਗ ਪੈਂਦੀ ਏ। | ਹੁਣ ਕੀ?
-- count | ਵਾਹਿਗੁਰੂ ਆਖੀ ਜਾ ਤੇ ਜਸਲੀਨ ਦੀਦੀ ਨਾਲ ਉੱਚੀ ਉੱਚੀ ਗਿਣੀ ਜਾ। ਇਕ ਵੀ ਗਰਾਹੀ ਨਾ ਖੁੰਝੇ! | ਤੂੰ ਇਹ ਪੂਰੇ ਢੰਗ ਨਾਲ ਕਰਨਾ ਚਾਹੁੰਦਾ ਏਂ! ਪਰ ਹੁਣ ਇਹ ਗਿਣਤੀ ਦੀ ਖੇਡ ਬਣ ਗਈ ਏ, ਤੇ ਗੁਰੂ ਜੀ ਕੋਈ ਸਕੋਰ ਨਹੀਂ ਰੱਖ ਰਹੇ।
 - quit | ਛੱਡ ਦੇ। ਹਰ ਗਰਾਹੀ ਤੋਂ ਪਹਿਲਾਂ ਵਾਹਿਗੁਰੂ ਆਖਣਾ ਨਿਆਣੇ ਦੇ ਵੱਸ ਦੀ ਗੱਲ ਨਹੀਂ। | ਸੱਚੀਂ ਔਖਾ ਏ, ਤੇ ਚੰਗਾ ਏ ਕਿ ਤੂੰ ਇਹ ਵੇਖਿਆ। ਪਰ ਇਹ ਕੋਈ ਇਮਤਿਹਾਨ ਨਹੀਂ ਜਿਸ ਵਿਚ ਪਾਸ ਜਾਂ ਫ਼ੇਲ੍ਹ ਹੋਈਦਾ ਏ, ਤੇ ਕੁਝ ਗਰਾਹੀਆਂ ਭੁੱਲ ਜਾਣ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਇਹ ਤੇਰੇ ਲਈ ਨਹੀਂ।
 + thank | ਗਿਣਤੀ ਛੱਡ ਤੇ ਆਰਾਮ ਨਾਲ ਖਾ, ਤਾਂ ਜੋ ਸੋਚ ਸਕੇਂ ਕਿ ਇਹ ਖਾਣਾ ਕਿਹਨੇ ਦਿੱਤਾ। | ਹਰ ਵਾਰ ਆਖਣ ਜਿੰਨਾ ਸ਼ਾਨਦਾਰ ਨਹੀਂ ਲੱਗਦਾ। ਪਰ ਨਾ ਭੁੱਲਣ ਦਾ ਮਤਲਬ ਏ ਦੇਣ ਵਾਲੇ ਨੂੰ ਚੇਤੇ ਰੱਖਣਾ, ਕੋਈ ਗਿਣਤੀ ਪੂਰੀ ਕਰਨਾ ਨਹੀਂ।
+- count | ਵਾਹਿਗੁਰੂ ਆਖੀ ਜਾ ਤੇ ਜਸਲੀਨ ਦੀਦੀ ਨਾਲ ਉੱਚੀ ਉੱਚੀ ਗਿਣੀ ਜਾ। ਇਕ ਵੀ ਗਰਾਹੀ ਨਾ ਖੁੰਝੇ! | ਤੂੰ ਇਹ ਪੂਰੇ ਢੰਗ ਨਾਲ ਕਰਨਾ ਚਾਹੁੰਦਾ ਏਂ! ਪਰ ਹੁਣ ਇਹ ਗਿਣਤੀ ਦੀ ਖੇਡ ਬਣ ਗਈ ਏ, ਤੇ ਗੁਰੂ ਜੀ ਕੋਈ ਸਕੋਰ ਨਹੀਂ ਰੱਖ ਰਹੇ।
 take ਵਾਹਿਗੁਰੂ ਸਿਰਫ਼ ਗੁਰਪੁਰਬ ਲਈ ਨਹੀਂ। ਮੈਂ ਆਮ ਦਿਨ ਵਿਚ ਵੀ ਨਾਮ ਨਾਲ ਰੱਖ ਸਕਦਾ ਹਾਂ, ਕਿਸੇ ਸਾਹ ਵਿਚ, ਕਿਸੇ ਗਰਾਹੀ ਵਿਚ।
 today ਅੱਜ ਰਾਤ ਰੋਟੀ ਵੇਲੇ, ਪਹਿਲੀ ਗਰਾਹੀ ਤੋਂ ਪਹਿਲਾਂ ਸੋਚੀਂ: ਇਹ ਕਿਹਨੇ ਉਗਾਇਆ, ਕਿਹਨੇ ਪਕਾਇਆ, ਤੇ ਇਹ ਸਭ ਕਿਹਨੇ ਦਿੱਤਾ।
 @ deep | ਤੈਰਾਕੀ ਦੀ ਕਲਾਸ ਵਿਚ ਤੇਰੀ ਦੋਸਤ ਗੁਰਨੂਰ ਡੂੰਘੇ ਪਾਣੀ ਦੇ ਕੰਢੇ ਕੰਬ ਰਹੀ ਏ। “ਕਾਸ਼ ਅਸੀਂ ਗੁਰਦੁਆਰੇ ਹੁੰਦੇ,” ਉਹ ਹੌਲੀ ਜਿਹੀ ਆਖਦੀ ਏ। “ਉੱਥੇ ਵਾਹਿਗੁਰੂ ਮੇਰੀ ਮਦਦ ਕਰਦਾ।” | ਤੂੰ ਕੀ ਕਰ ਸਕਦਾ ਏਂ?
++ breathe | ਉਹਦੇ ਨਾਲ ਸਾਹ ਲੈ: ਅੰਦਰ, ਫੇਰ ਬਾਹਰ ਛੱਡਦਿਆਂ “ਵਾਹਿਗੁਰੂ”, ਉੱਥੇ ਈ ਪੂਲ ਦੇ ਕੋਲ। | ਇਸ ਨਾਲ ਪਾਣੀ ਘੱਟ ਡੂੰਘਾ ਨਹੀਂ ਹੋਣਾ। ਪਰ ਤੂੰ ਬਿਨਾਂ ਕਿਸੇ ਯਾਤਰਾ ਜਾਂ ਗਿਣਤੀ ਦੇ ਨਾਮ ਨੂੰ ਪੂਲ ਤਕ ਲੈ ਆਇਆ, ਤੇ ਉਹ ਕੰਢੇ ’ਤੇ ਕੱਲੀ ਨਹੀਂ।
 - brave | ਉਹਨੂੰ ਆਖ ਕਿ ਵਾਹਿਗੁਰੂ ਗੁਰਦੁਆਰੇ ਵਾਲੀਆਂ ਗੱਲਾਂ ਲਈ ਏ। ਤੈਰਨ ਲਈ ਤਾਂ ਬਸ ਹੌਸਲਾ ਚਾਹੀਦਾ। | ਤੂੰ ਚਾਹੁੰਦਾ ਏਂ ਕਿ ਉਹ ਆਪਣਾ ਹੌਸਲਾ ਆਪ ਲੱਭੇ, ਤੇ ਉਹਦੇ ਵਿਚ ਹੌਸਲਾ ਹੈ ਵੀ। ਪਰ ਗੁਰੂ ਜੀ ਆਖਦੇ ਨੇ ਕਿ ਗੁਰੂ ਨੂੰ ਕਿਸੇ ਸਾਹ ਨਾਲ ਨਾ ਭੁੱਲੀਏ, ਤੇ ਪੂਲ ਵਾਲੇ ਸਾਹ ਵੀ ਉਹਨਾਂ ਵਿਚ ਆਉਂਦੇ ਨੇ।
 - hundred | ਉਹਨੂੰ ਆਖ ਕਿ ਸੌ ਵਾਰ ਵਾਹਿਗੁਰੂ ਬੋਲੇ, ਫੇਰ ਕੁਝ ਮਾੜਾ ਨਹੀਂ ਹੋਊ। | ਤੂੰ ਚਾਹੁੰਦਾ ਏਂ ਕਿ ਉਹ ਸੁਰੱਖਿਅਤ ਮਹਿਸੂਸ ਕਰੇ। ਪਰ ਇੰਜ ਨਾਮ ਇਕ ਜਾਦੂ ਦੀ ਗਿਣਤੀ ਬਣ ਜਾਂਦਾ ਏ, ਤੇ ਕੋਈ ਵਾਅਦਾ ਨਹੀਂ ਕਰ ਸਕਦਾ ਕਿ ਕੁਝ ਮਾੜਾ ਨਹੀਂ ਹੋਊ।
-+ breathe | ਉਹਦੇ ਨਾਲ ਸਾਹ ਲੈ: ਅੰਦਰ, ਫੇਰ ਬਾਹਰ ਛੱਡਦਿਆਂ “ਵਾਹਿਗੁਰੂ”, ਉੱਥੇ ਈ ਪੂਲ ਦੇ ਕੋਲ। | ਇਸ ਨਾਲ ਪਾਣੀ ਘੱਟ ਡੂੰਘਾ ਨਹੀਂ ਹੋਣਾ। ਪਰ ਤੂੰ ਬਿਨਾਂ ਕਿਸੇ ਯਾਤਰਾ ਜਾਂ ਗਿਣਤੀ ਦੇ ਨਾਮ ਨੂੰ ਪੂਲ ਤਕ ਲੈ ਆਇਆ, ਤੇ ਉਹ ਕੰਢੇ ’ਤੇ ਕੱਲੀ ਨਹੀਂ।
 `),
     teen:story(`
 # Fog at the top
@@ -78,13 +78,13 @@ scene Six hours uphill with Dad to Hemkunt Sahib, high in the Himalayas. The air
 = I wanted it to be worth the blisters. | You gave a lot to get there. Wanting something back for that is very human.
 read Guru Arjan Dev Ji, who built Harmandir Sahib at Amritsar, wrote this shabad in Siree Raag. He tells the saints, his brothers, that release comes through the true Name. Serve at the Guru’s feet: the Name of Hari is the pilgrimage, and the one who has no place is given a place. Then the pause: true is the service of the True Guru, and the Perfect, Unseen One is found when the Guru is pleased. The true Name becomes food and clothing. The Guru is not to be forgotten with any breath or bite, through all eight watches of day and night, and the Name, he says, is received by grace.
 ? night | You still can’t sleep. | Which thought is worth carrying home?
-- again | “Next year we come back in clear weather, and I’ll do a proper ardas at the top.” | Wanting to return shows how much this mattered, and you may well go back. But it makes nearness depend on getting the trip right, when the shabad calls the Name itself the pilgrimage.
 - type | “Some people are made for this, like Dad. Feeling Waheguru close just isn’t written for me.” | It’s honest about tonight. But one foggy hour can’t tell you what is written for you, and the shabad gives a place even to the one who has none.
 + climb | “Dad wasn’t saving Waheguru for the top. He was saying it the whole way up.” | It doesn’t fix tonight’s disappointment. But you noticed where his remembrance was: on the bends, in the thin air, beside your blisters. That can come home with you.
+- again | “Next year we come back in clear weather, and I’ll do a proper ardas at the top.” | Wanting to return shows how much this mattered, and you may well go back. But it makes nearness depend on getting the trip right, when the shabad calls the Name itself the pilgrimage.
 ? hill | Three weeks later it’s cross-country trials at school, up the hill everyone hates. Halfway up, your lungs burn and your head says, “I can’t.” | What do you bring from the mountain to this hill?
+- nothing | Nothing. Hemkunt was once in a lifetime. This is just PE. | Keeping that trip special makes sense. But the Guru isn’t only for special places, and the shabad asks that he not be forgotten with any breath.
 - deal | Promise Waheguru a month of Japji Sahib every morning if you finish in the top three. | You want help, and you’re offering something good. But it makes the Guru a deal, and the pause says the One is found when the Guru is pleased, not when we pay.
 + breath | Breathe the way Dad did, “Waheguru” on each breath out, at your own pace. | It won’t make the hill shorter or win you the race. It’s the Name with the breath you’re actually taking, on a muddy school hill.
-- nothing | Nothing. Hemkunt was once in a lifetime. This is just PE. | Keeping that trip special makes sense. But the Guru isn’t only for special places, and the shabad asks that he not be forgotten with any breath.
 take The Name isn’t waiting for me at the top of a mountain. It can go with every breath, even up the hills I hate.
 today Notice one moment today when you’re out of breath, rushed or fed up. Can the Name go with that breath, just as it is?
 @ cafe | Your friend Ishmeet has started a Saturday job at a café. “I used to do langar seva every Sunday,” she says. “Now I’m wrecked by Sunday. My spiritual life’s on pause till uni.” | What could you say?
@@ -100,13 +100,13 @@ scene पापा के साथ हिमालय में ऊँचे �
 = मैं चाहती थी कि छालों का कुछ तो मोल मिले। | वहाँ पहुँचने के लिए तुमने बहुत कुछ दिया। बदले में कुछ चाहना बिलकुल इंसानी है।
 read अमृतसर में हरिमंदर साहिब बनवाने वाले गुरु अर्जन देव जी ने सिरी राग में ये शबद लिखा। वो संतों को भाई कहकर बताते हैं कि छुटकारा सच्चे नाम से ही है। गुरु के चरणों की सेवा करो: हरि का नाम ही तीर्थ है, और जिसका कोई ठिकाना नहीं, उसे भी ठिकाना मिलता है। फिर ठहराव आता है: सतगुरु की सेवा सच्ची है, और गुरु प्रसन्न हों तो वो पूरा, अदृश्य प्रभु मिलता है। सच्चा नाम ही खाना और पहनावा बन जाता है। गुरु को किसी साँस या किसी कौर के साथ भूलना नहीं, दिन-रात के आठों पहर, और वो कहते हैं कि नाम कृपा से मिलता है।
 ? night | नींद अब भी नहीं आ रही। | कौन-सी सोच घर ले जाने लायक़ है?
-- again | “अगले साल साफ़ मौसम में फिर आएँगे, और ऊपर ठीक से अरदास करूँगी।” | लौटने की चाह दिखाती है कि ये तुम्हारे लिए कितना मायने रखता था, और शायद तुम लौटो भी। पर इससे पास होना यात्रा के ठीक-ठाक होने पर टिक जाता है, जबकि शबद नाम को ही तीर्थ कहता है।
 - type | “कुछ लोग इसी के लिए बने होते हैं, जैसे पापा। वाहेगुरु को पास महसूस करना मेरे लेख में ही नहीं।” | आज रात के बारे में ये ईमानदार है। पर धुंध भरा एक घंटा ये नहीं बता सकता कि तुम्हारे लेख में क्या है, और शबद तो उसे भी ठिकाना देता है जिसका कोई ठिकाना नहीं।
 + climb | “पापा वाहेगुरु को चोटी के लिए बचाकर नहीं रख रहे थे। वो पूरे रास्ते कहते आए।” | इससे आज की निराशा ठीक नहीं होती। पर तुमने देखा कि उनका सिमरन कहाँ था: मोड़ों पर, पतली हवा में, तुम्हारे छालों के बगल में। वो तुम्हारे साथ घर आ सकता है।
+- again | “अगले साल साफ़ मौसम में फिर आएँगे, और ऊपर ठीक से अरदास करूँगी।” | लौटने की चाह दिखाती है कि ये तुम्हारे लिए कितना मायने रखता था, और शायद तुम लौटो भी। पर इससे पास होना यात्रा के ठीक-ठाक होने पर टिक जाता है, जबकि शबद नाम को ही तीर्थ कहता है।
 ? hill | तीन हफ़्ते बाद स्कूल में क्रॉस-कंट्री का ट्रायल है, उसी चढ़ाई पर जिससे सब चिढ़ते हैं। आधे रास्ते में फेफड़े जल रहे हैं और दिमाग़ कहता है, “मुझसे नहीं होगा।” | पहाड़ से इस चढ़ाई तक तुम क्या लेकर आओगी?
+- nothing | कुछ नहीं। हेमकुंट ज़िंदगी में एक बार की बात थी। ये तो बस पीटी का पीरियड है। | उस यात्रा को ख़ास रखना समझ में आता है। पर गुरु सिर्फ़ ख़ास जगहों के लिए नहीं हैं, और शबद कहता है कि उन्हें किसी साँस के साथ न भूलें।
 - deal | वाहेगुरु से वादा करो कि टॉप तीन में आईं तो महीने भर रोज़ सुबह जपुजी साहिब पढ़ोगी। | तुम्हें मदद चाहिए, और बदले में तुम कुछ अच्छा दे रही हो। पर इससे गुरु एक सौदा बन जाते हैं, और ठहराव कहता है कि प्रभु गुरु की प्रसन्नता से मिलता है, क़ीमत चुकाने से नहीं।
 + breath | पापा की तरह साँस लो, हर छोड़ी हुई साँस के साथ “वाहेगुरु”, अपनी रफ़्तार से। | इससे चढ़ाई छोटी नहीं होगी, न रेस जीतने की गारंटी मिलेगी। बस नाम उस साँस के साथ है जो तुम सच में ले रही हो, स्कूल की कीचड़ भरी चढ़ाई पर।
-- nothing | कुछ नहीं। हेमकुंट ज़िंदगी में एक बार की बात थी। ये तो बस पीटी का पीरियड है। | उस यात्रा को ख़ास रखना समझ में आता है। पर गुरु सिर्फ़ ख़ास जगहों के लिए नहीं हैं, और शबद कहता है कि उन्हें किसी साँस के साथ न भूलें।
 take नाम पहाड़ की चोटी पर मेरा इंतज़ार नहीं कर रहा। वो हर साँस के साथ चल सकता है, उन चढ़ाइयों पर भी जिनसे मैं चिढ़ती हूँ।
 today आज किसी एक पल पर ग़ौर करो जब साँस फूली हो, हड़बड़ी हो या मन ऊब गया हो। क्या नाम उस साँस के साथ, जैसी है वैसी ही, चल सकता है?
 @ cafe | तुम्हारी सहेली इशमीत ने एक कैफ़े में शनिवार की नौकरी शुरू की है। “मैं हर इतवार लंगर की सेवा करती थी,” वो कहती है। “अब इतवार तक थककर चूर हो जाती हूँ। मेरी आध्यात्मिक ज़िंदगी यूनिवर्सिटी तक रुकी हुई है।” | तुम क्या कह सकती हो?
@@ -122,13 +122,13 @@ scene ਪਾਪਾ ਨਾਲ ਹਿਮਾਲਿਆ ਵਿਚ ਉੱਚੇ ਹੇ
 = ਮੈਂ ਚਾਹੁੰਦੀ ਸੀ ਕਿ ਛਾਲਿਆਂ ਦਾ ਕੋਈ ਮੁੱਲ ਪਵੇ। | ਉੱਥੇ ਪਹੁੰਚਣ ਲਈ ਤੂੰ ਬੜਾ ਕੁਝ ਦਿੱਤਾ। ਬਦਲੇ ਵਿਚ ਕੁਝ ਚਾਹੁਣਾ ਬਿਲਕੁਲ ਇਨਸਾਨੀ ਏ।
 read ਅੰਮ੍ਰਿਤਸਰ ਵਿਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਬਣਵਾਉਣ ਵਾਲੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਸਿਰੀ ਰਾਗ ਵਿਚ ਇਹ ਸ਼ਬਦ ਉਚਾਰਿਆ। ਉਹ ਸੰਤਾਂ ਨੂੰ ਭਾਈ ਆਖ ਕੇ ਦੱਸਦੇ ਨੇ ਕਿ ਛੁਟਕਾਰਾ ਸੱਚੇ ਨਾਮ ਨਾਲ ਈ ਏ। ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਸੇਵਾ ਕਰੋ: ਹਰੀ ਦਾ ਨਾਮ ਈ ਤੀਰਥ ਏ, ਤੇ ਜਿਸ ਦੀ ਕੋਈ ਥਾਂ ਨਹੀਂ, ਉਹਨੂੰ ਵੀ ਥਾਂ ਮਿਲਦੀ ਏ। ਫੇਰ ਠਹਿਰਾਉ ਆਉਂਦਾ ਏ: ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ ਸੱਚੀ ਏ, ਤੇ ਗੁਰੂ ਤੁੱਠੇ ਤਾਂ ਪੂਰਨ, ਅਲੱਖ ਪ੍ਰਭੂ ਮਿਲਦਾ ਏ। ਸੱਚਾ ਨਾਮ ਈ ਖਾਣਾ ਤੇ ਪਹਿਨਣਾ ਬਣ ਜਾਂਦਾ ਏ। ਗੁਰੂ ਨੂੰ ਕਿਸੇ ਸਾਹ ਜਾਂ ਕਿਸੇ ਗਰਾਹੀ ਨਾਲ ਭੁੱਲਣਾ ਨਹੀਂ, ਦਿਨ ਰਾਤ ਦੇ ਅੱਠੇ ਪਹਿਰ, ਤੇ ਉਹ ਆਖਦੇ ਨੇ ਕਿ ਨਾਮ ਮਿਹਰ ਨਾਲ ਮਿਲਦਾ ਏ।
 ? night | ਨੀਂਦ ਅਜੇ ਵੀ ਨਹੀਂ ਆ ਰਹੀ। | ਕਿਹੜੀ ਸੋਚ ਘਰ ਲਿਜਾਣ ਵਾਲੀ ਏ?
-- again | “ਅਗਲੇ ਸਾਲ ਸਾਫ਼ ਮੌਸਮ ਵਿਚ ਫੇਰ ਆਵਾਂਗੇ, ਤੇ ਉੱਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਅਰਦਾਸ ਕਰਾਂਗੀ।” | ਮੁੜ ਆਉਣ ਦੀ ਚਾਹ ਦੱਸਦੀ ਏ ਕਿ ਇਹ ਤੇਰੇ ਲਈ ਕਿੰਨਾ ਮਾਇਨੇ ਰੱਖਦਾ ਸੀ, ਤੇ ਸ਼ਾਇਦ ਤੂੰ ਮੁੜ ਆਵੇਂ ਵੀ। ਪਰ ਇੰਜ ਨੇੜਤਾ ਯਾਤਰਾ ਦੇ ਠੀਕ ਹੋਣ ’ਤੇ ਟਿਕ ਜਾਂਦੀ ਏ, ਜਦਕਿ ਸ਼ਬਦ ਨਾਮ ਨੂੰ ਈ ਤੀਰਥ ਆਖਦਾ ਏ।
 - type | “ਕੁਝ ਲੋਕ ਬਣੇ ਈ ਇਸ ਲਈ ਹੁੰਦੇ ਨੇ, ਜਿਵੇਂ ਪਾਪਾ। ਵਾਹਿਗੁਰੂ ਨੂੰ ਨੇੜੇ ਮਹਿਸੂਸ ਕਰਨਾ ਮੇਰੇ ਲੇਖਾਂ ਵਿਚ ਈ ਨਹੀਂ।” | ਅੱਜ ਦੀ ਰਾਤ ਬਾਰੇ ਇਹ ਸੱਚੀ ਗੱਲ ਏ। ਪਰ ਧੁੰਦ ਵਾਲਾ ਇਕ ਘੰਟਾ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਤੇਰੇ ਲੇਖਾਂ ਵਿਚ ਕੀ ਏ, ਤੇ ਸ਼ਬਦ ਤਾਂ ਨਿਥਾਵੇਂ ਨੂੰ ਵੀ ਥਾਂ ਦਿੰਦਾ ਏ।
 + climb | “ਪਾਪਾ ਵਾਹਿਗੁਰੂ ਨੂੰ ਚੋਟੀ ਲਈ ਸਾਂਭ ਕੇ ਨਹੀਂ ਰੱਖ ਰਹੇ ਸੀ। ਉਹ ਸਾਰੇ ਰਾਹ ਆਖਦੇ ਆਏ।” | ਇਸ ਨਾਲ ਅੱਜ ਦੀ ਨਿਰਾਸ਼ਾ ਠੀਕ ਨਹੀਂ ਹੁੰਦੀ। ਪਰ ਤੂੰ ਵੇਖਿਆ ਕਿ ਉਹਨਾਂ ਦਾ ਸਿਮਰਨ ਕਿੱਥੇ ਸੀ: ਮੋੜਾਂ ’ਤੇ, ਪਤਲੀ ਹਵਾ ਵਿਚ, ਤੇਰੇ ਛਾਲਿਆਂ ਦੇ ਨਾਲ। ਉਹ ਤੇਰੇ ਨਾਲ ਘਰ ਆ ਸਕਦਾ ਏ।
+- again | “ਅਗਲੇ ਸਾਲ ਸਾਫ਼ ਮੌਸਮ ਵਿਚ ਫੇਰ ਆਵਾਂਗੇ, ਤੇ ਉੱਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਅਰਦਾਸ ਕਰਾਂਗੀ।” | ਮੁੜ ਆਉਣ ਦੀ ਚਾਹ ਦੱਸਦੀ ਏ ਕਿ ਇਹ ਤੇਰੇ ਲਈ ਕਿੰਨਾ ਮਾਇਨੇ ਰੱਖਦਾ ਸੀ, ਤੇ ਸ਼ਾਇਦ ਤੂੰ ਮੁੜ ਆਵੇਂ ਵੀ। ਪਰ ਇੰਜ ਨੇੜਤਾ ਯਾਤਰਾ ਦੇ ਠੀਕ ਹੋਣ ’ਤੇ ਟਿਕ ਜਾਂਦੀ ਏ, ਜਦਕਿ ਸ਼ਬਦ ਨਾਮ ਨੂੰ ਈ ਤੀਰਥ ਆਖਦਾ ਏ।
 ? hill | ਤਿੰਨ ਹਫ਼ਤਿਆਂ ਮਗਰੋਂ ਸਕੂਲ ਵਿਚ ਕਰੌਸ-ਕੰਟਰੀ ਦਾ ਟਰਾਇਲ ਏ, ਉਸੇ ਚੜ੍ਹਾਈ ’ਤੇ ਜਿਸ ਤੋਂ ਸਾਰੇ ਖਿਝਦੇ ਨੇ। ਅੱਧ ਵਿਚਕਾਰ ਫੇਫੜੇ ਸੜ ਰਹੇ ਨੇ ਤੇ ਦਿਮਾਗ਼ ਆਖਦਾ ਏ, “ਮੈਥੋਂ ਨਹੀਂ ਹੋਣਾ।” | ਪਹਾੜ ਤੋਂ ਇਸ ਚੜ੍ਹਾਈ ਤਕ ਤੂੰ ਕੀ ਲੈ ਕੇ ਆਏਂਗੀ?
+- nothing | ਕੁਝ ਨਹੀਂ। ਹੇਮਕੁੰਟ ਤਾਂ ਜ਼ਿੰਦਗੀ ਵਿਚ ਇਕ ਵਾਰ ਦੀ ਗੱਲ ਸੀ। ਇਹ ਤਾਂ ਬਸ ਪੀਟੀ ਦਾ ਪੀਰੀਅਡ ਏ। | ਉਸ ਯਾਤਰਾ ਨੂੰ ਖ਼ਾਸ ਰੱਖਣਾ ਸਮਝ ਆਉਂਦਾ ਏ। ਪਰ ਗੁਰੂ ਸਿਰਫ਼ ਖ਼ਾਸ ਥਾਵਾਂ ਲਈ ਨਹੀਂ, ਤੇ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਸਾਹ ਨਾਲ ਨਾ ਭੁੱਲੀਏ।
 - deal | ਵਾਹਿਗੁਰੂ ਨਾਲ ਵਾਅਦਾ ਕਰ ਕਿ ਜੇ ਪਹਿਲੀਆਂ ਤਿੰਨਾਂ ਵਿਚ ਆਈ ਤਾਂ ਮਹੀਨਾ ਭਰ ਰੋਜ਼ ਸਵੇਰੇ ਜਪੁਜੀ ਸਾਹਿਬ ਪੜ੍ਹੇਂਗੀ। | ਤੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਏ, ਤੇ ਬਦਲੇ ਵਿਚ ਤੂੰ ਕੁਝ ਚੰਗਾ ਦੇ ਰਹੀ ਏਂ। ਪਰ ਇੰਜ ਗੁਰੂ ਇਕ ਸੌਦਾ ਬਣ ਜਾਂਦੇ ਨੇ, ਤੇ ਠਹਿਰਾਉ ਆਖਦਾ ਏ ਕਿ ਪ੍ਰਭੂ ਗੁਰੂ ਦੇ ਤੁੱਠਣ ਨਾਲ ਮਿਲਦਾ ਏ, ਮੁੱਲ ਤਾਰਨ ਨਾਲ ਨਹੀਂ।
 + breath | ਪਾਪਾ ਵਾਂਗ ਸਾਹ ਲੈ, ਹਰ ਛੱਡੇ ਸਾਹ ਨਾਲ “ਵਾਹਿਗੁਰੂ”, ਆਪਣੀ ਚਾਲ ਨਾਲ। | ਇਸ ਨਾਲ ਚੜ੍ਹਾਈ ਛੋਟੀ ਨਹੀਂ ਹੋਣੀ, ਨਾ ਦੌੜ ਜਿੱਤਣ ਦੀ ਗਰੰਟੀ ਮਿਲਣੀ। ਬਸ ਨਾਮ ਉਸ ਸਾਹ ਨਾਲ ਏ ਜੋ ਤੂੰ ਸੱਚੀਂ ਲੈ ਰਹੀ ਏਂ, ਸਕੂਲ ਦੀ ਚਿੱਕੜ ਭਰੀ ਚੜ੍ਹਾਈ ’ਤੇ।
-- nothing | ਕੁਝ ਨਹੀਂ। ਹੇਮਕੁੰਟ ਤਾਂ ਜ਼ਿੰਦਗੀ ਵਿਚ ਇਕ ਵਾਰ ਦੀ ਗੱਲ ਸੀ। ਇਹ ਤਾਂ ਬਸ ਪੀਟੀ ਦਾ ਪੀਰੀਅਡ ਏ। | ਉਸ ਯਾਤਰਾ ਨੂੰ ਖ਼ਾਸ ਰੱਖਣਾ ਸਮਝ ਆਉਂਦਾ ਏ। ਪਰ ਗੁਰੂ ਸਿਰਫ਼ ਖ਼ਾਸ ਥਾਵਾਂ ਲਈ ਨਹੀਂ, ਤੇ ਸ਼ਬਦ ਆਖਦਾ ਏ ਕਿ ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਸਾਹ ਨਾਲ ਨਾ ਭੁੱਲੀਏ।
 take ਨਾਮ ਪਹਾੜ ਦੀ ਚੋਟੀ ’ਤੇ ਮੇਰੀ ਉਡੀਕ ਨਹੀਂ ਕਰ ਰਿਹਾ। ਉਹ ਹਰ ਸਾਹ ਨਾਲ ਤੁਰ ਸਕਦਾ ਏ, ਉਹਨਾਂ ਚੜ੍ਹਾਈਆਂ ’ਤੇ ਵੀ ਜਿਹਨਾਂ ਤੋਂ ਮੈਂ ਖਿਝਦੀ ਹਾਂ।
 today ਅੱਜ ਕਿਸੇ ਇਕ ਪਲ ਵੱਲ ਧਿਆਨ ਦੇਈਂ ਜਦੋਂ ਸਾਹ ਚੜ੍ਹਿਆ ਹੋਵੇ, ਕਾਹਲੀ ਹੋਵੇ ਜਾਂ ਜੀਅ ਅੱਕਿਆ ਹੋਵੇ। ਕੀ ਨਾਮ ਉਸ ਸਾਹ ਨਾਲ, ਜਿਹੋ ਜਿਹਾ ਏ ਉਹੋ ਜਿਹਾ, ਤੁਰ ਸਕਦਾ ਏ?
 @ cafe | ਤੇਰੀ ਸਹੇਲੀ ਇਸ਼ਮੀਤ ਨੇ ਇਕ ਕੈਫ਼ੇ ਵਿਚ ਸ਼ਨੀਵਾਰ ਦੀ ਨੌਕਰੀ ਸ਼ੁਰੂ ਕੀਤੀ ਏ। “ਮੈਂ ਹਰ ਐਤਵਾਰ ਲੰਗਰ ਦੀ ਸੇਵਾ ਕਰਦੀ ਸੀ,” ਉਹ ਆਖਦੀ ਏ। “ਹੁਣ ਐਤਵਾਰ ਤਕ ਥੱਕ ਕੇ ਚੂਰ ਹੋ ਜਾਂਦੀ ਹਾਂ। ਮੇਰੀ ਰੂਹਾਨੀ ਜ਼ਿੰਦਗੀ ਯੂਨੀਵਰਸਿਟੀ ਤਕ ਰੁਕੀ ਪਈ ਏ।” | ਤੂੰ ਕੀ ਆਖ ਸਕਦੀ ਏਂ?
@@ -140,9 +140,9 @@ today ਅੱਜ ਕਿਸੇ ਇਕ ਪਲ ਵੱਲ ਧਿਆਨ ਦੇਈਂ �
 # In English letters
 scene Eight months ago you moved to the city for your first job. On Sunday mornings you’ve started going to the gurdwara near your flat. Your dad took you as a small boy, before your parents split up, and you never learned Punjabi or Gurmukhi. You follow the kirtan through the English on the screen and the transliteration on your phone. Last Sunday at langar an older sevadar watched you scroll and said, not unkindly, “English letters? Learn Gurmukhi first, beta. Then it will mean something.” You smiled and said nothing. Now it’s Saturday night.
 ? sunday | Tomorrow is Sunday. | What do you do?
++ phone | Go as usual, with your phone out so you can follow along the way you do. | It may feel exposed with him there. But nothing has changed between you and the Guru since last Sunday, and the translation is how the Name is reaching you now.
 - course | Skip it for now. Book a Gurmukhi course and go back once you can read properly. | You want to honour Gurbani rather than skim it, and learning is worth doing. But it turns the Name into an exam you must pass before you’re allowed in.
 - rota | Go, and put your name down for the langar seva rota. Let them see you’re serious. | Wanting to serve is good. Here it’s being used to earn a place and answer one man, and a place before the Guru isn’t won by proving yourself.
-+ phone | Go as usual, with your phone out so you can follow along the way you do. | It may feel exposed with him there. But nothing has changed between you and the Guru since last Sunday, and the translation is how the Name is reaching you now.
 read Guru Arjan Dev Ji wrote this shabad in Siree Raag, straight after one that praises the Guru as giver and as pilgrimage. Here he tells the saints, his brothers, that release comes through the true Name. Serving at the Guru’s feet, the Name of Hari is the pilgrimage; such people are honoured in the Lord’s court, and the one who has no place is given a place. In one reading, serving at the Guru’s feet means setting your pride aside and living by the Guru’s guidance. The pause: true is the service of the True Guru, and the Perfect, Unseen One is found when the Guru is pleased. The Name becomes food and clothing, remembered with every breath and bite, and it is received by grace.
 ? langar | At langar the same sevadar sits down opposite you. “Still in English?” he asks, smiling. | What do you say?
 - defend | “Gurbani is for everyone. Gurmukhi doesn’t make anyone closer to Waheguru.” | You’re standing up for something true: the Name is for everyone. But you’re brushing aside something he treasures, and winning the point isn’t the same as sharing the Guru’s house.
@@ -151,16 +151,16 @@ read Guru Arjan Dev Ji wrote this shabad in Siree Raag, straight after one that 
 take I don’t have to become an insider before the Name can reach me. I can belong now and keep learning.
 today Is there a door you’ve been waiting to be “ready” for? Go through it this week as you are, and let the learning come alongside.
 @ link | At work, your colleague Siddharth, who grew up Hindu, asks what you were listening to at lunch, so you send him the kirtan. Next morning he says he played it twice on the train. Then he hesitates. “I’m not Sikh, though. It’s probably not really meant for someone like me.” | What do you say?
-- read | “Read up on Sikhi a bit first, so you know what you’re hearing.” | Wanting him to understand shows respect. But it sets up the same entrance exam you nearly set yourself.
 - music | “It’s sacred to Sikhs, so maybe just enjoy it as music.” | You don’t want to press your faith on him, and that’s considerate. But you’ve put a fence round the Name that the shabad doesn’t put there.
 + share | “It reached me through English. Here’s one with a translation.” | He may still feel like a visitor, and that’s fine. You’re giving him what you needed: a way in now, with the understanding alongside.
+- read | “Read up on Sikhi a bit first, so you know what you’re hearing.” | Wanting him to understand shows respect. But it sets up the same entrance exam you nearly set yourself.
 `,`
 # अंग्रेज़ी अक्षरों में
 scene आठ महीने पहले आप पहली नौकरी के लिए इस शहर आए। इतवार की सुबह आप फ़्लैट के पास वाले गुरुद्वारे जाने लगे हैं। बचपन में पापा ले जाया करते थे, मम्मी-पापा के अलग होने से पहले, और आपने कभी पंजाबी या गुरमुखी नहीं सीखी। आप कीर्तन को स्क्रीन पर आते अंग्रेज़ी अनुवाद और फ़ोन पर रोमन लिपि के सहारे समझते हैं। पिछले इतवार लंगर में एक बुज़ुर्ग सेवादार ने आपको फ़ोन स्क्रॉल करते देखा और बिना किसी कड़वाहट के कहा, “अंग्रेज़ी अक्षरों में? पहले गुरमुखी सीखो, बेटा। तब कुछ मतलब निकलेगा।” आप मुस्कुरा दिए और कुछ नहीं बोले। अब शनिवार की रात है।
 ? sunday | कल इतवार है। | आप क्या करेंगे?
++ phone | हमेशा की तरह जाएँ, फ़ोन हाथ में रखें ताकि जैसे अब तक समझते आए हैं, वैसे ही साथ चल सकें। | उनके वहाँ होते हुए ये थोड़ा असहज लग सकता है। पर पिछले इतवार से आपके और गुरु के बीच कुछ नहीं बदला, और ये अनुवाद ही वो रास्ता है जिससे नाम अभी आप तक पहुँच रहा है।
 - course | अभी के लिए जाना छोड़ दें। गुरमुखी का कोर्स बुक करें, और ठीक से पढ़ना आ जाए तब लौटें। | आप गुरबाणी को सरसरी नज़र से नहीं, आदर से पढ़ना चाहते हैं, और सीखना अच्छी बात है। पर इससे नाम एक इम्तिहान बन जाता है, जिसे पास किए बिना अंदर आना मना हो।
 - rota | जाएँ, और लंगर सेवा की सूची में नाम लिखवा दें। सबको दिखे कि आप गंभीर हैं। | सेवा करने की चाह अच्छी है। पर यहाँ वो जगह कमाने और एक आदमी को जवाब देने का ज़रिया बन रही है, और गुरु के आगे जगह ख़ुद को साबित करके नहीं मिलती।
-+ phone | हमेशा की तरह जाएँ, फ़ोन हाथ में रखें ताकि जैसे अब तक समझते आए हैं, वैसे ही साथ चल सकें। | उनके वहाँ होते हुए ये थोड़ा असहज लग सकता है। पर पिछले इतवार से आपके और गुरु के बीच कुछ नहीं बदला, और ये अनुवाद ही वो रास्ता है जिससे नाम अभी आप तक पहुँच रहा है।
 read गुरु अर्जन देव जी ने ये शबद सिरी राग में लिखा, ठीक उस शबद के बाद जो गुरु को दाता और तीर्थ कहकर सराहता है। यहाँ वो संतों को भाई कहकर बताते हैं कि छुटकारा सच्चे नाम से है। गुरु के चरणों की सेवा करते हुए हरि का नाम ही तीर्थ है; ऐसे लोग दरगाह में आदर पाते हैं, और जिसका कोई ठिकाना नहीं, उसे भी ठिकाना मिलता है। एक व्याख्या के अनुसार गुरु के चरणों की सेवा का मतलब है अपना अहं एक तरफ़ रखकर गुरु की सीख पर चलना। फिर ठहराव: सतगुरु की सेवा सच्ची है, और गुरु प्रसन्न हों तो पूरा, अदृश्य प्रभु मिलता है। नाम खाना और पहनावा बन जाता है, हर साँस और हर कौर के साथ याद रहता है, और वो कृपा से मिलता है।
 ? langar | लंगर में वही सेवादार आपके सामने आकर बैठते हैं। “अब भी अंग्रेज़ी में?” वो मुस्कुराकर पूछते हैं। | आप क्या कहेंगे?
 - defend | “गुरबाणी सबके लिए है। गुरमुखी पढ़ने से कोई वाहेगुरु के ज़्यादा पास नहीं हो जाता।” | आप एक सच्ची बात के पक्ष में खड़े हैं: नाम सबके लिए है। पर आप उस चीज़ को झटक रहे हैं जो उन्हें प्यारी है, और बहस जीतना गुरु के घर को साथ बाँटने जैसा नहीं।
@@ -169,16 +169,16 @@ read गुरु अर्जन देव जी ने ये शबद स�
 take नाम मुझ तक पहुँचे, इसके लिए पहले कोई इम्तिहान पास करना ज़रूरी नहीं। मैं अभी से यहाँ का हूँ, और सीखता भी रह सकता हूँ।
 today क्या कोई दरवाज़ा है जिसके लिए आप ‘तैयार’ होने का इंतज़ार कर रहे हैं? इस हफ़्ते, जैसे हैं वैसे ही, उसमें से गुज़रें, और सीखना साथ-साथ चलने दें।
 @ link | दफ़्तर में आपके साथी सिद्धार्थ, जो हिंदू परिवार में पले-बढ़े हैं, पूछते हैं कि लंच में आप क्या सुन रहे थे, तो आप उन्हें वो कीर्तन भेज देते हैं। अगली सुबह वो बताते हैं कि ट्रेन में उन्होंने उसे दो बार सुना। फिर झिझकते हैं। “पर मैं तो सिख नहीं हूँ। शायद ये मेरे जैसे किसी के लिए है ही नहीं।” | आप क्या कहेंगे?
-- read | “पहले सिख धर्म के बारे में थोड़ा पढ़ लो, ताकि पता रहे कि क्या सुन रहे हो।” | समझने की चाह में आदर झलकता है। पर ये वही दाख़िला-इम्तिहान है जो आपने लगभग ख़ुद पर लगा दिया था।
 - music | “ये सिखों के लिए पवित्र है, तो बस संगीत की तरह सुन लिया करो।” | आप अपना धर्म उन पर थोपना नहीं चाहते, ये समझदारी है। पर आपने नाम के चारों ओर एक बाड़ खड़ी कर दी, जो शबद नहीं खड़ी करता।
 + share | “मुझ तक भी ये अंग्रेज़ी के सहारे ही पहुँचा। ये लो, अनुवाद वाला।” | हो सकता है वो फिर भी ख़ुद को मेहमान जैसा महसूस करें, और ये ठीक है। आप उन्हें वही दे रहे हैं जिसकी आपको ज़रूरत थी: अभी एक रास्ता, और समझ साथ-साथ।
+- read | “पहले सिख धर्म के बारे में थोड़ा पढ़ लो, ताकि पता रहे कि क्या सुन रहे हो।” | समझने की चाह में आदर झलकता है। पर ये वही दाख़िला-इम्तिहान है जो आपने लगभग ख़ुद पर लगा दिया था।
 `,`
 # ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿਚ
 scene ਅੱਠ ਮਹੀਨੇ ਪਹਿਲਾਂ ਤੁਸੀਂ ਪਹਿਲੀ ਨੌਕਰੀ ਲਈ ਇਸ ਸ਼ਹਿਰ ਆਏ। ਐਤਵਾਰ ਸਵੇਰੇ ਤੁਸੀਂ ਫ਼ਲੈਟ ਦੇ ਨੇੜਲੇ ਗੁਰਦੁਆਰੇ ਜਾਣ ਲੱਗ ਪਏ ਹੋ। ਨਿੱਕੇ ਹੁੰਦਿਆਂ ਪਾਪਾ ਲੈ ਕੇ ਜਾਂਦੇ ਸੀ, ਮੰਮੀ-ਪਾਪਾ ਦੇ ਅੱਡ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ, ਤੇ ਤੁਸੀਂ ਕਦੇ ਪੰਜਾਬੀ ਜਾਂ ਗੁਰਮੁਖੀ ਨਹੀਂ ਸਿੱਖੀ। ਤੁਸੀਂ ਕੀਰਤਨ ਨੂੰ ਸਕਰੀਨ ’ਤੇ ਆਉਂਦੇ ਅੰਗਰੇਜ਼ੀ ਅਰਥਾਂ ਤੇ ਫ਼ੋਨ ’ਤੇ ਰੋਮਨ ਅੱਖਰਾਂ ਦੇ ਸਹਾਰੇ ਸਮਝਦੇ ਹੋ। ਪਿਛਲੇ ਐਤਵਾਰ ਲੰਗਰ ਵਿਚ ਇਕ ਬਜ਼ੁਰਗ ਸੇਵਾਦਾਰ ਨੇ ਤੁਹਾਨੂੰ ਫ਼ੋਨ ਸਕਰੋਲ ਕਰਦਿਆਂ ਵੇਖਿਆ ਤੇ ਬਿਨਾਂ ਕਿਸੇ ਕੁੜੱਤਣ ਦੇ ਆਖਿਆ, “ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ’ਚ? ਪਹਿਲਾਂ ਗੁਰਮੁਖੀ ਸਿੱਖ, ਪੁੱਤ। ਫੇਰ ਕੋਈ ਅਰਥ ਬਣੂ।” ਤੁਸੀਂ ਮੁਸਕਰਾ ਛੱਡੇ ਤੇ ਕੁਝ ਨਾ ਬੋਲੇ। ਹੁਣ ਸ਼ਨੀਵਾਰ ਦੀ ਰਾਤ ਏ।
 ? sunday | ਕੱਲ੍ਹ ਐਤਵਾਰ ਏ। | ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ?
++ phone | ਹਮੇਸ਼ਾ ਵਾਂਗ ਜਾਓ, ਫ਼ੋਨ ਹੱਥ ਵਿਚ ਰੱਖੋ ਤਾਂ ਜੋ ਜਿਵੇਂ ਹੁਣ ਤਕ ਸਮਝਦੇ ਆਏ ਹੋ, ਉਵੇਂ ਈ ਨਾਲ ਨਾਲ ਚੱਲ ਸਕੋ। | ਉਹਨਾਂ ਦੇ ਹੁੰਦਿਆਂ ਇਹ ਕੁਝ ਓਪਰਾ ਲੱਗ ਸਕਦਾ ਏ। ਪਰ ਪਿਛਲੇ ਐਤਵਾਰ ਤੋਂ ਤੁਹਾਡੇ ਤੇ ਗੁਰੂ ਵਿਚਕਾਰ ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ, ਤੇ ਇਹ ਅਰਥ ਈ ਉਹ ਰਾਹ ਨੇ ਜਿਹਨਾਂ ਰਾਹੀਂ ਨਾਮ ਹੁਣ ਤੁਹਾਡੇ ਤਕ ਪਹੁੰਚ ਰਿਹਾ ਏ।
 - course | ਹਾਲ ਦੀ ਘੜੀ ਜਾਣਾ ਛੱਡ ਦਿਓ। ਗੁਰਮੁਖੀ ਦਾ ਕੋਰਸ ਬੁੱਕ ਕਰੋ, ਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਪੜ੍ਹਨਾ ਆ ਜਾਵੇ ਤਾਂ ਮੁੜੋ। | ਤੁਸੀਂ ਗੁਰਬਾਣੀ ਨੂੰ ਉੱਤੋਂ-ਉੱਤੋਂ ਨਹੀਂ, ਅਦਬ ਨਾਲ ਪੜ੍ਹਨਾ ਚਾਹੁੰਦੇ ਹੋ, ਤੇ ਸਿੱਖਣਾ ਚੰਗੀ ਗੱਲ ਏ। ਪਰ ਇੰਜ ਨਾਮ ਇਕ ਇਮਤਿਹਾਨ ਬਣ ਜਾਂਦਾ ਏ, ਜਿਹਨੂੰ ਪਾਸ ਕੀਤੇ ਬਿਨਾਂ ਅੰਦਰ ਆਉਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।
 - rota | ਜਾਓ, ਤੇ ਲੰਗਰ ਦੀ ਸੇਵਾ ਵਾਲੀ ਲਿਸਟ ਵਿਚ ਨਾਂ ਲਿਖਵਾ ਦਿਓ। ਸਭ ਨੂੰ ਦਿਸੇ ਕਿ ਤੁਸੀਂ ਸੰਜੀਦਾ ਹੋ। | ਸੇਵਾ ਕਰਨ ਦੀ ਚਾਹ ਚੰਗੀ ਏ। ਪਰ ਇੱਥੇ ਉਹ ਥਾਂ ਕਮਾਉਣ ਤੇ ਇਕ ਬੰਦੇ ਨੂੰ ਜਵਾਬ ਦੇਣ ਦਾ ਜ਼ਰੀਆ ਬਣ ਰਹੀ ਏ, ਤੇ ਗੁਰੂ ਅੱਗੇ ਥਾਂ ਆਪਣੇ ਆਪ ਨੂੰ ਸਾਬਤ ਕਰ ਕੇ ਨਹੀਂ ਮਿਲਦੀ।
-+ phone | ਹਮੇਸ਼ਾ ਵਾਂਗ ਜਾਓ, ਫ਼ੋਨ ਹੱਥ ਵਿਚ ਰੱਖੋ ਤਾਂ ਜੋ ਜਿਵੇਂ ਹੁਣ ਤਕ ਸਮਝਦੇ ਆਏ ਹੋ, ਉਵੇਂ ਈ ਨਾਲ ਨਾਲ ਚੱਲ ਸਕੋ। | ਉਹਨਾਂ ਦੇ ਹੁੰਦਿਆਂ ਇਹ ਕੁਝ ਓਪਰਾ ਲੱਗ ਸਕਦਾ ਏ। ਪਰ ਪਿਛਲੇ ਐਤਵਾਰ ਤੋਂ ਤੁਹਾਡੇ ਤੇ ਗੁਰੂ ਵਿਚਕਾਰ ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ, ਤੇ ਇਹ ਅਰਥ ਈ ਉਹ ਰਾਹ ਨੇ ਜਿਹਨਾਂ ਰਾਹੀਂ ਨਾਮ ਹੁਣ ਤੁਹਾਡੇ ਤਕ ਪਹੁੰਚ ਰਿਹਾ ਏ।
 read ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸਿਰੀ ਰਾਗ ਵਿਚ ਉਚਾਰਿਆ, ਐਨ ਉਸ ਸ਼ਬਦ ਤੋਂ ਮਗਰੋਂ ਜਿਹੜਾ ਗੁਰੂ ਨੂੰ ਦਾਤਾ ਤੇ ਤੀਰਥ ਆਖ ਕੇ ਸਲਾਹੁੰਦਾ ਏ। ਇੱਥੇ ਉਹ ਸੰਤਾਂ ਨੂੰ ਭਾਈ ਆਖ ਕੇ ਦੱਸਦੇ ਨੇ ਕਿ ਛੁਟਕਾਰਾ ਸੱਚੇ ਨਾਮ ਨਾਲ ਏ। ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਸੇਵਾ ਕਰਦਿਆਂ ਹਰੀ ਦਾ ਨਾਮ ਈ ਤੀਰਥ ਏ; ਅਜਿਹੇ ਲੋਕ ਦਰਗਾਹ ਵਿਚ ਮੰਨੇ ਜਾਂਦੇ ਨੇ, ਤੇ ਨਿਥਾਵੇਂ ਨੂੰ ਵੀ ਥਾਂ ਮਿਲਦੀ ਏ। ਇਕ ਵਿਆਖਿਆ ਮੁਤਾਬਕ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਸੇਵਾ ਦਾ ਮਤਲਬ ਏ ਆਪਣੀ ਹਉਮੈ ਪਾਸੇ ਰੱਖ ਕੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ’ਤੇ ਤੁਰਨਾ। ਫੇਰ ਠਹਿਰਾਉ: ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ ਸੱਚੀ ਏ, ਤੇ ਗੁਰੂ ਤੁੱਠੇ ਤਾਂ ਪੂਰਨ, ਅਲੱਖ ਪ੍ਰਭੂ ਮਿਲਦਾ ਏ। ਨਾਮ ਖਾਣਾ ਤੇ ਪਹਿਨਣਾ ਬਣ ਜਾਂਦਾ ਏ, ਹਰ ਸਾਹ ਤੇ ਹਰ ਗਰਾਹੀ ਨਾਲ ਚੇਤੇ ਰਹਿੰਦਾ ਏ, ਤੇ ਮਿਹਰ ਨਾਲ ਮਿਲਦਾ ਏ।
 ? langar | ਲੰਗਰ ਵਿਚ ਉਹੀ ਸੇਵਾਦਾਰ ਤੁਹਾਡੇ ਸਾਹਮਣੇ ਆ ਬਹਿੰਦੇ ਨੇ। “ਅਜੇ ਵੀ ਅੰਗਰੇਜ਼ੀ ’ਚ?” ਉਹ ਮੁਸਕਰਾ ਕੇ ਪੁੱਛਦੇ ਨੇ। | ਤੁਸੀਂ ਕੀ ਆਖੋਗੇ?
 - defend | “ਗੁਰਬਾਣੀ ਸਭ ਲਈ ਏ। ਗੁਰਮੁਖੀ ਪੜ੍ਹਨ ਨਾਲ ਕੋਈ ਵਾਹਿਗੁਰੂ ਦੇ ਵੱਧ ਨੇੜੇ ਨਹੀਂ ਹੋ ਜਾਂਦਾ।” | ਤੁਸੀਂ ਇਕ ਸੱਚੀ ਗੱਲ ਦੇ ਹੱਕ ਵਿਚ ਖੜ੍ਹੇ ਹੋ: ਨਾਮ ਸਭ ਲਈ ਏ। ਪਰ ਤੁਸੀਂ ਉਹ ਚੀਜ਼ ਝਟਕ ਰਹੇ ਹੋ ਜੋ ਉਹਨਾਂ ਨੂੰ ਪਿਆਰੀ ਏ, ਤੇ ਬਹਿਸ ਜਿੱਤਣਾ ਗੁਰੂ ਦੇ ਘਰ ਨੂੰ ਰਲ ਕੇ ਮਾਣਨ ਵਰਗਾ ਨਹੀਂ।
@@ -187,9 +187,9 @@ read ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸ�
 take ਨਾਮ ਮੇਰੇ ਤਕ ਪਹੁੰਚੇ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਕੋਈ ਇਮਤਿਹਾਨ ਪਾਸ ਕਰਨਾ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਮੈਂ ਹੁਣੇ ਤੋਂ ਇੱਥੋਂ ਦਾ ਹਾਂ, ਤੇ ਸਿੱਖਦਾ ਵੀ ਰਹਿ ਸਕਦਾ ਹਾਂ।
 today ਕੀ ਕੋਈ ਬੂਹਾ ਏ ਜਿਹਦੇ ਲਈ ਤੁਸੀਂ ‘ਤਿਆਰ’ ਹੋਣ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹੋ? ਇਸ ਹਫ਼ਤੇ, ਜਿਵੇਂ ਹੋ ਉਵੇਂ ਈ, ਉਹਦੇ ਵਿਚੋਂ ਲੰਘੋ, ਤੇ ਸਿੱਖਣਾ ਨਾਲ ਨਾਲ ਚੱਲਣ ਦਿਓ।
 @ link | ਦਫ਼ਤਰ ਵਿਚ ਤੁਹਾਡਾ ਸਾਥੀ ਸਿਧਾਰਥ, ਜਿਹੜਾ ਹਿੰਦੂ ਪਰਿਵਾਰ ਵਿਚ ਪਲਿਆ, ਪੁੱਛਦਾ ਏ ਕਿ ਲੰਚ ਵੇਲੇ ਤੁਸੀਂ ਕੀ ਸੁਣ ਰਹੇ ਸੀ, ਤੇ ਤੁਸੀਂ ਉਹਨੂੰ ਉਹ ਕੀਰਤਨ ਭੇਜ ਦਿੰਦੇ ਹੋ। ਅਗਲੀ ਸਵੇਰ ਉਹ ਦੱਸਦਾ ਏ ਕਿ ਟਰੇਨ ਵਿਚ ਉਹਨੇ ਉਹ ਦੋ ਵਾਰ ਸੁਣਿਆ। ਫੇਰ ਝਿਜਕਦਾ ਏ। “ਪਰ ਮੈਂ ਤਾਂ ਸਿੱਖ ਨਹੀਂ। ਸ਼ਾਇਦ ਇਹ ਮੇਰੇ ਵਰਗੇ ਕਿਸੇ ਲਈ ਹੈ ਈ ਨਹੀਂ।” | ਤੁਸੀਂ ਕੀ ਆਖੋਗੇ?
-- read | “ਪਹਿਲਾਂ ਸਿੱਖ ਧਰਮ ਬਾਰੇ ਕੁਝ ਪੜ੍ਹ ਲੈ, ਤਾਂ ਜੋ ਪਤਾ ਹੋਵੇ ਕਿ ਕੀ ਸੁਣ ਰਿਹਾ ਏਂ।” | ਸਮਝਣ ਦੀ ਚਾਹ ਵਿਚ ਅਦਬ ਝਲਕਦਾ ਏ। ਪਰ ਇਹ ਉਹੀ ਦਾਖ਼ਲਾ-ਇਮਤਿਹਾਨ ਏ ਜਿਹੜਾ ਤੁਸੀਂ ਤਕਰੀਬਨ ਆਪਣੇ ’ਤੇ ਲਾ ਲਿਆ ਸੀ।
 - music | “ਇਹ ਸਿੱਖਾਂ ਲਈ ਪਵਿੱਤਰ ਏ, ਤਾਂ ਬਸ ਸੰਗੀਤ ਵਾਂਗ ਸੁਣ ਲਿਆ ਕਰ।” | ਤੁਸੀਂ ਆਪਣਾ ਧਰਮ ਉਹਦੇ ’ਤੇ ਥੋਪਣਾ ਨਹੀਂ ਚਾਹੁੰਦੇ, ਇਹ ਸਿਆਣਪ ਏ। ਪਰ ਤੁਸੀਂ ਨਾਮ ਦੁਆਲੇ ਇਕ ਵਾੜ ਖੜ੍ਹੀ ਕਰ ਦਿੱਤੀ, ਜਿਹੜੀ ਸ਼ਬਦ ਖੜ੍ਹੀ ਨਹੀਂ ਕਰਦਾ।
 + share | “ਮੇਰੇ ਤਕ ਵੀ ਇਹ ਅੰਗਰੇਜ਼ੀ ਰਾਹੀਂ ਈ ਪਹੁੰਚਿਆ। ਆਹ ਲੈ, ਅਰਥਾਂ ਵਾਲਾ।” | ਹੋ ਸਕਦਾ ਏ ਉਹ ਫੇਰ ਵੀ ਆਪਣੇ ਆਪ ਨੂੰ ਪ੍ਰਾਹੁਣਾ ਜਿਹਾ ਮਹਿਸੂਸ ਕਰੇ, ਤੇ ਇਹ ਠੀਕ ਏ। ਤੁਸੀਂ ਉਹਨੂੰ ਉਹੀ ਦੇ ਰਹੇ ਹੋ ਜਿਸ ਦੀ ਤੁਹਾਨੂੰ ਲੋੜ ਸੀ: ਹੁਣੇ ਇਕ ਰਾਹ, ਤੇ ਸਮਝ ਨਾਲ ਨਾਲ।
+- read | “ਪਹਿਲਾਂ ਸਿੱਖ ਧਰਮ ਬਾਰੇ ਕੁਝ ਪੜ੍ਹ ਲੈ, ਤਾਂ ਜੋ ਪਤਾ ਹੋਵੇ ਕਿ ਕੀ ਸੁਣ ਰਿਹਾ ਏਂ।” | ਸਮਝਣ ਦੀ ਚਾਹ ਵਿਚ ਅਦਬ ਝਲਕਦਾ ਏ। ਪਰ ਇਹ ਉਹੀ ਦਾਖ਼ਲਾ-ਇਮਤਿਹਾਨ ਏ ਜਿਹੜਾ ਤੁਸੀਂ ਤਕਰੀਬਨ ਆਪਣੇ ’ਤੇ ਲਾ ਲਿਆ ਸੀ।
 `),
     adult:story(`
 # Two in the morning
@@ -204,15 +204,15 @@ read Guru Arjan Dev Ji wrote this shabad in Siree Raag, just after one that says
 - loop | Play paath on the speaker all night, so not a single hour is wasted. | Listening can be a real companion on the road. Played to make the hours “count”, though, it becomes a quota, and the Guru’s pleasure isn’t measured in hours of audio.
 + junction | As each town sign goes by in the dark, bring Waheguru to mind. | It’s small, and some signs will slip by. But it’s the Guru remembered in the hours you actually live, not saved up for Sunday or measured out.
 ? sunday | Your Sunday off comes round. You’ve had five hours’ sleep. Rupinder from the gurdwara texts: “Diwan at ten, langar after. Coming?” | What will you do?
-- guilt | Go at ten however shattered you are. Miss another one and you’ll lose your place there. | You love that sangat and don’t want to drift. But you’d be going out of fear of losing a place, and the shabad gives a place even to the one who has none.
 - enough | Sleep in. You remembered Waheguru in the cab all week, so you’ve done your bit. | Rest is real, and the week did count. But now the cab is standing in for the sangat, and remembrance has become a tally that covers Sunday.
 + late | Sleep till eleven, then go for the last of the kirtan and stay for langar. | You’ll miss the start, and someone may notice. But rest and sangat both have their place, and the Name that rode with you all week is the same one sung there.
+- guilt | Go at ten however shattered you are. Miss another one and you’ll lose your place there. | You love that sangat and don’t want to drift. But you’d be going out of fear of losing a place, and the shabad gives a place even to the one who has none.
 take The road isn’t time away from the Guru. The Name can be with every breath and bite out here, and the sangat is still mine to come home to.
 today Next time you eat alone, in a lay-by, at a desk or by the kitchen counter, let the first bite be a remembrance rather than a duty.
 @ hip | Your friend Sukhwinder has had a hip operation and can’t leave her flat for six weeks. She used to run the gurdwara’s Wednesday langar. On the phone she says, “Six weeks of nothing. No seva, no sangat. I’m no use to anyone, least of all the Guru.” | What do you do?
++ bring | Tell her the Guru hasn’t gone anywhere, and bring her the Wednesday kirtan on your phone. | It won’t get her back to the kitchen any sooner. But the Name can be with her breath on the sofa, and for a while the sangat can come to her.
 - cover | Promise to run her Wednesday langar while she’s away. Nobody is taking her place. | It’s generous, and it protects what she built. But it treats her place with the Guru like a slot on a duty list that someone else could fill.
 - useful | Suggest she does the gurdwara accounts from the sofa, so she’s still doing seva for the Guru. | It keeps her involved, and she may enjoy it. But it answers “I’m no use” by finding her a use, as if her place with the Guru depended on being useful.
-+ bring | Tell her the Guru hasn’t gone anywhere, and bring her the Wednesday kirtan on your phone. | It won’t get her back to the kitchen any sooner. But the Name can be with her breath on the sofa, and for a while the sangat can come to her.
 `,`
 # रात के दो बजे
 scene आप लंबी दूरी का ट्रक चलाती हैं: दिन में बारह घंटे, हफ़्ते में पाँच दिन, ज़्यादातर अकेले। इतवार की सुबह का गुरुद्वारा पूरे हफ़्ते को थामे रखता था। अब शेड्यूल इजाज़त दे तो महीने में एक बार पहुँच पाती हैं। रात के दो बजे हैं। आपका ट्रक हाईवे किनारे खड़ा है, ब्रेक चल रहा है, आप डिब्बे से ठंडे राजमा खा रही हैं, और रिफ़्लेक्टर वाली जैकेट अब भी पहनी हुई है। फ़ोन पर पिछले इतवार के दीवान की एक क्लिप है, जो आपसे छूट गया था। आप सोचती हैं, “हफ़्ते के साठ घंटे, और उनमें से एक भी गिनती में नहीं।”
@@ -226,15 +226,15 @@ read गुरु अर्जन देव जी ने ये शबद स�
 - loop | पूरी रात स्पीकर पर पाठ चलाएँ, ताकि एक भी घंटा बेकार न जाए। | सड़क पर सुनना सच में अच्छा साथ हो सकता है। पर घंटों को ‘गिनती में लाने’ के लिए चलाया जाए, तो ये एक कोटा बन जाता है, और गुरु की प्रसन्नता ऑडियो के घंटों से नहीं नापी जाती।
 + junction | जब भी अँधेरे में किसी शहर का बोर्ड गुज़रे, वाहेगुरु को याद कर लें। | ये छोटी-सी बात है, और कुछ बोर्ड छूट भी जाएँगे। पर ये उन्हीं घंटों में गुरु की याद है जो आप सच में जी रही हैं, न इतवार के लिए बचाई गई, न नाप-तोलकर।
 ? sunday | आपकी इतवार की छुट्टी आती है। नींद सिर्फ़ पाँच घंटे की हुई है। गुरुद्वारे से रुपिंदर का मैसेज आता है: “दस बजे दीवान, फिर लंगर। आ रही हो?” | आप क्या करेंगी?
-- guilt | कितनी भी थकी हों, दस बजे पहुँचें। एक बार और छूटा तो वहाँ आपकी जगह नहीं रहेगी। | आपको उस संगत से प्यार है और आप दूर नहीं होना चाहतीं। पर आप जगह खो देने के डर से जा रही होंगी, और शबद तो उसे भी जगह देता है जिसकी कोई जगह नहीं।
 - enough | देर तक सोएँ। पूरे हफ़्ते ट्रक में वाहेगुरु को याद किया, आपका हिस्सा हो गया। | आराम ज़रूरी है, और वो हफ़्ता सच में गिनती में था। पर अब ट्रक संगत की जगह ले रहा है, और याद एक हिसाब बन गई है जो इतवार की भरपाई करता है।
 + late | ग्यारह बजे तक सोएँ, फिर आख़िरी कीर्तन के लिए जाएँ और लंगर में रुकें। | शुरुआत छूट जाएगी, और शायद कोई ग़ौर भी करे। पर आराम और संगत, दोनों की अपनी जगह है, और जो नाम पूरे हफ़्ते आपके साथ सफ़र में था, वही वहाँ गाया जा रहा है।
+- guilt | कितनी भी थकी हों, दस बजे पहुँचें। एक बार और छूटा तो वहाँ आपकी जगह नहीं रहेगी। | आपको उस संगत से प्यार है और आप दूर नहीं होना चाहतीं। पर आप जगह खो देने के डर से जा रही होंगी, और शबद तो उसे भी जगह देता है जिसकी कोई जगह नहीं।
 take सड़क गुरु से दूर का वक़्त नहीं। यहाँ भी नाम हर साँस और हर कौर के साथ रह सकता है, और संगत अब भी वो घर है जहाँ मैं लौट सकती हूँ।
 today अगली बार जब अकेले खाएँ, हाईवे किनारे, डेस्क पर या रसोई के काउंटर पर, तो पहला कौर याद बनकर आए, फ़र्ज़ बनकर नहीं।
 @ hip | आपकी सहेली सुखविंदर के कूल्हे का ऑपरेशन हुआ है और वो छह हफ़्ते फ़्लैट से बाहर नहीं निकल सकतीं। वो गुरुद्वारे का बुधवार वाला लंगर संभालती थीं। फ़ोन पर कहती हैं, “छह हफ़्ते, कुछ नहीं। न सेवा, न संगत। मैं किसी काम की नहीं, गुरु के तो बिलकुल नहीं।” | आप क्या करेंगी?
++ bring | उनसे कहें कि गुरु कहीं नहीं गए, और बुधवार का कीर्तन फ़ोन पर उनके पास ले जाएँ। | इससे वो रसोई में जल्दी नहीं लौटेंगी। पर नाम सोफ़े पर भी उनकी साँस के साथ रह सकता है, और कुछ समय के लिए संगत उनके पास आ सकती है।
 - cover | वादा करें कि उनके लौटने तक बुधवार का लंगर आप चलाएँगी। उनकी जगह कोई नहीं लेगा। | ये उदारता है, और उनकी बनाई चीज़ को बचाती है। पर इससे गुरु के साथ उनकी जगह किसी ड्यूटी लिस्ट की ख़ाली जगह जैसी लगती है, जिसे कोई और भर सकता है।
 - useful | सुझाएँ कि वो सोफ़े से ही गुरुद्वारे का हिसाब-किताब संभाल लें, ताकि गुरु की सेवा चलती रहे। | इससे वो जुड़ी रहेंगी, और शायद उन्हें अच्छा भी लगे। पर ‘मैं किसी काम की नहीं’ का जवाब आप उन्हें कोई काम ढूँढकर दे रही हैं, जैसे गुरु के साथ उनकी जगह काम आने पर टिकी हो।
-+ bring | उनसे कहें कि गुरु कहीं नहीं गए, और बुधवार का कीर्तन फ़ोन पर उनके पास ले जाएँ। | इससे वो रसोई में जल्दी नहीं लौटेंगी। पर नाम सोफ़े पर भी उनकी साँस के साथ रह सकता है, और कुछ समय के लिए संगत उनके पास आ सकती है।
 `,`
 # ਰਾਤ ਦੇ ਦੋ ਵਜੇ
 scene ਤੁਸੀਂ ਲੰਮੇ ਰੂਟ ’ਤੇ ਟਰੱਕ ਚਲਾਉਂਦੇ ਹੋ: ਦਿਨ ਦੇ ਬਾਰਾਂ ਘੰਟੇ, ਹਫ਼ਤੇ ਦੇ ਪੰਜ ਦਿਨ, ਬਹੁਤਾ ਕੱਲਿਆਂ। ਐਤਵਾਰ ਸਵੇਰ ਦਾ ਗੁਰਦੁਆਰਾ ਸਾਰੇ ਹਫ਼ਤੇ ਨੂੰ ਬੰਨ੍ਹ ਕੇ ਰੱਖਦਾ ਸੀ। ਹੁਣ ਸ਼ਡਿਊਲ ਇਜਾਜ਼ਤ ਦੇਵੇ ਤਾਂ ਮਹੀਨੇ ਵਿਚ ਇਕ ਵਾਰ ਪਹੁੰਚਦੇ ਹੋ। ਰਾਤ ਦੇ ਦੋ ਵੱਜੇ ਨੇ। ਤੁਹਾਡਾ ਟਰੱਕ ਹਾਈਵੇ ਦੇ ਕੰਢੇ ਖੜ੍ਹਾ ਏ, ਬਰੇਕ ਚੱਲ ਰਹੀ ਏ, ਤੁਸੀਂ ਡੱਬੇ ’ਚੋਂ ਠੰਢੇ ਰਾਜਮਾਂਹ ਖਾ ਰਹੇ ਹੋ, ਤੇ ਰਿਫ਼ਲੈਕਟਰ ਵਾਲੀ ਜੈਕਟ ਅਜੇ ਵੀ ਪਾਈ ਹੋਈ ਏ। ਫ਼ੋਨ ’ਤੇ ਪਿਛਲੇ ਐਤਵਾਰ ਦੇ ਦੀਵਾਨ ਦੀ ਇਕ ਕਲਿੱਪ ਏ, ਜਿਹੜਾ ਤੁਹਾਥੋਂ ਖੁੰਝ ਗਿਆ ਸੀ। ਤੁਸੀਂ ਸੋਚਦੇ ਹੋ, “ਹਫ਼ਤੇ ਦੇ ਸੱਠ ਘੰਟੇ, ਤੇ ਇਕ ਵੀ ਗਿਣਤੀ ਵਿਚ ਨਹੀਂ।”
@@ -248,15 +248,15 @@ read ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਇਹ ਸ਼ਬਦ ਸ�
 - loop | ਸਾਰੀ ਰਾਤ ਸਪੀਕਰ ’ਤੇ ਪਾਠ ਲਾਈ ਰੱਖੋ, ਤਾਂ ਜੋ ਇਕ ਵੀ ਘੰਟਾ ਅਜਾਈਂ ਨਾ ਜਾਵੇ। | ਸੜਕ ’ਤੇ ਸੁਣਨਾ ਸੱਚੀਂ ਵਧੀਆ ਸਾਥ ਹੋ ਸਕਦਾ ਏ। ਪਰ ਜੇ ਘੰਟਿਆਂ ਨੂੰ ‘ਗਿਣਤੀ ’ਚ ਲਿਆਉਣ’ ਲਈ ਲਾਇਆ ਜਾਵੇ, ਤਾਂ ਇਹ ਇਕ ਕੋਟਾ ਬਣ ਜਾਂਦਾ ਏ, ਤੇ ਗੁਰੂ ਦਾ ਤੁੱਠਣਾ ਆਡੀਓ ਦੇ ਘੰਟਿਆਂ ਨਾਲ ਨਹੀਂ ਮਿਣਿਆ ਜਾਂਦਾ।
 + junction | ਜਦੋਂ ਵੀ ਹਨੇਰੇ ਵਿਚ ਕਿਸੇ ਸ਼ਹਿਰ ਦਾ ਬੋਰਡ ਲੰਘੇ, ਵਾਹਿਗੁਰੂ ਨੂੰ ਚੇਤੇ ਕਰ ਲਓ। | ਇਹ ਨਿੱਕੀ ਜਿਹੀ ਗੱਲ ਏ, ਤੇ ਕੁਝ ਬੋਰਡ ਲੰਘ ਵੀ ਜਾਣੇ ਨੇ। ਪਰ ਇਹ ਉਹਨਾਂ ਈ ਘੰਟਿਆਂ ਵਿਚ ਗੁਰੂ ਦੀ ਯਾਦ ਏ ਜਿਹੜੇ ਤੁਸੀਂ ਸੱਚੀਂ ਜੀਅ ਰਹੇ ਹੋ, ਨਾ ਐਤਵਾਰ ਲਈ ਸਾਂਭੀ ਹੋਈ, ਨਾ ਮਿਣ-ਤੋਲ ਕੇ।
 ? sunday | ਤੁਹਾਡੀ ਐਤਵਾਰ ਦੀ ਛੁੱਟੀ ਆਉਂਦੀ ਏ। ਨੀਂਦ ਬਸ ਪੰਜ ਘੰਟਿਆਂ ਦੀ ਹੋਈ ਏ। ਗੁਰਦੁਆਰੇ ਤੋਂ ਰੁਪਿੰਦਰ ਦਾ ਮੈਸੇਜ ਆਉਂਦਾ ਏ: “ਦਸ ਵਜੇ ਦੀਵਾਨ, ਫੇਰ ਲੰਗਰ। ਆ ਰਹੀ ਏਂ?” | ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ?
-- guilt | ਜਿੰਨੇ ਮਰਜ਼ੀ ਥੱਕੇ ਹੋਵੋ, ਦਸ ਵਜੇ ਪਹੁੰਚੋ। ਇਕ ਵਾਰ ਹੋਰ ਖੁੰਝਿਆ ਤਾਂ ਉੱਥੇ ਤੁਹਾਡੀ ਥਾਂ ਨਹੀਂ ਰਹਿਣੀ। | ਤੁਹਾਨੂੰ ਉਸ ਸੰਗਤ ਨਾਲ ਪਿਆਰ ਏ ਤੇ ਤੁਸੀਂ ਦੂਰ ਨਹੀਂ ਹੋਣਾ ਚਾਹੁੰਦੇ। ਪਰ ਤੁਸੀਂ ਥਾਂ ਗੁਆਉਣ ਦੇ ਡਰ ਨਾਲ ਜਾ ਰਹੇ ਹੋਵੋਗੇ, ਤੇ ਸ਼ਬਦ ਤਾਂ ਨਿਥਾਵੇਂ ਨੂੰ ਵੀ ਥਾਂ ਦਿੰਦਾ ਏ।
 - enough | ਦੇਰ ਤਕ ਸੌਂਵੋ। ਸਾਰਾ ਹਫ਼ਤਾ ਟਰੱਕ ਵਿਚ ਵਾਹਿਗੁਰੂ ਨੂੰ ਚੇਤੇ ਕੀਤਾ, ਤੁਹਾਡਾ ਹਿੱਸਾ ਪੂਰਾ ਹੋ ਗਿਆ। | ਆਰਾਮ ਜ਼ਰੂਰੀ ਏ, ਤੇ ਉਹ ਹਫ਼ਤਾ ਸੱਚੀਂ ਗਿਣਤੀ ਵਿਚ ਸੀ। ਪਰ ਹੁਣ ਟਰੱਕ ਸੰਗਤ ਦੀ ਥਾਂ ਲੈ ਰਿਹਾ ਏ, ਤੇ ਯਾਦ ਇਕ ਹਿਸਾਬ ਬਣ ਗਈ ਏ ਜਿਹੜਾ ਐਤਵਾਰ ਦੀ ਕਸਰ ਪੂਰੀ ਕਰਦਾ ਏ।
 + late | ਗਿਆਰਾਂ ਵਜੇ ਤਕ ਸੌਂਵੋ, ਫੇਰ ਆਖ਼ਰੀ ਕੀਰਤਨ ਲਈ ਜਾਓ ਤੇ ਲੰਗਰ ਲਈ ਰੁਕੋ। | ਸ਼ੁਰੂਆਤ ਖੁੰਝ ਜਾਣੀ ਏ, ਤੇ ਸ਼ਾਇਦ ਕੋਈ ਗ਼ੌਰ ਵੀ ਕਰੇ। ਪਰ ਆਰਾਮ ਤੇ ਸੰਗਤ, ਦੋਵਾਂ ਦੀ ਆਪਣੀ ਥਾਂ ਏ, ਤੇ ਜਿਹੜਾ ਨਾਮ ਸਾਰਾ ਹਫ਼ਤਾ ਤੁਹਾਡੇ ਨਾਲ ਸਫ਼ਰ ਕਰਦਾ ਰਿਹਾ, ਉਹੀ ਉੱਥੇ ਗਾਇਆ ਜਾ ਰਿਹਾ ਏ।
+- guilt | ਜਿੰਨੇ ਮਰਜ਼ੀ ਥੱਕੇ ਹੋਵੋ, ਦਸ ਵਜੇ ਪਹੁੰਚੋ। ਇਕ ਵਾਰ ਹੋਰ ਖੁੰਝਿਆ ਤਾਂ ਉੱਥੇ ਤੁਹਾਡੀ ਥਾਂ ਨਹੀਂ ਰਹਿਣੀ। | ਤੁਹਾਨੂੰ ਉਸ ਸੰਗਤ ਨਾਲ ਪਿਆਰ ਏ ਤੇ ਤੁਸੀਂ ਦੂਰ ਨਹੀਂ ਹੋਣਾ ਚਾਹੁੰਦੇ। ਪਰ ਤੁਸੀਂ ਥਾਂ ਗੁਆਉਣ ਦੇ ਡਰ ਨਾਲ ਜਾ ਰਹੇ ਹੋਵੋਗੇ, ਤੇ ਸ਼ਬਦ ਤਾਂ ਨਿਥਾਵੇਂ ਨੂੰ ਵੀ ਥਾਂ ਦਿੰਦਾ ਏ।
 take ਸੜਕ ਗੁਰੂ ਤੋਂ ਦੂਰ ਦਾ ਵੇਲਾ ਨਹੀਂ। ਇੱਥੇ ਵੀ ਨਾਮ ਹਰ ਸਾਹ ਤੇ ਹਰ ਗਰਾਹੀ ਨਾਲ ਰਹਿ ਸਕਦਾ ਏ, ਤੇ ਸੰਗਤ ਅਜੇ ਵੀ ਉਹ ਘਰ ਏ ਜਿੱਥੇ ਮੈਂ ਮੁੜ ਸਕਦੀ ਹਾਂ।
 today ਅਗਲੀ ਵਾਰ ਜਦੋਂ ਕੱਲਿਆਂ ਖਾਓ, ਹਾਈਵੇ ਕੰਢੇ, ਡੈਸਕ ’ਤੇ ਜਾਂ ਰਸੋਈ ਦੇ ਕਾਊਂਟਰ ’ਤੇ, ਤਾਂ ਪਹਿਲੀ ਗਰਾਹੀ ਯਾਦ ਬਣ ਕੇ ਆਵੇ, ਫ਼ਰਜ਼ ਬਣ ਕੇ ਨਹੀਂ।
 @ hip | ਤੁਹਾਡੀ ਸਹੇਲੀ ਸੁਖਵਿੰਦਰ ਦੇ ਚੂਲੇ ਦਾ ਆਪਰੇਸ਼ਨ ਹੋਇਆ ਏ ਤੇ ਉਹ ਛੇ ਹਫ਼ਤੇ ਫ਼ਲੈਟ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਨਿਕਲ ਸਕਦੀ। ਉਹ ਗੁਰਦੁਆਰੇ ਦਾ ਬੁੱਧਵਾਰ ਵਾਲਾ ਲੰਗਰ ਸਾਂਭਦੀ ਸੀ। ਫ਼ੋਨ ’ਤੇ ਆਖਦੀ ਏ, “ਛੇ ਹਫ਼ਤੇ, ਕੁਝ ਵੀ ਨਹੀਂ। ਨਾ ਸੇਵਾ, ਨਾ ਸੰਗਤ। ਮੈਂ ਕਿਸੇ ਕੰਮ ਦੀ ਨਹੀਂ, ਗੁਰੂ ਦੇ ਤਾਂ ਬਿਲਕੁਲ ਨਹੀਂ।” | ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ?
++ bring | ਉਹਨੂੰ ਆਖੋ ਕਿ ਗੁਰੂ ਕਿਤੇ ਨਹੀਂ ਗਏ, ਤੇ ਬੁੱਧਵਾਰ ਦਾ ਕੀਰਤਨ ਫ਼ੋਨ ’ਤੇ ਉਹਦੇ ਕੋਲ ਲੈ ਜਾਓ। | ਇਸ ਨਾਲ ਉਹ ਛੇਤੀ ਰਸੋਈ ਵਿਚ ਨਹੀਂ ਪਹੁੰਚ ਜਾਣੀ। ਪਰ ਨਾਮ ਸੋਫ਼ੇ ’ਤੇ ਵੀ ਉਹਦੇ ਸਾਹਾਂ ਨਾਲ ਰਹਿ ਸਕਦਾ ਏ, ਤੇ ਕੁਝ ਚਿਰ ਲਈ ਸੰਗਤ ਉਹਦੇ ਕੋਲ ਆ ਸਕਦੀ ਏ।
 - cover | ਵਾਅਦਾ ਕਰੋ ਕਿ ਉਹਦੇ ਮੁੜਨ ਤਕ ਬੁੱਧਵਾਰ ਦਾ ਲੰਗਰ ਤੁਸੀਂ ਚਲਾਓਗੇ। ਉਹਦੀ ਥਾਂ ਕੋਈ ਨਹੀਂ ਲਊ। | ਇਹ ਖੁੱਲ੍ਹਦਿਲੀ ਏ, ਤੇ ਉਹਦੀ ਬਣਾਈ ਚੀਜ਼ ਨੂੰ ਬਚਾਉਂਦੀ ਏ। ਪਰ ਇੰਜ ਗੁਰੂ ਨਾਲ ਉਹਦੀ ਥਾਂ ਕਿਸੇ ਡਿਊਟੀ ਲਿਸਟ ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਵਰਗੀ ਲੱਗਦੀ ਏ, ਜਿਹਨੂੰ ਕੋਈ ਹੋਰ ਭਰ ਸਕਦਾ ਏ।
 - useful | ਸੁਝਾਓ ਕਿ ਉਹ ਸੋਫ਼ੇ ਤੋਂ ਈ ਗੁਰਦੁਆਰੇ ਦਾ ਹਿਸਾਬ-ਕਿਤਾਬ ਸਾਂਭ ਲਵੇ, ਤਾਂ ਜੋ ਗੁਰੂ ਦੀ ਸੇਵਾ ਚੱਲਦੀ ਰਹੇ। | ਇਸ ਨਾਲ ਉਹ ਜੁੜੀ ਰਹੂ, ਤੇ ਸ਼ਾਇਦ ਉਹਨੂੰ ਚੰਗਾ ਵੀ ਲੱਗੇ। ਪਰ ‘ਮੈਂ ਕਿਸੇ ਕੰਮ ਦੀ ਨਹੀਂ’ ਦਾ ਜਵਾਬ ਤੁਸੀਂ ਉਹਨੂੰ ਕੋਈ ਕੰਮ ਲੱਭ ਕੇ ਦੇ ਰਹੇ ਹੋ, ਜਿਵੇਂ ਗੁਰੂ ਨਾਲ ਉਹਦੀ ਥਾਂ ਕੰਮ ਆਉਣ ’ਤੇ ਟਿਕੀ ਹੋਵੇ।
-+ bring | ਉਹਨੂੰ ਆਖੋ ਕਿ ਗੁਰੂ ਕਿਤੇ ਨਹੀਂ ਗਏ, ਤੇ ਬੁੱਧਵਾਰ ਦਾ ਕੀਰਤਨ ਫ਼ੋਨ ’ਤੇ ਉਹਦੇ ਕੋਲ ਲੈ ਜਾਓ। | ਇਸ ਨਾਲ ਉਹ ਛੇਤੀ ਰਸੋਈ ਵਿਚ ਨਹੀਂ ਪਹੁੰਚ ਜਾਣੀ। ਪਰ ਨਾਮ ਸੋਫ਼ੇ ’ਤੇ ਵੀ ਉਹਦੇ ਸਾਹਾਂ ਨਾਲ ਰਹਿ ਸਕਦਾ ਏ, ਤੇ ਕੁਝ ਚਿਰ ਲਈ ਸੰਗਤ ਉਹਦੇ ਕੋਲ ਆ ਸਕਦੀ ਏ।
 `),
   },
 };

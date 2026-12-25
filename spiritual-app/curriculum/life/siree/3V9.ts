@@ -79,7 +79,7 @@ today ਅਗਲੀ ਵਾਰ ਜਦੋਂ ਕੋਈ ਹੋਰ ਚੁਣਿਆ �
 - win | “ਰੋਜ਼ ਦੀ ਰੋਜ਼ ਉਹਨੂੰ ਟ੍ਰੇਨਿੰਗ ਦੇ, ਅਗਲੇ ਸਾਲ ਉਹ ਪੱਕਾ ਜਿੱਤੂ।” | ਬਰੂਨੋ ਨੂੰ ਜਿੱਤਦਾ ਵੇਖਣਾ ਚਾਹੁਣਾ ਪਿਆਰੀ ਗੱਲ ਏ। ਪਰ ਰਿਬਨ ਦਾ ਵਾਅਦਾ ਕੋਈ ਨਹੀਂ ਕਰ ਸਕਦਾ, ਤੇ ਇਹਦੇ ’ਚ ਵੀ ਇਹੋ ਲੁਕਿਆ ਏ ਕਿ ਬਰੂਨੋ ਤਾਂ ਈ ਕੁਝ ਏ ਜੇ ਉਹ ਜਿੱਤੇ।
 `),
     teen:story(`
-# 1338
+# Rating 1338
 scene Since the summer you’ve played rapid chess on your phone every night. Your rating climbed to 1500, and you put it in your bio. This week you’ve lost eleven games in a row, and the number now says 1338. It’s 12:40 a.m. Your maths mock is at nine. Your thumb is on New game.
 ? thumb | What do you do?
 - delete | Delete the app tonight. Ratings are pointless, just numbers. | Stopping tonight is wise. But 1338 isn’t pointless: it tells you something true about how you’ve been playing, and deleting it only stops you hearing it.
@@ -101,7 +101,7 @@ today Before you check a number today, whether a rating, a mark or likes, ask yo
 - eight | Type “8” for Mateo so at least he gets a kind number. | You want Mateo spared a low score, and that’s kind. But any number still treats him as something to be priced.
 - pass | Pass the phone on without typing anything. It isn’t your list. | Staying out keeps your hands clean. But the list carries on down the coach, and nobody says it isn’t okay.
 `,`
-# 1338
+# रेटिंग 1338
 scene गर्मियों से तुम हर रात फ़ोन पर रैपिड चेस खेल रहे हो। तुम्हारी रेटिंग 1500 तक पहुँची, और तुमने उसे अपने बायो में लिख दिया। इस हफ़्ते तुम लगातार ग्यारह गेम हारे हो, और अब नंबर 1338 दिखा रहा है। रात के 12:40 बजे हैं। सुबह नौ बजे मैथ्स का मॉक है। तुम्हारा अँगूठा “नया गेम” पर है।
 ? thumb | तुम क्या करोगे?
 - delete | आज रात ऐप डिलीट कर दो। रेटिंग बेमतलब है, बस नंबर। | आज रुक जाना समझदारी है। पर 1338 बेमतलब नहीं: ये तुम्हारे हाल के खेल के बारे में कुछ सच बताता है, और डिलीट करने से बस उसे सुनना बंद होता है।
@@ -123,7 +123,7 @@ today आज कोई भी नंबर देखने से पहले, 
 - eight | मातेओ के आगे “8” लिख दो, ताकि कम से कम उसे अच्छा नंबर मिले। | तुम चाहते हो कि मातेओ को कम नंबर की चोट न लगे, और ये भली बात है। पर कोई भी नंबर उसे ऐसी चीज़ ही बनाता है जिसकी क़ीमत लगाई जाए।
 - pass | बिना कुछ लिखे फ़ोन अगली सीट पर बढ़ा दो। लिस्ट तुम्हारी नहीं है। | दूर रहने से तुम्हारे हाथ साफ़ रहते हैं। पर लिस्ट बस में आगे चलती रहती है, और कोई नहीं कहता कि ये ठीक नहीं।
 `,`
-# 1338
+# ਰੇਟਿੰਗ 1338
 scene ਗਰਮੀਆਂ ਤੋਂ ਤੂੰ ਹਰ ਰਾਤ ਫ਼ੋਨ ’ਤੇ ਰੈਪਿਡ ਚੈੱਸ ਖੇਡ ਰਿਹਾ ਏਂ। ਤੇਰੀ ਰੇਟਿੰਗ 1500 ਤੱਕ ਪਹੁੰਚੀ, ਤੇ ਤੂੰ ਉਹ ਆਪਣੇ ਬਾਇਓ ’ਚ ਲਿਖ ਦਿੱਤੀ। ਇਸ ਹਫ਼ਤੇ ਤੂੰ ਲਗਾਤਾਰ ਗਿਆਰਾਂ ਗੇਮਾਂ ਹਾਰਿਆ ਏਂ, ਤੇ ਹੁਣ ਨੰਬਰ 1338 ਵਿਖਾ ਰਿਹਾ ਏ। ਰਾਤ ਦੇ 12:40 ਵੱਜੇ ਨੇ। ਸਵੇਰੇ ਨੌਂ ਵਜੇ ਮੈਥਸ ਦਾ ਮੌਕ ਏ। ਤੇਰਾ ਅੰਗੂਠਾ “ਨਵੀਂ ਗੇਮ” ’ਤੇ ਏ।
 ? thumb | ਤੂੰ ਕੀ ਕਰੇਂਗਾ?
 - delete | ਅੱਜ ਰਾਤ ਐਪ ਡਿਲੀਟ ਕਰ ਦੇ। ਰੇਟਿੰਗ ਬੇਮਤਲਬ ਏ, ਬੱਸ ਨੰਬਰ। | ਅੱਜ ਰੁਕ ਜਾਣਾ ਸਿਆਣਪ ਏ। ਪਰ 1338 ਬੇਮਤਲਬ ਨਹੀਂ: ਇਹ ਤੇਰੀ ਹਾਲੀਆ ਖੇਡ ਬਾਰੇ ਕੁਝ ਸੱਚ ਦੱਸਦਾ ਏ, ਤੇ ਡਿਲੀਟ ਕਰਨ ਨਾਲ ਬੱਸ ਉਹਨੂੰ ਸੁਣਨਾ ਬੰਦ ਹੁੰਦਾ ਏ।
