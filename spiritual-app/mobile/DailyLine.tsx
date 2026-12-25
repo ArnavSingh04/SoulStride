@@ -43,19 +43,19 @@ export function DailyLine({s,now,readToday}:Props){
       </Pressable>
     </View>
     <View testID="today-passage" accessible accessibilityRole="text" accessibilityLabel={spoken} style={{gap:5}}>
-      {fallback&&<T size={13} color={p.soft}>{fallback}</T>}
-      {lead.kind==='meaning'&&<T heavy size={13} color={p.soft}>{note}</T>}
+      {fallback&&<T size={14} color={p.soft}>{fallback}</T>}
+      {lead.kind==='meaning'&&<T heavy size={14} color={p.soft}>{note}</T>}
       <T size={lead.size} linespace={s.gap}>{lead.text}</T>
-      {lead.kind==='translation'&&lead.attribution&&<T size={13} color={p.soft}>{lead.attribution}</T>}
+      {lead.kind==='translation'&&lead.attribution&&<T size={14} color={p.soft}>{lead.attribution}</T>}
       {meaning&&<T size={s.companion} color={p.soft}>{note+' · '+meaning}</T>}
-      <T size={13} heavy color={p.soft}>{credit}</T>
+      <T size={14} heavy color={p.soft}>{credit}</T>
     </View>
     {expanded&&<View testID="today-reflection" style={{marginTop:10,gap:9}}>
       <T size={s.companion} live>{reflection}</T>
       {extra.map(item=><View key={item.kind} style={{gap:3}}>
-        <T size={13} color={p.soft} heavy>{type[item.kind]}</T>
+        <T size={14} color={p.soft} heavy>{type[item.kind]}</T>
         <T size={item.size} linespace={s.gap}>{item.text}</T>
-        {item.attribution&&<T size={13} color={p.soft}>{item.attribution}</T>}
+        {item.attribution&&<T size={14} color={p.soft}>{item.attribution}</T>}
       </View>)}
     </View>}
     <Pressable testID="today-context" accessibilityRole="button" accessibilityLabel={label+' · '+credit}

@@ -1,5 +1,6 @@
 import React,{useCallback,useEffect,useReducer,useRef,useState} from 'react';
 import {AccessibilityInfo,ActivityIndicator,AppState,View,useWindowDimensions} from 'react-native';
+import {activateKeepAwakeAsync,deactivateKeepAwake} from 'expo-keep-awake';
 import {corpus,sourceSections} from '../../sources';
 import {getAng,lineById} from '../../sources/reader';
 import {ensureAng} from '../../sources/pages';
@@ -75,10 +76,32 @@ function useAnchor(s:State,save:Props['save'],start:Target,temporary=false){
   },[flush]);
   return {current,visible:current.current,move,flush,cancel,completed};
 }
+// Someone following a paath at the Gurdwara may not touch the phone for a
+// while. Keep the screen on for ten minutes after the last scroll, then let
+// Android's own timeout apply again.
+const awake=10*60000;
+function useWake(){
+  const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
+  const on=useRef(false);
+  const release=useCallback(()=>{
+    if(timer.current)clearTimeout(timer.current);
+    timer.current=undefined;
+    if(on.current){on.current=false;deactivateKeepAwake('reader').catch(()=>{})}
+  },[]);
+  const wake=useCallback(()=>{
+    if(!on.current){on.current=true;activateKeepAwakeAsync('reader').catch(()=>{on.current=false})}
+    if(timer.current)clearTimeout(timer.current);
+    timer.current=setTimeout(release,awake);
+  },[release]);
+  useEffect(()=>{wake();return release},[wake,release]);
+  return wake;
+}
 function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{select:(target:Target)=>void;highlight:boolean}){
   const {t,p,lang,back}=useUI();
   const {width,fontScale}=useWindowDimensions();
-  const {current,visible,move,flush,cancel,completed}=useAnchor(s,save,at,temporary);
+  const {current,visible,move:anchor,flush,cancel,completed}=useAnchor(s,save,at,temporary);
+  const wake=useWake();
+  const move=useCallback((next:Target)=>{wake();anchor(next)},[wake,anchor]);
   const [search,find]=useState(false);
   const [detail,show]=useState<ReadRow>();
   const [feedback,warn]=useState(false);
@@ -139,7 +162,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
       <View style={{flex:1,paddingLeft:1}} accessible accessibilityRole="header"
         accessibilityLabel={[title,location].filter(Boolean).join('. ')}>
         <T heavy size={tight?14:16}>{tight&&prayer?here:title}</T>
-        {(!tight||info?.fallback)&&!!location&&<T size={13} color={p.soft}>{location}</T>}
+        {(!tight||info?.fallback)&&!!location&&<T size={14} color={p.soft}>{location}</T>}
       </View>
       <Tool id="layers" label={options} onPress={()=>{flush();openAa()}}/>
       <Tool id="bookmark-current" icon={saved?'bookmark':'bookmark-outline'} chosen={saved} label={book} onPress={()=>void mark(current.current)}/>

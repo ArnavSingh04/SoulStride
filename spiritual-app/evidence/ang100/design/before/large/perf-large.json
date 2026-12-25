@@ -1,0 +1,29 @@
+{
+ "cold_ms": [
+  2152,
+  2697,
+  3020,
+  2521,
+  2665
+ ],
+ "cold_median_ms": 2665,
+ "warm_ms": [
+  265,
+  144,
+  156,
+  176,
+  279
+ ],
+ "warm_median_ms": 176,
+ "home_pss_kib": 110704,
+ "scroll": {
+  "frames": "381",
+  "janky": "241 (63.25%)",
+  "p50": "57ms",
+  "p90": "85ms",
+  "p95": "97ms",
+  "p99": "133ms"
+ },
+ "reader_pss_kib": 165033,
+ "apk_path_present": true
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Concept E · Path to dawn. The open page becomes the horizon and a
+       single path leads from the reader toward the rising sun. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D6"/><stop offset="1" stop-color="#94D6C6"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground">
+    <path d="M39 54 A15 15 0 0 1 69 54 Z" fill="url(#sun)"/>
+    <g stroke="#FFD866" stroke-width="3.4" stroke-linecap="round">
+      <path d="M54 30v5"/><path d="M37.6 36.4l3.4 3.6"/><path d="M70.4 36.4l-3.4 3.6"/>
+    </g>
+    <path d="M29 58.5c9.6-1.9 17.6.3 25 5 7.4-4.7 15.4-6.9 25-5" fill="none" stroke="#FFF4D6" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52.6 66.5c-3.6 3.4-6.8 6.2-5.6 9.6 1 2.8 3.4 4.6 2.6 7.9h12.8c1-4.6-4.4-7.4-5.2-10.2-.6-2.4 1.6-4.6 .9-7.3z" fill="url(#path)"/>
+  </g>
+</svg>

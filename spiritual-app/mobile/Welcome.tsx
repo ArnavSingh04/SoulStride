@@ -45,7 +45,7 @@ export function Welcome({s,save}:{s:State;save:Save}){
     </View>
     <ScrollView key={step} contentContainerStyle={{paddingHorizontal:20,paddingVertical:8,gap:compact&&step===2?7:10}}>
       {step===0?<React.Fragment>
-        <View style={{alignItems:'center'}}><Valley width={compact?120:170} night={p.on!=='#FFFFFF'}/></View>
+        <View style={{alignItems:'center'}}><Valley width={compact?120:170}/></View>
         <View style={{marginBottom:8,gap:6}}>
           <T heading size={23}>Choose your language</T>
           <T size={15} color={p.soft}>अपनी भाषा चुनें  ·  ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</T>
@@ -63,7 +63,7 @@ export function Welcome({s,save}:{s:State;save:Save}){
         {modes.map(m=><Row key={m} id={'comfort-'+m} label={names[m]} chosen={choice===m}
           right={m===choice?'radio-button-on':'ellipse-outline'} action={()=>select(m)}/>)}
         <View style={{borderRadius:15,padding:compact?11:14,backgroundColor:p.mint,gap:5}}>
-          <T size={13} color={p.action} heavy>{t('Japji Sahib · Opening','जपुजी साहिब · आरंभ','ਜਪੁਜੀ ਸਾਹਿਬ · ਆਰੰਭ')}</T>
+          <T size={14} color={p.action} heavy>{t('Japji Sahib · Opening','जपुजी साहिब · आरंभ','ਜਪੁਜੀ ਸਾਹਿਬ · ਆਰੰਭ')}</T>
           <Layers s={draft} line={lineById('jp.003')!}/>
         </View>
       </>}

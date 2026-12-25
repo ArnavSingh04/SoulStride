@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Concept A · Dawn over open pages. A refinement of the existing mark:
+       fewer, bolder rays and three page lines that survive 24 px. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground">
+    <path d="M39.5 53 A14.5 14.5 0 0 1 68.5 53 Z" fill="url(#sun)"/>
+    <g stroke="#FFD866" stroke-width="3.4" stroke-linecap="round">
+      <path d="M54 30.5v5"/><path d="M38.6 36.6l3.4 3.6"/><path d="M69.4 36.6l-3.4 3.6"/>
+      <path d="M32.5 50h4.6"/><path d="M75.5 50h-4.6"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 58.5c9-1.6 16.6.4 23 5 6.4-4.6 14-6.6 23-5" stroke="#FFF4D6" stroke-width="4.2"/>
+      <path d="M34.5 66.5c7.6-1.2 13.8.5 19.5 4.6 5.7-4.1 11.9-5.8 19.5-4.6" stroke="#CFEBDD" stroke-width="4"/>
+      <path d="M38.5 74.5c6-.9 11 .4 15.5 3.8 4.5-3.4 9.5-4.7 15.5-3.8" stroke="#94D6C6" stroke-width="3.8"/>
+    </g>
+  </g>
+</svg>

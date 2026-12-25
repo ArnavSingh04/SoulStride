@@ -3,5 +3,5 @@
     "target": "ES2023", "moduleResolution":"bundler","module":"esnext","strict":true,
     "noEmit":true,"resolveJsonModule":true,"skipLibCheck":true,"types":["node","aws-lambda"]
   },
-  "include":["*.ts","guide-v2/*.ts","test/*.ts","../shared/v1.ts"]
+  "include":["*.ts","guide-v2/*.ts","guide-v3/**/*.ts","test/*.ts","../shared/v1.ts"]
 }

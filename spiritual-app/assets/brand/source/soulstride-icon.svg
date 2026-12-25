@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- SoulStride launcher master · editable source.
+       Adaptive icon canvas 108 × 108 dp. #background is the back layer,
+       #foreground the front layer; every foreground shape sits inside the
+       66 dp safe circle so all launcher masks keep it whole. Rising sun on
+       an open page, with the single stream from the Learn path flowing
+       toward the reader. No scripture or sacred symbol is used.
+       Colours: deep teal #0E5650→#06332F, saffron #FFD866→#FFB547,
+       cream #FFF4D6, river mint #94D6C6. -->
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#0E5650"/><stop offset="1" stop-color="#06332F"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D6"/><stop offset="1" stop-color="#94D6C6"/></linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground" transform="translate(0 -5.6)">
+    <path id="sun-disc" d="M37 50 A17 17 0 0 1 71 50 Z" fill="url(#sun)"/>
+    <path id="page" d="M28.5 55.5c9.8-2 18 .2 25.5 5 7.5-4.8 15.7-7 25.5-5" fill="none" stroke="#FFF4D6" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="stream" d="M51.8 64.2c-7.4 3.2-8.2 7.2-1.2 9.2 8 2.3 12.6 4.6 5.6 8.6-3.2 1.8-8.6 3.2-13 4.2h17.4c6.4-1.8 11.2-4.4 11-8.8-.2-4.6-7.8-6.6-13.4-8.1-2.8-.8-2.8-2.4.8-3.6z" fill="url(#river)"/>
+  </g>
+</svg>

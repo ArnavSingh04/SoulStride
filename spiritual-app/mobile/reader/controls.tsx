@@ -35,7 +35,7 @@ export function Divider({inset=16}:{inset?:number}){
 export function Field(props:TextInputProps){
   const {p}=useUI();
   return <TextInput autoCorrect={false} autoCapitalize="none" returnKeyType="search" placeholderTextColor={p.soft}
-    style={{minHeight:50,color:p.ink,borderRadius:14,backgroundColor:p.card,borderColor:p.edge,borderWidth:1,fontSize:16,
+    style={{minHeight:50,color:p.ink,borderRadius:14,backgroundColor:p.card,borderColor:p.line,borderWidth:1,fontSize:16,
       paddingVertical:10,paddingHorizontal:13}} {...props}/>;
 }
 export function Sheet({children,title,close,back=false,expanded=false,footer}:{
@@ -46,7 +46,7 @@ export function Sheet({children,title,close,back=false,expanded=false,footer}:{
   const full=expanded||height/fontScale<490;
   return <Modal transparent visible onRequestClose={close} animationType="none" statusBarTranslucent navigationBarTranslucent>
     <SafeAreaProvider>
-      <View style={{flex:1,backgroundColor:'#041f2480',justifyContent:'flex-end'}}>
+      <View style={{flex:1,backgroundColor:p.scrim,justifyContent:'flex-end'}}>
         <Pressable accessible={false} style={StyleSheet.absoluteFill} onPress={close}/>
         <SafeAreaView edges={['top','left','right']} pointerEvents="box-none"
           style={{maxHeight:'100%',justifyContent:'flex-end',flex:full?1:undefined}}>

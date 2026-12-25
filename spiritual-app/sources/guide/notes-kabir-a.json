@@ -1,0 +1,1225 @@
+{
+  "edition": "ss-guide-notes-1",
+  "composition": "Saloks of Bhagat Kabir Ji",
+  "credit": "SoulStride provisional contextual notes, drafted with Claude Code against the pinned Gurmukhi and cross-checked with published readings; not scholarly or native-speaker reviewed",
+  "entries": [
+    {
+      "witness": "sg.1364.VMK2",
+      "from": "sg.1364.VMK2",
+      "to": "sg.1364.BNQ8",
+      "original": "ਕਬੀਰ ਮੇਰੀ ਸਿਮਰਨੀ ਰਸਨਾ ਊਪਰਿ ਰਾਮੁ ॥",
+      "reading": "Bhagat Kabir Ji opens his saloks by saying that his rosary is his own tongue, on which Ram, the all-pervading One, rests. He adds that devotees from the very beginning and through every age have found their peace and resting place in this same remembrance. The image moves devotion from counted beads to living speech: remembering Naam is itself the practice, and it is the shared refuge of all devotees across time.",
+      "concerns": "wanting a simple daily practice of remembrance, looking for inner peace, wondering whether beads or rituals are needed for prayer, seeking rest for a restless mind",
+      "cautions": "Does not mock or forbid the use of a rosary as such, and does not promise instant calm; its point is that remembrance must be inward and lived, not a mechanical technique.",
+      "tags": [
+        "naam",
+        "devotion",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.1364.FMWR",
+      "from": "sg.1364.XRZ8",
+      "to": "sg.1364.FMWR",
+      "original": "ਬਲਿਹਾਰੀ ਇਸ ਜਾਤਿ ਕਉ ਜਿਹ ਜਪਿਓ ਸਿਰਜਨਹਾਰੁ ॥੨॥",
+      "reading": "Bhagat Kabir Ji, a weaver by birth, notes that everyone laughs at his caste. Yet he declares himself a sacrifice to that very caste, because within it he has remembered the Creator. The salok turns social contempt upside down: worth is measured by remembrance of the Creator, not by birth, and no one's origin can bar them from the Name. A background others mock becomes a source of gratitude when it is the place where devotion happened.",
+      "concerns": "being mocked for one's background, caste discrimination, feeling looked down on for family origins, low self-worth because of social status, wanting dignity",
+      "cautions": "Does not glorify any caste or endorse caste hierarchy; it rejects birth as the measure of worth. It is not a license to mock the backgrounds of others in return.",
+      "tags": [
+        "caste",
+        "devotion",
+        "humility",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1364.FDPK",
+      "from": "sg.1364.Y8CG",
+      "to": "sg.1364.FDPK",
+      "original": "ਸਰਬ ਸੂਖ ਕੋ ਨਾਇਕੋ ਰਾਮ ਨਾਮ ਰਸੁ ਪੀਉ ॥੩॥",
+      "reading": "Bhagat Kabir Ji questions himself: why do you stagger, why let your soul sway this way and that? He answers that the Name of Ram is the master of every comfort, and urges drinking its essence. In self-reflection he points the unsteady mind away from shifting supports toward the savour of Naam, where steadiness is found.",
+      "concerns": "indecision, wavering faith, restlessness and worry, feeling unsteady, looking for lasting comfort",
+      "cautions": "Not a dismissal of real anxiety or a substitute for medical or practical help; it speaks to where steadiness ultimately rests, without promising that every difficulty disappears.",
+      "tags": [
+        "naam",
+        "self-reflection",
+        "fear",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.1364.W3Y2",
+      "from": "sg.1364.REMD",
+      "to": "sg.1364.W3Y2",
+      "original": "ਦੀਸਹਿ ਦਾਧੇ ਕਾਨ ਜਿਉ ਜਿਨੑ ਮਨਿ ਨਾਹੀ ਨਾਉ ॥੪॥",
+      "reading": "Bhagat Kabir Ji pictures earrings of gold set with rubies. On those whose minds hold no Name, he says, such ornaments look like burnt reeds. Outward glitter cannot cover an inner emptiness; the point is that adornment and wealth carry no beauty of their own when the mind is without Naam.",
+      "concerns": "focus on looks and jewellery, displaying status, feeling empty despite wealth, valuing appearance over inner life",
+      "cautions": "Does not condemn wearing jewellery or owning beautiful things, and is not a way to judge particular people by their appearance; it contrasts outer adornment with an inner life of Naam.",
+      "tags": [
+        "naam",
+        "wealth",
+        "maya",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1364.NMMF",
+      "from": "sg.1364.NMMF",
+      "to": "sg.1364.6YLD",
+      "original": "ਕਬੀਰ ਐਸਾ ਏਕੁ ਆਧੁ ਜੋ ਜੀਵਤ ਮਿਰਤਕੁ ਹੋਇ ॥",
+      "reading": "Bhagat Kabir Ji says rare is the one who is dead while still alive, meaning dead to ego and to the pull of worldly cravings. Such a person, having become fearless, sings the virtues of the Lord, and wherever Kabir looks he sees that One. Dying while living here is spiritual imagery for a life emptied of self-centredness and therefore free of fear.",
+      "concerns": "fear and insecurity, wanting freedom from craving, seeking fearlessness, wanting to see the Divine in everyday life",
+      "cautions": "Being dead while alive means dying to ego and craving, never physical death; it is not a wish to die and must never be read as encouragement of self-harm, nor as a call to stop feeling or caring.",
+      "tags": [
+        "haumai",
+        "courage",
+        "death-imagery",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1364.UWH9",
+      "from": "sg.1364.UWH9",
+      "to": "sg.1364.4HUV",
+      "original": "ਕਬੀਰ ਜਾ ਦਿਨ ਹਉ ਮੂਆ ਪਾਛੈ ਭਇਆ ਅਨੰਦੁ ॥",
+      "reading": "Bhagat Kabir Ji says that on the day his I died, bliss followed: he met his own Lord, and his companions now also turn to Gobind. One reading, followed by Prof. Sahib Singh, takes the I as haumai, the ego that keeps saying me and mine, and the companions as the senses, which turn from craving to remembrance once ego falls. Others read it as the soul's union after bodily death. Either way the image is of release into joy.",
+      "concerns": "letting go of ego, finding joy after being humbled, wanting inner peace, fear of losing oneself",
+      "cautions": "Joy in dying to the ego is not a wish for death and must never be read as encouragement of self-harm. It makes no claim about when or how anyone will die.",
+      "tags": [
+        "haumai",
+        "death-imagery",
+        "devotion",
+        "contentment"
+      ]
+    },
+    {
+      "witness": "sg.1364.QCVN",
+      "from": "sg.1364.QCVN",
+      "to": "sg.1364.S8XZ",
+      "original": "ਕਬੀਰ ਸਭ ਤੇ ਹਮ ਬੁਰੇ ਹਮ ਤਜਿ ਭਲੋ ਸਭੁ ਕੋਇ ॥",
+      "reading": "Bhagat Kabir Ji counts himself the worst of all and everyone else as good, and says whoever understands things this way is his friend. It is humility that stops measuring others and turns the searching eye on oneself; friendship is found with those who share that outlook rather than with those who rank people.",
+      "concerns": "judging others, self-righteousness, wanting more humility, friction in relationships, wanting to be less critical",
+      "cautions": "Not a call to self-hatred or low self-esteem, and not a claim that wrongdoing should be ignored or abuse accepted; it is humility that turns judgment inward.",
+      "tags": [
+        "humility",
+        "self-reflection",
+        "pride",
+        "friendship"
+      ]
+    },
+    {
+      "witness": "sg.1364.584S",
+      "from": "sg.1364.XBK7",
+      "to": "sg.1364.584S",
+      "original": "ਹਮ ਰਾਖੇ ਗੁਰ ਆਪਨੇ ਉਨਿ ਕੀਨੋ ਆਦੇਸੁ ॥੮॥",
+      "reading": "Bhagat Kabir Ji says she came to him in many disguises, but his Guru kept him safe, and she ended up bowing before him. Prof. Sahib Singh takes this figure as haumai, which approaches in many forms and is turned into humility; others read it as maya. The point is that the subtle pulls of ego and illusion keep changing shape, and protection comes through the Guru rather than through one's own cleverness.",
+      "concerns": "facing repeated temptation, ego in disguise, needing guidance to resist, feeling overwhelmed by cravings",
+      "cautions": "The she is a personification of ego or maya, not a woman, and says nothing about women. It does not claim that one who has the Guru will never be tested again.",
+      "tags": [
+        "guru",
+        "haumai",
+        "maya",
+        "grace"
+      ]
+    },
+    {
+      "witness": "sg.1364.DBAT",
+      "from": "sg.1364.DBAT",
+      "to": "sg.1364.H6JM",
+      "original": "ਕਬੀਰ ਸੋਈ ਮਾਰੀਐ ਜਿਹ ਮੂਐ ਸੁਖੁ ਹੋਇ ॥",
+      "reading": "Bhagat Kabir Ji advises killing only that whose death brings peace, and says that when it is gone everyone calls one good and no one thinks ill of one. In the reading of Prof. Sahib Singh what is to be slain is haumai, the self-centred ego. The image of killing is turned inward: the only thing worth destroying is the ego that breeds conflict.",
+      "concerns": "wanting peace of mind, dealing with ego and quarrels, getting along with others, wanting to become a better person",
+      "cautions": "Killing here means subduing the ego within; it gives no sanction to harming any person or oneself, and it is not a teaching about winning approval for its own sake.",
+      "tags": [
+        "haumai",
+        "self-reflection",
+        "equanimity",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1365.NHKM",
+      "from": "sg.1364.CP6C",
+      "to": "sg.1365.NHKM",
+      "original": "ਲੈ ਫਾਹੇ ਉਠਿ ਧਾਵਤੇ ਸਿ ਜਾਨਿ ਮਾਰੇ ਭਗਵੰਤ ॥੧੦॥",
+      "reading": "Bhagat Kabir Ji describes dark nights in which dark-hearted creatures rise, take up nooses and rush out to prey on others, and says to know that such people are struck down by the Lord. In one reading the night is ignorance and the noose-carriers are those who rob and harm in secret; being struck by the Lord means they are cut off from Him and cannot find peace. The point is the inner ruin of living by preying on others.",
+      "concerns": "hidden wrongdoing, being harmed by deceitful people, wondering whether wrongdoers prosper, temptation to act dishonestly when unseen",
+      "cautions": "Not a threat or prediction of physical punishment for anyone, and not a license to label people as damned or to seek revenge; it describes the spiritual cost of preying on others.",
+      "tags": [
+        "honest-living",
+        "greed",
+        "hukam"
+      ]
+    },
+    {
+      "witness": "sg.1365.0GGX",
+      "from": "sg.1365.SHYE",
+      "to": "sg.1365.0GGX",
+      "original": "ਓਇ ਭੀ ਚੰਦਨੁ ਹੋਇ ਰਹੇ ਬਸੇ ਜੁ ਚੰਦਨ ਪਾਸਿ ॥੧੧॥",
+      "reading": "Bhagat Kabir Ji praises the sandalwood tree even when it stands among common scrub trees, for those trees too become fragrant like sandalwood by living near it. The image is of the holy company, the sangat: nearness to those steeped in the Name passes on its fragrance to those around them.",
+      "concerns": "influence of friends, choosing good company, wanting to grow by being around good people, peer influence",
+      "cautions": "Does not call any people worthless or fixed in their nature, and does not promise that nearness alone changes someone without openness; it praises the influence of holy company.",
+      "tags": [
+        "sangat",
+        "company"
+      ]
+    },
+    {
+      "witness": "sg.1365.13V3",
+      "from": "sg.1365.13V3",
+      "to": "sg.1365.JA89",
+      "original": "ਕਬੀਰ ਬਾਂਸੁ ਬਡਾਈ ਬੂਡਿਆ ਇਉ ਮਤ ਡੂਬਹੁ ਕੋਇ ॥",
+      "reading": "Bhagat Kabir Ji says the bamboo drowned in its own greatness, and asks that no one drown that way: though it grows right beside the sandalwood, the bamboo takes on no fragrance. Paired with the previous salok, it shows that pride, pictured as the bamboo's tall hollow height, can make a person untouched by the good company around them.",
+      "concerns": "pride blocking growth, arrogance, not learning from good mentors, being around good people without changing",
+      "cautions": "Not a judgment that some people can never change, and not a reason to avoid good company; it is a warning about pride.",
+      "tags": [
+        "pride",
+        "sangat",
+        "company",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1365.3QQT",
+      "from": "sg.1365.8WST",
+      "to": "sg.1365.3QQT",
+      "original": "ਪਾਇ ਕੁਹਾੜਾ ਮਾਰਿਆ ਗਾਫਲਿ ਅਪੁਨੈ ਹਾਥਿ ॥੧੩॥",
+      "reading": "Bhagat Kabir Ji observes that one lost his faith and remembrance for the sake of the world, yet the world did not go along with him in the end. The heedless one, he says, struck his own foot with an axe held in his own hand. Neglecting the spiritual for worldly gain is pictured as harm one does to oneself.",
+      "concerns": "neglecting spiritual life for career or money, self-sabotage, regret over priorities, chasing material success",
+      "cautions": "Not a condemnation of work or earning, which Sikh teaching values; it warns against giving up faith for worldly things. The axe is a figure for self-inflicted loss, not a literal injury.",
+      "tags": [
+        "maya",
+        "attachment",
+        "wealth",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1365.MUAU",
+      "from": "sg.1365.ZJ25",
+      "to": "sg.1365.MUAU",
+      "original": "ਇਕ ਰਾਮ ਸਨੇਹੀ ਬਾਹਰਾ ਊਜਰੁ ਮੇਰੈ ਭਾਂਇ ॥੧੪॥",
+      "reading": "Bhagat Kabir Ji says that wherever he wandered he found spectacles and wonders at every place, but without someone who loves Ram, every place felt desolate to him. What gives a place life for him is not its attractions but the presence of those devoted to the Lord.",
+      "concerns": "feeling empty while travelling or in busy places, loneliness amid entertainment, longing for spiritual company",
+      "cautions": "Not contempt for the world or for any place or people; it expresses how much the company of devotees means.",
+      "tags": [
+        "sangat",
+        "devotion",
+        "company"
+      ]
+    },
+    {
+      "witness": "sg.1365.H8CC",
+      "from": "sg.1365.4RQY",
+      "to": "sg.1365.H8CC",
+      "original": "ਆਗਿ ਲਗਉ ਤਿਹ ਧਉਲਹਰ ਜਿਹ ਨਾਹੀ ਹਰਿ ਕੋ ਨਾਉ ॥੧੫॥",
+      "reading": "Bhagat Kabir Ji says the humble hut of the saints is good, while a village of wrongdoers is like a furnace, and he wishes fire upon the mansion in which the Name of Hari is absent. The strong language is a figure of speech that ranks a modest dwelling filled with Naam far above a grand home empty of it.",
+      "concerns": "comparing wealth and modest living, choosing where and how to live, materialism, a home without spiritual values",
+      "cautions": "The fire is hyperbole; it is not a call to destroy property or harm anyone, and it does not condemn wealthy homes as such, only a life empty of the Name.",
+      "tags": [
+        "naam",
+        "wealth",
+        "sangat",
+        "company"
+      ]
+    },
+    {
+      "witness": "sg.1365.CHCM",
+      "from": "sg.1365.CHCM",
+      "to": "sg.1365.9CKZ",
+      "original": "ਕਬੀਰ ਸੰਤ ਮੂਏ ਕਿਆ ਰੋਈਐ ਜੋ ਅਪੁਨੇ ਗ੍ਰਿਹਿ ਜਾਇ ॥",
+      "reading": "Bhagat Kabir Ji asks why one should weep when a saint dies, since the saint is going to his own home. Weep instead, he says, for the poor saakat, the one turned away from the Lord, who is sold from shop to shop, wandering from life to life. The death of one who lived in the Lord is framed as a homecoming; the real loss is a life spent apart from Him.",
+      "concerns": "grief over the death of a devout loved one, mourning, wondering where the departed go, seeking comfort after loss",
+      "cautions": "Does not forbid grieving or call mourning wrong; it reframes the death of the devout as homecoming. Saakat names a disposition turned from the Lord, not a community, and is not for judging anyone who has died.",
+      "tags": [
+        "grief",
+        "death-imagery",
+        "devotion",
+        "fear-of-death"
+      ]
+    },
+    {
+      "witness": "sg.1365.HA3P",
+      "from": "sg.1365.HA3P",
+      "to": "sg.1365.6D38",
+      "original": "ਕਬੀਰ ਸਾਕਤੁ ਐਸਾ ਹੈ ਜੈਸੀ ਲਸਨ ਕੀ ਖਾਨਿ ॥",
+      "reading": "Bhagat Kabir Ji compares the saakat, one turned away from the Lord, to a store of garlic: even if eaten hidden in a corner, it makes itself known in the end. The simile says that a self-centred life cannot stay hidden; what is inside eventually shows in speech and conduct.",
+      "concerns": "hidden wrongdoing coming to light, hypocrisy, keeping secrets, wondering whether bad habits can stay hidden",
+      "cautions": "Not a teaching about garlic as food or a dietary rule; garlic is only a simile for what cannot stay hidden. Saakat names a disposition, not a group of people.",
+      "tags": [
+        "honest-living",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1365.JD7K",
+      "from": "sg.1365.8FJK",
+      "to": "sg.1365.JD7K",
+      "original": "ਸੰਤਹੁ ਮਾਖਨੁ ਖਾਇਆ ਛਾਛਿ ਪੀਐ ਸੰਸਾਰੁ ॥੧੮॥",
+      "reading": "Bhagat Kabir Ji pictures maya as a churning pot and the breath as what churns it. The saints, he says, have eaten the butter, while the world drinks the buttermilk. Everyone goes through the same churning of life, but the saints draw out its essence, the Name, while others are left with the thin remainder.",
+      "concerns": "feeling life passing without substance, wanting to get what truly matters out of life, being busy but unfulfilled",
+      "cautions": "Does not belittle ordinary people or worldly life; it contrasts drawing out the essence with settling for the remainder. It does not say saints avoid the world.",
+      "tags": [
+        "maya",
+        "naam",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1365.J24S",
+      "from": "sg.1365.LFHZ",
+      "to": "sg.1365.J24S",
+      "original": "ਜਿਨਿ ਬਿਲੋਇਆ ਤਿਨਿ ਖਾਇਆ ਅਵਰ ਬਿਲੋਵਨਹਾਰ ॥੧੯॥",
+      "reading": "Bhagat Kabir Ji repeats the churning image: maya is the pot and the breath flows like a cool stream. Whoever truly churned has eaten, while others merely remain churners. In one reading, churning means remembering the Lord with each breath; that alone yields the butter, the real fruit of life, while activity without remembrance yields nothing.",
+      "concerns": "working hard without fulfilment, wanting meaning in daily effort, being busy without purpose",
+      "cautions": "Not a disparagement of hard work; its point is that effort joined with remembrance bears fruit. It promises no material reward.",
+      "tags": [
+        "maya",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1365.DGGH",
+      "from": "sg.1365.F5VW",
+      "to": "sg.1365.DGGH",
+      "original": "ਏਕੁ ਕਬੀਰਾ ਨਾ ਮੁਸੈ ਜਿਨਿ ਕੀਨੀ ਬਾਰਹ ਬਾਟ ॥੨੦॥",
+      "reading": "Bhagat Kabir Ji calls maya a thief who robs again and again and sets out the loot in her shop. Only one is not robbed, he says: the Kabir who has broken her into twelve pieces, that is, shattered her tricks. Maya plunders everyone except the one who sees through and breaks her hold. Kabir naming himself is a lesson to the listener, not a boast.",
+      "concerns": "consumerism, feeling robbed by distractions, being manipulated by desires, wanting to break the hold of craving",
+      "cautions": "Maya personified as a woman thief is not a statement about women. It does not claim freedom from maya is effortless or permanent without remembrance.",
+      "tags": [
+        "maya",
+        "greed",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.1365.BL53",
+      "from": "sg.1365.KZ3H",
+      "to": "sg.1365.BL53",
+      "original": "ਜੋ ਚਿਤੁ ਰਾਖਹਿ ਏਕ ਸਿਉ ਤੇ ਸੁਖੁ ਪਾਵਹਿ ਨੀਤ ॥੨੧॥",
+      "reading": "Bhagat Kabir Ji says there is no lasting peace in this world for those who make many friends to lean on, while those who keep their mind fixed on the One find peace always. Peace does not come from multiplying supports but from resting the mind in the One.",
+      "concerns": "loneliness, depending on many friends for happiness, people-pleasing, seeking stable peace, insecurity in relationships",
+      "cautions": "Not advice to avoid friendships or isolate oneself; it locates lasting peace in the One rather than in the number of people one relies on.",
+      "tags": [
+        "friendship",
+        "contentment",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1365.9PU4",
+      "from": "sg.1365.9PU4",
+      "to": "sg.1365.38WA",
+      "original": "ਕਬੀਰ ਜਿਸੁ ਮਰਨੇ ਤੇ ਜਗੁ ਡਰੈ ਮੇਰੇ ਮਨਿ ਆਨੰਦੁ ॥",
+      "reading": "Bhagat Kabir Ji says the dying that the whole world fears fills his mind with bliss, for only through such dying is perfect supreme joy attained. In the setting of these saloks the dying is death to ego while still alive, through which union with the Lord is found; it is spiritual imagery of release, not longing for the end of life.",
+      "concerns": "fear of dying, anxiety about mortality, wanting peace about the end of life, letting go of ego",
+      "cautions": "Joy in dying to the ego is not a wish for death and must never be read as encouragement of self-harm. It does not dismiss anyone's fear of death.",
+      "tags": [
+        "fear-of-death",
+        "death-imagery",
+        "haumai",
+        "equanimity"
+      ]
+    },
+    {
+      "witness": "sg.1365.FS27",
+      "from": "sg.1365.FS27",
+      "to": "sg.1365.U1L7",
+      "original": "ਰਾਮ ਪਦਾਰਥੁ ਪਾਇ ਕੈ ਕਬੀਰਾ ਗਾਂਠਿ ਨ ਖੋਲੑ ॥",
+      "reading": "Bhagat Kabir Ji tells himself that having found the treasure of Ram, he should not untie the knot to show it, for there is no market for it, no assessor, no buyer and no price. A world absorbed in other wealth has no way to value Naam, so the treasure is kept inwardly rather than displayed.",
+      "concerns": "showing off spirituality, sharing private spiritual experiences, seeking recognition for faith, feeling misunderstood",
+      "cautions": "Not a ban on sharing teachings or singing praise; it warns against display. Not contempt for those who do not value the Name.",
+      "tags": [
+        "naam",
+        "humility",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1365.MRHG",
+      "from": "sg.1365.MRHG",
+      "to": "sg.1365.J9QC",
+      "original": "ਕਬੀਰ ਤਾ ਸਿਉ ਪ੍ਰੀਤਿ ਕਰਿ ਜਾ ਕੋ ਠਾਕੁਰੁ ਰਾਮੁ ॥",
+      "reading": "Bhagat Kabir Ji advises loving those whose master is Ram, and asks of what use pandits, kings and landlords are. Learning, power and property count for nothing on the spiritual path; companionship should be chosen by devotion, not by status.",
+      "concerns": "choosing friends, being impressed by status, seeking powerful connections, deciding whom to admire",
+      "cautions": "Not contempt for scholars, rulers or owners as persons; it says rank and learning carry no weight without devotion.",
+      "tags": [
+        "sangat",
+        "company",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1365.GS8X",
+      "from": "sg.1365.GS8X",
+      "to": "sg.1365.5UHU",
+      "original": "ਕਬੀਰ ਪ੍ਰੀਤਿ ਇਕ ਸਿਉ ਕੀਏ ਆਨ ਦੁਬਿਧਾ ਜਾਇ ॥",
+      "reading": "Bhagat Kabir Ji says that when love is with the One, other duality and doubt fall away, whether one grows long matted hair or shaves the head clean. In his setting these were marks of renunciant sects; the point is that no outward sign of renunciation removes doubt, only love for the One does.",
+      "concerns": "outward religious appearance versus inner faith, doubts on the path, feeling torn between practices, judging others by appearance",
+      "cautions": "Speaks to the ascetic marks of Kabir's day and is not a ruling on Sikh kesh or a dismissal of the Sikh discipline of uncut hair; its point is that no outward form replaces love for the One.",
+      "tags": [
+        "devotion",
+        "ritual-critique"
+      ]
+    },
+    {
+      "witness": "sg.1365.VED7",
+      "from": "sg.1365.PNSY",
+      "to": "sg.1365.VED7",
+      "original": "ਹਉ ਬਲਿਹਾਰੀ ਤਿਨ ਕਉ ਪੈਸਿ ਜੁ ਨੀਕਸਿ ਜਾਹਿ ॥੨੬॥",
+      "reading": "Bhagat Kabir Ji calls the world a little room coated in soot, into which the blind fall and are blackened. He offers himself as a sacrifice to those who enter it and come out again unstained. The praise is not for fleeing the world but for living in it without being blackened by it.",
+      "concerns": "living ethically in a corrupt environment, pressure at work, staying clean amid temptation, admiring people of integrity",
+      "cautions": "Not advice to withdraw from the world; blind is a figure for spiritual unawareness and is no remark about disability.",
+      "tags": [
+        "maya",
+        "honest-living",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.1365.BAVM",
+      "from": "sg.1365.ULU1",
+      "to": "sg.1365.BAVM",
+      "original": "ਨਾਂਗੇ ਪਾਵਹੁ ਤੇ ਗਏ ਜਿਨ ਕੇ ਲਾਖ ਕਰੋਰਿ ॥੨੭॥",
+      "reading": "Bhagat Kabir Ji says this body will go, and challenges the listener to hold it back if they can. Those who owned lakhs and crores left barefoot. The challenge is rhetorical: no wealth can keep the body, and the rich depart empty-handed, so the life given should be used for what accompanies one, the remembrance of the Lord.",
+      "concerns": "facing mortality, relying on wealth for security, worry about ageing, what matters at the end of life",
+      "cautions": "Not a prediction about anyone's death and not a condemnation of wealth; it points to what wealth cannot keep and is not meant to frighten.",
+      "tags": [
+        "impermanence",
+        "wealth",
+        "death-imagery",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1365.BXT8",
+      "from": "sg.1365.4QRU",
+      "to": "sg.1365.BXT8",
+      "original": "ਕੈ ਸੰਗਤਿ ਕਰਿ ਸਾਧ ਕੀ ਕੈ ਹਰਿ ਕੇ ਗੁਨ ਗਾਇ ॥੨੮॥",
+      "reading": "Bhagat Kabir Ji says this body will go, so set it on some path: either keep the company of the holy or sing the praises of Hari. Because life is passing, he gently urges giving the body's time a purpose in sangat and in praise.",
+      "concerns": "how to use limited time, finding purpose, wanting a spiritual routine, regret over wasted time",
+      "cautions": "Not a threat; it is an urging to use life well. It does not declare other duties worthless.",
+      "tags": [
+        "impermanence",
+        "sangat",
+        "devotion",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1366.LUZR",
+      "from": "sg.1365.KTRC",
+      "to": "sg.1366.LUZR",
+      "original": "ਐਸੇ ਮਰਨੇ ਜੋ ਮਰੈ ਬਹੁਰਿ ਨ ਮਰਨਾ ਹੋਇ ॥੨੯॥",
+      "reading": "Bhagat Kabir Ji says the world has died again and again, yet no one has learned how to die. Whoever dies such a death, he says, will not have to die again. The death worth learning is death to ego while still living; it frees one from the round of dying that the world keeps repeating.",
+      "concerns": "fear of death, the meaning of mortality, letting go of ego, feeling caught in repeating cycles of suffering",
+      "cautions": "The death worth dying is death to ego; this is not a wish for death and must never be read as encouragement of self-harm. It is not a teaching about physical immortality.",
+      "tags": [
+        "death-imagery",
+        "fear-of-death",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1366.SWE6",
+      "from": "sg.1366.SWE6",
+      "to": "sg.1366.3PW6",
+      "original": "ਕਬੀਰ ਮਾਨਸ ਜਨਮੁ ਦੁਲੰਭੁ ਹੈ ਹੋਇ ਨ ਬਾਰੈ ਬਾਰ ॥",
+      "reading": "Bhagat Kabir Ji says human birth is hard to obtain and does not come again and again. It is like ripe fruit in the forest: once it falls to the ground, it never joins the branch again. The image stresses the preciousness of this present life as the chance to remember the Lord.",
+      "concerns": "the value of life, wasting time, putting off what matters, gratitude for being alive",
+      "cautions": "Not meant to cause despair or pressure over past mistakes; it underlines the worth of the present. It is not a detailed statement of doctrine beyond its image.",
+      "tags": [
+        "impermanence",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1366.DYWV",
+      "from": "sg.1366.8Y3N",
+      "to": "sg.1366.DYWV",
+      "original": "ਰਾਮ ਰਤਨੁ ਤਬ ਪਾਈਐ ਜਉ ਪਹਿਲੇ ਤਜਹਿ ਸਰੀਰੁ ॥੩੧॥",
+      "reading": "Bhagat Kabir Ji plays on his own name, which also means great: the Great One is You alone, and Yours is the great Name. The jewel of Ram, he says, is found only when one first gives up the body, which Prof. Sahib Singh reads as giving up attachment to the body and the self built on it. The wordplay is read in more than one way, but the point is that the Name is received after letting go of body-centred ego.",
+      "concerns": "attachment to body and self-image, ego, wanting spiritual depth, learning to let go",
+      "cautions": "Giving up the body means giving up attachment to it, not physical death or neglect of health, and must never be read as encouragement of self-harm. The wordplay on Kabir is interpreted variously.",
+      "tags": [
+        "haumai",
+        "body",
+        "naam",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1366.27N6",
+      "from": "sg.1366.W5BD",
+      "to": "sg.1366.27N6",
+      "original": "ਕਰਮ ਕਰੀਮ ਜੁ ਕਰਿ ਰਹੇ ਮੇਟਿ ਨ ਸਾਕੈ ਕੋਇ ॥੩੨॥",
+      "reading": "Bhagat Kabir Ji says not to keep grumbling and complaining, since nothing happens because one says so. The gifts the Merciful One is bestowing no one can erase. The salok turns from complaint toward trust in the Hukam and grace of the Lord, whose giving no creature can add to or take away.",
+      "concerns": "constant complaining, frustration when things do not go one's way, comparing oneself with others, learning acceptance",
+      "cautions": "Does not forbid voicing pain or working to change unjust situations; it addresses grumbling against what is given. It is not fatalism.",
+      "tags": [
+        "hukam",
+        "grace",
+        "contentment",
+        "speech"
+      ]
+    },
+    {
+      "witness": "sg.1366.8ZV4",
+      "from": "sg.1366.8JFW",
+      "to": "sg.1366.8ZV4",
+      "original": "ਰਾਮ ਕਸਉਟੀ ਸੋ ਸਹੈ ਜੋ ਮਰਿ ਜੀਵਾ ਹੋਇ ॥੩੩॥",
+      "reading": "Bhagat Kabir Ji speaks of the touchstone of Ram, on which nothing false can hold. Only the one who has died and come alive again, dead to ego and alive in the Lord, can bear its test. The image of the assayer's stone shows that only genuine devotion, not pretence, stands before the Lord.",
+      "concerns": "being tested, authenticity, hypocrisy, wanting genuine faith, going through trials",
+      "cautions": "Not a claim that hardships are punishments; the test is of sincerity. Dying here is death to ego and must never be read as encouragement of self-harm.",
+      "tags": [
+        "haumai",
+        "death-imagery",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1366.EPAU",
+      "from": "sg.1366.045K",
+      "to": "sg.1366.EPAU",
+      "original": "ਏਕਸ ਹਰਿ ਕੇ ਨਾਮ ਬਿਨੁ ਬਾਧੇ ਜਮ ਪੁਰਿ ਜਾਂਹਿ ॥੩੪॥",
+      "reading": "Bhagat Kabir Ji describes people who wear spotless white clothes and chew betel leaf and nut, the signs of comfort and refinement. Without the one Name of Hari, he says, they go bound to the city of Jam. Jam's city is spiritual imagery for bondage: comfort and good appearance do not free anyone; only Naam does.",
+      "concerns": "luxury and comfort, image consciousness, feeling secure in a good lifestyle, neglecting the spiritual",
+      "cautions": "Not a condemnation of clean clothes or any food habit; it contrasts outward refinement with Naam. Jam's city is spiritual imagery, not a literal threat.",
+      "tags": [
+        "naam",
+        "death-imagery",
+        "maya"
+      ]
+    },
+    {
+      "witness": "sg.1366.V5EW",
+      "from": "sg.1366.XYB4",
+      "to": "sg.1366.V5EW",
+      "original": "ਹਰੂਏ ਹਰੂਏ ਤਿਰਿ ਗਏ ਡੂਬੇ ਜਿਨ ਸਿਰ ਭਾਰ ॥੩੫॥",
+      "reading": "Bhagat Kabir Ji pictures a worn-out boat with a thousand holes. Those who were light crossed over, while those carrying loads on their heads sank. In the crossing of life, those unburdened by ego, possessiveness and wrongdoing get across; those weighed down by them sink.",
+      "concerns": "feeling weighed down, carrying heavy burdens, wanting to simplify life, letting go of baggage, guilt",
+      "cautions": "The drowning is spiritual imagery, not a prediction of harm, and it is not a judgment of people who carry real responsibilities for others.",
+      "tags": [
+        "attachment",
+        "humility",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1366.WZCG",
+      "from": "sg.1366.2N8S",
+      "to": "sg.1366.WZCG",
+      "original": "ਇਹੁ ਜਗੁ ਜਰਤਾ ਦੇਖਿ ਕੈ ਭਇਓ ਕਬੀਰੁ ਉਦਾਸੁ ॥੩੬॥",
+      "reading": "Bhagat Kabir Ji describes the cremation fire: bones burn like wood and hair like grass. Seeing the whole world burning in this way, he says, Kabir has become udaas, detached. The cremation image is spiritual reflection on the passing of every body, which loosens attachment to it.",
+      "concerns": "attending a cremation or funeral, facing mortality, grief, seeking detachment after loss",
+      "cautions": "Udaas here means detachment, not depression or despair, and the image is spiritual reflection, not a threat or a counsel to stop caring for life.",
+      "tags": [
+        "death-imagery",
+        "impermanence",
+        "body",
+        "attachment"
+      ]
+    },
+    {
+      "witness": "sg.1366.G4R6",
+      "from": "sg.1366.G4R6",
+      "to": "sg.1366.F9P4",
+      "original": "ਕਬੀਰ ਗਰਬੁ ਨ ਕੀਜੀਐ ਚਾਮ ਲਪੇਟੇ ਹਾਡ ॥",
+      "reading": "Bhagat Kabir Ji warns against pride, since one is only bones wrapped in skin. Those who rode fine horses beneath royal canopies were in the end buried in the earth. Power and status end in the same ground as everyone else.",
+      "concerns": "arrogance about status, pride in power, physical pride, feeling superior",
+      "cautions": "Not contempt for the body or for those in authority, and not a threat; it reminds that status does not last.",
+      "tags": [
+        "pride",
+        "body",
+        "impermanence",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1366.DZ5Q",
+      "from": "sg.1366.DZ5Q",
+      "to": "sg.1366.6RBK",
+      "original": "ਕਬੀਰ ਗਰਬੁ ਨ ਕੀਜੀਐ ਊਚਾ ਦੇਖਿ ਅਵਾਸੁ ॥",
+      "reading": "Bhagat Kabir Ji warns against pride at the sight of one's tall mansion, for today or tomorrow one will lie on the ground with grass growing above. The grandeur of property cannot outlast its owner.",
+      "concerns": "pride in house and property, material success, status anxiety",
+      "cautions": "Not a condemnation of owning a home; it is a reminder of impermanence, not a prediction.",
+      "tags": [
+        "pride",
+        "wealth",
+        "impermanence",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1366.E8US",
+      "from": "sg.1366.E8US",
+      "to": "sg.1366.T1AK",
+      "original": "ਕਬੀਰ ਗਰਬੁ ਨ ਕੀਜੀਐ ਰੰਕੁ ਨ ਹਸੀਐ ਕੋਇ ॥",
+      "reading": "Bhagat Kabir Ji warns against pride and against laughing at anyone who is poor. Your own boat is still out at sea, he says; who knows what will happen. One's own fortune is uncertain, so there is no ground for scorn.",
+      "concerns": "mocking the less fortunate, pride in success, uncertainty about the future, humility when things go well",
+      "cautions": "Not a threat of misfortune and not a claim that poverty is deserved; it reminds that one's own fate is not settled.",
+      "tags": [
+        "pride",
+        "humility",
+        "wealth"
+      ]
+    },
+    {
+      "witness": "sg.1366.RJRG",
+      "from": "sg.1366.0LBC",
+      "to": "sg.1366.RJRG",
+      "original": "ਆਜੁ ਕਾਲੑਿ ਤਜਿ ਜਾਹੁਗੇ ਜਿਉ ਕਾਂਚੁਰੀ ਭੁਯੰਗ ॥੪੦॥",
+      "reading": "Bhagat Kabir Ji warns against pride at the sight of a beautiful body, for today or tomorrow you will leave it behind as a snake leaves its skin. The body is a passing covering, not the self.",
+      "concerns": "vanity, body image, fear of ageing, attachment to appearance",
+      "cautions": "Not body-shaming and not contempt for health or care of the body; it warns against pride in looks.",
+      "tags": [
+        "pride",
+        "body",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1366.UGPU",
+      "from": "sg.1366.UGPU",
+      "to": "sg.1366.KJB1",
+      "original": "ਕਬੀਰ ਲੂਟਨਾ ਹੈ ਤ ਲੂਟਿ ਲੈ ਰਾਮ ਨਾਮ ਹੈ ਲੂਟਿ ॥",
+      "reading": "Bhagat Kabir Ji says that if one wants to plunder, then plunder now, for the Name of Ram is freely there for the taking. Later, when the breath departs, one will regret it. The plunder image is a call to eagerness: Naam is open to all, and the time to take it is now.",
+      "concerns": "putting off spiritual practice, fear of regret, missed opportunities, wanting to begin now",
+      "cautions": "Plunder is a figure for eagerness, not an endorsement of taking what belongs to others; the regret is a warning, not a threat.",
+      "tags": [
+        "naam",
+        "time",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1366.PP7Q",
+      "from": "sg.1366.U5FY",
+      "to": "sg.1366.PP7Q",
+      "original": "ਪਾਂਚਉ ਲਰਿਕਾ ਜਾਰਿ ਕੈ ਰਹੈ ਰਾਮ ਲਿਵ ਲਾਗਿ ॥੪੨॥",
+      "reading": "Bhagat Kabir Ji says hardly anyone is born who will set fire to his own house, burn his five boys and remain absorbed in Ram. In the reading of Prof. Sahib Singh the house is self-centred attachment to the body, and the five boys are the five offspring of maya: lust, anger, greed, attachment and pride. The image is of the rare inner work of overcoming these to stay attuned to the Lord.",
+      "concerns": "struggling with lust, anger, greed, attachment or pride, wanting to overcome bad habits, ego",
+      "cautions": "Purely metaphorical: burning the house and the five boys means overcoming ego and the five vices. It must never be read as harming family, property or oneself.",
+      "tags": [
+        "haumai",
+        "attachment",
+        "greed",
+        "anger",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1366.DJXV",
+      "from": "sg.1366.K90W",
+      "to": "sg.1366.DJXV",
+      "original": "ਸਾਝਾ ਕਰੈ ਕਬੀਰ ਸਿਉ ਹਰਿ ਸੰਗਿ ਬਨਜੁ ਕਰੇਇ ॥੪੩॥",
+      "reading": "Bhagat Kabir Ji asks who is there who would sell his son, or sell his daughter; such a one he would take as a partner, trading together with Hari. In the reading of Prof. Sahib Singh the sons are the passions such as lust and anger, and the daughters are hope, craving and envy. One who gives these up in exchange for the Name is the companion Kabir seeks.",
+      "concerns": "giving up cravings and desires, seeking spiritual companionship, finding like-minded people on the path",
+      "cautions": "Entirely metaphorical: selling son and daughter means giving up passions and cravings. It is never about children or family and must not be read that way.",
+      "tags": [
+        "attachment",
+        "greed",
+        "sangat",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1366.S1BW",
+      "from": "sg.1366.8882",
+      "to": "sg.1366.S1BW",
+      "original": "ਪਾਛੈ ਭੋਗ ਜੁ ਭੋਗਵੇ ਤਿਨ ਕੋ ਗੁੜੁ ਲੈ ਖਾਹਿ ॥੪੪॥",
+      "reading": "Bhagat Kabir Ji gives a warning so that no doubt remains: the pleasures one has already enjoyed are worth no more than a little jaggery. One reading, following Prof. Sahib Singh, likens them to the pinch of jaggery a shopkeeper adds as a token extra, so past indulgence should not be mistaken for a great gain. The wording is compressed and readings differ, but the warning is against prizing passing pleasures.",
+      "concerns": "nostalgia for past pleasures, regret over indulgence, valuing enjoyment too highly, consumerism",
+      "cautions": "Not a condemnation of all enjoyment, and not a threat; the image is read in more than one way, and its point is the small worth of passing pleasure compared with remembrance.",
+      "tags": [
+        "maya",
+        "attachment",
+        "impermanence",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1366.M3AX",
+      "from": "sg.1366.WF2J",
+      "to": "sg.1366.M3AX",
+      "original": "ਭਗਤਿ ਨ ਛਾਡਉ ਰਾਮ ਕੀ ਭਾਵੈ ਨਿੰਦਉ ਲੋਗੁ ॥੪੫॥",
+      "reading": "Bhagat Kabir Ji says he once thought reading was good, and yoga better than reading. Now he will not give up devotion to Ram, even if people slander him for it. Devotion is placed above learning and ascetic practice, and held to steadily in the face of criticism.",
+      "concerns": "being criticised for faith, social pressure, choosing between study and devotion, standing firm in one's path",
+      "cautions": "Not dismissive of study or education, and not a license to ignore all feedback; it places devotion above them and holds firm against slander.",
+      "tags": [
+        "devotion",
+        "slander",
+        "courage"
+      ]
+    },
+    {
+      "witness": "sg.1366.K90J",
+      "from": "sg.1366.K90J",
+      "to": "sg.1366.UR1F",
+      "original": "ਕਬੀਰ ਲੋਗੁ ਕਿ ਨਿੰਦੈ ਬਪੁੜਾ ਜਿਹ ਮਨਿ ਨਾਹੀ ਗਿਆਨੁ ॥",
+      "reading": "Bhagat Kabir Ji asks what the poor people who slander can do, since their minds hold no understanding. Kabir is absorbed in Ram and has set aside all other pursuits. The word for the slanderers expresses pity rather than scorn; their talk cannot touch one whose attention rests in the Lord.",
+      "concerns": "dealing with criticism and gossip, worrying about others' opinions, staying focused on what matters",
+      "cautions": "Not contempt for critics, and not a reason to neglect one's duties; it speaks of steadiness in devotion when slandered.",
+      "tags": [
+        "slander",
+        "devotion",
+        "equanimity"
+      ]
+    },
+    {
+      "witness": "sg.1366.BSHG",
+      "from": "sg.1366.K9WK",
+      "to": "sg.1366.BSHG",
+      "original": "ਖਿੰਥਾ ਜਲਿ ਕੋਇਲਾ ਭਈ ਤਾਗੇ ਆਂਚ ਨ ਲਾਗ ॥੪੭॥",
+      "reading": "Bhagat Kabir Ji pictures a traveller whose garment has caught fire on all four sides; the patched robe burns to charcoal, but the flame never touches the thread. One reading, following Prof. Sahib Singh, takes the traveller as the soul passing through this world, the fire as vices burning through the senses, the robe as the body and the thread as the soul, which stays untouched when held to the Lord.",
+      "concerns": "feeling surrounded by temptation, staying whole inwardly amid turmoil, facing the decline of the body",
+      "cautions": "The fire is spiritual imagery, not literal fire, injury or death; readings of the details differ, and it does not promise physical safety.",
+      "tags": [
+        "maya",
+        "body",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1366.1JRM",
+      "from": "sg.1366.19DR",
+      "to": "sg.1366.1JRM",
+      "original": "ਜੋਗੀ ਬਪੁੜਾ ਖੇਲਿਓ ਆਸਨਿ ਰਹੀ ਬਿਭੂਤਿ ॥੪੮॥",
+      "reading": "Bhagat Kabir Ji says the patched robe has burned to charcoal and the begging bowl lies shattered; the poor yogi has played out his game, and only ashes remain at his seat. One reading, following Prof. Sahib Singh, takes the yogi as one who wasted human life chasing desires, the bowl as the mind begging at every door, and the ash as the empty end of such a life. Others read it as the end of merely outward renunciation.",
+      "concerns": "feeling life has been wasted, emptiness after chasing desires, the limits of outward renunciation, regret",
+      "cautions": "Not mockery of yogis or ascetics as people, and not a threat; the ash is spiritual imagery and readings differ.",
+      "tags": [
+        "ritual-critique",
+        "impermanence",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1367.4BZ1",
+      "from": "sg.1367.U5SB",
+      "to": "sg.1367.4BZ1",
+      "original": "ਇਹ ਟੋਘਨੈ ਨ ਛੂਟਸਹਿ ਫਿਰਿ ਕਰਿ ਸਮੁੰਦੁ ਸਮੑਾਲਿ ॥੪੯॥",
+      "reading": "Bhagat Kabir Ji pictures a fish in shallow water over which the fisherman has cast his net. It will not escape in this little pool, he says; think again of the ocean. In the reading of Prof. Sahib Singh the shallow water is reliance on wealth, learning and pleasures, which leave one easy prey to the vices, and the ocean is the Lord, the only deep refuge.",
+      "concerns": "relying on money or status for security, feeling trapped, shallow supports failing, seeking a deeper refuge",
+      "cautions": "The net is spiritual imagery, not a prediction of harm; it does not condemn learning or earning, only resting one's whole security on them.",
+      "tags": [
+        "surrender",
+        "maya",
+        "helplessness"
+      ]
+    },
+    {
+      "witness": "sg.1367.E8KS",
+      "from": "sg.1367.E8KS",
+      "to": "sg.1367.1KQA",
+      "original": "ਕਬੀਰ ਸਮੁੰਦੁ ਨ ਛੋਡੀਐ ਜਉ ਅਤਿ ਖਾਰੋ ਹੋਇ ॥",
+      "reading": "Bhagat Kabir Ji continues the image: do not leave the ocean even if its water is very salty, for no one will praise the one who goes searching from pond to pond. Remembrance of the Lord can at first seem bland compared with worldly sweetness, but turning from that true refuge to small, shallow sources brings no good.",
+      "concerns": "staying committed when practice feels dry, giving up when the path is hard, looking for quick fixes, hopping between paths",
+      "cautions": "The ocean is the Lord; this is not advice to remain in a harmful situation or relationship, and not contempt for others' paths.",
+      "tags": [
+        "patience",
+        "devotion",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1367.66VV",
+      "from": "sg.1367.V6QK",
+      "to": "sg.1367.66VV",
+      "original": "ਦੀਨ ਗਰੀਬੀ ਆਪੁਨੀ ਕਰਤੇ ਹੋਇ ਸੁ ਹੋਇ ॥੫੧॥",
+      "reading": "Bhagat Kabir Ji says those without a master have been swept away, with no one to hold them up. Keep your meekness and humility, he says; whatever the Creator does will happen. In one reading the image is of boats without a boatman sinking in a sea of vices, while those who humbly take the Guru as boatman stay unafraid.",
+      "concerns": "feeling lost without guidance, needing support, practising humility, accepting what happens",
+      "cautions": "Not fatalism or passivity, and not contempt for those without a teacher; it joins humility with trust in the Creator.",
+      "tags": [
+        "guru",
+        "humility",
+        "hukam",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1367.WS6A",
+      "from": "sg.1367.A9D7",
+      "to": "sg.1367.WS6A",
+      "original": "ਓਹ ਨਿਤ ਸੁਨੈ ਹਰਿ ਨਾਮ ਜਸੁ ਉਹ ਪਾਪ ਬਿਸਾਹਨ ਜਾਇ ॥੫੨॥",
+      "reading": "Bhagat Kabir Ji says even the dog of a devotee is better off than the mother of a saakat, one turned away from the Lord: the dog daily hears the praise of Hari's Name, while the other goes out to buy wrongdoing. The deliberately jarring comparison measures worth by nearness to the Lord's praise, not by human standing.",
+      "concerns": "the influence of one's household and surroundings, valuing devotion over status, choosing one's environment",
+      "cautions": "Not an insult to mothers or women and not contempt for any community; saakat names a turned-away disposition. Not a license to call anyone bad.",
+      "tags": [
+        "sangat",
+        "company",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1367.8AG5",
+      "from": "sg.1367.HWS5",
+      "to": "sg.1367.8AG5",
+      "original": "ਲਾਖ ਅਹੇਰੀ ਏਕੁ ਜੀਉ ਕੇਤਾ ਬੰਚਉ ਕਾਲੁ ॥੫੩॥",
+      "reading": "Bhagat Kabir Ji pictures a weak deer beside a lush green lake, with a hundred thousand hunters and only one life; how long can it evade death? In the reading of Prof. Sahib Singh the deer is the soul, the green lake the world's enticements, and the hunters the many vices. By its own strength alone the soul cannot escape them for long; the implied refuge is the Lord.",
+      "concerns": "feeling overwhelmed by temptations, helplessness, vulnerability, anxiety about one's weakness",
+      "cautions": "Death here is spiritual imagery for being overcome by vices, not a threat or prediction; it is not a counsel of despair, since the refuge is in the Lord.",
+      "tags": [
+        "helplessness",
+        "maya",
+        "death-imagery",
+        "fear"
+      ]
+    },
+    {
+      "witness": "sg.1367.WN5S",
+      "from": "sg.1367.GMZS",
+      "to": "sg.1367.WN5S",
+      "original": "ਬਿਨੁ ਹਰਿ ਭਗਤਿ ਨ ਮੁਕਤਿ ਹੋਇ ਇਉ ਕਹਿ ਰਮੇ ਕਬੀਰ ॥੫੪॥",
+      "reading": "Bhagat Kabir Ji speaks of those who make their home on the bank of the Ganga and drink its pure water. Without devotion to Hari, he declares, there is no liberation. Living near a holy river does not free anyone; only loving devotion does.",
+      "concerns": "pilgrimage and holy places, outward purity, whether where one lives helps spiritual life",
+      "cautions": "Not disrespect for the Ganga or for pilgrims; it says liberation comes through devotion rather than place.",
+      "tags": [
+        "ritual-critique",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1367.A7VY",
+      "from": "sg.1367.LK8B",
+      "to": "sg.1367.A7VY",
+      "original": "ਪਾਛੈ ਲਾਗੋ ਹਰਿ ਫਿਰੈ ਕਹਤ ਕਬੀਰ ਕਬੀਰ ॥੫੫॥",
+      "reading": "Bhagat Kabir Ji says his mind has become pure like the water of the Ganga, and now Hari follows behind him, calling Kabir, Kabir. Set beside the previous salok, purity is found in the mind rather than at the river, and when the mind is made pure, the Lord himself seeks out the devotee.",
+      "concerns": "longing for inner purity, feeling far from God, wanting to be known and sought by the Divine",
+      "cautions": "Not a boast and not a guarantee of any particular experience; it speaks of grace that follows a purified mind.",
+      "tags": [
+        "grace",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1367.D6VY",
+      "from": "sg.1367.TVNM",
+      "to": "sg.1367.D6VY",
+      "original": "ਰਾਮ ਸਨੇਹੀ ਤਉ ਮਿਲੈ ਦੋਨਉ ਬਰਨ ਗਵਾਇ ॥੫੬॥",
+      "reading": "Bhagat Kabir Ji notes that turmeric is yellow and lime is white; mixed together they lose both colours and turn one shade. So too, he says, the lover of Ram is met only when both colours are lost. One reading, with Prof. Sahib Singh, takes the colours as distinctions of caste and separate identity, which dissolve in the meeting of love.",
+      "concerns": "caste and identity, ego in relationships, losing a sense of separateness, merging in love",
+      "cautions": "Not about mixing substances literally or erasing a person's individuality; the image is of pride of caste and ego dissolving.",
+      "tags": [
+        "caste",
+        "haumai",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1367.ZUU6",
+      "from": "sg.1367.GZ17",
+      "to": "sg.1367.ZUU6",
+      "original": "ਬਲਿਹਾਰੀ ਇਹ ਪ੍ਰੀਤਿ ਕਉ ਜਿਹ ਜਾਤਿ ਬਰਨੁ ਕੁਲੁ ਜਾਇ ॥੫੭॥",
+      "reading": "Bhagat Kabir Ji continues: turmeric loses its yellowness and no trace of the lime remains. He offers himself as a sacrifice to such love, through which caste, colour and lineage all disappear. Love for the Lord removes every claim of birth and rank.",
+      "concerns": "caste discrimination, prejudice, pride in lineage, love that crosses background",
+      "cautions": "Not a rejection of one's family; it praises the love that removes pride and prejudice of caste.",
+      "tags": [
+        "caste",
+        "devotion",
+        "pride"
+      ]
+    },
+    {
+      "witness": "sg.1367.30BG",
+      "from": "sg.1367.5XUF",
+      "to": "sg.1367.30BG",
+      "original": "ਮਨੁ ਤਉ ਮੈਗਲੁ ਹੋਇ ਰਹਿਓ ਨਿਕਸੋ ਕਿਉ ਕੈ ਜਾਇ ॥੫੮॥",
+      "reading": "Bhagat Kabir Ji says the door of liberation is narrow, a tenth the size of a mustard seed, while the mind has swollen into an elephant; how can it pass through? The swollen mind is ego, too large for the narrow door; the next salok turns to the grace that widens it.",
+      "concerns": "ego blocking growth, pride, feeling spiritually stuck, wondering why progress is hard",
+      "cautions": "Not a claim that liberation is impossible; the next salok speaks of the Satguru's grace opening the way. It is not meant to discourage.",
+      "tags": [
+        "haumai",
+        "pride"
+      ]
+    },
+    {
+      "witness": "sg.1367.31K1",
+      "from": "sg.1367.776N",
+      "to": "sg.1367.31K1",
+      "original": "ਮੁਕਤਿ ਦੁਆਰਾ ਮੋਕਲਾ ਸਹਜੇ ਆਵਉ ਜਾਉ ॥੫੯॥",
+      "reading": "Bhagat Kabir Ji says that if one meets a Satguru who, being pleased, grants grace, then the door of liberation becomes wide, and one comes and goes through it with ease. What the swollen ego could not pass becomes open through the Guru's grace.",
+      "concerns": "needing guidance, feeling stuck, hope after struggle, receiving grace",
+      "cautions": "Not a promise of effortless results, and not an endorsement of any self-proclaimed teacher; it speaks of grace through the true Guru.",
+      "tags": [
+        "guru",
+        "grace"
+      ]
+    },
+    {
+      "witness": "sg.1367.PTXM",
+      "from": "sg.1367.TH0J",
+      "to": "sg.1367.PTXM",
+      "original": "ਮਤ ਹਰਿ ਪੂਛੈ ਕਉਨੁ ਹੈ ਮੇਰੇ ਜਾਤਿ ਨ ਨਾਉ ॥੬੦॥",
+      "reading": "Bhagat Kabir Ji says he has no hut or thatched roof, no house or village, no caste and no name; perhaps Hari will then ask who this is. In the reading of Prof. Sahib Singh he has let go of pride of ownership, caste and reputation, and hopes that the Lord may take notice of one who claims nothing of his own.",
+      "concerns": "feeling without status or belonging, letting go of identity and possessions, humility, hoping to be noticed by God",
+      "cautions": "Not advice to give up one's home or neglect material needs, and not about literal homelessness; it concerns pride of ownership and status.",
+      "tags": [
+        "humility",
+        "haumai",
+        "caste",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1367.EMRK",
+      "from": "sg.1367.EMRK",
+      "to": "sg.1367.6Y62",
+      "original": "ਕਬੀਰ ਮੁਹਿ ਮਰਨੇ ਕਾ ਚਾਉ ਹੈ ਮਰਉ ਤ ਹਰਿ ਕੈ ਦੁਆਰ ॥",
+      "reading": "Bhagat Kabir Ji says he longs to die, if only he may die at the door of Hari, hoping the Lord might ask who lies at His door. In the reading of Prof. Sahib Singh this is dying to self-pride and falling humbly at the Lord's door, while grace remains His free gift and cannot be claimed. It is spiritual imagery of surrender and longing.",
+      "concerns": "longing for God, wanting to surrender, humility, wishing to be noticed by the Divine",
+      "cautions": "The longing to die is dying to the self at the Lord's door; it is not a wish for death and must never be read as encouragement of self-harm. It does not say grace can be earned.",
+      "tags": [
+        "surrender",
+        "death-imagery",
+        "humility",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1367.P53Z",
+      "from": "sg.1367.D1BB",
+      "to": "sg.1367.P53Z",
+      "original": "ਕਿਆ ਜਾਨਉ ਕਿਛੁ ਹਰਿ ਕੀਆ ਭਇਓ ਕਬੀਰੁ ਕਬੀਰੁ ॥੬੨॥",
+      "reading": "Bhagat Kabir Ji says he has done nothing, will do nothing, and his body can do nothing; he does not know, but whatever Hari did, Kabir became Kabir, renowned. All that is good in him, including his devotion and fame, is credited to the Lord, with no merit claimed for himself.",
+      "concerns": "taking credit for success, humility about achievements, gratitude, feeling undeserving",
+      "cautions": "Not a denial of effort or personal responsibility; it attributes the good to grace.",
+      "tags": [
+        "grace",
+        "humility",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1367.DT7C",
+      "from": "sg.1367.3T8T",
+      "to": "sg.1367.DT7C",
+      "original": "ਤਾ ਕੇ ਪਗ ਕੀ ਪਾਨਹੀ ਮੇਰੇ ਤਨ ਕੋ ਚਾਮੁ ॥੬੩॥",
+      "reading": "Bhagat Kabir Ji says that for the one from whose mouth Ram comes out even while murmuring in a dream, he would make shoes for that person's feet from the skin of his own body. The hyperbole expresses his deep reverence for anyone whose remembrance runs so deep that it continues even in sleep.",
+      "concerns": "respect for devout people, humility, honouring the faith of others",
+      "cautions": "Hyperbole of reverence; it is not a call to physical self-harm or self-abasement before any human.",
+      "tags": [
+        "humility",
+        "devotion",
+        "naam"
+      ]
+    },
+    {
+      "witness": "sg.1367.LCCT",
+      "from": "sg.1367.PTGX",
+      "to": "sg.1367.LCCT",
+      "original": "ਚਾਰਿ ਦਿਵਸ ਕੇ ਪਾਹੁਨੇ ਬਡ ਬਡ ਰੂੰਧਹਿ ਠਾਉ ॥੬੪॥",
+      "reading": "Bhagat Kabir Ji says we are puppets of clay that have been given the name human. Guests for only four days, we stake out large places for ourselves. The image contrasts the brevity of life with the grasping and expanding that fill it.",
+      "concerns": "materialism, accumulating property, ambition, facing mortality, impermanence",
+      "cautions": "Not a belittling of human life; it recalls its brevity to curb grasping.",
+      "tags": [
+        "impermanence",
+        "body",
+        "greed",
+        "pride"
+      ]
+    },
+    {
+      "witness": "sg.1367.36KX",
+      "from": "sg.1367.Q0XN",
+      "to": "sg.1367.36KX",
+      "original": "ਤੈ ਸਹ ਬਾਤ ਨ ਪੂਛੀਐ ਕਬਹੁ ਨ ਲਾਈ ਪਾਇ ॥੬੫॥",
+      "reading": "Bhagat Kabir Ji speaks as the soul-bride: he made himself into henna, grinding himself down again and again, yet You, my Husband Lord, never asked after me or applied me to Your feet. In the reading of Prof. Sahib Singh, self-grinding austerity earns no claim on the Beloved; love and union are His gift. It is the soul's lament of longing.",
+      "concerns": "feeling unseen despite effort, spiritual dryness, effort without reward, longing for God",
+      "cautions": "The bride and Husband are the soul and the Divine, not a human marriage or breakup. It does not call effort worthless, only that it does not compel grace.",
+      "tags": [
+        "devotional-separation",
+        "bride-imagery",
+        "grace",
+        "ritual-critique"
+      ]
+    },
+    {
+      "witness": "sg.1367.YWL5",
+      "from": "sg.1367.ED8B",
+      "to": "sg.1367.YWL5",
+      "original": "ਸੋ ਦਰੁ ਕੈਸੇ ਛੋਡੀਐ ਜੋ ਦਰੁ ਐਸਾ ਹੋਇ ॥੬੬॥",
+      "reading": "Bhagat Kabir Ji asks how one could leave a door where no one is stopped from coming and going. The Lord's door is always open to all, so it is never to be abandoned.",
+      "concerns": "feeling turned away, fear of rejection, needing a place where one is always welcome, returning to faith after time away",
+      "cautions": "It describes the Lord's door, not any human institution, and makes no promise about worldly acceptance.",
+      "tags": [
+        "grace",
+        "devotion",
+        "surrender"
+      ]
+    },
+    {
+      "witness": "sg.1367.8YA9",
+      "from": "sg.1367.8YA9",
+      "to": "sg.1368.2TCN",
+      "original": "ਕਬੀਰ ਡੂਬਾ ਥਾ ਪੈ ਉਬਰਿਓ ਗੁਨ ਕੀ ਲਹਰਿ ਝਬਕਿ ॥",
+      "reading": "Bhagat Kabir Ji says he was drowning, but a wave of virtue lifted him out in an instant; when he saw that the boat was rotten, he leapt out of it at once. In the reading of Prof. Sahib Singh the wave is the praise of the Lord, and the rotten boat is reliance on body and worldly attachment, riddled with holes, which he then abandoned.",
+      "concerns": "feeling overwhelmed, being rescued in a crisis, recognising a failing support, leaving behind unhealthy attachments",
+      "cautions": "The drowning and leap are spiritual imagery, not literal danger; leaving the boat means giving up attachment, not abandoning people or responsibilities.",
+      "tags": [
+        "grace",
+        "attachment",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1368.UEMF",
+      "from": "sg.1368.CWE6",
+      "to": "sg.1368.UEMF",
+      "original": "ਮਾਖੀ ਚੰਦਨੁ ਪਰਹਰੈ ਜਹ ਬਿਗੰਧ ਤਹ ਜਾਇ ॥੬੮॥",
+      "reading": "Bhagat Kabir Ji says that one steeped in wrongdoing finds no delight in devotion and the worship of Hari does not appeal. Like a fly that leaves sandalwood and goes wherever there is a stench, such a person is drawn away from what is good toward what corrupts.",
+      "concerns": "being drawn to harmful habits, losing interest in spiritual practice, choosing bad influences",
+      "cautions": "Not a license to label others as sinners; it is a mirror for examining one's own tastes.",
+      "tags": [
+        "company",
+        "self-reflection",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1368.4WN6",
+      "from": "sg.1368.8SSZ",
+      "to": "sg.1368.4WN6",
+      "original": "ਏਕੁ ਕਬੀਰਾ ਨਾ ਮੂਆ ਜਿਹ ਨਾਹੀ ਰੋਵਨਹਾਰੁ ॥੬੯॥",
+      "reading": "Bhagat Kabir Ji says the physician died, the patient died, the whole world died; only Kabir did not die, for whom there is no one to weep. One reading, following Prof. Sahib Singh, takes the dying as spiritual death through chasing pleasures, which claims healer and sick alike; Kabir is alive because nothing in him weeps for those pleasures, his attention resting at the Lord's door.",
+      "concerns": "facing mortality, illness and healing, attachment to pleasure, seeking spiritual life",
+      "cautions": "Not a claim of physical immortality and not contempt for medicine or doctors; death here is spiritual imagery.",
+      "tags": [
+        "death-imagery",
+        "attachment",
+        "impermanence"
+      ]
+    },
+    {
+      "witness": "sg.1368.85LY",
+      "from": "sg.1368.W7LB",
+      "to": "sg.1368.85LY",
+      "original": "ਕਾਇਆ ਹਾਂਡੀ ਕਾਠ ਕੀ ਨਾ ਓਹ ਚਰ੍ਹੈ ਬਹੋਰਿ ॥੭੦॥",
+      "reading": "Bhagat Kabir Ji says, as self-reflection, that by not meditating on Ram a great loss has set in. The body is a wooden pot: once burnt, it cannot be set on the fire again. Human life, once spent, does not return, so its chance for remembrance should not be wasted.",
+      "concerns": "regret over wasted time, putting things off, longing for a second chance, using life well",
+      "cautions": "Not a declaration that it is too late for anyone living; the urgency is to begin now.",
+      "tags": [
+        "time",
+        "impermanence",
+        "naam",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1368.R0XZ",
+      "from": "sg.1368.C1V8",
+      "to": "sg.1368.R0XZ",
+      "original": "ਮਰਨੇ ਤੇ ਕਿਆ ਡਰਪਨਾ ਜਬ ਹਾਥਿ ਸਿਧਉਰਾ ਲੀਨ ॥੭੧॥",
+      "reading": "Bhagat Kabir Ji says it has come about that what the mind longed for has been done; why fear dying once the vermilion-marked coconut is in hand? He borrows the image of a woman of his time ascending the pyre to picture total, fearless commitment. In the reading of Prof. Sahib Singh one who receives the gift of devotion lets go of self-conceit without fear and with joy.",
+      "concerns": "fear of change, wholehearted commitment, letting go of ego, finding courage",
+      "cautions": "Uses the sati custom only as a figure of total commitment; it does not endorse sati, which the Gurus condemned, and it is not a wish for death. It must never be read as encouragement of self-harm.",
+      "tags": [
+        "courage",
+        "fear-of-death",
+        "death-imagery",
+        "surrender",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1368.828V",
+      "from": "sg.1368.828V",
+      "to": "sg.1368.47QC",
+      "original": "ਕਬੀਰ ਰਸ ਕੋ ਗਾਂਡੋ ਚੂਸੀਐ ਗੁਨ ਕਉ ਮਰੀਐ ਰੋਇ ॥",
+      "reading": "Bhagat Kabir Ji says sugarcane is crushed for the sake of its juice, and for the sake of virtue one should bear hardship even to dying to oneself; no one calls a person without virtue good. As the cane yields sweetness only when pressed, character comes by giving up self-conceit and faults.",
+      "concerns": "building character, effort toward virtue, reputation, perseverance in self-improvement",
+      "cautions": "Not a call to suffer for its own sake or to harm oneself; the dying is to self-conceit and faults.",
+      "tags": [
+        "self-reflection",
+        "patience",
+        "honest-living",
+        "death-imagery"
+      ]
+    },
+    {
+      "witness": "sg.1368.KA4Q",
+      "from": "sg.1368.2VMN",
+      "to": "sg.1368.KA4Q",
+      "original": "ਗੁਰੁ ਜੁ ਨ ਚੇਤਹਿ ਆਪਨੋ ਅਧ ਮਾਝਿ ਲੀਜਹਿਗੇ ਲੂਟਿ ॥੭੩॥",
+      "reading": "Bhagat Kabir Ji says a clay pitcher full of water will break today or tomorrow. Those who do not remember their Guru will be plundered midway. The fragile pitcher is the body; forgetting the Guru leaves one's virtues to be stripped away on the road of life.",
+      "concerns": "fragility of life, neglecting spiritual guidance, losing one's way midway through life",
+      "cautions": "Not a threat or prediction; being plundered is spiritual imagery for losing virtue.",
+      "tags": [
+        "impermanence",
+        "guru",
+        "body"
+      ]
+    },
+    {
+      "witness": "sg.1368.LHNK",
+      "from": "sg.1368.5QUB",
+      "to": "sg.1368.LHNK",
+      "original": "ਗਲੇ ਹਮਾਰੇ ਜੇਵਰੀ ਜਹ ਖਿੰਚੈ ਤਹ ਜਾਉ ॥੭੪॥",
+      "reading": "Bhagat Kabir Ji calls himself the dog of Ram, named Motia, with a cord around his neck: wherever he is pulled, there he goes. The humble image speaks of belonging to the Lord, being cared for at His door, and following His will willingly.",
+      "concerns": "surrender to divine will, humility, loyalty, letting go of control",
+      "cautions": "Not self-contempt and not advice to submit to any human's domination; it is surrender to the Lord.",
+      "tags": [
+        "surrender",
+        "hukam",
+        "humility",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1368.SFED",
+      "from": "sg.1368.U3AT",
+      "to": "sg.1368.SFED",
+      "original": "ਹਿਰਦੈ ਰਾਮੁ ਨ ਚੇਤਹੀ ਇਹ ਜਪਨੀ ਕਿਆ ਹੋਇ ॥੭੫॥",
+      "reading": "Bhagat Kabir Ji asks why one shows people a rosary of wood. If one does not remember Ram in the heart, what good is the rosary? Echoing his first salok, outward display without inner remembrance is empty.",
+      "concerns": "religious display, hypocrisy, going through the motions, inner versus outer practice",
+      "cautions": "Does not forbid the rosary itself; it critiques display without remembrance.",
+      "tags": [
+        "ritual-critique",
+        "naam",
+        "self-reflection"
+      ]
+    },
+    {
+      "witness": "sg.1368.3M0Y",
+      "from": "sg.1368.3M0Y",
+      "to": "sg.1368.VZ4D",
+      "original": "ਕਬੀਰ ਬਿਰਹੁ ਭੁਯੰਗਮੁ ਮਨਿ ਬਸੈ ਮੰਤੁ ਨ ਮਾਨੈ ਕੋਇ ॥",
+      "reading": "Bhagat Kabir Ji says the serpent of separation lives in the mind and no charm can subdue it. One separated from Ram cannot live, and if such a one lives, they live as if crazed. It is the intensity of the soul's longing for the Divine, pictured as a snakebite that no remedy reaches.",
+      "concerns": "spiritual longing, feeling far from God, intense yearning for the Divine",
+      "cautions": "Separation is the soul's longing for the Divine, not a human breakup or a statement about mental illness; crazed is a figure of love-longing, not a diagnosis, and it is no wish to stop living.",
+      "tags": [
+        "devotional-separation",
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1368.NLBH",
+      "from": "sg.1368.2F6C",
+      "to": "sg.1368.NLBH",
+      "original": "ਤਿਹ ਮਿਲਿ ਤੇਊ ਊਤਮ ਭਏ ਲੋਹ ਕਾਠ ਨਿਰਗੰਧ ॥੭੭॥",
+      "reading": "Bhagat Kabir Ji says the philosopher's stone and sandalwood share one quality: by contact with them, iron and scentless wood become excellent, the one turned to gold, the other made fragrant. The image is of the holy and the Guru, whose company raises ordinary people.",
+      "concerns": "influence of mentors and good company, hope for personal change, transformation",
+      "cautions": "Does not call anyone worthless; it speaks of transformation through holy company.",
+      "tags": [
+        "sangat",
+        "company",
+        "guru"
+      ]
+    },
+    {
+      "witness": "sg.1368.91QA",
+      "from": "sg.1368.S0TU",
+      "to": "sg.1368.91QA",
+      "original": "ਏਕੁ ਜੁ ਸਾਧੂ ਮੋੁਹਿ ਮਿਲਿਓ ਤਿਨੑਿ ਲੀਆ ਅੰਚਲਿ ਲਾਇ ॥੭੮॥",
+      "reading": "Bhagat Kabir Ji says the club of Jam is hard and cannot be endured, but he met one holy one who took him under the hem of his robe. In the reading of Prof. Sahib Singh the holy one is the Guru, whose shelter keeps one from being struck down by the vices. Jam's club is spiritual imagery for the terror of a life without refuge.",
+      "concerns": "fear of death, anxiety, needing protection, finding a guide",
+      "cautions": "Jam's club is spiritual imagery, not a literal threat, and it does not endorse any self-styled holy man.",
+      "tags": [
+        "guru",
+        "fear-of-death",
+        "death-imagery",
+        "sangat"
+      ]
+    },
+    {
+      "witness": "sg.1368.K7HZ",
+      "from": "sg.1368.DEDM",
+      "to": "sg.1368.K7HZ",
+      "original": "ਇਹ ਤਉ ਬਸਤੁ ਗੁਪਾਲ ਕੀ ਜਬ ਭਾਵੈ ਲੇਇ ਖਸਿ ॥੭੯॥",
+      "reading": "Bhagat Kabir Ji says the physician claims he alone is skilled and the medicine is in his control. But life is a thing entrusted by Gopal, who takes it back whenever He pleases. Human skill has its limits; life itself rests in the Lord's Hukam.",
+      "concerns": "illness, relying on doctors, fear of losing a loved one, wanting control over health outcomes",
+      "cautions": "Not advice to refuse medical care or a slight on healers; it acknowledges limits of control. It predicts nothing about any illness.",
+      "tags": [
+        "hukam",
+        "death-imagery",
+        "pride",
+        "helplessness"
+      ]
+    },
+    {
+      "witness": "sg.1368.BPML",
+      "from": "sg.1368.ZFCD",
+      "to": "sg.1368.BPML",
+      "original": "ਨਦੀ ਨਾਵ ਸੰਜੋਗ ਜਿਉ ਬਹੁਰਿ ਨ ਮਿਲਹੈ ਆਇ ॥੮੦॥",
+      "reading": "Bhagat Kabir Ji says go ahead and beat your kettle-drum for ten days. Like strangers who meet on a ferry crossing a river, people will not meet again. Fanfare and pleasure last only a short while, and this life and its meetings do not return.",
+      "concerns": "fleeting fame and success, the brevity of relationships, impermanence, grief over separation",
+      "cautions": "Not a dismissal of love for family or friends and not a prediction of separation; it reminds of transience.",
+      "tags": [
+        "impermanence",
+        "pride",
+        "time"
+      ]
+    },
+    {
+      "witness": "sg.1368.174M",
+      "from": "sg.1368.ZR6Y",
+      "to": "sg.1368.174M",
+      "original": "ਬਸੁਧਾ ਕਾਗਦੁ ਜਉ ਕਰਉ ਹਰਿ ਜਸੁ ਲਿਖਨੁ ਨ ਜਾਇ ॥੮੧॥",
+      "reading": "Bhagat Kabir Ji says that even if he made the seven seas into ink, all the forests into pens and the whole earth into paper, the praise of Hari could not be written. The image expresses the boundlessness of the Lord's glory, beyond any telling.",
+      "concerns": "awe and wonder, gratitude, wanting to praise God, study interest in the limitless praise of the Divine",
+      "cautions": "Hyperbole of devotion, not a literal claim; it does not discourage writing or singing praise.",
+      "tags": [
+        "devotion"
+      ]
+    },
+    {
+      "witness": "sg.1368.XL1Y",
+      "from": "sg.1368.XL1Y",
+      "to": "sg.1368.XMQM",
+      "original": "ਕਬੀਰ ਜਾਤਿ ਜੁਲਾਹਾ ਕਿਆ ਕਰੈ ਹਿਰਦੈ ਬਸੇ ਗੁਪਾਲ ॥",
+      "reading": "Bhagat Kabir Ji asks what his weaver caste can do to him when Gopal dwells in his heart. He tells himself to meet the all-pervading Lord in embrace, through remembrance, and all entanglements will end. Low social standing cannot diminish one in whom the Lord lives.",
+      "concerns": "caste stigma, low social status, self-worth, feeling entangled in worldly troubles",
+      "cautions": "Not a statement about any occupation's worth beyond rejecting caste stigma; it does not promise that worldly troubles vanish.",
+      "tags": [
+        "caste",
+        "devotion",
+        "grace"
+      ]
+    },
+    {
+      "witness": "sg.1368.BYJF",
+      "from": "sg.1368.F2RB",
+      "to": "sg.1368.BYJF",
+      "original": "ਪਾਂਚਉ ਲਰਿਕੇ ਮਾਰਿ ਕੈ ਰਹੈ ਰਾਮ ਲਿਉ ਲਾਇ ॥੮੩॥",
+      "reading": "Bhagat Kabir Ji says there is hardly anyone who will burn down his own house and slay his five boys to remain attuned to Ram. As in the earlier salok, the house is self-centred attachment to the body and the five boys are lust, anger, greed, attachment and pride, so the image is of the rare inner work of overcoming them.",
+      "concerns": "struggling with lust, anger, greed, attachment or pride, wanting to overcome bad habits, ego",
+      "cautions": "Purely metaphorical: burning the house and slaying the five boys means overcoming ego and the five vices. It must never be read as harming family, property or oneself.",
+      "tags": [
+        "haumai",
+        "attachment",
+        "greed",
+        "anger"
+      ]
+    },
+    {
+      "witness": "sg.1368.UFUP",
+      "from": "sg.1368.UFUP",
+      "to": "sg.1368.TGJQ",
+      "original": "ਕਬੀਰ ਐਸਾ ਕੋ ਨਹੀ ਇਹੁ ਤਨੁ ਦੇਵੈ ਫੂਕਿ ॥",
+      "reading": "Bhagat Kabir Ji says there is hardly anyone who will burn away this body, meaning burn away attachment to the body and the ego bound up with it. The blind world does not understand, though Kabir keeps calling out. It continues the theme of dying to self, voiced as a warning the world ignores.",
+      "concerns": "attachment to the body and self-image, ego, feeling unheard when giving advice",
+      "cautions": "Metaphorical: burning the body means burning away attachment to it. It must never be read as encouragement of self-harm; blind is a figure for spiritual unawareness, not disability.",
+      "tags": [
+        "body",
+        "attachment",
+        "haumai"
+      ]
+    },
+    {
+      "witness": "sg.1368.2286",
+      "from": "sg.1368.2286",
+      "to": "sg.1368.3NQY",
+      "original": "ਕਬੀਰ ਸਤੀ ਪੁਕਾਰੈ ਚਿਹ ਚੜੀ ਸੁਨੁ ਹੋ ਬੀਰ ਮਸਾਨ ॥",
+      "reading": "Bhagat Kabir Ji pictures a satee on the pyre crying out to the cremation fire as a brother: everyone else has gone away, and in the end it is only you and me. In the reading of Prof. Sahib Singh the satee is the soul-bride separated from her Husband Lord, and the fire is the praise of the Lord that burns away attachment to the body, the one help left when worldly companions depart.",
+      "concerns": "feeling abandoned by others, facing the end alone, letting go of attachment, longing for the Divine",
+      "cautions": "Uses the sati custom only as an image; it does not endorse sati, which the Gurus condemned, and it is not a wish for death. It must never be read as encouragement of self-harm; the bride is the soul longing for the Divine.",
+      "tags": [
+        "devotional-separation",
+        "bride-imagery",
+        "death-imagery",
+        "attachment",
+        "surrender"
+      ]
+    }
+  ]
+}
