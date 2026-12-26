@@ -9,7 +9,8 @@ import {topics} from '../../shared/v2';
 // largest authored 2.9.0 variant (about 5.4 KB of JSON), so the release
 // gates, ordering, decision maps and size limits can be exercised before the
 // real Siree and Maajh lessons exist. The copy is deliberately meaningless.
-const pad={en:'quiet river morning bread lamp ',hi:'शांत नदी सुबह रोटी दीया ',pa:'ਸ਼ਾਂਤ ਨਦੀ ਸਵੇਰ ਰੋਟੀ ਦੀਵਾ '};
+// Short sentences, so the padding passes the same sentence-length gate as real lessons.
+const pad={en:'quiet river morning bread lamp. ',hi:'शांत नदी सुबह रोटी दीया। ',pa:'ਸ਼ਾਂਤ ਨਦੀ ਸਵੇਰ ਰੋਟੀ ਦੀਵਾ। '};
 const words={
   en:{title:'Fixture',scene:'Fixture scene',read:'Fixture reading',ask:'What would you do',yes:'Choose the first path',
     no:'Choose the second path',why:'Fixture reason',take:'Fixture goal',today:'Fixture reflection',later:'Later fixture',
