@@ -40,7 +40,7 @@ The lab trace format is unchanged (`lab-timing` rows `[windowMs, decodeMs, index
 2. Tap **Listen** without opening any prayer. Expect the concise disclosure, the model opt-in, then the Android microphone prompt. Deny once: manual search stays available and the permission stays off. Grant on the second attempt.
 3. Expect *Listening anywhere in Sri Guru Granth Sahib Ji…*, no text until a lock, then Japji opening on its Pauri with Raag/author/Ang line and the next two lines.
 4. **No access after stop:** tap Stop, then within 2 s run `adb shell dumpsys audio` and `adb shell dumpsys media.audio_flinger`. Pass: no active recording client for `com.soulstride.spiritualapp.preview` and the privacy indicator is gone. Repeat after HOME (background) and after switching the profile to a younger reader.
-5. Permission loss while listening: `adb shell pm revoke com.soulstride.spiritualapp.preview android.permission.RECORD_AUDIO`. Pass: capture ends (*Listening paused*), the passage stays readable, nothing restarts without a tap.
+5. Permission loss while listening: `adb shell pm revoke com.soulstride.spiritualapp.preview android.permission.RECORD_AUDIO`. On Android 13 and later a runtime-permission revoke kills the app process, so *Listening paused* cannot appear. Pass: the process ends, nothing is recorded afterwards, and relaunching does not resume Live without a tap. Check the in-app paused state separately by denying the permission at the system prompt.
 
 ## 3. Reconnection
 

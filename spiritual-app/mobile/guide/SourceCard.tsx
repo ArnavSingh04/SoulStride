@@ -1,6 +1,6 @@
 import React,{useState} from 'react';
 import {Keyboard,Pressable,View} from 'react-native';
-import {Ionicons} from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import type {Line} from '../../shared/v1';
 import {authorName} from '../../sources/titles';
 import {resolveLayers} from '../layers';

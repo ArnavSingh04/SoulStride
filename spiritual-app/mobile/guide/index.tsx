@@ -34,6 +34,8 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
   const [failed,retry]=useState<string>();
   const scroll=useRef<ScrollView>(null);
   const focusReply=useRef<string|undefined>(undefined);
+  // Where the reader was in the conversation, restored after a source opens the Reader and Back returns.
+  const offset=useRef(0);
   const current=useRef<Work|undefined>(undefined);
   const managed=!!session?.managed||s.stage==='child';
   const [withdrawn,lock]=useState<Session>();
@@ -92,7 +94,11 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       .finally(()=>{if(active&&gate.current===session)restore(false)});
     return ()=>{active=false};
   },[session,managed,allowed]);
-  useEffect(()=>{if(!visible)Keyboard.dismiss()},[visible]);
+  useEffect(()=>{
+    if(!visible){Keyboard.dismiss();return}
+    const y=offset.current;
+    if(y>0)requestAnimationFrame(()=>scroll.current?.scrollTo({y,animated:false}));
+  },[visible]);
   useEffect(()=>{
     const expire=()=>{
       if(window===thread.current&&!active(window,Date.now()))reset(true);
@@ -235,7 +241,8 @@ export function Guide({device,open,openAa,settings,toRead,visible,keyboard}:Prop
       <Tool id="guide-settings" label={t('Settings','सेटिंग्स','ਸੈਟਿੰਗਾਂ')} icon="settings-outline" onPress={settings}/>
     </Bar>
     <Divider inset={0}/>
-    <ScrollView ref={scroll} keyboardShouldPersistTaps="handled"
+    <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" scrollEventThrottle={100}
+      onScroll={event=>{if(visible)offset.current=event.nativeEvent.contentOffset.y}}
       onContentSizeChange={()=>{if(!focusReply.current&&(busy||issue))scroll.current?.scrollToEnd({animated:false})}}
       onLayout={()=>{if(!focusReply.current&&busy)scroll.current?.scrollToEnd({animated:false})}}
       contentContainerStyle={{paddingHorizontal:16,paddingVertical:12,gap:16,flexGrow:1}}>
