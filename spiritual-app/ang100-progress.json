@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "baseline": {
     "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
     "branch": "codex/soulstride-next-20261214",
@@ -156,14 +156,14 @@
         "angs": "25-32"
       },
       "N3": {
-        "status": "interrupted (spend limit, nothing cached); relaunch",
+        "status": "running (relaunched)",
         "runId": "wf_cf4d7216-fab",
         "angs": "68-81"
       },
       "V1": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_d8f04f50-6b2",
-        "script": "scripts/workflows/revise-batch.workflow.js",
+        "commit": "2043eaa",
         "lessons": 20
       }
     },
@@ -184,15 +184,18 @@
     },
     "lessonCount": {
       "newOrRewritten": 87,
-      "note": "calibration 3 + N1 16 + R1 16 + R2 17 + N2 19 + R3 16"
+      "revised": 21,
+      "note": "87 new/rewritten Siree + japji.33; 20 more audited revisions"
     },
     "stagedEdition": {
       "version": "2.10.0",
-      "digest": "aa592bcc… (before R3)",
-      "lessons": 192,
-      "archived": 64,
+      "digest": "813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf",
+      "lessons": 191,
+      "archived": 47,
       "through": "sg.68.PWTE",
-      "activated": false
+      "activated": true,
+      "contentCommit": "7ad4eeb",
+      "ledger": "4febbcc"
     }
   },
   "workstreams": {
@@ -207,7 +210,7 @@
     "play": "checklist bb32062"
   },
   "lastSuccessfulCommand": "git push origin claude/ang100-lessons (2bb5a7f); Workflow V1 launched",
-  "next": "After V1: relaunch N3 (wf_cf4d7216-fab) then continue R4/N4 in source order; when QA reports, fix defects, rebuild 12x if needed, publish private installer; stage+activate interim 2.10.0 after verification.",
+  "next": "Merge edition chaining (2.11.0); continue N3 then R4/N4 in source order; build family 124 with QA fixes; publish private installer.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -218,7 +221,7 @@
       "005-access"
     ],
     "alias": 37,
-    "teaching": "2.9.0",
+    "teaching": "2.10.0 (fallback 2.9.0)",
     "guideIndex": "64d2c715…"
   },
   "release": {
@@ -227,13 +230,14 @@
       "sha256": "c3a3a2c11dd855d1aa2f1384a81b113ce333b234959b7c958545c776e7b61010",
       "commit": "6ba66bf",
       "installed": false,
-      "qa": "running"
+      "qa": "done: evidence/ang100/android/README.md (205d1ba)",
+      "nextBuild": ">=124 (LAB 122, 123 used)"
     },
     "staging": {
       "alias": 38,
       "previous": 37,
       "guideIndex": "3143ee3d… (rollback 64d2c715…)",
-      "teaching": "2.9.0",
+      "teaching": "2.10.0",
       "migrations": [
         "005-access",
         "006-guide-readings"
