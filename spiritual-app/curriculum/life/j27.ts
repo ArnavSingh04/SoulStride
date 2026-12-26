@@ -1,225 +1,260 @@
 import {story,type Unit} from './author';
 
+// Japji Pauri 27 (So Dar) · Ang 6 · Guru Nanak Dev Ji · jp.268–jp.289
+// Hindi and Punjabi protagonists: child and young adult feminine, teen and adult masculine.
 export const j27:Unit={
   id:'japji.27.song',origins:['japji.27.song','japji.27'],topic:'trust',
   focus:[['jp.268','jp.269','jp.270','jp.271'],['jp.281','jp.282','jp.283'],['jp.287','jp.288','jp.289']],
-  movement:'After even a multitude of speakers cannot exhaust the priceless One comes a question about the door and dwelling of the One who cares for all. Instruments, air, water, fire, sages, places, worlds and singers beyond recall praise. The ever true Maker beholds the work. None can order the Sovereign. The close turns us towards living in that will. Next a traveller’s outward signs become an inward question.',
-  insight:'I can bring a very particular longing to the One who cares for all. My voice can join the song. Even the person at its head has no power to issue orders to the One or to speak in that place.',
-  tension:'The blue door matters to a young renter. A child waits for wind, a teen wants to save a tree and a sibling hears a decision made for their father.',
-  mistake:['If I ask with my whole heart, the answer has to be the one I pictured.','अगर पूरे दिल से माँगूँ तो वही मिलना चाहिए जो मैंने सोचा था।','ਜੇ ਪੂਰੇ ਦਿਲੋਂ ਮੰਗਾਂ ਤਾਂ ਓਹੀ ਮਿਲਣਾ ਚਾਹੀਦਾ ਏ ਜੋ ਮੈਂ ਸੋਚਿਆ ਸੀ।'],
-  change:'Let the question about the One’s door open up my question about our door. Keep asking honestly, act where I can and resist turning my wish into a divine instruction.',
-  later:'When the wind suits me, a tree is saved, a home comes through or a group chooses me, can I still hear the difference between joining in and being in charge?',
-  caution:'A door or a song at home is an application, not a definition of the divine dwelling. Do not treat a setback as punishment, prescribe a reason for a delay or equate living in divine will with submitting to a relative. So Dar later in the reader has its own occurrence IDs.',
+  movement:'Pauri 26 ends with speaker after speaker unable to tell the priceless One. Pauri 27 opens with a question: what is that door, what is that home, where the One sits and cares for all? The answer is a song. Countless instruments and players, raags and singers; air, water and fire; Dharam Raj at the door and the recorders of deeds; gods, siddhs, scholars, the contented and the brave; jewels, pilgrimage places, every kind of life and whole worlds held in place. Those who please the One, steeped in love, sing, and more sing than Nanak can call to mind. Then the ever-true Master who is and will be, maker of the many-coloured world, beholds the work as befits that greatness. The One does what pleases the One; no order can be given. The Sovereign of kings: Nanak, live in that will. Pauri 28 next turns a yogi’s outward signs into an inward discipline.',
+  insight:'The Pauri answers its question about the One’s door with a song so vast that Nanak cannot call all its singers to mind. Praise is what the whole creation is already doing, each in its own way, and my prayer and praise join that song rather than conduct it. The Maker beholds and cares for all of it, does what pleases the One and takes no orders, whether from the most sincere singer, the largest number of voices or the person at the head of the table. Living in that will means asking honestly, praising even when there is nothing left to ask, acting where I can, and never claiming to know or speak for the One’s answer.',
+  tension:'A girl and her little brother wait for wind for their kite. A boy has prayed all week to save a school tree that his friend needs gone for a ramp. A young woman promises her sister a flat because they prayed for it. A younger son hears his elder brother call his own decision Waheguru’s will while their father folds his list of questions.',
+  mistake:['If I ask or sing sincerely enough, or speak with enough authority, my wish becomes the One’s will.',
+    'अगर सच्चे दिल से माँगा या गाया जाए, या बात में अधिकार हो, तो अपनी चाह ही उस एक की रज़ा बन जाती है।',
+    'ਜੇ ਸੱਚੇ ਦਿਲੋਂ ਮੰਗਿਆ ਜਾਂ ਗਾਇਆ ਜਾਵੇ, ਜਾਂ ਗੱਲ ਵਿਚ ਅਧਿਕਾਰ ਹੋਵੇ, ਤਾਂ ਆਪਣੀ ਚਾਹ ਈ ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਬਣ ਜਾਂਦੀ ਏ।'],
+  change:'Let the question about the One’s door open into listening: so many voices already sing, more than I can call to mind. Join in, ask honestly, keep praising when there is nothing left to ask, act where I can, and stop turning a wish, a count of prayers or a family seat into a divine instruction.',
+  later:'A friend saying Waheguru so she is picked to take the class hamster home, a hundred comments before an exam, a scholarship that went one way and not the other, and a daughter who thinks her father’s ardas counts for more each test whether a voice can join the song without being put in charge of it.',
+  caution:'A door, a kite or a song at home is an application, not a definition of the divine dwelling. That air, water and fire sing is given as one reading (they praise by doing what they were made to do, after Sahib Singh), not as a literal sound. The many singers named, including figures from several traditions, are singers at the One’s door; do not turn this into a claim that all paths are the same, or into a ranking of them. Asking for a particular thing is never the fault; claiming the answer is. Do not treat a setback as punishment, give a reason for a delay or a success, promise an outcome for ardas, paath or a count of prayers, or equate living in divine will with submitting to a relative or an eldest. So Dar later in the reader has its own occurrence IDs.',
   stories:{
-    young:story(`
-# The blue front door
-scene There’s a photo of a blue door in your phone. Behind it is the first flat you and your sister can afford within walking distance of her night shift. You both prayed for it. The agent will call by five. Another viewing starts at four. “Cancel it,” you hear yourself saying. “We asked Waheguru together. That’s our door.”
-~ Which part would be hardest to take back?
-= The bit where I made her so sure. | For once she looked as if she might get some sleep.
-= The bit about cancelling. | You’ve put your life on hold to go to viewings.
-read Guru Nanak Dev Ji asks what that door, that home, could be like from which the One cares for all. Listen to who sings there. Wind, water, fire, devotees lost in love, whole worlds, and still there are voices we haven’t thought of. The Maker beholds it all. No one can give the One orders. We’re invited to live in the will of that Sovereign.
-? phone | “I thought you meant every word when we asked for that place,” your sister says. | You did. What would you like to take back?
-- prayer | “I shouldn’t have named the flat. Next time I’ll just ask for somewhere to live.” | You’re open to another place. Did it become an order when you named the door or when you guaranteed the answer?
-+ guarantee | “I meant every word. I’m sorry I promised you the keys. Let’s go to the viewing.” | On the way there she asks if you still want the place. More than ever. You can tell her that too.
-? five | At five, the agent rings. Someone else has signed. Your next viewing is tomorrow. Your sister sits down on the kerb. “I can’t ask for anything else today.” | What might the first question about that other door let you say to her?
-+ sit | “Then let’s sit here. I keep thinking about the One who looks after everyone. That still includes us.” | She rests her head against you. No new address yet. You can remember the One together even when neither of you has another request.
-- later | “You can rest. I’ll ask for the place we see tomorrow. I’m sure Waheguru’s keeping it for us.” | You want to take a turn carrying the worry. Can you promise there’s a particular address waiting for you?
-take I meant every word of the prayer. It was the promise I made afterwards that I needed to take back.
-today Is there something you’ve been afraid to ask for because it matters so much? You can name it when you pray.
-@ keys | You get the keys to a different place. There’s a bus from the hospital to the front gate. “Now I can tell you why Waheguru kept us waiting,” your sister says. | How could you share her delight in that first ride home?
-- route | “That must be why we missed the first flat. Waheguru wanted you to have this bus.” | The route will make a real difference. Even from the front seat, how much of the Maker’s view do you have?
-+ ride | “I don’t know why we had to wait. I could sing with thanks every time that bus pulls up.” | You’ve got something very particular to be grateful for, even with the earlier question still open.
-`,`
-
-# नीला दरवाज़ा
-scene आपके फ़ोन में एक नीले दरवाज़े की तस्वीर है। पहली बार ऐसा फ़्लैट मिला है जिसका किराया आप दोनों दे सकते हैं और जहाँ से बहन रात की ड्यूटी पर पैदल जा सकती है। आप दोनों ने मिलकर अरदास की। एजेंट का फ़ोन पाँच बजे तक आएगा। चार बजे एक और घर देखने जाना है। “मना कर दे,” आपके मुँह से निकला। “हम दोनों ने वाहेगुरु से माँगा है। ये घर हमारा ही है।”
-~ अब कौन सी बात वापस लेना सबसे मुश्किल लग रहा है?
-= बहन को इतना यक़ीन दिला दिया। | कितने दिनों बाद लगा कि आज उसे नींद आएगी।
-= दूसरा घर देखने के लिए मना करने को कहा। | घर देखने के चक्कर में आपका हर काम रुका हुआ है।
-read गुरु नानक देव जी पूछते हैं, कैसा होगा वो दर, कैसा होगा वो घर जहाँ से वो एक सबको सँभालता है? सुनिए कौन-कौन गा रहा है। हवा, पानी, आग, प्रेम में डूबे भक्त, कितने ही संसार और इतनी आवाज़ें कि सब याद भी न आएँ। बनाने वाला सबको देखता है। उस पर किसी का हुकम नहीं चलता। आख़िर में उस बादशाह की रज़ा में जीने की बात आती है।
-? phone | बहन बोली, “तुमने वो घर सच्चे दिल से ही माँगा था ना?” | माँगा तो था। कौन सी बात वापस लेना चाहेंगे?
-- prayer | “फ़्लैट का नाम नहीं लेना चाहिए था। अगली बार बस सिर पर छत माँगूँगा।” | आप किसी और जगह भी रहने को तैयार हैं। पर माँग हुकम कब बनी? वो घर माँगते वक़्त या मिलने की गारंटी देते वक़्त?
-+ guarantee | “पूरे दिल से माँगा था। माफ़ करना, चाबी मिलने का वादा कर बैठा। चल, दूसरा घर भी देख आएँ।” | रास्ते में वो पूछती है, “अब भी वही घर चाहिए?” पहले से भी ज़्यादा। ये भी उसे बता सकते हैं।
-? five | पाँच बजे फ़ोन आया। फ़्लैट किसी और को मिल गया। अगला घर कल देखने जाना है। बहन फुटपाथ पर बैठ गई। “आज तो मुझसे और कुछ नहीं माँगा जाएगा।” | उस दर के बारे में पहला सवाल याद करके उससे क्या कह सकते हैं?
-+ sit | “तो चल, यहीं बैठते हैं। मुझे तो बार-बार वही बात याद आ रही है कि वो एक सबको सँभालता है। हम दोनों भी तो सबमें हैं।” | वो आपके कंधे पर सिर रख देती है। अभी नया पता नहीं मिला। जब और कुछ माँगने को न हो तब भी दोनों साथ बैठकर वाहेगुरु को याद कर सकते हैं।
-- later | “तू आराम कर। जो घर कल देखने जाएँगे वो मैं माँग लूँगा। पक्का वाहेगुरु ने वही हमारे लिए रखा है।” | अब आप ख़ुद ये फ़िक्र उठाना चाहते हैं। क्या ये वादा कर सकते हैं कि हमारे लिए कोई ख़ास पता तय है?
-take अरदास का एक-एक बोल दिल से निकला था। वापस तो वो वादा लेना था जो मैंने बाद में किया।
-today किसी चीज़ की इतनी चाह है कि उसे माँगने में भी डर लगता है? अरदास में उसका नाम ले सकते हैं।
-@ keys | दूसरे घर की चाबी मिल गई। अस्पताल से सीधी बस घर के दरवाज़े तक आती है। बहन बोली, “अब समझ आया कि वाहेगुरु ने इतना इंतज़ार क्यों करवाया।” | पहली बार उस बस में घर लौटते हुए उसकी ख़ुशी में कैसे शामिल होंगे?
-- route | “तभी तो पहला घर नहीं मिला। वाहेगुरु चाहते थे कि तुम्हें ये बस मिले।” | इस बस से उसे बड़ी आसानी होगी। सबसे आगे बैठकर भी क्या उतना दिखेगा जितना बनाने वाले को दिखता है?
-+ ride | “इंतज़ार क्यों करना पड़ा ये तो नहीं पता। पर हर बार इस बस को आता देखकर शुक्र मनाने का दिल करेगा।” | पहले सवाल का जवाब अभी भी नहीं मिला। शुक्र करने के लिए आपके पास एक ख़ास वजह है।
-`,`
-
-# ਨੀਲਾ ਬੂਹਾ
-scene ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿਚ ਇਕ ਨੀਲੇ ਬੂਹੇ ਦੀ ਤਸਵੀਰ ਏ। ਪਹਿਲੀ ਵਾਰ ਕੋਈ ਅਜਿਹਾ ਘਰ ਲੱਭਾ ਏ ਜਿਹਦਾ ਕਿਰਾਇਆ ਤੁਸੀਂ ਦੋਵੇਂ ਦੇ ਸਕਦੇ ਹੋ ਤੇ ਜਿੱਥੋਂ ਭੈਣ ਰਾਤ ਦੀ ਡਿਊਟੀ ’ਤੇ ਪੈਦਲ ਜਾ ਸਕਦੀ ਏ। ਤੁਸੀਂ ਦੋਹਾਂ ਨੇ ਰਲ਼ ਕੇ ਅਰਦਾਸ ਕੀਤੀ। ਏਜੰਟ ਨੇ ਪੰਜ ਵਜੇ ਤਕ ਫ਼ੋਨ ਕਰਨਾ ਏ। ਚਾਰ ਵਜੇ ਇਕ ਹੋਰ ਘਰ ਵੇਖਣ ਜਾਣਾ ਏ। “ਮਨਾ ਕਰ ਦੇ,” ਤੁਹਾਡੇ ਮੂੰਹੋਂ ਨਿਕਲਿਆ। “ਆਪਾਂ ਦੋਹਾਂ ਨੇ ਵਾਹਿਗੁਰੂ ਕੋਲੋਂ ਮੰਗਿਆ ਏ। ਇਹ ਘਰ ਆਪਣਾ ਈ ਏ।”
-~ ਹੁਣ ਕਿਹੜੀ ਗੱਲ ਵਾਪਸ ਲੈਣੀ ਸਭ ਤੋਂ ਔਖੀ ਲੱਗਦੀ ਏ?
-= ਭੈਣ ਨੂੰ ਐਨਾ ਯਕੀਨ ਦਿਵਾ ਦਿੱਤਾ। | ਕਿੰਨੇ ਦਿਨਾਂ ਪਿੱਛੋਂ ਲੱਗਾ ਕਿ ਅੱਜ ਉਹਨੂੰ ਨੀਂਦ ਆ ਜਾਊ।
-= ਦੂਜਾ ਘਰ ਵੇਖਣ ਤੋਂ ਨਾਂਹ ਕਰਨ ਨੂੰ ਆਖ ਦਿੱਤਾ। | ਘਰ ਵੇਖਣ ਦੇ ਚੱਕਰ ਵਿਚ ਤੁਹਾਡਾ ਹਰੇਕ ਕੰਮ ਰੁਕਿਆ ਪਿਆ ਏ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਨੇ, ਕਿਹੋ ਜਿਹਾ ਹੋਊ ਉਹ ਦਰ, ਕਿਹੋ ਜਿਹਾ ਹੋਊ ਉਹ ਘਰ ਜਿੱਥੋਂ ਉਹ ਇਕ ਸਾਰਿਆਂ ਨੂੰ ਸਾਂਭਦਾ ਏ? ਸੁਣੋ ਕੌਣ ਕੌਣ ਗਾਉਂਦਾ ਏ। ਹਵਾ, ਪਾਣੀ, ਅੱਗ, ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਭਗਤ, ਕਿੰਨੇ ਹੀ ਸੰਸਾਰ ਤੇ ਐਨੀਆਂ ਆਵਾਜ਼ਾਂ ਕਿ ਸਾਰੀਆਂ ਚੇਤੇ ਵੀ ਨਾ ਆਉਣ। ਬਣਾਉਣ ਵਾਲਾ ਸਭ ਵੇਖਦਾ ਏ। ਉਹਦੇ ਉੱਤੇ ਕਿਸੇ ਦਾ ਹੁਕਮ ਨਹੀਂ ਚੱਲਦਾ। ਅਖ਼ੀਰ ਵਿਚ ਉਸ ਪਾਤਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹਿਣ ਦੀ ਗੱਲ ਆਉਂਦੀ ਏ।
-? phone | ਭੈਣ ਆਖਦੀ ਏ, “ਤੂੰ ਉਹ ਘਰ ਸੱਚੇ ਦਿਲੋਂ ਈ ਮੰਗਿਆ ਸੀ ਨਾ?” | ਮੰਗਿਆ ਤਾਂ ਸੀ। ਕਿਹੜੀ ਗੱਲ ਵਾਪਸ ਲੈਣੀ ਚਾਹੋਗੇ?
-- prayer | “ਘਰ ਦਾ ਨਾਂ ਨਹੀਂ ਸੀ ਲੈਣਾ ਚਾਹੀਦਾ। ਅਗਲੀ ਵਾਰ ਬੱਸ ਸਿਰ ’ਤੇ ਛੱਤ ਮੰਗਾਂਗਾ।” | ਤੁਸੀਂ ਕਿਸੇ ਹੋਰ ਥਾਂ ਵੀ ਰਹਿਣ ਨੂੰ ਤਿਆਰ ਹੋ। ਮੰਗ ਹੁਕਮ ਕਦੋਂ ਬਣੀ? ਉਹ ਘਰ ਮੰਗਣ ਵੇਲੇ ਜਾਂ ਮਿਲਣ ਦੀ ਗਾਰੰਟੀ ਦੇਣ ਵੇਲੇ?
-+ guarantee | “ਪੂਰੇ ਦਿਲੋਂ ਮੰਗਿਆ ਸੀ। ਮਾਫ਼ ਕਰੀਂ, ਚਾਬੀ ਮਿਲਣ ਦਾ ਵਾਅਦਾ ਕਰ ਬੈਠਾ। ਚੱਲ, ਦੂਜਾ ਘਰ ਵੀ ਵੇਖ ਆਈਏ।” | ਰਾਹ ਵਿਚ ਉਹ ਪੁੱਛਦੀ ਏ, “ਅਜੇ ਵੀ ਓਹੀ ਘਰ ਚਾਹੀਦਾ ਏ?” ਪਹਿਲਾਂ ਨਾਲੋਂ ਵੀ ਵੱਧ। ਇਹ ਵੀ ਉਹਨੂੰ ਦੱਸ ਸਕਦੇ ਹੋ।
-? five | ਪੰਜ ਵਜੇ ਫ਼ੋਨ ਆਇਆ। ਘਰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਮਿਲ ਗਿਆ। ਅਗਲਾ ਘਰ ਭਲਕੇ ਵੇਖਣ ਜਾਣਾ ਏ। ਭੈਣ ਫੁੱਟਪਾਥ ’ਤੇ ਬਹਿ ਗਈ। “ਅੱਜ ਤਾਂ ਮੈਥੋਂ ਹੋਰ ਕੁਝ ਨਹੀਂ ਮੰਗਿਆ ਜਾਣਾ।” | ਉਸ ਦਰ ਬਾਰੇ ਪਹਿਲਾ ਸਵਾਲ ਚੇਤੇ ਕਰ ਕੇ ਉਹਨੂੰ ਕੀ ਆਖ ਸਕਦੇ ਹੋ?
-+ sit | “ਫੇਰ ਆ, ਇੱਥੇ ਈ ਬਹਿੰਦੇ ਆਂ। ਮੈਨੂੰ ਤਾਂ ਮੁੜ ਮੁੜ ਓਹੀ ਗੱਲ ਚੇਤੇ ਆਉਂਦੀ ਏ ਕਿ ਉਹ ਇਕ ਸਭ ਨੂੰ ਸਾਂਭਦਾ ਏ। ਆਪਾਂ ਦੋਵੇਂ ਵੀ ਤਾਂ ਸਾਰਿਆਂ ਵਿਚ ਈ ਆਂ।” | ਉਹ ਤੁਹਾਡੇ ਮੋਢੇ ’ਤੇ ਸਿਰ ਰੱਖ ਲੈਂਦੀ ਏ। ਅਜੇ ਨਵਾਂ ਪਤਾ ਨਹੀਂ ਮਿਲਿਆ। ਜਦੋਂ ਹੋਰ ਕੁਝ ਮੰਗਣ ਨੂੰ ਨਾ ਹੋਵੇ ਤਾਂ ਵੀ ਦੋਵੇਂ ਰਲ਼ ਕੇ ਵਾਹਿਗੁਰੂ ਨੂੰ ਚੇਤੇ ਕਰ ਸਕਦੇ ਹੋ।
-- later | “ਤੂੰ ਆਰਾਮ ਕਰ। ਜਿਹੜਾ ਘਰ ਭਲਕੇ ਵੇਖਣ ਜਾਣਾ ਏ ਉਹ ਮੈਂ ਮੰਗ ਲਵਾਂਗਾ। ਮੈਨੂੰ ਪੱਕਾ ਪਤਾ ਏ, ਵਾਹਿਗੁਰੂ ਨੇ ਓਹੀ ਆਪਣੇ ਲਈ ਰੱਖਿਆ ਏ।” | ਹੁਣ ਤੁਸੀਂ ਆਪ ਇਹ ਫ਼ਿਕਰ ਚੁੱਕਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਕੀ ਇਹ ਵਾਅਦਾ ਕਰ ਸਕਦੇ ਹੋ ਕਿ ਆਪਣੇ ਲਈ ਕੋਈ ਖ਼ਾਸ ਪਤਾ ਮਿੱਥਿਆ ਪਿਆ ਏ?
-take ਅਰਦਾਸ ਦਾ ਇਕ ਇਕ ਬੋਲ ਦਿਲੋਂ ਨਿਕਲਿਆ ਸੀ। ਵਾਪਸ ਤਾਂ ਉਹ ਵਾਅਦਾ ਲੈਣਾ ਸੀ ਜੋ ਮੈਂ ਮਗਰੋਂ ਕੀਤਾ।
-today ਕਿਸੇ ਚੀਜ਼ ਦੀ ਐਨੀ ਤਾਂਘ ਏ ਕਿ ਉਹਨੂੰ ਮੰਗਦਿਆਂ ਵੀ ਡਰ ਲੱਗਦਾ ਏ? ਅਰਦਾਸ ਵਿਚ ਉਹਦਾ ਨਾਂ ਲੈ ਸਕਦੇ ਹੋ।
-@ keys | ਦੂਜੇ ਘਰ ਦੀ ਚਾਬੀ ਮਿਲ ਗਈ। ਹਸਪਤਾਲ ਤੋਂ ਸਿੱਧੀ ਬੱਸ ਬੂਹੇ ਤਕ ਆਉਂਦੀ ਏ। ਭੈਣ ਬੋਲੀ, “ਹੁਣ ਪਤਾ ਲੱਗਾ ਕਿ ਵਾਹਿਗੁਰੂ ਨੇ ਐਨੀ ਉਡੀਕ ਕਾਹਤੋਂ ਕਰਾਈ।” | ਪਹਿਲੀ ਵਾਰ ਉਸ ਬੱਸ ਵਿਚ ਘਰ ਮੁੜਦਿਆਂ ਉਹਦੀ ਖ਼ੁਸ਼ੀ ਵਿਚ ਕਿਵੇਂ ਸ਼ਾਮਲ ਹੋਵੋਗੇ?
-- route | “ਤਾਹੀਓਂ ਤਾਂ ਪਹਿਲਾ ਘਰ ਨਹੀਂ ਮਿਲਿਆ। ਵਾਹਿਗੁਰੂ ਚਾਹੁੰਦਾ ਸੀ ਕਿ ਤੈਨੂੰ ਇਹ ਬੱਸ ਮਿਲੇ।” | ਇਸ ਬੱਸ ਨਾਲ ਉਹਨੂੰ ਬੜੀ ਸੌਖ ਰਹੂ। ਸਭ ਤੋਂ ਅੱਗੇ ਬਹਿ ਕੇ ਵੀ ਕੀ ਓਨਾ ਦਿਸੂ ਜਿੰਨਾ ਸਿਰਜਣਹਾਰ ਨੂੰ ਦਿਸਦਾ ਏ?
-+ ride | “ਉਡੀਕ ਕਾਹਤੋਂ ਕਰਨੀ ਪਈ ਇਹ ਤਾਂ ਨਹੀਂ ਪਤਾ। ਪਰ ਹਰ ਵਾਰ ਇਸ ਬੱਸ ਨੂੰ ਆਉਂਦੀ ਵੇਖ ਕੇ ਸ਼ੁਕਰ ਕਰਨ ਨੂੰ ਜੀਅ ਕਰੂ।” | ਪਹਿਲੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਅਜੇ ਵੀ ਨਹੀਂ ਮਿਲਿਆ। ਸ਼ੁਕਰ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਇਕ ਖ਼ਾਸ ਕਾਰਨ ਏ।
-`),
     child:story(`
-
 # A song for a kite
-scene Your little brother holds up the kite you made together. You run across the grass. It lands on your shoes. From the shade Mum calls, “Wait for the wind!” You tell your brother you know a song to sing to Waheguru. “Will that make the wind blow?” he asks.
-read Who sings to Waheguru? Guru Nanak Dev Ji tells us that even the wind sings! So do water and fire. The One who made them all looks after them. Can anyone tell Waheguru what to do?
-? string | Your brother wants to join in. “Sing the one that makes the wind come.” | What could you say as you sit down beside him?
-+ together | “We can ask for wind. Want to sing with me while we wait?” | You sing a bit. He sings it back. Now you’ve heard two voices even before you hear the wind.
-- loud | “I’ll sing and you sing too. With two voices we can make the wind come.” | Two voices might reach Mum all the way over there. Can even the loudest song give Waheguru orders?
-? lift | A little breeze lifts your kite, then drops it in the grass. Your brother looks at you. “Did we stop singing too soon?” | What could you tell him about that breeze?
-- long | “Next time let’s sing till the kite’s right up high. That’ll keep the wind going.” | You might sing a whole song together. Who gets to tell the wind when to stop?
-+ hear | “We didn’t stop the wind. It has a song too. Let’s listen for it in the leaves.” | You sit very still. You can join a song that’s much bigger than the two of you.
-take Even the wind sings. I can sing along without being in charge of the wind.
+scene You and your little brother Nihal made a kite out of newspaper and sticks. You run across the park with it. It flops onto your shoes. From the bench, Mum calls, “Wait for the wind!” You tell Nihal you know a song to sing to Waheguru. His eyes go wide. “Will that make the wind blow?”
+read Guru Nanak Dev Ji wonders what Waheguru’s home must be like, the place where Waheguru looks after everyone. Then Guru Ji listens to who is singing there. So many drums, so many songs! Air, water and fire sing too. One way to understand it: they sing by doing what Waheguru made them to do. The wind blows, the water flows, the fire glows. People who love Waheguru sing. Whole worlds sing. There are so many singers that Guru Ji says he can’t even think of them all. Waheguru made them all and looks after them all. Nobody can tell Waheguru what to do.
+? song | Nihal holds the kite up high. “Sing the one that makes the wind come!” | What do you tell him?
+- loud | “If we both sing really, really loudly, the wind will just have to come.” | Two voices together feel strong, and Nihal would love it. But can even the loudest song tell the wind when to blow?
++ along | “No song can switch the wind on. Let’s sing anyway, and ask for some.” | Nihal might be a bit sad there’s no magic song. But you get to sing together, and you can still ask.
+- quiet | “Songs don’t bring the wind. Let’s just sit and wait, and not sing.” | That’s true, a song isn’t a switch. But you’d stop singing as if a song only counts when it gets you something.
+? gust | A little gust lifts the kite, then drops it in the grass. Nihal looks at you. “Did we stop singing too soon?” | What do you do now?
+- again | Start the song again from the very top, and keep singing until the kite is right up high. | Singing again is fun, and you both want that kite up. But who tells the wind when to stop or start?
+- tail | Tell him songs have nothing to do with the wind, and go and fix the kite’s tail. | Fixing the tail is a good idea. But Nihal would learn that singing to Waheguru is pointless if it doesn’t work.
++ listen | Tell him the wind didn’t stop because of you. Then sit still and hear it in the leaves. | The kite is still in the grass. But you’re both listening to the wind’s own song. It was going before you started, and it kept going after you stopped.
+take The wind sings to Waheguru in its own way. I can sing along and ask, but I don’t send the wind.
 today Is there a sound outside you’d like to stop and listen to for a moment?
-@ rain | Rain comes just when you’ve asked Waheguru for some. You love jumping in puddles. Your friend wants to know how you did it. | What can you say as you pull on your boots?
-- know | “I said please. I know how to get it to rain for us again tomorrow.” | It’s good to ask nicely. Can we pick tomorrow’s weather?
-+ splash | “I asked for rain. I’m so glad it came! Can you hear it singing on the roof?” | You can tell her about your prayer and listen to the rain together.
+@ hamster | Today Miss will say who gets to take the class hamster home for the holidays. Your friend Ikjot whispers, “I’ll keep saying Waheguru under my breath till Miss chooses. Then it’ll be me.” | What do you do?
++ love | “Let’s say it because we love Waheguru. Miss still gets to choose.” | Ikjot might be a bit disappointed. But you’re saying it together, without thinking it will change what Miss decides.
+- join | “Me too! If we both keep saying it, Miss will have to pick one of us.” | You’re backing your friend, and saying Waheguru is a lovely thing to do. But can saying Waheguru make Miss pick anyone?
+- fair | “Let’s say it for the whole class, so everyone has the same chance!” | It’s a kind, fair idea, and nobody gets left out. But it still treats saying Waheguru like a ticket that decides who Miss picks.
 `,`
-
 # पतंग के लिए एक गीत
-scene छोटे भाई ने वो पतंग उठाई जो तुम दोनों ने मिलकर बनाई थी। तुम घास पर दौड़े। पतंग तुम्हारे जूतों पर आ गिरी। माँ ने पेड़ के नीचे से आवाज़ दी, “हवा तो चलने दो!” तुमने भाई को बताया कि तुम्हें वाहेगुरु के लिए एक गीत आता है। “गाओगे तो हवा चलेगी?” उसने पूछा।
-read वाहेगुरु के लिए कौन गाता है? गुरु नानक देव जी बताते हैं कि हवा भी गाती है! पानी भी, आग भी। सबको बनाने वाला ही सबको सँभालता है। वाहेगुरु को कोई हुकम दे सकता है क्या?
-? string | भाई भी गाना चाहता है। “हवा चलाने वाला गाना गाओ ना।” | उसके पास बैठकर क्या कह सकते हो?
-+ together | “हवा के लिए अरदास तो कर सकते हैं। तब तक मेरे साथ गाओगे?” | तुमने थोड़ा सा गाया। फिर उसने गाया। हवा की आवाज़ से पहले ही दो आवाज़ें सुन लीं।
-- loud | “मैं भी गाऊँगा और तुम भी गाना। दोनों मिलकर हवा चला देंगे।” | दोनों की आवाज़ तो वहाँ माँ तक भी पहुँच जाएगी। कितना भी ज़ोर से गाएँ, क्या वाहेगुरु को हुकम दे सकते हैं?
-? lift | एक हल्का सा झोंका आया। पतंग उठी और फिर घास पर गिर गई। भाई ने तुम्हारी तरफ़ देखा। “हमने गाना जल्दी बंद कर दिया क्या?” | उस झोंके के बारे में उसे क्या बताओगे?
-- long | “अब तो पतंग को ऊपर पहुँचाकर ही गाना बंद करेंगे। तब तक हवा चलती रहेगी।” | तुम दोनों पूरा गीत गा सकते हो। पर हवा को कौन बता सकता है कि कब रुकना है?
-+ hear | “हमारे रुकने से हवा नहीं रुकी। उसका भी तो गीत है। आओ, पत्तों में सुनें।” | तुम चुपचाप बैठ गए। तुम दोनों से कितना बड़ा गीत है ये। तुम भी उसमें शामिल हो सकते हो।
-take हवा भी गाती है। मैं भी साथ गा सकता हूँ। हवा चलाने का काम मेरा नहीं।
-today बाहर कोई ऐसी आवाज़ है जिसे थोड़ा रुककर सुनना चाहोगे?
-@ rain | तुमने वाहेगुरु से बारिश माँगी और बारिश आ गई। पानी के गड्ढों में कूदना जो इतना अच्छा लगता है! सहेली पूछती है, “ये कैसे किया?” | जूते पहनते हुए उसे क्या बताओगे?
-- know | “मैंने प्लीज़ कहा था। अब मुझे पता है कल फिर बारिश कैसे करवानी है।” | प्यार से माँगना अच्छी बात है। कल का मौसम भी हम चुन सकते हैं क्या?
-+ splash | “मैंने बारिश माँगी थी। कितना मज़ा आया! छत पर बारिश का गाना सुन रही हो?” | अपनी अरदास की बात भी बता सकते हो और दोनों मिलकर बारिश भी सुन सकते हो।
+scene तुमने और तुम्हारे छोटे भाई निहाल ने अख़बार और तीलियों से एक पतंग बनाई। तुम उसे लेकर पार्क में दौड़ीं। पतंग तुम्हारे जूतों पर आ गिरी। बेंच से मम्मी ने आवाज़ दी, “हवा तो चलने दो!” तुमने निहाल को बताया कि तुम्हें वाहेगुरु के लिए एक गीत आता है। उसकी आँखें बड़ी-बड़ी हो गईं। “वो गाओगी तो हवा चलेगी?”
+read गुरु नानक देव जी सोचते हैं कि वाहेगुरु का घर कैसा होगा, वो जगह जहाँ से वाहेगुरु सबका ध्यान रखते हैं। फिर गुरु जी सुनते हैं कि वहाँ कौन-कौन गा रहा है। कितने ढोल, कितने गीत! हवा, पानी और आग भी गाते हैं। इसे एक तरह से ऐसे समझा जाता है: वो वही करके गाते हैं जिसके लिए वाहेगुरु ने उन्हें बनाया। हवा चलती है, पानी बहता है, आग जलती है। वाहेगुरु से प्यार करने वाले लोग गाते हैं। पूरी की पूरी दुनियाएँ गाती हैं। इतने गाने वाले हैं कि गुरु जी कहते हैं, सब तो मुझे याद भी नहीं आते। वाहेगुरु ने सबको बनाया है और सबका ध्यान रखते हैं। वाहेगुरु को कोई नहीं बता सकता कि क्या करना है।
+? song | निहाल पतंग ऊपर उठाकर बोला, “वो वाला गाओ जिससे हवा आती है!” | तुम उससे क्या कहोगी?
+- loud | “हम दोनों ख़ूब ज़ोर-ज़ोर से गाएँगे, तो हवा को आना ही पड़ेगा।” | दो आवाज़ें साथ हों तो ताक़तवर लगती हैं, और निहाल को ये बहुत पसंद आएगा। पर क्या सबसे ज़ोर का गीत भी हवा को बता सकता है कि कब चलना है?
++ along | “कोई गीत हवा का बटन नहीं होता। फिर भी चलो गाते हैं, और हवा माँग भी लेते हैं।” | निहाल थोड़ा उदास हो सकता है कि कोई जादू वाला गीत नहीं है। पर तुम दोनों साथ गाओगे, और माँग भी सकते हो।
+- quiet | “गाने से हवा नहीं आती। चलो, चुपचाप बैठकर इंतज़ार करते हैं, गाते नहीं।” | ये सच है कि गीत कोई बटन नहीं। पर तुम गाना ऐसे छोड़ दोगी जैसे गीत तभी मायने रखता है जब उससे कुछ मिले।
+? gust | हवा का एक छोटा-सा झोंका आया। पतंग उठी, फिर घास पर गिर गई। निहाल ने तुम्हारी तरफ़ देखा। “हमने गाना जल्दी बंद कर दिया क्या?” | अब तुम क्या करोगी?
+- again | गीत फिर से बिल्कुल शुरू से गाओ, और तब तक गाती रहो जब तक पतंग ऊपर न पहुँच जाए। | फिर से गाना मज़ेदार है, और तुम दोनों पतंग ऊपर देखना चाहते हो। पर हवा को कौन बताता है कि कब रुकना है और कब चलना है?
+- tail | उसे बता दो कि गाने का हवा से कोई लेना-देना नहीं, और जाकर पतंग की पूँछ ठीक करो। | पूँछ ठीक करना अच्छी बात है। पर निहाल ये सीखेगा कि अगर गीत से कुछ न हो तो वाहेगुरु के लिए गाना बेकार है।
++ listen | उसे बताओ कि हवा तुम्हारी वजह से नहीं रुकी। फिर चुप बैठकर पत्तों में उसे सुनो। | पतंग अब भी घास पर है। पर तुम दोनों हवा का अपना गीत सुन रहे हो। वो तुम्हारे गाने से पहले भी चल रहा था, और तुम्हारे रुकने के बाद भी चलता रहा।
+take हवा अपने ढंग से वाहेगुरु के लिए गाती है। मैं साथ गा सकती हूँ और माँग भी सकती हूँ, पर हवा मैं नहीं भेजती।
+today बाहर कोई ऐसी आवाज़ है जिसे थोड़ा रुककर सुनना चाहोगी?
+@ hamster | आज मैम बताएँगी कि छुट्टियों में क्लास का हैम्स्टर कौन घर ले जाएगा। तुम्हारी सहेली इकजोत फुसफुसाती है, “मैम के चुनने तक मैं मन ही मन वाहेगुरु बोलती रहूँगी। फिर मैं ही चुनी जाऊँगी।” | तुम क्या करोगी?
++ love | “चलो, वाहेगुरु से प्यार है, इसलिए बोलें। चुनेंगी तो मैम ही।” | हो सकता है इकजोत थोड़ी निराश हो। पर तुम दोनों साथ बोल रही हो, बिना ये सोचे कि इससे मैम का फ़ैसला बदल जाएगा।
+- join | “मैं भी! हम दोनों बोलती रहें, तो मैम को हम में से किसी एक को चुनना ही पड़ेगा।” | तुम सहेली का साथ दे रही हो, और वाहेगुरु बोलना बहुत प्यारी बात है। पर क्या वाहेगुरु बोलकर मैम से किसी को चुनवाया जा सकता है?
+- fair | “चलो, पूरी क्लास के लिए बोलते हैं, ताकि सबको बराबर मौक़ा मिले!” | ये प्यारा और बराबरी वाला ख़याल है, और कोई बच्चा छूटता नहीं। पर इसमें भी वाहेगुरु बोलना ऐसा है जैसे कोई टिकट हो, जिससे तय होगा कि मैम किसे चुनेंगी।
 `,`
 # ਪਤੰਗ ਲਈ ਇਕ ਗੀਤ
-scene ਛੋਟੇ ਵੀਰ ਨੇ ਉਹ ਪਤੰਗ ਚੁੱਕੀ ਜੋ ਤੁਸੀਂ ਦੋਹਾਂ ਨੇ ਰਲ਼ ਕੇ ਬਣਾਈ ਸੀ। ਤੂੰ ਘਾਹ ਉੱਤੇ ਦੌੜਿਆ। ਪਤੰਗ ਤੇਰੇ ਬੂਟਾਂ ਉੱਤੇ ਆ ਡਿੱਗੀ। ਮੰਮੀ ਨੇ ਰੁੱਖ ਥੱਲਿਓਂ ਹਾਕ ਮਾਰੀ, “ਹਵਾ ਤਾਂ ਚੱਲ ਲੈਣ ਦਿਓ!” ਤੂੰ ਵੀਰ ਨੂੰ ਦੱਸਿਆ ਕਿ ਤੈਨੂੰ ਵਾਹਿਗੁਰੂ ਲਈ ਇਕ ਗੀਤ ਆਉਂਦਾ ਏ। “ਗਾਵੇਂਗਾ ਤਾਂ ਹਵਾ ਚੱਲੂ?” ਉਹਨੇ ਪੁੱਛਿਆ।
-read ਵਾਹਿਗੁਰੂ ਲਈ ਕੌਣ ਗਾਉਂਦਾ ਏ? ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੱਸਦੇ ਨੇ ਕਿ ਹਵਾ ਵੀ ਗਾਉਂਦੀ ਏ! ਪਾਣੀ ਵੀ, ਅੱਗ ਵੀ। ਸਭ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ ਈ ਸਭ ਨੂੰ ਸਾਂਭਦਾ ਏ। ਵਾਹਿਗੁਰੂ ਨੂੰ ਕੋਈ ਹੁਕਮ ਦੇ ਸਕਦਾ ਏ ਭਲਾ?
-? string | ਵੀਰ ਵੀ ਗਾਉਣਾ ਚਾਹੁੰਦਾ ਏ। “ਹਵਾ ਚਲਾਉਣ ਵਾਲਾ ਗੀਤ ਗਾ ਨਾ।” | ਉਹਦੇ ਕੋਲ ਬਹਿ ਕੇ ਕੀ ਆਖ ਸਕਦੈਂ?
-+ together | “ਹਵਾ ਲਈ ਅਰਦਾਸ ਤਾਂ ਕਰ ਸਕਦੇ ਆਂ। ਓਨਾ ਚਿਰ ਮੇਰੇ ਨਾਲ ਗਾਏਂਗਾ?” | ਤੂੰ ਰਤਾ ਕੁ ਗਾਇਆ। ਫੇਰ ਉਹਨੇ ਗਾਇਆ। ਹਵਾ ਦੀ ਆਵਾਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਈ ਦੋ ਆਵਾਜ਼ਾਂ ਸੁਣ ਲਈਆਂ।
-- loud | “ਮੈਂ ਵੀ ਗਾਵਾਂਗਾ ਤੇ ਤੂੰ ਵੀ ਗਾਈਂ। ਦੋਵੇਂ ਰਲ਼ ਕੇ ਹਵਾ ਚਲਾ ਦਿਆਂਗੇ।” | ਦੋਹਾਂ ਦੀ ਆਵਾਜ਼ ਤਾਂ ਔਹ ਉੱਥੇ ਮੰਮੀ ਤਕ ਵੀ ਪਹੁੰਚ ਜਾਊ। ਜਿੰਨਾ ਮਰਜ਼ੀ ਉੱਚਾ ਗਾਈਏ, ਕੀ ਵਾਹਿਗੁਰੂ ਨੂੰ ਹੁਕਮ ਦੇ ਸਕਦੇ ਆਂ?
-? lift | ਹਵਾ ਦਾ ਹਲਕਾ ਜਿਹਾ ਬੁੱਲਾ ਆਇਆ। ਪਤੰਗ ਉੱਠੀ ਤੇ ਫੇਰ ਘਾਹ ਉੱਤੇ ਡਿੱਗ ਪਈ। ਵੀਰ ਨੇ ਤੇਰੇ ਵੱਲ ਵੇਖਿਆ। “ਆਪਾਂ ਗੀਤ ਛੇਤੀ ਬੰਦ ਕਰ ਦਿੱਤਾ?” | ਉਸ ਬੁੱਲੇ ਬਾਰੇ ਉਹਨੂੰ ਕੀ ਦੱਸੇਂਗਾ?
-- long | “ਐਤਕੀਂ ਪਤੰਗ ਉੱਤੇ ਚੜ੍ਹਾ ਕੇ ਈ ਗੀਤ ਬੰਦ ਕਰਾਂਗੇ। ਓਨਾ ਚਿਰ ਹਵਾ ਚੱਲਦੀ ਰਹੂ।” | ਤੁਸੀਂ ਦੋਵੇਂ ਪੂਰਾ ਗੀਤ ਗਾ ਸਕਦੇ ਹੋ। ਪਰ ਹਵਾ ਨੂੰ ਕੌਣ ਦੱਸ ਸਕਦਾ ਏ ਕਿ ਕਦੋਂ ਰੁਕਣਾ ਏ?
-+ hear | “ਆਪਾਂ ਰੁਕੇ ਤਾਂ ਹਵਾ ਨਹੀਂ ਰੁਕੀ। ਉਹਦਾ ਵੀ ਤਾਂ ਗੀਤ ਏ। ਆ, ਪੱਤਿਆਂ ਵਿਚ ਸੁਣੀਏ।” | ਤੁਸੀਂ ਚੁੱਪ ਕਰ ਕੇ ਬਹਿ ਗਏ। ਤੁਹਾਡੇ ਦੋਹਾਂ ਨਾਲੋਂ ਕਿੰਨਾ ਵੱਡਾ ਗੀਤ ਏ ਇਹ। ਤੁਸੀਂ ਵੀ ਇਹਦੇ ਵਿਚ ਰਲ਼ ਸਕਦੇ ਹੋ।
-take ਹਵਾ ਵੀ ਗਾਉਂਦੀ ਏ। ਮੈਂ ਵੀ ਨਾਲ ਗਾ ਸਕਦਾਂ। ਹਵਾ ਚਲਾਉਣੀ ਮੇਰਾ ਕੰਮ ਨਹੀਂ।
+scene ਤੂੰ ਤੇ ਤੇਰਾ ਛੋਟਾ ਵੀਰ ਨਿਹਾਲ, ਦੋਹਾਂ ਨੇ ਰਲ਼ ਕੇ ਅਖ਼ਬਾਰ ਤੇ ਤੀਲਿਆਂ ਦੀ ਪਤੰਗ ਬਣਾਈ। ਤੂੰ ਉਹਨੂੰ ਲੈ ਕੇ ਪਾਰਕ ਵਿਚ ਦੌੜੀ। ਪਤੰਗ ਤੇਰੇ ਬੂਟਾਂ ਉੱਤੇ ਆ ਡਿੱਗੀ। ਬੈਂਚ ਤੋਂ ਮੰਮੀ ਨੇ ਹਾਕ ਮਾਰੀ, “ਹਵਾ ਤਾਂ ਚੱਲ ਲੈਣ ਦਿਓ!” ਤੂੰ ਨਿਹਾਲ ਨੂੰ ਦੱਸਿਆ ਕਿ ਤੈਨੂੰ ਵਾਹਿਗੁਰੂ ਲਈ ਇਕ ਗੀਤ ਆਉਂਦਾ ਏ। ਉਹਦੀਆਂ ਅੱਖਾਂ ਵੱਡੀਆਂ ਹੋ ਗਈਆਂ। “ਉਹ ਗਾਵੇਂਗੀ ਤਾਂ ਹਵਾ ਚੱਲੂ?”
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਸੋਚਦੇ ਹਨ ਕਿ ਵਾਹਿਗੁਰੂ ਦਾ ਘਰ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ, ਉਹ ਥਾਂ ਜਿੱਥੋਂ ਵਾਹਿਗੁਰੂ ਸਾਰਿਆਂ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਫਿਰ ਗੁਰੂ ਜੀ ਸੁਣਦੇ ਹਨ ਕਿ ਉੱਥੇ ਕੌਣ ਕੌਣ ਗਾ ਰਿਹਾ ਹੈ। ਕਿੰਨੇ ਢੋਲ, ਕਿੰਨੇ ਗੀਤ! ਹਵਾ, ਪਾਣੀ ਤੇ ਅੱਗ ਵੀ ਗਾਉਂਦੇ ਹਨ। ਇਹਨੂੰ ਇਕ ਤਰ੍ਹਾਂ ਇੰਜ ਸਮਝਿਆ ਜਾਂਦਾ ਹੈ: ਉਹ ਓਹੀ ਕਰ ਕੇ ਗਾਉਂਦੇ ਹਨ ਜਿਹਦੇ ਲਈ ਵਾਹਿਗੁਰੂ ਨੇ ਉਹਨਾਂ ਨੂੰ ਬਣਾਇਆ। ਹਵਾ ਵਗਦੀ ਹੈ, ਪਾਣੀ ਵਹਿੰਦਾ ਹੈ, ਅੱਗ ਬਲਦੀ ਹੈ। ਵਾਹਿਗੁਰੂ ਨੂੰ ਪਿਆਰ ਕਰਨ ਵਾਲੇ ਲੋਕ ਗਾਉਂਦੇ ਹਨ। ਪੂਰੇ ਦੇ ਪੂਰੇ ਜਹਾਨ ਗਾਉਂਦੇ ਹਨ। ਐਨੇ ਗਾਉਣ ਵਾਲੇ ਹਨ ਕਿ ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ, ਸਾਰੇ ਤਾਂ ਮੈਨੂੰ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਵਾਹਿਗੁਰੂ ਨੇ ਸਭ ਨੂੰ ਬਣਾਇਆ ਹੈ ਤੇ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਵਾਹਿਗੁਰੂ ਨੂੰ ਕੋਈ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਕੀ ਕਰਨਾ ਹੈ।
+? song | ਨਿਹਾਲ ਪਤੰਗ ਉੱਚੀ ਕਰ ਕੇ ਬੋਲਿਆ, “ਉਹ ਵਾਲਾ ਗਾ ਜਿਹਦੇ ਨਾਲ ਹਵਾ ਆਉਂਦੀ ਏ!” | ਤੂੰ ਉਹਨੂੰ ਕੀ ਆਖੇਂਗੀ?
+- loud | “ਆਪਾਂ ਦੋਵੇਂ ਖ਼ੂਬ ਉੱਚੀ ਉੱਚੀ ਗਾਵਾਂਗੇ, ਤਾਂ ਹਵਾ ਨੂੰ ਆਉਣਾ ਈ ਪਊ।” | ਦੋ ਆਵਾਜ਼ਾਂ ਰਲ਼ ਕੇ ਤਕੜੀਆਂ ਲੱਗਦੀਆਂ ਨੇ, ਤੇ ਨਿਹਾਲ ਨੂੰ ਇਹ ਬੜਾ ਚੰਗਾ ਲੱਗੂ। ਪਰ ਕੀ ਸਭ ਤੋਂ ਉੱਚਾ ਗੀਤ ਵੀ ਹਵਾ ਨੂੰ ਦੱਸ ਸਕਦਾ ਏ ਕਿ ਕਦੋਂ ਚੱਲਣਾ ਏ?
++ along | “ਕੋਈ ਗੀਤ ਹਵਾ ਦਾ ਬਟਨ ਨਹੀਂ ਹੁੰਦਾ। ਫੇਰ ਵੀ ਆ ਗਾਈਏ, ਤੇ ਹਵਾ ਮੰਗ ਵੀ ਲਈਏ।” | ਨਿਹਾਲ ਨੂੰ ਥੋੜ੍ਹਾ ਦੁੱਖ ਲੱਗ ਸਕਦਾ ਏ ਕਿ ਕੋਈ ਜਾਦੂ ਵਾਲਾ ਗੀਤ ਨਹੀਂ। ਪਰ ਤੁਸੀਂ ਦੋਵੇਂ ਰਲ਼ ਕੇ ਗਾਓਗੇ, ਤੇ ਮੰਗ ਵੀ ਸਕਦੇ ਹੋ।
+- quiet | “ਗਾਉਣ ਨਾਲ ਹਵਾ ਨਹੀਂ ਆਉਂਦੀ। ਚੱਲ, ਚੁੱਪ ਕਰ ਕੇ ਬਹਿ ਕੇ ਉਡੀਕਦੇ ਆਂ, ਗਾਉਂਦੇ ਨਹੀਂ।” | ਇਹ ਸੱਚ ਏ ਕਿ ਗੀਤ ਕੋਈ ਬਟਨ ਨਹੀਂ। ਪਰ ਤੂੰ ਗਾਉਣਾ ਇੰਜ ਛੱਡ ਦੇਵੇਂਗੀ ਜਿਵੇਂ ਗੀਤ ਤਾਂ ਈ ਮਾਇਨੇ ਰੱਖਦਾ ਏ ਜੇ ਉਹਦੇ ਨਾਲ ਕੁਝ ਮਿਲੇ।
+? gust | ਹਵਾ ਦਾ ਨਿੱਕਾ ਜਿਹਾ ਬੁੱਲਾ ਆਇਆ। ਪਤੰਗ ਉੱਠੀ, ਫੇਰ ਘਾਹ ਉੱਤੇ ਡਿੱਗ ਪਈ। ਨਿਹਾਲ ਨੇ ਤੇਰੇ ਵੱਲ ਵੇਖਿਆ। “ਆਪਾਂ ਗੀਤ ਛੇਤੀ ਬੰਦ ਕਰ ਦਿੱਤਾ?” | ਹੁਣ ਤੂੰ ਕੀ ਕਰੇਂਗੀ?
+- again | ਗੀਤ ਫੇਰ ਬਿਲਕੁਲ ਸ਼ੁਰੂ ਤੋਂ ਗਾ, ਤੇ ਓਨਾ ਚਿਰ ਗਾਉਂਦੀ ਰਹਿ ਜਿੰਨਾ ਚਿਰ ਪਤੰਗ ਉੱਤੇ ਨਾ ਪਹੁੰਚ ਜਾਵੇ। | ਫੇਰ ਗਾਉਣਾ ਸੁਆਦਲਾ ਏ, ਤੇ ਤੁਸੀਂ ਦੋਵੇਂ ਪਤੰਗ ਉੱਤੇ ਵੇਖਣੀ ਚਾਹੁੰਦੇ ਹੋ। ਪਰ ਹਵਾ ਨੂੰ ਕੌਣ ਦੱਸਦਾ ਏ ਕਿ ਕਦੋਂ ਰੁਕਣਾ ਤੇ ਕਦੋਂ ਚੱਲਣਾ ਏ?
+- tail | ਉਹਨੂੰ ਦੱਸ ਦੇ ਕਿ ਗਾਉਣ ਦਾ ਹਵਾ ਨਾਲ ਕੋਈ ਲੈਣ-ਦੇਣ ਨਹੀਂ, ਤੇ ਜਾ ਕੇ ਪਤੰਗ ਦੀ ਪੂਛ ਠੀਕ ਕਰ। | ਪੂਛ ਠੀਕ ਕਰਨੀ ਚੰਗੀ ਗੱਲ ਏ। ਪਰ ਨਿਹਾਲ ਇਹ ਸਿੱਖੂ ਕਿ ਜੇ ਗੀਤ ਨਾਲ ਕੁਝ ਨਾ ਹੋਵੇ ਤਾਂ ਵਾਹਿਗੁਰੂ ਲਈ ਗਾਉਣਾ ਫ਼ਜ਼ੂਲ ਏ।
++ listen | ਉਹਨੂੰ ਦੱਸ ਕਿ ਹਵਾ ਤੁਹਾਡੇ ਕਰ ਕੇ ਨਹੀਂ ਰੁਕੀ। ਫੇਰ ਦੋਵੇਂ ਚੁੱਪ ਕਰ ਕੇ ਬਹਿ ਜਾਓ ਤੇ ਪੱਤਿਆਂ ਵਿਚ ਉਹਨੂੰ ਸੁਣੋ। | ਪਤੰਗ ਅਜੇ ਵੀ ਘਾਹ ’ਤੇ ਪਈ ਏ। ਪਰ ਤੁਸੀਂ ਦੋਵੇਂ ਹਵਾ ਦਾ ਆਪਣਾ ਗੀਤ ਸੁਣ ਰਹੇ ਹੋ। ਉਹ ਤੁਹਾਡੇ ਗਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਚੱਲ ਰਿਹਾ ਸੀ, ਤੇ ਤੁਹਾਡੇ ਰੁਕਣ ਮਗਰੋਂ ਵੀ ਚੱਲਦਾ ਰਿਹਾ।
+take ਹਵਾ ਆਪਣੇ ਢੰਗ ਨਾਲ ਵਾਹਿਗੁਰੂ ਲਈ ਗਾਉਂਦੀ ਏ। ਮੈਂ ਨਾਲ ਗਾ ਸਕਦੀ ਆਂ ਤੇ ਮੰਗ ਵੀ ਸਕਦੀ ਆਂ, ਪਰ ਹਵਾ ਮੈਂ ਨਹੀਂ ਘੱਲਦੀ।
 today ਬਾਹਰ ਕੋਈ ਅਜਿਹੀ ਆਵਾਜ਼ ਏ ਜਿਹਨੂੰ ਰਤਾ ਰੁਕ ਕੇ ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ?
-@ rain | ਤੂੰ ਵਾਹਿਗੁਰੂ ਕੋਲੋਂ ਮੀਂਹ ਮੰਗਿਆ ਤੇ ਮੀਂਹ ਪੈ ਗਿਆ। ਮੀਂਹ ਮਗਰੋਂ ਪਾਣੀ ਵਿਚ ਛਪ ਛਪ ਕਰਨ ਦਾ ਜਿਹੜਾ ਚਾਅ ਏ! ਸਹੇਲੀ ਪੁੱਛਦੀ ਏ, “ਇਹ ਕਿਵੇਂ ਕੀਤਾ?” | ਬੂਟ ਪਾਉਂਦਿਆਂ ਉਹਨੂੰ ਕੀ ਦੱਸੇਂਗਾ?
-- know | “ਮੈਂ ਪਲੀਜ਼ ਆਖਿਆ ਸੀ। ਹੁਣ ਮੈਨੂੰ ਪਤਾ ਏ ਭਲਕੇ ਫੇਰ ਮੀਂਹ ਕਿਵੇਂ ਪਵਾਉਣਾ ਏ।” | ਪਿਆਰ ਨਾਲ ਮੰਗਣਾ ਚੰਗੀ ਗੱਲ ਏ। ਭਲਕੇ ਦਾ ਮੌਸਮ ਵੀ ਆਪਾਂ ਚੁਣ ਸਕਦੇ ਆਂ ਭਲਾ?
-+ splash | “ਮੈਂ ਮੀਂਹ ਮੰਗਿਆ ਸੀ। ਸੁਆਦ ਆ ਗਿਆ! ਛੱਤ ਉੱਤੇ ਮੀਂਹ ਦਾ ਗੀਤ ਸੁਣਦੀ ਏਂ?” | ਆਪਣੀ ਅਰਦਾਸ ਦੀ ਗੱਲ ਵੀ ਦੱਸ ਸਕਦੈਂ ਤੇ ਦੋਵੇਂ ਰਲ਼ ਕੇ ਮੀਂਹ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।
+@ hamster | ਅੱਜ ਮੈਡਮ ਦੱਸਣਗੇ ਕਿ ਛੁੱਟੀਆਂ ਵਿਚ ਕਲਾਸ ਦਾ ਹੈਮਸਟਰ ਘਰ ਕੌਣ ਲੈ ਕੇ ਜਾਊ। ਤੇਰੀ ਸਹੇਲੀ ਇਕਜੋਤ ਹੌਲੀ ਜਿਹੀ ਆਖਦੀ ਏ, “ਮੈਡਮ ਦੇ ਚੁਣਨ ਤਕ ਮੈਂ ਮਨ ਵਿਚ ਵਾਹਿਗੁਰੂ ਬੋਲਦੀ ਰਹੂੰਗੀ। ਫੇਰ ਮੈਂ ਈ ਚੁਣੀ ਜਾਊਂਗੀ।” | ਤੂੰ ਕੀ ਕਰੇਂਗੀ?
++ love | “ਆ, ਵਾਹਿਗੁਰੂ ਨਾਲ ਪਿਆਰ ਏ ਇਸ ਲਈ ਬੋਲੀਏ। ਚੁਣਨਾ ਤਾਂ ਮੈਡਮ ਨੇ ਈ ਏ।” | ਹੋ ਸਕਦਾ ਏ ਇਕਜੋਤ ਥੋੜ੍ਹੀ ਨਿਰਾਸ਼ ਹੋਵੇ। ਪਰ ਤੁਸੀਂ ਦੋਵੇਂ ਰਲ਼ ਕੇ ਬੋਲ ਰਹੀਆਂ ਹੋ, ਇਹ ਸੋਚੇ ਬਿਨਾਂ ਕਿ ਇਹਦੇ ਨਾਲ ਮੈਡਮ ਦਾ ਫ਼ੈਸਲਾ ਬਦਲ ਜਾਊ।
+- join | “ਮੈਂ ਵੀ! ਆਪਾਂ ਦੋਵੇਂ ਬੋਲਦੀਆਂ ਰਹੀਏ, ਤਾਂ ਮੈਡਮ ਨੂੰ ਆਪਣੇ ਦੋਹਾਂ ਵਿਚੋਂ ਈ ਕਿਸੇ ਨੂੰ ਚੁਣਨਾ ਪਊ।” | ਤੂੰ ਸਹੇਲੀ ਦਾ ਸਾਥ ਦੇ ਰਹੀ ਏਂ, ਤੇ ਵਾਹਿਗੁਰੂ ਬੋਲਣਾ ਬੜੀ ਸੋਹਣੀ ਗੱਲ ਏ। ਪਰ ਕੀ ਵਾਹਿਗੁਰੂ ਬੋਲ ਕੇ ਮੈਡਮ ਕੋਲੋਂ ਕਿਸੇ ਨੂੰ ਚੁਣਵਾਇਆ ਜਾ ਸਕਦਾ ਏ?
+- fair | “ਆ, ਸਾਰੀ ਕਲਾਸ ਲਈ ਬੋਲੀਏ, ਤਾਂ ਜੋ ਸਭ ਨੂੰ ਬਰਾਬਰ ਮੌਕਾ ਮਿਲੇ!” | ਇਹ ਪਿਆਰਾ ਤੇ ਬਰਾਬਰੀ ਵਾਲਾ ਖ਼ਿਆਲ ਏ, ਤੇ ਕੋਈ ਬੱਚਾ ਛੁੱਟਦਾ ਨਹੀਂ। ਪਰ ਇਹਦੇ ਵਿਚ ਵੀ ਵਾਹਿਗੁਰੂ ਬੋਲਣਾ ਇੰਜ ਏ ਜਿਵੇਂ ਕੋਈ ਟਿਕਟ ਹੋਵੇ, ਜਿਹਦੇ ਨਾਲ ਤੈਅ ਹੋਊ ਕਿ ਮੈਡਮ ਕਿਹਨੂੰ ਚੁਣਨਗੇ।
 `),
     teen:story(`
-
 # Everyone in this photo
-scene There’s a sapling beside Mum in her old school photo. In yours the same tree shades the whole class. You’ve asked Waheguru to save it. Under your photo you’ve typed “Everyone in this picture wants the tree to stay.” Just before you post it, Kiran calls. “Did you know they need that space for a ramp? I’m tired of wheeling all the way round the building.”
-? post | Kiran is right beside you in the picture. | What could you fairly say about the people in this picture?
-- crop | If Kiran wants me to crop her out, I could keep the words for the rest of us. | That could work if she wants to stay out. How much do you know about the other people in the photo?
-+ all | I could say why I love that tree. I’ve put words in a lot of people’s mouths. | You know what this shade has meant to you and Mum. Even your best friend had something to tell you.
-read Guru Nanak Dev Ji asks about the door of the One who cares for all. Who sings there? Wind and water, devotees lost in love, entire worlds. Even after all those names there are more than we can bring to mind. The Maker beholds them all. No voice gets to give orders to the One.
-? shade | You and Kiran sit under the tree. “Still praying it stays?” she asks. The plans are on the table between you. | What might you find yourself asking for now as well?
-+ way | “Yes. And now I keep asking for you to be able to come in the front way with me.” | You move the plans round so you can both see. Is there room for the ramp beside the tree? You can go and ask together.
-- proof | “Yes. I’ve asked for one more sign that keeping it is what Waheguru wants. That would settle things.” | You’re looking for help with a hard choice. Would that sign give you the Maker’s view of everyone who comes in this gate?
-take Kiran was right beside me in the picture. She hadn’t been in my prayer.
-today Is there someone just outside what you’ve been asking for? You might make room for them in your prayer.
-@ vote | Months later the ramp is in and the tree is still standing. You’re asked to say a few words of thanks. You see Kiran coming in through the front gate. | Which words bring you back to the One in the Pauri?
-- sign | “Waheguru has shown us we were on the right side from the start.” | You’re grateful the tree’s still there. Did you even know what Kiran needed at the start?
-+ gate | “Thank You, Waheguru. When I asked for shade there was so much I hadn’t thought to ask for.” | Kiran waves from the ramp. Even in your thanks there’s room to wonder who else you haven’t thought of.
+scene There’s a sapling beside Mum in her old school photo. In yours, the same tree shades your whole class. Now the school wants it cut down for building work. Every night this week you’ve asked Waheguru to save it, and you feel sure the answer is yes. Under your photo you’ve typed, “Everyone in this picture wants the tree to stay.” Just before you post it, Gunveen calls. “Did you know they need that space for a ramp? I’m so tired of wheeling all the way round the building.”
+? caption | Gunveen is right beside you in the photo. | What do you do with the caption?
+- most | Change it to “Most of us want the tree to stay,” and tag Gunveen so she can add her side. | It’s more careful, and it gives Gunveen a voice. But you still haven’t asked the other twenty-eight people, and “most of us” is still you speaking for them.
+- post | Post it as it is. The campaign needs every voice now, and the ramp can go somewhere else. | You want to act before it’s too late, and numbers do matter. But you’ve just put words in Gunveen’s mouth while she was telling you otherwise.
++ mine | Rewrite it to say why you love that tree, speaking only for yourself. | Fewer people may share it, and that could cost the campaign. But it’s true, and even your best friend had something to tell you that you hadn’t thought of.
+read Guru Nanak Dev Ji asks what the door and home of the One who cares for all must be like, and then listens to who sings there. Endless instruments and players. Raags and singers. Air, water and fire. Gods and sages, scholars and warriors, whole worlds the One holds up, and devotees steeped in love. After all those names, Guru Ji says there are more singers than he can bring to mind. The ever-true Maker beholds the whole creation, does what pleases the One and takes orders from no one. Nanak says: live in the will of that Sovereign.
+? tonight | That night you sit down to pray about the tree, the way you have all week. | What goes into your prayer tonight?
+- same | The same as every night: please save the tree. Asking even harder is the one thing left to do. | It’s steady and sincere, and you really do love that tree. But you’re asking as if the answer were yours to win, and Gunveen still isn’t in it.
++ thanks | Thank Waheguru first, for forty years of that shade. Then ask for the tree and Gunveen’s way in. | It’s less sharp, and it doesn’t settle what the school should build. But it begins with praise rather than a demand, and there’s room in it now for more than your own wish.
+- drop | Nothing about the tree tonight. After Gunveen’s call, even asking for it feels selfish now. | It comes from caring about Gunveen. But you’d be silencing a real love, as if there were only room for one of you.
+take Gunveen was right beside me in the photo. She hadn’t been in my prayer.
+today Next time you pray hard for something, start with thanks, then ask who else is close to it.
+@ comments | The night before exams, your friend Hargun posts a selfie: “Comment Waheguru 100 times and I’ll ace it!” Sixty-three comments are already in. | What do you do?
+- add | Add enough comments to help her get to a hundred. It can’t hurt, and she’s really nervous. | You want to be there for her, and saying Waheguru is never a bad thing. But no number of comments can order a result, and it turns praise into a counter.
+- advise | Message her privately: Waheguru doesn’t count comments, so she should put her phone down and get some sleep. | It’s kind to say it privately, and sleep will help more than scrolling. But she’d hear that turning to Waheguru is only worth it when it changes a mark, and she’s still alone with her nerves.
++ message | Message her privately: you’ll remember her when you pray tonight, whatever the results. | It isn’t the hundredth comment she asked for, and she might wish it were. But you’re with her, without pretending the count decides anything.
 `,`
 # इस तस्वीर में हर कोई
-scene माँ के स्कूल की पुरानी तस्वीर में उनके पास एक पौधा है। तुम्हारी तस्वीर में उसी पेड़ की छाँव में पूरी क्लास है। तुमने वाहेगुरु से उस पेड़ को बचाने के लिए अरदास की है। तस्वीर के नीचे लिखा है, “इस तस्वीर में हर कोई चाहता है कि ये पेड़ यहीं रहे।” पोस्ट करने ही वाले हो कि किरण का फ़ोन आया। “पता है उस जगह रैम्प बनना है? व्हीलचेयर से पूरी बिल्डिंग का चक्कर लगाकर मैं थक गई हूँ।”
-? post | तस्वीर में किरण बिल्कुल तुम्हारे बग़ल में है। | तस्वीर में जो लोग हैं उनके बारे में क्या कहना सही होगा?
-- crop | किरण चाहे तो उसे तस्वीर से हटा दूँ। हम बाक़ी सबके लिए यही लिख सकता हूँ। | अगर वो शामिल होना नहीं चाहती तो उसकी बात का मान रखोगे। तस्वीर में बाक़ी लोगों के बारे में कितना पता है?
-+ all | बता सकता हूँ कि मुझे उस पेड़ से क्यों प्यार है। मैंने तो बहुत से लोगों की तरफ़ से बोल दिया। | तुम्हें और माँ को वो छाँव क्यों प्यारी है, ये जानते हो। सबसे क़रीबी सहेली के पास भी तुम्हें बताने को कुछ था।
-read गुरु नानक देव जी उस एक के दर के बारे में पूछते हैं जो सबको सँभालता है। वहाँ कौन गाता है? हवा और पानी, प्रेम में डूबे भक्त, पूरे के पूरे संसार। कितनों का ज़िक्र सुन लिया, फिर भी और कितने हैं जो हमारे ख़याल में भी नहीं आते। बनाने वाला सबको देखता है। कोई भी उसे हुकम नहीं दे सकता।
-? shade | तुम और किरण पेड़ के नीचे बैठे हो। “अभी भी यही अरदास है कि पेड़ बच जाए?” बीच में मेज़ पर नक़्शे रखे हैं। | अब साथ में और क्या माँगने का दिल कर सकता है?
-+ way | “हाँ। और अब बार-बार यही माँगता हूँ कि तुम भी मेरे साथ सामने वाले दरवाज़े से आ सको।” | तुमने नक़्शे घुमा दिए ताकि दोनों देख सको। पेड़ के पास रैम्प की जगह है क्या? दोनों साथ जाकर पूछ सकते हो।
-- proof | “हाँ। मैंने एक और इशारा माँगा है कि वाहेगुरु भी यही चाहते हैं कि पेड़ रहे। फिर बात पक्की।” | मुश्किल फ़ैसले में मदद माँग रहे हो। क्या उस इशारे से इस दरवाज़े से आने वाले सब लोग तुम्हें वैसे दिखेंगे जैसे बनाने वाले को दिखते हैं?
-take तस्वीर में किरण मेरे बग़ल में थी। मेरी अरदास में वो नहीं थी।
-today जो माँग रहे हो उसमें किसी का ख़याल रह गया है? अपनी अरदास में उसे भी जगह दे सकते हो।
-@ vote | महीनों बाद रैम्प भी बन गया और पेड़ भी बच गया। तुम्हें शुक्रिया कहने के लिए बुलाया है। किरण सामने वाले दरवाज़े से आ रही है। | कौन से बोल तुम्हारा ध्यान फिर पौड़ी में बताए उस एक की तरफ़ ले जाते हैं?
-- sign | “वाहेगुरु ने दिखा दिया कि हम शुरू से ही सही थे।” | पेड़ बच गया, इस बात का शुक्र है। शुरू में तो ये भी पता था क्या कि किरण को क्या चाहिए?
-+ gate | “शुक्र है वाहेगुरु। जब मैंने छाँव माँगी थी, कितना कुछ था जो माँगने का ख़याल ही नहीं आया।” | किरण रैम्प से हाथ हिलाती है। शुक्र करते हुए भी सोच सकते हो कि और किसका ख़याल अभी नहीं आया।
+scene माँ के स्कूल की पुरानी तस्वीर में उनके पास एक छोटा-सा पौधा है। तुम्हारी तस्वीर में उसी पेड़ की छाँव में पूरी क्लास है। अब स्कूल नई इमारत के लिए उसे कटवाना चाहता है। इस पूरे हफ़्ते तुमने हर रात वाहेगुरु से उसे बचाने की अरदास की है, और तुम्हें पक्का लग रहा है कि जवाब हाँ होगा। तस्वीर के नीचे तुमने लिखा है, “इस तस्वीर में हर कोई चाहता है कि ये पेड़ यहीं रहे।” पोस्ट करने ही वाले हो कि गुनवीन का फ़ोन आता है। “पता है उस जगह रैम्प बनना है? व्हीलचेयर से पूरी बिल्डिंग का चक्कर लगा-लगाकर मैं थक गई हूँ।”
+? caption | तस्वीर में गुनवीन बिल्कुल तुम्हारे बग़ल में है। | कैप्शन का क्या करोगे?
+- most | कैप्शन बदलकर लिखो, “हम में से ज़्यादातर चाहते हैं कि ये पेड़ यहीं रहे,” और गुनवीन को टैग कर दो ताकि वो अपनी बात जोड़ सके। | ये ज़्यादा सँभलकर लिखा है, और इसमें गुनवीन को भी बोलने का मौक़ा मिलता है। पर बाक़ी अट्ठाईस लोगों से तुमने अब भी नहीं पूछा, और “ज़्यादातर” कहकर भी तुम उनकी तरफ़ से ही बोल रहे हो।
+- post | जैसा है वैसा ही पोस्ट कर दो। अभी मुहिम को हर आवाज़ चाहिए, रैम्प कहीं और भी बन सकता है। | तुम देर होने से पहले कुछ करना चाहते हो, और गिनती सच में मायने रखती है। पर गुनवीन तो अभी फ़ोन पर कुछ और कह रही थी, और तुमने उसके मुँह में अपने शब्द डाल दिए।
++ mine | कैप्शन बदलकर लिखो कि तुम्हें वो पेड़ क्यों प्यारा है, बस अपनी तरफ़ से। | हो सकता है कम लोग इसे शेयर करें, और मुहिम को नुक़सान हो। पर ये सच है, और तुम्हारी सबसे क़रीबी दोस्त के पास भी तुम्हें बताने को कुछ था जो तुमने सोचा ही नहीं था।
+read गुरु नानक देव जी पूछते हैं कि उस एक का दर और घर कैसा होगा जो सबकी सँभाल करता है, और फिर सुनते हैं कि वहाँ कौन गाता है। अनगिनत साज़ और बजाने वाले। राग और गाने वाले। हवा, पानी और आग। देवता और सिद्ध, पंडित और योद्धा, वो पूरे के पूरे संसार जिन्हें वो एक थामे हुए है, और प्रेम में रंगे भक्त। इतने नाम गिनाकर गुरु जी कहते हैं कि और कितने गाते हैं जो मुझे याद भी नहीं आते। सदा सच्चा करतार अपनी पूरी रचना को देखता है, जो उसे भाता है वही करता है, और उस पर किसी का हुकम नहीं चलता। नानक कहते हैं: उस बादशाह की रज़ा में रहो।
+? tonight | उस रात तुम पेड़ के लिए अरदास करने बैठते हो, जैसे पूरे हफ़्ते बैठे। | आज की अरदास में क्या होगा?
+- same | वही जो हर रात माँगा: पेड़ बचा लो। अब तो बस और ज़ोर से माँगना ही बाक़ी रह गया है। | ये लगातार और सच्चे दिल से है, और तुम्हें सच में उस पेड़ से प्यार है। पर तुम ऐसे माँग रहे हो जैसे जवाब जीतना तुम्हारे हाथ में हो, और गुनवीन अब भी इसमें नहीं है।
++ thanks | पहले वाहेगुरु का शुक्राना, चालीस साल की उस छाँव के लिए। फिर माँगो: पेड़ भी, गुनवीन का रास्ता भी। | ये उतनी तीखी माँग नहीं, और ये तय नहीं करती कि स्कूल वहाँ क्या बनाए। पर ये माँग से नहीं, गुण गाने से शुरू होती है, और इसमें अब तुम्हारी अपनी चाह से ज़्यादा जगह है।
+- drop | आज पेड़ के बारे में कुछ नहीं। गुनवीन के फ़ोन के बाद उसे माँगना भी ख़ुदग़र्ज़ी लगता है। | ये गुनवीन की परवाह से निकला है। पर तुम एक सच्चे प्यार को चुप करा दोगे, जैसे जगह सिर्फ़ तुम दोनों में से एक के लिए हो।
+take तस्वीर में गुनवीन मेरे बग़ल में थी। मेरी अरदास में वो नहीं थी।
+today अगली बार किसी चीज़ के लिए दिल से अरदास करो, तो शुक्राने से शुरू करो, फिर सोचो कि उसके आस-पास और कौन है।
+@ comments | परीक्षा से पहली रात तुम्हारी दोस्त हरगुन एक सेल्फ़ी पोस्ट करती है: “100 बार वाहेगुरु कमेंट करो, मेरा पेपर बढ़िया होगा!” तिरसठ कमेंट तो आ भी चुके हैं। | तुम क्या करते हो?
+- add | इतने कमेंट कर दो कि सौ पूरे हो जाएँ। इसमें क्या नुक़सान, और वो बहुत घबराई हुई है। | तुम उसका साथ देना चाहते हो, और वाहेगुरु कहना कभी बुरा नहीं। पर कितने भी कमेंट हों, वो नतीजे पर हुकम नहीं चला सकते, और गुण गाना एक गिनती बन जाता है।
+- advise | उसे अलग से मैसेज करो: वाहेगुरु कमेंट नहीं गिनते, इसलिए फ़ोन रखकर सो जाए। | अकेले में कहना भला है, और नींद स्क्रॉल करने से ज़्यादा काम आएगी। पर उसे लगेगा कि वाहेगुरु को याद करना तभी काम का है जब उससे नंबर बदलें, और वो अपनी घबराहट के साथ अकेली रह जाएगी।
++ message | उसे अलग से मैसेज करो: आज रात अरदास में तुम उसे याद करोगे, नतीजा जो भी हो। | ये वो सौवाँ कमेंट नहीं जो उसने माँगा था, और शायद उसे वही चाहिए था। पर तुम उसके साथ हो, और ये नहीं जता रहे कि गिनती कुछ तय करती है।
 `,`
-
 # ਇਸ ਤਸਵੀਰ ਵਿਚ ਹਰ ਕੋਈ
-scene ਮੰਮੀ ਦੇ ਸਕੂਲ ਦੀ ਪੁਰਾਣੀ ਤਸਵੀਰ ਵਿਚ ਉਹਨਾਂ ਕੋਲ ਇਕ ਬੂਟਾ ਏ। ਤੇਰੀ ਤਸਵੀਰ ਵਿਚ ਉਸੇ ਰੁੱਖ ਦੀ ਛਾਂ ਹੇਠ ਪੂਰੀ ਜਮਾਤ ਏ। ਤੂੰ ਵਾਹਿਗੁਰੂ ਅੱਗੇ ਰੁੱਖ ਨੂੰ ਬਚਾਉਣ ਲਈ ਅਰਦਾਸ ਕੀਤੀ ਏ। ਤਸਵੀਰ ਹੇਠ ਲਿਖਿਆ ਏ, “ਇਸ ਤਸਵੀਰ ਵਿਚ ਹਰ ਕੋਈ ਚਾਹੁੰਦਾ ਏ ਕਿ ਰੁੱਖ ਇੱਥੇ ਈ ਰਹੇ।” ਪੋਸਟ ਪਾਉਣ ਈ ਲੱਗਾ ਏਂ ਕਿ ਕਿਰਨ ਦਾ ਫ਼ੋਨ ਆਇਆ। “ਪਤਾ ਏ ਉੱਥੇ ਰੈਂਪ ਬਣਨਾ ਏ? ਵ੍ਹੀਲਚੇਅਰ ’ਤੇ ਸਾਰੀ ਇਮਾਰਤ ਦਾ ਗੇੜਾ ਕੱਢ ਕੱਢ ਕੇ ਮੈਂ ਥੱਕ ਗਈ ਆਂ।”
-? post | ਤਸਵੀਰ ਵਿਚ ਕਿਰਨ ਐਨ ਤੇਰੇ ਨਾਲ ਏ। | ਤਸਵੀਰ ਵਿਚ ਜਿਹੜੇ ਜਣੇ ਨੇ, ਉਹਨਾਂ ਬਾਰੇ ਕੀ ਆਖਣਾ ਠੀਕ ਹੋਊ?
-- crop | ਜੇ ਕਿਰਨ ਚਾਹੇ ਤਾਂ ਉਹਨੂੰ ਤਸਵੀਰ ਵਿਚੋਂ ਕੱਢ ਦਿਆਂ। ਬਾਕੀ ਸਾਰਿਆਂ ਲਈ ਤਾਂ ਇਹੀ ਲਿਖ ਸਕਦਾਂ। | ਜੇ ਉਹ ਨਹੀਂ ਰਲ਼ਣਾ ਚਾਹੁੰਦੀ ਤਾਂ ਉਹਦੀ ਗੱਲ ਦਾ ਮਾਣ ਰੱਖੇਂਗਾ। ਤਸਵੀਰ ਵਿਚ ਬਾਕੀਆਂ ਬਾਰੇ ਕਿੰਨਾ ਪਤਾ ਏ?
-+ all | ਦੱਸ ਸਕਦਾਂ ਕਿ ਮੈਨੂੰ ਉਸ ਰੁੱਖ ਨਾਲ ਕਾਹਦਾ ਮੋਹ ਏ। ਮੈਂ ਤਾਂ ਕਿੰਨੇ ਜਣਿਆਂ ਵੱਲੋਂ ਬੋਲ ਪਿਆ। | ਤੈਨੂੰ ਤੇ ਮੰਮੀ ਨੂੰ ਉਹ ਛਾਂ ਕਾਹਤੋਂ ਪਿਆਰੀ ਏ, ਇਹ ਪਤਾ ਏ। ਤੇਰੀ ਪੱਕੀ ਸਹੇਲੀ ਕੋਲ ਵੀ ਤੈਨੂੰ ਦੱਸਣ ਲਈ ਕੁਝ ਸੀ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਇਕ ਦੇ ਦਰ ਬਾਰੇ ਪੁੱਛਦੇ ਨੇ ਜੋ ਸਭ ਨੂੰ ਸਾਂਭਦਾ ਏ। ਉੱਥੇ ਕੌਣ ਗਾਉਂਦਾ ਏ? ਹਵਾ ਤੇ ਪਾਣੀ, ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਭਗਤ, ਪੂਰੇ ਦੇ ਪੂਰੇ ਸੰਸਾਰ। ਕਿੰਨਿਆਂ ਦਾ ਜ਼ਿਕਰ ਸੁਣ ਲਿਆ, ਫੇਰ ਵੀ ਹੋਰ ਕਿੰਨੇ ਨੇ ਜੋ ਸਾਡੇ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਬਣਾਉਣ ਵਾਲਾ ਸਭ ਨੂੰ ਵੇਖਦਾ ਏ। ਕੋਈ ਵੀ ਉਹਨੂੰ ਹੁਕਮ ਨਹੀਂ ਦੇ ਸਕਦਾ।
-? shade | ਤੂੰ ਤੇ ਕਿਰਨ ਰੁੱਖ ਹੇਠ ਬੈਠੇ ਓ। “ਅਜੇ ਵੀ ਇਹੀ ਅਰਦਾਸ ਏ ਕਿ ਰੁੱਖ ਬਚ ਜਾਵੇ?” ਵਿਚਕਾਰ ਮੇਜ਼ ’ਤੇ ਨਕਸ਼ੇ ਪਏ ਨੇ। | ਹੁਣ ਨਾਲ ਹੋਰ ਕੀ ਮੰਗਣ ਨੂੰ ਜੀਅ ਕਰ ਸਕਦਾ ਏ?
-+ way | “ਹਾਂ। ਤੇ ਹੁਣ ਮੁੜ ਮੁੜ ਇਹੀ ਮੰਗਦਾਂ ਕਿ ਤੂੰ ਵੀ ਮੇਰੇ ਨਾਲ ਮੂਹਰਲੇ ਬੂਹੇ ਥਾਣੀਂ ਆ ਸਕੇਂ।” | ਤੂੰ ਨਕਸ਼ੇ ਘੁਮਾ ਦਿੱਤੇ ਤਾਂ ਜੋ ਦੋਵੇਂ ਵੇਖ ਸਕੋ। ਰੁੱਖ ਕੋਲ ਰੈਂਪ ਲਈ ਥਾਂ ਹੈਗੀ ਏ? ਦੋਵੇਂ ਰਲ਼ ਕੇ ਪੁੱਛਣ ਜਾ ਸਕਦੇ ਹੋ।
-- proof | “ਹਾਂ। ਮੈਂ ਇਕ ਹੋਰ ਇਸ਼ਾਰਾ ਮੰਗਿਆ ਏ ਕਿ ਵਾਹਿਗੁਰੂ ਵੀ ਚਾਹੁੰਦਾ ਏ ਕਿ ਰੁੱਖ ਰਹੇ। ਫੇਰ ਗੱਲ ਪੱਕੀ।” | ਔਖੇ ਫ਼ੈਸਲੇ ਵਿਚ ਮਦਦ ਮੰਗ ਰਿਹੈਂ। ਕੀ ਉਸ ਇਸ਼ਾਰੇ ਨਾਲ ਇਸ ਬੂਹੇ ਥਾਣੀਂ ਆਉਂਦੇ ਸਭ ਲੋਕ ਤੈਨੂੰ ਉਵੇਂ ਦਿਸਣਗੇ ਜਿਵੇਂ ਸਿਰਜਣਹਾਰ ਨੂੰ ਦਿਸਦੇ ਨੇ?
-take ਤਸਵੀਰ ਵਿਚ ਕਿਰਨ ਐਨ ਮੇਰੇ ਨਾਲ ਸੀ। ਮੇਰੀ ਅਰਦਾਸ ਵਿਚ ਉਹ ਨਹੀਂ ਸੀ।
-today ਜੋ ਮੰਗ ਰਿਹੈਂ, ਉਹਦੇ ਵਿਚ ਕਿਸੇ ਦਾ ਖ਼ਿਆਲ ਰਹਿ ਗਿਆ ਏ? ਆਪਣੀ ਅਰਦਾਸ ਵਿਚ ਉਹਨੂੰ ਵੀ ਥਾਂ ਦੇ ਸਕਦੈਂ।
-@ vote | ਮਹੀਨਿਆਂ ਪਿੱਛੋਂ ਰੁੱਖ ਵੀ ਬਚ ਗਿਆ ਤੇ ਰੈਂਪ ਵੀ ਬਣ ਗਿਆ। ਤੈਨੂੰ ਧੰਨਵਾਦ ਕਰਨ ਲਈ ਸੱਦਿਆ ਏ। ਕਿਰਨ ਮੂਹਰਲੇ ਬੂਹੇ ਥਾਣੀਂ ਆ ਰਹੀ ਏ। | ਕਿਹੜੇ ਬੋਲ ਤੇਰਾ ਧਿਆਨ ਮੁੜ ਪਉੜੀ ਵਿਚ ਦੱਸੇ ਉਸ ਇਕ ਵੱਲ ਲਿਜਾਂਦੇ ਨੇ?
-- sign | “ਵਾਹਿਗੁਰੂ ਨੇ ਵਿਖਾ ਦਿੱਤਾ ਕਿ ਆਪਾਂ ਸ਼ੁਰੂ ਤੋਂ ਈ ਠੀਕ ਸੀ।” | ਰੁੱਖ ਬਚ ਗਿਆ, ਇਹਦਾ ਸ਼ੁਕਰ ਏ। ਸ਼ੁਰੂ ਵਿਚ ਤਾਂ ਇਹ ਵੀ ਪਤਾ ਸੀ ਕਿ ਕਿਰਨ ਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ?
-+ gate | “ਸ਼ੁਕਰ ਏ ਵਾਹਿਗੁਰੂ। ਜਦੋਂ ਮੈਂ ਛਾਂ ਮੰਗੀ ਸੀ, ਕਿੰਨਾ ਕੁਝ ਸੀ ਜੋ ਮੰਗਣ ਦਾ ਖ਼ਿਆਲ ਈ ਨਹੀਂ ਆਇਆ।” | ਕਿਰਨ ਰੈਂਪ ਤੋਂ ਹੱਥ ਹਿਲਾਉਂਦੀ ਏ। ਸ਼ੁਕਰ ਕਰਦਿਆਂ ਵੀ ਸੋਚ ਸਕਦੈਂ ਕਿ ਹੋਰ ਕੀਹਦਾ ਖ਼ਿਆਲ ਅਜੇ ਨਹੀਂ ਆਇਆ।
+scene ਮੰਮੀ ਦੇ ਸਕੂਲ ਦੀ ਪੁਰਾਣੀ ਤਸਵੀਰ ਵਿਚ ਉਹਨਾਂ ਕੋਲ ਇਕ ਨਿੱਕਾ ਜਿਹਾ ਬੂਟਾ ਏ। ਤੇਰੀ ਤਸਵੀਰ ਵਿਚ ਉਸੇ ਰੁੱਖ ਦੀ ਛਾਂ ਹੇਠ ਪੂਰੀ ਜਮਾਤ ਏ। ਹੁਣ ਸਕੂਲ ਨਵੀਂ ਇਮਾਰਤ ਲਈ ਉਹਨੂੰ ਵਢਾਉਣਾ ਚਾਹੁੰਦਾ ਏ। ਇਸ ਸਾਰੇ ਹਫ਼ਤੇ ਤੂੰ ਹਰ ਰਾਤ ਵਾਹਿਗੁਰੂ ਅੱਗੇ ਉਹਨੂੰ ਬਚਾਉਣ ਦੀ ਅਰਦਾਸ ਕੀਤੀ ਏ, ਤੇ ਤੈਨੂੰ ਪੱਕਾ ਲੱਗਦਾ ਏ ਕਿ ਜਵਾਬ ਹਾਂ ਈ ਹੋਊ। ਤਸਵੀਰ ਹੇਠ ਤੂੰ ਲਿਖਿਆ ਏ, “ਇਸ ਤਸਵੀਰ ਵਿਚ ਹਰ ਕੋਈ ਚਾਹੁੰਦਾ ਏ ਕਿ ਰੁੱਖ ਇੱਥੇ ਈ ਰਹੇ।” ਪੋਸਟ ਪਾਉਣ ਈ ਲੱਗਾ ਏਂ ਕਿ ਗੁਨਵੀਨ ਦਾ ਫ਼ੋਨ ਆਉਂਦਾ ਏ। “ਪਤਾ ਏ ਉੱਥੇ ਰੈਂਪ ਬਣਨਾ ਏ? ਵ੍ਹੀਲਚੇਅਰ ’ਤੇ ਸਾਰੀ ਇਮਾਰਤ ਦਾ ਗੇੜਾ ਕੱਢ ਕੱਢ ਕੇ ਮੈਂ ਥੱਕ ਗਈ ਆਂ।”
+? caption | ਤਸਵੀਰ ਵਿਚ ਗੁਨਵੀਨ ਐਨ ਤੇਰੇ ਨਾਲ ਏ। | ਕੈਪਸ਼ਨ ਦਾ ਕੀ ਕਰੇਂਗਾ?
+- most | ਕੈਪਸ਼ਨ ਬਦਲ ਕੇ ਲਿਖ, “ਸਾਡੇ ਵਿਚੋਂ ਬਹੁਤੇ ਚਾਹੁੰਦੇ ਨੇ ਕਿ ਰੁੱਖ ਇੱਥੇ ਈ ਰਹੇ,” ਤੇ ਗੁਨਵੀਨ ਨੂੰ ਟੈਗ ਕਰ ਦੇ ਤਾਂ ਜੋ ਉਹ ਆਪਣੀ ਗੱਲ ਜੋੜ ਸਕੇ। | ਇਹ ਵੱਧ ਸੰਭਲ ਕੇ ਲਿਖਿਆ ਏ, ਤੇ ਇਹਦੇ ਵਿਚ ਗੁਨਵੀਨ ਨੂੰ ਵੀ ਬੋਲਣ ਦਾ ਮੌਕਾ ਮਿਲਦਾ ਏ। ਪਰ ਬਾਕੀ ਅਠਾਈ ਜਣਿਆਂ ਨੂੰ ਤੂੰ ਅਜੇ ਵੀ ਨਹੀਂ ਪੁੱਛਿਆ, ਤੇ “ਬਹੁਤੇ” ਆਖ ਕੇ ਵੀ ਤੂੰ ਉਹਨਾਂ ਵੱਲੋਂ ਈ ਬੋਲ ਰਿਹਾ ਏਂ।
+- post | ਜਿਵੇਂ ਏ ਉਵੇਂ ਈ ਪੋਸਟ ਕਰ ਦੇ। ਹੁਣ ਮੁਹਿੰਮ ਨੂੰ ਹਰ ਆਵਾਜ਼ ਚਾਹੀਦੀ ਏ, ਰੈਂਪ ਕਿਤੇ ਹੋਰ ਵੀ ਬਣ ਸਕਦਾ ਏ। | ਤੂੰ ਦੇਰ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਕੁਝ ਕਰਨਾ ਚਾਹੁੰਦਾ ਏਂ, ਤੇ ਗਿਣਤੀ ਸੱਚੀਂ ਮਾਇਨੇ ਰੱਖਦੀ ਏ। ਪਰ ਗੁਨਵੀਨ ਤਾਂ ਹੁਣੇ ਫ਼ੋਨ ’ਤੇ ਕੁਝ ਹੋਰ ਆਖ ਰਹੀ ਸੀ, ਤੇ ਤੂੰ ਉਹਦੇ ਮੂੰਹ ਵਿਚ ਆਪਣੇ ਬੋਲ ਪਾ ਦਿੱਤੇ।
++ mine | ਕੈਪਸ਼ਨ ਬਦਲ ਕੇ ਲਿਖ ਕਿ ਤੈਨੂੰ ਉਹ ਰੁੱਖ ਕਿਉਂ ਪਿਆਰਾ ਏ, ਬੱਸ ਆਪਣੇ ਵੱਲੋਂ। | ਹੋ ਸਕਦਾ ਏ ਘੱਟ ਲੋਕ ਇਹਨੂੰ ਸ਼ੇਅਰ ਕਰਨ, ਤੇ ਮੁਹਿੰਮ ਦਾ ਨੁਕਸਾਨ ਹੋਵੇ। ਪਰ ਇਹ ਸੱਚ ਏ, ਤੇ ਤੇਰੀ ਸਭ ਤੋਂ ਪੱਕੀ ਦੋਸਤ ਕੋਲ ਵੀ ਤੈਨੂੰ ਦੱਸਣ ਲਈ ਕੁਝ ਸੀ ਜੋ ਤੂੰ ਸੋਚਿਆ ਈ ਨਹੀਂ ਸੀ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਉਸ ਇਕ ਦਾ ਦਰ ਤੇ ਘਰ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ ਜੋ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ, ਤੇ ਫਿਰ ਸੁਣਦੇ ਹਨ ਕਿ ਉੱਥੇ ਕੌਣ ਗਾਉਂਦਾ ਹੈ। ਅਣਗਿਣਤ ਸਾਜ਼ ਤੇ ਵਜਾਉਣ ਵਾਲੇ। ਰਾਗ ਤੇ ਗਾਉਣ ਵਾਲੇ। ਹਵਾ, ਪਾਣੀ ਤੇ ਅੱਗ। ਦੇਵਤੇ ਤੇ ਸਿੱਧ, ਪੰਡਿਤ ਤੇ ਜੋਧੇ, ਉਹ ਪੂਰੇ ਦੇ ਪੂਰੇ ਜਹਾਨ ਜਿਹਨਾਂ ਨੂੰ ਉਹ ਇਕ ਥੰਮ੍ਹੀ ਬੈਠਾ ਹੈ, ਤੇ ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਭਗਤ। ਐਨੇ ਨਾਂ ਗਿਣਾ ਕੇ ਗੁਰੂ ਜੀ ਆਖਦੇ ਹਨ ਕਿ ਹੋਰ ਕਿੰਨੇ ਗਾਉਂਦੇ ਹਨ ਜੋ ਮੈਨੂੰ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਸਦਾ ਸੱਚਾ ਕਰਤਾਰ ਆਪਣੀ ਸਾਰੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ ਹੈ, ਜੋ ਉਹਨੂੰ ਭਾਉਂਦਾ ਹੈ ਓਹੀ ਕਰਦਾ ਹੈ, ਤੇ ਉਹਦੇ ਉੱਤੇ ਕਿਸੇ ਦਾ ਹੁਕਮ ਨਹੀਂ ਚੱਲਦਾ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਉਸ ਪਾਤਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹੋ।
+? tonight | ਉਸ ਰਾਤ ਤੂੰ ਰੁੱਖ ਲਈ ਅਰਦਾਸ ਕਰਨ ਬਹਿੰਦਾ ਏਂ, ਜਿਵੇਂ ਸਾਰਾ ਹਫ਼ਤਾ ਬੈਠਾ। | ਅੱਜ ਦੀ ਅਰਦਾਸ ਵਿਚ ਕੀ ਹੋਊ?
+- same | ਓਹੀ ਜੋ ਹਰ ਰਾਤ ਮੰਗਿਆ: ਰੁੱਖ ਬਚਾ ਲਓ। ਹੁਣ ਤਾਂ ਬੱਸ ਹੋਰ ਜ਼ੋਰ ਨਾਲ ਮੰਗਣਾ ਈ ਰਹਿ ਗਿਆ ਏ। | ਇਹ ਲਗਾਤਾਰ ਤੇ ਸੱਚੇ ਦਿਲੋਂ ਏ, ਤੇ ਤੈਨੂੰ ਸੱਚੀਂ ਉਸ ਰੁੱਖ ਨਾਲ ਮੋਹ ਏ। ਪਰ ਤੂੰ ਇੰਜ ਮੰਗ ਰਿਹੈਂ ਜਿਵੇਂ ਜਵਾਬ ਜਿੱਤਣਾ ਤੇਰੇ ਹੱਥ ਹੋਵੇ, ਤੇ ਗੁਨਵੀਨ ਅਜੇ ਵੀ ਇਹਦੇ ਵਿਚ ਨਹੀਂ।
++ thanks | ਪਹਿਲਾਂ ਵਾਹਿਗੁਰੂ ਦਾ ਸ਼ੁਕਰਾਨਾ, ਚਾਲ੍ਹੀ ਸਾਲਾਂ ਦੀ ਉਸ ਛਾਂ ਲਈ। ਫੇਰ ਮੰਗ: ਰੁੱਖ ਵੀ, ਗੁਨਵੀਨ ਦਾ ਰਾਹ ਵੀ। | ਇਹ ਓਨੀ ਤਿੱਖੀ ਮੰਗ ਨਹੀਂ, ਤੇ ਇਹ ਮਿੱਥਦੀ ਨਹੀਂ ਕਿ ਸਕੂਲ ਉੱਥੇ ਕੀ ਬਣਾਵੇ। ਪਰ ਇਹ ਮੰਗ ਨਾਲ ਨਹੀਂ, ਸਿਫ਼ਤ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਏ, ਤੇ ਇਹਦੇ ਵਿਚ ਹੁਣ ਤੇਰੀ ਆਪਣੀ ਚਾਹ ਤੋਂ ਵੱਧ ਥਾਂ ਏ।
+- drop | ਅੱਜ ਰੁੱਖ ਬਾਰੇ ਕੁਝ ਨਹੀਂ। ਗੁਨਵੀਨ ਦੇ ਫ਼ੋਨ ਮਗਰੋਂ ਉਹਨੂੰ ਮੰਗਣਾ ਵੀ ਮਤਲਬੀ ਲੱਗਦਾ ਏ। | ਇਹ ਗੁਨਵੀਨ ਦੀ ਪਰਵਾਹ ਵਿਚੋਂ ਨਿਕਲਿਆ ਏ। ਪਰ ਤੂੰ ਇਕ ਸੱਚੇ ਮੋਹ ਨੂੰ ਚੁੱਪ ਕਰਾ ਦੇਵੇਂਗਾ, ਜਿਵੇਂ ਥਾਂ ਤੁਹਾਡੇ ਦੋਹਾਂ ਵਿਚੋਂ ਇਕ ਜਣੇ ਲਈ ਈ ਹੋਵੇ।
+take ਤਸਵੀਰ ਵਿਚ ਗੁਨਵੀਨ ਐਨ ਮੇਰੇ ਨਾਲ ਸੀ। ਮੇਰੀ ਅਰਦਾਸ ਵਿਚ ਉਹ ਨਹੀਂ ਸੀ।
+today ਅਗਲੀ ਵਾਰ ਜਦੋਂ ਕਿਸੇ ਚੀਜ਼ ਲਈ ਦਿਲੋਂ ਅਰਦਾਸ ਕਰੇਂ, ਤਾਂ ਸ਼ੁਕਰਾਨੇ ਨਾਲ ਸ਼ੁਰੂ ਕਰੀਂ, ਫੇਰ ਸੋਚੀਂ ਕਿ ਉਹਦੇ ਲਾਗੇ ਹੋਰ ਕੌਣ ਏ।
+@ comments | ਪੇਪਰਾਂ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਤੇਰੀ ਦੋਸਤ ਹਰਗੁਣ ਇਕ ਸੈਲਫ਼ੀ ਪਾਉਂਦੀ ਏ: “100 ਵਾਰ ਵਾਹਿਗੁਰੂ ਕਮੈਂਟ ਕਰੋ, ਮੇਰਾ ਪੇਪਰ ਵਧੀਆ ਹੋਊ!” ਤਰੇਹਠ ਕਮੈਂਟ ਤਾਂ ਆ ਵੀ ਚੁੱਕੇ ਨੇ। | ਤੂੰ ਕੀ ਕਰਦਾ ਏਂ?
+- add | ਐਨੇ ਕਮੈਂਟ ਕਰ ਦੇ ਕਿ ਸੌ ਪੂਰੇ ਹੋ ਜਾਣ। ਇਹਦੇ ਵਿਚ ਕੀ ਨੁਕਸਾਨ, ਤੇ ਉਹ ਬੜੀ ਘਬਰਾਈ ਹੋਈ ਏ। | ਤੂੰ ਉਹਦਾ ਸਾਥ ਦੇਣਾ ਚਾਹੁੰਦਾ ਏਂ, ਤੇ ਵਾਹਿਗੁਰੂ ਆਖਣਾ ਕਦੇ ਮਾੜਾ ਨਹੀਂ। ਪਰ ਜਿੰਨੇ ਮਰਜ਼ੀ ਕਮੈਂਟ ਹੋਣ, ਉਹ ਨਤੀਜੇ ’ਤੇ ਹੁਕਮ ਨਹੀਂ ਚਲਾ ਸਕਦੇ, ਤੇ ਸਿਫ਼ਤ ਇਕ ਗਿਣਤੀ ਬਣ ਜਾਂਦੀ ਏ।
+- advise | ਉਹਨੂੰ ਵੱਖਰਾ ਮੈਸੇਜ ਕਰ: ਵਾਹਿਗੁਰੂ ਕਮੈਂਟ ਨਹੀਂ ਗਿਣਦਾ, ਇਸ ਲਈ ਫ਼ੋਨ ਰੱਖ ਕੇ ਸੌਂ ਜਾਵੇ। | ਇਕੱਲਿਆਂ ਆਖਣਾ ਚੰਗਾ ਏ, ਤੇ ਨੀਂਦ ਸਕਰੋਲ ਕਰਨ ਨਾਲੋਂ ਵੱਧ ਕੰਮ ਆਊ। ਪਰ ਉਹਨੂੰ ਲੱਗੂ ਕਿ ਵਾਹਿਗੁਰੂ ਨੂੰ ਚੇਤੇ ਕਰਨਾ ਤਾਂ ਈ ਕੰਮ ਦਾ ਏ ਜੇ ਉਹਦੇ ਨਾਲ ਨੰਬਰ ਬਦਲਣ, ਤੇ ਉਹ ਆਪਣੀ ਘਬਰਾਹਟ ਨਾਲ ਕੱਲੀ ਰਹਿ ਜਾਊ।
++ message | ਉਹਨੂੰ ਵੱਖਰਾ ਮੈਸੇਜ ਕਰ: ਅੱਜ ਰਾਤ ਅਰਦਾਸ ਵਿਚ ਤੂੰ ਉਹਨੂੰ ਚੇਤੇ ਕਰੇਂਗਾ, ਨਤੀਜਾ ਜੋ ਵੀ ਹੋਵੇ। | ਇਹ ਉਹ ਸੌਵਾਂ ਕਮੈਂਟ ਨਹੀਂ ਜੋ ਉਹਨੇ ਮੰਗਿਆ ਸੀ, ਤੇ ਸ਼ਾਇਦ ਉਹਨੂੰ ਓਹੀ ਚਾਹੀਦਾ ਸੀ। ਪਰ ਤੂੰ ਉਹਦੇ ਨਾਲ ਏਂ, ਤੇ ਇਹ ਨਹੀਂ ਜਤਾ ਰਿਹਾ ਕਿ ਗਿਣਤੀ ਕੁਝ ਤੈਅ ਕਰਦੀ ਏ।
+`),
+    young:story(`
+# The blue front door
+scene There’s a photo of a blue door on your phone. Behind it is the first flat you and your sister can afford within walking distance of her night shifts. You both prayed for it. The agent will call by five. Another viewing starts at four. “Cancel it,” you hear yourself saying. “We asked Waheguru together. That’s our door.”
+? phone | Your sister has her phone out to cancel the four o’clock. She stops. “We did mean every word when we asked for that place, didn’t we?” | You did. If you took anything back, what would it be?
+- name | Naming the flat. Next time you’ll pray for somewhere to live, not for one particular door. | You’d be open to other places, and that sounds humble. But asking for that very door wasn’t the problem. When did the prayer turn into an order?
++ promise | “Every word. But I’m sorry I promised you the keys. Let’s go to the viewing.” | It costs you the comfort of being sure, and she may be let down. On the way she asks if you still want the blue door. More than ever, and you can tell her that too.
+- none | Nothing. If we start doubting now we might lose it, so let the four o’clock viewing go. | Holding firm can feel like faith, and you don’t want to wobble in front of her. But trusting the One isn’t promising the One’s answer, and she’d miss a viewing for your certainty.
+read Guru Nanak Dev Ji asks what that door, that home, must be like from which the One cares for all. Then the Pauri listens. Countless instruments and players. Raags and singers. Air, water and fire sing; one reading is that they sing by doing what they were made to do. Gods, seekers and warriors sing. Whole worlds sing, and devotees steeped in the One’s love. Still more sing than Nanak can call to mind. The ever-true Maker beholds the whole work and does what pleases the One. No one can give the One orders. Nanak: live in the will of the Sovereign above all kings.
+? kerb | At five the agent rings. Someone else has signed. The next viewing is tomorrow. Your sister sits down on the kerb. “I can’t ask for anything else today.” | What do you do?
+- search | Open the rental app next to her and line up three more viewings, so tomorrow isn’t wasted. | You’re taking the load so she doesn’t have to. But she’s just said she can’t ask for anything else, and you’re filling the quiet with more asking.
+- promise | “You rest. I’ll pray for tomorrow’s place. Waheguru must be keeping that one for us.” | You want to take a turn carrying the worry. But can you promise her a particular address any more than you could promise the blue door?
++ sit | “Then let’s not ask. Let’s just sit. The One who looks after everyone still includes us.” | No new address yet, and the worry hasn’t gone. But she rests her head on your shoulder. You can remember the One together even when neither of you has a request left.
+? bus | Three weeks later you get the keys to a different place. A bus runs from the hospital to the front gate. On the first ride home your sister says, “Now I can tell you why Waheguru kept us waiting.” | How do you share her joy?
+- reason | “That must be why we lost the blue door. Waheguru wanted you to have this very bus.” | It joins her joy and gives the wait a meaning. But even from the front seat of the bus, how much of the Maker’s view do you have?
++ thanks | “I don’t know why we waited. I could sing with thanks every time this bus pulls up.” | It leaves her question open, which may feel flat beside her certainty. But your thanks is for something very particular, and it needs no explanation.
+- market | “Careful. We can’t say Waheguru did any of this. It was just the rental market.” | You’re guarding against claiming to know the Maker’s reasons. But you’d take the thanks out of her joy, as if keeping quiet were the only safe way.
+take I meant every word of the prayer. It was the promise I made afterwards that I needed to take back.
+today Is there something you’ve been afraid to ask for because it matters so much? You can name it when you pray, and leave the answer with the One.
+@ award | Months later you and your friend Mahi both apply for the same scholarship. You get it. Mahi texts: “Congrats. I guess Waheguru wanted you there more than me.” | What do you send back?
++ same | “I can’t say why it went my way. I do know you’re no less cared for than me.” | It gives no neat explanation for her hurt, and she may want one. But you haven’t ranked either of you, and you haven’t claimed the Maker’s view.
+- better | “Waheguru must have something better planned for you. Just wait and you’ll see.” | It’s meant to lift her, and you hope it’s true. But you’d be promising her a particular better door, when you can’t see that plan any more than she can.
+- answered | “Thank you! I prayed so hard for this, and Waheguru really came through.” | It’s grateful, and you aren’t taking all the credit yourself. But Mahi may have prayed just as hard. She’d hear that your asking counted and hers didn’t, which is the very ranking she’s afraid of.
+`,`
+# नीला दरवाज़ा
+scene आपके फ़ोन में एक नीले दरवाज़े की तस्वीर है। पहली बार ऐसा फ़्लैट मिला है जिसका किराया आप दोनों बहनें दे सकती हैं और जहाँ से बहन रात की ड्यूटी पर पैदल जा सकती है। आप दोनों ने मिलकर अरदास की। एजेंट का फ़ोन पाँच बजे तक आएगा। चार बजे एक और घर देखने जाना है। “मना कर दे,” आपके मुँह से निकला। “हम दोनों ने वाहेगुरु से माँगा है। ये दरवाज़ा हमारा ही है।”
+? phone | बहन चार बजे वाला घर कैंसिल करने के लिए फ़ोन उठाती है, फिर रुक जाती है। “वो घर माँगते वक़्त हमने एक-एक बोल दिल से कहा था न?” | कहा तो था। अब अगर कुछ वापस लेना हो, तो क्या लेंगी?
+- name | फ़्लैट का नाम लेना। अगली बार किसी ख़ास दरवाज़े के लिए नहीं, बस रहने की जगह के लिए अरदास करूँगी। | आप दूसरी जगहों के लिए भी तैयार होंगी, और ये विनम्र लगता है। पर उसी दरवाज़े को माँगना ग़लत नहीं था। अरदास हुकम कब बन गई?
++ promise | “एक-एक बोल। पर माफ़ कर दे, चाबी मिलने का वादा कर बैठी। चल, दूसरा घर भी देख आएँ।” | पक्का होने का सुकून छूट जाता है, और शायद उसे निराशा हो। रास्ते में वो पूछती है, “अब भी वो नीला दरवाज़ा चाहिए?” पहले से भी ज़्यादा, और ये भी उसे बता सकती हैं।
+- none | कुछ भी नहीं। अभी शक किया तो घर हाथ से निकल सकता है, इसलिए चार बजे वाला घर रहने दे। | डटे रहना भरोसे जैसा लगता है, और आप उसके सामने डगमगाना नहीं चाहतीं। पर उस एक पर भरोसा करना उसका जवाब पक्का कर देना नहीं है, और आपके यक़ीन की वजह से वो एक घर देखने से रह जाएगी।
+read गुरु नानक देव जी पूछते हैं कि वो दर, वो घर कैसा होगा जहाँ से वो एक सबकी सँभाल करता है। फिर पौड़ी सुनती है। अनगिनत साज़ और बजाने वाले। राग और गाने वाले। हवा, पानी और आग गाते हैं; एक व्याख्या ये है कि वो वही करके गाते हैं जिसके लिए बने हैं। देवता, साधक और योद्धा गाते हैं। पूरे के पूरे संसार गाते हैं, और उस एक के प्रेम में रंगे भक्त भी। और कितने गाते हैं जो नानक को याद भी नहीं आते। सदा सच्चा करतार अपनी पूरी रचना को देखता है और जो उसे भाता है वही करता है। उस एक को कोई हुकम नहीं दे सकता। नानक कहते हैं: बादशाहों के बादशाह की रज़ा में रहो।
+? kerb | पाँच बजे एजेंट का फ़ोन आया। किसी और ने साइन कर दिया। अगला घर कल देखना है। बहन फुटपाथ के किनारे बैठ गई। “आज तो मुझसे और कुछ नहीं माँगा जाएगा।” | आप क्या करती हैं?
+- search | उसके पास बैठकर किराये वाला ऐप खोलें और तीन और घर देखने का वक़्त तय कर लें, ताकि कल बेकार न जाए। | आप बोझ ख़ुद उठा रही हैं ताकि उसे न उठाना पड़े। पर उसने अभी कहा कि उससे और कुछ नहीं माँगा जाएगा, और आप चुप्पी को और माँगों से भर रही हैं।
+- promise | “तू आराम कर। कल वाले घर के लिए मैं अरदास करूँगी। ज़रूर वाहेगुरु ने वही हमारे लिए रखा है।” | आप भी ये फ़िक्र उठाना चाहती हैं। पर क्या आप उसे किसी ख़ास पते का वादा कर सकती हैं, नीले दरवाज़े से ज़्यादा?
++ sit | “तो आज कुछ न माँगें। बस यहीं बैठें। वो एक जो सबको सँभालता है, उस ‘सब’ में हम भी हैं।” | अभी कोई नया पता नहीं, और फ़िक्र भी गई नहीं। पर वो आपके कंधे पर सिर रख देती है। जब माँगने को कुछ न बचे, तब भी आप दोनों मिलकर उस एक को याद कर सकती हैं।
+? bus | तीन हफ़्ते बाद एक दूसरे घर की चाबी मिल गई। अस्पताल से सीधी बस घर के गेट तक आती है। पहली बार उस बस में घर लौटते हुए बहन बोली, “अब समझ आया कि वाहेगुरु ने इतना इंतज़ार क्यों करवाया।” | उसकी ख़ुशी में कैसे शामिल होंगी?
+- reason | “तभी तो वो नीला दरवाज़ा नहीं मिला। वाहेगुरु चाहते थे कि तुझे यही बस मिले।” | इसमें उसकी ख़ुशी का साथ भी है, और इंतज़ार को एक मतलब भी मिल जाता है। पर बस की सबसे आगे वाली सीट से भी आपको उतना कहाँ दिखता है जितना करतार को?
++ thanks | “इंतज़ार क्यों करना पड़ा, पता नहीं। पर हर बार ये बस आती देखकर शुक्राना गाने का दिल करेगा।” | उसके यक़ीन के आगे आपकी बात थोड़ी फीकी लग सकती है, क्योंकि उसका सवाल खुला रह जाता है। पर आपका शुक्राना एक बहुत ख़ास चीज़ के लिए है, और उसे किसी वजह की ज़रूरत नहीं।
+- market | “ज़रा रुक। हम ये नहीं कह सकते कि ये सब वाहेगुरु ने किया। ये तो बस किराये का बाज़ार था।” | आप करतार की वजहें जानने का दावा करने से बच रही हैं। पर इससे उसकी ख़ुशी में से शुक्राना भी निकल जाएगा, जैसे चुप रहना ही अकेला सुरक्षित रास्ता हो।
+take अरदास का एक-एक बोल दिल से निकला था। वापस तो वो वादा लेना था जो मैंने बाद में किया।
+today किसी चीज़ की इतनी चाह है कि उसे माँगने में भी डर लगता है? अरदास में उसका नाम ले सकती हैं, और जवाब उस एक पर छोड़ सकती हैं।
+@ award | महीनों बाद आपने और आपकी सहेली माही ने एक ही स्कॉलरशिप के लिए अर्ज़ी दी। स्कॉलरशिप आपको मिली। माही का मैसेज आता है: “बधाई हो। लगता है वाहेगुरु तुम्हें वहाँ मुझसे ज़्यादा चाहते थे।” | आप क्या जवाब भेजती हैं?
++ same | “ये मुझे ही क्यों मिली, पता नहीं। इतना जानती हूँ कि तुम्हारी सँभाल मुझसे कम नहीं होती।” | इसमें उसके दुख की कोई साफ़ वजह नहीं, और शायद वो वजह चाहती हो। पर आपने किसी को ऊँचा-नीचा नहीं किया, और करतार की नज़र का दावा भी नहीं किया।
+- better | “वाहेगुरु ने ज़रूर तुम्हारे लिए इससे भी अच्छा कुछ सोच रखा है। बस देखती जाओ।” | ये उसका हौसला बढ़ाने के लिए है, और आप चाहती हैं कि ये सच हो। पर आप उसे एक ख़ास बेहतर दरवाज़े का वादा कर रही हैं, जबकि वो योजना आपको उससे ज़्यादा नहीं दिखती।
+- answered | “शुक्रिया! मैंने इसके लिए बहुत दिल से अरदास की थी, और वाहेगुरु ने सुन ली।” | इसमें शुक्राना है, और आप सारा श्रेय ख़ुद नहीं ले रहीं। पर हो सकता है माही ने भी उतने ही दिल से अरदास की हो। उसे यही सुनाई देगा कि आपकी अरदास गिनी गई और उसकी नहीं, और यही ऊँच-नीच तो उसे चुभ रही है।
+`,`
+# ਨੀਲਾ ਬੂਹਾ
+scene ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿਚ ਇਕ ਨੀਲੇ ਬੂਹੇ ਦੀ ਤਸਵੀਰ ਏ। ਪਹਿਲੀ ਵਾਰ ਕੋਈ ਅਜਿਹਾ ਘਰ ਲੱਭਾ ਏ ਜਿਹਦਾ ਕਿਰਾਇਆ ਤੁਸੀਂ ਦੋਵੇਂ ਭੈਣਾਂ ਦੇ ਸਕਦੀਆਂ ਹੋ ਤੇ ਜਿੱਥੋਂ ਭੈਣ ਰਾਤ ਦੀ ਡਿਊਟੀ ’ਤੇ ਪੈਦਲ ਜਾ ਸਕਦੀ ਏ। ਤੁਸੀਂ ਦੋਹਾਂ ਨੇ ਰਲ਼ ਕੇ ਅਰਦਾਸ ਕੀਤੀ। ਏਜੰਟ ਨੇ ਪੰਜ ਵਜੇ ਤਕ ਫ਼ੋਨ ਕਰਨਾ ਏ। ਚਾਰ ਵਜੇ ਇਕ ਹੋਰ ਘਰ ਵੇਖਣ ਜਾਣਾ ਏ। “ਮਨਾ ਕਰ ਦੇ,” ਤੁਹਾਡੇ ਮੂੰਹੋਂ ਨਿਕਲਿਆ। “ਆਪਾਂ ਦੋਹਾਂ ਨੇ ਵਾਹਿਗੁਰੂ ਕੋਲੋਂ ਮੰਗਿਆ ਏ। ਇਹ ਬੂਹਾ ਆਪਣਾ ਈ ਏ।”
+? phone | ਭੈਣ ਚਾਰ ਵਜੇ ਵਾਲਾ ਘਰ ਕੈਂਸਲ ਕਰਨ ਲਈ ਫ਼ੋਨ ਚੁੱਕਦੀ ਏ, ਫੇਰ ਰੁਕ ਜਾਂਦੀ ਏ। “ਉਹ ਘਰ ਮੰਗਦਿਆਂ ਆਪਾਂ ਇਕ ਇਕ ਬੋਲ ਦਿਲੋਂ ਆਖਿਆ ਸੀ ਨਾ?” | ਆਖਿਆ ਤਾਂ ਸੀ। ਹੁਣ ਜੇ ਕੁਝ ਵਾਪਸ ਲੈਣਾ ਹੋਵੇ, ਤਾਂ ਕੀ ਲਵੋਗੇ?
+- name | ਘਰ ਦਾ ਨਾਂ ਲੈਣਾ। ਅਗਲੀ ਵਾਰ ਕਿਸੇ ਖ਼ਾਸ ਬੂਹੇ ਲਈ ਨਹੀਂ, ਬੱਸ ਰਹਿਣ ਦੀ ਥਾਂ ਲਈ ਅਰਦਾਸ ਕਰਾਂਗੀ। | ਤੁਸੀਂ ਹੋਰ ਥਾਵਾਂ ਲਈ ਵੀ ਤਿਆਰ ਹੋਵੋਗੇ, ਤੇ ਇਹ ਨਿਮਰਤਾ ਲੱਗਦੀ ਏ। ਪਰ ਉਸੇ ਬੂਹੇ ਨੂੰ ਮੰਗਣਾ ਗ਼ਲਤ ਨਹੀਂ ਸੀ। ਅਰਦਾਸ ਹੁਕਮ ਕਦੋਂ ਬਣ ਗਈ?
++ promise | “ਇਕ ਇਕ ਬੋਲ। ਪਰ ਮਾਫ਼ ਕਰੀਂ, ਚਾਬੀ ਮਿਲਣ ਦਾ ਵਾਅਦਾ ਕਰ ਬੈਠੀ। ਚੱਲ, ਦੂਜਾ ਘਰ ਵੀ ਵੇਖ ਆਈਏ।” | ਪੱਕਾ ਹੋਣ ਦਾ ਸੁਖ ਛੁੱਟ ਜਾਂਦਾ ਏ, ਤੇ ਸ਼ਾਇਦ ਉਹਨੂੰ ਨਿਰਾਸ਼ਾ ਹੋਵੇ। ਰਾਹ ਵਿਚ ਉਹ ਪੁੱਛਦੀ ਏ, “ਅਜੇ ਵੀ ਉਹ ਨੀਲਾ ਬੂਹਾ ਚਾਹੀਦਾ ਏ?” ਪਹਿਲਾਂ ਨਾਲੋਂ ਵੀ ਵੱਧ, ਤੇ ਇਹ ਵੀ ਉਹਨੂੰ ਦੱਸ ਸਕਦੇ ਹੋ।
+- none | ਕੁਝ ਵੀ ਨਹੀਂ। ਹੁਣ ਸ਼ੱਕ ਕੀਤਾ ਤਾਂ ਘਰ ਹੱਥੋਂ ਨਿਕਲ ਸਕਦਾ ਏ, ਇਸ ਲਈ ਚਾਰ ਵਜੇ ਵਾਲਾ ਘਰ ਰਹਿਣ ਦੇ। | ਡਟੇ ਰਹਿਣਾ ਭਰੋਸੇ ਵਰਗਾ ਲੱਗਦਾ ਏ, ਤੇ ਤੁਸੀਂ ਉਹਦੇ ਸਾਹਮਣੇ ਡੋਲਣਾ ਨਹੀਂ ਚਾਹੁੰਦੇ। ਪਰ ਉਸ ਇਕ ’ਤੇ ਭਰੋਸਾ ਕਰਨਾ ਉਹਦਾ ਜਵਾਬ ਪੱਕਾ ਕਰ ਦੇਣਾ ਨਹੀਂ, ਤੇ ਤੁਹਾਡੇ ਯਕੀਨ ਕਰ ਕੇ ਉਹ ਇਕ ਘਰ ਵੇਖਣੋਂ ਰਹਿ ਜਾਊ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਉਹ ਦਰ, ਉਹ ਘਰ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ ਜਿੱਥੋਂ ਉਹ ਇਕ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਫਿਰ ਪਉੜੀ ਸੁਣਦੀ ਹੈ। ਅਣਗਿਣਤ ਸਾਜ਼ ਤੇ ਵਜਾਉਣ ਵਾਲੇ। ਰਾਗ ਤੇ ਗਾਉਣ ਵਾਲੇ। ਹਵਾ, ਪਾਣੀ ਤੇ ਅੱਗ ਗਾਉਂਦੇ ਹਨ; ਇਕ ਵਿਆਖਿਆ ਇਹ ਹੈ ਕਿ ਉਹ ਉਹੀ ਕੰਮ ਕਰ ਕੇ ਗਾਉਂਦੇ ਹਨ ਜਿਹਦੇ ਲਈ ਬਣੇ ਹਨ। ਦੇਵਤੇ, ਸਾਧਕ ਤੇ ਜੋਧੇ ਗਾਉਂਦੇ ਹਨ। ਪੂਰੇ ਦੇ ਪੂਰੇ ਜਹਾਨ ਗਾਉਂਦੇ ਹਨ, ਤੇ ਉਸ ਇਕ ਦੇ ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਭਗਤ ਵੀ। ਹੋਰ ਕਿੰਨੇ ਗਾਉਂਦੇ ਹਨ ਜੋ ਨਾਨਕ ਨੂੰ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਸਦਾ ਸੱਚਾ ਕਰਤਾਰ ਆਪਣੀ ਸਾਰੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ ਹੈ ਤੇ ਜੋ ਉਹਨੂੰ ਭਾਉਂਦਾ ਹੈ ਓਹੀ ਕਰਦਾ ਹੈ। ਉਸ ਇਕ ਨੂੰ ਕੋਈ ਹੁਕਮ ਨਹੀਂ ਦੇ ਸਕਦਾ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਪਾਤਸ਼ਾਹਾਂ ਦੇ ਪਾਤਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹੋ।
+? kerb | ਪੰਜ ਵਜੇ ਏਜੰਟ ਦਾ ਫ਼ੋਨ ਆਇਆ। ਕਿਸੇ ਹੋਰ ਨੇ ਸਾਈਨ ਕਰ ਦਿੱਤਾ। ਅਗਲਾ ਘਰ ਭਲਕੇ ਵੇਖਣਾ ਏ। ਭੈਣ ਫੁੱਟਪਾਥ ਦੇ ਕੰਢੇ ਬਹਿ ਗਈ। “ਅੱਜ ਤਾਂ ਮੈਥੋਂ ਹੋਰ ਕੁਝ ਨਹੀਂ ਮੰਗਿਆ ਜਾਣਾ।” | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
+- search | ਉਹਦੇ ਕੋਲ ਬਹਿ ਕੇ ਕਿਰਾਏ ਵਾਲੀ ਐਪ ਖੋਲ੍ਹੋ ਤੇ ਤਿੰਨ ਹੋਰ ਘਰ ਵੇਖਣ ਦਾ ਟਾਈਮ ਲੈ ਲਓ, ਤਾਂ ਜੋ ਭਲਕ ਐਵੇਂ ਨਾ ਜਾਵੇ। | ਤੁਸੀਂ ਆਪ ਭਾਰ ਚੁੱਕ ਰਹੇ ਹੋ ਤਾਂ ਜੋ ਉਹਨੂੰ ਨਾ ਚੁੱਕਣਾ ਪਵੇ। ਪਰ ਉਹਨੇ ਹੁਣੇ ਆਖਿਆ ਕਿ ਉਹਤੋਂ ਹੋਰ ਕੁਝ ਨਹੀਂ ਮੰਗਿਆ ਜਾਣਾ, ਤੇ ਤੁਸੀਂ ਚੁੱਪ ਨੂੰ ਹੋਰ ਮੰਗਾਂ ਨਾਲ ਭਰ ਰਹੇ ਹੋ।
+- promise | “ਤੂੰ ਆਰਾਮ ਕਰ। ਭਲਕੇ ਵਾਲੇ ਘਰ ਲਈ ਮੈਂ ਅਰਦਾਸ ਕਰੂੰਗੀ। ਪੱਕਾ ਵਾਹਿਗੁਰੂ ਨੇ ਓਹੀ ਆਪਣੇ ਲਈ ਰੱਖਿਆ ਏ।” | ਤੁਸੀਂ ਵੀ ਇਹ ਫ਼ਿਕਰ ਚੁੱਕਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਪਰ ਕੀ ਤੁਸੀਂ ਉਹਨੂੰ ਕਿਸੇ ਖ਼ਾਸ ਪਤੇ ਦਾ ਵਾਅਦਾ ਕਰ ਸਕਦੇ ਹੋ, ਨੀਲੇ ਬੂਹੇ ਨਾਲੋਂ ਵੱਧ?
++ sit | “ਫੇਰ ਅੱਜ ਕੁਝ ਨਾ ਮੰਗੀਏ। ਬੱਸ ਇੱਥੇ ਬਹੀਏ। ਜਿਹੜਾ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਏ, ਉਸ ‘ਸਭ’ ਵਿਚ ਆਪਾਂ ਵੀ ਆਂ।” | ਅਜੇ ਕੋਈ ਨਵਾਂ ਪਤਾ ਨਹੀਂ, ਤੇ ਫ਼ਿਕਰ ਵੀ ਨਹੀਂ ਗਿਆ। ਪਰ ਉਹ ਤੁਹਾਡੇ ਮੋਢੇ ’ਤੇ ਸਿਰ ਰੱਖ ਲੈਂਦੀ ਏ। ਜਦੋਂ ਮੰਗਣ ਨੂੰ ਕੁਝ ਨਾ ਬਚੇ, ਤਾਂ ਵੀ ਤੁਸੀਂ ਦੋਵੇਂ ਭੈਣਾਂ ਰਲ਼ ਕੇ ਉਸ ਇਕ ਨੂੰ ਚੇਤੇ ਕਰ ਸਕਦੀਆਂ ਹੋ।
+? bus | ਤਿੰਨ ਹਫ਼ਤਿਆਂ ਮਗਰੋਂ ਇਕ ਹੋਰ ਘਰ ਦੀ ਚਾਬੀ ਮਿਲ ਗਈ। ਹਸਪਤਾਲ ਤੋਂ ਸਿੱਧੀ ਬੱਸ ਘਰ ਦੇ ਗੇਟ ਤਕ ਆਉਂਦੀ ਏ। ਪਹਿਲੀ ਵਾਰ ਉਸ ਬੱਸ ਵਿਚ ਘਰ ਮੁੜਦਿਆਂ ਭੈਣ ਬੋਲੀ, “ਹੁਣ ਪਤਾ ਲੱਗਾ ਕਿ ਵਾਹਿਗੁਰੂ ਨੇ ਐਨੀ ਉਡੀਕ ਕਾਹਤੋਂ ਕਰਾਈ।” | ਉਹਦੀ ਖ਼ੁਸ਼ੀ ਵਿਚ ਕਿਵੇਂ ਸ਼ਾਮਲ ਹੋਵੋਗੇ?
+- reason | “ਤਾਹੀਓਂ ਤਾਂ ਉਹ ਨੀਲਾ ਬੂਹਾ ਨਹੀਂ ਮਿਲਿਆ। ਵਾਹਿਗੁਰੂ ਚਾਹੁੰਦਾ ਸੀ ਕਿ ਤੈਨੂੰ ਇਹੋ ਬੱਸ ਮਿਲੇ।” | ਇਹਦੇ ਵਿਚ ਉਹਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਸਾਥ ਵੀ ਏ, ਤੇ ਉਡੀਕ ਨੂੰ ਇਕ ਮਤਲਬ ਵੀ ਮਿਲ ਜਾਂਦਾ ਏ। ਪਰ ਬੱਸ ਦੀ ਸਭ ਤੋਂ ਮੂਹਰਲੀ ਸੀਟ ਤੋਂ ਵੀ ਤੁਹਾਨੂੰ ਓਨਾ ਕਿੱਥੇ ਦਿਸਦਾ ਏ ਜਿੰਨਾ ਕਰਤਾਰ ਨੂੰ?
++ thanks | “ਉਡੀਕ ਕਾਹਤੋਂ ਕਰਨੀ ਪਈ, ਪਤਾ ਨਹੀਂ। ਪਰ ਹਰ ਵਾਰ ਇਹ ਬੱਸ ਆਉਂਦੀ ਵੇਖ ਕੇ ਸ਼ੁਕਰਾਨਾ ਗਾਉਣ ਨੂੰ ਜੀਅ ਕਰੂ।” | ਉਹਦੇ ਯਕੀਨ ਸਾਹਮਣੇ ਤੁਹਾਡੀ ਗੱਲ ਥੋੜ੍ਹੀ ਫਿੱਕੀ ਲੱਗ ਸਕਦੀ ਏ, ਕਿਉਂਕਿ ਉਹਦਾ ਸਵਾਲ ਖੁੱਲ੍ਹਾ ਰਹਿ ਜਾਂਦਾ ਏ। ਪਰ ਤੁਹਾਡਾ ਸ਼ੁਕਰਾਨਾ ਇਕ ਬੜੀ ਖ਼ਾਸ ਚੀਜ਼ ਲਈ ਏ, ਤੇ ਉਹਨੂੰ ਕਿਸੇ ਕਾਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।
+- market | “ਜ਼ਰਾ ਰੁਕ। ਆਪਾਂ ਇਹ ਨਹੀਂ ਆਖ ਸਕਦੇ ਕਿ ਇਹ ਸਭ ਵਾਹਿਗੁਰੂ ਨੇ ਕੀਤਾ। ਇਹ ਤਾਂ ਬੱਸ ਕਿਰਾਏ ਦੀ ਮੰਡੀ ਸੀ।” | ਤੁਸੀਂ ਕਰਤਾਰ ਦੇ ਕਾਰਨ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਕਰਨ ਤੋਂ ਬਚ ਰਹੇ ਹੋ। ਪਰ ਇਹਦੇ ਨਾਲ ਉਹਦੀ ਖ਼ੁਸ਼ੀ ਵਿਚੋਂ ਸ਼ੁਕਰਾਨਾ ਵੀ ਨਿਕਲ ਜਾਊ, ਜਿਵੇਂ ਚੁੱਪ ਰਹਿਣਾ ਈ ਇਕੋ ਸੁਰੱਖਿਅਤ ਰਾਹ ਹੋਵੇ।
+take ਅਰਦਾਸ ਦਾ ਇਕ ਇਕ ਬੋਲ ਦਿਲੋਂ ਨਿਕਲਿਆ ਸੀ। ਵਾਪਸ ਤਾਂ ਉਹ ਵਾਅਦਾ ਲੈਣਾ ਸੀ ਜੋ ਮੈਂ ਮਗਰੋਂ ਕੀਤਾ।
+today ਕਿਸੇ ਚੀਜ਼ ਦੀ ਐਨੀ ਤਾਂਘ ਏ ਕਿ ਉਹਨੂੰ ਮੰਗਦਿਆਂ ਵੀ ਡਰ ਲੱਗਦਾ ਏ? ਅਰਦਾਸ ਵਿਚ ਉਹਦਾ ਨਾਂ ਲੈ ਸਕਦੇ ਹੋ, ਤੇ ਜਵਾਬ ਉਸ ਇਕ ’ਤੇ ਛੱਡ ਸਕਦੇ ਹੋ।
+@ award | ਮਹੀਨਿਆਂ ਮਗਰੋਂ ਤੁਸੀਂ ਤੇ ਤੁਹਾਡੀ ਸਹੇਲੀ ਮਾਹੀ ਇਕੋ ਸਕਾਲਰਸ਼ਿਪ ਲਈ ਅਰਜ਼ੀ ਦਿੰਦੀਆਂ ਹੋ। ਸਕਾਲਰਸ਼ਿਪ ਤੁਹਾਨੂੰ ਮਿਲਦੀ ਏ। ਮਾਹੀ ਦਾ ਮੈਸੇਜ ਆਉਂਦਾ ਏ: “ਵਧਾਈਆਂ। ਲੱਗਦਾ ਏ ਵਾਹਿਗੁਰੂ ਤੈਨੂੰ ਉੱਥੇ ਮੈਥੋਂ ਵੱਧ ਚਾਹੁੰਦਾ ਸੀ।” | ਤੁਸੀਂ ਕੀ ਜਵਾਬ ਭੇਜਦੇ ਹੋ?
++ same | “ਇਹ ਮੈਨੂੰ ਈ ਕਿਉਂ ਮਿਲੀ, ਪਤਾ ਨਹੀਂ। ਐਨਾ ਜਾਣਦੀ ਆਂ ਕਿ ਤੇਰੀ ਸੰਭਾਲ ਮੇਰੇ ਨਾਲੋਂ ਘੱਟ ਨਹੀਂ ਹੁੰਦੀ।” | ਇਹਦੇ ਵਿਚ ਉਹਦੇ ਦੁੱਖ ਦਾ ਕੋਈ ਸਾਫ਼ ਕਾਰਨ ਨਹੀਂ, ਤੇ ਸ਼ਾਇਦ ਉਹ ਕਾਰਨ ਚਾਹੁੰਦੀ ਹੋਵੇ। ਪਰ ਤੁਸੀਂ ਕਿਸੇ ਨੂੰ ਉੱਚਾ-ਨੀਵਾਂ ਨਹੀਂ ਕੀਤਾ, ਤੇ ਕਰਤਾਰ ਦੀ ਨਜ਼ਰ ਦਾ ਦਾਅਵਾ ਵੀ ਨਹੀਂ ਕੀਤਾ।
+- better | “ਵਾਹਿਗੁਰੂ ਨੇ ਪੱਕਾ ਤੇਰੇ ਲਈ ਇਹਦੇ ਨਾਲੋਂ ਕੁਝ ਵਧੀਆ ਸੋਚ ਕੇ ਰੱਖਿਆ ਹੋਊ। ਬੱਸ ਵੇਖਦੀ ਜਾਹ।” | ਇਹ ਉਹਦਾ ਹੌਸਲਾ ਵਧਾਉਣ ਲਈ ਏ, ਤੇ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਇਹ ਸੱਚ ਹੋਵੇ। ਪਰ ਤੁਸੀਂ ਉਹਨੂੰ ਕਿਸੇ ਖ਼ਾਸ ਵਧੀਆ ਬੂਹੇ ਦਾ ਵਾਅਦਾ ਕਰ ਰਹੇ ਹੋ, ਜਦਕਿ ਉਹ ਯੋਜਨਾ ਤੁਹਾਨੂੰ ਉਹਦੇ ਨਾਲੋਂ ਵੱਧ ਨਹੀਂ ਦਿਸਦੀ।
+- answered | “ਸ਼ੁਕਰੀਆ! ਮੈਂ ਇਹਦੇ ਲਈ ਬੜੇ ਦਿਲੋਂ ਅਰਦਾਸ ਕੀਤੀ ਸੀ, ਤੇ ਵਾਹਿਗੁਰੂ ਨੇ ਸੁਣ ਲਈ।” | ਇਹਦੇ ਵਿਚ ਸ਼ੁਕਰਾਨਾ ਏ, ਤੇ ਤੁਸੀਂ ਸਾਰਾ ਸਿਹਰਾ ਆਪ ਨਹੀਂ ਲੈ ਰਹੇ। ਪਰ ਹੋ ਸਕਦਾ ਏ ਮਾਹੀ ਨੇ ਵੀ ਓਨੇ ਈ ਦਿਲੋਂ ਅਰਦਾਸ ਕੀਤੀ ਹੋਵੇ। ਉਹਨੂੰ ਇਹੋ ਸੁਣੂ ਕਿ ਤੁਹਾਡੀ ਅਰਦਾਸ ਗਿਣੀ ਗਈ ਤੇ ਉਹਦੀ ਨਹੀਂ, ਤੇ ਇਹੋ ਉੱਚ-ਨੀਚ ਤਾਂ ਉਹਨੂੰ ਚੁਭ ਰਹੀ ਏ।
 `),
     adult:story(`
-
 # The chair at the head of the table
 scene Dad’s stairs have become a worry. Your older brother offers him the spare room downstairs at his place. You’ve been hoping he would. Then he pulls out the chair at the head of the table and says, “It’s settled. I’m the eldest. Accepting this decision is how we accept Waheguru’s will.” Dad puts down the list of questions he brought.
 ~ What might make it hard to interrupt?
 = I’ve been making that trip up the stairs three times a day myself. | A downstairs room might give you both some relief.
 = He’s never offered to share the load before. | You don’t want the offer taken back.
-read Guru Nanak Dev Ji asks about the dwelling of the One who cares for all. Even the mighty belong among the singers. There are more than we can call to mind. The Creator sees the whole work. Nobody can issue an order to the Sovereign above all rulers. Living in that will asks something of the person at the head of our table too.
-? chair | Your brother is waiting for you to back him up. Dad starts folding his list. | What can you support without giving your brother a place that belongs to the One?
-- vote | “It’s a good offer. If the three of us agree, we’ll know we’ve heard Waheguru’s will.” | Asking Dad matters. Even a unanimous vote can’t give the three of you the Creator’s view.
-+ offer | “I’m grateful for the room. I’m wary of calling our plan Waheguru’s will. Dad, what did you want to ask?” | Dad opens the page. At the very top he’s written the name of the man who takes him to the gurdwara.
-? friend | Dad asks, “What about Harjit? For twenty years we’ve caught up on the drive to the gurdwara every Sunday. Where will he pick me up?” The two houses are on opposite sides of town. You’re about to say, “You can go with us.” | What do you notice if you take your own advice?
-+ own | I wanted Dad to have his say and I was already deciding which bits of his life could go. | You’d thought about the stairs and the room. Until he spoke you’d barely given those mornings a thought.
-- brother | My brother’s plan had a gap in it. A lift every week would settle Dad’s question. | That takes care of transport. Did you ask Dad what those mornings with his friend meant to him?
+read Guru Nanak Dev Ji asks what kind of door, what kind of home, the One has, from which all are cared for. Then the Pauri names the singers: countless instruments and players, raags and singers; air, water and fire; Dharam Raj, the judge at the door; Indra on his throne with the gods; siddhs in stillness, scholars, mighty warriors; whole worlds the One holds in place; devotees steeped in love. More sing than Nanak can call to mind. The ever-true Maker beholds the work and does what pleases the One. No order can be given to the One. Nanak: live in the will of the Sovereign above all kings. The judge at the door and the god on his throne are named here among the singers.
+? chair | Your brother waits for you to back him. Dad starts folding his list. | What do you do?
+- back | Back him for now. Dad needs that room, and questioning his talk of Waheguru’s will could cost you the offer. | You’re protecting Dad’s safety and an offer you’ve waited years for. But the list stays folded, and one voice goes on speaking for the One.
+- vote | Suggest a family vote: if all three of you agree, you can take that as Waheguru’s will. | It’s fair, and it brings Dad into the decision. But even a unanimous vote can’t give the three of you the Maker’s view, or make your plan the One’s will.
++ offer | Thank him for the room, say no one at this table can speak for Waheguru’s will, and ask Dad about his list. | Your brother may bristle, and the decision slows down. But Dad unfolds the page, and the room is still an offer you can be grateful for.
+? list | Dad reads out his first question. “What about Harjit? For twenty years he’s driven me to the gurdwara every Sunday. We sit together at the back and sing.” The two houses are on opposite sides of town. You’re about to say, “You can come with us instead.” | What do you notice?
++ own | You wanted Dad to have his say, and you were already deciding which parts of his life could go. | It’s uncomfortable to see. You’d thought hard about the stairs and the room, and until Dad spoke you hadn’t given his Sundays a thought.
+- small | It’s one morning a week. Next to the stairs every single day, it’s a small thing to give up. | Safety matters, and weighing it is sensible. But you’re weighing Dad’s Sundays for him, from the very seat you didn’t want your brother to take.
+- gap | Your brother’s plan has a gap, and a regular lift for Dad on Sundays would close it neatly. | That would sort the transport, and it’s kind. But did you ask Dad what those Sundays beside his friend mean to him?
 take I wanted to move one person off the highest seat. I was quite ready to sit there myself.
-today When a plan seems a blessing, try listening for what someone else would have to give up.
-@ seats | Months later everyone votes for you to chair a meeting. The first speaker says, “You were chosen for this. Tell us what Waheguru wants us to do.” | What responsibility can you accept?
-- alone | “I’ll go away and pray about it. When I’m clear about what Waheguru wants I’ll tell you.” | Taking time for prayer could help. Does the chair give you the authority to speak for the One afterwards?
-+ hear | “I’ll pray for guidance and make sure we hear each other. I can’t speak for Waheguru.” | A chair can help people listen and make a decision. Even at the head of that table you’re one voice among many.
+today When a plan seems a blessing, listen for what someone else would have to give up, and for the voice that hasn’t been heard yet.
+@ night | Your family moved to Auckland last year. The night before your daughter starts high school, she can’t sleep. “You do the ardas for me, Papa. Waheguru listens to you.” | What do you say?
+- mine | “Leave it with me. I’ll do the ardas for both of us, so you can get yourself some sleep.” | You’re lifting the weight off her, and that’s loving. But you’d be telling her your voice reaches the One better than hers does.
++ both | “I’ll do one for you. Say your own as well. Your voice doesn’t need mine in front of it.” | She wanted you to carry it, and she might feel shy. But she hears that her own voice belongs in the song, whatever tomorrow brings.
+- skip | “Ardas won’t decide how tomorrow goes. Lay your uniform out and try to get some sleep.” | It’s honest that ardas gives no orders to the outcome, and it’s practical. But she’d learn that asking is only worth it when it changes how things turn out.
 `,`
-
 # मेज़ के सिरे वाली कुर्सी
 scene पापा का सीढ़ियाँ चढ़ना अब फ़िक्र की बात है। बड़े भैया ने अपने घर में नीचे वाला ख़ाली कमरा उन्हें देने की बात की। आप कब से यही चाहते थे। फिर भैया मेज़ के सिरे वाली कुर्सी खींचकर बोले, “बस, तय हो गया। सबसे बड़ा मैं हूँ। मेरा फ़ैसला मानने में ही वाहेगुरु की रज़ा मानना है।” पापा ने अपने सवालों की लिस्ट नीचे रख दी।
 ~ बीच में बोलना क्यों मुश्किल लग सकता है?
 = दिन में तीन बार मुझे भी वो सीढ़ियाँ चढ़नी पड़ती हैं। | नीचे कमरा हो तो आप दोनों को राहत मिल सकती है।
 = भैया ने पहली बार ज़िम्मेदारी बाँटने की बात की है। | आप नहीं चाहते कि वो अपनी बात वापस ले लें।
-read गुरु नानक देव जी उस एक के घर के बारे में पूछते हैं जो सबको सँभालता है। बड़े-बड़े बलवान भी गाने वालों में हैं। कितने हैं जो हमारे ख़याल में भी नहीं आते। बनाने वाला अपनी सारी रचना देखता है। बादशाहों के बादशाह पर किसी का हुकम नहीं चलता। उसकी रज़ा में जीने की बात मेज़ के सिरे पर बैठे इन्सान के लिए भी है।
-? chair | भैया आपके हाँ कहने का इंतज़ार कर रहे हैं। पापा अपनी लिस्ट तह करने लगे। | भैया को उस एक की जगह दिए बिना उनकी किस बात का साथ दे सकते हैं?
-- vote | “कमरे की बात बहुत अच्छी है। हम तीनों राज़ी हुए तो समझेंगे कि वाहेगुरु की रज़ा जान ली।” | पापा की राय लेना ज़रूरी है। तीनों की राय एक होने पर भी क्या आप सब कुछ वैसे देख पाएँगे जैसे बनाने वाला देखता है?
-+ offer | “कमरे के लिए बहुत शुक्रिया। हमने जो सोचा उसे वाहेगुरु की रज़ा कैसे कह दूँ? पापा, क्या पूछना था?” | पापा ने काग़ज़ खोला। सबसे ऊपर उस दोस्त का नाम लिखा है जो उन्हें गुरुद्वारे ले जाता है।
-? friend | पापा पूछते हैं, “और हरजीत? बीस साल से हर रविवार मुझे लेने आता है। गुरुद्वारे के रास्ते में ही तो हमारी गपशप होती है।” दोनों घर शहर के दो सिरों पर हैं। आप कहने वाले हैं, “आप हमारे साथ चले जाना।” | भैया से जो कहा था उसे अपनी बात पर आज़माएँ तो क्या दिखता है?
-+ own | पापा की बात तो सुनना चाहता था। ये फ़ैसला भी कर लिया था कि उनकी ज़िंदगी में क्या छूट जाए तो चलेगा। | आपने सीढ़ियों और कमरे के बारे में सोचा था। पापा के बोलने तक उन सुबहों का ख़याल तक नहीं आया था।
-- brother | भैया की बात में कहाँ कमी रह गई। आने-जाने का पक्का इन्तज़ाम कर दें तो बात बन जाएगी। | सवारी मिल जाएगी। क्या आपने पापा से पूछा कि दोस्त के साथ उन सुबहों की उनकी ज़िंदगी में क्या जगह है?
+read गुरु नानक देव जी पूछते हैं कि उस एक का दर कैसा है, घर कैसा है, जहाँ से वो सबकी सँभाल करता है। फिर पौड़ी गाने वालों के नाम लेती है: अनगिनत साज़ और बजाने वाले, राग और गाने वाले; हवा, पानी और आग; दर पर धर्मराज; देवताओं के साथ आसन पर बैठा इंद्र; समाधि में सिद्ध, पंडित, बड़े-बड़े योद्धा; वो सारे संसार जिन्हें वो एक थामे हुए है; और प्रेम में रंगे भक्त। इतने गाते हैं कि नानक को सब याद भी नहीं आते। सदा सच्चा करतार अपनी रचना को देखता है, और जो उसे भाता है वही करता है। उस पर कोई हुकम नहीं चलाया जा सकता। नानक कहते हैं: बादशाहों के बादशाह की रज़ा में रहो। दर वाले धर्मराज और आसन वाले इंद्र को भी यहाँ गाने वालों में गिना गया है।
+? chair | भैया आपके हाँ कहने का इंतज़ार कर रहे हैं। पापा अपनी लिस्ट तह करने लगे। | आप क्या करते हैं?
+- back | अभी भैया का साथ दे दें। पापा को वो कमरा चाहिए, और रज़ा वाली बात पर सवाल उठाया तो ये पेशकश भी हाथ से जा सकती है। | आप पापा की हिफ़ाज़त बचा रहे हैं, और वो पेशकश भी जिसका आपको बरसों से इंतज़ार था। पर लिस्ट तह ही रह जाती है, और एक आवाज़ उस एक की तरफ़ से बोलती रहती है।
+- vote | सुझाएँ कि घर में सबकी राय ले ली जाए: अगर तीनों राज़ी हुए तो उसे वाहेगुरु की रज़ा मान लेंगे। | ये बराबरी की बात है, और इसमें पापा भी शामिल होते हैं। पर तीनों एक राय हो जाएँ तब भी आप करतार की नज़र से नहीं देख पाएँगे, न अपनी योजना को उस एक की रज़ा बना पाएँगे।
++ offer | कमरे के लिए भैया का शुक्रिया करें, कहें कि इस मेज़ पर कोई भी वाहेगुरु की रज़ा का ऐलान नहीं कर सकता, और पापा के सवाल सुनें। | भैया को बुरा लग सकता है, और फ़ैसला धीमा पड़ जाता है। पर पापा काग़ज़ खोलते हैं, और कमरा अब भी एक पेशकश है जिसके लिए आप शुक्रगुज़ार हो सकते हैं।
+? list | पापा अपना पहला सवाल पढ़ते हैं। “और हरजीत? बीस साल से हर रविवार वो मुझे गुरुद्वारे ले जाता है। हम पीछे साथ बैठकर गाते हैं।” दोनों घर शहर के दो सिरों पर हैं। आप कहने ही वाले हैं, “आप हमारे साथ चले जाया करना।” | आपको क्या दिखता है?
++ own | आप चाहते थे कि पापा की बात सुनी जाए, और ख़ुद ही तय कर रहे थे कि उनका क्या-क्या छूट सकता है। | ये देखना असहज है। आपने सीढ़ियों और कमरे के बारे में ख़ूब सोचा था, और पापा के बोलने तक उनके रविवारों का ख़याल तक नहीं आया था।
+- small | हफ़्ते में एक सुबह की बात है। रोज़ की सीढ़ियों के आगे इसे छोड़ देना छोटी बात है। | हिफ़ाज़त ज़रूरी है, और उसे तौलना समझदारी है। पर आप पापा के रविवार उनकी जगह तौल रहे हैं, उसी कुर्सी से जिस पर आप भैया को नहीं बैठने देना चाहते थे।
+- gap | भैया की योजना में एक कमी है, और रविवार को पापा के आने-जाने का पक्का इंतज़ाम उसे पूरा कर देगा। | इससे सवारी का हल निकल आएगा, और ये भली बात है। पर क्या आपने पापा से पूछा कि दोस्त के साथ बीते उन रविवारों की उनके लिए क्या जगह है?
 take मेज़ के सिरे से एक को तो उठाना चाहता था। वहाँ बैठने को मैं ख़ुद भी तैयार था।
-today कोई योजना वरदान जैसी लगे तो सुनने की कोशिश करें कि उसकी ख़ातिर किसी और को क्या छोड़ना पड़ेगा।
-@ seats | महीनों बाद एक बैठक की अध्यक्षता के लिए सबने आपको चुना। पहले ही वक्ता बोले, “आपको इसीलिए चुना है। बताइए, वाहेगुरु हमसे क्या चाहते हैं?” | कौन सी ज़िम्मेदारी ले सकते हैं?
-- alone | “मैं अरदास करके आता हूँ। जब मुझे समझ आ जाए कि वाहेगुरु क्या चाहते हैं, आपको बताऊँगा।” | अरदास के लिए वक़्त निकालना मददगार हो सकता है। क्या उस कुर्सी पर बैठकर फिर आप उस एक की तरफ़ से बोल सकते हैं?
-+ hear | “मैं सही राह के लिए अरदास करूँगा और ध्यान रखूँगा कि हम एक दूसरे को सुनें। वाहेगुरु की तरफ़ से नहीं बोल सकता।” | अध्यक्ष सबकी बात सुनने और फ़ैसला करने में मदद कर सकते हैं। उस कुर्सी पर भी आपकी आवाज़ कई आवाज़ों में से एक है।
+today कोई योजना वरदान जैसी लगे तो सुनने की कोशिश करें कि उसकी ख़ातिर किसी और को क्या छोड़ना पड़ेगा, और किसकी आवाज़ अभी सुनी नहीं गई।
+@ night | आपका परिवार पिछले साल ऑकलैंड आकर बसा। बेटी के हाई स्कूल के पहले दिन से पहले की रात उसे नींद नहीं आ रही। “पापा, आप मेरे लिए अरदास कर दो। वाहेगुरु आपकी सुनते हैं।” | आप क्या कहते हैं?
+- mine | “मुझ पर छोड़ दो। हम दोनों की तरफ़ से अरदास मैं कर दूँगा, तुम बस आराम से सो जाओ।” | आप उसका बोझ हल्का कर रहे हैं, और इसमें प्यार है। पर आप उसे ये बता रहे होंगे कि आपकी आवाज़ उसकी आवाज़ से बेहतर उस एक तक पहुँचती है।
++ both | “मैं तुम्हारे लिए करूँगा, तुम अपनी भी करना। तुम्हारी आवाज़ को मेरी आवाज़ का सहारा नहीं चाहिए।” | वो चाहती थी कि ये बोझ आप उठा लें, और उसे झिझक हो सकती है। पर वो सुनती है कि उसकी अपनी आवाज़ भी उस गीत में शामिल है, कल जो भी हो।
+- skip | “अरदास से तय नहीं होगा कि कल कैसा जाएगा। यूनिफ़ॉर्म निकालकर रखो और सोने की कोशिश करो।” | ये सच है कि अरदास से नतीजे पर हुकम नहीं चलता, और बात काम की भी है। पर वो सीखेगी कि माँगना तभी काम का है जब उससे नतीजा बदले।
 `,`
 # ਮੇਜ਼ ਦੇ ਸਿਰੇ ਵਾਲੀ ਕੁਰਸੀ
 scene ਪਾਪਾ ਦਾ ਪੌੜੀਆਂ ਚੜ੍ਹਨਾ ਹੁਣ ਫ਼ਿਕਰ ਵਾਲੀ ਗੱਲ ਏ। ਵੱਡੇ ਵੀਰ ਨੇ ਆਪਣੇ ਘਰ ਹੇਠਲਾ ਖ਼ਾਲੀ ਕਮਰਾ ਉਹਨਾਂ ਨੂੰ ਦੇਣ ਦੀ ਗੱਲ ਕੀਤੀ। ਤੁਸੀਂ ਕਦੋਂ ਦੇ ਇਹੀ ਚਾਹੁੰਦੇ ਸੀ। ਫੇਰ ਵੀਰ ਨੇ ਮੇਜ਼ ਦੇ ਸਿਰੇ ਵਾਲੀ ਕੁਰਸੀ ਖਿੱਚੀ ਤੇ ਬੋਲੇ, “ਬੱਸ, ਗੱਲ ਪੱਕੀ। ਸਭ ਤੋਂ ਵੱਡਾ ਮੈਂ ਆਂ। ਮੇਰਾ ਫ਼ੈਸਲਾ ਮੰਨਣਾ ਈ ਵਾਹਿਗੁਰੂ ਦੀ ਰਜ਼ਾ ਮੰਨਣੀ ਏ।” ਪਾਪਾ ਨੇ ਆਪਣੇ ਸਵਾਲਾਂ ਦੀ ਲਿਸਟ ਥੱਲੇ ਰੱਖ ਦਿੱਤੀ।
 ~ ਵਿਚ ਬੋਲਣਾ ਕਾਹਤੋਂ ਔਖਾ ਲੱਗ ਸਕਦਾ ਏ?
 = ਦਿਨ ਵਿਚ ਤਿੰਨ ਵਾਰ ਮੈਨੂੰ ਵੀ ਉਹ ਪੌੜੀਆਂ ਚੜ੍ਹਨੀਆਂ ਪੈਂਦੀਆਂ ਨੇ। | ਹੇਠਾਂ ਕਮਰਾ ਹੋਵੇ ਤਾਂ ਦੋਹਾਂ ਨੂੰ ਸੌਖ ਹੋ ਜਾਊ।
 = ਵੀਰ ਨੇ ਪਹਿਲੀ ਵਾਰ ਜ਼ਿੰਮੇਵਾਰੀ ਵੰਡਣ ਦੀ ਗੱਲ ਕੀਤੀ ਏ। | ਤੁਸੀਂ ਨਹੀਂ ਚਾਹੁੰਦੇ ਕਿ ਉਹ ਆਪਣੀ ਗੱਲ ਮੋੜ ਲੈਣ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸ ਇਕ ਦੇ ਘਰ ਬਾਰੇ ਪੁੱਛਦੇ ਨੇ ਜੋ ਸਭ ਨੂੰ ਸਾਂਭਦਾ ਏ। ਵੱਡੇ ਵੱਡੇ ਬਲਵਾਨ ਵੀ ਗਾਉਣ ਵਾਲਿਆਂ ਵਿਚ ਨੇ। ਕਿੰਨੇ ਨੇ ਜੋ ਸਾਡੇ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਬਣਾਉਣ ਵਾਲਾ ਆਪਣੀ ਸਾਰੀ ਰਚਨਾ ਵੇਖਦਾ ਏ। ਪਾਤਸ਼ਾਹਾਂ ਦੇ ਪਾਤਸ਼ਾਹ ਉੱਤੇ ਕਿਸੇ ਦਾ ਹੁਕਮ ਨਹੀਂ ਚੱਲਦਾ। ਉਹਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹਿਣ ਦੀ ਗੱਲ ਮੇਜ਼ ਦੇ ਸਿਰੇ ’ਤੇ ਬੈਠੇ ਬੰਦੇ ਲਈ ਵੀ ਏ।
-? chair | ਵੀਰ ਤੁਹਾਡੀ ਹਾਂ ਉਡੀਕ ਰਹੇ ਨੇ। ਪਾਪਾ ਆਪਣੀ ਲਿਸਟ ਤਹਿ ਕਰਨ ਲੱਗੇ। | ਵੀਰ ਨੂੰ ਉਸ ਇਕ ਦੀ ਥਾਂ ਦਿੱਤੇ ਬਿਨਾਂ ਉਹਨਾਂ ਦੀ ਕਿਹੜੀ ਗੱਲ ਦਾ ਸਾਥ ਦੇ ਸਕਦੇ ਹੋ?
-- vote | “ਕਮਰੇ ਵਾਲੀ ਗੱਲ ਬੜੀ ਚੰਗੀ ਏ। ਆਪਾਂ ਤਿੰਨੇ ਰਾਜ਼ੀ ਹੋਏ ਤਾਂ ਸਮਝਾਂਗੇ ਕਿ ਵਾਹਿਗੁਰੂ ਦੀ ਰਜ਼ਾ ਜਾਣ ਲਈ।” | ਪਾਪਾ ਦੀ ਰਾਇ ਪੁੱਛਣੀ ਜ਼ਰੂਰੀ ਏ। ਤਿੰਨਾਂ ਦੀ ਰਾਇ ਇਕ ਹੋ ਜਾਵੇ ਤਾਂ ਵੀ ਕੀ ਸਾਰਾ ਕੁਝ ਉਵੇਂ ਵੇਖ ਸਕੋਗੇ ਜਿਵੇਂ ਸਿਰਜਣਹਾਰ ਵੇਖਦਾ ਏ?
-+ offer | “ਕਮਰੇ ਲਈ ਬੜਾ ਸ਼ੁਕਰੀਆ। ਆਪਾਂ ਜੋ ਸੋਚਿਆ ਉਹਨੂੰ ਵਾਹਿਗੁਰੂ ਦੀ ਰਜ਼ਾ ਕਿਵੇਂ ਆਖ ਦਿਆਂ? ਪਾਪਾ, ਕੀ ਪੁੱਛਣਾ ਸੀ?” | ਪਾਪਾ ਨੇ ਕਾਗ਼ਜ਼ ਖੋਲ੍ਹਿਆ। ਸਭ ਤੋਂ ਉੱਤੇ ਉਸ ਮਿੱਤਰ ਦਾ ਨਾਂ ਲਿਖਿਆ ਏ ਜੋ ਉਹਨਾਂ ਨੂੰ ਗੁਰਦੁਆਰੇ ਲੈ ਜਾਂਦਾ ਏ।
-? friend | ਪਾਪਾ ਪੁੱਛਦੇ ਨੇ, “ਤੇ ਹਰਜੀਤ? ਵੀਹ ਸਾਲਾਂ ਤੋਂ ਹਰ ਐਤਵਾਰ ਮੈਨੂੰ ਲੈਣ ਆਉਂਦਾ ਏ। ਗੁਰਦੁਆਰੇ ਜਾਂਦਿਆਂ ਰਾਹ ਵਿਚ ਈ ਤਾਂ ਸਾਡੀਆਂ ਗੱਲਾਂ ਹੁੰਦੀਆਂ ਨੇ।” ਦੋਵੇਂ ਘਰ ਸ਼ਹਿਰ ਦੇ ਦੋ ਸਿਰਿਆਂ ’ਤੇ ਨੇ। ਤੁਸੀਂ ਆਖਣ ਲੱਗੇ ਹੋ, “ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਚਲੇ ਜਾਇਆ ਕਰੋ।” | ਵੀਰ ਨੂੰ ਜੋ ਕਿਹਾ ਸੀ ਉਹ ਆਪਣੀ ਗੱਲ ’ਤੇ ਲਾ ਕੇ ਵੇਖੋ ਤਾਂ ਕੀ ਦਿਸਦਾ ਏ?
-+ own | ਪਾਪਾ ਦੀ ਗੱਲ ਤਾਂ ਸੁਣਨੀ ਚਾਹੁੰਦਾ ਸੀ। ਇਹ ਫ਼ੈਸਲਾ ਵੀ ਕਰ ਲਿਆ ਸੀ ਕਿ ਉਹਨਾਂ ਦੀ ਜ਼ਿੰਦਗੀ ਵਿਚੋਂ ਕੀ ਛੁੱਟ ਜਾਵੇ ਤਾਂ ਸਰ ਜਾਊ। | ਤੁਸੀਂ ਪੌੜੀਆਂ ਤੇ ਕਮਰੇ ਬਾਰੇ ਸੋਚਿਆ ਸੀ। ਪਾਪਾ ਦੇ ਬੋਲਣ ਤਕ ਉਹਨਾਂ ਸਵੇਰਾਂ ਦਾ ਖ਼ਿਆਲ ਵੀ ਨਹੀਂ ਸੀ ਆਇਆ।
-- brother | ਵੀਰ ਦੀ ਗੱਲ ਵਿਚ ਕਿੱਥੇ ਘਾਟ ਰਹਿ ਗਈ। ਆਉਣ ਜਾਣ ਦਾ ਪੱਕਾ ਇੰਤਜ਼ਾਮ ਕਰ ਦਈਏ ਤਾਂ ਗੱਲ ਬਣ ਜਾਊ। | ਸਵਾਰੀ ਮਿਲ ਜਾਊ। ਕੀ ਪਾਪਾ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਮਿੱਤਰ ਨਾਲ ਬਿਤਾਈਆਂ ਉਹਨਾਂ ਸਵੇਰਾਂ ਦੀ ਉਹਨਾਂ ਦੀ ਜ਼ਿੰਦਗੀ ਵਿਚ ਕੀ ਥਾਂ ਏ?
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਉਸ ਇਕ ਦਾ ਦਰ ਕਿਹੋ ਜਿਹਾ ਹੈ, ਘਰ ਕਿਹੋ ਜਿਹਾ ਹੈ, ਜਿੱਥੋਂ ਉਹ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਫਿਰ ਪਉੜੀ ਗਾਉਣ ਵਾਲਿਆਂ ਦੇ ਨਾਂ ਲੈਂਦੀ ਹੈ: ਅਣਗਿਣਤ ਸਾਜ਼ ਤੇ ਵਜਾਉਣ ਵਾਲੇ, ਰਾਗ ਤੇ ਗਾਉਣ ਵਾਲੇ; ਹਵਾ, ਪਾਣੀ ਤੇ ਅੱਗ; ਦਰ ਉੱਤੇ ਧਰਮਰਾਜ; ਦੇਵਤਿਆਂ ਨਾਲ ਆਸਣ ਉੱਤੇ ਬੈਠਾ ਇੰਦਰ; ਸਮਾਧੀ ਵਿਚ ਸਿੱਧ, ਪੰਡਿਤ, ਵੱਡੇ ਵੱਡੇ ਜੋਧੇ; ਉਹ ਸਾਰੇ ਜਹਾਨ ਜਿਹਨਾਂ ਨੂੰ ਉਹ ਇਕ ਥੰਮ੍ਹੀ ਬੈਠਾ ਹੈ; ਤੇ ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਭਗਤ। ਐਨੇ ਗਾਉਂਦੇ ਹਨ ਕਿ ਨਾਨਕ ਨੂੰ ਸਾਰੇ ਚੇਤੇ ਵੀ ਨਹੀਂ ਆਉਂਦੇ। ਸਦਾ ਸੱਚਾ ਕਰਤਾਰ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ ਹੈ ਤੇ ਜੋ ਉਹਨੂੰ ਭਾਉਂਦਾ ਹੈ ਓਹੀ ਕਰਦਾ ਹੈ। ਉਹਦੇ ਉੱਤੇ ਕੋਈ ਹੁਕਮ ਨਹੀਂ ਚਲਾਇਆ ਜਾ ਸਕਦਾ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਪਾਤਸ਼ਾਹਾਂ ਦੇ ਪਾਤਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹੋ। ਦਰ ਵਾਲੇ ਧਰਮਰਾਜ ਤੇ ਆਸਣ ਵਾਲੇ ਇੰਦਰ ਨੂੰ ਵੀ ਇੱਥੇ ਗਾਉਣ ਵਾਲਿਆਂ ਵਿਚ ਗਿਣਿਆ ਗਿਆ ਹੈ।
+? chair | ਵੀਰ ਤੁਹਾਡੀ ਹਾਂ ਉਡੀਕ ਰਹੇ ਨੇ। ਪਾਪਾ ਆਪਣੀ ਲਿਸਟ ਤਹਿ ਕਰਨ ਲੱਗੇ। | ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?
+- back | ਹਾਲੇ ਵੀਰ ਦਾ ਸਾਥ ਦੇ ਦਿਓ। ਪਾਪਾ ਨੂੰ ਉਹ ਕਮਰਾ ਚਾਹੀਦਾ ਏ, ਤੇ ਰਜ਼ਾ ਵਾਲੀ ਗੱਲ ’ਤੇ ਸਵਾਲ ਚੁੱਕਿਆ ਤਾਂ ਇਹ ਪੇਸ਼ਕਸ਼ ਵੀ ਹੱਥੋਂ ਜਾ ਸਕਦੀ ਏ। | ਤੁਸੀਂ ਪਾਪਾ ਦੀ ਹਿਫ਼ਾਜ਼ਤ ਤੇ ਬੜੇ ਚਿਰਾਂ ਦੀ ਉਡੀਕੀ ਪੇਸ਼ਕਸ਼ ਬਚਾ ਰਹੇ ਹੋ। ਪਰ ਲਿਸਟ ਤਹਿ ਈ ਰਹਿ ਜਾਂਦੀ ਏ, ਤੇ ਇਕ ਆਵਾਜ਼ ਉਸ ਇਕ ਵੱਲੋਂ ਬੋਲਦੀ ਰਹਿੰਦੀ ਏ।
+- vote | ਆਖੋ ਕਿ ਘਰ ਵਿਚ ਸਭ ਦੀ ਰਾਇ ਲੈ ਲਈਏ: ਜੇ ਤਿੰਨੇ ਰਾਜ਼ੀ ਹੋਏ ਤਾਂ ਉਹਨੂੰ ਵਾਹਿਗੁਰੂ ਦੀ ਰਜ਼ਾ ਮੰਨ ਲਵਾਂਗੇ। | ਇਹ ਬਰਾਬਰੀ ਦੀ ਗੱਲ ਏ, ਤੇ ਇਹਦੇ ਵਿਚ ਪਾਪਾ ਵੀ ਸ਼ਾਮਲ ਹੁੰਦੇ ਨੇ। ਪਰ ਤਿੰਨੇ ਇਕ ਰਾਇ ਹੋ ਜਾਓ ਤਾਂ ਵੀ ਤੁਸੀਂ ਕਰਤਾਰ ਦੀ ਨਜ਼ਰ ਨਾਲ ਨਹੀਂ ਵੇਖ ਸਕੋਗੇ, ਨਾ ਆਪਣੀ ਸਲਾਹ ਨੂੰ ਉਸ ਇਕ ਦੀ ਰਜ਼ਾ ਬਣਾ ਸਕੋਗੇ।
++ offer | ਕਮਰੇ ਲਈ ਵੀਰ ਦਾ ਸ਼ੁਕਰੀਆ ਕਰੋ, ਆਖੋ ਕਿ ਇਸ ਮੇਜ਼ ’ਤੇ ਕੋਈ ਵੀ ਵਾਹਿਗੁਰੂ ਦੀ ਰਜ਼ਾ ਦਾ ਐਲਾਨ ਨਹੀਂ ਕਰ ਸਕਦਾ, ਤੇ ਪਾਪਾ ਦੇ ਸਵਾਲ ਸੁਣੋ। | ਵੀਰ ਨੂੰ ਬੁਰਾ ਲੱਗ ਸਕਦਾ ਏ, ਤੇ ਫ਼ੈਸਲਾ ਢਿੱਲਾ ਪੈ ਜਾਂਦਾ ਏ। ਪਰ ਪਾਪਾ ਕਾਗ਼ਜ਼ ਖੋਲ੍ਹਦੇ ਨੇ, ਤੇ ਕਮਰਾ ਅਜੇ ਵੀ ਇਕ ਪੇਸ਼ਕਸ਼ ਏ ਜਿਹਦੇ ਲਈ ਤੁਸੀਂ ਸ਼ੁਕਰਗੁਜ਼ਾਰ ਹੋ ਸਕਦੇ ਹੋ।
+? list | ਪਾਪਾ ਆਪਣਾ ਪਹਿਲਾ ਸਵਾਲ ਪੜ੍ਹਦੇ ਨੇ। “ਤੇ ਹਰਜੀਤ? ਵੀਹ ਸਾਲਾਂ ਤੋਂ ਹਰ ਐਤਵਾਰ ਉਹ ਮੈਨੂੰ ਗੁਰਦੁਆਰੇ ਲੈ ਜਾਂਦਾ ਏ। ਅਸੀਂ ਪਿੱਛੇ ਇਕੱਠੇ ਬਹਿ ਕੇ ਗਾਉਂਦੇ ਆਂ।” ਦੋਵੇਂ ਘਰ ਸ਼ਹਿਰ ਦੇ ਦੋ ਸਿਰਿਆਂ ’ਤੇ ਨੇ। ਤੁਸੀਂ ਆਖਣ ਈ ਲੱਗੇ ਹੋ, “ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਚਲੇ ਜਾਇਆ ਕਰੋ।” | ਤੁਹਾਨੂੰ ਕੀ ਦਿਸਦਾ ਏ?
++ own | ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਸੀ ਕਿ ਪਾਪਾ ਦੀ ਗੱਲ ਸੁਣੀ ਜਾਵੇ, ਤੇ ਆਪ ਈ ਮਿੱਥ ਰਹੇ ਸੀ ਕਿ ਉਹਨਾਂ ਦਾ ਕੀ ਕੀ ਛੁੱਟ ਸਕਦਾ ਏ। | ਇਹ ਵੇਖਣਾ ਔਖਾ ਏ। ਤੁਸੀਂ ਪੌੜੀਆਂ ਤੇ ਕਮਰੇ ਬਾਰੇ ਬੜਾ ਸੋਚਿਆ ਸੀ, ਤੇ ਪਾਪਾ ਦੇ ਬੋਲਣ ਤਕ ਉਹਨਾਂ ਦੇ ਐਤਵਾਰਾਂ ਦਾ ਖ਼ਿਆਲ ਵੀ ਨਹੀਂ ਸੀ ਆਇਆ।
+- small | ਹਫ਼ਤੇ ਵਿਚ ਬੱਸ ਇਕ ਸਵੇਰ ਦੀ ਗੱਲ ਏ। ਰੋਜ਼ ਦੀਆਂ ਪੌੜੀਆਂ ਸਾਹਮਣੇ ਇਹ ਛੱਡ ਦੇਣਾ ਨਿੱਕੀ ਜਿਹੀ ਗੱਲ ਏ। | ਹਿਫ਼ਾਜ਼ਤ ਜ਼ਰੂਰੀ ਏ, ਤੇ ਉਹਨੂੰ ਤੋਲਣਾ ਸਿਆਣਪ ਏ। ਪਰ ਤੁਸੀਂ ਪਾਪਾ ਦੇ ਐਤਵਾਰ ਉਹਨਾਂ ਦੀ ਥਾਂ ਤੋਲ ਰਹੇ ਹੋ, ਉਸੇ ਕੁਰਸੀ ਤੋਂ ਜਿਹਦੇ ’ਤੇ ਤੁਸੀਂ ਵੀਰ ਨੂੰ ਨਹੀਂ ਸੀ ਬਹਿਣ ਦੇਣਾ ਚਾਹੁੰਦੇ।
+- gap | ਵੀਰ ਦੀ ਸਲਾਹ ਵਿਚ ਇਕ ਘਾਟ ਏ, ਤੇ ਐਤਵਾਰ ਨੂੰ ਪਾਪਾ ਦੇ ਆਉਣ-ਜਾਣ ਦਾ ਪੱਕਾ ਇੰਤਜ਼ਾਮ ਉਹਨੂੰ ਪੂਰਾ ਕਰ ਦਊ। | ਇਹਦੇ ਨਾਲ ਸਵਾਰੀ ਦਾ ਹੱਲ ਨਿਕਲ ਆਊ, ਤੇ ਇਹ ਭਲੀ ਗੱਲ ਏ। ਪਰ ਕੀ ਤੁਸੀਂ ਪਾਪਾ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਮਿੱਤਰ ਨਾਲ ਬੀਤੇ ਉਹਨਾਂ ਐਤਵਾਰਾਂ ਦੀ ਉਹਨਾਂ ਲਈ ਕੀ ਥਾਂ ਏ?
 take ਮੇਜ਼ ਦੇ ਸਿਰੇ ਤੋਂ ਇਕ ਨੂੰ ਤਾਂ ਉਠਾਉਣਾ ਚਾਹੁੰਦਾ ਸੀ। ਉੱਥੇ ਬਹਿਣ ਨੂੰ ਮੈਂ ਆਪ ਵੀ ਤਿਆਰ ਸੀ।
-today ਕੋਈ ਸਲਾਹ ਵਰਦਾਨ ਵਰਗੀ ਲੱਗੇ ਤਾਂ ਸੁਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਕਿ ਉਹਦੇ ਲਈ ਕਿਸੇ ਹੋਰ ਨੂੰ ਕੀ ਛੱਡਣਾ ਪਊ।
-@ seats | ਮਹੀਨਿਆਂ ਪਿੱਛੋਂ ਇਕ ਬੈਠਕ ਦੀ ਪ੍ਰਧਾਨਗੀ ਲਈ ਸਾਰਿਆਂ ਨੇ ਤੁਹਾਨੂੰ ਚੁਣਿਆ। ਪਹਿਲੇ ਈ ਬੁਲਾਰੇ ਨੇ ਕਿਹਾ, “ਤੁਹਾਨੂੰ ਇਸੇ ਲਈ ਚੁਣਿਆ ਏ। ਦੱਸੋ, ਵਾਹਿਗੁਰੂ ਸਾਡੇ ਕੋਲੋਂ ਕੀ ਚਾਹੁੰਦਾ ਏ?” | ਕਿਹੜੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈ ਸਕਦੇ ਹੋ?
-- alone | “ਮੈਂ ਅਰਦਾਸ ਕਰ ਕੇ ਆਉਂਦਾਂ। ਜਦੋਂ ਮੈਨੂੰ ਸਮਝ ਆ ਗਈ ਕਿ ਵਾਹਿਗੁਰੂ ਕੀ ਚਾਹੁੰਦਾ ਏ, ਤੁਹਾਨੂੰ ਦੱਸੂੰਗਾ।” | ਅਰਦਾਸ ਲਈ ਵੇਲਾ ਕੱਢਣਾ ਮਦਦਗਾਰ ਹੋ ਸਕਦਾ ਏ। ਕੀ ਉਸ ਕੁਰਸੀ ’ਤੇ ਬਹਿ ਕੇ ਫੇਰ ਤੁਸੀਂ ਉਸ ਇਕ ਵੱਲੋਂ ਬੋਲ ਸਕਦੇ ਹੋ?
-+ hear | “ਮੈਂ ਸੇਧ ਲਈ ਅਰਦਾਸ ਕਰਾਂਗਾ ਤੇ ਖ਼ਿਆਲ ਰੱਖਾਂਗਾ ਕਿ ਆਪਾਂ ਇਕ ਦੂਜੇ ਨੂੰ ਸੁਣੀਏ। ਵਾਹਿਗੁਰੂ ਵੱਲੋਂ ਨਹੀਂ ਬੋਲ ਸਕਦਾ।” | ਪ੍ਰਧਾਨ ਸਾਰਿਆਂ ਦੀ ਗੱਲ ਸੁਣਨ ਤੇ ਫ਼ੈਸਲਾ ਕਰਨ ਵਿਚ ਮਦਦ ਕਰ ਸਕਦਾ ਏ। ਉਸ ਕੁਰਸੀ ’ਤੇ ਵੀ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਕਈਆਂ ਵਿਚੋਂ ਇਕ ਏ।
+today ਕੋਈ ਸਲਾਹ ਵਰਦਾਨ ਵਰਗੀ ਲੱਗੇ ਤਾਂ ਸੁਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਕਿ ਉਹਦੇ ਲਈ ਕਿਸੇ ਹੋਰ ਨੂੰ ਕੀ ਛੱਡਣਾ ਪਊ, ਤੇ ਕੀਹਦੀ ਆਵਾਜ਼ ਅਜੇ ਸੁਣੀ ਨਹੀਂ ਗਈ।
+@ night | ਤੁਹਾਡਾ ਟੱਬਰ ਪਿਛਲੇ ਸਾਲ ਆਕਲੈਂਡ ਆ ਕੇ ਵੱਸਿਆ। ਧੀ ਦੇ ਹਾਈ ਸਕੂਲ ਦੇ ਪਹਿਲੇ ਦਿਨ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਉਹਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆ ਰਹੀ। “ਪਾਪਾ, ਤੁਸੀਂ ਮੇਰੇ ਲਈ ਅਰਦਾਸ ਕਰ ਦਿਓ। ਵਾਹਿਗੁਰੂ ਤੁਹਾਡੀ ਸੁਣਦਾ ਏ।” | ਤੁਸੀਂ ਕੀ ਆਖਦੇ ਹੋ?
+- mine | “ਮੇਰੇ ’ਤੇ ਛੱਡ ਦੇ। ਆਪਣੇ ਦੋਹਾਂ ਵੱਲੋਂ ਅਰਦਾਸ ਮੈਂ ਕਰ ਦਊਂ, ਤੂੰ ਬੱਸ ਆਰਾਮ ਨਾਲ ਸੌਂ ਜਾ।” | ਤੁਸੀਂ ਉਹਦਾ ਭਾਰ ਹੌਲਾ ਕਰ ਰਹੇ ਹੋ, ਤੇ ਇਹਦੇ ਵਿਚ ਪਿਆਰ ਏ। ਪਰ ਤੁਸੀਂ ਉਹਨੂੰ ਇਹ ਦੱਸ ਰਹੇ ਹੋਵੋਗੇ ਕਿ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਉਹਦੀ ਆਵਾਜ਼ ਨਾਲੋਂ ਵੱਧ ਉਸ ਇਕ ਤਕ ਪਹੁੰਚਦੀ ਏ।
++ both | “ਮੈਂ ਤੇਰੇ ਲਈ ਕਰੂੰਗਾ। ਤੂੰ ਆਪਣੀ ਵੀ ਕਰੀਂ। ਤੇਰੀ ਆਵਾਜ਼ ਨੂੰ ਮੇਰੀ ਆਵਾਜ਼ ਦੇ ਸਹਾਰੇ ਦੀ ਲੋੜ ਨਹੀਂ।” | ਉਹ ਚਾਹੁੰਦੀ ਸੀ ਕਿ ਇਹ ਭਾਰ ਤੁਸੀਂ ਚੁੱਕ ਲਵੋ, ਤੇ ਉਹਨੂੰ ਝਿਜਕ ਹੋ ਸਕਦੀ ਏ। ਪਰ ਉਹ ਸੁਣਦੀ ਏ ਕਿ ਉਹਦੀ ਆਪਣੀ ਆਵਾਜ਼ ਵੀ ਉਸ ਗੀਤ ਵਿਚ ਸ਼ਾਮਲ ਏ, ਭਲਕੇ ਭਾਵੇਂ ਜੋ ਵੀ ਹੋਵੇ।
+- skip | “ਅਰਦਾਸ ਨਾਲ ਇਹ ਤੈਅ ਨਹੀਂ ਹੋਣਾ ਕਿ ਭਲਕ ਕਿਹੋ ਜਿਹਾ ਲੰਘੂ। ਵਰਦੀ ਕੱਢ ਕੇ ਰੱਖ ਤੇ ਸੌਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ।” | ਇਹ ਸੱਚ ਏ ਕਿ ਅਰਦਾਸ ਨਾਲ ਨਤੀਜੇ ’ਤੇ ਹੁਕਮ ਨਹੀਂ ਚੱਲਦਾ, ਤੇ ਗੱਲ ਕੰਮ ਦੀ ਵੀ ਏ। ਪਰ ਉਹ ਇਹ ਸਿੱਖੂ ਕਿ ਮੰਗਣਾ ਤਾਂ ਈ ਕੰਮ ਦਾ ਏ ਜੇ ਉਹਦੇ ਨਾਲ ਨਤੀਜਾ ਬਦਲੇ।
 `)
   }
 };
