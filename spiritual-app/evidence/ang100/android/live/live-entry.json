@@ -1,0 +1,13 @@
+{
+ "entry_status": [
+  "Private experiment",
+  "Start anywhere in Sri Guru Granth Sahib Ji, spoken or sung. A place opens only after several lines agree, and a refrain shared by many shabads waits f"
+ ],
+ "listen_label": "Listen",
+ "disclosure": [
+  "While you choose Listen, the microphone hears the room and the app looks for the matching line in Sri Guru Granth Sahib Ji. It shows only the verified text, never a guess of the words. Listening stops when you tap Stop, ",
+  "Download the Punjabi model (184 MB) from Hugging Face over Wi-Fi. Audio and recognised words stay on the phone and are never saved."
+ ],
+ "cloud_option_offered": false,
+ "opt_live_label": "Download speech model · 184 MB"
+}

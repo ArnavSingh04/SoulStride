@@ -1,0 +1,16 @@
+{
+ "appops_listening": "Uid mode: RECORD_AUDIO: foreground\r\nRECORD_AUDIO: allow; time=+2s124ms ago (running)",
+ "flinger_active_rows": 2,
+ "check_after_home_s": 0.88,
+ "appops_after_home": "Uid mode: RECORD_AUDIO: foreground\r\nRECORD_AUDIO: allow; time=+4s194ms ago; duration=+2s994ms",
+ "flinger_rows_after_home": [
+  "7047  10161  com.soulstride.spiritualapp.preview"
+ ],
+ "appops_after_reopen": "Uid mode: RECORD_AUDIO: foreground\r\nRECORD_AUDIO: allow; time=+11s472ms ago; duration=+2s994ms",
+ "after_reopen_status": [
+  "Listening paused",
+  "Pinned · Jap · Guru Nanak Dev Ji · Pauri 1"
+ ],
+ "listen_after_reopen": "Resume",
+ "stop_visible": false
+}

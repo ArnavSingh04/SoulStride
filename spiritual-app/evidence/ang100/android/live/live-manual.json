@@ -1,0 +1,25 @@
+{
+ "after_pin": [
+  "Microphone access is off. You can still find a line by hand.",
+  "Pinned · Jap · Guru Nanak Dev Ji · Pauri 1"
+ ],
+ "where": [
+  "Pinned · Jap · Guru Nanak Dev Ji · Pauri 1"
+ ],
+ "ids": [
+  "action_bar_root",
+  "content",
+  "back",
+  "layers",
+  "manage-mic",
+  "live-reading",
+  "pin-previous",
+  "pinned-line",
+  "pin-next",
+  "pin-later",
+  "open-pinned",
+  "rejoin",
+  "listen",
+  "navigationBarBackground"
+ ]
+}

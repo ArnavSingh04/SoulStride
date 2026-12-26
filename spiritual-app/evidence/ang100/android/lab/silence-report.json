@@ -1,0 +1,31 @@
+{
+  "build": 122,
+  "apk": "d732646b81c1ebce771fdef2c7416d501d086e5cb255ed188abbe5c6a66b1733",
+  "fixture": "5a80e3d595136d8d381a4451e9eedcc7cb41ed415d0b393b7e672cc8679729f6",
+  "silences": [
+    {
+      "silenceSec": 3,
+      "heldLine": 40,
+      "keptDuringSilence": true,
+      "silentWindows": 2,
+      "falseFreshDuringSilence": 0,
+      "rejoinMs": 1500
+    },
+    {
+      "silenceSec": 10,
+      "heldLine": 50,
+      "keptDuringSilence": true,
+      "silentWindows": 9,
+      "falseFreshDuringSilence": 0,
+      "rejoinMs": 1200
+    },
+    {
+      "silenceSec": 30,
+      "heldLine": 60,
+      "keptDuringSilence": true,
+      "silentWindows": 29,
+      "falseFreshDuringSilence": 0,
+      "rejoinMs": 1250
+    }
+  ]
+}

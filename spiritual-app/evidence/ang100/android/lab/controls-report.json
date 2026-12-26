@@ -1,0 +1,14 @@
+{
+  "sessions": [
+    -999,
+    1,
+    3
+  ],
+  "pinnedLine": 39,
+  "rejoinedLine": 41,
+  "backgroundStopped": true,
+  "reopenedEmpty": true,
+  "build": 122,
+  "apk": "d732646b81c1ebce771fdef2c7416d501d086e5cb255ed188abbe5c6a66b1733",
+  "kind": "lab replay"
+}

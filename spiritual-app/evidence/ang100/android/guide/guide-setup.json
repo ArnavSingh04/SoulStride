@@ -1,0 +1,13 @@
+{
+ "composer_before_consent": false,
+ "allow_button": "Set up online questions",
+ "consent_text": [
+  "SoulStride sends your question and up to three recent exchanges to AWS Bedrock in Sydney. No account is needed: this phone gets its own private Guide ID. Leave ",
+  "I am 18 or older",
+  "I am 18 or older"
+ ],
+ "allow_disabled_before_adult": true,
+ "adult_checked_before": "false",
+ "adult_checked_after": "true",
+ "composer_after_consent": true
+}

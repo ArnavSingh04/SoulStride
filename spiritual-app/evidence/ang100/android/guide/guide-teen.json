@@ -1,0 +1,10 @@
+{
+ "stage": "teen",
+ "composer": false,
+ "allow_button": false,
+ "texts": [
+  "Online questions are for adults. Reading and lessons are open to everyone."
+ ],
+ "settings_cloud_choice_visible": false,
+ "settings_cloud_choice_visible_scrolled": false
+}

@@ -1,0 +1,22 @@
+{
+ "kind": "lab replay",
+ "build": 123,
+ "apk": "3506938647cdea961a99c1f3be5de171a271e998b1ffde157ab72c9d59ece672",
+ "fixture": "5a80e3d595136d8d381a4451e9eedcc7cb41ed415d0b393b7e672cc8679729f6 (looping, no pause.once)",
+ "cadence": {
+  "finished": true,
+  "audioMs": 3599000,
+  "processed": 3596,
+  "observed": 3596,
+  "suggestions": 2190,
+  "meanMs": 107.5,
+  "p50Ms": 145.0,
+  "p95Ms": 171,
+  "peakMs": 392,
+  "maxPssKiB": 467068,
+  "returnTrials": 18,
+  "within15s": 2,
+  "returnP95Sec": 6
+ },
+ "note": "Accuracy fields of challenge_score.py are omitted: its annotations belong to the challenge edit, not this looping silence fixture; repeats are endurance only."
+}

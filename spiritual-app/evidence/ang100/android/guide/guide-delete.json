@@ -1,0 +1,11 @@
+{
+ "cloud_choice_before": "Online Guide. On",
+ "delete_text": [
+  "This deletes this phone’s Guide ID, its permission and any online conversation context. Your lessons and reading on this phone stay. You can turn questions on again later.",
+  "Usage records that contain no text are kept for up to 13 months to enforce limits."
+ ],
+ "delete_row_after": false,
+ "cloud_choice_after": "Online Guide. Off",
+ "guide_after_delete_allow_button": true,
+ "guide_after_delete_composer": false
+}

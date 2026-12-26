@@ -1,0 +1,8 @@
+{
+ "stage": "young",
+ "composer": false,
+ "allow_button": true,
+ "texts": [],
+ "settings_cloud_choice_visible": false,
+ "settings_cloud_choice_visible_scrolled": true
+}

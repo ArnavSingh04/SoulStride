@@ -1,0 +1,22 @@
+{
+ "dialog": [
+  "Allow SoulStride Preview to record audio?",
+  "WHILE USING THE APP",
+  "ONLY THIS TIME",
+  "DON’T ALLOW"
+ ],
+ "after_deny": [
+  "Private experiment",
+  "Start anywhere in Sri Guru Granth Sahib Ji, spoken or sung. A place opens only after several lines agree, and a refrain shared by many shabads waits f",
+  "Microphone access is off. You can still find a line by hand."
+ ],
+ "manage_mic_link": true,
+ "manual_search": true,
+ "listen_still": true,
+ "perm": "false",
+ "recording_after_deny": {
+  "audio_service": [],
+  "flinger_uid_rows": [],
+  "appops": "Uid mode: RECORD_AUDIO: ignore"
+ }
+}

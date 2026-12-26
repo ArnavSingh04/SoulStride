@@ -1,0 +1,14 @@
+{
+ "stage": "child",
+ "composer": false,
+ "allow_button": false,
+ "texts": [
+  "A parent can turn on prepared questions in Settings with a family invitation. Reading and lessons are open to everyone."
+ ],
+ "settings_cloud_choice_visible": false,
+ "settings_cloud_choice_visible_scrolled": false,
+ "live_texts": [
+  "Listening is off for younger readers. Search and pin a line below."
+ ],
+ "live_listen_button": false
+}

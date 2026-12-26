@@ -1,0 +1,107 @@
+{
+ "pkg": {
+  "versionCode": "121",
+  "versionName": "2.0.0",
+  "userId": "10126",
+  "firstInstallTime": "2026-12-26 17:26:06\r",
+  "lastUpdateTime": "2026-12-31 17:48:35\r",
+  "perms": {
+   "android.permission.RECORD_AUDIO": "false",
+   "android.permission.POST_NOTIFICATIONS": "true",
+   "android.permission.SCHEDULE_EXACT_ALARM": null
+  },
+  "apkSha256": "c3a3a2c11dd855d1aa2f1384a81b113ce333b234959b7c958545c776e7b61010"
+ },
+ "alarms": [
+  "RTC_WAKEUP #5: Alarm{3cc27a4 type 0 origWhen 1798704900000 whenElapsed 5930647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #13: Alarm{3900c2 type 0 origWhen 1798745400000 whenElapsed 46430648 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #14: Alarm{4761a10 type 0 origWhen 1798747200000 whenElapsed 48230648 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #21: Alarm{21a670e type 0 origWhen 1798791300000 whenElapsed 92330647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #22: Alarm{58ac73c type 0 origWhen 1798831800000 whenElapsed 132830647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #23: Alarm{199e61a type 0 origWhen 1798833600000 whenElapsed 134630648 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #24: Alarm{db1b28 type 0 origWhen 1798877700000 whenElapsed 178730647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #25: Alarm{b6049e6 type 0 origWhen 1798918200000 whenElapsed 219230648 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #26: Alarm{a5ac1d4 type 0 origWhen 1798920000000 whenElapsed 221030647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #27: Alarm{bd71e72 type 0 origWhen 1798964100000 whenElapsed 265130647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #28: Alarm{f8c2740 type 0 origWhen 1799004600000 whenElapsed 305630648 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #29: Alarm{a74afbe type 0 origWhen 1799006400000 whenElapsed 307430647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #30: Alarm{1ac776c type 0 origWhen 1799050500000 whenElapsed 351530647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #31: Alarm{dc809ca type 0 origWhen 1799091000000 whenElapsed 392030647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #32: Alarm{69f9e58 type 0 origWhen 1799092800000 whenElapsed 393830647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #33: Alarm{444f896 type 0 origWhen 1799136900000 whenElapsed 437930647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #34: Alarm{c9c4804 type 0 origWhen 1799177400000 whenElapsed 478430647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #35: Alarm{dd00822 type 0 origWhen 1799179200000 whenElapsed 480230647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #36: Alarm{c97e070 type 0 origWhen 1799223300000 whenElapsed 524330647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #37: Alarm{20a846e type 0 origWhen 1799263800000 whenElapsed 564830647 com.soulstride.spiritualapp.preview}",
+  "RTC_WAKEUP #38: Alarm{772939c type 0 origWhen 1799265600000 whenElapsed 566630647 com.soulstride.spiritualapp.preview}"
+ ],
+ "alarm_count": 21,
+ "home_continue": "Continue learning. I used to have an answer. Step 3. Resume",
+ "home_keep_reading": "Keep reading. Jaap Sahib · Stanza 1",
+ "home_today": "Today · Due now. Japji Sahib. 06:30",
+ "learn": [
+  "2 stories are ready to revisit. They come one at a time.",
+  "Stories completed, 2 / 166",
+  "Japji Sahib. 2 of 39 completed",
+  "Completed. I want him to feel what I felt. Japji Sahib · Mool Mantar",
+  "Mool Mantar · Completed",
+  "Up next",
+  "Pauri 1–9. 0 of 9 completed",
+  "Pauri 10–20. 0 of 9 completed",
+  "Pauri 21–30. 1 of 9 completed",
+  "Pauri 31–38. 0 of 9 completed"
+ ],
+ "settings_summary": [
+  "2 / 166 lessons complete · 50 XP",
+  "lessons complete, 2 / 166"
+ ],
+ "appearance": {
+  "theme-system": "false",
+  "theme-light": "false",
+  "theme-dark": "true",
+  "palette-teal": "true",
+  "palette-saffron": "false",
+  "palette-earth": "false",
+  "contrast": "false",
+  "reduce-motion": "true"
+ },
+ "slots": [
+  "Japji Sahib. 06:30. Reminder. At start. Every day",
+  "Jaap Sahib. 07:00. Reminder. At start. Every day",
+  "Jaap Sahib. 19:15. Reminder. At start. Every day"
+ ],
+ "routine_today": [
+  "0 / 3"
+ ],
+ "library_resume": "Resume · Jaap Sahib. Stanza 1",
+ "library_resume_japji": "Resume. Japji Sahib. Pauri 28",
+ "bookmarks_row": "Bookmarks · 1",
+ "layers": {
+  "original": "false",
+  "pronounce-off": "false",
+  "pronounce-roman": "false",
+  "pronounce-deva": "false",
+  "pronounce-both": "true",
+  "meaning": "true",
+  "translation": "true",
+  "meaning-language-en": "true",
+  "meaning-language-hi": "false",
+  "meaning-language-pa": "false",
+  "sizes": [
+   "16",
+   "21"
+  ],
+  "spacing-close": "false",
+  "spacing-regular": "false",
+  "spacing-wide": "true"
+ },
+ "keep_reading_jaap_line7": true,
+ "japji_resume_line292": true,
+ "slot1_jaap_line7": true,
+ "model": {
+  "live_ready": false,
+  "live_download_offered": false,
+  "listen_label": "Listen",
+  "settings_remove_model_row": true
+ }
+}

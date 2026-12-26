@@ -1,0 +1,28 @@
+{
+ "before": {
+  "versionCode": "120",
+  "versionName": "2.0.0",
+  "userId": "10151",
+  "firstInstallTime": "2026-12-30 14:40:00\r",
+  "lastUpdateTime": "2026-12-30 14:40:00\r",
+  "perms": {
+   "android.permission.RECORD_AUDIO": "false",
+   "android.permission.POST_NOTIFICATIONS": "true",
+   "android.permission.SCHEDULE_EXACT_ALARM": null
+  },
+  "apkSha256": "40a88402e25ad8677f5c22fe23a732e326b16cce4a806b1e75bc6fac5c84cf00"
+ },
+ "after": {
+  "versionCode": "121",
+  "versionName": "2.0.0",
+  "userId": "10151",
+  "firstInstallTime": "2026-12-30 14:40:00\r",
+  "lastUpdateTime": "2027-01-04 14:53:07\r",
+  "perms": {
+   "android.permission.RECORD_AUDIO": "false",
+   "android.permission.POST_NOTIFICATIONS": "true",
+   "android.permission.SCHEDULE_EXACT_ALARM": null
+  },
+  "apkSha256": "c3a3a2c11dd855d1aa2f1384a81b113ce333b234959b7c958545c776e7b61010"
+ }
+}

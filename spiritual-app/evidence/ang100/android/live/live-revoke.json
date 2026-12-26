@@ -1,0 +1,15 @@
+{
+ "note": "pm revoke during listening; Android killed the app process (pidof empty right after revoke)",
+ "perm": "false",
+ "appops_after_revoke": "Uid mode: RECORD_AUDIO: ignore\r\nRECORD_AUDIO: allow; time=+9s691ms ago; duration=+2s683ms",
+ "pid_now": "",
+ "after_relaunch": [
+  "Welcome. Saturday, 26 December",
+  "Welcome",
+  "Saturday, 26 December",
+  "Settings",
+  "",
+  "Today · Due now. Japji Sahib. 02:10"
+ ],
+ "relaunch_has_stop": false
+}
