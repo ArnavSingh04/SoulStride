@@ -1,0 +1,141 @@
+{
+ "group": "group.X5N",
+ "read": "Guru Arjan Dev Ji begins: let me forget everything else, but let me not forget the One; burning away all my entanglements, the Guru gave me the Name as true purpose; giving up all other hopes, I practise the one hope; those who served the True Guru found a place ahead. The rahao: my mind, praise the Creator; give up all your cleverness and fall at the Guru’s feet. Stanza 2: pain and hunger do not afflict one in whose mind the Giver of peace dwells; no task wears one down when the True One is in the heart; whomever You protect with Your hand, no one can destroy; serve the Guru, the Giver of peace, who washes away all faults. Stanza 3: the servant begs for service: let me be committed to Your service; in holy company I labour, and when pleased You let me find You; everything is under the Master’s control, He Himself acts and causes action; I am a sacrifice to the True Guru who fulfils every desire. Stanza 4: I see only One as friend, brother and companion; all the materials and all the ways belong to the One; when my mind trusted the One, my consciousness became steady; truth is my food and clothing, and truth is Nanak’s support.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=43",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+  "https://www.gurugranthdarpan.net/0043.html",
+  "https://www.gurugranthdarpan.net/0044.html"
+ ],
+ "insights": [
+  {
+   "id": "X5N.1",
+   "insight": "“Let everything else slip, but not the One”: many hopes given up for the one hope; the Guru gives the Name as true purpose.",
+   "evidence": [
+    "sg.43.QW7N",
+    "sg.43.3QAJ",
+    "sg.43.DXY1",
+    "sg.43.Z2RP"
+   ],
+   "misunderstanding": "The one hope must mean getting my biggest wish.",
+   "change": "Let one centre order the many hopes.",
+   "lesson": "siree.75"
+  },
+  {
+   "id": "X5N.2",
+   "insight": "Rahao: praise the Creator, give up cleverness and fall at the Guru’s feet.",
+   "evidence": [
+    "sg.43.77QC",
+    "sg.43.980G"
+   ],
+   "misunderstanding": "Cleverness secures one’s hopes.",
+   "change": "Set down clever strategies for one’s life and ask the Guru.",
+   "lesson": "siree.75"
+  },
+  {
+   "id": "X5N.3",
+   "insight": "Trusting the One, the mind becomes steady; the One is friend, brother and companion.",
+   "evidence": [
+    "sg.44.3S1F",
+    "sg.44.9F7H",
+    "sg.44.ZARE",
+    "sg.44.9Z9R"
+   ],
+   "misunderstanding": "Steadiness comes from having many backups.",
+   "change": "Notice how scattered hopes unsettle the mind.",
+   "lesson": "siree.75"
+  },
+  {
+   "id": "X5N.4",
+   "insight": "The servant asks for the gift of service and labour in holy company rather than for rewards.",
+   "evidence": [
+    "sg.43.N0B8",
+    "sg.44.6RNP",
+    "sg.44.S6LG",
+    "sg.44.DVTY"
+   ],
+   "misunderstanding": "Service is a price paid for wishes.",
+   "change": "Ask to be useful rather than to be given things.",
+   "lesson": "siree.75"
+  },
+  {
+   "id": "X5N.5",
+   "insight": "With the Giver of peace in mind, pain and hunger lose their grip and no task wears one down.",
+   "evidence": [
+    "sg.43.7UB9",
+    "sg.43.J7LM",
+    "sg.43.9F8S",
+    "sg.43.KCHA"
+   ],
+   "misunderstanding": "Faith removes all pain and tiredness.",
+   "change": "Carry the Giver into the day’s work.",
+   "lesson": "siree.75"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.43.UZLQ",
+   "to": "sg.43.UZLQ",
+   "role": "heading",
+   "lesson": "siree.75",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.43.QW7N",
+   "to": "sg.43.980G",
+   "role": "focus",
+   "lesson": "siree.75",
+   "why": "Forget all but the One; entanglements burned; one hope in place of many; the rahao: praise the Creator, give up cleverness, fall at the Guru’s feet."
+  },
+  {
+   "from": "sg.43.7UB9",
+   "to": "sg.43.KCHA",
+   "role": "support",
+   "lesson": "siree.75",
+   "why": "The Giver of peace in mind; no task wears one down; protected by His hand."
+  },
+  {
+   "from": "sg.43.N0B8",
+   "to": "sg.44.DVTY",
+   "role": "support",
+   "lesson": "siree.75",
+   "why": "The servant asks for service and labour in holy company."
+  },
+  {
+   "from": "sg.44.3S1F",
+   "to": "sg.44.9Z9R",
+   "role": "support",
+   "lesson": "siree.75",
+   "why": "One friend, brother, companion; trusting the One, the mind becomes steady; truth as food and clothing."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.75",
+   "origins": [
+    "siree.75"
+   ],
+   "focus": [
+    [
+     "sg.43.QW7N",
+     "sg.43.3QAJ",
+     "sg.43.DXY1",
+     "sg.43.Z2RP",
+     "sg.43.77QC",
+     "sg.43.980G"
+    ]
+   ],
+   "teaching": "It asks a person pulled between many hopes and clever strategies to let one hope, the One, order all the others, and to discover that a mind trusting the One becomes steady and asks to serve rather than to receive.",
+   "tension": "We chase many hopes at once, keep clever back-up plans for each, and never feel steady.",
+   "seeds": {
+    "child": "Girl, 8. Your Gurpurab wish list has twenty things on it. Your Gurmat teacher asks each child to choose just one thing to ask Waheguru for. [Decision · prioritise: the one thing]",
+    "teen": "Boy, 15. You are chasing six ambitions at once, football, coding, music, grades, followers and a part-time job, and feel steady in none. [Decision · let go: which hopes to set aside]",
+    "young": "Woman, 26. Burnt out, you pray every night for a better job, a partner and a flat. A sevadar at the langar tells you she only ever asks to be useful. [Decision · interpret: what one hope would look like for her]",
+    "adult": "Man, 48. Your evenings are split between three side ventures, each promising security, and your mind never rests. At the gurdwara the old sevadar serving water moves with complete steadiness. [Decision · let go: one venture, to steady the mind]"
+   },
+   "avoid": "“Sabhe galaa visaran” does not mean neglecting duties, family or work; it orders them around the One. Do not promise that faith removes pain or tiredness (stanza 2 speaks of their losing grip). The one hope is not a single big wish (the old misconception). Falling at the Guru’s feet is not deference to a person.",
+   "distinctFrom": "1V7 names the pain of divided love; X5N gathers many hopes into one and finds a steady mind. TUL turns the wish towards the Name; X5N turns many hopes into one and asks to serve. HYC (next) values a single moment of the Name."
+  }
+ ]
+}

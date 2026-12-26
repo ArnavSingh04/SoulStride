@@ -1,0 +1,182 @@
+{
+  "group": "group.TWC",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 5. Stanza 1: my Lord made the attachment of Maya and itself leads into doubt; the self-willed act without understanding and waste life; Gurbani is the light in this world and by grace it comes to dwell in the mind. The rahao: mind, repeat the Name and find peace; praise the complete Guru and meet the Lord in natural poise. Stanza 2: doubt went and fear ran when attention rested at Hari’s feet; practising the Word, Hari dwells within and at home in truth death cannot consume. Stanza 3: Namdev the calico printer and Kabir the weaver obtained the highest state through the complete Guru; knowers of the Divine recognise the Word and shed ego and caste; gods and people sing their Bani, and no one can erase it. Stanza 4: the demon’s son (Prahlad, as tradition names him) read no ritual or rule of conduct and knew no love but the One; meeting the True Guru he became pure, spoke the Name day and night, read only the One and knew no other. Stanzas 5–6: the six schools, yogis and renunciants stray without the Guru; serving the True Guru they learn the state of Hari within, and attachment to the true Bani ends coming and going; pandits read and argue and stray, and without the Word there is no release; when the Name is remembered there is freedom, when the Guru unites. Stanza 7: in true company the Name wells up on meeting the Guru naturally; I offer mind and body, shed self and walk in the Guru’s love. Stanza 8: he is a Brahmin who knows Brahm and is dyed in love of Hari; the Lord dwells near in every heart, and the rare Gurmukh knows it; Nanak, through the Name comes greatness, recognised through the Guru’s Word.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=67",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=68",
+    "https://www.gurugranthdarpan.net/0067.html",
+    "https://www.gurugranthdarpan.net/0068.html"
+  ],
+  "insights": [
+    {
+      "id": "TWC.1",
+      "insight": "Namdev the printer and Kabir the weaver reached the highest state; knowers of the Divine shed ego and caste, and their Bani is sung by gods and people alike.",
+      "evidence": [
+        "sg.67.2UG5",
+        "sg.67.VC56",
+        "sg.67.JM7R"
+      ],
+      "misunderstanding": "That spiritual depth follows birth, trade or formal training, or that this line ranks occupations.",
+      "change": "A person can notice whom they assume cannot be spiritually deep and listen to them instead.",
+      "lesson": "siree.TWC"
+    },
+    {
+      "id": "TWC.2",
+      "insight": "A Brahmin is redefined as whoever knows Brahm and is dyed in love of Hari; the Lord is near in every heart.",
+      "evidence": [
+        "sg.68.V29C",
+        "sg.68.9RTE",
+        "sg.68.PWTE"
+      ],
+      "misunderstanding": "That this attacks Brahmins as people, or that a new elite replaces the old.",
+      "change": "A person can measure spiritual standing by love and knowledge of the One, not titles or birth.",
+      "lesson": "siree.TWC"
+    },
+    {
+      "id": "TWC.3",
+      "insight": "Prahlad, without ritual learning, knew only the One and became pure through the Guru.",
+      "evidence": [
+        "sg.67.MT80",
+        "sg.67.FABA",
+        "sg.67.A94C"
+      ],
+      "misunderstanding": "That learning is worthless.",
+      "change": "A person can value single-minded love above credentials.",
+      "lesson": "siree.TWC"
+    },
+    {
+      "id": "TWC.4",
+      "insight": "Schools, yogis, renunciants and debating scholars stray without the Guru; release comes through the Word and remembrance.",
+      "evidence": [
+        "sg.67.X4LS",
+        "sg.67.QM6W",
+        "sg.67.Z65D",
+        "sg.67.3XP2",
+        "sg.67.W7JP",
+        "sg.67.CRLW"
+      ],
+      "misunderstanding": "That these traditions are mocked.",
+      "change": "A person can see that their own path too needs the Guru’s Word.",
+      "lesson": "siree.TWC"
+    },
+    {
+      "id": "TWC.5",
+      "insight": "Maya’s attachment is within the Lord’s making; Gurbani is the light of this world and enters by grace.",
+      "evidence": [
+        "sg.67.8J36",
+        "sg.67.60AP",
+        "sg.67.4UN5"
+      ],
+      "misunderstanding": "That Maya is outside God’s order.",
+      "change": "A person can turn to Gurbani as light rather than fight Maya alone.",
+      "lesson": "siree.TWC"
+    },
+    {
+      "id": "TWC.6",
+      "insight": "The rahao: repeat the Name, praise the complete Guru, meet the Lord in poise.",
+      "evidence": [
+        "sg.67.ETA7",
+        "sg.67.FGP5"
+      ],
+      "misunderstanding": "That this is formulaic.",
+      "change": "A person can practise simple praise.",
+      "lesson": "siree.TWC"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.67.LRYF",
+      "to": "sg.67.LRYF",
+      "role": "heading",
+      "lesson": "siree.TWC",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.67.8J36",
+      "to": "sg.67.4UN5",
+      "role": "support",
+      "lesson": "siree.TWC",
+      "why": "Maya’s attachment within the Lord’s making; Gurbani as light by grace: the ground."
+    },
+    {
+      "from": "sg.67.ETA7",
+      "to": "sg.67.FGP5",
+      "role": "support",
+      "lesson": "siree.TWC",
+      "why": "Rahao: repeat the Name, praise the complete Guru, meet the Lord in poise."
+    },
+    {
+      "from": "sg.67.EB3Y",
+      "to": "sg.67.Z5RC",
+      "role": "context",
+      "lesson": "siree.TWC",
+      "why": "Doubt and fear gone; practising the Word; at home in truth: read in place."
+    },
+    {
+      "from": "sg.67.2UG5",
+      "to": "sg.67.JM7R",
+      "role": "focus",
+      "lesson": "siree.TWC",
+      "why": "Namdev the printer and Kabir the weaver reach the highest state; knowers of the Divine shed ego and caste; their Bani is sung by all."
+    },
+    {
+      "from": "sg.67.MT80",
+      "to": "sg.67.A94C",
+      "role": "support",
+      "lesson": "siree.TWC",
+      "why": "Prahlad without ritual learning knowing only the One: a further example against credentials."
+    },
+    {
+      "from": "sg.67.X4LS",
+      "to": "sg.67.CRLW",
+      "role": "support",
+      "lesson": "siree.TWC",
+      "why": "Schools, yogis, renunciants and debating scholars straying without the Guru: what credentials cannot do."
+    },
+    {
+      "from": "sg.67.BABH",
+      "to": "sg.68.G9KK",
+      "role": "context",
+      "lesson": "siree.TWC",
+      "why": "True company, offering mind and body, walking in the Guru’s love: read in place."
+    },
+    {
+      "from": "sg.68.V29C",
+      "to": "sg.68.PWTE",
+      "role": "focus",
+      "lesson": "siree.TWC",
+      "why": "He is a Brahmin who knows Brahm, dyed in Hari’s love; the Lord near in every heart."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.TWC",
+      "origins": [
+        "siree.TWC"
+      ],
+      "focus": [
+        [
+          "sg.67.2UG5",
+          "sg.67.VC56",
+          "sg.67.JM7R"
+        ],
+        [
+          "sg.68.V29C",
+          "sg.68.9RTE",
+          "sg.68.PWTE"
+        ]
+      ],
+      "teaching": "Measure spiritual depth by love and knowledge of the One, not by caste, trade, title or training: the printer and the weaver are sung by all, and anyone who knows the Divine is the true Brahmin.",
+      "tension": "Quietly assuming that some people, by birth, work, accent or education, cannot be spiritually deep, and so not listening to them.",
+      "seeds": {
+        "child": "A new boy at Sunday class does not have a Punjabi name and cannot speak Punjabi. Some children say he cannot sing a shabad properly, but when he sings, the room goes quiet. [Decision: what to do. Protagonist: a girl.]",
+        "teen": "Your school Sikh society only invites speakers with university degrees. A friend’s neighbour, a retired bus driver, knows Gurbani more deeply than anyone you have heard. [Decision: what to put first. Protagonist: a teenage boy.]",
+        "young": "Halfway through a philosophy PhD, you catch yourself dismissing a taxi driver who quotes Kabir to you on the way to the station. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "At a family gathering your father-in-law jokes that “those people” cannot really understand Gurbani, meaning the family who do most of the gurdwara’s cleaning. Your children are listening. [Decision: whether and what to say. Protagonist: a man.]"
+      },
+      "avoid": "Do not disparage Brahmins, scholars, yogis or any community; the shabad redefines status by knowledge and love of the Divine. Do not imply formal learning is worthless. Name Namdev and Kabir as Bhagats whose Bani is in Guru Granth Sahib Ji, without caste stereotypes. Keep “demon’s son” in its traditional context (Prahlad).",
+      "distinctFrom": "8EC.light is calling everyone high because one light fills all; G6Z.giver says favour does not follow varan. TWC is about spiritual authority: the printer and the weaver as exemplars, and the true Brahmin as whoever knows Brahm."
+    }
+  ]
+}

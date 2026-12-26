@@ -1,0 +1,94 @@
+{
+ "group": "group.H54",
+ "read": "Pauri 4 of the Siree Raag Vaar, by Guru Ram Das Ji. The seven continents, seven seas, nine regions, four Vedas and eighteen Puranas — in all of them You are present, Hari, and You are dear to all. All beings and creatures meditate on You, Hari, wielder of the bow. I am a sacrifice to the Gurmukhs who worship Hari. You Yourself pervade all, staging Your wondrous play. Follows the saloks MEU (Guru Nanak Dev Ji) and FVL (Guru Amar Das Ji).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "H54.1",
+   "insight": "The One pervades every land, sea and region and every scripture, is dear to all, and all creatures remember Him in their own way.",
+   "evidence": [
+    "sg.84.1CZC",
+    "sg.84.853C",
+    "sg.84.28P3"
+   ],
+   "misunderstanding": "That all paths are identical, or that Sikh teaching is merely one tradition among equals with nothing distinct; or the opposite, that the Divine belongs to one people.",
+   "change": "A person meets other lands and traditions expecting to find the One already present.",
+   "lesson": "siree.H54"
+  },
+  {
+   "id": "H54.2",
+   "insight": "Reverence for Gurmukhs who worship, and wonder at the One's play in all of it.",
+   "evidence": [
+    "sg.84.HFC8",
+    "sg.84.GS05"
+   ],
+   "misunderstanding": "Hero-worship of individuals.",
+   "change": "Wonder replaces suspicion of the unfamiliar.",
+   "lesson": "siree.H54"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.XFU5",
+   "to": "sg.84.XFU5",
+   "role": "heading",
+   "lesson": "siree.H54",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.84.1CZC",
+   "to": "sg.84.28P3",
+   "role": "focus",
+   "lesson": "siree.H54",
+   "why": "Continents, seas, regions, Vedas and Puranas all pervaded by Hari, dear to all, remembered by all creatures (H54.1)."
+  },
+  {
+   "from": "sg.84.HFC8",
+   "to": "sg.84.GS05",
+   "role": "support",
+   "lesson": "siree.H54",
+   "why": "Sacrifice to Gurmukhs who worship; You pervade all in wondrous play (H54.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.H54",
+   "origins": [
+    "siree.H54"
+   ],
+   "focus": [
+    [
+     "sg.84.1CZC",
+     "sg.84.853C",
+     "sg.84.28P3"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji finds Hari in every continent and sea and in every scripture, dear to all and remembered by every creature, inviting a person to meet the unfamiliar with wonder at the One's play rather than suspicion.",
+   "tension": "Shrinking the Divine to one's own people, language or place, and feeling uneasy when the sacred shows up somewhere unfamiliar.",
+   "seeds": {
+    "child": "At the school's harvest assembly a Hindu classmate sings a bhajan and you feel something warm. You wonder if you're 'allowed' to feel that.",
+    "teen": "On a school trip abroad you hear the call to prayer drift over the rooftops at dusk and stand still. Your friend jokes that you're 'converting'.",
+    "young": "On a long airport layover you find the multi-faith room: a Catholic family, a Buddhist monk and a Muslim cleaner, each praying in their own way. You stop at the door, unsure whether to go in.",
+    "adult": "Your elderly Christian neighbour is in hospital and asks you to pray with her. You hesitate, unsure whether to say your own prayer or listen to hers."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "act",
+    "adult": "act"
+   },
+   "avoid": "Do not flatten all traditions into sameness or imply Gurbani teaches that every scripture is equally the Guru; the pauri sees the One pervading all. Do not turn it into tourism. Keep reverence for Gurmukhs as reverence for those who remember, not celebrity.",
+   "distinctFrom": "Read with MEU (law without understanding cannot carry across; the One wherever I look) and FVL (presence of mind, not distance): H54 widens their inward point to the whole cosmos and every scripture. NBP–YHD see the One beautiful in every person nearby; H54 spans lands, seas and traditions."
+  }
+ ]
+}

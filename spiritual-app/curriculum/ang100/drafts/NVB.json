@@ -1,0 +1,111 @@
+{
+ "group": "group.NVB",
+ "read": "Second salok before pauri 18 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Those who worship Hari's Naam night and day with unbroken attention — Maya, the Master's handmaiden, works before them. The Perfect One has made them perfect; by the Hukam they are embellished. Those who understand by the Guru's grace find the door of liberation. The self-willed do not know the Hukam, and the fierce messenger of death strikes them. Gurmukhs who worship cross the terrifying world-ocean; all faults are erased by virtue — the Guru Himself is the Forgiver.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "NVB.1",
+   "insight": "Maya is the Master's servant: for those whose attention stays on Naam, the world's resources serve rather than rule.",
+   "evidence": [
+    "sg.90.WNLF",
+    "sg.90.FYJ2"
+   ],
+   "misunderstanding": "That remembrance makes a person wealthy or that money will come to the devout.",
+   "change": "A person checks whether money, devices and possessions are serving their life or ruling it.",
+   "lesson": "siree.NVB"
+  },
+  {
+   "id": "NVB.2",
+   "insight": "Understanding the Hukam by the Guru's grace opens the door of release; not knowing it leaves one exposed to the fear of death.",
+   "evidence": [
+    "sg.90.F2FP",
+    "sg.90.9LNA",
+    "sg.90.YWPL"
+   ],
+   "misunderstanding": "A threat of death as punishment.",
+   "change": "Hukam is approached as something to understand, not resist.",
+   "lesson": "siree.NVB"
+  },
+  {
+   "id": "NVB.3",
+   "insight": "Faults are erased by virtue and the Guru is the Forgiver; Gurmukhs cross.",
+   "evidence": [
+    "sg.90.N788",
+    "sg.90.EMJ3"
+   ],
+   "misunderstanding": "That faults disqualify a person permanently.",
+   "change": "A person brings faults to the Guru instead of hiding them.",
+   "lesson": "siree.NVB"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.2R9H",
+   "to": "sg.90.2R9H",
+   "role": "heading",
+   "lesson": "siree.NVB",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.90.WNLF",
+   "to": "sg.90.FYJ2",
+   "role": "focus",
+   "lesson": "siree.NVB",
+   "why": "Unbroken attention to Naam, and Maya as the Master's handmaiden working for such people (NVB.1)."
+  },
+  {
+   "from": "sg.90.F2FP",
+   "to": "sg.90.YWPL",
+   "role": "support",
+   "lesson": "siree.NVB",
+   "why": "The Perfect One perfects them by Hukam; understanding opens the door of release; the self-willed who miss the Hukam face death's messenger (NVB.2)."
+  },
+  {
+   "from": "sg.90.N788",
+   "to": "sg.90.EMJ3",
+   "role": "support",
+   "lesson": "siree.NVB",
+   "why": "Gurmukhs cross; faults erased by virtues; the Guru Himself forgives (NVB.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.NVB",
+   "origins": [
+    "siree.NVB"
+   ],
+   "focus": [
+    [
+     "sg.90.WNLF",
+     "sg.90.FYJ2"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji calls Maya the Master's handmaiden who works for those whose attention rests on Naam, asking a person whether money, devices and possessions are serving their life or quietly running it.",
+   "tension": "Being ruled by what was meant to serve — money, phones, possessions, schedules — and believing the only cure is to have more of it.",
+   "seeds": {
+    "child": "You saved your pocket money for a game and now you check your piggy bank every night and won't spend a penny, even for your friend's birthday present.",
+    "teen": "Your phone was supposed to help you organise revision. Now it decides when you sleep, and you feel panicky when it isn't in your hand.",
+    "young": "You took the higher-paid job to have 'freedom', but every evening and weekend now belongs to the client who pays for it.",
+    "adult": "Your small shop was meant to support the family; now the family plans every holiday, meal and birthday around the shop."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not read 'Maya works for them' as a prosperity promise or say the devout will be rich. Do not condemn earning or technology. Keep the jam (messenger of death) line in context as the fear that follows forgetting the Hukam, not a threat to the learner. Keep the Guru as Forgiver central.",
+   "distinctFrom": "Read with 2Y8 (honour that no one can erase, by grace) and pauri 655 (devotees trust the all-knowing Judge, so why anxious worry?). NVB reverses who serves whom; the pauri removes the anxiety that comes from thinking we must control everything. Z64 warned against hoarding; NVB pictures Maya as a servant rather than a master."
+  }
+ ]
+}

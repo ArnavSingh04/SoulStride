@@ -1,0 +1,139 @@
+{
+ "group": "group.4NY",
+ "read": "Guru Amardas Ji begins: one may discipline the body and practise austerities even upside down, yet ego does not leave from within; one may perform spiritual rites and still never obtain the Name; through the Guru’s Word one dies while living, and the Lord’s Name comes to dwell in the mind. The rahao: listen, my mind, hurry to the True Guru’s sanctuary; by the Guru’s grace one is freed and crosses the poisonous ocean through the Word. Stanza 2: the three qualities are all perishable and love of another is corruption; the pandit reads but is bound by attachment and does not understand, loving poison; meeting the True Guru the threefold knot is released and in the fourth state is the door of liberation. Stanza 3: the path is found through the Guru and the darkness of attachment ends; dying in the Word one is saved and finds the door of liberation; by the Guru’s grace one stays united with the Creator’s true Name. Stanza 4: this mind is very powerful and will not let go by any device; in love of another it causes pain and great punishment; Nanak, those attached to the Name are saved, losing ego through the Word.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=33",
+  "https://www.gurugranthdarpan.net/0033.html"
+ ],
+ "insights": [
+  {
+   "id": "4NY.1",
+   "insight": "Severe austerity and spiritual rites can leave ego intact, even feed it; ego dies while living only through the Word.",
+   "evidence": [
+    "sg.33.4CW5",
+    "sg.33.WFZ8",
+    "sg.33.5NSP"
+   ],
+   "misunderstanding": "A harder task always makes me humbler.",
+   "change": "Notice the pride that discipline can bring.",
+   "lesson": "siree.51"
+  },
+  {
+   "id": "4NY.2",
+   "insight": "This mind is very powerful and will not let go by any device; only attachment to the Name saves.",
+   "evidence": [
+    "sg.33.XLW0",
+    "sg.33.7S6P",
+    "sg.33.X68F"
+   ],
+   "misunderstanding": "The right technique will master the mind.",
+   "change": "Stop relying on technique alone and seek the Guru’s refuge.",
+   "lesson": "siree.51"
+  },
+  {
+   "id": "4NY.3",
+   "insight": "Rahao: hurry to the Guru’s sanctuary; by grace one is freed and crosses the poisonous ocean through the Word.",
+   "evidence": [
+    "sg.33.W1Q3",
+    "sg.33.QSBB"
+   ],
+   "misunderstanding": "Freedom is self-achieved.",
+   "change": "Take refuge rather than redouble effort.",
+   "lesson": "siree.51"
+  },
+  {
+   "id": "4NY.4",
+   "insight": "Reading without understanding, bound by attachment, does not free; meeting the Guru releases the knot.",
+   "evidence": [
+    "sg.33.KNEB",
+    "sg.33.BKV8",
+    "sg.33.0BJU"
+   ],
+   "misunderstanding": "Scholarship equals liberation.",
+   "change": "Let learning serve understanding.",
+   "lesson": "siree.51"
+  },
+  {
+   "id": "4NY.5",
+   "insight": "The Guru shows the path through attachment’s fog; dying in the Word opens freedom’s door.",
+   "evidence": [
+    "sg.33.49KN",
+    "sg.33.BRRV",
+    "sg.33.3R2S"
+   ],
+   "misunderstanding": "“Dying” means physical death.",
+   "change": "Let one form of ego die today.",
+   "lesson": "siree.51"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.33.9K4L",
+   "to": "sg.33.9K4L",
+   "role": "heading",
+   "lesson": "siree.51",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.33.4CW5",
+   "to": "sg.33.QSBB",
+   "role": "focus",
+   "lesson": "siree.51",
+   "why": "Austerities and rites that leave ego intact, dying while living through the Word, and the rahao: hurry to the Guru’s sanctuary and cross by the Word."
+  },
+  {
+   "from": "sg.33.KNEB",
+   "to": "sg.33.0BJU",
+   "role": "support",
+   "lesson": "siree.51",
+   "why": "Perishable qualities; the pandit bound by attachment; the knot released on meeting the Guru."
+  },
+  {
+   "from": "sg.33.49KN",
+   "to": "sg.33.3R2S",
+   "role": "support",
+   "lesson": "siree.51",
+   "why": "The path through attachment’s fog; dying in the Word; staying united."
+  },
+  {
+   "from": "sg.33.XLW0",
+   "to": "sg.33.X68F",
+   "role": "focus",
+   "lesson": "siree.51",
+   "why": "The mind too powerful for any device; love of another causes pain; the Name saves as the Word removes ego."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.51",
+   "origins": [
+    "siree.51"
+   ],
+   "focus": [
+    [
+     "sg.33.4CW5",
+     "sg.33.WFZ8",
+     "sg.33.5NSP",
+     "sg.33.W1Q3",
+     "sg.33.QSBB"
+    ],
+    [
+     "sg.33.XLW0",
+     "sg.33.7S6P",
+     "sg.33.X68F"
+    ]
+   ],
+   "teaching": "It asks a person to admit that their mind is stronger than any discipline they can devise, that severe effort can even feed ego, and to hurry to the Guru’s refuge, where the Word lets ego die while living.",
+   "tension": "We try to conquer ourselves with ever harder regimes and end up prouder, or defeated.",
+   "seeds": {
+    "child": "Girl, 10. You practised keepy-uppies 500 times a day to beat everyone, and now you cannot stop telling people how hard you trained. Your friend has stopped wanting to play. [Decision · stop: the boasting]",
+    "teen": "Boy, 17. Your strict training and diet regime has made you quietly contemptuous of friends who “have no self-control”. One of them has just invited you to his birthday meal. [Decision · notice: what the discipline has fed]",
+    "young": "Woman, 25. You have tried every technique for your temper: breathing apps, journals, counting. Yesterday you still exploded at your brother, and you feel your mind is unbeatable. [Decision · interpret: what to do when techniques fail]",
+    "adult": "Man, 52. You finished a forty-day paath with strict early mornings and felt proud. Your wife says you have been unbearable all month. [Decision · let go: the pride in the achievement]"
+   },
+   "avoid": "Do not condemn discipline, fasting, exercise or paath; the shabad says they do not remove ego by themselves. “Uradh tap” (upside-down austerity) is a period image; do not mock other traditions. “Jeevat marai” is dying to ego, never self-harm. “Bahutee dee sajaae” is not a threat of divine punishment; it names the pain divided love causes. Not a diagnosis of anger problems.",
+   "distinctFrom": "9VE says austerity cannot measure the One; 4NY says austerity cannot remove ego and the mind is too strong for any device. DDU says self-talk cannot remove ego; 4NY targets harsh discipline and its pride. NFW teaches the cost of service; 4NY the futility of technique without the Guru."
+  }
+ ]
+}

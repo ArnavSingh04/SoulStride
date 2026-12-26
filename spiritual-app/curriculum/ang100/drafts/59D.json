@@ -1,0 +1,156 @@
+{
+  "group": "group.59D",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 7 (eight short stanzas). Stanza 1: meeting the True Guru, the round of birth and death ends and its pain goes; through the complete Word all understanding comes and one stays absorbed in Hari’s Name. The rahao: my mind, attach your attention to the True Guru; the pure Name, ever new (sad navatano), comes of itself to dwell in the mind. Stanza 2: Hari, keep me in Your shelter; as You keep me, so I live (jiau raakheh tiau rahanaa); through the Guru’s Word one dies while alive (jeevat marai), and the Gurmukh crosses the world-ocean. Stanza 3: by great fortune the Name is found and one is made beautiful by the Guru’s teaching; the Creator dwells within and one rests in poise. Stanza 4: some, self-willed, do not love the Word, and bound in bonds they wander through countless lives, wasting this birth. Stanzas 5–6: devotees’ minds are in bliss, dyed in the true Word; singing virtues day and night they are pure, absorbed in the Name; the Gurmukhs speak nectar-like Bani, recognise the One in all, serve and adore the One, the untold story. Stanzas 7–8: serve the true Lord, who dwells within through the Guru; by grace the One unites those dyed in truth; the One acts and causes action, and wakes some from sleep; Nanak, the One unites through the Word.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=69",
+    "https://www.gurugranthdarpan.net/0069.html"
+  ],
+  "insights": [
+    {
+      "id": "59D.1",
+      "insight": "The rahao: attach the mind to the True Guru, and the pure Name, ever new, comes to dwell within; staleness is answered by attachment, not novelty.",
+      "evidence": [
+        "sg.69.7D7V",
+        "sg.69.N3FA"
+      ],
+      "misunderstanding": "That practice must be constantly changed to stay alive, or that feeling nothing means practice has failed.",
+      "change": "A person whose practice feels stale can bring fresh attention to the same words through the Guru, rather than abandoning them.",
+      "lesson": "siree.59D"
+    },
+    {
+      "id": "59D.2",
+      "insight": "“As You keep me, so I live”: to be kept in the One’s shelter and live as kept, letting ego die while alive through the Word.",
+      "evidence": [
+        "sg.69.N2TV",
+        "sg.69.3XUS"
+      ],
+      "misunderstanding": "That this means passivity about injustice, or a literal death wish.",
+      "change": "A person living in circumstances they did not choose can stop holding life at arm’s length and live where they are kept.",
+      "lesson": "siree.59D"
+    },
+    {
+      "id": "59D.3",
+      "insight": "Meeting the Guru ends the painful round, and the complete Word brings understanding.",
+      "evidence": [
+        "sg.69.MNLD",
+        "sg.69.KH3F"
+      ],
+      "misunderstanding": "That this is instant.",
+      "change": "A person can treat the Word as the source of understanding.",
+      "lesson": "siree.59D"
+    },
+    {
+      "id": "59D.4",
+      "insight": "Some do not love the Word and wander bound; the line describes, not condemns.",
+      "evidence": [
+        "sg.69.X4MB",
+        "sg.69.GGCM"
+      ],
+      "misunderstanding": "That this is a verdict on particular people.",
+      "change": "A person can notice their own resistance to the Word.",
+      "lesson": "siree.59D"
+    },
+    {
+      "id": "59D.5",
+      "insight": "Devotees delight in the Word, sing virtues and recognise the One in all.",
+      "evidence": [
+        "sg.69.1ZXY",
+        "sg.69.83R5",
+        "sg.69.15P2",
+        "sg.69.UWNM"
+      ],
+      "misunderstanding": "That bliss means constant emotion.",
+      "change": "A person can look for the One in others.",
+      "lesson": "siree.59D"
+    },
+    {
+      "id": "59D.6",
+      "insight": "The One acts, causes action, and wakes some from sleep; union comes through the Word.",
+      "evidence": [
+        "sg.69.KM8Y",
+        "sg.69.24NX"
+      ],
+      "misunderstanding": "That this removes responsibility.",
+      "change": "A person can pray to be woken.",
+      "lesson": "siree.59D"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.69.4P70",
+      "to": "sg.69.4P70",
+      "role": "heading",
+      "lesson": "siree.59D",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.69.MNLD",
+      "to": "sg.69.KH3F",
+      "role": "support",
+      "lesson": "siree.59D",
+      "why": "Meeting the Guru ends the painful round; the complete Word brings understanding."
+    },
+    {
+      "from": "sg.69.7D7V",
+      "to": "sg.69.3XUS",
+      "role": "focus",
+      "lesson": "siree.59D",
+      "why": "Rahao: attach to the True Guru, the pure Name ever new; keep me in Your shelter, as You keep me I live; dying while alive through the Word."
+    },
+    {
+      "from": "sg.69.7NZX",
+      "to": "sg.69.YYGH",
+      "role": "support",
+      "lesson": "siree.59D",
+      "why": "By fortune the Name is found; the Creator dwells within in poise."
+    },
+    {
+      "from": "sg.69.X4MB",
+      "to": "sg.69.GGCM",
+      "role": "context",
+      "lesson": "siree.59D",
+      "why": "Some, self-willed, dislike the Word and wander bound: read as description, not verdict."
+    },
+    {
+      "from": "sg.69.1ZXY",
+      "to": "sg.69.UWNM",
+      "role": "support",
+      "lesson": "siree.59D",
+      "why": "Devotees’ bliss, singing virtues, recognising the One in all, serving the One."
+    },
+    {
+      "from": "sg.69.KS5S",
+      "to": "sg.69.24NX",
+      "role": "support",
+      "lesson": "siree.59D",
+      "why": "Serve the true Lord; the One acts and wakes some from sleep; union through the Word: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.59D",
+      "origins": [
+        "siree.59D"
+      ],
+      "focus": [
+        [
+          "sg.69.7D7V",
+          "sg.69.N3FA",
+          "sg.69.N2TV",
+          "sg.69.3XUS"
+        ]
+      ],
+      "teaching": "When practice feels stale or life is not where you chose, attach your mind to the True Guru: the Name stays ever new, and you can live as you are kept, letting ego die while you live.",
+      "tension": "Holding our practice and our circumstances at arm’s length because they are familiar, unchosen or flat, and waiting for something new to start living.",
+      "seeds": {
+        "child": "You have said the same bedtime prayer every night for years and it has started to feel boring. Tonight your dad asks you to say it slowly and notice just one word. [Decision: what to notice. Protagonist: a boy.]",
+        "teen": "Your Nitnem has become something you rush through on the bus with earbuds in, and you wonder whether it even counts. [Decision: what to do. Protagonist: a teenage girl.]",
+        "young": "You moved to a small town for your partner’s job, not your choice. Eight months on, half your boxes are still taped because you keep living as if it is temporary. [Decision: what to let go of. Protagonist: a young man.]",
+        "adult": "For twenty-five years you have gone to the gurdwara at the same hour every morning. Lately you feel nothing and wonder whether you have been doing it wrong all along. [Decision: how to read the situation. Protagonist: a woman.]"
+      },
+      "avoid": "Never grade the learner’s feelings in practice. Do not treat “as You keep me” as acceptance of harm or injustice. Keep “dying while alive” clearly as ego-death through the Word. Do not frame stanza 4 as a verdict on anyone.",
+      "distinctFrom": "FYG is the honest difficulty of accepting the Will; 6CH is remembrance with each breath and bite; 4R6 is unforced poise. 59D is the ever-new Name and living as kept when practice or circumstances feel stale."
+    }
+  ]
+}

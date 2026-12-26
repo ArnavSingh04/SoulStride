@@ -1,0 +1,124 @@
+{
+ "group": "group.AP1",
+ "read": "Guru Arjan Dev Ji, Maajh, a petition for humility; the shabad crosses from Ang 99 to Ang 100 at its last stanza. Stanza 1: I ask one thing of all the saints; I make my prayer, setting aside my pride; I am a sacrifice countless times — give me the dust of the saints. Stanza 2: You are the Giver, the Architect of destiny; all-powerful, forever the giver of peace; everyone receives from You — bring this opportunity of mine (aausar, this human life) to fulfilment. Stanza 3: by Your darshan dwellings are sanctified; they alone conquer the hard fortress of the self; You are the Giver and Architect — none is as brave as You. Stanza 4: the dust of the saints has touched my face; evil-mindedness and wretched wrong thinking are destroyed; seated in the true home I sing His praises; Nanak: falsehood has vanished.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+  "https://www.gurugranthdarpan.net/0099.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html"
+ ],
+ "insights": [
+  {
+   "id": "AP1.1",
+   "insight": "The self is a hard fortress (aatam garr bikham); it is conquered not by force but by setting pride aside and asking for the humblest thing — the dust of the saints.",
+   "evidence": [
+    "sg.99.BPLV",
+    "sg.99.XX69",
+    "sg.99.JE9S",
+    "sg.99.DMU6"
+   ],
+   "misunderstanding": "Reading the dust literally or as self-humiliation before any person who claims holiness.",
+   "change": "A person takes the first humbling step — asking, apologising, learning — that their pride has been defending against.",
+   "lesson": "maajh.AP1"
+  },
+  {
+   "id": "AP1.2",
+   "insight": "Everything is received from the Giver; the prayer is that this opportunity (aausar) of human life be brought to fulfilment.",
+   "evidence": [
+    "sg.99.SW4E",
+    "sg.99.CREW",
+    "sg.99.MD63"
+   ],
+   "misunderstanding": "That 'fulfilment' means worldly success.",
+   "change": "Life is seen as an opportunity to be completed, not a prize to be won.",
+   "lesson": "maajh.AP1"
+  },
+  {
+   "id": "AP1.3",
+   "insight": "When the saints' dust touches the face, evil-mindedness and falsehood go, and one sits in the true home singing praise.",
+   "evidence": [
+    "sg.100.N5US",
+    "sg.100.Y96L",
+    "sg.100.WMK8"
+   ],
+   "misunderstanding": "That one encounter erases all faults instantly.",
+   "change": "Humility is recognised as the doorway to clarity.",
+   "lesson": "maajh.AP1"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.99.9584",
+   "to": "sg.99.9584",
+   "role": "heading",
+   "lesson": "maajh.AP1",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.99.BPLV",
+   "to": "sg.99.JE9S",
+   "role": "focus",
+   "lesson": "maajh.AP1",
+   "why": "Stanza 1: one request to all saints, made by setting pride aside — the dust of the saints (AP1.1)."
+  },
+  {
+   "from": "sg.99.SW4E",
+   "to": "sg.99.MD63",
+   "role": "context",
+   "lesson": "maajh.AP1",
+   "why": "Stanza 2: the Giver and Architect; make this opportunity of life fulfilled (AP1.2)."
+  },
+  {
+   "from": "sg.99.JHUB",
+   "to": "sg.99.TEMS",
+   "role": "support",
+   "lesson": "maajh.AP1",
+   "why": "Stanza 3: darshan sanctifies; they alone conquer the hard fortress of the self (AP1.1) — names what the humility overcomes."
+  },
+  {
+   "from": "sg.100.N5US",
+   "to": "sg.100.WMK8",
+   "role": "support",
+   "lesson": "maajh.AP1",
+   "why": "Stanza 4 (on Ang 100): the dust on the face, wrong thinking destroyed, seated in the true home (AP1.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.AP1",
+   "origins": [
+    "maajh.AP1"
+   ],
+   "focus": [
+    [
+     "sg.99.BPLV",
+     "sg.99.XX69",
+     "sg.99.JE9S"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji calls the self a hard fortress and shows it is taken not by force but by setting pride aside and asking for the humblest gift, the dust of the saints — inviting a person to take the small humbling step their pride has been defending against.",
+   "tension": "Pride that will not ask, apologise or learn from others, guarding the self like a fortress.",
+   "seeds": {
+    "child": "Your friend beat you at chess three times and offers to show you the move she used. You'd have to admit she's better, so you say you're bored of chess.",
+    "teen": "Your twelve-year-old brother has been washing dishes in the langar every Sunday and the sevadars love him. They ask if you'll join his team, and it feels beneath you.",
+    "young": "At your first engineering site job, the foreman who never went to university knows why the drainage keeps failing. Asking him means admitting your degree didn't teach you.",
+    "adult": "You and your sister haven't spoken for six years since the argument over your parents' house. You know the first call has to be yours, and dialling feels like storming a fortress."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "ask",
+    "teen": "act",
+    "young": "ask",
+    "adult": "act"
+   },
+   "avoid": "Do not make 'dust of the saints' a literal ritual or a call to submit to anyone claiming holiness; never apply humility advice to people in abusive situations. Do not imply that the person who apologises first was the one at fault. 'Aausar pooraa' is not a promise of worldly fulfilment.",
+   "distinctFrom": "7BZ–F3Q (Siree) uses the saints' dust to describe finding every treasure and temptation losing taste; AP1 makes humility the way to conquer the fortress of the self. NA5 also asks for the saints' dust within a teaching on the Will; AP1's distinct image is 'aatam garr bikham'. 6YU (next) asks for the understanding never to forget the Giver."
+  }
+ ]
+}

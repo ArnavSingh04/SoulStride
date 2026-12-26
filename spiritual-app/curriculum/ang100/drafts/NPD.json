@@ -1,0 +1,149 @@
+{
+ "group": "group.NPD",
+ "read": "Guru Arjan Dev Ji's Pahare in Siree Raag: four watches and a closing stanza, each ending 'kahu naanak praanee …'. First watch: the being is placed in the womb; after ten months it becomes human and is given a span (muhalat) to act, as written from the start; the Lord places it among mother, father, brother, child and spouse; the Lord Himself has deeds and good deeds done — nothing is in this creature's own power. Second watch: youth swells like waves; the ego-drunk mind cannot tell bad from good; the road ahead is hard, the perfect Guru was never served, fierce death stands overhead — when the judge of deeds seizes you, what answer will you give? Third watch: blind ignorance hoards poison; entangled in attachment to son and wife, waves of greed rise within and the Lord does not come to mind; no company with the holy (saadhsangat), so suffering through many births; the Creator forgotten, not even an instant of attention. Fourth watch: that day draws near; as Gurmukh, cherish Naam — it is your friend in the Court and helper at the end; this attachment will not go with you; the whole night passed in darkness — serving the True Guru, there is light. Closing stanza: the summons of Govind arrives and one departs with one's deeds, without a moment's delay; the self-willed are troubled, those who served the perfect Guru are at ease; the body is the field of deeds in this age — whatever is sown is eaten; devotees are beautiful at the Door, the self-willed keep wandering.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=77",
+  "https://www.gurugranthdarpan.net/0077.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=78",
+  "https://www.gurugranthdarpan.net/0078.html"
+ ],
+ "insights": [
+  {
+   "id": "NPD.1",
+   "insight": "Life is a granted span in a body that is a 'field of deeds': what is sown in it is what is eaten, so the question is what one is planting now.",
+   "evidence": [
+    "sg.77.S6P9",
+    "sg.77.F2QM",
+    "sg.78.JDAA"
+   ],
+   "misunderstanding": "That this is a mechanical reward-and-punishment rule, or that suffering proves someone sowed badly.",
+   "change": "A person looks at the habits they practise daily as seeds and chooses one to plant differently today.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.2",
+   "insight": "The shabad holds Hukam and responsibility together: the One places us among family and moves our deeds (nothing is in the creature's power), yet the body is still a field where we reap what we sow.",
+   "evidence": [
+    "sg.77.L3M4",
+    "sg.77.1GEU",
+    "sg.78.JDAA"
+   ],
+   "misunderstanding": "Fatalism ('nothing is mine to change') or the opposite pride ('it all depends on me').",
+   "change": "Humility about control alongside real care for one's choices.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.3",
+   "insight": "Waves of youth and greed blind a person to good and bad; the question 'what answer will you give?' is an invitation to self-examination, not only a threat.",
+   "evidence": [
+    "sg.77.PDBU",
+    "sg.77.YAJK",
+    "sg.77.2RLY",
+    "sg.77.5PNH",
+    "sg.77.3F92",
+    "sg.77.74F1"
+   ],
+   "misunderstanding": "Treating Dharam Raae as a scare figure.",
+   "change": "A person pauses inside a wave of impulse to ask how they would account for this.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.4",
+   "insight": "However dark the night has been, serving the Guru brings light, and Naam remembered as Gurmukh is the friend at the end; company of the holy keeps a person awake.",
+   "evidence": [
+    "sg.77.L23N",
+    "sg.77.43KT",
+    "sg.77.PGKF",
+    "sg.78.9A0R"
+   ],
+   "misunderstanding": "That it is ever simply too late.",
+   "change": "Regret turns into a first act of service or remembrance rather than despair.",
+   "lesson": "siree.NPD"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.77.72DD",
+   "to": "sg.77.72DD",
+   "role": "heading",
+   "lesson": "siree.NPD",
+   "why": "Raag heading naming Guru Arjan Dev Ji (Mahalla 5)."
+  },
+  {
+   "from": "sg.77.E8BZ",
+   "to": "sg.77.A1V8",
+   "role": "support",
+   "lesson": "siree.NPD",
+   "why": "First watch: the granted span (muhalat) and placement among family by the One, 'nothing in this creature's power' — the Hukam side of NPD.2."
+  },
+  {
+   "from": "sg.77.PDBU",
+   "to": "sg.77.KNR5",
+   "role": "context",
+   "lesson": "siree.NPD",
+   "why": "Second watch: youth's waves and 'what answer will you give?'; read in place as the drift the focus answers (NPD.3) without being the excerpt."
+  },
+  {
+   "from": "sg.77.GGZL",
+   "to": "sg.77.G57C",
+   "role": "context",
+   "lesson": "siree.NPD",
+   "why": "Third watch: greed rising, no saadhsangat, the Creator not remembered even an instant; continues the drift."
+  },
+  {
+   "from": "sg.77.JTT5",
+   "to": "sg.78.259C",
+   "role": "support",
+   "lesson": "siree.NPD",
+   "why": "Fourth watch: Naam as friend in the Court and 'the whole night was dark — serving the Guru, there is light' (NPD.4); keeps the lesson from ending in fear."
+  },
+  {
+   "from": "sg.78.T0VE",
+   "to": "sg.78.JH3G",
+   "role": "focus",
+   "lesson": "siree.NPD",
+   "why": "Closing stanza: the summons, departing with one's deeds, and 'the body is the field of deeds — whatever is sown is eaten' (NPD.1)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.NPD",
+   "origins": [
+    "siree.NPD"
+   ],
+   "focus": [
+    [
+     "sg.78.T0VE",
+     "sg.78.V882",
+     "sg.78.RCWW",
+     "sg.78.QB0U",
+     "sg.78.JDAA",
+     "sg.78.JH3G"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji pictures the body as a field given for a span, where what we sow we eat, and asks a person to look at what they are planting in it now — trusting that even after a dark night, service to the Guru brings light.",
+   "tension": "Drifting on waves of impulse and habit without asking what they are growing in us, then wanting a different harvest.",
+   "seeds": {
+    "child": "Each child in class got a small garden bed in spring. You kept forgetting yours while your friends' beans came up. The teacher says there is still time for radishes — but only if you dig today instead of going to the climbing frame.",
+    "teen": "All year you have laughed along when your friends mock the quiet boy on the bus. Today he sits next to you and you realise you have no idea how to talk to him kindly — you have only practised the other thing.",
+    "young": "In your sales job you have got used to small untruths to close a deal. Tonight you hear yourself lie to a friend about why you missed her birthday, smoothly, without deciding to.",
+    "adult": "Watching your fourteen-year-old slam a door and shout exactly the words you use when you are angry, you recognise your own temper growing in him."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "stop",
+    "adult": "notice"
+   },
+   "avoid": "Do not turn 'jo bovai so khaat' into a karma ledger that explains anyone's illness or misfortune, or into a threat of hell. Hold line 6 (nothing is in the creature's power) and line 30 together; avoid both fatalism and self-made pride. Do not suggest that love of spouse and child is the fault — the point is attachment that crowds out the Creator. Keep 'chaanan hoe' (there is light) central so the ending is not despair.",
+   "distinctFrom": "LZR (Guru Nanak Dev Ji) asks what remains when capacities fade; Z64 (Guru Ram Das Ji) contrasts the gift with the Giver. NPD is the only Pahare here to name the body as a field of deeds and the granted span; it also adds saadhsangat and light after a dark night."
+  }
+ ]
+}

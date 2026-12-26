@@ -1,0 +1,102 @@
+{
+ "group": "group.NRX",
+ "read": "Second salok before pauri 13 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with JWV and pauri DGM. The mind corrupted by vice does corrupt deeds; the ignorant worship in love of duality and receive punishment in the Court. Worship the Divine Soul within; without the True Guru, understanding is not obtained. Accepting the True Guru's Will (bhaanaa) is itself chanting, austerity and self-discipline; by grace it is received. Nanak: service is performed through attention (surat) fixed on that Will; whatever pleases Hari is accepted.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "NRX.1",
+   "insight": "Accepting the True Guru's Will is itself the real jap, tap and sanjam — the hardest discipline is not one we design but the Will we accept, and even that comes by grace.",
+   "evidence": [
+    "sg.88.TQG7"
+   ],
+   "misunderstanding": "That accepting the Will means passivity, or that personal practices are abolished.",
+   "change": "A person sets down self-chosen dramatic disciplines and takes up the plain discipline of what is asked of them.",
+   "lesson": "siree.NRX"
+  },
+  {
+   "id": "NRX.2",
+   "insight": "Service is done through surat — attention fixed on the Will; attention and service are one act, and Hari accepts what pleases Him.",
+   "evidence": [
+    "sg.88.8WNX"
+   ],
+   "misunderstanding": "That service is measured by hours or visibility.",
+   "change": "A person gives full attention to the task of service in front of them.",
+   "lesson": "siree.NRX"
+  },
+  {
+   "id": "NRX.3",
+   "insight": "A vice-filled mind acts out vice; worship in duality misses the Divine within, which the Guru reveals.",
+   "evidence": [
+    "sg.88.XTRC",
+    "sg.88.EYRL",
+    "sg.88.N8U4"
+   ],
+   "misunderstanding": "Fear of divine punishment as the motive.",
+   "change": "Worship is turned within through the Guru.",
+   "lesson": "siree.NRX"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.24RN",
+   "to": "sg.88.24RN",
+   "role": "heading",
+   "lesson": "siree.NRX",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.XTRC",
+   "to": "sg.88.N8U4",
+   "role": "context",
+   "lesson": "siree.NRX",
+   "why": "A vice-corrupted mind acts in vice; worship in duality; worship the Divine within through the Guru (NRX.3) — the setting for the turn to the Will."
+  },
+  {
+   "from": "sg.88.TQG7",
+   "to": "sg.88.8WNX",
+   "role": "focus",
+   "lesson": "siree.NRX",
+   "why": "Accepting the Guru's Will is jap, tap and sanjam; service through attention; Hari accepts what pleases Him (NRX.1, NRX.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.NRX",
+   "origins": [
+    "siree.NRX"
+   ],
+   "focus": [
+    [
+     "sg.88.TQG7",
+     "sg.88.8WNX"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji calls acceptance of the True Guru's Will the real chanting, austerity and self-discipline, and service the work of keeping one's attention on that Will — asking a person to trade self-chosen heroics for attentive acceptance.",
+   "tension": "Preferring dramatic disciplines of one's own choosing, and doing service on autopilot, over the plain, attentive acceptance of what is actually asked.",
+   "seeds": {
+    "child": "At the langar you're washing plates while chatting to your friend, and the sevadar hands three of them back still greasy.",
+    "teen": "Volunteering at the care home, you spend most of your hour checking your phone in the corner, and one resident asks if you're bored of them.",
+    "young": "You've planned a strict forty-day fast as a spiritual challenge, but what is actually being asked of you this month is patience with your new manager.",
+    "adult": "You prefer long all-night paaths to the daily patience your ageing mother's slowness asks of you at every meal."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not belittle fasting or other practices people undertake; the salok redefines jap, tap and sanjam around the Guru's Will. Do not make 'daragah milai sajaae' a threat. 'Bhaanaa' is not passivity in the face of harm. Keep grace (karamee) as the source.",
+   "distinctFrom": "Read with JWV (the first salok: serving the Guru makes life count) and pauri DGM (Guru Ram Das Ji's fourfold 'repeat Hari's Naam, my mind'). JWV asks what makes life count; NRX says the service is attention on the Will; DGM gives the practice of returning to Naam. 9ML located jap, tap and sanjam within the mind; NRX names them as acceptance of the Guru's Will. 9RC also speaks of worshipping the Divine within."
+  }
+ ]
+}

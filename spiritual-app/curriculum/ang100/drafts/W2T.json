@@ -1,0 +1,240 @@
+{
+  "group": "group.W2T",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 11, ten stanzas. Five stanzas each begin “mind, love Hari like …”: like the lotus loves water, which beaten by the waves still blossoms in love, as water-born beings die without water; like the fish loves water, more water, more peace, unable to live a moment without it, a pain the Lord knows; like the rainbird (chaatrik) loves the rain, for though lakes are full and land is green, if the one drop does not fall what is that to it? What is received comes by grace, while past deeds are carried; like water loves milk, taking the boiling heat itself so the milk does not burn, and the One reunites the separated; like the chakvi loves the sun, sleepless, feeling the far sun near, while the self-willed do not grasp what the Gurmukh sees always present. The rahao between: mind, how can you be freed without love? Through the Guru, the One within gives a treasury of devotion. Stanzas 6–7: the self-willed keep tallies, but what the Creator does happens; true love does not break once the True Guru is met. Stanza 8: the birds that fed at the pond have flown; we too leave in an hour or a moment, our play lasts today or tomorrow; those You unite win the true contest. Stanzas 9–10: without the Guru love does not arise nor ego’s filth leave; “sohan aap pachhaaneeai”, the self is recognised through the Word (one reading glosses So’ham as “I am That”, read by Darpan as checking whether one’s own nature has merged with the Divine’s); what union is needed for those already united by the Word? The self-willed suffer separation; Nanak, there is one door, one home, no other place.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=59",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=60",
+    "https://www.gurugranthdarpan.net/0059.html",
+    "https://www.gurugranthdarpan.net/0060.html"
+  ],
+  "insights": [
+    {
+      "id": "W2T.1",
+      "insight": "Love the One as the lotus loves water: beaten by the waves, it still blossoms; love that does not withdraw when life strikes.",
+      "evidence": [
+        "sg.59.GEMG",
+        "sg.59.656S",
+        "sg.59.LH00"
+      ],
+      "misunderstanding": "That loving the Divine prevents waves, or that being battered means love has failed.",
+      "change": "A person knocked about by life can keep their remembrance going instead of dropping it first.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.2",
+      "insight": "The rahao asks how the mind can be free without love; devotion is a treasury given within through the Guru.",
+      "evidence": [
+        "sg.60.AGRQ",
+        "sg.60.69VB"
+      ],
+      "misunderstanding": "That freedom comes by technique or knowledge without love.",
+      "change": "A person can treat love, not method, as the heart of practice.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.3",
+      "insight": "Like the fish, the more of the One, the more peace; without it not a moment of life, a pain the Lord knows.",
+      "evidence": [
+        "sg.60.D81F",
+        "sg.60.V2NK",
+        "sg.60.GTZY"
+      ],
+      "misunderstanding": "That dependence on the Divine is weakness.",
+      "change": "A person can admit their need for the One.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.4",
+      "insight": "The rainbird waits for the one drop though lakes are full and land is green: longing that substitutes cannot satisfy, and a drop that comes by grace.",
+      "evidence": [
+        "sg.60.ZVQ4",
+        "sg.60.1EBV",
+        "sg.60.NRG2"
+      ],
+      "misunderstanding": "That other good things in life are worthless, or that waiting means passivity.",
+      "change": "A person surrounded by plenty but still thirsty can name the thirst and keep it turned toward the One.",
+      "lesson": "siree.W2T.raindrop"
+    },
+    {
+      "id": "W2T.5",
+      "insight": "Water takes the boiling heat so that the milk is spared, and the One reunites the separated.",
+      "evidence": [
+        "sg.60.7VK1",
+        "sg.60.RPGB",
+        "sg.60.A1J2"
+      ],
+      "misunderstanding": "That one must absorb harm from others to show love.",
+      "change": "A person can see self-giving love as a picture of devotion without making it a duty to suffer mistreatment.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.6",
+      "insight": "The chakvi, sleepless, feels the far sun as near; the Gurmukh sees the One always present.",
+      "evidence": [
+        "sg.60.PSKS",
+        "sg.60.NZJ4",
+        "sg.60.JFUR"
+      ],
+      "misunderstanding": "That longing means the One is absent.",
+      "change": "A person can let longing become awareness of nearness.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.7",
+      "insight": "The self-willed keep tallies of merit, but the Creator’s doing prevails and no one can measure the worth; through the Guru’s teaching comes union.",
+      "evidence": [
+        "sg.60.THGJ",
+        "sg.60.A7BB",
+        "sg.60.6BHQ"
+      ],
+      "misunderstanding": "That effort is useless.",
+      "change": "A person can stop counting and receive.",
+      "lesson": "siree.W2T.raindrop"
+    },
+    {
+      "id": "W2T.8",
+      "insight": "The birds at the pond have flown; our play lasts today or tomorrow; those the One unites win the true contest.",
+      "evidence": [
+        "sg.60.CW90",
+        "sg.60.ERTF",
+        "sg.60.QTS9"
+      ],
+      "misunderstanding": "That this is a threat.",
+      "change": "A person can value the brief play of life.",
+      "lesson": "siree.W2T"
+    },
+    {
+      "id": "W2T.9",
+      "insight": "Without the Guru love does not arise; the self is recognised through the Word. One reading glosses So’ham as “I am That”; another takes it as examining whether one’s nature has merged with the Divine’s.",
+      "evidence": [
+        "sg.60.U3XM",
+        "sg.60.GLGL",
+        "sg.60.CANQ"
+      ],
+      "misunderstanding": "That the line claims a human is God.",
+      "change": "A person can treat self-recognition as checking their nature against the Word.",
+      "lesson": "siree.W2T"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.59.PH2X",
+      "to": "sg.59.PH2X",
+      "role": "heading",
+      "lesson": "siree.W2T",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 11."
+    },
+    {
+      "from": "sg.59.GEMG",
+      "to": "sg.60.69VB",
+      "role": "focus",
+      "lesson": "siree.W2T",
+      "why": "The lotus beaten by waves still blossoming in love, water-born beings living by water; rahao: how can you be free without love?"
+    },
+    {
+      "from": "sg.60.D81F",
+      "to": "sg.60.GTZY",
+      "role": "support",
+      "lesson": "siree.W2T",
+      "why": "The fish: more water, more peace; not a moment without it: deepens the first lesson’s image of dependence."
+    },
+    {
+      "from": "sg.60.ZVQ4",
+      "to": "sg.60.NRG2",
+      "role": "focus",
+      "lesson": "siree.W2T.raindrop",
+      "why": "The rainbird: full lakes, green land, yet waiting for the one drop that comes by grace."
+    },
+    {
+      "from": "sg.60.7VK1",
+      "to": "sg.60.JFUR",
+      "role": "support",
+      "lesson": "siree.W2T",
+      "why": "Water bearing the heat for the milk; the chakvi feeling the far sun near: further loves, read as support, with care over self-sacrifice."
+    },
+    {
+      "from": "sg.60.THGJ",
+      "to": "sg.60.6BHQ",
+      "role": "support",
+      "lesson": "siree.W2T.raindrop",
+      "why": "Tallies of the self-willed; the Creator’s doing prevails; worth beyond measure: grace, not counting, in the waiting."
+    },
+    {
+      "from": "sg.60.TC8H",
+      "to": "sg.60.9JE5",
+      "role": "context",
+      "lesson": "siree.W2T",
+      "why": "True love unbroken once the Guru is met; wisdom; the pure Name for one who seeks virtue: read in place."
+    },
+    {
+      "from": "sg.60.CW90",
+      "to": "sg.60.QTS9",
+      "role": "context",
+      "lesson": "siree.W2T",
+      "why": "Birds flown from the pond; the play ends today or tomorrow; those united win: read in place without threat."
+    },
+    {
+      "from": "sg.60.U3XM",
+      "to": "sg.60.CANQ",
+      "role": "support",
+      "lesson": "siree.W2T",
+      "why": "Without the Guru love does not arise; self-recognition through the Word (So’ham readings differ): optional help."
+    },
+    {
+      "from": "sg.60.XA2R",
+      "to": "sg.60.ANTM",
+      "role": "context",
+      "lesson": "siree.W2T",
+      "why": "Those united by the Word; the self-willed suffer separation; one door, one home: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.W2T",
+      "origins": [
+        "siree.W2T"
+      ],
+      "focus": [
+        [
+          "sg.59.GEMG",
+          "sg.59.656S",
+          "sg.59.LH00",
+          "sg.60.AGRQ",
+          "sg.60.69VB"
+        ]
+      ],
+      "teaching": "Love the One as the lotus loves water: when life’s waves strike, keep blossoming in remembrance rather than letting love be the first thing you drop.",
+      "tension": "When things go badly, the practice and the love that would sustain us are often what we abandon first.",
+      "seeds": {
+        "child": "You were told off in front of the whole class and feel nobody likes you. At home you do not want to say Sohila with Mum tonight, even though it is the thing that usually helps. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "After a week of being mocked online for a video, you have stopped going to Saturday gatka practice because you “can’t face people”. [Decision: what to do. Protagonist: a teenage girl.]",
+        "young": "Since your engagement ended you have avoided the gurdwara because people ask questions, and you notice you have been avoiding Waheguru too. [Decision: what to notice. Protagonist: a young man.]",
+        "adult": "Redundancy, your mother’s illness and your son’s trouble at school all in one year: you have quietly stopped your morning Japji because “what is the point?” [Decision: what to do. Protagonist: a woman.]"
+      },
+      "avoid": "Do not imply that love of the Divine stops the waves or that suffering shows a lack of love. Never score the learner’s grief or withdrawal. Do not turn the milk-and-water image into a duty to absorb harm. Keep the five loves contemplative; choose one or two images rather than listing all five.",
+      "distinctFrom": "W2T.raindrop (same ashtapadi) is longing that substitutes cannot satisfy; 9BG.awake is presence missed through sleep. W2T is love that keeps blossoming while life’s waves strike."
+    },
+    {
+      "id": "siree.W2T.raindrop",
+      "origins": [],
+      "focus": [
+        [
+          "sg.60.ZVQ4",
+          "sg.60.1EBV",
+          "sg.60.NRG2"
+        ]
+      ],
+      "teaching": "Like the rainbird waiting for one drop while lakes overflow, let your longing hold out for the One instead of settling for the plenty around you, trusting that the drop comes by grace.",
+      "tension": "A life full of good things and still thirsty, and the temptation to drown the thirst with more of what does not reach it.",
+      "seeds": {
+        "child": "Your dad works away during the week. The house is full of toys and screens, but what you really want is his bedtime phone call, and tonight it is late. [Decision: how to read the situation. Protagonist: a girl.]",
+        "teen": "Your feed is full of “spiritual” clips every day, but none of them touches the quiet you felt once sitting by the sarovar at dawn on a family trip to Amritsar. It is easier to keep scrolling. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "Good salary, a nice flat, a busy social calendar, and still a thirst on Sunday nights that none of it reaches. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "You have filled your retirement with a walking club, trips and school runs for the grandchildren, and still wake at five with an emptiness none of it touches. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not say that family, friends, work or pleasures are worthless; the chaatrik is surrounded by real water. Do not imply grace can be earned by waiting long enough, or that “kirat” (past deeds) is a punishment. Keep longing gentle, not despairing.",
+      "distinctFrom": "W2T (lotus) is persevering love under blows; LA0 is searching outward for capital kept at home; 70K’s longing stanza (Ang 74) asks for the Beloved’s sight. W2T.raindrop is thirst amid plenty, held for the One drop given by grace."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+ "group": "group.KWS",
+ "read": "Guru Nanak Dev Ji begins with merging: as metal melts into metal, the one who praises merges into the Praised; the deep crimson, lasting dye of truth takes hold; the contented, meditating with single love, meet the True One. The rahao, addressed to “Bhaaee”: be the dust of the feet of the saintly; in the company of the saints the Guru is found, the wish-fulfilling giver of liberation. Stanza 2: high and beautiful is the place, and above it the Lord’s mansion; it is reached through truthful living and love; the Guru-facing one instructs the mind by reflecting on the One within. Stanza 3: deeds driven by the three qualities leave hope and anxiety; without the Guru how can this threefold knot be released? Meeting the One in poise brings peace; recognise the mansion in your own home; His grace washes the dirt away. Stanza 4: without the Guru the dirt does not go; without the Lord how can one dwell at home? Reflect on the one Word and give up other hopes; Nanak is ever a sacrifice to the one who sees and helps others see.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+  "https://www.gurugranthdarpan.net/0018.html"
+ ],
+ "insights": [
+  {
+   "id": "KWS.1",
+   "insight": "Rahao: become the dust of the feet of the saintly; the Guru is found in holy company, not in standing above others.",
+   "evidence": [
+    "sg.18.VHUC",
+    "sg.18.BP5D"
+   ],
+   "misunderstanding": "It demands deference to any self-styled holy person.",
+   "change": "Seek out humble companions on the path and be willing to learn from them.",
+   "lesson": "siree.12"
+  },
+  {
+   "id": "KWS.2",
+   "insight": "Actions driven by the three qualities keep a person swinging between hope and anxiety; the knot loosens through the Guru and poise, not through more calculation.",
+   "evidence": [
+    "sg.18.FBJX",
+    "sg.18.E6MR",
+    "sg.18.XKTJ"
+   ],
+   "misunderstanding": "“Trikuttee” is a yogic point to work on with technique.",
+   "change": "Notice the hope-anxiety loop and bring it to the Word and to sangat.",
+   "lesson": "siree.12"
+  },
+  {
+   "id": "KWS.3",
+   "insight": "Praise merges the praiser into the Praised like metal into metal; the lasting dye takes hold in the contented.",
+   "evidence": [
+    "sg.18.4TPZ",
+    "sg.18.2RSN",
+    "sg.18.YK0Y"
+   ],
+   "misunderstanding": "Praise is a performance directed at an audience.",
+   "change": "Let praise be a way of being absorbed rather than being seen.",
+   "lesson": "siree.12"
+  },
+  {
+   "id": "KWS.4",
+   "insight": "The high mansion is reached by truthful living and love, and is recognised in one’s own home, within.",
+   "evidence": [
+    "sg.18.EDPS",
+    "sg.18.6AMN",
+    "sg.18.870D",
+    "sg.18.XKTJ"
+   ],
+   "misunderstanding": "The divine dwelling is a distant place far from ordinary life.",
+   "change": "Look for the One in one’s own heart and daily life.",
+   "lesson": "siree.12"
+  },
+  {
+   "id": "KWS.5",
+   "insight": "Reflect on the one Word, drop other hopes, and honour the one who sees and helps others see.",
+   "evidence": [
+    "sg.18.7WXH",
+    "sg.18.Z4UQ",
+    "sg.18.YU5G"
+   ],
+   "misunderstanding": "Giving up other hopes means giving up responsibilities.",
+   "change": "Let one hope organise the many.",
+   "lesson": "siree.12"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.18.33AV",
+   "to": "sg.18.33AV",
+   "role": "heading",
+   "lesson": "siree.12",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.18.4TPZ",
+   "to": "sg.18.YK0Y",
+   "role": "support",
+   "lesson": "siree.12",
+   "why": "Metal merging into metal and the lasting crimson dye of the contented."
+  },
+  {
+   "from": "sg.18.VHUC",
+   "to": "sg.18.BP5D",
+   "role": "focus",
+   "lesson": "siree.12",
+   "why": "Rahao: be the dust of the saints’ feet; in their company the Guru is found."
+  },
+  {
+   "from": "sg.18.EDPS",
+   "to": "sg.18.870D",
+   "role": "support",
+   "lesson": "siree.12",
+   "why": "The high mansion reached through truthful living and love; reflecting on the One within."
+  },
+  {
+   "from": "sg.18.FBJX",
+   "to": "sg.18.XKTJ",
+   "role": "focus",
+   "lesson": "siree.12",
+   "why": "The hope-anxiety loop of the three qualities, the knot loosened only through the Guru, and the mansion recognised within."
+  },
+  {
+   "from": "sg.18.7WXH",
+   "to": "sg.18.YU5G",
+   "role": "support",
+   "lesson": "siree.12",
+   "why": "Without the Guru the dirt remains; one Word, other hopes dropped; sacrifice to the one who sees and shows."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.12",
+   "origins": [
+    "siree.12"
+   ],
+   "focus": [
+    [
+     "sg.18.VHUC",
+     "sg.18.BP5D"
+    ],
+    [
+     "sg.18.FBJX",
+     "sg.18.E6MR",
+     "sg.18.XKTJ"
+    ]
+   ],
+   "teaching": "It asks a person to loosen the knot of hope and anxiety not by more calculation but by humbly sitting in holy company, where the Guru is found and the high mansion is recognised in one’s own heart.",
+   "tension": "We swing between hoping and dreading and try to think our way out, while pride keeps us from learning from humble people further along.",
+   "seeds": {
+    "child": "Girl, 10. In the gurdwara kitchen you want the important job of serving dal. The sevadar who has helped there for years is quietly scrubbing the giant pots and asks if you’d like to help him. [Decision · let go: wanting the important job]",
+    "teen": "Boy, 16. You are the best tabla player in your youth jatha and secretly think the old Giani ji’s style is outdated. This week he asks you to accompany him at the morning diwan. [Decision · act: accept the invitation humbly]",
+    "young": "Woman, 25. In a demanding first job you loop between “if I get the bonus” and “what if I’m let go”. The only quiet hour in your week is the Wednesday simran group you keep skipping to work late. [Decision · prioritise: the Wednesday simran or working late]",
+    "adult": "Man, 54. As a hospital consultant you are used to being deferred to. At the Sukhmani Sahib group a retired bus driver leads the paath and gently corrects how you say a word. [Decision · let go: pride at the correction]"
+   },
+   "avoid": "“Sant janaa kee ren” is humility in the company of the Guru’s devoted; do not promote deference to self-styled sants or deras. “Trikuttee” and the three qualities are not a yogic technique to practise. Do not present the mansion as a distant heaven. The wish-fulfilling cow image needs only a light gloss. Hope and anxiety are not diagnoses.",
+   "distinctFrom": "A5J is about companions sharing stories and asking the happy brides; KWS is about the humility of being dust in holy company and the hope-anxiety knot. CWQ addresses fear and awe; KWS is about the loop of hoping and dreading."
+  }
+ ]
+}

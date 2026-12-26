@@ -1,0 +1,135 @@
+{
+ "group": "group.MRB",
+ "read": "Guru Arjan Dev Ji's first Maajh chaupada (Ghar 1), four stanzas each followed by its own 'hau gholee jeeo ghol ghumaaee …' refrain marked rahaau (positions 5, 9, 13, 17). Stanza 1: my mind longs for the Guru's darshan; it cries out like the chaatrik (rain-bird) for the drop; the thirst is not quenched and peace does not come without seeing the dear saint-Guru — 'I am a sacrifice to the darshan of the dear saint-Guru'. Stanza 2: Your face is beautiful, the sound of Your Word brings intuitive peace; it has been so long since I saw the Lord who holds the bow (Saarangapaanee); blessed is the land where You dwell, my friend and companion — sacrifice to the Guru, friend, Muraari. Stanza 3: when I could not meet You for a single moment, it was the Kalijug for me; when shall I meet You now, beloved Lord? My night does not end and sleep does not come without seeing the Guru's court — sacrifice to that true court. Stanza 4: by good fortune the saint-Guru has united me; I have found the Imperishable Lord within my own home; I will serve You and never be separated for even an instant — servant Nanak is Yours. Later tradition links this shabad with letters written by the young Guru Arjan to Guru Ram Das Ji; that story is not part of the SGGS text and is optional context only.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+  "https://www.gurugranthdarpan.net/0096.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.gurugranthdarpan.net/0097.html"
+ ],
+ "insights": [
+  {
+   "id": "MRB.1",
+   "insight": "Longing for the Guru's darshan is pictured as the chaatrik's thirst for the one drop: nothing else quenches it, and the longing itself is offered ('I am a sacrifice').",
+   "evidence": [
+    "sg.96.70NE",
+    "sg.96.KSQ5",
+    "sg.96.YDMN",
+    "sg.96.77D6"
+   ],
+   "misunderstanding": "Equating the longing with romantic heartbreak or treating it as a mental-health problem to be fixed.",
+   "change": "A person honours their spiritual longing instead of being embarrassed by it or numbing it.",
+   "lesson": "maajh.MRB"
+  },
+  {
+   "id": "MRB.2",
+   "insight": "Love measures separation differently — 'so long', a moment like an age, nights without sleep — and makes holy the very place where the Beloved dwells.",
+   "evidence": [
+    "sg.96.BHSH",
+    "sg.96.DGQH",
+    "sg.96.HP28",
+    "sg.96.8S4N",
+    "sg.96.MHLD",
+    "sg.97.VSBC"
+   ],
+   "misunderstanding": "Literalising the sleepless nights as a practice to imitate, or reading 'dhan su des' as making some lands holier than others.",
+   "change": "A person recognises the depth of what they love by how they feel its absence.",
+   "lesson": "maajh.MRB"
+  },
+  {
+   "id": "MRB.3",
+   "insight": "The longing resolves when the Guru unites: the Imperishable is found 'in my own home', and the answer to separation is service without being apart for an instant.",
+   "evidence": [
+    "sg.97.TE3Q",
+    "sg.97.DB44",
+    "sg.97.CWGV",
+    "sg.97.67WL"
+   ],
+   "misunderstanding": "That 'found within' means the Guru is no longer needed, or that a meeting is guaranteed on demand.",
+   "change": "Longing turns into steady service and recognition of the Presence within.",
+   "lesson": "maajh.MRB"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.96.KM4R",
+   "to": "sg.96.KM4R",
+   "role": "heading",
+   "lesson": "maajh.MRB",
+   "why": "Maajh Mahalla 5, chaupade, Ghar 1 — heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.96.70NE",
+   "to": "sg.96.77D6",
+   "role": "focus",
+   "lesson": "maajh.MRB",
+   "why": "Stanza 1 and its refrain: the mind longs for the Guru's darshan like the chaatrik, no peace without seeing (MRB.1)."
+  },
+  {
+   "from": "sg.96.BHSH",
+   "to": "sg.96.WK9S",
+   "role": "support",
+   "lesson": "maajh.MRB",
+   "why": "Stanza 2: the beautiful face and Word, 'so long since I saw You', blessed the land where You dwell (MRB.2)."
+  },
+  {
+   "from": "sg.96.8S4N",
+   "to": "sg.97.X1T1",
+   "role": "support",
+   "lesson": "maajh.MRB",
+   "why": "Stanza 3: a moment apart like the Kalijug, sleepless night without the Guru's court (MRB.2)."
+  },
+  {
+   "from": "sg.97.TE3Q",
+   "to": "sg.97.67WL",
+   "role": "focus",
+   "lesson": "maajh.MRB",
+   "why": "Stanza 4: the Guru unites, the Imperishable found at home, service without a moment's separation (MRB.3) — the resolution the lesson needs."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.MRB",
+   "origins": [
+    "maajh.MRB"
+   ],
+   "focus": [
+    [
+     "sg.96.70NE",
+     "sg.96.KSQ5",
+     "sg.96.YDMN",
+     "sg.96.77D6"
+    ],
+    [
+     "sg.97.TE3Q",
+     "sg.97.DB44",
+     "sg.97.CWGV",
+     "sg.97.67WL"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji voices a longing for the Guru's darshan so deep that a moment apart feels like an age, and lets it resolve not in possessing a meeting but in finding the Imperishable in one's own home and serving without separation.",
+   "tension": "Aching for the presence of what one loves most — a guide, a sacred place, the Guru — and not knowing whether to suppress the ache, chase it, or let it change one.",
+   "seeds": {
+    "child": "Your father works on a ship and is away for six weeks at a time. You cross off days on the calendar and can't sleep the night before he is due. Mum asks if you'd like to keep watering his tomato plants while you wait.",
+    "teen": "The kirtan teacher who made Gurbani come alive for you has moved to another city. The new teacher is kind, but you keep skipping class because it isn't her.",
+    "young": "For a year you've planned to visit Harmandir Sahib, and the trip has fallen through again. At 4 a.m. you sit on your balcony with the live kirtan on your phone, feeling it's not the same.",
+    "adult": "Your hearing has faded and you can no longer follow the kirtan in the hall where you sat every Sunday for forty years. You feel cut off from the darbar you loved."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "interpret"
+   },
+   "avoid": "Do not turn the Guru-longing into a romantic or breakup story, or diagnose the sleeplessness. Present the Lahore-letters story only as later tradition, clearly separate from the text, and never as a required part of the lesson. 'Found within my own home' does not dismiss the Guru, sangat or sacred places. No promise that longing will be answered on a timetable.",
+   "distinctFrom": "5VL–WY5 (Siree, Guru Arjan Dev Ji) ache for the Beloved within yet unseen and seek the saints' company; MRB is specifically longing for the Guru's darshan, measured in time, resolving in service. HRV (next) praises the shared Father and the beauty of remembrance; MSF (after) is the contemplative homecoming of light into light."
+  }
+ ]
+}

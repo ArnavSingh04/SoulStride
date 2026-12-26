@@ -1,0 +1,127 @@
+{
+ "group": "group.5ZU",
+ "read": "Guru Ram Das Ji in Raag Maajh. O humble saints of Hari, my brothers, meet me; show me my Lord God — I am hungry for Him; fulfil my faith, O Giver, Life of the world; meeting Hari's darshan my mind is drenched. Joining the true congregation I speak Hari's Bani; the story of Hari pleases my mind; Hari's nectar is dear to me — meeting the True Guru, the nectar is drunk. The very fortunate find Hari's congregation; the unfortunate wander in doubt and take blows; without (such) fortune the true congregation is not found, and without the congregation one is filled with filth. Come and meet me, beloved Life of the world; show kindness and enshrine Naam in my mind; through the Guru's teaching Naam has become sweet to my mind, and Nanak's mind is drenched in Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "5ZU.1",
+   "insight": "Spiritual hunger is confessed openly — 'show me my Lord, I am hungry' — and taken to the saints as brothers.",
+   "evidence": [
+    "sg.95.84V8",
+    "sg.95.2XPA",
+    "sg.95.L8LK"
+   ],
+   "misunderstanding": "That hunger for God means something is wrong with a person.",
+   "change": "A person names their hunger and seeks those who can feed it.",
+   "lesson": "maajh.5ZU"
+  },
+  {
+   "id": "5ZU.2",
+   "insight": "Without the true congregation the mind gathers grime ('bin sangat mail bhareejai'); finding sangat is grace (fortune), not merit.",
+   "evidence": [
+    "sg.95.362E",
+    "sg.95.1507",
+    "sg.95.BL8H"
+   ],
+   "misunderstanding": "That those who cannot attend are 'unfortunate' people to be judged, or that sangat means only one building.",
+   "change": "A person treats holy company as washing and nourishment and notices what accumulates in its absence.",
+   "lesson": "maajh.5ZU"
+  },
+  {
+   "id": "5ZU.3",
+   "insight": "In sangat the Bani is spoken and the katha pleases; through the Guru the nectar is drunk and Naam becomes sweet, drenching the mind.",
+   "evidence": [
+    "sg.95.CZGZ",
+    "sg.95.SNG2",
+    "sg.95.DYE2",
+    "sg.95.YEMJ"
+   ],
+   "misunderstanding": "That sangat is merely social.",
+   "change": "Company is chosen for what it helps the mind taste.",
+   "lesson": "maajh.5ZU"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.95.ZKLN",
+   "to": "sg.95.ZKLN",
+   "role": "heading",
+   "lesson": "maajh.5ZU",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.95.84V8",
+   "to": "sg.95.L8LK",
+   "role": "focus",
+   "lesson": "maajh.5ZU",
+   "why": "Stanza 1: saints, my brothers, show me my Lord — 'I am hungry'; fulfil my faith (5ZU.1)."
+  },
+  {
+   "from": "sg.95.CZGZ",
+   "to": "sg.95.DYE2",
+   "role": "support",
+   "lesson": "maajh.5ZU",
+   "why": "Stanza 2: in sangat Bani is spoken, the katha pleases, nectar is drunk through the Guru (5ZU.3)."
+  },
+  {
+   "from": "sg.95.362E",
+   "to": "sg.95.BL8H",
+   "role": "focus",
+   "lesson": "maajh.5ZU",
+   "why": "Stanza 3: the fortunate find sangat; without it one wanders, takes blows and fills with grime (5ZU.2)."
+  },
+  {
+   "from": "sg.95.65UW",
+   "to": "sg.95.YEMJ",
+   "role": "support",
+   "lesson": "maajh.5ZU",
+   "why": "Stanza 4: come meet me, Life of the world; Naam made sweet by the Guru drenches the mind (5ZU.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.5ZU",
+   "origins": [
+    "maajh.5ZU"
+   ],
+   "focus": [
+    [
+     "sg.95.84V8",
+     "sg.95.2XPA",
+     "sg.95.L8LK"
+    ],
+    [
+     "sg.95.362E",
+     "sg.95.1507",
+     "sg.95.BL8H"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji confesses a hunger for the Lord and asks the saints, as brothers, to show Him, and observes that without holy company the mind quietly fills with grime — so a person treats sangat as food and washing rather than an optional extra.",
+   "tension": "Letting spiritual hunger go unfed and drifting from good company until the mind fills with what it absorbs elsewhere.",
+   "seeds": {
+    "child": "Since you started missing Sunday class for football, you notice you've picked up the words the older boys use and you say them at home without thinking. Your coach has offered to let you come late on alternate Sundays.",
+    "teen": "Since exams you've stopped going to the weekly youth jatha. You notice a hunger you can't name and fill it with late-night snacks and videos.",
+    "young": "Your colleagues are kind but sneer at anything sacred. After a year in the job you catch yourself rolling your eyes at your own mother's faith on the phone.",
+    "adult": "Night shifts at the bakery mean you haven't been to sangat for a year, and you notice your temper getting shorter and your thoughts muddier. A colleague offers to swap one Sunday shift a month."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "prioritise"
+   },
+   "avoid": "'Bhaagaheen' (unfortunate) must not become a verdict on people who are not in sangat, or shame carers, workers and the housebound; fortune here is grace. Sangat is not only a building; do not imply the online or home gathering cannot count. Do not condemn friends or housemates of other views; the point is what the mind absorbs. No threat in 'chottaa khaaveh'.",
+   "distinctFrom": "TDH asks the sangat for the way; 5ZU names hunger and the grime that gathers without sangat. 9RA (later) serves those who know the Lord; LEQ (next) gives the mind to those who tell the Beloved's story. LN4 (Mapper A, Ang 52) teaches practising the Guru's words in sangat; 5ZU centres hunger and washing."
+  }
+ ]
+}

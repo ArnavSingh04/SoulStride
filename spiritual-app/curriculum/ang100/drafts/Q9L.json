@@ -1,0 +1,123 @@
+{
+ "group": "group.Q9L",
+ "read": "Bhagat Kabir Ji in Siree Raag, addressed to a pandit who prized yogic breath-control. 'Listen, pandit, to one wonder — now it cannot be described': the Lord who has enticed gods, humans, celestial beings and singers, and bound the three worlds with the girdle (of Maya). Rahao: the Sovereign Ram's unstruck lute is playing; by His glance attention is attached to that sound. Kabir then borrows the image of a still: the (tenth-gate) sky is the furnace, with two tubes (one reading: one drains off faults, one draws in virtue) and a golden vessel (the pure heart); into it drips a most pure stream, the sweetest of tastes. A wonderful thing: the breath itself is made the cup; in the three worlds there is one Yogi — tell me, who is the king? Such knowledge of the Supreme has dawned; Kabir is dyed in His love. The rest of the world is lost in doubt; my mind is intoxicated with Ram's elixir. One reading takes the 'wonder' as the Lord's play of binding the worlds in Maya; the rahao answers it with the inner music heard by grace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "Q9L.1",
+   "insight": "The wonder Kabir speaks of cannot be put into words or argued to a scholar; it is the unstruck music that plays within when the Lord's glance attaches attention to it.",
+   "evidence": [
+    "sg.92.FCNK",
+    "sg.92.ZK69",
+    "sg.92.H97M"
+   ],
+   "misunderstanding": "That inner experience is a technique anyone can trigger, or that study is worthless.",
+   "change": "A person values tasting and listening over debating about the sacred.",
+   "lesson": "siree.Q9L"
+  },
+  {
+   "id": "Q9L.2",
+   "insight": "Kabir borrows the still, the tubes and the cup to say that the truest intoxication is Ram's elixir, drunk with every breath in love — not yogic technique or any outward high.",
+   "evidence": [
+    "sg.92.92LQ",
+    "sg.92.X4KU",
+    "sg.92.QL2Y",
+    "sg.92.ETBX"
+   ],
+   "misunderstanding": "Reading the imagery literally as endorsing intoxicants, or as a breathing method.",
+   "change": "A person notices what they reach for to feel lifted, and where the deeper delight lies.",
+   "lesson": "siree.Q9L"
+  },
+  {
+   "id": "Q9L.3",
+   "insight": "Seeing one Yogi in all three worlds, Kabir asks who else could be king; the world wanders in doubt while the dyed mind is absorbed.",
+   "evidence": [
+    "sg.92.JQUW",
+    "sg.92.HCB0",
+    "sg.92.ETBX"
+   ],
+   "misunderstanding": "Spiritual superiority over 'the rest of the world'.",
+   "change": "Awe of the One displaces ranking of lesser powers.",
+   "lesson": "siree.Q9L"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.92.E2ZC",
+   "to": "sg.92.E2ZC",
+   "role": "heading",
+   "lesson": "siree.Q9L",
+   "why": "Heading naming Bhagat Kabir Ji in Siree Raag."
+  },
+  {
+   "from": "sg.92.FCNK",
+   "to": "sg.92.H97M",
+   "role": "focus",
+   "lesson": "siree.Q9L",
+   "why": "The wonder beyond words told to the pandit, Maya's girdle on the three worlds, and the rahao: the Sovereign's unstruck lute heard by His glance (Q9L.1)."
+  },
+  {
+   "from": "sg.92.92LQ",
+   "to": "sg.92.X4KU",
+   "role": "support",
+   "lesson": "siree.Q9L",
+   "why": "The still, tubes and golden vessel with the pure stream — Kabir's subversion of yogic and distilling imagery (Q9L.2)."
+  },
+  {
+   "from": "sg.92.QL2Y",
+   "to": "sg.92.JQUW",
+   "role": "support",
+   "lesson": "siree.Q9L",
+   "why": "Breath made the cup; one Yogi in the three worlds — who is king? (Q9L.2, Q9L.3)"
+  },
+  {
+   "from": "sg.92.HCB0",
+   "to": "sg.92.ETBX",
+   "role": "support",
+   "lesson": "siree.Q9L",
+   "why": "Knowledge of the Supreme dawns; Kabir dyed in love, intoxicated with Ram's elixir while the world wanders in doubt."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.Q9L",
+   "origins": [
+    "siree.Q9L"
+   ],
+   "focus": [
+    [
+     "sg.92.FCNK",
+     "sg.92.69M4",
+     "sg.92.ZK69",
+     "sg.92.H97M"
+    ]
+   ],
+   "teaching": "Bhagat Kabir Ji tells a scholar of a wonder beyond words — the unstruck music the Sovereign plays within, heard when His glance draws the attention — and turns the images of a still and a cup into a picture of the truest intoxication: Ram's elixir, drunk in love with every breath.",
+   "tension": "Chasing a lift through techniques, thrills or substances, or trying to explain the sacred away, instead of receiving the quieter delight that comes through love and grace.",
+   "seeds": {
+    "child": "During kirtan you feel a happy shiver go through you. You whisper to your friend, and she says it's 'just the music'. You can't find the words to explain.",
+    "teen": "Your friend has found breathing videos that promise 'altered states' and keeps asking you to try one that makes her dizzy. You are curious what she is really looking for.",
+    "young": "At dinner a scientist friend argues that what people feel in kirtan is just brain chemistry. You can't win the argument, but you know what happened in you last Sunday.",
+    "adult": "Your evening glass of whisky 'to unwind' has quietly become two. Some mornings you sit with kirtan before work and notice it settles you in a way the glass never has."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "ask",
+    "young": "interpret",
+    "adult": "notice"
+   },
+   "avoid": "Do not read the still and the cup as endorsing intoxicants, nor turn the lesson into an anti-alcohol lecture or a diagnosis; the imagery is borrowed to point beyond itself. Do not present breath as a technique; Darpan reads it as remembrance with every breath. Do not mock scholarship or science; Kabir's point is that this wonder is tasted, not won in argument. Avoid 'we are absorbed, the world is lost' superiority.",
+   "distinctFrom": "SQT (Kabir, before) is about two companies and recognising Hukam; Q9L is about the inner music and true intoxication. 7BZ–F3Q (Guru Arjan Dev Ji) also speaks of nectar making temptation tasteless, through humility and sangat; Q9L answers a yogi-scholar's techniques with love. Q0W (Trilochan) is a cry for embrace when death becomes vivid."
+  }
+ ]
+}

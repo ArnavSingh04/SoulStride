@@ -1,0 +1,136 @@
+{
+ "group": "group.FVR",
+ "read": "Guru Nanak Dev Ji addresses travelling merchants: trade, traders, and take care of your merchandise; buy goods that will stay with you; ahead is a wise Banker who will examine what you bring. The rahao, to “Bhaaee”: speak the Lord’s Name with attention; carry the Lord’s praise as your cargo so the Master sees and is pleased. Stanza 2: without truth as capital how can there be peace? Dealing in counterfeit trade makes mind and body false; caught like a deer in a snare, one cries in pain. Stanza 3: counterfeit coins are not accepted into the treasury, and the false do not receive the vision of the Lord-Guru; the false have no status and no honour, and falsehood succeeds for no one; living by deception one comes and goes having lost honour. Stanza 4: Nanak, instruct the mind to praise through the Guru’s Word; those dyed in the love of the Name carry no burden of doubt; remembering the Lord is the great profit, the Fearless One dwelling in the mind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0022.html",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "FVR.1",
+   "insight": "Buy with your life the goods that will stay with you; a wise assayer will examine what is carried.",
+   "evidence": [
+    "sg.22.96W6",
+    "sg.22.X7PW",
+    "sg.22.ZJWW"
+   ],
+   "misunderstanding": "The best trade is whatever brings immediate profit.",
+   "change": "Ask of a choice whether it will still matter when the trip is over.",
+   "lesson": "siree.23"
+  },
+  {
+   "id": "FVR.2",
+   "insight": "Rahao: carry the Lord’s praise, spoken with attention, as the cargo the Master delights in.",
+   "evidence": [
+    "sg.22.FLB0",
+    "sg.22.8L9E"
+   ],
+   "misunderstanding": "Praise is words said without attention.",
+   "change": "Make a small, attentive practice of praise part of the day’s cargo.",
+   "lesson": "siree.23"
+  },
+  {
+   "id": "FVR.3",
+   "insight": "Counterfeit dealing makes mind and body false and traps one like a snared deer.",
+   "evidence": [
+    "sg.23.YVF5",
+    "sg.23.AFKH",
+    "sg.23.CKSC"
+   ],
+   "misunderstanding": "Falsehood is a free shortcut with no inner cost.",
+   "change": "Notice the trap a small deception sets.",
+   "lesson": "siree.23"
+  },
+  {
+   "id": "FVR.4",
+   "insight": "A counterfeit coin is not accepted, and lineage or status cannot lend honour to deceit.",
+   "evidence": [
+    "sg.23.1G10",
+    "sg.23.SEQX",
+    "sg.23.VM75"
+   ],
+   "misunderstanding": "A good family name or position covers dishonesty.",
+   "change": "Refuse to let reputation or lineage stand in for truth.",
+   "lesson": "siree.23"
+  },
+  {
+   "id": "FVR.5",
+   "insight": "Remembrance is the great profit: those dyed in the Name carry no burden of doubt and hold the Fearless One within.",
+   "evidence": [
+    "sg.23.KSMS",
+    "sg.23.GCRN",
+    "sg.23.3R5B"
+   ],
+   "misunderstanding": "Profit here means material gain.",
+   "change": "Measure a day’s profit by remembrance and lightness.",
+   "lesson": "siree.23"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.22.N1P0",
+   "to": "sg.22.N1P0",
+   "role": "heading",
+   "lesson": "siree.23",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.22.96W6",
+   "to": "sg.22.8L9E",
+   "role": "focus",
+   "lesson": "siree.23",
+   "why": "Merchants choosing goods that will stay with them, the wise Banker ahead, and the rahao naming praise as the cargo."
+  },
+  {
+   "from": "sg.23.YVF5",
+   "to": "sg.23.CKSC",
+   "role": "support",
+   "lesson": "siree.23",
+   "why": "No peace without truth as capital; counterfeit trade traps like a snared deer."
+  },
+  {
+   "from": "sg.23.1G10",
+   "to": "sg.23.VM75",
+   "role": "support",
+   "lesson": "siree.23",
+   "why": "Counterfeit coins refused; lineage cannot honour deceit."
+  },
+  {
+   "from": "sg.23.KSMS",
+   "to": "sg.23.3R5B",
+   "role": "support",
+   "lesson": "siree.23",
+   "why": "Instructing the mind through the Word; no burden of doubt; remembrance as the great profit."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.23",
+   "origins": [
+    "siree.23"
+   ],
+   "focus": [
+    [
+     "sg.22.96W6",
+     "sg.22.X7PW",
+     "sg.22.ZJWW",
+     "sg.22.FLB0",
+     "sg.22.8L9E"
+    ]
+   ],
+   "teaching": "It asks a person to choose what they “buy” with their life by asking what will stay with them when a wise assayer examines it, and to carry praise and truth rather than counterfeit gains that no status can redeem.",
+   "tension": "Quick gains and a respectable name tempt us to trade in what will not hold its value.",
+   "seeds": {
+    "child": "Boy, 9. Your Gurmat-class teacher has started teaching you the vaaja on Saturdays. Your friend offers a whole weekend of gaming at his house instead, every Saturday this month. [Decision · prioritise: the vaaja Saturdays or the gaming weekend]",
+    "teen": "Girl, 16. Two weekend jobs are on offer: one pays well but asks you to tell customers stock is “almost gone” when it isn’t; the other, in a bookshop, pays less. [Decision · act: which job to take]",
+    "young": "Man, 29. You have been offered a promotion that would mean signing off sales figures you know are padded. Your manager says, “Everyone does it.” [Decision · act: sign off or refuse]",
+    "adult": "Woman, 48. Your family is proud of its good name in the community. Your brother asks you to cover up a dodgy property deal to protect that name. [Decision · act: cover for her brother or not]"
+   },
+   "avoid": "Do not turn the merchant imagery into business ethics alone; the cargo is praise and truth. The wise Banker is not a frightening judge. “Khotte jaat na pat” means lineage cannot redeem falsehood, not that any lineage is lower. The snared deer is an image of being trapped by one’s own dealing, not punishment.",
+   "distinctFrom": "CWQ’s second lesson trades in truth amid meeting and parting; 4H1 tests the mind on the touchstone; FVR is about choosing goods that will stay with us and refusing counterfeit gain that status cannot cover. 412 is about falsehood made strong by repetition; FVR about falsehood as a bad trade."
+  }
+ ]
+}

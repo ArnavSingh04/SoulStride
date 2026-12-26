@@ -1,0 +1,94 @@
+{
+ "group": "group.JWV",
+ "read": "First salok before pauri 13 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with salok NRX and pauri DGM (Guru Ram Das Ji). Whoever serves their True Guru makes their life count (sir lekhai laae — human birth made fruitful); removing self-conceit from within, they remain lovingly attuned to the Truth. Those who have not served the True Guru waste their lives in vain. Nanak: He does whatever pleases Him; nothing can be said about it.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "JWV.1",
+   "insight": "A life 'counts' (sir lekhai) not by achievement but by serving the Guru and emptying self-conceit, staying attuned to Truth.",
+   "evidence": [
+    "sg.88.L87Q",
+    "sg.88.KD72"
+   ],
+   "misunderstanding": "That only visible religious service counts, or that a life can be judged wasted by others.",
+   "change": "A person who fears their life is being wasted looks at whether they are serving and letting go of self, not at a productivity score.",
+   "lesson": "siree.JWV"
+  },
+  {
+   "id": "JWV.2",
+   "insight": "The salok ends by refusing verdicts: the One does as He pleases and nothing can be said — no one is in a position to pronounce on another's life.",
+   "evidence": [
+    "sg.88.UW56",
+    "sg.88.ELG4"
+   ],
+   "misunderstanding": "That line 4 lets one label others' lives as wasted.",
+   "change": "Concern about 'wasting life' is turned on oneself gently, never used to judge others.",
+   "lesson": "siree.JWV"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.87.0L91",
+   "to": "sg.87.0L91",
+   "role": "heading",
+   "lesson": "siree.JWV",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.L87Q",
+   "to": "sg.88.KD72",
+   "role": "focus",
+   "lesson": "siree.JWV",
+   "why": "Serving the Guru makes life count; self-conceit removed, attuned to Truth (JWV.1)."
+  },
+  {
+   "from": "sg.88.UW56",
+   "to": "sg.88.ELG4",
+   "role": "support",
+   "lesson": "siree.JWV",
+   "why": "Without service life is wasted — then 'He does as He pleases; nothing can be said' (JWV.2), which keeps the lesson from becoming a verdict."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.JWV",
+   "origins": [
+    "siree.JWV"
+   ],
+   "focus": [
+    [
+     "sg.88.L87Q",
+     "sg.88.KD72"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that a life is made to count by serving the True Guru and emptying self-conceit, not by what it achieves — and then declines to pronounce on anyone, since the One does as He pleases.",
+   "tension": "The fear that one's life is being wasted, measured by productivity, milestones and comparison.",
+   "seeds": {
+    "child": "Your class is making 'my summer' posters. Others went abroad; you spent the holidays helping your dad keep the corner shop open while he was ill, and you're tempted to make something up.",
+    "teen": "Your friends on gap years post about 'not wasting a single day'. You spent the summer helping your mum care for your disabled younger brother and feel you have nothing to show.",
+    "young": "Your productivity app colours 'unproductive' hours red. The Sunday afternoons you spend at the langar show up as red every week.",
+    "adult": "Since your back injury you can no longer work on building sites, and you keep telling your wife you're wasting your life. The sangat asks if you'd sit by the entrance each Sunday and greet people."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "interpret",
+    "young": "let go",
+    "adult": "act"
+   },
+   "avoid": "Do not let line 4 become a verdict that anyone's life is wasted; the salok itself ends 'nothing can be said'. Do not equate 'serving the Guru' only with formal religious roles. Be careful with illness and disability: worth is never measured by capacity.",
+   "distinctFrom": "Read with NRX (the second salok: accepting the Guru's Will is the true jap, tap and sanjam; service is attention) and pauri DGM (Guru Ram Das Ji: repeat Hari's Naam, my mind, with its fruits). JWV asks what makes a life count; NRX says what service is; DGM gives the practice. MGY (pauri 10) and 9ML also speak of serving the Guru, but about stubbornness and self-recognition."
+  }
+ ]
+}

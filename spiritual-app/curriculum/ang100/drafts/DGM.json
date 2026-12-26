@@ -1,0 +1,108 @@
+{
+ "group": "group.DGM",
+ "read": "Pauri 13 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks JWV and NRX. Four lines begin with the same counsel to the mind — 'har har naam japahu man mere', O my mind, repeat Hari's Naam — each naming a fruit: peace forever, day and night; every sin and wrong washed away as it is remembered; poverty, pain and hunger all removed; and through the Gurmukh, love wells up. The last line: on whose face the True One has written destiny from the beginning, Hari has them chant the Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "DGM.1",
+   "insight": "The same counsel is given to the mind again and again — remembrance is a returning, practised day and night, not a single act.",
+   "evidence": [
+    "sg.88.601L",
+    "sg.88.P4AP",
+    "sg.88.GJWH",
+    "sg.88.Y7EU"
+   ],
+   "misunderstanding": "That repetition is mechanical, or that the words work like a spell.",
+   "change": "A person stops expecting one remembrance to change everything and returns to it repeatedly.",
+   "lesson": "siree.DGM"
+  },
+  {
+   "id": "DGM.2",
+   "insight": "Each return names a fruit — peace, wrongs washed away, want and hunger lifted, love through the Guru; one reading takes daalad and bhukh as inner poverty and craving.",
+   "evidence": [
+    "sg.88.601L",
+    "sg.88.P4AP",
+    "sg.88.GJWH",
+    "sg.88.Y7EU"
+   ],
+   "misunderstanding": "A promise that chanting removes material poverty or hunger.",
+   "change": "A person notices the inner hunger that remembrance addresses.",
+   "lesson": "siree.DGM"
+  },
+  {
+   "id": "DGM.3",
+   "insight": "Even the chanting is Hari's doing for those with destiny written by the True One — remembrance is received as gift.",
+   "evidence": [
+    "sg.88.RUDT"
+   ],
+   "misunderstanding": "That people who do not chant are excluded or condemned.",
+   "change": "Gratitude for the ability to remember.",
+   "lesson": "siree.DGM"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.980Z",
+   "to": "sg.88.980Z",
+   "role": "heading",
+   "lesson": "siree.DGM",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.88.601L",
+   "to": "sg.88.Y7EU",
+   "role": "focus",
+   "lesson": "siree.DGM",
+   "why": "The fourfold 'repeat Hari's Naam, my mind' with peace, cleansing, relief of want and love through the Guru (DGM.1, DGM.2)."
+  },
+  {
+   "from": "sg.88.RUDT",
+   "to": "sg.88.RUDT",
+   "role": "support",
+   "lesson": "siree.DGM",
+   "why": "Those with destiny from the True One are made to chant by Hari (DGM.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.DGM",
+   "origins": [
+    "siree.DGM"
+   ],
+   "focus": [
+    [
+     "sg.88.601L",
+     "sg.88.P4AP",
+     "sg.88.GJWH",
+     "sg.88.Y7EU"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji tells his own mind four times over to repeat Hari's Naam, each time naming a different fruit, showing remembrance as a patient returning rather than a single effort — and the returning itself as Hari's gift.",
+   "tension": "Expecting one prayer or one good day to fix things, and growing bored or discouraged when the same practice has to be returned to again and again.",
+   "seeds": {
+    "child": "Your music teacher makes you play the same four bars every lesson. You complain it's boring, and she asks what happened the day you didn't practise them.",
+    "teen": "You tried simran for a week when exams were bad, felt a bit calmer, then stopped once they were over. Now the next exams are coming and you feel silly starting again.",
+    "young": "Every morning you begin your simran, your mind wanders to emails within a minute. You wonder whether to give up since you keep 'failing'.",
+    "adult": "After the factory closed you feel a gnawing hunger of 'not enough', even with food on the table. Your father, who has known real hunger, quietly repeats Waheguru while he waters the plants."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "act",
+    "young": "let go",
+    "adult": "notice"
+   },
+   "avoid": "Do not promise that Naam removes material poverty, pain or hunger; keep 'one reading' of daalad and bhukh as inner want and craving, and never imply that poor or suffering people lack Naam. Do not present repetition as a magical formula. 'Bhaag likhiaa' must not exclude anyone.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks JWV (serving the Guru makes life count) and NRX (accepting the Guru's Will is the real discipline; service is attention): the saloks define the service and the discipline; the pauri gives the repeated practice. 983 (Guru Arjan Dev Ji) counsels the mind with affection; DGM counsels it with steady repetition. The next pauri L10 follows three saloks."
+  }
+ ]
+}

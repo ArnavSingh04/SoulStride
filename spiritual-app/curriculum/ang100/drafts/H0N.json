@@ -1,0 +1,126 @@
+{
+ "group": "group.H0N",
+ "read": "Guru Arjan Dev Ji, Maajh, four stanzas moving from need to release. Stanza 1: pain strikes when He is forgotten; hunger takes hold and one runs about in many directions; remembering the Naam there is always peace — for the one to whom the Merciful gives it. Stanza 2: my True Guru is all-powerful; when I hold Him in my heart all pain departs; anxiety, illness and the pain of haumai are gone — He Himself cherishes me. Stanza 3: like a child I ask for everything; giving and giving, God's treasure never runs short; falling at His feet again and again I plead with the merciful Gopaal. Stanza 4: I am a sacrifice to the perfect True Guru who has cut away all my bonds; giving Naam in the heart He made it pure; Nanak is dyed in the delight of love.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+  "https://www.gurugranthdarpan.net/0099.html"
+ ],
+ "insights": [
+  {
+   "id": "H0N.1",
+   "insight": "Forgetting the One shows itself as pain and a hunger that sends a person running in many directions; remembrance brings ease as a gift.",
+   "evidence": [
+    "sg.98.4N5T",
+    "sg.98.9Y7U",
+    "sg.98.M6YH"
+   ],
+   "misunderstanding": "That every hardship is caused by a person's forgetting, or that remembrance removes all difficulty.",
+   "change": "A person reads their frantic running as hunger for something deeper.",
+   "lesson": "maajh.H0N"
+  },
+  {
+   "id": "H0N.2",
+   "insight": "Like a child, one may ask for everything without shame; the Giver's store never runs short and He enjoys being asked.",
+   "evidence": [
+    "sg.99.8WR8",
+    "sg.99.41C2",
+    "sg.99.B855"
+   ],
+   "misunderstanding": "That asking is greedy or that prayer should only ever be thanks; or that every request will be granted as asked.",
+   "change": "A person brings real needs into prayer openly instead of hiding them.",
+   "lesson": "maajh.H0N"
+  },
+  {
+   "id": "H0N.3",
+   "insight": "Holding the all-powerful Guru in the heart lifts anxiety and the ache of haumai, cuts bonds and makes the heart pure with Naam.",
+   "evidence": [
+    "sg.98.13YS",
+    "sg.99.QSUN",
+    "sg.99.M4RD",
+    "sg.99.HZQM",
+    "sg.99.TYNV",
+    "sg.99.MYVH"
+   ],
+   "misunderstanding": "Reading 'rog gee' as a medical promise.",
+   "change": "Anxiety is brought to the Guru rather than carried alone.",
+   "lesson": "maajh.H0N"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.NY0K",
+   "to": "sg.98.NY0K",
+   "role": "heading",
+   "lesson": "maajh.H0N",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.4N5T",
+   "to": "sg.98.M6YH",
+   "role": "support",
+   "lesson": "maajh.H0N",
+   "why": "Stanza 1: forgetting brings pain and running hunger; Naam brings ease (H0N.1) — the need the child-asking answers."
+  },
+  {
+   "from": "sg.98.13YS",
+   "to": "sg.99.M4RD",
+   "role": "context",
+   "lesson": "maajh.H0N",
+   "why": "Stanza 2: the all-powerful Guru held in the heart lifts anxiety and the pain of haumai (H0N.3)."
+  },
+  {
+   "from": "sg.99.8WR8",
+   "to": "sg.99.B855",
+   "role": "focus",
+   "lesson": "maajh.H0N",
+   "why": "Stanza 3: 'like a child I ask for everything', the store never runs short, pleading again and again (H0N.2)."
+  },
+  {
+   "from": "sg.99.HZQM",
+   "to": "sg.99.MYVH",
+   "role": "support",
+   "lesson": "maajh.H0N",
+   "why": "Stanza 4: sacrifice to the Guru who cut every bond; Naam purifies the heart (H0N.3) — what the asking finally receives."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.H0N",
+   "origins": [
+    "maajh.H0N"
+   ],
+   "focus": [
+    [
+     "sg.99.8WR8",
+     "sg.99.41C2",
+     "sg.99.B855"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji asks the Lord 'like a child asks for everything', trusting a Giver whose store never runs short — inviting a person to stop hiding their real needs, whether out of pride or a sense that asking is greedy, and bring them openly to the One.",
+   "tension": "Shame or pride about needing and asking, and the restless hunger that sends us running everywhere except to the Giver.",
+   "seeds": {
+    "child": "You can't read the long words in the class book and you are pretending to follow along. Your teacher is walking round the room. You could put your hand up or keep pretending.",
+    "teen": "You think prayer should only be thank-you, so you feel greedy asking Waheguru for anything — even for your mum's operation tomorrow to go well.",
+    "young": "You've always been the friend who never needs anything. After your flat falls through you're sleeping in your car rather than ask anyone for a sofa.",
+    "adult": "Working three jobs to keep up the payments, you feel a hunger nothing fills. You haven't stopped to pray for months because it feels like one more thing you'd only be asking for."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "ask",
+    "teen": "interpret",
+    "young": "ask",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not promise that requests will be granted as asked, or that remembrance cures illness or anxiety ('chintaa rog gee' is testimony, not diagnosis or medical advice). Do not imply that hardship is caused by forgetting. Keep 'baarik vaangee' as trust, not entitlement. Where real danger appears (as in the young seed), the lesson should also point to human help.",
+   "distinctFrom": "HRV (Maajh) teaches the shared Father whose store is inexhaustible, against rivalry; H0N is about the child's freedom to ask. NA5 (before) is acceptance of the Will; PM9 (next) is remembrance in pain and in joy. ZK5 cooled the seeker through grace after failed methods; H0N begins with the hunger of forgetting."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "group": "group.AD1",
+  "read": "Guru Nanak Dev Ji, Siree Raag, Mahalla 1, Ghar 4, Angs 24–25 (shabad 30). It follows group.FKC, the unsparing first-person confession before the Creator that rests all hope on the one Name, and precedes group.A4F, the fish who remembers the river only when pain strikes. Stanza 1: there is one awareness (surat) in all beings; none was made without it; as the awareness, so is each one’s path; there is one account (lekha) for coming and going. Rahao: soul, why do you practise cleverness (chaturaaee)? The One gives and takes back without delay. Prof. Sahib Singh reads the giving and taking as the awareness itself, given and withdrawn at will, so pride in one’s cleverness is misplaced; others read it as the One’s giving and taking in general. Stanza 2 turns to the One in intimate address: the beings are Yours and You are theirs; Master, why would You come into anger? Even if You did, You are theirs and they are Yours (Sahib Singh: even when beings grow proud of the understanding You gave, You do not turn on them, because they are Yours). Stanza 3: we (asee) are spoilers of speech who spoil our words, while You weigh within Your gracious glance (nadar); where there is conduct (karni), understanding is full; without conduct it keeps dwindling. Stanza 4: Nanak asks what a giani is like: one who recognises oneself and so understands the One, reflects through the Guru’s grace, and is accepted in the court; numbering 4/30. The movement runs from a shared, given awareness, through the question to the clever soul, into a statement of mutual belonging that even anger cannot break, and ends on plain self-knowledge and conduct rather than clever speech.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+    "https://www.gurugranthdarpan.net/0025.html"
+  ],
+  "insights": [
+    {
+      "id": "AD1.1",
+      "insight": "Rahao: cleverness is the wrong instrument before the One who gives and takes back without delay. Deals, routines kept as insurance and smart excuses try to manage what is not ours to manage; in Sahib Singh’s reading the cleverness itself was given.",
+      "evidence": ["sg.25.ESBH", "sg.25.8TS7"],
+      "misunderstanding": "Waheguru’s favour has to be secured with the right deal, routine or excuse.",
+      "change": "Notice the bargaining, the just-in-case ritual or the clever case, drop it, and ask or come plainly.",
+      "lesson": "siree.30"
+    },
+    {
+      "id": "AD1.2",
+      "insight": "All beings are Yours and You are theirs; the Master is asked why He would be angry, and even if He were, the belonging holds from both sides. The One is not an angry master to be appeased or a threat to be used on others.",
+      "evidence": ["sg.25.NP5N", "sg.25.2HNV", "sg.25.V2KG", "sg.25.YP6L"],
+      "misunderstanding": "Waheguru is easily displeased, so I must earn my way back, keep my distance, or use Waheguru’s anger to keep others in line.",
+      "change": "Come back as one who belongs, without paying first, and stop passing on fear of an angry God.",
+      "lesson": "siree.30"
+    },
+    {
+      "id": "AD1.3",
+      "insight": "One awareness is given to every being, and none was made without it; there is one account for all who come and go. This is the ground of the Rahao: what the clever soul relies on was given.",
+      "evidence": ["sg.24.Q68D", "sg.24.4C98", "sg.25.YQLE"],
+      "misunderstanding": "My cleverness is my own possession, and the account is a threat hanging over me.",
+      "change": "Hold understanding as a gift, and hear the one account as shared, not as surveillance.",
+      "lesson": "siree.30"
+    },
+    {
+      "id": "AD1.4",
+      "insight": "“We” spoil our words: the speaker includes himself, while the One weighs within a gracious glance. Understanding is made full by conduct and dwindles without it.",
+      "evidence": ["sg.25.7PFK", "sg.25.5S6M", "sg.25.VF3M", "sg.25.2YXZ"],
+      "misunderstanding": "A clever explanation or a correction of someone else can stand in for owning my own words.",
+      "change": "Name my own twisted words first, and let what I understand become the next act.",
+      "lesson": "siree.30"
+    },
+    {
+      "id": "AD1.5",
+      "insight": "The giani is the one who recognises oneself and reflects through the Guru’s grace; such wisdom is accepted.",
+      "evidence": ["sg.25.1VVP", "sg.25.EZKJ", "sg.25.44WA", "sg.25.35WZ"],
+      "misunderstanding": "A wise person is simply someone who can spot mistakes in everyone else’s speech.",
+      "change": "Turn the critical eye inward before outward, as the goalkeeper and the father at the school gate do.",
+      "lesson": "siree.30"
+    },
+    {
+      "id": "AD1.6",
+      "insight": "As the awareness, so the path: each being walks by the awareness it has been given.",
+      "evidence": ["sg.25.RAW6"],
+      "misunderstanding": "Sharing awareness means everyone has to follow an identical path.",
+      "change": "Respect that others walk by the awareness they have, without demanding they choose as I do.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.24.X87P", "to": "sg.24.X87P", "role": "heading", "lesson": "siree.30", "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.24.Q68D", "to": "sg.25.YQLE", "role": "support", "lesson": "siree.30", "why": "One given awareness in all beings and one account: read in every stage’s read (the child’s as Waheguru’s gift of noticing and understanding; the account in the young and adult reads) as the ground for the Rahao (what the clever soul relies on was given). “As the awareness, so the path” is read but not tested; see gaps."},
+    {"from": "sg.25.ESBH", "to": "sg.25.YP6L", "role": "focus", "lesson": "siree.30", "why": "The Rahao on cleverness and the One who gives and takes without delay, then the intimate address: You are theirs and they are Yours, why would You be angry, and even then the belonging holds. Every stage’s decisions turn on dropping clever management for belonging."},
+    {"from": "sg.25.7PFK", "to": "sg.25.5S6M", "role": "focus", "lesson": "siree.30", "why": "“We spoil our words; You weigh within Your gracious glance” carries the plain naming the lesson asks for: the child’s plain words to Waheguru, the goalkeeper owning the low shot, the father saying “That was Papa being cross” and joining Ciaran rather than correcting him."},
+    {"from": "sg.25.VF3M", "to": "sg.25.2YXZ", "role": "support", "lesson": "siree.30", "why": "Conduct makes understanding full: supports the next act in each story (going to Aasees, Tuesday’s practice, beginning the Sehaj Paath anyway, sitting in the hall). Kept as support because talk versus practice belongs to siree.27 and neighbouring units."},
+    {"from": "sg.25.1VVP", "to": "sg.25.35WZ", "role": "support", "lesson": "siree.30", "why": "The giani recognises oneself and reflects through the Guru’s grace: named in the teen read and enacted in the teen changing-room item and the adult school-gate recall, where self-recognition comes before correcting others."}
+  ],
+  "gaps": [
+    {"ids": ["sg.25.RAW6"], "why": "“As the awareness, so the path” (and the audit’s preserved misreading that shared awareness means identical paths) is read in place but not tested, to keep one coherent lesson on cleverness and belonging. It could carry an optional study note or a later review item on respecting others’ paths."}
+  ]
+}

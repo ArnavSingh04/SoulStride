@@ -1,0 +1,65 @@
+{
+  "group": "group.4U1",
+  "read": "Siree Raag, Mahalla 1, shabad 20, by Guru Nanak Dev Ji (Angs 21–22). Shabad 19 closed on the Name not being forgotten; this shabad opens on how little forgetting it takes. Stanza 1: if the Beloved is forgotten for even a til (a sesame seed’s worth of time), that is a great sickness in the mind; how can honour be found in the Court if the Lord does not dwell in the mind? Meeting the Guru, peace is found and the fire dies in the virtues (gun maahi: one reading, absorbed in the Lord’s virtues). Rahao: O mind, cherish (saar) the Lord’s virtues day and night; rare in the world are those who do not forget the Name for even an instant (khin pal). Stanza 2: when light merges in the Light and awareness unites with awareness, cruelty (hinsa) and ego (haumai) depart, and no doubt or sorrow remains; the Guru unites the Gurmukh in whose mind the Lord dwells. Stanza 3: if the body is made a bride, the Enjoyer delights in her; do not give love to what is seen to be passing; Gurmukh happy brides delight in the Lord, Husband of the heart’s bed. Stanza 4: put out the four fires and die to them, receiving the Lord’s water as Gurmukh (Sahib Singh glosses the fires as hans, het, lobh and kop, that is cruelty, attachment, greed and anger, the four named together in Guru Nanak’s salok on Ang 147; other readings exist); the lotus within blossoms, brimming with amrit and fully satisfied; Nanak, make the True Guru your friend and, going to the Court, you will find truth. The movement runs from the smallest lapse and its cost, through the call to keep returning day and night, to what remembrance undoes (cruelty and ego, love of the passing, the four fires) and how: through the Guru, made a friend. Shabad 21 continues the fire-and-water image: as water poured on fire puts it out, craving dies in humble service.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+    "https://www.gurugranthdarpan.net/0021.html",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=147"
+  ],
+  "insights": [
+    {
+      "id": "4U1.1",
+      "insight": "Even a sesame seed’s worth of forgetting the Beloved is a great sickness of the mind. In that instant a passing thing or one’s own standing outweighs a person, and cruelty and ego flare together. The instant counts; it is not excused by provocation, tiredness or a joke.",
+      "evidence": ["sg.21.GE98", "sg.21.G2KR", "sg.21.55QS"],
+      "misunderstanding": "A second of cruelty is nothing when I was provoked, tired or only joking.",
+      "change": "Notice the moment a brother, an opponent, a stranger or a pupil became an obstacle, and name what was being fed: the dominoes, the laugh, the road, my standing.",
+      "lesson": "siree.20"
+    },
+    {
+      "id": "4U1.2",
+      "insight": "The rahao speaks to the mind and asks it to cherish the Lord’s virtues day and night. Those who never forget for an instant are rare; that describes an aspiration, not a verdict, and day and night means remembrance carried into the hours where forgetting happens, not one morning slot.",
+      "evidence": ["sg.21.NPLQ", "sg.21.EJ1E"],
+      "misunderstanding": "Rare means people like me should stop trying; or a good morning practice covers the rest of the day.",
+      "change": "Keep returning as often as it takes, without a never-again vow or a zero target, and take a line of Gurbani into the places where heat rises.",
+      "lesson": "siree.20"
+    },
+    {
+      "id": "4U1.3",
+      "insight": "The fire dies in the Lord’s virtues, and the four fires are cooled with the Lord’s water received through the Guru, whom Nanak asks us to make a friend. The way back is turning to those virtues and acting from them, not self-punishment, avoidance or a performance of repentance.",
+      "evidence": ["sg.21.476A", "sg.21.2MG6", "sg.22.2Z9E", "sg.22.BEMC", "sg.22.GNHS"],
+      "misunderstanding": "The fire is put out by punishing myself, keeping away from triggers, or treating paath as a fine paid after each slip.",
+      "change": "Repair plainly with the person hurt, hold one of the One’s virtues beside the moment, and come to the Guru’s word as company rather than as a sentence.",
+      "lesson": "siree.20"
+    },
+    {
+      "id": "4U1.4",
+      "insight": "Do not give love to what is seen to be passing: attachment to the dominoes, the glory of a meme or a teacher’s standing is what the instant of forgetting serves.",
+      "evidence": ["sg.21.QWAE"],
+      "misunderstanding": "Not loving what passes means rejecting family, games or possessions.",
+      "change": "Enjoy and care for what passes without letting it outweigh the person in front of me.",
+      "lesson": "siree.20"
+    },
+    {
+      "id": "4U1.5",
+      "insight": "The body made a bride for the Enjoyer, and the Gurmukh brides who delight in the Lord as Husband of the heart: devotional union imagery that frames remembrance as love rather than vigilance.",
+      "evidence": ["sg.21.V4UP", "sg.21.AYQS"],
+      "misunderstanding": "Bride imagery is about gender roles or marriage advice.",
+      "change": "Hear remembrance as a relationship of love, not only as self-watching.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.21.GJND", "to": "sg.21.GJND", "role": "heading", "lesson": "siree.20", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.21.GE98", "to": "sg.21.EJ1E", "role": "focus", "lesson": "siree.20", "why": "The sesame seed of forgetting as a great sickness, honour in the Court, the fire dying in the virtues, and the rahao on cherishing the virtues day and night with the rare who never forget; every stage’s read and the misconception rest here."},
+    {"from": "sg.21.B5D6", "to": "sg.21.55QS", "role": "focus", "lesson": "siree.20", "why": "Light merging in the Light and cruelty and ego departing together: the teen’s laugh-fed joke and the adult’s wounded standing are taught from this pairing (adult.small names it)."},
+    {"from": "sg.21.2MG6", "to": "sg.21.2MG6", "role": "context", "lesson": "siree.20", "why": "The Guru uniting the Gurmukh in whose mind the Lord dwells completes stanza 2; it supports the Guru’s role in the remedy but is not read out in the stories."},
+    {"from": "sg.21.V4UP", "to": "sg.21.V4UP", "role": "context", "lesson": "siree.20", "why": "The body as bride for the Enjoyer is read in the movement and map only; see gap 4U1.5."},
+    {"from": "sg.21.QWAE", "to": "sg.21.QWAE", "role": "support", "lesson": "siree.20", "why": "Not giving love to what is visibly passing is read in the adult read and enacted in the child (all she could see was the dominoes) and teen (the meme’s glory) stories."},
+    {"from": "sg.21.AYQS", "to": "sg.21.AYQS", "role": "context", "lesson": "siree.20", "why": "Gurmukh brides delighting in the Lord closes the bride stanza; read in place, not taught; see gap 4U1.5."},
+    {"from": "sg.22.2Z9E", "to": "sg.22.GNHS", "role": "focus", "lesson": "siree.20", "why": "The four fires (one reading: cruelty, attachment, greed, anger) cooled by the Lord’s water through the Guru, the lotus opening, and Nanak’s call to make the True Guru a friend; the adult recall contrasts paath as company with paath as punishment."}
+  ],
+  "gaps": [
+    {"ids": ["sg.21.V4UP", "sg.21.AYQS"], "why": "The bride stanza’s union imagery would need its own devotional frame and would be thinned by stories about a flash of cruelty; it is read in the movement and left for the Siree Raag bride shabads, where it is the centre. Its middle line (sg.21.QWAE) is taught as support."}
+  ]
+}

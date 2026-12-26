@@ -1,0 +1,143 @@
+{
+ "group": "group.KEC",
+ "read": "Guru Arjan Dev Ji begins: dear soul, meditate on Him who is King over the heads of kings; set your hope on the One in whom everyone trusts; give up all cleverness and fall at the Guru’s feet. The rahao: my mind, chant the Name with peace and natural ease; all day and night meditate on God and always sing the virtues of the Lord of the universe. Stanza 2: mind, take the shelter of the One, none is as great as He; remembering Him there is great peace and pain and suffering do not touch at all; forever serve God, the true Master. Stanza 3: in holy company one becomes pure and death’s noose is cut; offer your prayer before Him, the Giver of peace, the Destroyer of fear; when the Merciful shows mercy, one’s affairs are resolved. Stanza 4: He is praised as the greatest of the great, His place the highest of the high; He is beyond colour and mark, and I cannot tell His worth; show mercy to Nanak, God, and give him Your true Name.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+  "https://www.gurugranthdarpan.net/0044.html"
+ ],
+ "insights": [
+  {
+   "id": "KEC.1",
+   "insight": "Offer your ardaas before the Giver of peace, the Destroyer of fear; it is His mercy that resolves one’s affairs.",
+   "evidence": [
+    "sg.44.3RJT",
+    "sg.44.XFBK",
+    "sg.44.BNXA"
+   ],
+   "misunderstanding": "Ardaas must be in perfect formal words, or it works like a transaction.",
+   "change": "Bring one’s real fear to ardaas in one’s own words.",
+   "lesson": "siree.77"
+  },
+  {
+   "id": "KEC.2",
+   "insight": "Rahao: chant the Name with peace and natural ease, day and night; remembrance is not strain.",
+   "evidence": [
+    "sg.44.DR1U",
+    "sg.44.GZRK"
+   ],
+   "misunderstanding": "Remembrance must be forced and effortful to count.",
+   "change": "Remember with ease through the day.",
+   "lesson": "siree.77"
+  },
+  {
+   "id": "KEC.3",
+   "insight": "Hope in the One everyone trusts; give up cleverness and fall at the Guru’s feet.",
+   "evidence": [
+    "sg.44.HL3U",
+    "sg.44.1HHR",
+    "sg.44.4RTU"
+   ],
+   "misunderstanding": "Cleverness is the safest refuge.",
+   "change": "Set down a clever plan and bring it to the Guru.",
+   "lesson": "siree.77"
+  },
+  {
+   "id": "KEC.4",
+   "insight": "Take shelter in the One beyond comparison; remembering Him brings great peace.",
+   "evidence": [
+    "sg.44.JQEL",
+    "sg.44.QH61",
+    "sg.44.971N"
+   ],
+   "misunderstanding": "Remembrance guarantees no pain at all.",
+   "change": "Seek shelter, not guarantees.",
+   "lesson": "siree.77"
+  },
+  {
+   "id": "KEC.5",
+   "insight": "The One is beyond colour and mark and beyond price, yet still praised and asked for the Name.",
+   "evidence": [
+    "sg.44.2XV4",
+    "sg.44.1V3U",
+    "sg.44.5YNM"
+   ],
+   "misunderstanding": "If words fall short, there is nothing left to say.",
+   "change": "Keep praising and asking though words fall short.",
+   "lesson": "siree.77"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.44.ABZP",
+   "to": "sg.44.ABZP",
+   "role": "heading",
+   "lesson": "siree.77",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.44.HL3U",
+   "to": "sg.44.4RTU",
+   "role": "support",
+   "lesson": "siree.77",
+   "why": "The King over kings; hope in the One all trust; cleverness given up at the Guru’s feet."
+  },
+  {
+   "from": "sg.44.DR1U",
+   "to": "sg.44.GZRK",
+   "role": "focus",
+   "lesson": "siree.77",
+   "why": "Rahao: chant the Name with peace and natural ease; sing His virtues day and night."
+  },
+  {
+   "from": "sg.44.JQEL",
+   "to": "sg.44.971N",
+   "role": "support",
+   "lesson": "siree.77",
+   "why": "Shelter in the incomparable One; peace in remembrance; constant service."
+  },
+  {
+   "from": "sg.44.3RJT",
+   "to": "sg.44.BNXA",
+   "role": "focus",
+   "lesson": "siree.77",
+   "why": "Holy company cuts death’s noose; offer ardaas before the Giver of peace and Destroyer of fear; mercy resolves affairs."
+  },
+  {
+   "from": "sg.44.2XV4",
+   "to": "sg.44.5YNM",
+   "role": "support",
+   "lesson": "siree.77",
+   "why": "Beyond colour, mark and price; Nanak asks for the true Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.77",
+   "origins": [
+    "siree.77"
+   ],
+   "focus": [
+    [
+     "sg.44.DR1U",
+     "sg.44.GZRK"
+    ],
+    [
+     "sg.44.3RJT",
+     "sg.44.XFBK",
+     "sg.44.BNXA"
+    ]
+   ],
+   "teaching": "It asks a person to bring their real fears in ardaas to the One who is Giver of peace and Destroyer of fear, remembering with ease rather than strain, and trusting mercy rather than cleverness to set their affairs right.",
+   "tension": "We carry fears alone or wrap prayer in formal words and clever plans, instead of simply bringing them to the One.",
+   "seeds": {
+    "child": "Girl, 7. Before your first sleepover you feel scared and don’t want to tell anyone. Your mum says you can tell Waheguru anything, in your own words. [Decision · act: what she says in her ardaas]",
+    "teen": "Boy, 14. You think ardaas must be in perfect formal words, so you have never prayed about the boys who corner you after PE. [Decision · act: bring it to ardaas tonight, and tell someone]",
+    "young": "Woman, 23. Every big decision, a job offer, a move, becomes a clever scheme in your notes app. You have never simply brought one to ardaas. [Decision · prioritise: ardaas before the spreadsheet]",
+    "adult": "Man, 59. For years you have led formal ardaas at the gurdwara for others, but you have never stood before the One with your own fear about your daughter’s struggles. [Decision · act: make his own ardaas]"
+   },
+   "avoid": "Do not present ardaas as a transaction that guarantees outcomes, or promise freedom from pain. In the teen seed, bringing fear to ardaas must sit alongside telling a trusted adult: never suggest prayer instead of safeguarding. “Jam kee faas” is imagery, not threat. Keep “keemat keh na sakaau” as wonder, not futility.",
+   "distinctFrom": "9VE and AD1 address praise beyond measure and fear of an angry God; KEC centres on bringing one’s fear in ardaas to the Destroyer of fear, and remembering with ease. X5N gathers hopes into one; KEC brings fears into prayer. 54A addresses fear of judgement."
+  }
+ ]
+}

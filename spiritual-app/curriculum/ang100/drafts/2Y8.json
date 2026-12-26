@@ -1,0 +1,92 @@
+{
+ "group": "group.2Y8",
+ "read": "First salok before pauri 18 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Whoever walks in harmony with the True Guru's will receives the greatest glory; the sublime Naam of Hari dwells in the mind and no one can erase it. Those on whom He bestows grace receive it as His gift. Nanak: all causation is in the Creator's control; only a rare Gurmukh understands this. Linked with NVB and pauri 655.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "2Y8.1",
+   "insight": "The glory of walking in the Guru's will is Naam dwelling in the mind — an honour no one can erase, unlike titles and praise that others can take away.",
+   "evidence": [
+    "sg.90.LJQ9",
+    "sg.90.S5VR"
+   ],
+   "misunderstanding": "That following the Guru brings worldly fame.",
+   "change": "A person rests less on honours that can be revoked and more on what dwells within.",
+   "lesson": "siree.2Y8"
+  },
+  {
+   "id": "2Y8.2",
+   "insight": "It comes by grace, and all causes are in the Creator's hands; the Gurmukh understands this rather than claiming credit.",
+   "evidence": [
+    "sg.90.F4SR",
+    "sg.90.KBUA"
+   ],
+   "misunderstanding": "Fatalism, or concluding that those without it are unwanted.",
+   "change": "Gratitude replaces both pride and despair about one's spiritual state.",
+   "lesson": "siree.2Y8"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.57DM",
+   "to": "sg.90.57DM",
+   "role": "heading",
+   "lesson": "siree.2Y8",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.90.LJQ9",
+   "to": "sg.90.S5VR",
+   "role": "focus",
+   "lesson": "siree.2Y8",
+   "why": "Walking in the Guru's will brings the greatest glory: Naam in the mind that no one can erase (2Y8.1)."
+  },
+  {
+   "from": "sg.90.F4SR",
+   "to": "sg.90.KBUA",
+   "role": "support",
+   "lesson": "siree.2Y8",
+   "why": "Received by grace; all causation in the Creator's control, understood by the Gurmukh (2Y8.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.2Y8",
+   "origins": [
+    "siree.2Y8"
+   ],
+   "focus": [
+    [
+     "sg.90.LJQ9",
+     "sg.90.S5VR"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says the real glory of walking in the Guru's will is Naam dwelling in the mind, which no one can erase — inviting a person to loosen their grip on honours that others can give and take away.",
+   "tension": "Building one's sense of worth on recognition that someone else controls and can remove at any moment.",
+   "seeds": {
+    "child": "Your name was on the 'star reader' board all month. This morning it has been wiped off for someone else, and you don't want to read at all now.",
+    "teen": "Your dance video went viral, then a copyright claim took it down overnight. All the comments that made you feel special are gone.",
+    "young": "Your research group's website listed you as 'lead author'. After a reshuffle your name has moved to the bottom, and you keep refreshing the page.",
+    "adult": "After a merger your 'head of department' title is quietly removed from the company website, though your work hasn't changed."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "let go",
+    "young": "stop",
+    "adult": "interpret"
+   },
+   "avoid": "Do not promise fame, reward or protection from loss for following the Guru. Do not make 'kirapaa' and 'karate vas' fatalistic or a judgment on who lacks grace. Do not dismiss legitimate recognition; the point is where worth rests.",
+   "distinctFrom": "Read with NVB (Maya as the Master's servant for those who remember) and pauri 655 (Guru Ram Das Ji: the devotees trust the all-knowing, just Lord — why be anxious?). 2Y8 locates honour in Naam that cannot be erased; the pauri removes anxiety because the Knower is just. Q2S (pauri 17) praised the honour of the dishonoured; 2Y8 asks what honour lasts."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "group": "group.MHK",
+  "read": "Siree Raag, Mahalla 1, Ghar 3, shabad 27 (Ang 24), by Guru Nanak Dev Ji. It follows shabad 26 (group VYY), which draws the body as a field in the idiom of Hindu practice, and precedes shabad 28 (group QD9), addressed to the mullah and the qazi. Here the farm is drawn again in the idiom of Islam. Stanza 1: make good conduct (amal) the soil, the Word the seed, and give it the water of truth daily; become such a farmer and grow faith (eemaan); fool, this is how heaven and hell (bhisat, dojak) are understood. Rahao: do not think the Husband Lord (seh) is attained by talk (galee); in pride of wealth and the glory of beauty a life is wasted in this way. Stanza 2: the body’s faults are mud and this mind is a frog that has not at all known the worth of the lotus; the bumblebee, a teacher, speaks its lesson daily, but how can it understand unless it is made to understand? Stanza 3: speaking and hearing are a song on the wind while this mind is dyed in maya; the Master’s glance of grace rests on those, pleasing to His heart, who have meditated on the One single-mindedly. Stanza 4: you keep the thirty fasts and the five prayers as companions; the rest of the line (“naau saitaan mat katt jaaee”) is read in more than one way: one reading, that they are kept so that one is not called wicked (Sahib Singh’s line of reading); another, that ‘Satan’, the evil within, can still undo them. Nanak says one must take the road, so why gather wealth and property? The movement runs from the farm (conduct, Word, truth, grown faith), through the pause on talk and pride, to the frog beside the lotus and the bee whose daily teaching is not understood unless understanding is given, to talk as wind and grace on undivided remembrance, and ends on observance and hoarding set against the road one must walk.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+    "https://www.gurugranthdarpan.net/0024.html"
+  ],
+  "insights": [
+    {
+      "id": "MHK.1",
+      "insight": "Rahao: the Beloved is not attained by talk, and the same pause sets talk beside pride in wealth and the glory of beauty as ways a life is wasted.",
+      "evidence": ["sg.24.V8G6", "sg.24.APFB"],
+      "misunderstanding": "Speaking well about the Word, or being admired for it, is the same as having reached what it speaks of.",
+      "change": "Stop treating fluent talk, titles or admiration as arrival; let display and pride go.",
+      "lesson": "siree.27"
+    },
+    {
+      "id": "MHK.2",
+      "insight": "The frog lives in the mud right beside the lotus and never knows its worth, though the bee teaches there daily; “this mind” is the frog, and understanding comes when it is given, not by repetition or by being told.",
+      "evidence": ["sg.24.4D0D", "sg.24.H434"],
+      "misunderstanding": "Hearing a teaching every day, or living close to it, proves it has been understood; and the frog is someone else.",
+      "change": "Turn the image on my own mind first, admit what I do not understand, and stop trying to push understanding into others.",
+      "lesson": "siree.27"
+    },
+    {
+      "id": "MHK.3",
+      "insight": "Speaking and hearing pass like wind while the mind is dyed in maya; the Master’s grace rests on those who remember the One single-mindedly.",
+      "evidence": ["sg.24.6EK5", "sg.24.Y6PF"],
+      "misunderstanding": "Listening and speaking are worthless, or attention can be divided without loss.",
+      "change": "Give the Word undivided attention instead of a background place.",
+      "lesson": "siree.27"
+    },
+    {
+      "id": "MHK.4",
+      "insight": "Conduct is the soil, the Word the seed and truth the daily water: faith is grown like a crop, and through it heaven and hell are understood.",
+      "evidence": ["sg.24.SGZF", "sg.24.CTTA"],
+      "misunderstanding": "Heaven and hell are threats or rewards that motivate behaviour.",
+      "change": "Let one act of conduct carry what I say, daily, rather than relying on words.",
+      "lesson": "siree.27"
+    },
+    {
+      "id": "MHK.5",
+      "insight": "Observance kept as companions does not by itself make a person what the observance points to (line 10 read in more than one way); since one must take the road, gathering wealth is pointless.",
+      "evidence": ["sg.24.GAW0", "sg.24.ZSTQ"],
+      "misunderstanding": "Fasting and prayer are being mocked.",
+      "change": "Let observance and conduct match, and hold wealth lightly.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.24.07U9", "to": "sg.24.07U9", "role": "heading", "lesson": "siree.27", "why": "Siree Raag, Mahalla 1, Ghar 3 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.24.SGZF", "to": "sg.24.CTTA", "role": "support", "lesson": "siree.27", "why": "The farm in Islamic idiom (conduct as soil, Word as seed, truth as daily water, faith grown) is read in every stage and carries the teen’s kindness that needs ground to grow in."},
+    {"from": "sg.24.V8G6", "to": "sg.24.Y6PF", "role": "focus", "lesson": "siree.27", "why": "Excerpted: the rahao on talk and pride in wealth and looks, the frog beside the lotus deaf to the bee’s daily teaching unless made to understand, and talk as wind with grace on undivided remembrance. The four stories enact them: the girl who can say Japji but not its meaning, the boy whose Kindness Week video goes round school while he shuts out his sister, the young man who calls his father’s evening Rehras parroting, and the host whose mind is on her new room."},
+    {"from": "sg.24.GAW0", "to": "sg.24.ZSTQ", "role": "context", "lesson": "siree.27", "why": "Thirty fasts and five prayers with the contested “naau saitaan” line, named with two readings in the adult read only and not tested; Nanak’s closing on the road and gathered wealth is read in place."}
+  ],
+  "gaps": [
+    {
+      "ids": ["sg.24.GAW0", "sg.24.ZSTQ"],
+      "why": "Insight MHK.5 is read in place in the adult read but not taught through a story or decision. Line 10 is read in more than one way and should not carry a scored item, and a story about another tradition’s fasts and prayers would risk mocking them; the next shabad (group QD9, siree.28) takes up religious observance and titles directly. The closing question about gathered wealth is touched only through the rahao’s pride of wealth in the adult story."
+    }
+  ]
+}

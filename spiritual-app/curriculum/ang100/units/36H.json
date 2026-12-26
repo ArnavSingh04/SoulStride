@@ -1,0 +1,58 @@
+{
+ "group": "group.36H",
+ "read": "Siree Raag shabad 17 of Guru Nanak Dev Ji (Ang 20), between shabad 16 (keep me as You will; remember You with every breath; mind and body are Yours) and shabad 18 (no anxiety about dying, no clinging hope of living). Guru Nanak speaks tenderly to his own mind: listen, my mind, my beloved friend, this is the time to meet. While youth and breath remain, this body is for that (one reading: give this body to Him); without virtues it is of no use and collapses into a heap of dust. The rahao: my mind, take the profit and go home; praising the Name through the Guru puts out the fire of ego. Stanza 2: hearing and hearing we string words together, reading and writing we carry a load; craving swells day and night with the sickness of ego; the carefree One cannot be weighed, and that worth is understood through the Guru's teaching. Stanza 3: I might devise a hundred thousand clever schemes and form loving ties with a hundred thousand people, yet without the company of the holy there is no satisfaction and without the Name only pain; dear soul, remembering the One sets one free, and through the Guru one recognises oneself. Stanza 4: I sold body and mind to the Guru and gave my head as well; I searched the three worlds, and seeking through the Guru I found (or was filled with joy); the True Guru united me, and Nanak finds that Lord right with him.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.gurugranthdarpan.net/0020.html"
+ ],
+ "insights": [
+  {
+   "id": "36H.1",
+   "insight": "The mind is addressed as a beloved friend: listen, this is the time to meet, while youth and breath last. The urgency is tender, not a threat, and the crumbling body is contemplative.",
+   "evidence": ["sg.20.UVWG", "sg.20.0RCT", "sg.20.5MTM"],
+   "misunderstanding": "Spiritual urgency means being harsh with oneself, or deciding it is already too late.",
+   "change": "Speak to one's own mind kindly and still say “now”, taking one step in the time already given.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.2",
+   "insight": "Rahao: the profit to take home is praise of the Name through the Guru, which puts out the fire of ego.",
+   "evidence": ["sg.20.SLWR", "sg.20.LDFU"],
+   "misunderstanding": "The profit is something to show: a collection, a count, a career gain or a feeling.",
+   "change": "Ask what one is actually bringing home from the day.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.3",
+   "insight": "Heard words, reading and writing can pile up like a load while craving swells; the unweighable One's worth is understood through the Guru's teaching, not by gathering more.",
+   "evidence": ["sg.20.UV1E", "sg.20.DSD3", "sg.20.5XDG"],
+   "misunderstanding": "Enough information will satisfy the mind and make one ready to begin; or study itself is worthless.",
+   "change": "Sit with one line before gathering more, and let study serve the meeting.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.4",
+   "insight": "A hundred thousand clever schemes and loving ties do not satisfy without the company of the holy and the Name; remembrance frees, and through the Guru one recognises oneself.",
+   "evidence": ["sg.20.0BRG", "sg.20.AVDM", "sg.20.QQFP"],
+   "misunderstanding": "More contacts or cleverer plans will finally satisfy; or friendship and cleverness are bad.",
+   "change": "Keep friendships and work, and give real time to company that turns one towards the Name.",
+   "lesson": "siree.17"
+  },
+  {
+   "id": "36H.5",
+   "insight": "Giving oneself wholly to the Guru's way ends the search across three worlds: through the Guru the One is found right with us.",
+   "evidence": ["sg.20.VJ83", "sg.20.YFYP", "sg.20.214J"],
+   "misunderstanding": "The One must be met far away, at a special place or after a long search; or giving oneself to the Guru means obeying a person.",
+   "change": "Begin where one is; welcome pilgrimage and company without making the beginning wait for them.",
+   "lesson": "siree.17"
+  }
+ ],
+ "lines": [
+  {"from": "sg.20.Q40H", "to": "sg.20.Q40H", "role": "heading", "lesson": "siree.17", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+  {"from": "sg.20.UVWG", "to": "sg.20.LDFU", "role": "focus", "lesson": "siree.17", "why": "The mind addressed as a beloved friend, “this is the time” while breath lasts, and the rahao on taking the real profit home; the tender “now” every stage tests."},
+  {"from": "sg.20.UV1E", "to": "sg.20.5XDG", "role": "support", "lesson": "siree.17", "why": "Heard and read material piling up like a load while craving swells; carries the teen's 437 saved posts and the adult's course and translation, without belittling study."},
+  {"from": "sg.20.0BRG", "to": "sg.20.QQFP", "role": "support", "lesson": "siree.17", "why": "A hundred thousand schemes and ties unsatisfying without holy company and the Name; carries the young adult's 1,400 contacts and the langar seva, and the brother recall."},
+  {"from": "sg.20.VJ83", "to": "sg.20.214J", "role": "focus", "lesson": "siree.17", "why": "Body, mind and head given to the Guru's way; the search across three worlds ends with the One right here; anchors the camp tent, the kitchen table and the sister's Amritsar invitation."}
+ ],
+ "gaps": []
+}

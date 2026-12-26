@@ -1,0 +1,60 @@
+{
+  "group": "group.32L",
+  "read": "Shabad 39 of Siree Raag, by Guru Amar Das Ji (Angs 28–29), between shabad 38 (honour comes to those who remember the Name with one mind through the Guru) and shabad 40 (the Name, an ocean of peace; the world in pain through love of another). Stanza 1 speaks in trade: for the Lord’s devotees the Lord’s wealth is their capital, and they trade after asking the Guru; they praise the Name forever, the Name being their merchandise and support; the perfect Guru has fixed the Name within, and the devotees’ store is inexhaustible. The rahao turns to the listener: brother, reason with this mind; mind, why are you lazy? As Gurmukh, remember the Name. Stanza 2: devotion is love of the Lord, if one reflects as Gurmukh; through pretence there is no devotion, and double-minded or two-faced speech brings ruin; the one with discernment within, though mixed in, does not blend (one reading: placed among pretenders, does not become one of them). Stanza 3: the Lord’s servant keeps the Lord in the heart, places mind and body before Him and kills ego within; blessed and accepted is that Gurmukh, who never comes away defeated. Stanza 4 ends in grace: He is found through grace and not without it; the 8.4 million forms long for Him; whom He unites meets Him; Nanak, the Gurmukh has found the Lord and is ever absorbed in the Name.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=28",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=29",
+    "https://www.gurugranthdarpan.net/0028.html",
+    "https://www.gurugranthdarpan.net/0029.html"
+  ],
+  "insights": [
+    {
+      "id": "32L.1",
+      "insight": "Rahao: the store is already full and given by the Guru; what is lacking is a lazy mind, and the Guru’s way is to reason with one’s own mind, in a brother’s voice, and turn to the Name.",
+      "evidence": ["sg.28.9HZU", "sg.28.6ZZ0", "sg.28.V62H"],
+      "misunderstanding": "Since it is always there, I can turn to it later.",
+      "change": "Hear the “it’s always there” that keeps becoming “not now”, reason kindly with one’s own mind, and take the step that is already open.",
+      "lesson": "siree.39"
+    },
+    {
+      "id": "32L.2",
+      "insight": "Devotion is love of the Lord, found by reflecting through the Guru; pretence does not make devotion, and double-minded, two-faced speech ruins it.",
+      "evidence": ["sg.28.C3CE", "sg.28.H3Q9"],
+      "misunderstanding": "Looking and sounding devout, or telling each crowd what it wants to hear, will do for now.",
+      "change": "Drop the show and the double answers; let what is said in every room match what happened.",
+      "lesson": "siree.39"
+    },
+    {
+      "id": "32L.3",
+      "insight": "The person with discernment within does not blend in, even when mixed with others (one reading: even when placed among pretenders).",
+      "evidence": ["sg.28.5APL"],
+      "misunderstanding": "Either I go along with the people around me, or I must cut myself off from them to stay serious.",
+      "change": "Stay among friends, classmates, workmates or sangat without taking on their habit, and without lecturing or withdrawing.",
+      "lesson": "siree.39"
+    },
+    {
+      "id": "32L.4",
+      "insight": "For the devotees the Lord’s wealth is capital, traded under the Guru’s guidance; the Name is both goods and support, and the store the perfect Guru has fixed within is inexhaustible.",
+      "evidence": ["sg.28.8SET", "sg.28.9PY9", "sg.28.9HZU"],
+      "misunderstanding": "Spiritual wealth is scarce, so I must wait until I have prepared or earned enough to draw on it.",
+      "change": "Draw on what has already been given instead of waiting to be ready: the Waheguru bit this Sunday, the evening kirtan two streets away, the morning call, the gutka within arm’s reach.",
+      "lesson": "siree.39"
+    },
+    {
+      "id": "32L.5",
+      "insight": "The Lord’s servant keeps Him in the heart, offers mind and body and kills ego, and never comes away defeated; yet the finding is by grace, which countless beings long for, and the Gurmukh is absorbed in the Name.",
+      "evidence": ["sg.28.9J7K", "sg.28.P2TS", "sg.28.KTCK", "sg.28.S2R1", "sg.29.5EKW", "sg.29.YAGD"],
+      "misunderstanding": "Being the Lord’s servant is a title one holds, or union is earned by effort alone.",
+      "change": "Offer attention without keeping score, and hold effort and grace together rather than choosing fatalism or self-reliance.",
+      "lesson": "siree.39"
+    }
+  ],
+  "lines": [
+    {"from": "sg.28.YSLY", "to": "sg.28.YSLY", "role": "heading", "lesson": "siree.39", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+    {"from": "sg.28.8SET", "to": "sg.28.9PY9", "role": "support", "lesson": "siree.39", "why": "The trade picture: the Lord’s wealth as capital, trading after asking the Guru, the Name as goods and support; every read retells it as the premise of the rahao."},
+    {"from": "sg.28.9HZU", "to": "sg.28.5APL", "role": "focus", "lesson": "siree.39", "why": "The inexhaustible store, then the rahao’s question to the lazy mind, then devotion as love rather than pretence or double talk, and discernment that does not blend into the crowd: the excerpt every story enacts."},
+    {"from": "sg.28.9J7K", "to": "sg.28.KTCK", "role": "support", "lesson": "siree.39", "why": "The servant who holds the Lord in the heart, offers mind and body and kills ego; taught in the teen, young and adult reads without giving any character a spiritual status; the adult driver’s “Bhai ji” is the depot’s nickname, not a verdict."},
+    {"from": "sg.28.S2R1", "to": "sg.29.YAGD", "role": "support", "lesson": "siree.39", "why": "Grace: found by grace and not without it, countless long for it, the Gurmukh absorbed in the Name; every read ends here so the call against laziness is not read as earning union."}
+  ],
+  "gaps": []
+}

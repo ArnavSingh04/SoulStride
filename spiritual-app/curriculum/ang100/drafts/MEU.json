@@ -1,0 +1,100 @@
+{
+ "group": "group.MEU",
+ "read": "First salok before pauri 4 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji), using Islamic devotional terms (bandaa, sareeat, sijadaa, makhasood). Having made creation, He dwells in it; one who reflects on the time given becomes a true servant (bandaa). Creation is His power, its worth cannot be estimated; even if its worth were known, it could not be told. People deliberate on religious law (sareeat), but without understanding how can they cross over? Make sincere faith your prostration (sijadaa) and the mind your goal (makhasood); wherever I look, there He is present. Linked with Guru Amar Das Ji's salok FVL and Guru Ram Das Ji's pauri H54.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "MEU.1",
+   "insight": "Discussing religious law without understanding does not carry anyone across; the true prostration is faith and the true aim is the mind itself.",
+   "evidence": [
+    "sg.84.VYKL",
+    "sg.84.R590",
+    "sg.84.3J45"
+   ],
+   "misunderstanding": "That the salok rejects discipline, Islamic practice or any code of conduct.",
+   "change": "A person shifts from arguing over the correct form to asking whether their practice is changing their mind.",
+   "lesson": "siree.MEU"
+  },
+  {
+   "id": "MEU.2",
+   "insight": "The Creator dwells in creation, whose worth is beyond telling; reflecting on one's given time makes a true servant, and the One is present wherever one looks.",
+   "evidence": [
+    "sg.83.5GWH",
+    "sg.84.GAZ4",
+    "sg.84.4FS0",
+    "sg.84.02GN",
+    "sg.84.WNKQ"
+   ],
+   "misunderstanding": "Pantheism that erases the Creator, or that the line is only nature appreciation.",
+   "change": "Ordinary sights become reminders of the indwelling One.",
+   "lesson": "siree.MEU"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.BRWU",
+   "to": "sg.83.BRWU",
+   "role": "heading",
+   "lesson": "siree.MEU",
+   "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.83.5GWH",
+   "to": "sg.84.02GN",
+   "role": "support",
+   "lesson": "siree.MEU",
+   "why": "The Creator dwelling in creation, the true servant who reflects on his time, worth beyond telling (MEU.2) — the ground for the focus."
+  },
+  {
+   "from": "sg.84.VYKL",
+   "to": "sg.84.WNKQ",
+   "role": "focus",
+   "lesson": "siree.MEU",
+   "why": "Law discussed without understanding cannot carry across; faith as prostration, the mind as goal; the One present wherever one looks (MEU.1)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.MEU",
+   "origins": [
+    "siree.MEU"
+   ],
+   "focus": [
+    [
+     "sg.84.VYKL",
+     "sg.84.R590",
+     "sg.84.3J45",
+     "sg.84.WNKQ"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji, speaking in the language of the mosque, says that debating religious law without understanding carries no one across: let faith be the prostration and the mind itself the goal, and the One is found wherever one looks.",
+   "tension": "Turning religion into arguments about correct form, rules and who is doing it right, while one's own mind stays unchanged.",
+   "seeds": {
+    "child": "Your Muslim friend and you argue at lunch about whose way of praying is the proper one, until you both get cross. Afterwards you wonder what either of you was actually praying for.",
+    "teen": "In an online thread about the 'correct' way to tie a dastaar you have posted ten angry replies tonight. Your own morning practice has been skipped all week.",
+    "young": "Your new colleague keeps every rule of his tradition carefully and talks about it at lunch; you catch yourself quietly scoring which of you is more devout.",
+    "adult": "At the Akhand Paath you arranged for your new home, you spend the whole bhog checking that every step is done in exactly the right order — and realise you haven't heard a word of the hukamnama."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "stop",
+    "young": "stop",
+    "adult": "notice"
+   },
+   "avoid": "Do not present the salok as dismissing Islam, Sharia, Rehat Maryada or disciplined practice; it asks for understanding and faith within practice. Do not set Sikhi against another religion. Keep 'makhasood' (the mind as the goal) as inner transformation, not self-absorption.",
+   "distinctFrom": "Read with FVL (Guru Amar Das Ji: closeness to the Guru is not distance but a mind kept present) and pauri H54 (Guru Ram Das Ji: the One pervades every land and every scripture): MEU moves from law to understanding, FVL from physical nearness to presence of mind, and H54 widens the view to the One in all. VEE rejects caste-pride; MEU rejects arguing about form without understanding."
+  }
+ ]
+}

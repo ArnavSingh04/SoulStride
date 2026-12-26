@@ -1,0 +1,125 @@
+{
+ "group": "group.UN2",
+ "read": "Guru Nanak Dev Ji gives instructions for a different kind of writing: burn worldly attachment and grind it into ink, make the intellect fine paper, love the pen and consciousness the scribe; ask the Guru and write with reflection; write the Name, write praise, write that the One has no end or limit. The rahao, addressed to “Baabaa”: learn to write this account, so that where an account is asked for, it carries the true insignia. Stanza 2: there honour, lasting joy and delight are given; those with the true Name in mind go forth with the mark on their brow; it comes by grace, not by empty talk. Stanza 3: some come and some go, some are given the names of commanders, some are born beggars and some hold great courts; going onward one sees that without the Name all is useless. Stanza 4: in awe of You the body wears away; I have seen those called sultans and khans become dust; Nanak, when we rise to leave, all false attachments break.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16",
+  "https://www.gurugranthdarpan.net/0016.html"
+ ],
+ "insights": [
+  {
+   "id": "UN2.1",
+   "insight": "The writing kit is inward: attachment burnt into ink, understanding as paper, love as pen, attention as scribe, guided by asking the Guru. What binds us becomes the very material for praise.",
+   "evidence": [
+    "sg.16.5QNH",
+    "sg.16.770T",
+    "sg.16.B32B"
+   ],
+   "misunderstanding": "This is advice about literal calligraphy, journaling technique or copying out scripture.",
+   "change": "Turn a strong attachment into something to bring to remembrance rather than something to feed.",
+   "lesson": "siree.6"
+  },
+  {
+   "id": "UN2.2",
+   "insight": "Rahao: learn to write the account that will carry a true mark where accounts are asked for. The question is which record one is building.",
+   "evidence": [
+    "sg.16.RH1Q",
+    "sg.16.9DYG"
+   ],
+   "misunderstanding": "“Lekhaa mangeeai” is a threat of a frightening judgement.",
+   "change": "Ask regularly what one’s days are actually writing.",
+   "lesson": "siree.6"
+  },
+  {
+   "id": "UN2.3",
+   "insight": "The mark of honour belongs to those with the true Name in mind and comes by grace, not by talk.",
+   "evidence": [
+    "sg.16.A9G8",
+    "sg.16.3RV0",
+    "sg.16.GMFY"
+   ],
+   "misunderstanding": "Saying the right words is enough to earn the mark.",
+   "change": "Let practice be quiet and real rather than announced.",
+   "lesson": "siree.6"
+  },
+  {
+   "id": "UN2.4",
+   "insight": "Titles of command and birth as beggar or lord all come and go; onward, without the Name, status of either kind is useless; sultans and khans become dust and false attachments break at departure.",
+   "evidence": [
+    "sg.16.GASJ",
+    "sg.16.EQNL",
+    "sg.16.R543",
+    "sg.16.PWH0",
+    "sg.16.0FR6",
+    "sg.16.1JE5"
+   ],
+   "misunderstanding": "Status, high or low, is a verdict on a person’s worth, or the world is contemptible.",
+   "change": "Stop measuring oneself and others by title or rank.",
+   "lesson": "siree.6"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.16.9HPC",
+   "to": "sg.16.9HPC",
+   "role": "heading",
+   "lesson": "siree.6",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.16.5QNH",
+   "to": "sg.16.9DYG",
+   "role": "focus",
+   "lesson": "siree.6",
+   "why": "The inner ink, paper, pen and scribe, writing the Name without end, and the rahao on learning this account."
+  },
+  {
+   "from": "sg.16.A9G8",
+   "to": "sg.16.GMFY",
+   "role": "support",
+   "lesson": "siree.6",
+   "why": "What the true account brings: honour, joy and the mark on the brow, given by grace, not talk."
+  },
+  {
+   "from": "sg.16.GASJ",
+   "to": "sg.16.R543",
+   "role": "support",
+   "lesson": "siree.6",
+   "why": "Coming and going, commanders and beggars, and the realisation that status without the Name is useless."
+  },
+  {
+   "from": "sg.16.PWH0",
+   "to": "sg.16.1JE5",
+   "role": "support",
+   "lesson": "siree.6",
+   "why": "Awe, sultans turned to dust and false attachments breaking at departure: why titles cannot be the record."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.6",
+   "origins": [
+    "siree.6"
+   ],
+   "focus": [
+    [
+     "sg.16.5QNH",
+     "sg.16.770T",
+     "sg.16.B32B",
+     "sg.16.RH1Q",
+     "sg.16.9DYG"
+    ]
+   ],
+   "teaching": "It asks a person to choose what their life is writing, using even attachment as ink and love as the pen to write the Name and praise, rather than an account of titles that will not carry over.",
+   "tension": "We keep a record of achievements and grievances that feels vital, while the account we will actually be asked for goes unwritten.",
+   "seeds": {
+    "child": "Girl, 9. Your class is writing letters to put in a time capsule until Year 6. Everyone is listing their high scores and the toys they own, and you are stuck on what is worth saying. [Decision · interpret: what is worth writing]",
+    "teen": "Boy, 15. Your nightly journal has become a list of who annoyed you and who got more likes. A friend shows you her notebook, where each page starts with one thing she is grateful for, and asks to see yours. [Decision · act: what to write on tonight’s page]",
+    "young": "Woman, 26. In a careers workshop you are asked to write how you’d like to be remembered. Your first draft is a list of job titles, and the facilitator asks what the people you live with would write. [Decision · interpret: how to rewrite the draft]",
+    "adult": "Man, 48. Every January you write goals: the promotion, the extension, the savings target. This year your teenage son asks what you would put if the list could hold only one thing that lasts. [Decision · prioritise: the one lasting thing on the list]"
+   },
+   "avoid": "The ink, paper, pen and scribe are inner faculties, not a writing technique or a recommendation to copy scripture. “Lekhaa mangeeai” and the brow’s mark are contemplative images, not threats of judgement. Do not despise titles, commanders or beggars; stanza 3 says status of either kind is not the measure. “Bhai terai” is awe, not terror. “Karam milai” does not make effort pointless: the writing is asked of us and its acceptance is grace.",
+   "distinctFrom": "9VE’s endless paper and ink cannot measure the One; UN2 uses the same tools to write praise “without end”, turning infinity from a limit into the theme. 9YX’s “lekhai” counts our finite life; UN2 asks what to write in it. 412 is about fame and veneration rather than the record one keeps."
+  }
+ ]
+}

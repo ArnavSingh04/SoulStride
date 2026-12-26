@@ -1,0 +1,96 @@
+{
+ "group": "group.EPE",
+ "read": "First salok before pauri 8 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with the second salok D95 and pauri FBA (Guru Ram Das Ji). Whoever does not understand the Hukam weeps a great deal; with anxiety (dhokhaa) inside, they cannot sleep in peace. If the soul-bride walks in her Master's Will (rajaaee), she is honoured in her own home and called into the Mansion. Nanak: by grace this understanding is received; through the Guru's grace she merges in the True One.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "EPE.1",
+   "insight": "Not understanding the Hukam shows up as much weeping and an anxiety inside that will not let a person sleep.",
+   "evidence": [
+    "sg.85.Y2CK",
+    "sg.85.7TPY"
+   ],
+   "misunderstanding": "That grief or sleeplessness proves a lack of faith.",
+   "change": "A person recognises the restless replaying at night as a struggle with the Will, not only with the event.",
+   "lesson": "siree.EPE"
+  },
+  {
+   "id": "EPE.2",
+   "insight": "Walking in the Master's Will brings honour in one's own home and a welcome into the Mansion; the understanding to do so is itself received by grace through the Guru.",
+   "evidence": [
+    "sg.85.AL9M",
+    "sg.85.3YAZ",
+    "sg.85.24VX",
+    "sg.85.PHM1"
+   ],
+   "misunderstanding": "That 'walking in the Will' means passive resignation or that acceptance can be forced by willpower.",
+   "change": "A person stops demanding that they feel at peace and asks for the understanding while still acting responsibly.",
+   "lesson": "siree.EPE"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.BS7E",
+   "to": "sg.85.BS7E",
+   "role": "heading",
+   "lesson": "siree.EPE",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.85.Y2CK",
+   "to": "sg.85.3YAZ",
+   "role": "focus",
+   "lesson": "siree.EPE",
+   "why": "Not knowing the Hukam brings weeping and sleepless anxiety; walking in the Will brings honour at home and in the Mansion (EPE.1, EPE.2)."
+  },
+  {
+   "from": "sg.85.24VX",
+   "to": "sg.85.PHM1",
+   "role": "support",
+   "lesson": "siree.EPE",
+   "why": "By grace this understanding is received and through the Guru one merges in Truth — keeps acceptance a gift rather than a demand."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.EPE",
+   "origins": [
+    "siree.EPE"
+   ],
+   "focus": [
+    [
+     "sg.85.Y2CK",
+     "sg.85.7TPY",
+     "sg.85.AL9M",
+     "sg.85.3YAZ"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji traces sleepless, tearful anxiety to not understanding the Hukam, and pictures the bride who walks in her Master's Will at home and honoured — an understanding received by grace, not forced.",
+   "tension": "Lying awake arguing with what has already happened, as if replaying it could change the Will.",
+   "seeds": {
+    "child": "Heavy rain has cancelled sports day, the one day you were sure you'd win the sack race. You have been crying and kicking the sofa all morning, and your mum asks if you want to help plan an indoor race instead.",
+    "teen": "You were left out of the county squad. Every night you lie awake replaying the trial and building theories about the coach's favourites.",
+    "young": "Your landlord is selling the flat and you have two months to move. At 2 a.m. you are still drafting furious messages and suspecting the agent lied to you.",
+    "adult": "A hailstorm flattened your wheat a week before harvest. You have not slept properly since, and your wife finds you at dawn standing in the field."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "let go",
+    "young": "stop",
+    "adult": "interpret"
+   },
+   "avoid": "Do not suggest tears or grief are faithless, or that walking in the Will means not acting (claims, replanting, moving are still responsible steps). Do not promise sleep or peace as a reward. Keep the bride image about the soul, not about wifely obedience. Grace (karamee) must remain the source of the understanding.",
+   "distinctFrom": "Read with D95 (the second salok: safflower colour fades, devotion's colour does not) and pauri FBA (Guru Ram Das Ji: the Creator provides; deceit and forgetting leave the hands always outstretched). EPE gives the inner state — anxiety from not knowing the Will — that FBA's grasping and deceit grow from. Mapper A's FYG (Ang 51–52) is about honestly bringing the difficulty of acceptance to the Beloved; EPE locates the sleepless anxiety itself and the grace of understanding."
+  }
+ ]
+}

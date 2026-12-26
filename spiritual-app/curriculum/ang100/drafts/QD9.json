@@ -1,0 +1,121 @@
+{
+ "group": "group.QD9",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 4, speaks to Muslim religious leaders in their own vocabulary. He alone is the Maula (Master) who made the world blossom and turn green, who held water and earth together; blessed is the Creator. The rahao: death, mullah, death comes; yet live in awe of the Creator. Stanza 2: you are truly a mullah, truly a qazi, only when you know the Name of God; however much you have read, no one stays when the vessel of life is filled. Stanza 3: that one alone is a qazi who has given up self and made the One Name his support; the True Creator is, will be, and will not pass away. Stanza 4: you offer prayers five times a day and read the scriptures and the Quran; Nanak says the grave is calling, and eating and drinking are left behind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+  "https://www.gurugranthdarpan.net/0024.html"
+ ],
+ "insights": [
+  {
+   "id": "QD9.1",
+   "insight": "A religious title is real only when its holder knows the Name and has given up self; learning alone does not make one a mullah, qazi or any religious leader.",
+   "evidence": [
+    "sg.24.WTKU",
+    "sg.24.5GE7",
+    "sg.24.9C6X"
+   ],
+   "misunderstanding": "Holding a title shows that a person has let go of pride.",
+   "change": "Measure one’s religious role by humility and reliance on the Name, not by position or knowledge.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.2",
+   "insight": "Rahao: death is certain, yet the deeper response is awe of the Creator rather than fear of death.",
+   "evidence": [
+    "sg.24.UFD7",
+    "sg.24.ZLDS"
+   ],
+   "misunderstanding": "The line is meant to frighten.",
+   "change": "Let awe of the Creator, rather than anxiety, shape how one uses one’s time.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.3",
+   "insight": "The Maula is named in the greening world, holding water and earth together; the Creator is, will be, and does not pass.",
+   "evidence": [
+    "sg.24.1WWA",
+    "sg.24.7L15",
+    "sg.24.93T1"
+   ],
+   "misunderstanding": "The One belongs to one community’s vocabulary.",
+   "change": "Recognise the Creator in the living world and in other traditions’ names.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.4",
+   "insight": "Five prayers and reading scripture do not stop the grave’s call; observance must lead to the Name.",
+   "evidence": [
+    "sg.24.MHXK",
+    "sg.24.M1WN"
+   ],
+   "misunderstanding": "Prayer and scripture are being dismissed, or Islam is being criticised.",
+   "change": "Let one’s own practice lead beyond routine to remembrance.",
+   "lesson": "siree.28"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.24.2VHH",
+   "to": "sg.24.2VHH",
+   "role": "heading",
+   "lesson": "siree.28",
+   "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.24.1WWA",
+   "to": "sg.24.7L15",
+   "role": "support",
+   "lesson": "siree.28",
+   "why": "The Maula who makes the world green and holds water and earth: the Creator named in the listener’s own idiom."
+  },
+  {
+   "from": "sg.24.UFD7",
+   "to": "sg.24.9C6X",
+   "role": "focus",
+   "lesson": "siree.28",
+   "why": "Rahao on death and awe, then what truly makes a mullah or qazi: knowing the Name and giving up self, since learning does not stop the vessel filling."
+  },
+  {
+   "from": "sg.24.93T1",
+   "to": "sg.24.93T1",
+   "role": "support",
+   "lesson": "siree.28",
+   "why": "The True Creator who is, will be and does not pass."
+  },
+  {
+   "from": "sg.24.MHXK",
+   "to": "sg.24.M1WN",
+   "role": "support",
+   "lesson": "siree.28",
+   "why": "Five prayers and the Quran, and the grave’s call: observance alone does not stay death."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.28",
+   "origins": [
+    "siree.28"
+   ],
+   "focus": [
+    [
+     "sg.24.UFD7",
+     "sg.24.ZLDS",
+     "sg.24.WTKU",
+     "sg.24.5GE7",
+     "sg.24.9C6X"
+    ]
+   ],
+   "teaching": "It asks anyone who holds a religious role or knowledge to test it by one thing, knowing the Name and letting go of self, because learning and titles do not stop the vessel of life from filling.",
+   "tension": "A title or expertise in religion can quietly become a source of pride and authority over others.",
+   "seeds": {
+    "child": "Girl, 9. You just earned the “reading champion” badge at Gurmat class. When a younger boy stumbles over a word, you laugh loudly so everyone knows you can read it. [Decision · stop: the laughing]",
+    "teen": "Boy, 17. As president of the school’s Sikh society you know the facts better than anyone. A new member asks a basic question and you answer in a way that makes her go quiet. [Decision · act: repair with the new member]",
+    "young": "Woman, 24. Newly trained as an assistant granthi, you have started correcting everyone’s pronunciation during sangat. An elderly woman who used to read every week has stopped coming. [Decision · stop: correcting people in sangat]",
+    "adult": "Man, 63. For twenty years you have given katha about humility. This year you refused to let a younger sevadar take the microphone at Gurpurab because “people expect you”. [Decision · let go: the microphone]"
+   },
+   "avoid": "This shabad addresses Muslim religious leaders in their own terms with respect; it must not be taught as a criticism of Islam, Muslims, mullahs or namaz. Apply it equally to Sikh roles (granthi, giani, sant, committee). Death imagery (“gor sadeee”) is a reminder of awe, not a threat. Do not dismiss learning or scripture.",
+   "distinctFrom": "412 is about being worshipped as a pir and falsehood strengthened by repetition; QD9 is about what makes a religious office real. MHK speaks to the same audience about talk without understanding; QD9 is about the role and learning of the religious leader."
+  }
+ ]
+}

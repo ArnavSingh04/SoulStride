@@ -1,0 +1,144 @@
+{
+ "group": "group.TUL",
+ "read": "Guru Amardas Ji’s first Siree Raag shabad (Ghar 1, with the Mool invocation) begins with single-minded service: I serve my True Guru with one mind and one-pointed love; the True Guru is the heart’s desire and the place of pilgrimage for the one given understanding; the wished-for blessing is received, whatever one desires; then the turn: meditate on the Name, ask for the Name, and through the Name merge in poise. The rahao: my mind, taste the Lord’s essence and your thirst will go; the Guru-facing who have tasted it stay merged in poise. Stanza 2: those who served the True Guru found the treasure of the Name; the Lord’s essence pervades within and pride is gone; the heart-lotus opens and attention becomes effortless. Stanza 3: rare in the world are those who truly serve their Guru, killing “I” and “mine” and holding the Lord in the heart; they are at peace in every age. Stanza 4: meeting the Guru the Name is found and attachment and thirst end; absorbed in the Lord, one lives detached at home; Nanak, by grace the True Name, treasure of virtues, is received.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=26",
+  "https://www.gurugranthdarpan.net/0026.html"
+ ],
+ "insights": [
+  {
+   "id": "TUL.1",
+   "insight": "The promise “whatever one wishes is received” turns at once: ask for the Name, meditate on the Name; the deepest wish is redirected.",
+   "evidence": [
+    "sg.26.H8FG",
+    "sg.26.ZU14"
+   ],
+   "misunderstanding": "The passage promises whatever result I ask for.",
+   "change": "Notice what one keeps asking for and add the request for the Name.",
+   "lesson": "siree.34"
+  },
+  {
+   "id": "TUL.2",
+   "insight": "Rahao: tasting the Lord’s essence ends thirst, where a succession of granted wishes does not.",
+   "evidence": [
+    "sg.26.LGGX",
+    "sg.26.FUVZ"
+   ],
+   "misunderstanding": "Thirst ends when enough wishes are fulfilled.",
+   "change": "Seek a taste that satisfies rather than the next wish.",
+   "lesson": "siree.34"
+  },
+  {
+   "id": "TUL.3",
+   "insight": "Single-minded service of the True Guru, given understanding, makes the Guru one’s pilgrimage.",
+   "evidence": [
+    "sg.26.HHSF",
+    "sg.26.8NXN"
+   ],
+   "misunderstanding": "Service is a transaction for granted wishes.",
+   "change": "Serve with one mind rather than as a deal.",
+   "lesson": "siree.34"
+  },
+  {
+   "id": "TUL.4",
+   "insight": "Those who serve find the treasure of the Name; pride goes, the heart-lotus opens, and attention becomes effortless; such servants are rare because “I” and “mine” must die.",
+   "evidence": [
+    "sg.26.KY6N",
+    "sg.26.5QLT",
+    "sg.26.1HR3",
+    "sg.26.9BA2",
+    "sg.26.E0N6",
+    "sg.26.905P",
+    "sg.26.8K7R",
+    "sg.26.9QSV"
+   ],
+   "misunderstanding": "Rarity means it is not for ordinary people.",
+   "change": "Let a little of “I” and “mine” go in service.",
+   "lesson": "siree.34"
+  },
+  {
+   "id": "TUL.5",
+   "insight": "Meeting the Guru, attachment and thirst end and one lives at home without clinging; the Name comes by grace.",
+   "evidence": [
+    "sg.26.ZQ9F",
+    "sg.26.FLS5",
+    "sg.26.KMSN",
+    "sg.26.ABDX"
+   ],
+   "misunderstanding": "Detachment requires leaving home.",
+   "change": "Practise non-clinging inside ordinary family life.",
+   "lesson": "siree.34"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.26.W0LV",
+   "to": "sg.26.7KK6",
+   "role": "heading",
+   "lesson": "siree.34",
+   "why": "Siree Raag Mahalla 3 Ghar 1 heading and the Mool invocation opening Guru Amardas Ji’s shabads."
+  },
+  {
+   "from": "sg.26.HHSF",
+   "to": "sg.26.8NXN",
+   "role": "support",
+   "lesson": "siree.34",
+   "why": "Single-minded service; the Guru as the heart’s desire and pilgrimage."
+  },
+  {
+   "from": "sg.26.H8FG",
+   "to": "sg.26.FUVZ",
+   "role": "focus",
+   "lesson": "siree.34",
+   "why": "Whatever one wishes is received, then “ask for the Name”; the rahao on tasting the Lord’s essence so thirst departs."
+  },
+  {
+   "from": "sg.26.KY6N",
+   "to": "sg.26.9BA2",
+   "role": "support",
+   "lesson": "siree.34",
+   "why": "The treasure of the Name found in service; pride gone; the lotus opening."
+  },
+  {
+   "from": "sg.26.E0N6",
+   "to": "sg.26.9QSV",
+   "role": "support",
+   "lesson": "siree.34",
+   "why": "Rare are true servants who kill “I” and “mine”; peace in every age."
+  },
+  {
+   "from": "sg.26.ZQ9F",
+   "to": "sg.26.ABDX",
+   "role": "support",
+   "lesson": "siree.34",
+   "why": "Thirst and attachment end; detached at home; the Name by grace."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.34",
+   "origins": [
+    "siree.34"
+   ],
+   "focus": [
+    [
+     "sg.26.H8FG",
+     "sg.26.ZU14",
+     "sg.26.LGGX",
+     "sg.26.FUVZ"
+    ]
+   ],
+   "teaching": "It asks a person to notice how their prayers have become a list of wishes and to let the asking itself turn towards the Name, whose taste ends a thirst that granted wishes never do.",
+   "tension": "Each fulfilled wish brings a moment’s relief and a new wish; the thirst underneath stays.",
+   "seeds": {
+    "child": "Boy, 9. You finally got the scooter you begged for. Two days later you are already asking for a helmet with lights and a bell that plays songs. [Decision · notice: the next wish arriving]",
+    "teen": "Girl, 14. Your ardaas is always the same list: grades, the team, your parents to stop arguing. At the gurdwara the granthi ends his ardaas with “grant us the gift of Naam”, and you wonder what that would even mean. [Decision · interpret: what asking for Naam would mean]",
+    "young": "Man, 28. Your manifesting app lists thirty goals: job, flat, travel. You have ticked off half of them and still feel thirsty for something you cannot name. [Decision · notice: the thirst under the list]",
+    "adult": "Woman, 50. For ten years your nightly ardaas has been a list for your family: health, jobs, weddings. Your elderly father, listening one night, asks whether you have ever asked for anything for your own soul. [Decision · act: add a request for her own soul]"
+   },
+   "avoid": "Do not read line 5 as a promise that prayer grants whatever one wants (the old misconception); the shabad turns the wish towards the Name. Do not mock asking for practical needs; the point is what one ultimately asks for. “Rare” is not discouragement. “Ghar hee maeh udaas” is detachment within family life, not leaving it.",
+   "distinctFrom": "2Z3 (next) makes household detachment its centre; TUL centres on desire and thirst and what to ask for. GKL drops entitlement; TUL transforms the wish itself. KPT offers a counter-intoxication; TUL offers a taste that quenches thirst."
+  }
+ ]
+}

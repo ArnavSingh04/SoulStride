@@ -1,0 +1,106 @@
+{
+ "group": "group.A2V",
+ "read": "Second salok before pauri 11 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with 8D8 and pauri 3WY. The perfect Guru has implanted Hari's Naam and dispelled doubt from within. Singing the praise of Raam Naam, Hari, light was made and the path was shown. Subduing haumai, attention is fixed on the One, and Naam is enshrined within. Through the Guru's teaching the messenger of death cannot touch one who is merged in the True Name. The Creator Himself pervades all and attaches to Naam whomever He pleases. Servant Nanak lives by taking the Name; without the Name he dies in an instant.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "A2V.1",
+   "insight": "The Guru's Naam dispels doubt, and singing the praise makes light by which the path is seen — clarity comes from praise rather than from more anxious calculation.",
+   "evidence": [
+    "sg.86.LAYM",
+    "sg.86.M7SX"
+   ],
+   "misunderstanding": "That praise gives instant answers to practical decisions.",
+   "change": "In confusion a person turns first to praise and remembrance, and then looks again at the path.",
+   "lesson": "siree.A2V"
+  },
+  {
+   "id": "A2V.2",
+   "insight": "When haumai is subdued, attention gathers on the One and Naam settles within; merged in Naam one is beyond death's gaze.",
+   "evidence": [
+    "sg.86.HJLG",
+    "sg.87.2CXU"
+   ],
+   "misunderstanding": "A promise of physical safety.",
+   "change": "Scattered attention is recognised as a symptom of ego pulling many ways.",
+   "lesson": "siree.A2V"
+  },
+  {
+   "id": "A2V.3",
+   "insight": "The Creator attaches to Naam whom He pleases; for the servant Naam is breath itself — without it, life feels like dying in a moment.",
+   "evidence": [
+    "sg.87.MGLB",
+    "sg.87.9628"
+   ],
+   "misunderstanding": "That those not drawn to Naam are rejected.",
+   "change": "Naam is valued as life, received with gratitude.",
+   "lesson": "siree.A2V"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.DYK7",
+   "to": "sg.86.DYK7",
+   "role": "heading",
+   "lesson": "siree.A2V",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.86.LAYM",
+   "to": "sg.86.HJLG",
+   "role": "focus",
+   "lesson": "siree.A2V",
+   "why": "The Guru implants Naam and removes doubt; praise lights the path; ego subdued, attention on the One (A2V.1, A2V.2)."
+  },
+  {
+   "from": "sg.87.2CXU",
+   "to": "sg.87.9628",
+   "role": "support",
+   "lesson": "siree.A2V",
+   "why": "Beyond death's gaze in Naam; the Creator attaches whom He pleases; Nanak lives by Naam (A2V.2, A2V.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.A2V",
+   "origins": [
+    "siree.A2V"
+   ],
+   "focus": [
+    [
+     "sg.86.LAYM",
+     "sg.86.M7SX",
+     "sg.86.HJLG"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says the Guru's Naam dispels doubt and singing the praise makes a light by which the path can be seen, as haumai quiets and attention gathers on the One.",
+   "tension": "Being paralysed by doubt and scattered attention, trying to think one's way out of a fog that thinking keeps thickening.",
+   "seeds": {
+    "child": "You can't decide whether to tell the teacher who broke the class globe, and your tummy has hurt all day. At bedtime your mum sings the shabad she always sings, and the choice suddenly looks smaller.",
+    "teen": "You have three browser tabs of 'how to know which A-levels to pick' open at midnight, and each one makes you more confused.",
+    "young": "Your parents want you to marry soon and you are not sure about the match. You have made pro-and-con lists for weeks and feel more lost each time.",
+    "adult": "At 3 a.m. you are torn about whether to move your father into a care home. You have read every review twice. Instead of a third time, you sit with a shabad playing quietly."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "interpret",
+    "adult": "let go"
+   },
+   "avoid": "Do not promise that praise produces correct answers to practical choices; it dispels bharam (doubt) and gathers attention, after which ordinary wise steps are still needed. Do not use 'jam johi na saakai' as a promise of safety. Do not say people in doubt are faithless.",
+   "distinctFrom": "Read with 8D8 (the first salok: the true hero slays the ego within) and pauri 3WY (accepted in Hari's court, steady in the world). 8D8 is the battle with ego; A2V is the clarity that follows when ego is subdued; 3WY the steadiness of the single-minded. VWL's stanza 4 also has the Lord giving doubt and understanding, recorded there as context; A2V makes praise as light its centre."
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "group": "group.VYY",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 3, draws on the idiom of Hindu practice. Make this body the field, sow good deeds as seed and water it with the Name of the Lord; let the mind be the farmer and make the Lord sprout in the heart; thus you will reach the state beyond desire. The rahao: fool, why are you proud of maya? Father, sons, wife and mother, none of them will be your companion at the end. Stanza 2: weed out the vicious and corrupt; forsaking these, the soul becomes meditative; when chanting, austerity and self-restraint guard the field, the lotus blossoms and its honey flows. Stanza 3 (Sahib Singh’s reading): one who gathers the Name every day of the lunar month, keeps death in mind through the three stages of life, and recognises the Infinite One within all the Vedas, Shastras and Puranas, Nanak says, is carried across by the One. The next shabad (MHK) repeats the farming image in Islamic idiom.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "VYY.1",
+   "insight": "The body is the field, deeds the seed, the Name the water and the mind the farmer: inner life is cultivated patiently, not acquired.",
+   "evidence": [
+    "sg.23.AYSX",
+    "sg.23.0Q6G"
+   ],
+   "misunderstanding": "Every farming image gives the farmer the same role, or spiritual growth is instant.",
+   "change": "Treat practice as daily tending rather than a single achievement.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.2",
+   "insight": "Rahao: why be proud of maya? Father, sons, wife and mother cannot be companions at the end.",
+   "evidence": [
+    "sg.23.FM0W",
+    "sg.23.LAFX"
+   ],
+   "misunderstanding": "Family is worthless or should be left behind.",
+   "change": "Love family while not resting one’s pride or ultimate security on them or on possessions.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.3",
+   "insight": "Vices must be weeded; when remembrance, discipline and restraint guard the field, the lotus opens and honey flows.",
+   "evidence": [
+    "sg.23.YGPG",
+    "sg.23.L97U"
+   ],
+   "misunderstanding": "Weeding once is enough, or discipline is joyless.",
+   "change": "Expect the same weeds to return and keep tending; joy grows from it.",
+   "lesson": "siree.26"
+  },
+  {
+   "id": "VYY.4",
+   "insight": "Remember the Name every day through all of life’s stages, keeping death in view, and recognise the One Infinite across all scriptures.",
+   "evidence": [
+    "sg.23.4PWD",
+    "sg.23.7MM8"
+   ],
+   "misunderstanding": "The numbers are an astrological or calendrical prescription.",
+   "change": "Let daily remembrance and awareness of mortality shape each life stage.",
+   "lesson": "siree.26"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.23.PBSQ",
+   "to": "sg.23.PBSQ",
+   "role": "heading",
+   "lesson": "siree.26",
+   "why": "Siree Raag Mahalla 1 Ghar 3 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.23.AYSX",
+   "to": "sg.23.LAFX",
+   "role": "focus",
+   "lesson": "siree.26",
+   "why": "Body as field, deeds as seed, Name as water, mind as farmer, and the rahao on pride in maya when no relative can walk the last step."
+  },
+  {
+   "from": "sg.23.YGPG",
+   "to": "sg.23.L97U",
+   "role": "support",
+   "lesson": "siree.26",
+   "why": "Weeding vices; restraint guarding the field until the lotus opens with honey."
+  },
+  {
+   "from": "sg.23.4PWD",
+   "to": "sg.23.7MM8",
+   "role": "context",
+   "lesson": "siree.26",
+   "why": "Daily remembrance through life’s three stages and the Infinite in all scriptures; obscure numbers glossed in optional help (Sahib Singh: 27 lunar days, three life stages, Vedas, Shastras and Puranas)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.26",
+   "origins": [
+    "siree.26"
+   ],
+   "focus": [
+    [
+     "sg.23.AYSX",
+     "sg.23.0Q6G",
+     "sg.23.FM0W",
+     "sg.23.LAFX"
+    ]
+   ],
+   "teaching": "It asks a person to stop resting their pride on possessions and the people around them, and to farm their own inner field instead, sowing deeds, watering with the Name and weeding vices until the lotus opens.",
+   "tension": "It is easier to take pride in what we own and who we belong to than to do the slow daily tending of our own character.",
+   "seeds": {
+    "child": "Girl, 8. At show-and-tell you brag about your dad’s new car. Your teacher asks everyone to share something they have grown or learned themselves this term. [Decision · act: what to share at show-and-tell]",
+    "teen": "Boy, 16. At the gurdwara people say, “His dad’s on the committee,” and you’ve coasted on it. Tonight the youth kirtan needs someone who has actually practised the shabad. [Decision · act: practise or keep coasting]",
+    "young": "Woman, 25. You started a morning practice two months ago, but the same weeds keep sprouting: snapping at your flatmate, scrolling at midnight. You are tempted to stop because nothing seems to bloom. [Decision · interpret: whether nothing blooming means stop]",
+    "adult": "Man, 60. At your sixtieth birthday the slideshow is all achievements, houses and grandchildren. Afterwards an old friend asks quietly, “And what have you grown in yourself?” [Decision · interpret: how to answer the friend’s question]"
+   },
+   "avoid": "The rahao is about pride and ultimate reliance, not rejecting family: never imply relatives are worthless or must be left. Glosses for the numbers in stanza 3 follow Sahib Singh; present them as one reading in optional help and do not make them astrology. The Hindu idiom (“saaringapaani”, “nirbaan”, “jap tap sanjam”) is Guru Nanak speaking in a familiar language, not an endorsement or dismissal of those practices.",
+   "distinctFrom": "MHK (next) uses the same farming image in Islamic idiom and centres on talk without understanding; VYY centres on pride and the patient tending of the inner field. NHE’s farmer is the One preparing the ground; in VYY the mind is the farmer. 9YX says nothing goes with us; VYY makes it about pride in possessions and kin."
+  }
+ ]
+}

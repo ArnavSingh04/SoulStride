@@ -1,0 +1,90 @@
+{
+ "group": "group.2A1",
+ "read": "First salok before pauri 6 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Burn the pen, burn the inkpot, and let the paper burn too; burn the writer who has written the love of duality. Nanak, one acts out what was written before (by one's past doing); nothing else can be done. Followed by a second salok of Guru Amar Das Ji (02W: other reading and speaking are false, love of Maya; without Naam none is steady, reading and reading one is ruined) and Guru Ram Das Ji's pauri 5DN. Same author and one movement — writing and reading in duality lead nowhere — so the two saloks are taught as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "2A1.1",
+   "insight": "Writing that serves the love of duality deserves to be burned — the tools and the writer alike — because it binds the writer to what it records.",
+   "evidence": [
+    "sg.84.AYEK",
+    "sg.84.B9P1"
+   ],
+   "misunderstanding": "A literal call to destroy books or harm writers, or a rejection of all writing.",
+   "change": "A person asks what their own words, posts and records are feeding.",
+   "lesson": "siree.2A1"
+  },
+  {
+   "id": "2A1.2",
+   "insight": "One acts out what one has already written by one's past doing; the record of duality shapes the next step unless something else is written.",
+   "evidence": [
+    "sg.84.WYDP"
+   ],
+   "misunderstanding": "Fatalism that nothing can change.",
+   "change": "Recognising patterns as written by past choices, a person seeks Naam to write differently.",
+   "lesson": "siree.2A1"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.85PN",
+   "to": "sg.84.85PN",
+   "role": "heading",
+   "lesson": "siree.2A1",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.84.AYEK",
+   "to": "sg.84.WYDP",
+   "role": "focus",
+   "lesson": "siree.2A1",
+   "why": "The whole salok: burn pen, ink, paper and the writer of duality; one acts out what was written before."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.2A1",
+   "origins": [
+    "siree.2A1",
+    "siree.02W"
+   ],
+   "focus": [
+    [
+     "sg.84.AYEK",
+     "sg.84.B9P1",
+     "sg.84.WYDP"
+    ],
+    [
+     "sg.84.Y1NT",
+     "sg.84.PGV2"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji condemns writing, reading and speaking that feed the love of duality and Maya — without Naam, more and more reading only exhausts — asking a person what their words and learning are actually serving.",
+   "tension": "Pouring effort into knowledge, writing and talk that feed comparison, division or Maya, and finding that more of it leaves one less steady.",
+   "seeds": {
+    "child": "You've memorised every football statistic so you can win arguments with the boys in your class. Tonight you lie awake still arguing in your head.",
+    "teen": "You've read eleven self-improvement books this year and quote them constantly. Your mood is worse than it was in January.",
+    "young": "You write online opinion pieces, and the ones that set two groups against each other get the most readers. Your editor wants another one by Friday.",
+    "adult": "As a lawyer you are brilliant with words. After a day spent drafting letters designed to make a family dispute worse, you can't settle to your evening prayer."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "stop"
+   },
+   "avoid": "'Jalau' (burn) is a poetic curse on writing that serves duality, not a call to destroy books or harm anyone; say so plainly. Do not reject study, scholarship or writing in general — the target is reading and writing without Naam. Treat 'poorab likhiaa kamaavanaa' carefully: it describes being bound by one's record, not fatalism; flag for scholarly review.",
+   "distinctFrom": "Read with pauri 5DN (Guru Ram Das Ji: great is Hari's greatness — His kirtan, justice and gifts, and that He does not listen to the slanderer): against writing and reading in duality the pauri sets praise. DN7–UTJ (pauri 5's saloks) also mention pen and ink but are about love written in the heart; 2A1–02W are about learning and writing that feed duality."
+  }
+ ]
+}

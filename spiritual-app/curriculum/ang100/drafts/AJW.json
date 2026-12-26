@@ -1,0 +1,120 @@
+{
+  "group": "group.AJW",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, Ghar 6 (shabad 24, 94). Stanza 1 names the One as the Cause of causes who made every form and asks the mind to meditate on that support of all. The rahao: hold the Guru’s feet in the mind, give up all cleverness and attach loving attention to the true Word. Stanza 2: when the Guru’s mantra is in the heart, grief, anguish and fear do not take hold; people have made millions of efforts, yet none has crossed without the Guru. Stanza 3: seeing the Guru’s presence steadies the mind and wrongdoing leaves; the speaker offers himself to those who fall at the Guru’s feet. Stanza 4: in holy company the true Name of Hari settles in the mind, and Nanak calls fortunate those whose mind holds this love.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "AJW.1",
+      "insight": "The rahao asks for a specific surrender: set aside all cleverness (siaanapa), the mind’s schemes for managing and securing itself, and rest loving attention in the true Word.",
+      "evidence": [
+        "sg.51.FGQ6",
+        "sg.51.EKZZ"
+      ],
+      "misunderstanding": "That thinking, skill or planning is condemned, or that the Word is a cleverer technique to add to the rest.",
+      "change": "A person caught in endless strategising can stop rehearsing, bow inwardly and steady attention in Gurbani before acting.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.2",
+      "insight": "Fear and anguish lose their grip when the Guru’s teaching is held in the heart, whereas millions of self-made efforts do not carry anyone across.",
+      "evidence": [
+        "sg.51.4ASK",
+        "sg.51.0BRE"
+      ],
+      "misunderstanding": "That holding the Guru’s mantra guarantees nothing bad will happen, or that effort is pointless.",
+      "change": "A person can do the work in front of them while noticing that peace came from where attention rested, not from the cleverness of the plan.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.3",
+      "insight": "Because one Cause stands behind every form, the mind can lean on the support of all rather than on its own contrivances.",
+      "evidence": [
+        "sg.51.ANZ5",
+        "sg.51.RWU5"
+      ],
+      "misunderstanding": "That this is fatalism in which nothing we do matters.",
+      "change": "A person can loosen the belief that everything depends on their own control.",
+      "lesson": "siree.AJW"
+    },
+    {
+      "id": "AJW.4",
+      "insight": "Humility before the Guru and the company of the holy are how the Name settles; the speaker honours those who bow, and calls fortunate those who carry this love.",
+      "evidence": [
+        "sg.51.RCD1",
+        "sg.51.M3SL",
+        "sg.51.ZD3D",
+        "sg.51.NQ7P"
+      ],
+      "misunderstanding": "That bowing is a ritual gesture that earns merit by itself.",
+      "change": "A person can seek out company where the Name is lived and let humility replace self-display.",
+      "lesson": "siree.AJW"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.51.0XDZ",
+      "to": "sg.51.0XDZ",
+      "role": "heading",
+      "lesson": "siree.AJW",
+      "why": "Raag, Mahalla 5 and Ghar 6 heading."
+    },
+    {
+      "from": "sg.51.ANZ5",
+      "to": "sg.51.RWU5",
+      "role": "support",
+      "lesson": "siree.AJW",
+      "why": "The Cause of causes and support of all: the ground for dropping cleverness."
+    },
+    {
+      "from": "sg.51.FGQ6",
+      "to": "sg.51.0BRE",
+      "role": "focus",
+      "lesson": "siree.AJW",
+      "why": "Rahao (hold the Guru’s feet in mind, give up all cleverness, attach attention to the true Word) with stanza 2 (fear loosens with the Guru’s teaching; millions of efforts do not carry anyone across)."
+    },
+    {
+      "from": "sg.51.RCD1",
+      "to": "sg.51.M3SL",
+      "role": "support",
+      "lesson": "siree.AJW",
+      "why": "Seeing the Guru steadies the mind; honour to those at the Guru’s feet: humility as the shape of the change."
+    },
+    {
+      "from": "sg.51.ZD3D",
+      "to": "sg.51.NQ7P",
+      "role": "support",
+      "lesson": "siree.AJW",
+      "why": "In holy company the Name settles; fortunate are those with this love: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.AJW",
+      "origins": [
+        "siree.AJW"
+      ],
+      "focus": [
+        [
+          "sg.51.FGQ6",
+          "sg.51.EKZZ",
+          "sg.51.4ASK",
+          "sg.51.0BRE"
+        ]
+      ],
+      "teaching": "When anxiety drives us to ever more clever strategies, set the cleverness down and let loving attention rest in the Guru’s Word.",
+      "tension": "The belief that if we can just think of the right move we will be safe, and the exhaustion of scheming against fear.",
+      "seeds": {
+        "child": "Your little brother cries every morning when Mum leaves for work. You have tried funny faces, hiding his shoes and bribing him with stickers. Today Dad just holds him and hums “Waheguru”. You can keep inventing tricks or sit down and hum with them. [Decision: what to stop doing. Protagonist: a girl.]",
+        "teen": "A post says that listening to one shabad on loop through exam week guarantees a pass. You have it on repeat, and you have quietly stopped revising the hardest topic. [Decision: what to notice. Protagonist: a teenage boy.]",
+        "young": "The night before your visa interview you have rehearsed fifteen “perfect” answers from an online forum and are awake at 3 a.m. trying to word them so the officer cannot refuse. [Decision: what to let go of. Protagonist: a young woman.]",
+        "adult": "Your teenage son has stopped talking to you. You have read four parenting books, drafted openers and planned which car journey to raise it on. Your plan is getting cleverer and you are getting more frightened. [Decision: what to stop doing. Protagonist: a man.]"
+      },
+      "avoid": "Do not condemn intelligence, planning or preparation; the shabad rejects cleverness as a means of crossing, not thinking itself. Do not promise that the Guru’s mantra guarantees outcomes. Do not turn Gurbani into a technique or count. Keep “none crossed without the Guru” as the Guru’s role, not a verdict on other people.",
+      "distinctFrom": "MPH (two shabads on) moves beyond talk and reputation; E7F (Ang 71) lists many paths and leaves all devices for refuge. AJW is about the anxious mind’s cleverness and the fear that the Guru’s Word loosens."
+    }
+  ]
+}

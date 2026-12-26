@@ -1,0 +1,143 @@
+{
+ "group": "group.MLH",
+ "read": "Guru Arjan Dev Ji begins: I have sought the sanctuary of my God and the Guru has become merciful; through the True Guru’s teaching all entanglements are destroyed; the Lord’s Name, nectar, has taken hold within, and I am enraptured by His gracious glance. The rahao: my mind, cherish the service of the True Guru; God shows His own kindness: do not forget Him from your mind for even an instant. Stanza 2: sing daily the virtues of the Lord of the universe, the destroyer of faults; without the Lord’s Name there is no peace, I have tried and seen every expanse; immersed in praise with ease, one crosses the terrifying ocean. Stanza 3: the merit of pilgrimages, fasts and lakhs of disciplines is found in the dust of the feet of the holy; from whom are you hiding what you do, when He sees, ever present? My God pervades every place and space. Stanza 4: true is His kingdom, true His command, true His seat; true is the creative power He has established and true the world He has made; Nanak, meditate on the True Name; I am forever a sacrifice.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+  "https://www.gurugranthdarpan.net/0048.html"
+ ],
+ "insights": [
+  {
+   "id": "MLH.1",
+   "insight": "From whom are you hiding what you do, when He sees, ever present, pervading every place?",
+   "evidence": [
+    "sg.48.1PA9",
+    "sg.48.J9AR"
+   ],
+   "misunderstanding": "Being honest means everyone needs to know everything about me.",
+   "change": "Bring a hidden habit into the open before the One and, where needed, before a trusted person.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.2",
+   "insight": "Rahao: cherish the Guru’s service and do not forget the merciful One for an instant.",
+   "evidence": [
+    "sg.48.AEGW",
+    "sg.48.8ZV2"
+   ],
+   "misunderstanding": "Remembrance is only for public moments.",
+   "change": "Remember the One in private moments too.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.3",
+   "insight": "The merit of pilgrimages, fasts and disciplines is found in the dust of the holy: humility, not display.",
+   "evidence": [
+    "sg.48.HU9K"
+   ],
+   "misunderstanding": "Outer observance outweighs inner humility.",
+   "change": "Choose humility over display.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.4",
+   "insight": "Having tried every expanse, there is no peace without the Name; praise with ease carries across.",
+   "evidence": [
+    "sg.48.FSV0",
+    "sg.48.0SEJ",
+    "sg.48.WNTR"
+   ],
+   "misunderstanding": "One more experiment will bring peace.",
+   "change": "Stop searching every corner and praise.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.5",
+   "insight": "Taking refuge, the Guru’s teaching destroys all entanglements; true is His kingdom, power and creation.",
+   "evidence": [
+    "sg.48.M8TH",
+    "sg.48.K9P6",
+    "sg.48.1RL5",
+    "sg.48.35T9",
+    "sg.48.2MYR",
+    "sg.48.VZEP"
+   ],
+   "misunderstanding": "Entanglements are untangled by cleverness.",
+   "change": "Bring entanglements to the Guru’s teaching.",
+   "lesson": "siree.86"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.48.50LN",
+   "to": "sg.48.50LN",
+   "role": "heading",
+   "lesson": "siree.86",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.48.M8TH",
+   "to": "sg.48.1RL5",
+   "role": "support",
+   "lesson": "siree.86",
+   "why": "Refuge in God; the Guru’s teaching destroys entanglements; the nectar of the Name within."
+  },
+  {
+   "from": "sg.48.AEGW",
+   "to": "sg.48.8ZV2",
+   "role": "focus",
+   "lesson": "siree.86",
+   "why": "Rahao: cherish the Guru’s service; do not forget the merciful One for an instant."
+  },
+  {
+   "from": "sg.48.FSV0",
+   "to": "sg.48.WNTR",
+   "role": "support",
+   "lesson": "siree.86",
+   "why": "Singing virtues daily; no peace without the Name after trying everything; crossing with ease."
+  },
+  {
+   "from": "sg.48.HU9K",
+   "to": "sg.48.J9AR",
+   "role": "focus",
+   "lesson": "siree.86",
+   "why": "Pilgrimages and fasts in the dust of the holy; from whom are you hiding, when He sees ever present; pervading every place."
+  },
+  {
+   "from": "sg.48.35T9",
+   "to": "sg.48.VZEP",
+   "role": "support",
+   "lesson": "siree.86",
+   "why": "True kingdom, command, seat and creation; the True Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.86",
+   "origins": [
+    "siree.86"
+   ],
+   "focus": [
+    [
+     "sg.48.AEGW",
+     "sg.48.8ZV2"
+    ],
+    [
+     "sg.48.HU9K",
+     "sg.48.1PA9",
+     "sg.48.J9AR"
+    ]
+   ],
+   "teaching": "It asks a person keeping a hidden habit to ask, “from whom am I hiding, when the One is ever present?”, and to bring it into the open in the Guru’s refuge, where entanglements are cut, without confusing honesty with telling everyone everything.",
+   "tension": "We split our lives into what is seen and what is hidden, and the hiding becomes its own entanglement.",
+   "seeds": {
+    "child": "Boy, 9. You have been taking coins from the jar on the kitchen shelf to buy sweets and hiding the wrappers under your bed. [Decision · act: what to do about the jar and the wrappers]",
+    "teen": "Girl, 15. You have been vaping in the school toilets and spraying perfume before going home. Your little sister has noticed the smell. [Decision · act: stop hiding, and to whom to speak]",
+    "young": "Man, 27. You have been hiding late-night spending on the shared card from your partner, moving money around before she checks. [Decision · act: tell her before the statement arrives]",
+    "adult": "Woman, 52. Every night you secretly read your teenage son’s messages and tell yourself it is care. [Decision · interpret: what the secrecy is doing, and talk with him openly]"
+   },
+   "avoid": "Do not equate privacy with dishonesty or demand total disclosure to everyone (the old misconception). “He sees, ever present” is not surveillance or a threat; it is an invitation to stop hiding. Do not shame or moralise about vaping or spending; focus on the hiding. Avoid diagnosing addiction. “Saadhoo dhoor” is humility, not deference to any human.",
+   "distinctFrom": "P3F is about convincing stories that deny wrong; MLH is about secret actions kept hidden and the One ever present. FKC confesses openly; MLH brings a hidden habit into the open. 4ZR, 412 and QNL are about public image; MLH about the private life."
+  }
+ ]
+}

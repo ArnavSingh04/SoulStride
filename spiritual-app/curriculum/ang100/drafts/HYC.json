@@ -1,0 +1,155 @@
+{
+ "group": "group.HYC",
+ "read": "Guru Arjan Dev Ji begins: all things are obtained if the One comes into one’s hands; the jewel of life is fruitful if one speaks the true Word; through the Guru the mansion is reached, by those with it written on their forehead. The rahao: my mind, fix your attention on the One; without the One everything is entanglement, and all attachment to maya is false. Stanza 2: lakhs of joys and kingdoms come if the True Guru looks with grace; if He gives the Lord’s Name for even a single instant, my mind and body are cooled; those with such destiny grasp the True Guru’s feet. Stanza 3: fruitful is the moment, fruitful the hour, when there is love for the True One; pain and suffering do not touch those whose support is the Lord’s Name; grasping the arm, the Guru pulled them out and they crossed over. Stanza 4: beautiful and pure is the place where the saints gather; shelter is found only by those who have found the perfect Guru; Nanak has built his house where there is no death, birth or old age.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+  "https://www.gurugranthdarpan.net/0044.html"
+ ],
+ "insights": [
+  {
+   "id": "HYC.1",
+   "insight": "A single instant of the Name, given by the Guru, cools mind and body; fruitful is the moment spent in love for the True One.",
+   "evidence": [
+    "sg.44.PL95",
+    "sg.44.A0XR"
+   ],
+   "misunderstanding": "A longer prayer always counts for more.",
+   "change": "Give one moment of full loving attention now rather than waiting for a long session.",
+   "lesson": "siree.76"
+  },
+  {
+   "id": "HYC.2",
+   "insight": "Rahao: fix attention on the One; without the One everything is entanglement.",
+   "evidence": [
+    "sg.44.Y3D5",
+    "sg.44.39XJ"
+   ],
+   "misunderstanding": "Focusing on the One means neglecting everything else.",
+   "change": "Let the One be the centre of attention amid many tasks.",
+   "lesson": "siree.76"
+  },
+  {
+   "id": "HYC.3",
+   "insight": "Getting the One, everything is gained; speaking the true Word makes life fruitful.",
+   "evidence": [
+    "sg.44.SNWG",
+    "sg.44.JFAW",
+    "sg.44.XL02"
+   ],
+   "misunderstanding": "The verse promises material gain.",
+   "change": "Look for fruitfulness in the true Word rather than in possessions.",
+   "lesson": "siree.76"
+  },
+  {
+   "id": "HYC.4",
+   "insight": "With the Name as support, pain loosens its grip; the Guru grasps the arm and pulls one across.",
+   "evidence": [
+    "sg.44.YDNT",
+    "sg.44.HBL6",
+    "sg.44.Y5C6",
+    "sg.44.7WE7"
+   ],
+   "misunderstanding": "The Name guarantees freedom from all suffering.",
+   "change": "Lean on the Name in pain.",
+   "lesson": "siree.76"
+  },
+  {
+   "id": "HYC.5",
+   "insight": "The place where the saints gather is beautiful and pure; there Nanak builds his house beyond birth, age and death.",
+   "evidence": [
+    "sg.44.C7SN",
+    "sg.44.A6SF",
+    "sg.44.HVVG"
+   ],
+   "misunderstanding": "Holiness belongs to buildings.",
+   "change": "Seek the company that makes a place holy.",
+   "lesson": "siree.76"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.44.T98F",
+   "to": "sg.44.T98F",
+   "role": "heading",
+   "lesson": "siree.76",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.44.SNWG",
+   "to": "sg.44.XL02",
+   "role": "support",
+   "lesson": "siree.76",
+   "why": "Gaining the One gains all; life fruitful through the true Word."
+  },
+  {
+   "from": "sg.44.Y3D5",
+   "to": "sg.44.39XJ",
+   "role": "focus",
+   "lesson": "siree.76",
+   "why": "Rahao: fix attention on the One; without the One all is entanglement."
+  },
+  {
+   "from": "sg.44.YDNT",
+   "to": "sg.44.YDNT",
+   "role": "support",
+   "lesson": "siree.76",
+   "why": "Lakhs of joys and kingdoms in the Guru’s glance."
+  },
+  {
+   "from": "sg.44.PL95",
+   "to": "sg.44.PL95",
+   "role": "focus",
+   "lesson": "siree.76",
+   "why": "A single instant of the Name cools mind and body."
+  },
+  {
+   "from": "sg.44.HBL6",
+   "to": "sg.44.HBL6",
+   "role": "support",
+   "lesson": "siree.76",
+   "why": "Those so destined grasp the Guru’s feet (glossed against fatalism)."
+  },
+  {
+   "from": "sg.44.A0XR",
+   "to": "sg.44.7WE7",
+   "role": "support",
+   "lesson": "siree.76",
+   "why": "Fruitful the moment of love; the Name as support in pain; the Guru pulls us across."
+  },
+  {
+   "from": "sg.44.C7SN",
+   "to": "sg.44.HVVG",
+   "role": "support",
+   "lesson": "siree.76",
+   "why": "The holy gathering makes a place pure; a house beyond birth, age and death."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.76",
+   "origins": [
+    "siree.76"
+   ],
+   "focus": [
+    [
+     "sg.44.Y3D5",
+     "sg.44.39XJ"
+    ],
+    [
+     "sg.44.PL95"
+    ]
+   ],
+   "teaching": "It asks a person who feels their devotion is worthless because it cannot be long or grand to see that a single instant of the Name, given with love, cools mind and body and makes that moment fruitful.",
+   "tension": "When we cannot manage long practice we feel guilty and do nothing, missing the worth of one loving moment.",
+   "seeds": {
+    "child": "Boy, 7. You think saying “Waheguru” only counts if you do it “for ages”, so you never start. Your teacher shows the class one slow breath with Waheguru in it. [Decision · act: try one breath now]",
+    "teen": "Girl, 17. Revising twelve hours a day, you feel guilty that you cannot manage a full nitnem and so do nothing at all. [Decision · interpret: what one minute of real attention is worth]",
+    "young": "Man, 29. As a junior doctor on fourteen-hour shifts, you feel your spiritual life has died because long paaths are impossible. Between patients you have a minute at the sink. [Decision · act: use the minute]",
+    "adult": "Woman, 45. Caring for twins and your elderly father, you have not had an “hour for God” in years. The kettle has just been switched on. [Decision · notice: the moment while it boils]"
+   },
+   "avoid": "Do not belittle long practice, nitnem or Akhand Paath; the shabad values the quality of a moment, not shortness for its own sake. No promise that the Name removes all pain. “Poorab likhiaa” is not fatalism. The house “beyond death” is contemplative imagery.",
+   "distinctFrom": "YW5 says devotion cannot wait for the right time; HYC says one loving instant has full worth. X5N gathers many hopes into one; HYC gathers attention into one moment. 4U1 warns that an instant of forgetting lets fires flare; HYC shows an instant of remembering cools."
+  }
+ ]
+}

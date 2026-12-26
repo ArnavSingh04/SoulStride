@@ -1,0 +1,136 @@
+{
+ "group": "group.7YR",
+ "read": "Guru Amardas Ji begins: when the bride knows her Husband as her own, she places body and mind before Him; she does the deeds that happy brides do; with ease she meets the True One, who gives true greatness. The rahao: brother, without the Guru there is no devotion; without the Guru devotion is not obtained, however much everyone longs for it. Stanza 2: the bride wanders through countless births in love of another; without the Guru she gets no sleep and her night passes in pain; without the Word the Husband is not found and life is wasted. Stanza 3: saying “I, I”, she wanders the world, but wealth and property do not go with her; blind, she does not remember the Name and is bound by death; meeting the True Guru she finds the wealth, cherishing the Lord’s Name in her heart. Stanza 4: those dyed in the Name are pure, with the Guru’s natural ease; body and mind are dyed in love and the tongue savours it; Nanak, the colour the Lord applied from the beginning never fades.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=31",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=32",
+  "https://www.gurugranthdarpan.net/0031.html",
+  "https://www.gurugranthdarpan.net/0032.html"
+ ],
+ "insights": [
+  {
+   "id": "7YR.1",
+   "insight": "Rahao: devotion does not come without the Guru, however much everyone longs for it; longing needs guidance.",
+   "evidence": [
+    "sg.31.YG7S",
+    "sg.31.ZYWA"
+   ],
+   "misunderstanding": "If I want something deeply enough, I need no guidance.",
+   "change": "Bring one’s longing to the Guru’s Word and to someone who can teach.",
+   "lesson": "siree.47"
+  },
+  {
+   "id": "7YR.2",
+   "insight": "When the bride knows the Husband as her own she offers body and mind naturally: devotion grows from recognising belonging.",
+   "evidence": [
+    "sg.31.74CH",
+    "sg.31.SWV7",
+    "sg.31.3D1E"
+   ],
+   "misunderstanding": "Devotion is forced effort.",
+   "change": "Let offering flow from knowing whose one is.",
+   "lesson": "siree.47"
+  },
+  {
+   "id": "7YR.3",
+   "insight": "Without the Guru and the Word, love of another keeps the night sleepless and life wasted.",
+   "evidence": [
+    "sg.31.YBUP",
+    "sg.31.F3LM",
+    "sg.31.2QG0"
+   ],
+   "misunderstanding": "Sleeplessness is a literal punishment.",
+   "change": "Notice the restlessness of a heart without guidance.",
+   "lesson": "siree.47"
+  },
+  {
+   "id": "7YR.4",
+   "insight": "Saying “I, I” one wanders, but wealth does not go along; meeting the Guru reveals the true wealth.",
+   "evidence": [
+    "sg.32.F96R",
+    "sg.32.VMGG",
+    "sg.32.3T8V"
+   ],
+   "misunderstanding": "Wealth and property are evil in themselves.",
+   "change": "Hold possessions lightly and the Name close.",
+   "lesson": "siree.47"
+  },
+  {
+   "id": "7YR.5",
+   "insight": "The colour of the Name, dyed through the Guru’s ease, does not fade.",
+   "evidence": [
+    "sg.32.3ZLU",
+    "sg.32.3WCJ",
+    "sg.32.YY4A"
+   ],
+   "misunderstanding": "Feelings of devotion must be constant to be real.",
+   "change": "Trust a colour deeper than moods.",
+   "lesson": "siree.47"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.31.KF4G",
+   "to": "sg.31.KF4G",
+   "role": "heading",
+   "lesson": "siree.47",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.31.74CH",
+   "to": "sg.31.ZYWA",
+   "role": "focus",
+   "lesson": "siree.47",
+   "why": "Knowing the Husband as her own, offering body and mind; the rahao: no devotion without the Guru, however much all long for it."
+  },
+  {
+   "from": "sg.31.YBUP",
+   "to": "sg.31.2QG0",
+   "role": "support",
+   "lesson": "siree.47",
+   "why": "Wandering in duality; sleepless nights without the Guru; without the Word life wasted."
+  },
+  {
+   "from": "sg.32.F96R",
+   "to": "sg.32.3T8V",
+   "role": "support",
+   "lesson": "siree.47",
+   "why": "“I, I”, wealth that does not go along; the Guru reveals the wealth of the Name."
+  },
+  {
+   "from": "sg.32.3ZLU",
+   "to": "sg.32.YY4A",
+   "role": "support",
+   "lesson": "siree.47",
+   "why": "Dyed in the Name, body and mind coloured; the colour that never fades."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.47",
+   "origins": [
+    "siree.47"
+   ],
+   "focus": [
+    [
+     "sg.31.74CH",
+     "sg.31.SWV7",
+     "sg.31.3D1E",
+     "sg.31.YG7S",
+     "sg.31.ZYWA"
+    ]
+   ],
+   "teaching": "It asks a person who deeply longs for devotion to accept that longing alone is not enough and to take guidance from the Guru, through whom the Beloved is known as one’s own and body and mind are offered naturally.",
+   "tension": "We long for a real spiritual life but want to build it alone, on our own terms, and stay stuck.",
+   "seeds": {
+    "child": "Girl, 10. You badly want to play the harmonium and watch videos every night, but you refuse to join the class because you want to “figure it out yourself”. You are stuck on the same three notes. [Decision · act: whether to join the class]",
+    "teen": "Boy, 15. Since a youth camp you feel a strong pull towards Sikhi and have been assembling your own mix of quotes from the internet. A sevadar offers a weekly santhiya class. [Decision · prioritise: his own collection or the class]",
+    "young": "Woman, 24. After a hard year you long for Waheguru, and you read only the lines of Gurbani that comfort you, skipping those that ask you to change. A friend notices you only read “the nice bits”. [Decision · interpret: what being guided would mean]",
+    "adult": "Man, 54. For decades you have wanted a real bond with Waheguru, yet Gurbani has been background sound at functions. Your wife invites you to her early class on the meaning of the shabads. [Decision · act: accept the invitation or keep wanting from a distance]"
+   },
+   "avoid": "“Guru” is the Guru’s Word and guidance, not any living human claiming to be a guru; never use the lesson to endorse personal gurus or deras. The bride imagery is for every soul. Do not shame longing; the shabad honours it and says it needs the Guru. The fading or unfading colour is not a measure of the learner’s feelings.",
+   "distinctFrom": "DDU (next) asks what life is for without devotion and why self-talk cannot remove ego; 7YR says longing needs guidance. 1E8 asks us to abide in truth without hedging; 7YR asks us to let longing be guided. 3HE warns against copying; 7YR against going it alone."
+  }
+ ]
+}

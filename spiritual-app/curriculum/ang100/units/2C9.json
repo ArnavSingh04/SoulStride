@@ -1,0 +1,88 @@
+{
+ "group": "group.2C9",
+ "read": "Guru Nanak Dev Ji, Siree Raag Ghar 2 (shabad 24, the first in Ghar 2), between shabad 23 (buy only what stays with you; the false trader snared like a deer) and shabad 25 (the One is the enjoyer, the robe and the bed). Wealth, youth and a little flower are guests for four days; like the leaves of the water lily they wilt, fade and pass. The rahao: dear one (piaariaa, addressed to the listener), enjoy the love while youth is new and fresh; the days are few and running out (or: you have grown weary), and the robe of the body has grown old. Read with Sahib Singh and the course line notes, the love is the Lord’s; Sant Singh Khalsa renders it “be happy”. Stanza 2: my lively (or dear) friends have gone to sleep in the graveyard; I too must go, torn in two minds, weeping in a thin voice. Stanza 3: fair bride, have you not heard the news with your own ears? You must go to your in-laws’ home; you cannot stay for ever at your parents’. Stanza 4: Nanak, know that she who sleeps at her parents’ home is robbed in broad daylight (or: a wall has been broken in); she has lost her bundle of virtues and departs with a bundle of faults tied up. In the imagery the parents’ home is this world and the in-laws’ home the Lord’s. The movement runs from lyric transience, through the invitation to love now and a tender admission of mortality, to a wake-up call about heedless sleep and what one is packing for the journey.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "2C9.1",
+   "insight": "Wealth, youth and the flower are guests for four days and wilt like water-lily leaves: lovely, brief, and not worthless because brief.",
+   "evidence": ["sg.23.CLJC", "sg.23.WTTY"],
+   "misunderstanding": "Something that lasts a short time has no value, or should be held on to and saved for later.",
+   "change": "Enjoy a brief gift as a guest while it is here, neither clutching it nor dismissing it.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.2",
+   "insight": "Rahao: enjoy the love while youth is new and fresh, because the days are few and the body’s robe grows old. In the reading followed, this is the Lord’s love, and the fresh, good days are its season. Sahib Singh hears a warning not to leave it until the worn-out body can no longer take it up; for those already past youth the lesson applies that urgency as “today, not a better day”, and the adult read marks this as the lesson’s application.",
+   "evidence": ["sg.23.XBDK", "sg.23.AKET"],
+   "misunderstanding": "Love of the Lord belongs to old age or hard times; or, for someone already old, there is no point beginning it now.",
+   "change": "Let good days and remaining days alike be the time for the love now, without bargaining, bracing or deferring.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.3",
+   "insight": "Lively friends asleep in the graveyard and “I too must go”, said in a thin, weeping voice: mortality admitted tenderly, in the first person.",
+   "evidence": ["sg.23.DLVJ", "sg.23.T48U"],
+   "misunderstanding": "The stanza is a threat meant to frighten, or the tears are weakness to be got over.",
+   "change": "Let the knowledge of passing soften and wake rather than frighten, and meet someone else’s sense of decline with company rather than either agreement that it is over or distraction.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.4",
+   "insight": "The bride has heard but not heard with her own ears that she cannot stay for ever at her parents’ home: this world is not the permanent home.",
+   "evidence": ["sg.23.VN1F", "sg.23.81ZJ"],
+   "misunderstanding": "It is a lesson about women’s marriage customs; or knowing that life passes is the same as letting it reach you.",
+   "change": "Let the news reach me personally, as a fact about my own days and habits, not only as a saying.",
+   "lesson": "siree.24"
+  },
+  {
+   "id": "2C9.5",
+   "insight": "Asleep at her parents’ home she is robbed in daylight: through heedlessness in comfortable days the bundle of virtues is lost and faults are tied up for the journey.",
+   "evidence": ["sg.23.LEBS", "sg.23.ZPJL"],
+   "misunderstanding": "Rest or sleep itself is wrong; or only big decisions shape what a person carries.",
+   "change": "Notice what ordinary days are packing, and change what goes in today, without drastic gestures or bargains.",
+   "lesson": "siree.24"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.23.7JXR",
+   "to": "sg.23.7JXR",
+   "role": "heading",
+   "lesson": "siree.24",
+   "why": "Siree Raag Mahalla 1 Ghar 2 heading; the teen, young and adult reads name Guru Nanak Dev Ji, Siree Raag and Ghar 2."
+  },
+  {
+   "from": "sg.23.CLJC",
+   "to": "sg.23.AKET",
+   "role": "focus",
+   "lesson": "siree.24",
+   "why": "The four-day guests and the rahao open the reader: the child sunflower and bubbles, the teen’s kirtan “for when you’re old”, and the adult’s “days are fewer, not finished” all turn on these four lines."
+  },
+  {
+   "from": "sg.23.DLVJ",
+   "to": "sg.23.T48U",
+   "role": "context",
+   "lesson": "siree.24",
+   "why": "Friends asleep in the graveyard and “I too must go” are read tenderly in place in every older read; no decision uses a death, and the adult recall meets a neighbour’s “my time’s gone” with company."
+  },
+  {
+   "from": "sg.23.VN1F",
+   "to": "sg.23.81ZJ",
+   "role": "support",
+   "lesson": "siree.24",
+   "why": "Hearing the news with one’s own ears supports the young reporter’s “When did you stop?” and the postman hearing his own voice note; the parents’ and in-laws’ homes are named as imagery of this world and the Lord’s home."
+  },
+  {
+   "from": "sg.23.LEBS",
+   "to": "sg.23.ZPJL",
+   "role": "focus",
+   "lesson": "siree.24",
+   "why": "Sleeping at home, robbed in daylight, the bundle of virtues lost and faults tied up: the second excerpt carries the child’s petals, the young newsroom chat and the adult’s mornings."
+  }
+ ],
+ "gaps": []
+}

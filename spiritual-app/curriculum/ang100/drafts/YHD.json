@@ -1,0 +1,68 @@
+{
+ "group": "group.YHD",
+ "read": "Second chhant stanza of Guru Arjan Dev Ji, answering the dakhna in group.NBP. Your words are incomparable and infinite, the saints' support — reflect on the Bani. Remembering with every breath and every mouthful, with complete faith, how could we forget You from the mind? Not for an instant can You be set aside, O virtuous One, our very life. The Master grants the mind's longing and knows the pain of the soul; Master of the masterless, companion of all; meditating, life is not lost in the gamble. Nanak's prayer to God: by grace carry me across the terrifying world-ocean. Taught with its dakhna as one lesson (siree.NBP).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "YHD.1",
+   "insight": "The Guru's Word is the saints' support and is to be reflected on, not only recited.",
+   "evidence": [
+    "sg.80.JMTS"
+   ],
+   "misunderstanding": "That reflection replaces devotion or vice versa.",
+   "change": "A person lingers with one line rather than rushing through.",
+   "lesson": "siree.NBP"
+  },
+  {
+   "id": "YHD.2",
+   "insight": "Remembrance with every breath and mouthful (saas giraas) — how could one forget the One who is life itself?",
+   "evidence": [
+    "sg.80.BF6P",
+    "sg.80.13G6"
+   ],
+   "misunderstanding": "That this demands constant conscious repetition or guilt for every lapse.",
+   "change": "Ordinary acts like breathing and eating become reminders rather than interruptions.",
+   "lesson": "siree.NBP"
+  },
+  {
+   "id": "YHD.3",
+   "insight": "The Master knows the soul's pain and is Master of the masterless; life is not lost in the gamble when remembered.",
+   "evidence": [
+    "sg.80.KZXZ",
+    "sg.80.0H3R",
+    "sg.80.0J10"
+   ],
+   "misunderstanding": "That the line promises every wish will be granted.",
+   "change": "A person brings their real pain into prayer.",
+   "lesson": "siree.NBP"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.RJZW",
+   "to": "sg.80.RJZW",
+   "role": "heading",
+   "lesson": "siree.NBP",
+   "why": "'Chhant' sub-heading."
+  },
+  {
+   "from": "sg.80.JMTS",
+   "to": "sg.80.13G6",
+   "role": "focus",
+   "lesson": "siree.NBP",
+   "why": "Bani as support and 'with every breath and mouthful, how could we forget?' — excerpted with the NBP dakhna."
+  },
+  {
+   "from": "sg.80.KZXZ",
+   "to": "sg.80.0J10",
+   "role": "support",
+   "lesson": "siree.NBP",
+   "why": "The Master knows the soul's pain, Master of the masterless, life not lost in the gamble, prayer to cross — the trust behind the remembrance (YHD.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": []
+}

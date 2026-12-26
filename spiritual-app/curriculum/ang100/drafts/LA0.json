@@ -1,0 +1,172 @@
+{
+  "group": "group.LA0",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 6. Stanza 1: repetition, austerity and restraint, living at pilgrimage places, merit, charity and good works, what are they without the True One? As one sows so one reaps; without virtue life is wasted. The rahao: bride, peace comes in being a servant of virtue; give up faults and merge, and the Guru’s teaching makes one whole. Stanza 2: a merchant without capital looks in all four directions, not understanding his own root (mool), while the goods remain in his own house; without the merchandise there is great pain, and the false is robbed by falsehood. Stanza 3: profit is ever new, night and day, for the one who examines the jewel with reflection; finding the goods in one’s own house, one leaves with the task accomplished; trade with the traders, and the Gurmukh contemplates the Divine. Stanzas 4–6: the company of saints is found when the Uniter unites; one who knows oneself finds the palace within the house; the bride who knows her Companion is called into the palace. Stanza 7: lost, I climb the desert and the mountain and wander the forest, yet without the Guru there is no understanding; forgetting the Name I keep coming and going. Stanza 8: go and ask the travellers who went as servants; knowing their King, they meet no obstacle at His door; Nanak, the One alone pervades all.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=56",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=57",
+    "https://www.gurugranthdarpan.net/0056.html",
+    "https://www.gurugranthdarpan.net/0057.html"
+  ],
+  "insights": [
+    {
+      "id": "LA0.1",
+      "insight": "The merchant without capital looks in every direction, not understanding his own root, while the goods lie in his own house.",
+      "evidence": [
+        "sg.56.0WVF",
+        "sg.56.BTCQ",
+        "sg.56.9BC5"
+      ],
+      "misunderstanding": "That outward search, travel or learning is forbidden.",
+      "change": "A person restlessly seeking the next place, course or product can ask what capital they already hold within and have not examined.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.2",
+      "insight": "Profit is ever new for the one who examines the jewel; trading alongside fellow traders, the Gurmukh contemplates the Divine.",
+      "evidence": [
+        "sg.56.A14S",
+        "sg.56.74VD",
+        "sg.56.VZX3"
+      ],
+      "misunderstanding": "That inner work is solitary.",
+      "change": "A person can examine the jewel within regularly and do so with others who seek.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.3",
+      "insight": "Practices and good works without truth leave life empty; one reaps what one sows.",
+      "evidence": [
+        "sg.56.JE1W",
+        "sg.56.7FUH",
+        "sg.56.RG2M"
+      ],
+      "misunderstanding": "That practices and charity are worthless, or that karma is a threat.",
+      "change": "A person can ask whether their practices are joined to truth.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.4",
+      "insight": "Peace lies in becoming a servant of virtue, letting faults go and being made whole by the Guru’s teaching.",
+      "evidence": [
+        "sg.56.GCW0",
+        "sg.56.S73J"
+      ],
+      "misunderstanding": "That this is a demand for perfection.",
+      "change": "A person can choose one fault to let go and one virtue to serve.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.5",
+      "insight": "Knowing oneself reveals the palace within the house.",
+      "evidence": [
+        "sg.56.SQ55",
+        "sg.56.LET6",
+        "sg.57.LZ4W"
+      ],
+      "misunderstanding": "That self-knowledge means self-absorption.",
+      "change": "A person can treat self-examination as a door to the Divine.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.6",
+      "insight": "Wandering desert, mountain and forest without the Guru brings no understanding; the travellers who went as servants knew their King and met no obstacle.",
+      "evidence": [
+        "sg.57.CUQZ",
+        "sg.57.22YR",
+        "sg.57.SMQQ",
+        "sg.57.2WRB",
+        "sg.57.23M3"
+      ],
+      "misunderstanding": "That pilgrimage or travel is condemned.",
+      "change": "A person can learn from those who walked the path as servants.",
+      "lesson": "siree.LA0"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.56.YGTM",
+      "to": "sg.56.YGTM",
+      "role": "heading",
+      "lesson": "siree.LA0",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 6."
+    },
+    {
+      "from": "sg.56.JE1W",
+      "to": "sg.56.RG2M",
+      "role": "support",
+      "lesson": "siree.LA0",
+      "why": "Practices, pilgrimage and charity are empty without truth; as one sows, one reaps: sets up the search for real capital."
+    },
+    {
+      "from": "sg.56.GCW0",
+      "to": "sg.56.S73J",
+      "role": "support",
+      "lesson": "siree.LA0",
+      "why": "Rahao: peace in being a servant of virtue; the Guru’s teaching makes whole: the ground beneath the merchant image."
+    },
+    {
+      "from": "sg.56.0WVF",
+      "to": "sg.56.VZX3",
+      "role": "focus",
+      "lesson": "siree.LA0",
+      "why": "The merchant without capital looking in all four directions while the goods are at home; examining the jewel; trading with fellow traders."
+    },
+    {
+      "from": "sg.56.ZD2X",
+      "to": "sg.56.CH4S",
+      "role": "context",
+      "lesson": "siree.LA0",
+      "why": "Holy company through the Uniter; light within; resting in truth: read in place."
+    },
+    {
+      "from": "sg.56.SQ55",
+      "to": "sg.57.LZ4W",
+      "role": "support",
+      "lesson": "siree.LA0",
+      "why": "Know yourself and find the palace within the house: the inner turn of the merchant image."
+    },
+    {
+      "from": "sg.57.QYLF",
+      "to": "sg.57.QZ5P",
+      "role": "context",
+      "lesson": "siree.LA0",
+      "why": "The bride who knows her Companion is called into the palace: read in place."
+    },
+    {
+      "from": "sg.57.CUQZ",
+      "to": "sg.57.ABMW",
+      "role": "support",
+      "lesson": "siree.LA0",
+      "why": "Wandering desert, mountain and forest without the Guru; ask the travellers who went as servants: the search outside and its answer."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.LA0",
+      "origins": [
+        "siree.LA0"
+      ],
+      "focus": [
+        [
+          "sg.56.0WVF",
+          "sg.56.BTCQ",
+          "sg.56.9BC5",
+          "sg.56.A14S",
+          "sg.56.74VD",
+          "sg.56.VZX3"
+        ]
+      ],
+      "teaching": "Stop scanning every direction for what you lack: examine the jewel you already carry within, and trade in it alongside others who seek.",
+      "tension": "Restless searching for the next place, product, course or experience that will finally make us whole, while the capital at home goes unexamined.",
+      "seeds": {
+        "child": "Before your first swimming gala you want to buy a “calm” bracelet at the school fair. Your dad reminds you of the Waheguru simran you already know by heart. [Decision: what to do. Protagonist: a girl.]",
+        "teen": "You are sure you would finally feel close to Waheguru if you could get to the summer camp in Punjab your friends go to. Meanwhile the gutka your mum gave you sits unopened in your drawer. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "Leeds, then Berlin, now Toronto: each move was meant to make you feel settled at last, and in each new flat the same restlessness unpacks itself first. [Decision: how to read the situation. Protagonist: a young woman.]",
+        "adult": "Forty unread books on Sikh history and spirituality line your shelf, each bought as the one that would finally get you going, while your own morning Japji has lapsed. [Decision: what to put first. Protagonist: a man.]"
+      },
+      "avoid": "Do not forbid travel, learning or new experiences; the shabad faults searching outward while the goods at home go unexamined. Avoid consumer-shaming as the whole point; the capital is the Name and virtue. Keep “as one sows, so one reaps” free of threat.",
+      "distinctFrom": "9BG.awake is presence missed through sleep; AGB (Ang 62–63) is life beautifully built but empty of love; N2K (Ang 60) is the bride wandering in pride. LA0 is the merchant without capital and the jewel at home, examined with fellow traders."
+    }
+  ]
+}

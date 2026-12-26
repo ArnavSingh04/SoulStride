@@ -1,0 +1,202 @@
+{
+  "group": "group.2N4",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 8, closing his Siree Raag ashtapadis (numbering 8|17|8|25). Stanza 1: serving the True Guru the mind becomes pure and the body sanctified; meeting the deep, unfathomable One brings bliss and lasting peace; sitting in true company the true Name steadies the mind. The rahao: mind, serve the True Guru without hesitation (nisang); serving the Guru, Hari dwells within and not a speck of dirt clings. Stanza 2: honour comes through the true Word; the speaker offers himself to those who stilled ego and recognised the One; the self-willed do not know truth and find no place. Stanza 3: truth is food and clothing and dwelling; praise the True One and live in the Word; through the Guru the One is recognised in all and one dwells at home within. Stanza 4: seeing truth and speaking truth, body and mind become true; true testimony, true teaching, true repute; those who forget truth leave weeping. Stanza 5: those who did not serve the Guru, why did they come? At death’s door they are bound and beaten and their cries unheard, wasting life in birth after birth. Stanza 6: seeing the world on fire, they ran to the True Guru’s refuge; the Guru grounded them in truth and a disciplined life (sanjam); the True Guru is a true ship and the Word carries across. Stanzas 7–8: through countless lives there is no release without the Guru; scholars and silent sages tire, losing honour in love of the other; those the True One attaches do true work every day, live in the true palace at home within; Nanak, devotees are forever at peace, absorbed in the true Name.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=69",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=70",
+    "https://www.gurugranthdarpan.net/0069.html",
+    "https://www.gurugranthdarpan.net/0070.html"
+  ],
+  "insights": [
+    {
+      "id": "2N4.1",
+      "insight": "The rahao asks for service of the True Guru without hesitation, reservation or self-consciousness (nisang); with Hari within, no speck of dirt clings.",
+      "evidence": [
+        "sg.69.A590",
+        "sg.69.3ER3"
+      ],
+      "misunderstanding": "That nisang means reckless, or that service means doing whatever anyone demands.",
+      "change": "A person who holds back from serving because of how it looks or what others will think can step forward wholeheartedly.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.2",
+      "insight": "Seeing truly and speaking truly make body and mind true; true teaching and true repute follow.",
+      "evidence": [
+        "sg.69.4G00",
+        "sg.69.G1JN"
+      ],
+      "misunderstanding": "That truth-telling means bluntness without care.",
+      "change": "A person can let what they look at and what they say be governed by truth, even when silence is easier.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.3",
+      "insight": "Seeing the world ablaze, some run to the Guru’s refuge, where they are grounded in truth and a disciplined life; the Guru is a true ship.",
+      "evidence": [
+        "sg.70.5TPK",
+        "sg.70.98NY",
+        "sg.70.KYW5"
+      ],
+      "misunderstanding": "That refuge means escape from the world.",
+      "change": "A person overwhelmed by the world’s fires can turn to the Guru and to a steady discipline of truth.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.4",
+      "insight": "Serving the Guru purifies mind and body and true company steadies the mind with the Name.",
+      "evidence": [
+        "sg.69.9SRH",
+        "sg.69.074L",
+        "sg.69.AW63"
+      ],
+      "misunderstanding": "That purity is about bodily ritual.",
+      "change": "A person can seek steadiness in true company.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.5",
+      "insight": "Truth becomes food, clothing and home, and the One is recognised in all.",
+      "evidence": [
+        "sg.69.0LEY",
+        "sg.69.QZB7",
+        "sg.69.VSWJ"
+      ],
+      "misunderstanding": "That this is literal diet or dress.",
+      "change": "A person can let truth shape the ordinary.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.6",
+      "insight": "Life without serving the Guru is pictured as bondage at death’s door with cries unheard.",
+      "evidence": [
+        "sg.69.JX61",
+        "sg.69.0MYN",
+        "sg.69.211T"
+      ],
+      "misunderstanding": "That this is a literal threat of punishment for not being religious.",
+      "change": "A person can hear the stakes as spiritual imagery and not as fear.",
+      "lesson": "siree.2N4"
+    },
+    {
+      "id": "2N4.7",
+      "insight": "Those attached to truth make it their daily work and dwell at home within, at peace.",
+      "evidence": [
+        "sg.70.UABL",
+        "sg.70.YFXT",
+        "sg.70.68CV"
+      ],
+      "misunderstanding": "That truth is an occasional act.",
+      "change": "A person can make truth a daily practice.",
+      "lesson": "siree.2N4"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.69.AS8D",
+      "to": "sg.69.AS8D",
+      "role": "heading",
+      "lesson": "siree.2N4",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.69.9SRH",
+      "to": "sg.69.AW63",
+      "role": "support",
+      "lesson": "siree.2N4",
+      "why": "Serving the Guru purifies; true company steadies the mind with the Name."
+    },
+    {
+      "from": "sg.69.A590",
+      "to": "sg.69.3ER3",
+      "role": "focus",
+      "lesson": "siree.2N4",
+      "why": "Rahao: serve the True Guru without hesitation; with Hari within no speck of dirt clings."
+    },
+    {
+      "from": "sg.69.N4G2",
+      "to": "sg.69.70J7",
+      "role": "support",
+      "lesson": "siree.2N4",
+      "why": "Honour through the Word; devotion to those who stilled ego; the self-willed find no place."
+    },
+    {
+      "from": "sg.69.0LEY",
+      "to": "sg.69.VSWJ",
+      "role": "context",
+      "lesson": "siree.2N4",
+      "why": "Truth as food, clothing and home; the One recognised in all: read in place."
+    },
+    {
+      "from": "sg.69.4G00",
+      "to": "sg.69.G1JN",
+      "role": "focus",
+      "lesson": "siree.2N4",
+      "why": "Seeing truth and speaking truth make body and mind true; true teaching and repute."
+    },
+    {
+      "from": "sg.69.4MKT",
+      "to": "sg.69.4MKT",
+      "role": "support",
+      "lesson": "siree.2N4",
+      "why": "Those who forget truth leave weeping: the cost, read without threat."
+    },
+    {
+      "from": "sg.69.JX61",
+      "to": "sg.69.211T",
+      "role": "context",
+      "lesson": "siree.2N4",
+      "why": "Bound at death’s door, cries unheard: spiritual imagery read in place, never used to frighten."
+    },
+    {
+      "from": "sg.70.5TPK",
+      "to": "sg.70.KYW5",
+      "role": "support",
+      "lesson": "siree.2N4",
+      "why": "Seeing the world on fire, running to the Guru’s refuge, grounded in truth and discipline; the true ship."
+    },
+    {
+      "from": "sg.70.HD8X",
+      "to": "sg.70.G4W7",
+      "role": "context",
+      "lesson": "siree.2N4",
+      "why": "Countless lives without release; scholars and silent sages tire: read in place."
+    },
+    {
+      "from": "sg.70.UABL",
+      "to": "sg.70.68CV",
+      "role": "support",
+      "lesson": "siree.2N4",
+      "why": "Those attached to truth do true work daily and live at home within: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.2N4",
+      "origins": [
+        "siree.2N4"
+      ],
+      "focus": [
+        [
+          "sg.69.A590",
+          "sg.69.3ER3"
+        ],
+        [
+          "sg.69.4G00",
+          "sg.69.G1JN"
+        ]
+      ],
+      "teaching": "Serve the Guru without holding back for fear of how it looks, and let truth govern what you look at and what you say, until body and mind become true.",
+      "tension": "Hesitating to serve or speak truly because of embarrassment, status or what others will think.",
+      "seeds": {
+        "child": "Your class is picking up litter in the park and you hang back because someone from your street might see you carrying a rubbish bag. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "In RE a classmate repeats a false claim about Sikhs. You know the answer, but you hesitate because you will become “the religious one”. [Decision: whether and what to say. Protagonist: a teenage girl.]",
+        "young": "You help at the gurdwara’s winter night shelter, but you only take shifts in the back kitchen, never the front desk where someone from your office might see you. [Decision: what to do. Protagonist: a young man.]",
+        "adult": "As a head teacher you help in the gurdwara kitchen every month but always take the clipboard rather than the sink, so that people still see you as the head. [Decision: what to let go of. Protagonist: a woman.]"
+      },
+      "avoid": "Do not use stanza 5’s imagery of death’s door to frighten or threaten. Do not present nisang as permission to override others or to serve unsafely. Keep truth-telling caring rather than blunt. Avoid shaming the learner for hesitation; it is the tension the rahao names.",
+      "distinctFrom": "QG0 is becoming the servant of servants; 22S is falseness of mind and tongue; EN1 is the Guru as ship in a shoreless sea. 2N4 is serving without hesitation and truthful seeing and speaking that make one true."
+    }
+  ]
+}

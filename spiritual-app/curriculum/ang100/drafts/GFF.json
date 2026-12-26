@@ -1,0 +1,134 @@
+{
+ "group": "group.GFF",
+ "read": "Guru Arjan Dev Ji begins: rising early, we pamper the body, foolish and ignorant, without understanding; that God does not come to mind, and the body will be left in the wilderness; attune your mind to the True Guru and enjoy His love forever. The rahao: mortal, you came to earn a profit; what useless pursuit are you attached to? Your whole night is coming to an end. Stanza 2: animals and birds frolic and play, not seeing death; humans are with them, caught in maya’s net; those who cherish the True Name are seen to be free. Stanza 3: the house you must abandon and leave behind is lodged in your mind, while the place you must go and live gives you no concern; those caught in the snare who fall at the Guru’s feet are released. Stanza 4: no one else can save us, I see no other; having searched in all four directions, I have come to His sanctuary; Nanak, the True King has pulled me out as I was drowning.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=43",
+  "https://www.gurugranthdarpan.net/0043.html"
+ ],
+ "insights": [
+  {
+   "id": "GFF.1",
+   "insight": "Rising early only to pamper the body, one forgets the One; the body will be left behind.",
+   "evidence": [
+    "sg.43.LGVW",
+    "sg.43.3QZ5",
+    "sg.43.FHT8"
+   ],
+   "misunderstanding": "Caring for the body is wrong.",
+   "change": "Give the first part of the morning to remembrance as well as to the body.",
+   "lesson": "siree.73"
+  },
+  {
+   "id": "GFF.2",
+   "insight": "Rahao: you came to earn a profit; what useless pursuit has your attention while life’s night runs out?",
+   "evidence": [
+    "sg.43.X06F",
+    "sg.43.7VSH"
+   ],
+   "misunderstanding": "The lesson of the passing night must be to sleep less.",
+   "change": "Ask what one’s days are earning.",
+   "lesson": "siree.73"
+  },
+  {
+   "id": "GFF.3",
+   "insight": "The house we must leave is lodged in the mind, while where we are going gets no thought.",
+   "evidence": [
+    "sg.43.MBYM",
+    "sg.43.ZR2W",
+    "sg.43.FS69"
+   ],
+   "misunderstanding": "Homes and possessions are worthless.",
+   "change": "Give as much care to the inner life as to the house.",
+   "lesson": "siree.73"
+  },
+  {
+   "id": "GFF.4",
+   "insight": "Animals and birds play unaware of death; humans caught in maya’s net are no different unless they cherish the Name.",
+   "evidence": [
+    "sg.43.XWVN",
+    "sg.43.L9TB",
+    "sg.43.BQJD"
+   ],
+   "misunderstanding": "Enjoyment and play are bad.",
+   "change": "Enjoy while remembering where life is going.",
+   "lesson": "siree.73"
+  },
+  {
+   "id": "GFF.5",
+   "insight": "Searching in all directions, Nanak comes to the sanctuary and the True King pulls him out as he drowns.",
+   "evidence": [
+    "sg.43.9B41",
+    "sg.43.GX9M",
+    "sg.43.U9T1"
+   ],
+   "misunderstanding": "Refuge is a last resort for the desperate only.",
+   "change": "Seek refuge before drowning.",
+   "lesson": "siree.73"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.43.HZ0D",
+   "to": "sg.43.HZ0D",
+   "role": "heading",
+   "lesson": "siree.73",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.43.LGVW",
+   "to": "sg.43.7VSH",
+   "role": "focus",
+   "lesson": "siree.73",
+   "why": "Rising early to pamper the body, God forgotten, the body left in the wilderness, attunement to the Guru, and the rahao: you came to earn; life’s night is ending."
+  },
+  {
+   "from": "sg.43.XWVN",
+   "to": "sg.43.BQJD",
+   "role": "support",
+   "lesson": "siree.73",
+   "why": "Animals and birds frolic unaware of death; humans in maya’s net; freedom in the Name."
+  },
+  {
+   "from": "sg.43.MBYM",
+   "to": "sg.43.FS69",
+   "role": "support",
+   "lesson": "siree.73",
+   "why": "The house we must leave lodged in the mind; no thought for where we go; release at the Guru’s feet."
+  },
+  {
+   "from": "sg.43.9B41",
+   "to": "sg.43.U9T1",
+   "role": "support",
+   "lesson": "siree.73",
+   "why": "No other protector; sanctuary after searching; the True King pulls out the drowning."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.73",
+   "origins": [
+    "siree.73"
+   ],
+   "focus": [
+    [
+     "sg.43.LGVW",
+     "sg.43.3QZ5",
+     "sg.43.FHT8",
+     "sg.43.X06F",
+     "sg.43.7VSH"
+    ]
+   ],
+   "teaching": "It asks a person whose first hours and best care go to polishing the body and the house they must one day leave to remember what they came to earn, the Name, while life’s night is still running.",
+   "tension": "We tend carefully to what we will leave behind and leave untended what we will carry.",
+   "seeds": {
+    "child": "Girl, 9. Every morning you spend ages choosing hair clips and glitter and are always late for the bus. Your little brother manages his morning prayer in the time you take. [Decision · prioritise: what goes first in her morning]",
+    "teen": "Boy, 16. Your morning is a 45-minute routine of skincare, hair and outfit photos, and you dropped your short morning paath because “there’s no time”. [Decision · act: fit the paath back in]",
+    "young": "Woman, 25. You spent a year renovating your rented flat to perfection and are planning the next room, though you will move abroad within a year. [Decision · notice: what she is tending and what she is not]",
+    "adult": "Man, 57. Your days are full of pleasant routines, golf, the club, holidays, and you realise you live as carefree as the birds on the course, never asking where your life is going. [Decision · interpret: what profit he came to earn]"
+   },
+   "avoid": "Do not shame grooming, exercise, health care or making a home; the point is giving them the attention due to the Name. The wilderness, death and drowning are contemplative images, not fear tactics. Not a rule about waking times or sleep (the old misconception).",
+   "distinctFrom": "36H tells the mind “now is the time” and to take the profit home; GFF’s distinct images are the morning pampering of the body and the house lodged in the mind while the destination is ignored. 2C9 is about youth’s season; YW5 about not waiting for the right time; GFF about misplaced care."
+  }
+ ]
+}

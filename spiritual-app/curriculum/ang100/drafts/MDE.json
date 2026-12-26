@@ -1,0 +1,184 @@
+{
+ "group": "group.MDE",
+ "read": "Guru Nanak Dev Ji redraws every pleasure of daily life in terms of the Name. Food: all sweet tastes are in believing, the salty in listening, the sour and tangy in speaking praise, the spices in singing; love of the One is the feast of thirty-six dishes for those on whom He looks with grace. Clothes: a mind dyed in love is red, truth and charity are white, washing away the blackness of wrongdoing is blue, meditation on His feet is the robe, contentment the waistband, and Your Name my wealth and youth. Riding: understanding Your way is horses with golden saddles; virtues are quiver, arrows, bow, spear and sword-belt; honour is drum and lance; Your grace is my social standing (“jaat”). Home: joy in the Name is house and mansion, Your glance is my family; Your command is what pleases You; the true King consults no one. After each stanza a variant of the rahao returns: O Baabaa, the pleasure of other food, other clothes, other riding and other sleep ends in ruin when it pains the body and sets vices running in the mind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=17",
+  "https://www.gurugranthdarpan.net/0016.html",
+  "https://www.gurugranthdarpan.net/0017.html"
+ ],
+ "insights": [
+  {
+   "id": "MDE.1",
+   "insight": "True taste is relational: believing, listening, speaking and singing praise, and love of the One as the full feast. The shabad redirects enjoyment rather than banning it.",
+   "evidence": [
+    "sg.16.ZPJQ",
+    "sg.16.9DUG",
+    "sg.16.US9V"
+   ],
+   "misunderstanding": "Spiritual life means giving up enjoyment and taste.",
+   "change": "Look for sweetness in listening, speaking and singing as real nourishment.",
+   "lesson": "siree.7"
+  },
+  {
+   "id": "MDE.2",
+   "insight": "The rahao’s test: a pleasure becomes ruin when it pains the body and sets vices running in the mind.",
+   "evidence": [
+    "sg.16.U1P5",
+    "sg.16.C8MH"
+   ],
+   "misunderstanding": "It is a dietary rule naming forbidden foods.",
+   "change": "Judge a habit by what it does to one’s body and mind, not by how it looks to others.",
+   "lesson": "siree.7"
+  },
+  {
+   "id": "MDE.3",
+   "insight": "Clothing is redrawn as qualities: love, truth, generosity, cleansing, attention and contentment; the Name is wealth and youth.",
+   "evidence": [
+    "sg.16.GAKX",
+    "sg.16.YS6G",
+    "sg.16.8U97"
+   ],
+   "misunderstanding": "It prescribes colours or a dress code.",
+   "change": "Ask what one is really wearing into a room: the outfit or the qualities.",
+   "lesson": "siree.7"
+  },
+  {
+   "id": "MDE.4",
+   "insight": "Status and power are redrawn: understanding is the fine horse, virtues are the weapons, and “Your grace is my jaat”: standing comes from grace, not birth or display.",
+   "evidence": [
+    "sg.16.FNNF",
+    "sg.16.R6CH",
+    "sg.16.PR73"
+   ],
+   "misunderstanding": "It is a comment for or against carrying arms, or a claim that some lineages are higher.",
+   "change": "Stop drawing worth from caste, lineage or display of status.",
+   "lesson": "siree.7.belonging"
+  },
+  {
+   "id": "MDE.5",
+   "insight": "Home and family are redrawn: joy in the Name is the mansion and the One’s glance is family; the true King’s command needs no counsel.",
+   "evidence": [
+    "sg.16.RB70",
+    "sg.17.TEUS",
+    "sg.17.XFMC"
+   ],
+   "misunderstanding": "Earthly home and family are worthless and should be left.",
+   "change": "Find belonging that does not depend on address, relatives’ approval or circumstance.",
+   "lesson": "siree.7.belonging"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.16.U4CF",
+   "to": "sg.16.U4CF",
+   "role": "heading",
+   "lesson": "siree.7",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.16.ZPJQ",
+   "to": "sg.16.C8MH",
+   "role": "focus",
+   "lesson": "siree.7",
+   "why": "The feast redrawn (believing, listening, speaking, singing, love) and the first rahao naming the test of body and mind."
+  },
+  {
+   "from": "sg.16.GAKX",
+   "to": "sg.16.8U97",
+   "role": "support",
+   "lesson": "siree.7",
+   "why": "Clothing redrawn as love, truth, charity, cleansing, attention and contentment; the Name as wealth and youth."
+  },
+  {
+   "from": "sg.16.JUPS",
+   "to": "sg.16.SMQ6",
+   "role": "repeat",
+   "lesson": "siree.7",
+   "why": "Rahao variant for clothing; same test as the first rahao."
+  },
+  {
+   "from": "sg.16.FNNF",
+   "to": "sg.16.PR73",
+   "role": "focus",
+   "lesson": "siree.7.belonging",
+   "why": "Horses, weapons and drums redrawn as understanding and virtues, ending “Your grace is my jaat”."
+  },
+  {
+   "from": "sg.16.NZGX",
+   "to": "sg.16.68S6",
+   "role": "repeat",
+   "lesson": "siree.7.belonging",
+   "why": "Rahao variant for riding; same test applied to status and display."
+  },
+  {
+   "from": "sg.16.RB70",
+   "to": "sg.17.XFMC",
+   "role": "focus",
+   "lesson": "siree.7.belonging",
+   "why": "Joy in the Name as home, the One’s glance as family, and the sovereign command that consults no one."
+  },
+  {
+   "from": "sg.17.68RC",
+   "to": "sg.17.1M4Y",
+   "role": "repeat",
+   "lesson": "siree.7.belonging",
+   "why": "Final rahao variant for sleep, closing the shabad’s numbering."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.7",
+   "origins": [
+    "siree.7",
+    "siree.7.home"
+   ],
+   "focus": [
+    [
+     "sg.16.ZPJQ",
+     "sg.16.9DUG",
+     "sg.16.US9V",
+     "sg.16.U1P5",
+     "sg.16.C8MH"
+    ]
+   ],
+   "teaching": "It asks a person to find taste and adornment in believing, listening, singing, truth and contentment, and to test any other pleasure by whether it pains the body and sets the mind’s vices running.",
+   "tension": "We chase pleasures and appearances that promise delight and leave us heavier, irritable or restless.",
+   "seeds": {
+    "child": "Boy, 9. At a sleepover you have eaten crisps and fizzy drinks until your tummy hurts. Your friend’s older brother is humming a shabad while making rotis and asks if you want to help roll them. [Decision · act: keep snacking or help with the rotis]",
+    "teen": "Girl, 15. You finally bought the designer jacket everyone wants. At lunch you spend the whole break guarding it from sauce, and a friend asks you to help carry boxes for the food-bank drive. [Decision · let go: guarding the jacket, and help carry boxes]",
+    "young": "Man, 28. Your weekends are a tour of brunch spots for your food account. Your stomach is complaining, the bill is climbing and you realise you photograph the plates more than you talk to the friends across them. [Decision · notice: what the brunch tour is doing to body and friendships]",
+    "adult": "Woman, 42. Every Friday your work group goes for an expensive dinner that leaves you bloated and short-tempered on Saturday. This week a neighbour invites you to an evening kirtan with simple langar afterwards. [Decision · prioritise: Friday dinner or the kirtan evening]"
+   },
+   "avoid": "Not a rulebook on diet, fasting, colours of clothing or sleep: “other food” means pleasure that pains the body and stirs vice, so do not use it in the meat debate or to prescribe dress. Do not make enjoyment itself suspect; the shabad relocates sweetness. Avoid health advice framed as scripture.",
+   "distinctFrom": "STK lists bodily pleasures crowding out the Name; KPT contrasts false and true intoxication. MDE’s distinct method is substitution, redrawing each pleasure as a quality of the Name, with a concrete test (body pained, vices stirred). The second MDE lesson takes the same move into status and belonging."
+  },
+  {
+   "id": "siree.7.belonging",
+   "origins": [],
+   "focus": [
+    [
+     "sg.16.FNNF",
+     "sg.16.R6CH",
+     "sg.16.PR73"
+    ],
+    [
+     "sg.16.RB70",
+     "sg.17.TEUS",
+     "sg.17.XFMC"
+    ]
+   ],
+   "teaching": "It asks a person to take their standing from the One’s grace and their sense of home and family from the One’s glance, rather than from lineage, display or circumstance.",
+   "tension": "We measure ourselves by caste, family name, address and who claims us, and feel lost or diminished when those are missing.",
+   "seeds": {
+    "child": "Girl, 8. At school everyone is comparing their parents’ cars. Your mum picks you up in the bakery’s old van with flour on the seats, and you think about asking her to park round the corner. [Decision · let go: hiding the van]",
+    "teen": "Boy, 16. New friends at sixth form all seem to come from “important” families and ask what your parents do. You are tempted to make your dad’s job at the depot sound grander. [Decision · act: what to say about his dad’s job]",
+    "young": "Woman, 25. You have moved to a new city for work with no relatives nearby. On Gurpurab you scroll photos of family gatherings at home and feel you belong nowhere. [Decision · interpret: where she belongs on Gurpurab]",
+    "adult": "Man, 55. Your son’s prospective in-laws ask pointedly about your family’s caste background, and your own parents want you to stress it. You have to decide what you will say about where your family’s worth comes from. [Decision · act: what to say about where the family’s worth comes from]"
+   },
+   "avoid": "Do not read stanza 3 as a statement for or against carrying arms or about later Khalsa tradition; weapons are images of virtues. “Karam teraa meree jaat” relocates standing to grace; never imply one caste or lineage is higher, and never use caste terms as labels. “Nadar teree paravaar” does not devalue earthly family or home, and no one is being told to leave them. Keep migration and loneliness situations respectful, without promising that belonging will be quickly found.",
+   "distinctFrom": "The first MDE lesson is about pleasure and adornment; this one is identity and belonging. 9YX’s second lesson is about whom we stand beside; here it is where my own standing comes from. UN2 sets status aside as useless at departure; MDE’s turn is positive: grace is my jaat and the One’s glance my family. Kept as a second lesson although the audit proposed combining: a combined lesson must centre on the refrain about harmful pleasure, which would reduce “karam teraa meree jaat” and “nadar teree paravaar” (the only place in this range that relocates one’s own standing and family to grace) to a closing line; the struggles differ (indulgence versus status and belonging). If the lead prefers one lesson, fold this into siree.7 as its closing movement, as the audit suggests."
+  }
+ ]
+}

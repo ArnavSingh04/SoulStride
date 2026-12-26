@@ -1,0 +1,134 @@
+{
+ "group": "group.5LB",
+ "read": "Guru Amardas Ji begins: abandoning nectar, people are lured by poison and serve what is alien to them; they lose their own dharma and do not understand, and day and night pass in pain; the blind self-willed do not remember and drown without water. The rahao: mind, always meditate in the Lord’s sanctuary; if the Guru’s Word dwells within, the Lord is not forgotten. Stanza 2: this body is a puppet of maya with ego placed inside; coming and going, birth and death, the self-willed lose honour; serving the True Guru brings lasting peace and light merges in light. Stanza 3: the True Guru’s service is very easy and brings the fruit one desires; restraint, truth, austerity and a pure body come with the Lord in the mind; one stays in bliss day and night, meeting the Beloved. Stanza 4: I am a sacrifice to those in the True Guru’s sanctuary; at the true door there is true greatness and one merges with ease in truth; Nanak, by grace, through the Guru, union happens.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=31",
+  "https://www.gurugranthdarpan.net/0031.html"
+ ],
+ "insights": [
+  {
+   "id": "5LB.1",
+   "insight": "Abandoning nectar for poison, people serve what is alien to them, lose their own dharma and drown without water: overwhelmed by pressures that are not even there.",
+   "evidence": [
+    "sg.31.1ZMF",
+    "sg.31.1Q6L",
+    "sg.31.DM4K"
+   ],
+   "misunderstanding": "The picture must describe something that happened in a river.",
+   "change": "Notice what one is drowning in that is not truly one’s own.",
+   "lesson": "siree.45"
+  },
+  {
+   "id": "5LB.2",
+   "insight": "Rahao: when the Guru’s Word dwells within, the Lord is not forgotten; refuge is constant.",
+   "evidence": [
+    "sg.31.RQGC",
+    "sg.31.NVN8"
+   ],
+   "misunderstanding": "Remembrance depends on willpower alone.",
+   "change": "Keep a line of the Word inside through the day.",
+   "lesson": "siree.45"
+  },
+  {
+   "id": "5LB.3",
+   "insight": "Serving the True Guru is “very easy” and joyful; restraint and truth gain substance when the Lord is in the mind.",
+   "evidence": [
+    "sg.31.WAB8",
+    "sg.31.RJKQ",
+    "sg.31.GYAH"
+   ],
+   "misunderstanding": "Spiritual service is always grim and difficult.",
+   "change": "Look for the ease and joy in serving rather than the weight.",
+   "lesson": "siree.45"
+  },
+  {
+   "id": "5LB.4",
+   "insight": "The body is maya’s puppet with ego inside; serving the Guru brings peace and light merging in light.",
+   "evidence": [
+    "sg.31.194V",
+    "sg.31.RHQ2",
+    "sg.31.1DF8"
+   ],
+   "misunderstanding": "The body is contemptible.",
+   "change": "See whose strings are moving one.",
+   "lesson": "siree.45"
+  },
+  {
+   "id": "5LB.5",
+   "insight": "In the Guru’s sanctuary there is true greatness and easy merging, by grace.",
+   "evidence": [
+    "sg.31.5AKS",
+    "sg.31.KQSV",
+    "sg.31.RRAP"
+   ],
+   "misunderstanding": "Greatness is earned by status.",
+   "change": "Seek shelter rather than status.",
+   "lesson": "siree.45"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.31.TBVF",
+   "to": "sg.31.TBVF",
+   "role": "heading",
+   "lesson": "siree.45",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.31.1ZMF",
+   "to": "sg.31.NVN8",
+   "role": "focus",
+   "lesson": "siree.45",
+   "why": "Nectar abandoned for poison, serving the alien, losing one’s dharma and drowning without water; the rahao on the Word within so the Lord is not forgotten."
+  },
+  {
+   "from": "sg.31.194V",
+   "to": "sg.31.1DF8",
+   "role": "support",
+   "lesson": "siree.45",
+   "why": "The body as maya’s puppet with ego inside; peace and merging through service."
+  },
+  {
+   "from": "sg.31.WAB8",
+   "to": "sg.31.GYAH",
+   "role": "support",
+   "lesson": "siree.45",
+   "why": "The Guru’s service “very easy”; restraint and truth with the Lord in mind; joy day and night."
+  },
+  {
+   "from": "sg.31.5AKS",
+   "to": "sg.31.RRAP",
+   "role": "support",
+   "lesson": "siree.45",
+   "why": "The Guru’s sanctuary, true greatness and union by grace."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.45",
+   "origins": [
+    "siree.45"
+   ],
+   "focus": [
+    [
+     "sg.31.1ZMF",
+     "sg.31.1Q6L",
+     "sg.31.DM4K",
+     "sg.31.RQGC",
+     "sg.31.NVN8"
+    ]
+   ],
+   "teaching": "It asks a person to notice when they are drowning without water, worn out serving pressures that are not truly theirs while the nectar near at hand is neglected, and to keep the Guru’s Word within so the One is not forgotten.",
+   "tension": "We exhaust ourselves for things and people that do not really claim us, and lose our own path along the way.",
+   "seeds": {
+    "child": "Girl, 9. You have worked yourself into tears over a class sticker competition that nobody else even remembers. Your mum finds you redoing a page at bedtime. [Decision · let go: the competition, and what to do before sleep]",
+    "teen": "Boy, 15. Keeping up with your online gaming clan’s demands has taken every evening, and you have stopped playing football, which you love. Your little sister is outside asking for a kickabout. [Decision · prioritise: whose demands come first tonight]",
+    "young": "Woman, 28. You have said yes to so many committees to impress people you hardly like that the nursing course you always wanted has quietly slipped away. The application closes Friday. [Decision · stop: one commitment, to make room]",
+    "adult": "Man, 50. A dispute about parking on the residents’ group has eaten every weekend for a month. You are sleepless over something that, you admit, does not really matter. [Decision · notice: what he is drowning in, and what to return to]"
+   },
+   "avoid": "“Sevaa kareh viddaanee” means serving what is alien to one’s true self (maya), not serving strangers or other communities; do not read it against service to others. “Aapanaa dharam” is one’s own path and duty, not caste duty. Line 10’s “jo ichhe so fal paae” is not a promise that any wish will be granted. Do not shame the body. Note that NFW calls the Guru’s service very hard while 5LB calls it very easy: both are true, and writers may point to the pairing.",
+   "distinctFrom": "KPT is about escape into intoxication; 5LB is about exhausting service to what is alien and drowning without water. WBF’s crow circles an empty house; 5LB’s person drowns on dry land. NFW stresses the cost of service; 5LB its ease and joy."
+  }
+ ]
+}

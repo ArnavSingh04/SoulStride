@@ -1,0 +1,122 @@
+{
+ "group": "group.9MM",
+ "read": "Guru Arjan Dev Ji, Maajh, a wedding-song portrait of the soul-bride in four stanzas. Stanza 1: in the home where the Husband Lord has made the bride His own, the friends sing songs of joy; delight and play adorn that home — the bride whom the Husband has adorned. Stanza 2: she is virtuous, she is greatly fortunate, blessed with a son, gentle-natured and happily wed; beautiful, capable and wise — the one dear to the Husband. Stanza 3: she is foremost in good conduct; all her ornaments are wisdom; she is of noble family and has brothers — the one adorned with the Husband's love. Stanza 4: her glory cannot be described, whom the Husband has embraced; her marriage is lasting, her Spouse unreachable and beyond the senses; Nanak: love is her support. The list deliberately uses the marks by which society praised a bride (sons, family, brothers, beauty, skill) and ties every one of them to being dear to and adorned by the Beloved; one reading (Gurugranth Darpan) takes 'putravantee' as having the 'son' of spiritual understanding.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.gurugranthdarpan.net/0097.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "9MM.1",
+   "insight": "Every mark of honour society counts — fortune, children, family, brothers, beauty, skill, wisdom, conduct — is here given by being dear to and adorned by the Beloved; love is the source of worth, not its reward.",
+   "evidence": [
+    "sg.97.EX6U",
+    "sg.97.3MVU",
+    "sg.97.R6U9",
+    "sg.97.X0C1",
+    "sg.97.GTZA",
+    "sg.97.AW2X"
+   ],
+   "misunderstanding": "Reading the list as an ideal of womanhood (sons, beauty, good family) or as a verdict on women without children or family.",
+   "change": "A person stops ranking themselves and others by the markers their community counts and asks whose love adorns them.",
+   "lesson": "maajh.9MM"
+  },
+  {
+   "id": "9MM.2",
+   "insight": "The home where the Beloved has made the bride His own fills with songs of joy; the union is lasting and sustained by love.",
+   "evidence": [
+    "sg.97.6EGD",
+    "sg.97.QG95",
+    "sg.97.V48X",
+    "sg.97.DQ8Q",
+    "sg.98.M5EW"
+   ],
+   "misunderstanding": "That spiritual union is a one-day celebration rather than a lasting bond.",
+   "change": "Joy is understood as the fruit of belonging rather than of display.",
+   "lesson": "maajh.9MM"
+  },
+  {
+   "id": "9MM.3",
+   "insight": "Wisdom is her ornament: inner understanding, not decoration, is what adorns.",
+   "evidence": [
+    "sg.97.GTZA"
+   ],
+   "misunderstanding": "That outward adornment is condemned.",
+   "change": "A person invests in understanding rather than appearance.",
+   "lesson": "maajh.9MM"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.97.WL3K",
+   "to": "sg.97.WL3K",
+   "role": "heading",
+   "lesson": "maajh.9MM",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.97.6EGD",
+   "to": "sg.97.V48X",
+   "role": "support",
+   "lesson": "maajh.9MM",
+   "why": "Stanza 1: joy and wedding songs in the home where the Beloved has made the bride His own (9MM.2); sets the scene the list explains."
+  },
+  {
+   "from": "sg.97.EX6U",
+   "to": "sg.97.AW2X",
+   "role": "focus",
+   "lesson": "maajh.9MM",
+   "why": "Stanzas 2–3: the social marks of an honoured bride — fortune, son, family, brothers, beauty, skill, conduct — each tied to being dear to and adorned by the Beloved (9MM.1, 9MM.3)."
+  },
+  {
+   "from": "sg.97.F1CT",
+   "to": "sg.98.M5EW",
+   "role": "support",
+   "lesson": "maajh.9MM",
+   "why": "Stanza 4: indescribable glory, lasting union, love as support — the ground of every quality (9MM.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.9MM",
+   "origins": [
+    "maajh.9MM"
+   ],
+   "focus": [
+    [
+     "sg.97.EX6U",
+     "sg.97.3MVU",
+     "sg.97.R6U9",
+     "sg.97.X0C1",
+     "sg.97.GTZA",
+     "sg.97.AW2X"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji takes every mark by which a bride was honoured — fortune, sons, good family, brothers, beauty, skill — and says the one who truly has them is the one dear to and adorned by the Beloved, so that worth flows from love rather than from the boxes others tick.",
+   "tension": "Measuring oneself and others by the status markers a community counts — family, children, looks, accomplishments — and feeling lacking when a box is empty.",
+   "seeds": {
+    "child": "At school everyone is drawing their family tree for a display. Yours has only you and your mum on it, and a girl at your table says it looks 'empty'.",
+    "teen": "Matrimonial adverts and the family chat keep listing what makes a 'good catch' — fair skin, a good family, a brother to protect you. You are seventeen and you notice you've started checking yourself against that list.",
+    "young": "At your engagement party, relatives quiz your fiancée about her family's land and whether she cooks. You see her shrink a little with each question.",
+    "adult": "After years of trying for a child, you dread the community functions where women are introduced by how many sons they have. This year you've been asked to sing at one."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "act",
+    "adult": "prioritise"
+   },
+   "avoid": "Never present the list as an ideal of womanhood or imply that having sons, brothers, beauty or a 'good family' makes someone worthier; the shabad ties every quality to the Beloved's love. Do not wound learners who are childless, single, orphaned or from small families. Note the spiritual reading of 'putravantee' as one reading. Keep the bride image as the soul's relationship with the Lord, for all genders.",
+   "distinctFrom": "8AB (Siree, Guru Ram Das Ji) has the bride ask for Hari as dowry and calls displayed dowry false pride; 9MM goes further, re-reading every social mark of a bride's honour through the Beloved's love. VWL grounds caste and honour in Naam; 9MM does the same for the markers placed on women. HRV and MSF (before) are praise and homecoming; ZK5 (next) is the long search."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "group": "group.F22",
+ "read": "Pauri 21, the closing pauri of Guru Ram Das Ji's Siree Raag Vaar, after Guru Amar Das Ji's saloks BWG and S5Q; it ends with the numbering 21 and 1 and the scribal mark 'sudh' (checked, correct). The Guru speaks as a dhaadhee — a minstrel, the kind of bard who sang vaars — of Hari, his Lord and Master, who has come to Hari's door. Within, Hari heard his cry and called the minstrel into His presence. Hari called him and asked: for what purpose have you come? 'O merciful God, give me always the gift of meditating on Hari's Naam.' And the Giver had Nanak chant Hari's Naam and robed him in honour (painaaeaa).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "F22.1",
+   "insight": "Asked by the Master what he has come for, the minstrel asks only for the daily gift of remembering Naam — the deepest request is for the Giver Himself, not His gifts.",
+   "evidence": [
+    "sg.91.NGMW",
+    "sg.91.R5N7"
+   ],
+   "misunderstanding": "That asking for worldly needs in prayer is wrong.",
+   "change": "A person discovers beneath their list of requests what they most want, and lets it shape their prayer.",
+   "lesson": "siree.F22"
+  },
+  {
+   "id": "F22.2",
+   "insight": "The cry is heard within; the Master calls the singer close; the Giver both grants Naam and robes the singer in honour — the Vaar ends in intimacy and grace.",
+   "evidence": [
+    "sg.91.D9U6",
+    "sg.91.0WAQ",
+    "sg.91.6ZFY"
+   ],
+   "misunderstanding": "That praise is a performance to earn reward.",
+   "change": "Praise is offered as coming to a door that is already open.",
+   "lesson": "siree.F22"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.3V7Q",
+   "to": "sg.91.3V7Q",
+   "role": "heading",
+   "lesson": "siree.F22",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.91.D9U6",
+   "to": "sg.91.0WAQ",
+   "role": "support",
+   "lesson": "siree.F22",
+   "why": "The minstrel comes to the Master's door; his cry is heard within and he is called into the presence (F22.2)."
+  },
+  {
+   "from": "sg.91.NGMW",
+   "to": "sg.91.R5N7",
+   "role": "focus",
+   "lesson": "siree.F22",
+   "why": "'Why have you come?' — 'Give me always the gift of meditating on Naam' (F22.1)."
+  },
+  {
+   "from": "sg.91.6ZFY",
+   "to": "sg.91.6ZFY",
+   "role": "support",
+   "lesson": "siree.F22",
+   "why": "The Giver has Nanak chant Naam and robes him in honour; closing numbering and 'sudh' end the Vaar (F22.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.F22",
+   "origins": [
+    "siree.F22"
+   ],
+   "focus": [
+    [
+     "sg.91.NGMW",
+     "sg.91.R5N7"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji closes his Vaar as the Master's minstrel who, called in and asked why he has come, asks only for the daily gift of remembering Naam — inviting a person to find what they would truly ask for at the Giver's door.",
+   "tension": "Prayers that have become long lists of wants, and not knowing — or being shy to say — what one most deeply longs for.",
+   "seeds": {
+    "child": "Your bedtime Ardaas is always a list: a bike, good marks, a sunny sports day. Tonight your mum asks: if Waheguru asked what you really wanted, just one thing, what would you say?",
+    "teen": "You've been asked to sing a shabad for the first time at your school's Vaisakhi assembly. You realise what you want most from it is for everyone to say how good you sounded.",
+    "young": "At your annual review your manager asks, 'What do you actually want from this year?' You have a pay figure ready, and a quieter answer surfaces that you're embarrassed to say.",
+    "adult": "Retiring after thirty-five years, colleagues ask what leaving gift you'd like. What you want most is unhurried time each morning for remembrance, and you hesitate to say it aloud."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "ask",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not say that asking for practical needs is wrong or unspiritual; the minstrel's request shows what matters most, not a ban on other prayers. Do not frame praise as performance for reward; the robe of honour is the Giver's grace. Explain dhaadhee and 'sudh' briefly in help, not as the lesson.",
+   "distinctFrom": "Read with BWG (the Guru admires those who remember the Formless; their faces shine) and S5Q (turned around by the Guru, treasures follow while one stays home): the saloks describe the turned-around heart, and the pauri dramatises it — the minstrel could ask for treasures but asks only for Naam, and is robed in honour. As the Vaar's closing pauri it answers UP0's one Court: the singer stands at that Court's door. F07 asked whether a raag carries love of Truth; F22 shows the singer who asks only for Naam."
+  }
+ ]
+}

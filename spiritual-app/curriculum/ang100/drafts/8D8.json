@@ -1,0 +1,111 @@
+{
+ "group": "group.8D8",
+ "read": "First salok before pauri 11 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with salok A2V and pauri 3WY (Guru Ram Das Ji). Nanak: the true hero and warrior is the one who has slain the vicious ego within. The Gurmukh praises Naam and redeems life; liberated forever, they carry their whole family across. Those who love Naam look beautiful at the True Door. The self-willed die in ego, and even their dying is spoiled. The Hukam pervades all — what can the poor creatures do? Attached to duality, away from the self, they forget the Master. Nanak: without Naam all is pain, and peace is forgotten.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "8D8.1",
+   "insight": "True bravery is slaying the vicious ego within, not defeating others; the hero is measured by what they conquer in themselves.",
+   "evidence": [
+    "sg.86.CZRT",
+    "sg.86.L11N"
+   ],
+   "misunderstanding": "That outward courage, standing up for others or self-defence is worthless.",
+   "change": "In a confrontation a person asks which act would actually take more courage.",
+   "lesson": "siree.8D8"
+  },
+  {
+   "id": "8D8.2",
+   "insight": "Since the Hukam pervades all, the self-willed are 'vichaare' (poor helpless ones) — to be pitied rather than despised; their loss is forgetting the Master.",
+   "evidence": [
+    "sg.86.ANMM",
+    "sg.86.67E1",
+    "sg.86.W52Q"
+   ],
+   "misunderstanding": "That ego-driven people are beyond help or that their behaviour is excused.",
+   "change": "Contempt for the arrogant softens into compassion without approving their harm.",
+   "lesson": "siree.8D8"
+  },
+  {
+   "id": "8D8.3",
+   "insight": "Without Naam all is pain and peace is forgotten; love of Naam makes one beautiful at the True Door.",
+   "evidence": [
+    "sg.86.51SA",
+    "sg.86.7WYV"
+   ],
+   "misunderstanding": "That every pain proves a lack of Naam.",
+   "change": "A person looks to Naam rather than victories for peace.",
+   "lesson": "siree.8D8"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.BNZC",
+   "to": "sg.86.BNZC",
+   "role": "heading",
+   "lesson": "siree.8D8",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.86.CZRT",
+   "to": "sg.86.L11N",
+   "role": "focus",
+   "lesson": "siree.8D8",
+   "why": "The true hero slays the ego within; the Gurmukh praises Naam and redeems life (8D8.1)."
+  },
+  {
+   "from": "sg.86.AANS",
+   "to": "sg.86.51SA",
+   "role": "support",
+   "lesson": "siree.8D8",
+   "why": "Liberated, carrying family across; beautiful at the True Door in love of Naam (8D8.3)."
+  },
+  {
+   "from": "sg.86.ANMM",
+   "to": "sg.86.7WYV",
+   "role": "support",
+   "lesson": "siree.8D8",
+   "why": "The self-willed die in ego; Hukam pervades all, 'what can the poor ones do?'; without Naam all is pain (8D8.2, 8D8.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8D8",
+   "origins": [
+    "siree.8D8"
+   ],
+   "focus": [
+    [
+     "sg.86.CZRT",
+     "sg.86.L11N"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji redefines the hero as the one who has slain the vicious ego within, asking a person in a moment of confrontation which victory actually takes courage.",
+   "tension": "Proving strength by winning, retaliating or never backing down, while the arrogance inside goes unchallenged.",
+   "seeds": {
+    "child": "A boy knocks your lunch tray in the queue and everyone waits to see if you'll shove him back. You also know you knocked his bag off the bench yesterday.",
+    "teen": "A rival from another school insults you in a comment under your boxing video. Your friends say a real fighter would reply and call him out.",
+    "young": "Out with friends, a stranger bumps your girlfriend and your friends tell you to 'sort him out'. She's already said it was an accident.",
+    "adult": "For ten years you have never apologised to your grown son for the way you spoke to him when he left home. He is coming for dinner tonight."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "speak"
+   },
+   "avoid": "Do not condemn self-defence, standing up for the vulnerable or the Sikh ideal of the saint-soldier; the salok locates the first battle within. Do not read 'kul nisataariaa' as a promise for relatives. Keep 'vichaariaa' as compassion, not as an excuse for harm.",
+   "distinctFrom": "Read with A2V (the second salok: the Guru removes doubt, praise lights the path, ego subdued and attention gathered) and pauri 3WY (Guru Ram Das Ji: accepted in Hari's court, one is honoured in every court). 8D8 names the inner battle; A2V describes the clarity once ego is slain; 3WY the steadiness and honour that follow. Pauri 1 (UP0) freed from fear of many courts; 8D8 is about courage against oneself."
+  }
+ ]
+}

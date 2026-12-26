@@ -1,0 +1,105 @@
+{
+ "group": "group.TW2",
+ "read": "Second salok before pauri 7 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji), spoken in the first-person plural as a confession. We are good at talking, but our conduct is bad; within, the mind is impure and black, outside we are whitewashed. We envy and imitate those who stand serving at the Door; they are imbued with love for their Husband and enjoy His delights. Though they have strength, they remain as if without strength, humble. Nanak: life is fruitful if we join their company. Linked with WJ0 and pauri 7Y9.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "TW2.1",
+   "insight": "Guru Nanak Dev Ji includes himself in 'we': fine speech, poor conduct, a whitewashed outside over a stained inside — honest self-recognition is where change begins.",
+   "evidence": [
+    "sg.85.TDE9",
+    "sg.85.N60E"
+   ],
+   "misunderstanding": "Using the lines to accuse others of hypocrisy.",
+   "change": "A person names their own gap between talk and conduct without self-hatred.",
+   "lesson": "siree.TW2"
+  },
+  {
+   "id": "TW2.2",
+   "insight": "Imitating the true servants from outside is not the same as their love; they are steeped in the Beloved and, though strong, live as if without strength, humble.",
+   "evidence": [
+    "sg.85.S6S6",
+    "sg.85.5KC0",
+    "sg.85.Y4WU"
+   ],
+   "misunderstanding": "That humility means having no ability or never using power.",
+   "change": "A person who holds power over others chooses to use it humbly.",
+   "lesson": "siree.TW2"
+  },
+  {
+   "id": "TW2.3",
+   "insight": "Life becomes fruitful in the company of such people.",
+   "evidence": [
+    "sg.85.MVQH"
+   ],
+   "misunderstanding": "That company alone, without change, is enough.",
+   "change": "A person seeks out those who hold strength gently.",
+   "lesson": "siree.TW2"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.YSB8",
+   "to": "sg.85.YSB8",
+   "role": "heading",
+   "lesson": "siree.TW2",
+   "why": "Heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.85.TDE9",
+   "to": "sg.85.N60E",
+   "role": "support",
+   "lesson": "siree.TW2",
+   "why": "The first-person confession — good talk, bad conduct, white outside and stained within (TW2.1); prepares the contrast."
+  },
+  {
+   "from": "sg.85.S6S6",
+   "to": "sg.85.MVQH",
+   "role": "focus",
+   "lesson": "siree.TW2",
+   "why": "Imitating the servants at the Door versus their love; 'though strong, they live as without strength, humble'; life fruitful in their company (TW2.2, TW2.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.TW2",
+   "origins": [
+    "siree.TW2"
+   ],
+   "focus": [
+    [
+     "sg.85.S6S6",
+     "sg.85.5KC0",
+     "sg.85.Y4WU",
+     "sg.85.MVQH"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji confesses for all of us that our talk is fine and our conduct poor, and points to the true servants at the Door who, though strong, live as if without strength — asking a person to seek their company and hold whatever power they have humbly.",
+   "tension": "Copying the outward look of devotion while holding power over others proudly; mistaking strength for the right to dominate.",
+   "seeds": {
+    "child": "You're the tallest in your year and the little ones always let you go first at the drinking fountain. Today a small boy is already there and you could just step in front.",
+    "teen": "As team captain you choose who plays on Saturday. A friend who mocked you last month is in the squad, and everyone is waiting to see what you'll do.",
+    "young": "As the senior junior doctor on tonight's ward, a nervous first-year asks you a basic question in front of the nurses, and you feel the urge to make a point.",
+    "adult": "Your tenant, a single father, is two months behind on rent. Legally you can begin eviction tomorrow, and a friend says you'd be a fool not to."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "prioritise",
+    "young": "stop",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not use the salok to label other people hypocrites; Guru Nanak Dev Ji speaks as 'we'. Do not teach humility as weakness, silence about injustice or never exercising responsibility. 'Reesaa' (imitation) is not condemned outright — it is contrasted with the love behind the servants' lives.",
+   "distinctFrom": "Read with WJ0 (Guru Amar Das Ji: lives spent crying 'I, I' end empty) and pauri 7Y9 (Guru Ram Das Ji: You are the water, fish and net, the lotus untouched): TW2 offers the living alternative to 'I, I' — strength held humbly — and the pauri shows the One untouched in the midst of everything. 3SY also contrasts talk with practice; TW2 centres power held humbly and the company that makes life fruitful."
+  }
+ ]
+}

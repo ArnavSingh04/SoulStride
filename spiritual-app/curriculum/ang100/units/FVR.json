@@ -1,0 +1,62 @@
+{
+  "group": "group.FVR",
+  "read": "Siree Raag, Mahalla 1, shabad 23 in the Raag, by Guru Nanak Dev Ji (Angs 22–23). It follows shabad 22, whose third stanza warns that the priceless jewel of a life goes in exchange for a shell (kauddee), and it comes before shabad 24, where wealth, youth and the flower are guests for four days. Stanza 1 addresses travelling traders (vanajaariho): trade, and take care of your merchandise; buy the goods that will go along with you (nibahai naal); ahead is the wise Shah (saahu sujaan), read in Darpan as the financier who gave the traders their capital and sent them out, and he will take the goods only after examining them with care. Rahao, to “bhaaee”: say Ram with the mind attached (chit laae); take the Lord’s praise (har jas) as your merchandise, so the Husband-Master sees it and is satisfied. Stanza 2: those without truth as capital (raas), how can they have peace? By counterfeit dealing (khottai vanaj) mind and body become counterfeit; like a deer caught in a snare they suffer greatly and cry every day. Stanza 3: counterfeit coins are not put into the treasury, and the false do not receive the sight of the Lord-Guru; the false have no jaat and no pat, glossed by Darpan as no good essence (aslaa) and no honour and by SriGranth as no social status or honour; no one succeeds through falsehood; practising falsehood, one comes and goes having lost honour. Stanza 4: Nanak, instruct the mind through the Guru’s Word of praise; those dyed in the love of Ram’s Name carry no burden (bhaar, read by Darpan as the weight of wrongdoing) and no wandering doubt (bharam); chanting the Lord is the great profit, and the Fearless Lord dwells in the mind. The movement runs from the choice of cargo, through the turn to the counterfeit trade and its cost, to the profit of remembrance.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+    "https://www.gurugranthdarpan.net/0022.html",
+    "https://www.gurugranthdarpan.net/0023.html"
+  ],
+  "insights": [
+    {
+      "id": "FVR.1",
+      "insight": "A life is a trading trip on borrowed capital: buy the goods that will go along with you, because the wise Shah who sent you out takes the goods only after examining them with care.",
+      "evidence": ["sg.22.96W6", "sg.22.X7PW", "sg.22.ZJWW"],
+      "misunderstanding": "The best trade is whatever I can count or show right now.",
+      "change": "Ask of a gain whether it will go along with me and whether it is what it claims to be.",
+      "lesson": "siree.23"
+    },
+    {
+      "id": "FVR.2",
+      "insight": "Rahao: say the Name with the mind attached and carry the Lord’s praise as the merchandise the Master sees and is pleased with. Praise counts by attention, not by number, speed or audience.",
+      "evidence": ["sg.22.FLB0", "sg.22.8L9E"],
+      "misunderstanding": "Praise is measured by how much, how fast or who sees it.",
+      "change": "Carry a small praise with the mind on it rather than a counted or performed one, including when praise is one’s paid work.",
+      "lesson": "siree.23"
+    },
+    {
+      "id": "FVR.3",
+      "insight": "Without truth as capital there is no peace; counterfeit dealing makes the dealer’s mind and body counterfeit and snares them like a deer, here and now.",
+      "evidence": ["sg.23.YVF5", "sg.23.AFKH", "sg.23.CKSC"],
+      "misunderstanding": "A small deception that works costs nothing inside, and the only danger is being caught.",
+      "change": "Notice the snare a counterfeit sets, the dodging and the dread, and put it right instead of covering it with a gift, a delay or a cover story.",
+      "lesson": "siree.23"
+    },
+    {
+      "id": "FVR.4",
+      "insight": "Counterfeit coins are refused at the treasury; falsehood has no standing and no honour, no one succeeds by it, and practising it loses honour. In one reading, no lineage, family name or status can lend honour to what is false.",
+      "evidence": ["sg.23.1G10", "sg.23.SEQX", "sg.23.VM75"],
+      "misunderstanding": "A good family name, seniority or a good cause can make a false thing pass.",
+      "change": "Refuse to let reputation, rank or a kind motive stand in for truth, and keep offering the real help that is possible.",
+      "lesson": "siree.23"
+    },
+    {
+      "id": "FVR.5",
+      "insight": "Instruct the mind through the Guru’s Word of praise. Those dyed in the Name carry no burden and no wandering doubt; remembering the Lord is the great profit, and the Fearless One dwells in the mind.",
+      "evidence": ["sg.23.KSMS", "sg.23.GCRN", "sg.23.3R5B"],
+      "misunderstanding": "Profit means what I can bank, and honesty is driven by fear of punishment or of what people say.",
+      "change": "Measure a day’s profit by lightness and remembrance, not by fear, reputation or what it shows.",
+      "lesson": "siree.23"
+    }
+  ],
+  "lines": [
+    {"from": "sg.22.N1P0", "to": "sg.22.N1P0", "role": "heading", "lesson": "siree.23", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.22.96W6", "to": "sg.22.8L9E", "role": "focus", "lesson": "siree.23", "why": "Traders told to buy goods that go along, the wise Shah who examines them, and the rahao naming praise said with attention as the cargo; the opening excerpt in all four stages (the child’s song that needs no space in a bag, the jatha’s praise sold short)."},
+    {"from": "sg.23.YVF5", "to": "sg.23.YVF5", "role": "support", "lesson": "siree.23", "why": "No peace without truth as capital; quoted in the teen and adult reads and used in the teen’s ‘name’ feedback that truth itself is the capital."},
+    {"from": "sg.23.AFKH", "to": "sg.23.CKSC", "role": "focus", "lesson": "siree.23", "why": "Counterfeit dealing makes mind and body counterfeit and snares the dealer like a deer; enacted in the teen’s week of dodging Faisal, the child’s mumbled star and swimming tick, and the adult’s cover story. Taught as what the deal does to the trader, not as punishment."},
+    {"from": "sg.23.1G10", "to": "sg.23.VM75", "role": "support", "lesson": "siree.23", "why": "Counterfeit coins refused; no standing or honour in falsehood; honour lost by practising it. Carries the adult’s family-name decision (read with ‘one reading’ for jaat) and the recalls where a good cause, thirty years’ seniority or a respected elder cannot make a false review, certificate or letter pass. The treasury line is also named in the teen and young reads and in the teen’s ‘punish’ feedback, which grants it before showing the snare was already set."},
+    {"from": "sg.23.KSMS", "to": "sg.23.KSMS", "role": "support", "lesson": "siree.23", "why": "Nanak instructs the mind through the Word of praise; in the teen, young and adult reads, and the frame for the young ragi’s attention item."},
+    {"from": "sg.23.GCRN", "to": "sg.23.3R5B", "role": "focus", "lesson": "siree.23", "why": "No burden and no doubt for those dyed in the Name; remembrance the great profit and the Fearless One within. The child’s read ends on it (no heavy load) before the song that needs no space in a bag. It is the lightness the teen finds when she stops dodging and the profit the lesson measures by in place of money or show."}
+  ],
+  "gaps": []
+}

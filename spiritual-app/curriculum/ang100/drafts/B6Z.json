@@ -1,0 +1,93 @@
+{
+ "group": "group.B6Z",
+ "read": "First salok before pauri 10 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with salok 9KH and pauri MGY (Guru Ram Das Ji). The pandit reads and reads and shouts it aloud, while in love with attachment to Maya; he does not recognise the Supreme within; the mind is foolish and ignorant. In love of duality he instructs the world, yet does not understand the reflection himself. He wastes his life away and dies to be born again and again.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "B6Z.1",
+   "insight": "It is possible to preach loudly to the whole world while never recognising the Divine within oneself — the instruction goes out, the understanding never comes in.",
+   "evidence": [
+    "sg.86.N16K",
+    "sg.86.QNDH",
+    "sg.86.9JS6"
+   ],
+   "misunderstanding": "That teaching others is wrong, or that the salok targets one caste or community.",
+   "change": "A person who corrects or instructs others turns the same reflection on themselves first.",
+   "lesson": "siree.B6Z"
+  },
+  {
+   "id": "B6Z.2",
+   "insight": "Such a life is 'wasted' in the cycle of coming and going — the loss is of the chance for inner recognition.",
+   "evidence": [
+    "sg.86.D8RN"
+   ],
+   "misunderstanding": "A threat of rebirth as punishment.",
+   "change": "The urgency is to recognise within, not to fear.",
+   "lesson": "siree.B6Z"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.7Z58",
+   "to": "sg.86.7Z58",
+   "role": "heading",
+   "lesson": "siree.B6Z",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.86.N16K",
+   "to": "sg.86.9JS6",
+   "role": "focus",
+   "lesson": "siree.B6Z",
+   "why": "Reading aloud and shouting, not recognising the Supreme within, instructing the world without understanding (B6Z.1)."
+  },
+  {
+   "from": "sg.86.D8RN",
+   "to": "sg.86.D8RN",
+   "role": "support",
+   "lesson": "siree.B6Z",
+   "why": "Life wasted in repeated birth and death (B6Z.2); read as the stakes of missing inner recognition."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.B6Z",
+   "origins": [
+    "siree.B6Z"
+   ],
+   "focus": [
+    [
+     "sg.86.N16K",
+     "sg.86.QNDH",
+     "sg.86.9JS6"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji pictures someone who reads aloud and instructs the whole world while never recognising the Divine within, asking a person to notice when their voice for others has grown loud and their own reflection silent.",
+   "tension": "Correcting and instructing others about the spiritual life — loudly — while one's own inner recognition goes untended.",
+   "seeds": {
+    "child": "In gurdwara class you love telling other kids how to sit and cover their heads properly. Today you realise you whispered to your friend through the whole shabad.",
+    "teen": "You argue for hours in online threads about who counts as a 'real Sikh'. You haven't sat for Nitnem yourself in weeks.",
+    "young": "You run a popular page explaining Gurbani to thousands. Your partner says that at home you never actually listen to anyone.",
+    "adult": "As gurdwara committee president you give long stage speeches about humility. The kitchen volunteers say you shout at them every Sunday."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "prioritise",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not use 'panddit' as a caste or communal insult; the critique applies to any preacher, including Sikh ones. Do not discourage teaching, katha or sharing Gurbani. Do not use rebirth as a threat. Avoid making the lesson a mockery of religious people.",
+   "distinctFrom": "L3A (salok before pauri 9) is about reading for Maya and forgetting the Giver; B6Z is about loud instruction of others without inner recognition. Read with 9KH (the second salok: serving the Guru, the shouting and crying cease and ego consumes itself) — B6Z's 'uchaa kookadaa' (shouting aloud) meets 9KH's 'chookai kook pukaar' (the clamour ends). Pauri MGY says stubborn effort never found Hari; service does, by His attaching."
+  }
+ ]
+}

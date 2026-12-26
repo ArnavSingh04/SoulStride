@@ -1,0 +1,84 @@
+{
+ "group": "group.DN7",
+ "read": "First salok before pauri 5 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Why send for pen and inkpot? Write in the heart itself, and remain forever in the Master's love — then the love never breaks. Pen and inkpot will pass away, and what is written will go with them; Nanak, the Husband Lord's love will not pass away, which the True One has bestowed from the beginning. Followed by a second salok of Guru Amar Das Ji (UTJ: what is seen will not go along; the Guru implants truth) and Guru Ram Das Ji's pauri VW2. Because both saloks are by the same Guru and make one movement — what is written or seen outside passes, what is written within endures — they are taught as one lesson here.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "DN7.1",
+   "insight": "What is written with pen and ink passes away with the pen; love written in the heart, given by the True One, does not break.",
+   "evidence": [
+    "sg.84.H00E",
+    "sg.84.7GRT",
+    "sg.84.CPZ0",
+    "sg.84.2K3Y"
+   ],
+   "misunderstanding": "That writing, scripture in print or records are worthless.",
+   "change": "A person checks whether what they treasure is kept on paper or carried within.",
+   "lesson": "siree.DN7"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.2P06",
+   "to": "sg.84.2P06",
+   "role": "heading",
+   "lesson": "siree.DN7",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.84.H00E",
+   "to": "sg.84.2K3Y",
+   "role": "focus",
+   "lesson": "siree.DN7",
+   "why": "The whole salok: write in the heart, not with pen and inkpot; ink passes, the love the True One gives does not."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.DN7",
+   "origins": [
+    "siree.DN7",
+    "siree.UTJ"
+   ],
+   "focus": [
+    [
+     "sg.84.H00E",
+     "sg.84.7GRT",
+     "sg.84.CPZ0",
+     "sg.84.2K3Y"
+    ],
+    [
+     "sg.84.ECND",
+     "sg.84.J8A4",
+     "sg.84.0WF1"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that pen, ink and everything the eyes can see pass away together, while the love and truth the Guru writes in the heart go with a person — so the question is not what we have recorded, but what has been written within.",
+   "tension": "Relying on outward records — streaks, notes, collections, beautiful copies — to hold what can only be kept in the heart.",
+   "seeds": {
+    "child": "You made a big poster for your wall that says 'I will be kind to my sister'. This morning you shouted at her about the bathroom and walked straight past your poster.",
+    "teen": "Your prayer-tracker app shows a 200-day streak. Today you missed it, and you feel more upset about the number than about anything you actually prayed.",
+    "young": "You copied a line of Gurbani in careful calligraphy and framed it above your desk. Tonight, after snapping at your younger sister on the phone, you realise you haven't read it in months.",
+    "adult": "Your shelf holds beautifully bound gutkas and printed translations. You can't remember the last line that stayed with you through a working day."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "let go",
+    "young": "notice",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not belittle scripture, study, written records or the Guru Granth Sahib as a written Guru; the saloks contrast ink that perishes with love written within. Do not promise that inner love never feels shaky. Keep 'dhur chhoddee' (bestowed from the beginning) as grace, not fatalism.",
+   "distinctFrom": "Read with pauri VW2 (Guru Ram Das Ji: You alone are within and without and know every secret; why fear true justice?): the saloks ask what is written within, and the pauri says the One already reads it. 2A1–02W (pauri 6 saloks, next) also mention pen and paper, but condemn writing and reading done in love of duality; DN7–UTJ are about where love is written."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "group": "group.983",
+ "read": "Guru Arjan Dev Ji's Chhant in Siree Raag. Every stanza opens by addressing the mind tenderly — 'man piaariaa jeeo mitraa', O dear mind, my friend — and closes 'naanak sikh dee man preetam', Nanak gives this counsel to the beloved mind. Stanza 1: cherish Gobind's Naam; Hari will stay with you as companion and helper; no one who remembers goes away empty; with attention on the lotus feet the heart's wishes are fulfilled; the Lord fills water and land and watches each heart; burn doubt in holy company. Stanza 2: without Hari all display is false; the world is an ocean of poison; make the Creator's lotus feet your ship and fear and pain will not touch you; by fortune meet the perfect Guru and remember through all eight watches; from the beginning Naam is the devotees' support. Stanza 3: load the profitable cargo of Hari; hold to Hari's unshakeable door; serving the unseen One, one gains a steady seat where there is no birth, death or doubt; the accountants' record is torn up and death's messengers have no power. Stanza 4: dwell in the company of saints; chanting Naam brings light; remembering the Lord brings peace and fulfils longing; earlier deeds bring reunion after long separation; the One pervades within and without, and faith wells up. Stanza 5: let the mind be absorbed in loving devotion; like the fish that lives only in water; drinking the nectar of Bani the mind is satisfied and peace dwells within; the Guru was pleased; held to the hem, the nine treasures and Naam — everything — were given; the saints taught the mind to merge in loving devotion.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=79",
+  "https://www.gurugranthdarpan.net/0079.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "983.1",
+   "insight": "The mind is addressed as a dear friend, not an enemy: Guru Arjan Dev Ji counsels it with affection and keeps reminding it of what it truly needs.",
+   "evidence": [
+    "sg.79.4YBR",
+    "sg.79.8WEC",
+    "sg.79.WLBH",
+    "sg.79.43NL",
+    "sg.79.052W"
+   ],
+   "misunderstanding": "That the shabad endorses letting the mind do whatever it likes because it is 'dear'.",
+   "change": "A person changes the voice they use with their own wandering mind from contempt to friendly counsel that still points somewhere.",
+   "lesson": "siree.983"
+  },
+  {
+   "id": "983.2",
+   "insight": "Naam is the companion that stays (har nibahai terai naale); remembered, no one goes away empty, and the One watching every heart is already near.",
+   "evidence": [
+    "sg.79.8WEC",
+    "sg.79.17ER",
+    "sg.79.JRA3"
+   ],
+   "misunderstanding": "That 'desired fruit' promises worldly wishes will be granted.",
+   "change": "Loneliness and fear are met by remembering a companion who does not leave.",
+   "lesson": "siree.983"
+  },
+  {
+   "id": "983.3",
+   "insight": "In a world that can feel like a sea of poison, the Creator's feet are a ship and holy company dissolves doubt; the mind needs good company as much as good counsel.",
+   "evidence": [
+    "sg.79.WLBH",
+    "sg.79.RK93",
+    "sg.79.JE77",
+    "sg.79.HBKG",
+    "sg.79.FCE6"
+   ],
+   "misunderstanding": "That the world itself is evil and must be fled.",
+   "change": "A person chooses company that helps their mind remember.",
+   "lesson": "siree.983"
+  },
+  {
+   "id": "983.4",
+   "insight": "The mind's true home is loving devotion, like a fish that lives in water; Bani's nectar satisfies what the mind keeps searching for elsewhere.",
+   "evidence": [
+    "sg.80.D761",
+    "sg.80.5HE0",
+    "sg.80.1KM1",
+    "sg.80.G0LP"
+   ],
+   "misunderstanding": "Treating absorption as escape from responsibilities.",
+   "change": "The mind's restlessness is read as thirst for its true element.",
+   "lesson": "siree.983"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.79.WEE4",
+   "to": "sg.79.C18H",
+   "role": "heading",
+   "lesson": "siree.983",
+   "why": "Siree Raag Chhant heading naming Guru Arjan Dev Ji (Mahalla 5), then the Mool invocation."
+  },
+  {
+   "from": "sg.79.4YBR",
+   "to": "sg.79.WLBH",
+   "role": "focus",
+   "lesson": "siree.983",
+   "why": "Stanza 1: 'O dear mind, my friend' — cherish Naam, Hari stays with you, counsel to the beloved mind; carries the tone and companionship at the lesson's heart (983.1, 983.2)."
+  },
+  {
+   "from": "sg.79.43NL",
+   "to": "sg.79.052W",
+   "role": "support",
+   "lesson": "siree.983",
+   "why": "Stanza 2: without Hari the display is false; the sea of poison and the ship of the lotus feet (983.3); shows the friend-mind being steered, not scolded."
+  },
+  {
+   "from": "sg.79.UCVS",
+   "to": "sg.79.DBS2",
+   "role": "context",
+   "lesson": "siree.983",
+   "why": "Stanza 3: profitable cargo, the steady seat and the torn-up record; read in place as the mind's counsel continuing."
+  },
+  {
+   "from": "sg.79.HBKG",
+   "to": "sg.80.HP3B",
+   "role": "support",
+   "lesson": "siree.983",
+   "why": "Stanza 4: dwell among saints, Naam brings light, faith wells up — the company the counsel recommends (983.3)."
+  },
+  {
+   "from": "sg.80.D761",
+   "to": "sg.80.G0LP",
+   "role": "support",
+   "lesson": "siree.983",
+   "why": "Stanza 5: loving devotion like a fish in water and Bani's nectar satisfying the mind (983.4); where the friend-mind finally rests."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.983",
+   "origins": [
+    "siree.983"
+   ],
+   "focus": [
+    [
+     "sg.79.4YBR",
+     "sg.79.8WEC",
+     "sg.79.17ER",
+     "sg.79.TY4D",
+     "sg.79.JRA3",
+     "sg.79.WLBH"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji speaks to the mind as 'my dear friend' and, with that affection, keeps turning it back to Naam, holy company and devotion — showing a person how to counsel their own restless mind homeward instead of either scolding it or giving in to it.",
+   "tension": "Swinging between harsh self-criticism and letting the mind drift wherever it pulls.",
+   "seeds": {
+    "child": "You missed the easy goal and hear yourself mutter 'stupid, stupid' all the way back. At half-time your friend misses one too — and you know exactly what kind words you'd say to him.",
+    "teen": "It's 1 a.m. and you've told yourself 'you're pathetic' four times for still scrolling. The insults haven't moved your thumb once.",
+    "young": "Living alone in a new city, your evenings drift between work email and videos. You keep promising your mind 'tomorrow I'll be disciplined' — then mocking it when tomorrow comes.",
+    "adult": "Night after night by your father's hospice bed, your mind races through bills, siblings and regrets. You notice you have been talking to it like a soldier barking orders, and it is not listening."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "stop",
+    "young": "interpret",
+    "adult": "let go"
+   },
+   "avoid": "Do not reduce the shabad to generic self-compassion: the affection serves the counsel towards Naam, Gurbani and sangat. 'Ichh punee' and 'man chinde fal' are not promises of worldly wishes. Do not portray the world as evil to escape, or absorption as neglect of duties. Keep the fish-and-water image devotional.",
+   "distinctFrom": "8AB (Guru Ram Das Ji, before) is the bride speaking to her father about the true dowry; the Guru Arjan dakhna–chhant pairs (5VL onward) voice the bride's longing for the Beloved. 983 is the Guru counselling his own mind as a dear friend; later Siree Vaar pauris address the mind more sternly, which makes this tenderness distinctive."
+  }
+ ]
+}

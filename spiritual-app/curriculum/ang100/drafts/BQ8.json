@@ -1,0 +1,168 @@
+{
+ "group": "group.BQ8",
+ "read": "Guru Amardas Ji begins: those who have not served the True Guru are miserable through all four ages; the Lord was present in their own home but they did not recognise Him, robbed by pride and ego; turned away from the True Guru, they wear themselves out begging through the world; they have not served the true Word, which sets every task right. The rahao: my mind, always see the Lord present before you; He removes the pain of birth and death, and the Word fills everything. Stanza 2: those who praise the True One are true, with the true Name as support; they do true work and love the True One; the true King’s command prevails and no one can erase it; the self-willed, robbed by falsehood, do not find the mansion. Stanza 3: acting in ego the world dies, and without the Guru there is pitch darkness; attached to maya, they forget the Giver of peace; serving the True Guru and keeping truth in the heart, they are saved; by grace, reflecting on the true Word, the Lord is found. Stanza 4: serving the True Guru the mind becomes pure, giving up ego and vice; giving up self one dies while living, reflecting on the Word; the frantic running in worldly affairs stops and love for the True One takes hold; faces dyed in truth shine in the true court. Stanza 5: those who do not accept the True Guru or love the Word may bathe and give charity, yet in love of another they are ruined; when the Lord shows grace, love of the Name takes hold; Nanak, remember the Name with boundless love for the Guru.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=34",
+  "https://www.gurugranthdarpan.net/0034.html"
+ ],
+ "insights": [
+  {
+   "id": "BQ8.1",
+   "insight": "The Lord was present in one’s own home, unrecognised through pride, while one wore oneself out begging through the world.",
+   "evidence": [
+    "sg.34.3NGN",
+    "sg.34.JXXR",
+    "sg.34.80J1"
+   ],
+   "misunderstanding": "What we need must be found by asking everyone else.",
+   "change": "Stop the round of begging for approval and turn to the One already present.",
+   "lesson": "siree.53"
+  },
+  {
+   "id": "BQ8.2",
+   "insight": "Rahao: always see the Lord present; the Word fills everything.",
+   "evidence": [
+    "sg.34.CARK",
+    "sg.34.HHMM"
+   ],
+   "misunderstanding": "My words of praise and how I do my work belong in separate places.",
+   "change": "Carry the sense of presence into ordinary tasks.",
+   "lesson": "siree.53"
+  },
+  {
+   "id": "BQ8.3",
+   "insight": "Those who love the True One do true work; when love of truth takes hold, the frantic running in worldly affairs stops.",
+   "evidence": [
+    "sg.34.WXPC",
+    "sg.34.F6ZA",
+    "sg.34.9C0R",
+    "sg.34.5VJE",
+    "sg.34.SYPF"
+   ],
+   "misunderstanding": "Spiritual life means stopping work.",
+   "change": "Let work become true work rather than frantic running.",
+   "lesson": "siree.53"
+  },
+  {
+   "id": "BQ8.4",
+   "insight": "Bathing and charity done in love of another do not save; grace awakens love of the Name.",
+   "evidence": [
+    "sg.34.L0JE",
+    "sg.34.YB5F",
+    "sg.34.GL54",
+    "sg.34.124H"
+   ],
+   "misunderstanding": "Charity or pilgrimage outweigh how one treats people.",
+   "change": "Check whether one’s giving sits beside unjust dealing.",
+   "lesson": "siree.53"
+  },
+  {
+   "id": "BQ8.5",
+   "insight": "Acting in ego the world dies in darkness, forgetting the Giver; serving the Guru with truth in the heart, one is saved by grace.",
+   "evidence": [
+    "sg.34.VQHA",
+    "sg.34.55LF",
+    "sg.34.UT8C",
+    "sg.34.UGSJ",
+    "sg.34.UXC3",
+    "sg.34.AEVG",
+    "sg.34.4XLV",
+    "sg.34.D40Z"
+   ],
+   "misunderstanding": "“Four ages of misery” is a threat.",
+   "change": "Remember the Giver of peace within attachments.",
+   "lesson": "siree.53"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.34.UHHF",
+   "to": "sg.34.UHHF",
+   "role": "heading",
+   "lesson": "siree.53",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.34.VQHA",
+   "to": "sg.34.VQHA",
+   "role": "support",
+   "lesson": "siree.53",
+   "why": "Without the Guru’s service there is misery in every age."
+  },
+  {
+   "from": "sg.34.3NGN",
+   "to": "sg.34.HHMM",
+   "role": "focus",
+   "lesson": "siree.53",
+   "why": "The Lord unrecognised at home through pride, begging tired through the world, the neglected Word, and the rahao: see the Lord always present."
+  },
+  {
+   "from": "sg.34.WXPC",
+   "to": "sg.34.UT8C",
+   "role": "support",
+   "lesson": "siree.53",
+   "why": "True praise and true work; the true King’s command; the self-willed robbed by falsehood."
+  },
+  {
+   "from": "sg.34.UGSJ",
+   "to": "sg.34.4XLV",
+   "role": "support",
+   "lesson": "siree.53",
+   "why": "Ego’s darkness and forgetting the Giver; saved by serving and by grace."
+  },
+  {
+   "from": "sg.34.9C0R",
+   "to": "sg.34.SYPF",
+   "role": "focus",
+   "lesson": "siree.53",
+   "why": "Service purifies, ego dies while living, and love of truth stops the frantic running."
+  },
+  {
+   "from": "sg.34.D40Z",
+   "to": "sg.34.D40Z",
+   "role": "support",
+   "lesson": "siree.53",
+   "why": "Faces dyed in truth shine in the true court."
+  },
+  {
+   "from": "sg.34.L0JE",
+   "to": "sg.34.124H",
+   "role": "support",
+   "lesson": "siree.53",
+   "why": "Bathing and charity in love of another bring ruin; grace awakens love of the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.53",
+   "origins": [
+    "siree.53"
+   ],
+   "focus": [
+    [
+     "sg.34.3NGN",
+     "sg.34.JXXR",
+     "sg.34.80J1",
+     "sg.34.CARK",
+     "sg.34.HHMM"
+    ],
+    [
+     "sg.34.9C0R",
+     "sg.34.5VJE",
+     "sg.34.SYPF"
+    ]
+   ],
+   "teaching": "It asks a person to stop wearing themselves out begging the world for what is already present at home, to see the One always near, and to let that presence turn frantic running into true work.",
+   "tension": "We exhaust ourselves seeking approval, answers and success everywhere except where the One already is.",
+   "seeds": {
+    "child": "Girl, 9. You keep asking everyone, “Do you like my drawing?” Nobody’s answer makes you happy for long and now you are tired and grumpy. [Decision · stop: asking, and notice what she enjoyed while drawing]",
+    "teen": "Boy, 15. You have messaged five friends for advice about trouble at home and feel worse with every reply. You have not once sat quietly with ardaas about it. [Decision · prioritise: where to bring the problem first]",
+    "young": "Woman, 27. You rush between side-jobs, networking events and online courses and are exhausted. A friend asks what “true work” would look like for you. [Decision · interpret: which running to stop]",
+    "adult": "Man, 56. The new gurdwara kitchen carries your family’s name, yet at your warehouse you shout at workers every day. One of them asks for a fair hearing about her hours. [Decision · act: how he deals with her request]"
+   },
+   "avoid": "Do not condemn work, charity or pilgrimage; stanza 5 addresses doing them in love of another. Do not make “four ages of misery” or rebirth into threats. Begging the world is an image of seeking outside; asking people for help is not wrong. Keep “sachee kaar” from becoming a productivity tip.",
+   "distinctFrom": "KWS and ZVY find the treasure within; BQ8’s distinct movement is from exhausted begging and frantic running to true work done in the sense of the One’s presence. 5LB drowns without water serving the alien; BQ8 begs the world while the Lord waits at home. FVR is about choosing true goods; BQ8 about true work."
+  }
+ ]
+}

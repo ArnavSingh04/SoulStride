@@ -1,0 +1,108 @@
+{
+ "group": "group.9ML",
+ "read": "Second salok before pauri 9 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with L3A and pauri 2NL. Serving the True Guru I found peace and the True Name, treasure of virtues; through the Guru's teaching (Gurmat) I recognised my own self, and Raam Naam shone forth. Practise truth and only truth; greatness rests with the Great One. Soul and body are all His — praise Him and offer prayer. Praising through the True Shabad, one dwells in peace upon peace. Chanting, austerity and self-discipline are within the mind; without Naam, life is cursed. Through Gurmat the Name is received; the self-willed are ruined by attachment. Keep me as it pleases You; Nanak is Your servant.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "9ML.1",
+   "insight": "Serving the True Guru and following Gurmat leads to recognising one's own self (aap pachhaaniaa), and from that, Naam shines.",
+   "evidence": [
+    "sg.85.1A72",
+    "sg.86.KL2A"
+   ],
+   "misunderstanding": "That self-recognition is self-absorption or therapy-style self-discovery without the Guru.",
+   "change": "A person lets the Guru's teaching show them themselves, including what they would rather not see.",
+   "lesson": "siree.9ML"
+  },
+  {
+   "id": "9ML.2",
+   "insight": "Truth is to be practised ('sacho sach kamaavanaa'), not only professed; greatness belongs to the Great One.",
+   "evidence": [
+    "sg.86.DSL6"
+   ],
+   "misunderstanding": "That practising truth earns personal greatness.",
+   "change": "A person closes the gap between the values they state and the ones they live.",
+   "lesson": "siree.9ML"
+  },
+  {
+   "id": "9ML.3",
+   "insight": "Chanting, austerity and discipline belong within the mind; soul and body are His, so life becomes praise, prayer and the servant's surrender 'keep me as You will'.",
+   "evidence": [
+    "sg.86.B0R1",
+    "sg.86.UZY5",
+    "sg.86.43ST",
+    "sg.86.TFXT",
+    "sg.86.XLCV"
+   ],
+   "misunderstanding": "That outward discipline is worthless, or that 'dhrig jeevaas' is a verdict on people.",
+   "change": "Discipline is checked for whether it softens the mind or only stiffens the self.",
+   "lesson": "siree.9ML"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.A6HV",
+   "to": "sg.85.A6HV",
+   "role": "heading",
+   "lesson": "siree.9ML",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.85.1A72",
+   "to": "sg.86.DSL6",
+   "role": "focus",
+   "lesson": "siree.9ML",
+   "why": "Serving the Guru, self-recognition through Gurmat, and truth practised, not just professed (9ML.1, 9ML.2)."
+  },
+  {
+   "from": "sg.86.B0R1",
+   "to": "sg.86.XLCV",
+   "role": "support",
+   "lesson": "siree.9ML",
+   "why": "Soul and body His; disciplines within the mind; the Name through Gurmat; the servant's prayer 'keep me as You will' (9ML.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.9ML",
+   "origins": [
+    "siree.9ML"
+   ],
+   "focus": [
+    [
+     "sg.85.1A72",
+     "sg.86.KL2A",
+     "sg.86.DSL6"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that serving the True Guru leads a person to recognise their own self and to practise truth rather than only profess it, holding body and soul as His and praying, as a servant, 'keep me as You will'.",
+   "tension": "Holding others to standards one does not see oneself failing, and professing values one has not yet practised.",
+   "seeds": {
+    "child": "You always tell Mum your sister starts the fights. Tonight in bed you remember it was you who grabbed the remote first.",
+    "teen": "You call out hypocrisy online all the time. A friend quietly shows you a screenshot of you doing the same thing last month.",
+    "young": "You keep a strict 4 a.m. routine and fast weekly, and you're proud of your discipline. Your younger brother, home from college for the summer, says you've become impossible to live with.",
+    "adult": "As head of a hospital ward you insist that staff own up to every error. Today the medication error was yours, and nobody else noticed."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "speak"
+   },
+   "avoid": "Do not turn 'aap pachhaaniaa' into secular self-discovery detached from the Guru and Naam. Do not dismiss jap, tap or sanjam — they are located 'within the mind', not abolished. 'Dhrig jeevaas' describes life without Naam, not a judgment on any person. Avoid making self-recognition into self-punishment.",
+   "distinctFrom": "Read with L3A (the first salok: reading and expounding for Maya while forgetting the Giver) and pauri 2NL (all ask from the One door). L3A shows knowledge without remembrance; 9ML shows service leading to self-knowledge and practised truth; 2NL places every asker, learned or not, at the same door. LZR's support stanza says ritual cannot replace loving devotion; 9ML adds self-recognition and truth practised."
+  }
+ ]
+}

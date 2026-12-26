@@ -1,0 +1,124 @@
+{
+ "group": "group.9RA",
+ "read": "Guru Ram Das Ji in Raag Maajh. I meditate on the virtues of Govind and Hari's Naam; joining the sangat, Naam dwells in the mind; the Lord is inaccessible and unfathomable — meeting the True Guru, His taste is enjoyed. Blessed, blessed are Hari's humble ones who have known the Lord God; I go and ask those humble ones about Hari; I massage and wash their feet; meeting Hari's humble servants, Hari's taste is drunk. The True Guru, the Giver, has implanted Naam; by great fortune I have obtained the Guru's darshan; the true nectar is spoken, and from the perfect Guru the nectar is received. O Lord, unite me with the true congregation, the True Being; joining the true congregation, Hari's Naam is meditated on; Nanak hears Hari's story and speaks it, and through the Guru's teaching is pleased with Hari's Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+  "https://www.gurugranthdarpan.net/0096.html"
+ ],
+ "insights": [
+  {
+   "id": "9RA.1",
+   "insight": "Those who have known the Lord are blessed; the seeker goes to them to ask about Hari and serves them with their own hands (massaging and washing their feet).",
+   "evidence": [
+    "sg.96.XFXN",
+    "sg.96.SNA2",
+    "sg.96.MXLN"
+   ],
+   "misunderstanding": "Literal foot-washing as ritual, or reverence for any person claiming holiness.",
+   "change": "A person moves from admiring spiritual people from a distance to serving alongside them and asking.",
+   "lesson": "maajh.9RA"
+  },
+  {
+   "id": "9RA.2",
+   "insight": "The inaccessible Lord is tasted by meeting the True Guru, who implants Naam; darshan is great fortune.",
+   "evidence": [
+    "sg.95.D9DE",
+    "sg.96.2Z0V",
+    "sg.96.GWWP",
+    "sg.96.WD0J"
+   ],
+   "misunderstanding": "That the Lord is reached by one's own cleverness.",
+   "change": "A person receives Naam as the Guru's gift.",
+   "lesson": "maajh.9RA"
+  },
+  {
+   "id": "9RA.3",
+   "insight": "In the true congregation Naam is meditated on; hearing Hari's katha and speaking it again completes the circle of learning.",
+   "evidence": [
+    "sg.96.BHQA",
+    "sg.96.Y5T5",
+    "sg.96.VB6J"
+   ],
+   "misunderstanding": "That one must be an expert before speaking of Hari.",
+   "change": "A person passes on what they have heard, humbly.",
+   "lesson": "maajh.9RA"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.95.8719",
+   "to": "sg.95.8719",
+   "role": "heading",
+   "lesson": "maajh.9RA",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.95.Z1RT",
+   "to": "sg.95.D9DE",
+   "role": "context",
+   "lesson": "maajh.9RA",
+   "why": "Stanza 1: meditating on Govind in sangat; the inaccessible Lord tasted by meeting the True Guru (9RA.2)."
+  },
+  {
+   "from": "sg.96.XFXN",
+   "to": "sg.96.MXLN",
+   "role": "focus",
+   "lesson": "maajh.9RA",
+   "why": "Stanza 2: blessed are those who know the Lord; I go and ask them, massage and wash their feet, and drink Hari's taste (9RA.1)."
+  },
+  {
+   "from": "sg.96.2Z0V",
+   "to": "sg.96.WD0J",
+   "role": "context",
+   "lesson": "maajh.9RA",
+   "why": "Stanza 3: the Guru implants Naam; darshan by fortune; nectar received from the perfect Guru (9RA.2)."
+  },
+  {
+   "from": "sg.96.BHQA",
+   "to": "sg.96.VB6J",
+   "role": "support",
+   "lesson": "maajh.9RA",
+   "why": "Stanza 4: unite me with the true congregation; Nanak hears the katha and speaks it (9RA.3) — what the serving learner then does."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.9RA",
+   "origins": [
+    "maajh.9RA"
+   ],
+   "focus": [
+    [
+     "sg.96.XFXN",
+     "sg.96.SNA2",
+     "sg.96.MXLN"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji calls blessed those who have truly known the Lord and goes to them to ask about Him, ready to wash their feet — learning through humble service to people steeped in Naam, and then hearing and passing on what they share.",
+   "tension": "Admiring spiritual people from a distance, or wanting their 'secrets', without the humility of serving beside them and asking.",
+   "seeds": {
+    "child": "An old man at the gurdwara knows wonderful stories of the Gurus, but after diwan he struggles to put his shoes on. You could help him with the laces and ask him for a story.",
+    "teen": "Your school caretaker, a quiet Amritdhari man, has been kind to you for years. You have never asked him about his faith, and your class is doing a project on people who inspire them.",
+    "young": "You admire an older colleague who prays quietly at lunch and never gossips, and you have been studying her from afar. She mentions she cooks for the gurdwara on Friday nights and could use help.",
+    "adult": "Your mother-in-law has kept her Nitnem for fifty years and you have always found her old-fashioned. Since her knee operation she needs help washing her feet, and tonight, as you help, you could ask what the prayers mean to her."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "ask",
+    "young": "act",
+    "adult": "ask"
+   },
+   "avoid": "Do not turn 'paav malovaa mal mal dhovaa' into a literal ritual or into deference to anyone claiming spiritual status; it is humility before the Lord's devotees. Do not imply caring for elders is meritorious only for spiritual reward. Keep the True Guru and Naam at the centre, not personality worship.",
+   "distinctFrom": "TDH asks the sangat for the way when lost; 9RA serves those who know the Lord and then passes on the katha. LEQ (before) gives the mind to those who speak Gurbani; CG1 (next) sees one light in all. 7BZ (dust of the saints' feet, Guru Arjan Dev Ji) is about taste changing; 9RA is about learning by service."
+  }
+ ]
+}

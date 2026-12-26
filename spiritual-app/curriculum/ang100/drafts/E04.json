@@ -1,0 +1,130 @@
+{
+ "group": "group.E04",
+ "read": "Second salok before pauri 12 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with 9RC and pauri 8SJ. How can the self-willed be taught? Even when taught they do not take it in; even when joined they do not stay joined, driven by their past actions. Attention to the Lord (liv) and attachment to Maya (dhaat) are two paths; people act by the Hukam. The Gurmukh has conquered his mind, applying the touchstone of the Shabad. The quarrel is with the mind, the settlement is with the mind, and in the mind the mind merges. Through love of the True Shabad the mind obtains what it longs for. Through Gurmukh deeds, drink the nectar of Naam forever. Without (contending with) the mind, wrangling with others wastes one's life. The self-willed lose through stubbornness, practising falsehood. By the Guru's grace one conquers the mind and attunes to Hari. Nanak: the Gurmukh practises truth; the self-willed come and go.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "E04.1",
+   "insight": "The real quarrel and the real settlement are with one's own mind; wrangling with others while leaving the mind untouched wastes a life.",
+   "evidence": [
+    "sg.87.74KQ",
+    "sg.87.E2TN"
+   ],
+   "misunderstanding": "That one should never disagree with or challenge anyone.",
+   "change": "In a conflict a person asks what argument is going on inside their own mind and works there first.",
+   "lesson": "siree.E04"
+  },
+  {
+   "id": "E04.2",
+   "insight": "The Gurmukh conquers the mind by testing it on the touchstone of the Shabad, and the mind then receives what it truly longs for.",
+   "evidence": [
+    "sg.87.JU37",
+    "sg.87.48UX",
+    "sg.87.L3MY",
+    "sg.87.6KFB"
+   ],
+   "misunderstanding": "That conquering the mind means violent self-suppression.",
+   "change": "Thoughts are tested against the Guru's Word rather than obeyed or fought blindly.",
+   "lesson": "siree.E04"
+  },
+  {
+   "id": "E04.3",
+   "insight": "Trying to teach or fix the self-willed is futile while they are driven by habit; attention and distraction are two paths, both within the Hukam.",
+   "evidence": [
+    "sg.87.4BNQ",
+    "sg.87.LC8M",
+    "sg.87.XWFX"
+   ],
+   "misunderstanding": "Contempt for 'manmukh' others, or giving up on people.",
+   "change": "A person stops trying to argue others into change and tends their own path.",
+   "lesson": "siree.E04"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.87.KU8K",
+   "to": "sg.87.KU8K",
+   "role": "heading",
+   "lesson": "siree.E04",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.87.4BNQ",
+   "to": "sg.87.XWFX",
+   "role": "context",
+   "lesson": "siree.E04",
+   "why": "How can the self-willed be taught? Driven by past deeds; two paths under Hukam (E04.3) — the frustration the salok then turns inward."
+  },
+  {
+   "from": "sg.87.JU37",
+   "to": "sg.87.74KQ",
+   "role": "focus",
+   "lesson": "siree.E04",
+   "why": "The Gurmukh tests the mind on the Shabad's touchstone; quarrel, settlement and merging are all within the mind (E04.1, E04.2)."
+  },
+  {
+   "from": "sg.87.48UX",
+   "to": "sg.87.L3MY",
+   "role": "support",
+   "lesson": "siree.E04",
+   "why": "Through love of the Shabad the mind finds what it longs for; drink Naam through Gurmukh deeds (E04.2)."
+  },
+  {
+   "from": "sg.87.E2TN",
+   "to": "sg.87.E2TN",
+   "role": "focus",
+   "lesson": "siree.E04",
+   "why": "Wrangling with others instead of the mind wastes life (E04.1)."
+  },
+  {
+   "from": "sg.87.LK4S",
+   "to": "sg.87.CSME",
+   "role": "support",
+   "lesson": "siree.E04",
+   "why": "Stubbornness and falsehood lose; by grace the mind is conquered; the Gurmukh practises truth."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.E04",
+   "origins": [
+    "siree.E04"
+   ],
+   "focus": [
+    [
+     "sg.87.JU37",
+     "sg.87.74KQ"
+    ],
+    [
+     "sg.87.E2TN"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says the quarrel and the settlement are both with one's own mind, tested on the touchstone of the Shabad, and that wrangling with others while leaving the mind untouched wastes a life.",
+   "tension": "Pouring energy into winning arguments and setting other people straight, while the argument inside one's own mind is never examined.",
+   "seeds": {
+    "child": "You keep trying to make your little brother admit he cheated at Ludo. Your big sister asks what you'd find if you checked your own last move as carefully.",
+    "teen": "For three evenings you have rehearsed arguments to prove your dad wrong about your curfew. You haven't asked yourself why the late nights matter so much to you.",
+    "young": "You and your partner have the same fight about money every month. You've built a perfect case against her spending and never tested your own against what you say you value.",
+    "adult": "Four years into a boundary dispute with your neighbour, the lawyer's bills keep growing and your evenings are spent rehearsing it. The fight now lives more in your head than at the fence."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "ask",
+    "young": "notice",
+    "adult": "let go"
+   },
+   "avoid": "Do not suggest that all disagreement, advocacy or seeking justice is ego, or that one must give in to mistreatment. Do not use 'manmukh' as a label for difficult people. 'Man jo ichhe so lahai' is the mind's true longing met through the Shabad, not a promise that wishes come true. Hukam (line 4) is not fatalism.",
+   "distinctFrom": "Read with 9RC (the first salok: the stain and its cleansing are within; a moment of Naam outweighs sixty-eight baths) and pauri 8SJ (one teaching of the Guru dispels darkness like sunrise). 9RC turns pilgrimage inward; E04 turns conflict inward; 8SJ gives the light to see by. 8D8 (salok before pauri 11) calls the one who slays ego a hero; E04 is the daily wrangle with one's mind and the Shabad as its touchstone."
+  }
+ ]
+}

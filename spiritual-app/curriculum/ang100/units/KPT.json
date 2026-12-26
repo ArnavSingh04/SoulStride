@@ -1,0 +1,93 @@
+{
+  "group": "group.KPT",
+  "read": "Guru Nanak Dev Ji, Siree Raag, Mahalla 1, Angs 15–16, the fifth shabad of the Mahalla 1 series (closing numbers 4/5). It follows group.STK (siree.4), where Guru Nanak signs greed, falsehood, slander and anger as “my deeds”, and precedes group.UN2 (siree.6), the writing of the Name with love as the pen. Here falsehood becomes an intoxicant. Stanza 1: the Giver has handed out the pellet (amal galolaa) of falsehood; drunk on it, people forget death and make merry for four days; those who abstain (sofee) find the True One and a place at the Lord’s door. Rahao: Nanak, know the True One as true; serving the True One brings peace and honour in the Lord’s court. Stanza 2 answers with a counter-drink: truth is a wine made without molasses, with the true Name in it; Nanak is a sacrifice to all who hear and speak it; the mind is known to be truly elated (kheevaa) only when it finds a place in the Lord’s mansion. Stanza 3: let the Name be the bathing water and goodness and truth the fragrance on the body (SriGranth renders goodness as the bath and truth as the perfume); then the face shines, one gift above lakhs of gifts; sorrows are to be told to the One with whom happiness rests. Stanza 4: why forget from the mind the One to whom life and breath belong? Without that One all wearing and eating is impure; all other talk is false; what pleases You is accepted. The movement runs from a high that works by forgetting, through the pause on serving the True One, to a truer elation and to sorrow said plainly to the One, and ends by refusing to forget the Giver of breath.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16",
+    "https://www.gurugranthdarpan.net/0015.html"
+  ],
+  "insights": [
+    {
+      "id": "KPT.1",
+      "insight": "Falsehood works like an intoxicant: it lets people forget death and revel for a few days, while those who abstain find truth and a place at the Lord’s door. The pellet is handed out by the Giver, so the pull to forget is part of the given world, not a stranger’s trick, yet coming from the Giver does not make it true.",
+      "evidence": ["sg.15.KR2R", "sg.15.GJ0W", "sg.15.9PHL"],
+      "misunderstanding": "If something helps me forget what hurts for a while, it must be doing me good; or, since the Giver handed it out, it cannot be false; or, the line is really about alcohol and drugs.",
+      "change": "Notice what I reach for so that I don’t have to remember what hurts or what ends, and stop using it to forget, without shame and without giving up joy.",
+      "lesson": "siree.5"
+    },
+    {
+      "id": "KPT.2",
+      "insight": "Rahao: know the True One as true; serving the True One brings peace and honour in the Lord’s presence. The steadying alternative to the pellet is not a mood but recognising what is true and serving it.",
+      "evidence": ["sg.15.GK8P", "sg.15.71N1"],
+      "misunderstanding": "Truth is an idea to agree with, or any busy service will do even when it is chosen so as not to feel.",
+      "change": "Let recognising what lasts show up in where I stay and whom I serve, even when staying hurts.",
+      "lesson": "siree.5"
+    },
+    {
+      "id": "KPT.3",
+      "insight": "The shabad does not set joy against sobriety. It offers a truer elation: truth as a wine without molasses with the Name in it, heard and spoken with others, which needs no forgetting; the mind is truly elated only when it finds a place in the Lord’s mansion.",
+      "evidence": ["sg.15.ZVZE", "sg.16.BDUG", "sg.16.0K0T"],
+      "misunderstanding": "Spiritual life means joyless sobriety, so fun, play and celebration are themselves suspect.",
+      "change": "Keep the joy, and seek the kind that can stand beside what is true, including the Name heard with the people who share a loss.",
+      "lesson": "siree.5"
+    },
+    {
+      "id": "KPT.4",
+      "insight": "Bathed in the Name, with goodness and truth as fragrance, the face shines; this one gift stands above lakhs of gifts.",
+      "evidence": ["sg.16.LV2F", "sg.16.77N7"],
+      "misunderstanding": "The bright face is a reward of reputation or looks, or the line prescribes a ritual bath.",
+      "change": "Let goodness and truthful living be what I carry with me, rather than a show.",
+      "lesson": null
+    },
+    {
+      "id": "KPT.5",
+      "insight": "Sorrows are to be told to the One with whom happiness rests. The shabad changes where sorrow is taken; it does not promise that sorrow will vanish.",
+      "evidence": ["sg.16.WWCP"],
+      "misunderstanding": "Turning to the One makes sorrow disappear, or bringing sorrow is only proper once I am calm.",
+      "change": "Say the sorrow plainly to the One, without promising when it will ease, instead of numbing it or saying “all great”.",
+      "lesson": "siree.5"
+    },
+    {
+      "id": "KPT.6",
+      "insight": "Why forget the One to whom life and breath belong? All other talk is false; what pleases You is accepted. Forgetting the Giver is the deepest forgetting the shabad names.",
+      "evidence": ["sg.16.HL02", "sg.16.X0FU"],
+      "misunderstanding": "Remembering the Giver is for special occasions, apart from ordinary nights and days.",
+      "change": "Return to the One whose breath I live by in the ordinary moment where I would otherwise reach for forgetting.",
+      "lesson": "siree.5"
+    },
+    {
+      "id": "KPT.7",
+      "insight": "Without the One, all wearing and eating is impure.",
+      "evidence": ["sg.16.RQE4"],
+      "misunderstanding": "Food and clothing are impure in themselves, or the line sets a dietary or dress rule.",
+      "change": "Remember whose breath I am breathing in the ordinary acts of eating and dressing.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.15.6L29", "to": "sg.15.6L29", "role": "heading", "lesson": "siree.5",
+     "why": "Siree Raag, Mahalla 1 heading. It names Guru Nanak Dev Ji, whom every read credits, and opens the fifth shabad of the series after group.STK."},
+    {"from": "sg.15.KR2R", "to": "sg.15.71N1", "role": "focus", "lesson": "siree.5",
+     "why": "First excerpt: the pellet of falsehood from the Giver, forgetting death for four days, the sober who find truth, and the Rahao on serving the True One. Taught at every stage through something that works by forgetting (a trampoline after a dead sparrow, an AI friend that says “forget them”, four days in Goa over a barsi, comedy clips at night). The teen item on whether Sunny is “a gift too” tests the Giver line without explaining it away or excusing the pellet."},
+    {"from": "sg.15.ZVZE", "to": "sg.16.0K0T", "role": "focus", "lesson": "siree.5",
+     "why": "Second excerpt: the counter-drink, truth as a wine with the Name in it, heard and spoken with others, and the mind’s true elation. Carried by the teen and young reads and tested in the young barsi, where joy is not condemned but the day that remembers and the shabad heard with family are chosen over four days of forgetting."},
+    {"from": "sg.16.LV2F", "to": "sg.16.LV2F", "role": "support", "lesson": "siree.5",
+     "why": "Named in the adult read as a picture, hedged “on a common reading” because translations pair the bath and the fragrance differently with the Name, goodness and sat. Not tested."},
+    {"from": "sg.16.77N7", "to": "sg.16.77N7", "role": "context", "lesson": "siree.5",
+     "why": "The shining face and the one gift above lakhs are read in place and summarised in the movement, not taught; see the gap."},
+    {"from": "sg.16.WWCP", "to": "sg.16.WWCP", "role": "focus", "lesson": "siree.5",
+     "why": "Third excerpt: tell sorrows to the One with whom happiness rests. Named in every read and in the child, teen, young and adult take lines; tested in the adult Sehaj Paath item (keeps the audit’s preserved key and feedback “You can name pain without promising when it will ease”) and in the teen decision to switch Sunny off and say the hurt. No item promises relief."},
+    {"from": "sg.16.HL02", "to": "sg.16.HL02", "role": "support", "lesson": "siree.5",
+     "why": "Why forget the One to whom life and breath belong. Closes the teen read and the adult read, linking the many small forgettings to forgetting the Giver."},
+    {"from": "sg.16.RQE4", "to": "sg.16.RQE4", "role": "context", "lesson": "siree.5",
+     "why": "Without the One all wearing and eating is impure. Read in place and summarised in the movement only; see the gap."},
+    {"from": "sg.16.X0FU", "to": "sg.16.X0FU", "role": "support", "lesson": "siree.5",
+     "why": "All other talk is false; what pleases You is accepted. Closes the adult read, where “All great here!” is the other talk the father is tempted to keep saying."}
+  ],
+  "gaps": [
+    {"ids": ["sg.16.LV2F", "sg.16.77N7"],
+     "why": "The bath, fragrance, shining face and one gift are named only in the adult read. Readings differ on how the water and fragrance pair with the Name, goodness and sat, and on whether the one gift is the Name or the shining face; testing it would rest the lesson on a contested pairing and pull a lesson about forgetting towards a purity image. Bathing in the Name and inner cleanliness recur in later Siree units."},
+    {"ids": ["sg.16.RQE4"],
+     "why": "The line on impure eating and wearing is left untaught: in a short lesson it is easily misread as a food or dress rule, which the caution forbids. Its sense, that ordinary life without the Giver loses its purity, is carried indirectly by the support line HL02 on not forgetting the One whose breath we live by."}
+  ]
+}

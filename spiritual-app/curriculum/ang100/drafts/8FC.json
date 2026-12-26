@@ -1,0 +1,74 @@
+{
+ "group": "group.8FC",
+ "read": "First salok before pauri 2 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji). Gifts belong to the Master; what can anyone force on Him? Some who stay awake do not receive them; others He wakes from sleep and blesses. Linked with the second salok 3SY and Guru Ram Das Ji's pauri VKN.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "8FC.1",
+   "insight": "Gifts belong to the Giver and cannot be demanded or forced: vigilance and effort do not entitle anyone, and grace can lift someone who seemed asleep.",
+   "evidence": [
+    "sg.83.0NUW",
+    "sg.83.WVHY"
+   ],
+   "misunderstanding": "That effort is pointless, or that the salok explains why a particular person did or did not receive something.",
+   "change": "A person lets go of the sense of being owed and can be glad, rather than resentful, when grace reaches someone else.",
+   "lesson": "siree.8FC"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.AMK7",
+   "to": "sg.83.AMK7",
+   "role": "heading",
+   "lesson": "siree.8FC",
+   "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.83.0NUW",
+   "to": "sg.83.WVHY",
+   "role": "focus",
+   "lesson": "siree.8FC",
+   "why": "The whole salok: gifts are the Master's, no one can force Him; some awake do not receive, some asleep are woken and given."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8FC",
+   "origins": [
+    "siree.8FC"
+   ],
+   "focus": [
+    [
+     "sg.83.0NUW",
+     "sg.83.WVHY"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji says gifts belong to the Master and cannot be forced from Him — some who stay awake do not receive while others are woken and blessed — loosening a person's sense of being owed.",
+   "tension": "Spiritual and ordinary entitlement: 'I tried harder, I prayed more, so it should have come to me.'",
+   "seeds": {
+    "child": "You practised your lines every night, but your little brother, who only read them twice, gets picked to say the special verse at the gurdwara children's programme. You want to tell everyone it isn't fair.",
+    "teen": "You have done your Nitnem every morning for two years and still feel little. Your friend, who hardly ever comes, cries during kirtan at the youth camp and says she felt held.",
+    "young": "You and a colleague both applied for the same research fellowship. You prepared for a year; she applied the night before the deadline — and got it.",
+    "adult": "You have risen early for twenty years and still feel dry at times. Your brother, who never prays, tells you he felt a deep peace sitting with your mother at the end."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "interpret",
+    "young": "let go",
+    "adult": "interpret"
+   },
+   "avoid": "Do not say effort or practice is useless, or explain why any person was or was not given something; the salok only names whose the gifts are. Do not make 'sleeping' a judgment on anyone. Avoid comparing worth between the two people in a seed.",
+   "distinctFrom": "Read with 3SY (faith, contentment and patience as the road provisions; empty talk has no place) and pauri VKN (You set each to their work and delight in Your creation): 8FC removes entitlement, 3SY names the virtues that replace it, and VKN grounds both in the One who assigns every task. Z64 contrasts gift and Giver in possessive love; 8FC is about who receives at all."
+  }
+ ]
+}

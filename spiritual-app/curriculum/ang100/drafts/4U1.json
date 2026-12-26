@@ -1,0 +1,141 @@
+{
+ "group": "group.4U1",
+ "read": "Guru Nanak Dev Ji begins with how small a lapse can be: forgetting the Beloved for even an instant is a great sickness of the mind; how can honour be found in the court if the Lord does not dwell in the mind? Meeting the Guru brings peace, and the fire dies away in virtue. The rahao: mind, cherish the Lord’s virtues day and night; rare are those who do not forget the Name for even a moment. Stanza 2: light merges into light and awareness into awareness; cruelty and ego depart, and doubt and sorrow are gone; the Guru unites the Guru-facing one in whose mind the Lord dwells. Stanza 3: if one makes the body a bride, the Enjoyer delights in her; do not love what is seen to be passing; the Guru-facing happy brides enjoy God, the Husband. Stanza 4: put out the four fires through the Lord’s water given by the Guru; the lotus blossoms within, brimming with nectar and satisfied; Nanak, make the True Guru your friend and you will find truth at the court.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=21",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+  "https://www.gurugranthdarpan.net/0021.html",
+  "https://www.gurugranthdarpan.net/0022.html"
+ ],
+ "insights": [
+  {
+   "id": "4U1.1",
+   "insight": "Even an instant of forgetting is a sickness of the mind, because in that gap the fires flare; meeting the Guru, the fire dies in virtue.",
+   "evidence": [
+    "sg.21.GE98",
+    "sg.21.G2KR",
+    "sg.21.476A"
+   ],
+   "misunderstanding": "Any lapse makes one a failure.",
+   "change": "Notice the instant of forgetting and return without self-condemnation.",
+   "lesson": "siree.20"
+  },
+  {
+   "id": "4U1.2",
+   "insight": "Rahao: cherish the Lord’s virtues day and night; those who never forget for a moment are rare, an aspiration rather than a verdict.",
+   "evidence": [
+    "sg.21.NPLQ",
+    "sg.21.EJ1E"
+   ],
+   "misunderstanding": "“Rare” means ordinary learners should stop trying.",
+   "change": "Keep returning, knowing constant remembrance is a lifelong aspiration.",
+   "lesson": "siree.20"
+  },
+  {
+   "id": "4U1.3",
+   "insight": "When light merges in light, cruelty and ego, doubt and sorrow fall away.",
+   "evidence": [
+    "sg.21.B5D6",
+    "sg.21.55QS",
+    "sg.21.2MG6"
+   ],
+   "misunderstanding": "Cruelty is only physical violence.",
+   "change": "Watch for small cruelties as signs of forgetting.",
+   "lesson": "siree.20"
+  },
+  {
+   "id": "4U1.4",
+   "insight": "Do not give the heart to what is visibly passing; the body as bride belongs to the Enjoyer.",
+   "evidence": [
+    "sg.21.V4UP",
+    "sg.21.QWAE",
+    "sg.21.AYQS"
+   ],
+   "misunderstanding": "Loving family or friends is forbidden.",
+   "change": "Love people and things without making the passing the centre.",
+   "lesson": "siree.20"
+  },
+  {
+   "id": "4U1.5",
+   "insight": "Four fires (read in the notes as cruelty, attachment, greed and anger) are quenched by the water the Guru gives; the lotus within opens; make the Guru a friend.",
+   "evidence": [
+    "sg.22.2Z9E",
+    "sg.22.BEMC",
+    "sg.22.GNHS"
+   ],
+   "misunderstanding": "The fires are put out by willpower alone.",
+   "change": "Turn to the Guru’s word as a friend in the heat of the moment.",
+   "lesson": "siree.20"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.21.GJND",
+   "to": "sg.21.GJND",
+   "role": "heading",
+   "lesson": "siree.20",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.21.GE98",
+   "to": "sg.21.EJ1E",
+   "role": "focus",
+   "lesson": "siree.20",
+   "why": "An instant of forgetting as sickness, fire dying in virtue, and the rahao on cherishing virtues with the rare who never forget."
+  },
+  {
+   "from": "sg.21.B5D6",
+   "to": "sg.21.2MG6",
+   "role": "support",
+   "lesson": "siree.20",
+   "why": "Light merging in light; cruelty, ego, doubt and sorrow departing."
+  },
+  {
+   "from": "sg.21.V4UP",
+   "to": "sg.21.AYQS",
+   "role": "support",
+   "lesson": "siree.20",
+   "why": "The body as bride; not loving what is visibly passing."
+  },
+  {
+   "from": "sg.22.2Z9E",
+   "to": "sg.22.GNHS",
+   "role": "focus",
+   "lesson": "siree.20",
+   "why": "Four fires quenched by the Guru’s water, the lotus opening within, and the Guru as friend."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.20",
+   "origins": [
+    "siree.20"
+   ],
+   "focus": [
+    [
+     "sg.21.GE98",
+     "sg.21.G2KR",
+     "sg.21.476A",
+     "sg.21.NPLQ",
+     "sg.21.EJ1E"
+    ],
+    [
+     "sg.22.2Z9E",
+     "sg.22.BEMC",
+     "sg.22.GNHS"
+    ]
+   ],
+   "teaching": "It asks a person to notice how a single instant of forgetting the Beloved lets cruelty, attachment, greed and anger flare, and to keep returning to the One’s virtues with the Guru as a friend whose water cools those fires.",
+   "tension": "We can be calm and kind for days and then, in one unguarded second, say or do something cruel.",
+   "seeds": {
+    "child": "Girl, 7. In a game of tag you forget everything for a second and shove your little brother into the fence. He is crying and everyone is looking at you. [Decision · act: what to do right after the shove]",
+    "teen": "Boy, 15. You have been calm all week, then one lost round in a ranked match and you type something vicious to a stranger. Their reply is just “why?” [Decision · act: how to answer “why?”]",
+    "young": "Woman, 26. Driving to work straight after your morning paath, someone cuts you off and within a second you are leaning on the horn and swearing out of the window. [Decision · notice: the instant of forgetting, and what to return to]",
+    "adult": "Man, 46. You are known as a patient teacher. This afternoon a pupil’s cheek provoked a cutting remark that silenced the whole class, and you can still see his face. [Decision · act: how to repair with the pupil tomorrow]"
+   },
+   "avoid": "“Rare” must not discourage learners (the old misconception); it honours constancy as an aspiration. Do not demand perfect unbroken concentration or score lapses. The four fires follow the line notes’ reading; note other readings if consequential. The body-as-bride image is devotional; “not loving what passes” does not mean rejecting family.",
+   "distinctFrom": "1Y3 asks for remembrance with every breath and surrender of stubbornness; 4U1 is about the single instant of forgetting and the fires that flare in it. N2F lets enmity die; 4U1 targets the flash of cruelty. 36H says “now is the time”; 4U1 says “even an instant matters”."
+  }
+ ]
+}

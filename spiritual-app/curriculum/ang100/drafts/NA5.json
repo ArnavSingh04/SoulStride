@@ -1,0 +1,119 @@
+{
+ "group": "group.NA5",
+ "read": "Guru Arjan Dev Ji, Maajh, on the Will (bhaanaa, rajaa) in four stanzas. Stanza 1: what You say I do, what You give I take; the poor and forsaken take their pride in You; You are everything, my Beloved — I am a sacrifice to Your creative power. Stanza 2: by Your Will there is wilderness, by Your Will the path; by Your Will Gurmukhs sing Hari's virtues; by Your Will one wanders in doubt through many births — everything is in Your command. Stanza 3: no one is a fool and no one is wise (by themselves); Your Will alone is at work in everything; You are unreachable, beyond the senses, infinite and unfathomable — Your worth cannot be told. Stanza 4: give me the dust of the saints, Beloved; I have come and fallen at Your door, Hari; seeing Your darshan my mind is satisfied; Nanak: meeting comes through love (subhaaee).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "NA5.1",
+   "insight": "Wilderness and path, singing and wandering all lie within the One Will; no one is a fool or wise in their own right.",
+   "evidence": [
+    "sg.98.9M27",
+    "sg.98.3DX7",
+    "sg.98.G8S7",
+    "sg.98.D2YH",
+    "sg.98.FHVK"
+   ],
+   "misunderstanding": "Fatalism or passivity ('whatever happens is God's will, so nothing matters'), or using the Will to excuse harm and injustice.",
+   "change": "A person lets go of both contempt for others' folly and pride in their own cleverness.",
+   "lesson": "maajh.NA5"
+  },
+  {
+   "id": "NA5.2",
+   "insight": "'What You say I do, what You give I take': acceptance includes doing what is asked, and the forsaken take their honour in the Lord.",
+   "evidence": [
+    "sg.98.T586",
+    "sg.98.6VB9",
+    "sg.98.4LGN"
+   ],
+   "misunderstanding": "That acceptance means silence before mistreatment.",
+   "change": "A person receives what has been given while still acting on what is asked of them.",
+   "lesson": "maajh.NA5"
+  },
+  {
+   "id": "NA5.3",
+   "insight": "The response to the Will is humility and arrival at the Door: asking for the saints' dust and meeting through love.",
+   "evidence": [
+    "sg.98.CHK7",
+    "sg.98.1E2T",
+    "sg.98.41LF"
+   ],
+   "misunderstanding": "Literalising the dust or making it self-abasement.",
+   "change": "A person comes to the Door with nothing to prove.",
+   "lesson": "maajh.NA5"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.VJ4U",
+   "to": "sg.98.VJ4U",
+   "role": "heading",
+   "lesson": "maajh.NA5",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.T586",
+   "to": "sg.98.4LGN",
+   "role": "support",
+   "lesson": "maajh.NA5",
+   "why": "Stanza 1: do what You say, take what You give, the forsaken's pride is You (NA5.2) — the stance the focus explains."
+  },
+  {
+   "from": "sg.98.9M27",
+   "to": "sg.98.9V10",
+   "role": "focus",
+   "lesson": "maajh.NA5",
+   "why": "Stanzas 2–3: wilderness and path within the Will, Gurmukhs singing and souls wandering, 'no one is a fool, no one is wise', Your Will at work in all (NA5.1)."
+  },
+  {
+   "from": "sg.98.CHK7",
+   "to": "sg.98.41LF",
+   "role": "support",
+   "lesson": "maajh.NA5",
+   "why": "Stanza 4: dust of the saints, fallen at Your door, satisfied by darshan, meeting through love (NA5.3) — the humble ending."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.NA5",
+   "origins": [
+    "maajh.NA5"
+   ],
+   "focus": [
+    [
+     "sg.98.9M27",
+     "sg.98.3DX7",
+     "sg.98.G8S7",
+     "sg.98.D2YH",
+     "sg.98.FHVK",
+     "sg.98.9V10"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji places the wilderness and the path, the singing and the wandering, inside the One Will and concludes that no one is a fool or wise in their own right — freeing a person from both contempt and self-congratulation as they accept what is given and do what is asked.",
+   "tension": "Sorting people, including oneself, into the clever and the foolish, and resenting the 'wilderness' stretches of life as if they fell outside the Will.",
+   "seeds": {
+    "child": "In maths you sit at the 'top table' and you and your friends have started calling the other table 'the slow ones'. Today your teacher swaps two of you over.",
+    "teen": "You didn't get into the selective sixth form your best friend got into. For a month you've been calling yourself stupid every time you get something wrong.",
+    "young": "Your planned gap year has turned into eight months of job rejections. You feel like you're in a wilderness off the path everyone else is on.",
+    "adult": "Your business partner's bad call lost a big contract, and you've been telling everyone he's a fool — conveniently forgetting the contract your own bad call lost two years ago."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "stop",
+    "young": "interpret",
+    "adult": "stop"
+   },
+   "avoid": "Do not turn bhaanaa into fatalism, passivity or a reason to tolerate abuse, neglect or injustice; stanza 1 also says 'do what You say'. Do not tell people their suffering was willed as punishment or test. 'Naa ko moorakh naa ko siaanaa' is not anti-intellectual; it denies self-made merit. Keep the closing love and humility.",
+   "distinctFrom": "8T6 (before) names the unreachable One known through the Guru; NA5 is about living inside His Will. H0N (next) is asking like a child; PM9 remembering in pain and joy. Mapper A's FYG (Ang 51–52) treats the real difficulty of accepting the Will; NA5's distinct line is 'no one is fool or wise' — the Will dissolving our rankings."
+  }
+ ]
+}

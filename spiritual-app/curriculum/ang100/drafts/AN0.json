@@ -1,0 +1,102 @@
+{
+ "group": "group.AN0",
+ "read": "First salok before pauri 20 of the Siree Raag Vaar, headed Mahalla 1 (Guru Nanak Dev Ji). It takes the caste labels that ritual purity used to exclude people and turns them on four inner faults: evil intellect is the low-caste drummer woman, cruelty the butcher's wife, slander of others the sweeper woman in the heart, anger the outcaste who has robbed you. What use is drawing purity lines (kaar, the ritual cooking square) when these four sit right beside you? Make truth, self-restraint and good deeds your lines; let your bath be meditation on the Name. Nanak: exalted hereafter are those who do not give themselves to, or lead others on, the path of wrongdoing (readings of 'pand' vary). The salok relocates impurity from birth and ritual to the heart.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "AN0.1",
+   "insight": "The real 'outcastes' are inner faults — evil intellect, cruelty, slander and anger — and no ritual line drawn around a kitchen can keep them out.",
+   "evidence": [
+    "sg.91.SKD4",
+    "sg.91.UK14"
+   ],
+   "misunderstanding": "Repeating the caste terms as if they described actual communities, or reading the salok as endorsing caste language.",
+   "change": "A person who keeps outward rules of purity or exclusion turns to examine what sits inside them.",
+   "lesson": "siree.AN0"
+  },
+  {
+   "id": "AN0.2",
+   "insight": "True boundaries are truth, self-restraint and good deeds, and the true bath is the Name.",
+   "evidence": [
+    "sg.91.1LNK"
+   ],
+   "misunderstanding": "That hygiene or discipline are wrong; the salok redirects purity, it does not reject care.",
+   "change": "A person replaces a rule that excludes others with a practice that restrains themselves.",
+   "lesson": "siree.AN0"
+  },
+  {
+   "id": "AN0.3",
+   "insight": "Those are exalted who do not give themselves to wrongdoing or lead others into it.",
+   "evidence": [
+    "sg.91.DMAH"
+   ],
+   "misunderstanding": "A threat about the hereafter.",
+   "change": "A person notices how their words steer others.",
+   "lesson": "siree.AN0"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.5GN5",
+   "to": "sg.91.5GN5",
+   "role": "heading",
+   "lesson": "siree.AN0",
+   "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji)."
+  },
+  {
+   "from": "sg.91.SKD4",
+   "to": "sg.91.1LNK",
+   "role": "focus",
+   "lesson": "siree.AN0",
+   "why": "The four inner faults named with the caste labels of exclusion, the futility of purity lines, and truth, restraint and deeds as the real lines (AN0.1, AN0.2)."
+  },
+  {
+   "from": "sg.91.DMAH",
+   "to": "sg.91.DMAH",
+   "role": "support",
+   "lesson": "siree.AN0",
+   "why": "Exalted are those who do not give themselves to, or counsel, wrongdoing (AN0.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.AN0",
+   "origins": [
+    "siree.AN0"
+   ],
+   "focus": [
+    [
+     "sg.91.SKD4",
+     "sg.91.UK14",
+     "sg.91.1LNK"
+    ]
+   ],
+   "teaching": "Guru Nanak Dev Ji turns the caste labels used to exclude people against four faults inside us — evil intellect, cruelty, slander and anger — and asks what use a purity line around the kitchen is while they sit beside us, making truth, restraint and good deeds the only lines worth drawing.",
+   "tension": "Keeping outward rules of purity and separation, sometimes at others' expense, while cruelty, slander and anger live unexamined within.",
+   "seeds": {
+    "child": "Some kids have made a 'clean table' at lunch and won't let a boy sit there because they say he smells. You sit at the clean table — and you have been calling him names all week.",
+    "teen": "You keep a strict diet and never miss your morning routine, and you're proud of it. In the group chat you've been the cruellest voice about a girl who left your class.",
+    "young": "At work you insist on separate shelves and pans in the staff kitchen because of your family's food rules, yet at lunch you mock a colleague's accent to the others.",
+    "adult": "In your house the domestic worker has her own cup and plate kept apart, as it was in your parents' home. Your daughter asks you why, in front of her."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "stop",
+    "adult": "interpret"
+   },
+   "avoid": "Never reuse the caste words as insults in stories or present them as describing real communities; explain that the salok turns them on inner faults. Do not condemn hygiene, kitchen care, discipline or personal dietary observance — the target is purity that excludes while faults are ignored. Keep 'pand' readings visible and do not make the last line a threat.",
+   "distinctFrom": "Read with 5LK (Guru Nanak Dev Ji: grace turns a crow into a swan) and pauri 8LR (Guru Ram Das Ji: bring every work to Hari; taste nectar among saints). AN0 moves impurity inside; 5LK says grace can transform whatever it looks upon; the pauri shows where to turn. VWL taught Naam as 'jat pat' (caste and honour); AN0 attacks ritual purity lines and names the inner faults."
+  }
+ ]
+}

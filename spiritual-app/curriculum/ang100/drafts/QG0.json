@@ -1,0 +1,206 @@
+{
+  "group": "group.QG0",
+  "read": "Guru Amar Das Ji, Siree Raag Mahalla 3, ashtapadi 4. Stanza 1: the Gurmukh remembers the Name, the self-willed do not understand; the Gurmukhs’ faces are always radiant, with Hari dwelling in the mind; in natural poise peace is found and one stays absorbed. The rahao: brother, become the servant of servants; serving the Guru is devotion to the Guru, and rare is the one who receives it. Stanza 2: the brides who walk in the Guru’s Will have lasting union, an unchanging Spouse who neither dies nor leaves; united through the Word, they are not separated. Stanza 3: pure, radiant Hari is not found without the Guru; reading recitations does not bring understanding, and religious garb misleads; through the Guru’s teaching the tongue tastes Hari’s sweetness. Stanzas 4–5: the Guru’s teaching gently removes attachment to Maya; without the Word the world wanders in pain and Maya devours the self-willed; even siddhas wander lost in Maya and their trance does not come naturally; it pervades the three worlds; without the Guru there is no freedom and duality does not leave. Stanza 6 asks directly: what is called Maya, and what does Maya do? This soul is bound in pain and pleasure and acts in ego; without the Word doubt does not end and ego does not leave from within. Stanza 7: without love there is no devotion, without the Word no acceptance; through the Word ego is killed and Maya’s illusion goes; the Name is received in poise. Stanza 8: without the Guru virtues are not known, and without virtue there is no devotion; the Lover of devotees dwells in the mind; Nanak, praise Hari through the Word, received by grace.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=66",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=67",
+    "https://www.gurugranthdarpan.net/0066.html",
+    "https://www.gurugranthdarpan.net/0067.html"
+  ],
+  "insights": [
+    {
+      "id": "QG0.1",
+      "insight": "The rahao: become the servant of servants; serving the Guru is itself devotion, and it is rare.",
+      "evidence": [
+        "sg.66.SW7A",
+        "sg.66.2TXA"
+      ],
+      "misunderstanding": "That servanthood means accepting exploitation or that some people are born to serve others.",
+      "change": "A person who resents “lowly” tasks can take them up as service of the Guru without the self-importance that stings.",
+      "lesson": "siree.QG0"
+    },
+    {
+      "id": "QG0.2",
+      "insight": "The Gurmukh remembers, and natural poise brings peace and radiance.",
+      "evidence": [
+        "sg.66.CNLX",
+        "sg.66.UQ1Q",
+        "sg.66.BC5T"
+      ],
+      "misunderstanding": "That radiance is a social image.",
+      "change": "A person can let peace come from remembrance.",
+      "lesson": "siree.QG0"
+    },
+    {
+      "id": "QG0.3",
+      "insight": "The shabad defines Maya by what it does: the soul bound in pain and pleasure, acting in ego; without the Word doubt and ego do not leave.",
+      "evidence": [
+        "sg.67.CV7Q",
+        "sg.67.LQCE",
+        "sg.67.ZMW7"
+      ],
+      "misunderstanding": "That Maya simply means money, possessions or the physical world.",
+      "change": "A person who thinks they are free of Maya because they care little for money can notice their ego bound in pleasure and pain.",
+      "lesson": "siree.QG0.maya"
+    },
+    {
+      "id": "QG0.4",
+      "insight": "Without love no devotion; the Word kills ego and dispels Maya’s illusion; the Name is received in poise.",
+      "evidence": [
+        "sg.67.227K",
+        "sg.67.SEKA",
+        "sg.67.EM27"
+      ],
+      "misunderstanding": "That renunciation of things dispels Maya.",
+      "change": "A person can seek the Word’s work on ego rather than giving things up.",
+      "lesson": "siree.QG0.maya"
+    },
+    {
+      "id": "QG0.5",
+      "insight": "The Guru’s teaching gently loosens Maya’s attachment, which even accomplished yogis cannot escape alone.",
+      "evidence": [
+        "sg.66.BZGK",
+        "sg.67.TG5F",
+        "sg.67.F5M3",
+        "sg.67.VAH7",
+        "sg.67.V9Q0",
+        "sg.67.XK1B"
+      ],
+      "misunderstanding": "That only spiritual experts are affected by Maya.",
+      "change": "A person can stop assuming advanced practice exempts them.",
+      "lesson": "siree.QG0.maya"
+    },
+    {
+      "id": "QG0.6",
+      "insight": "Recitation without understanding and religious garb can mislead; the Guru’s teaching brings the taste.",
+      "evidence": [
+        "sg.66.FFAP",
+        "sg.66.Y3AS",
+        "sg.66.AZX8"
+      ],
+      "misunderstanding": "That recitation or Sikh appearance is wrong.",
+      "change": "A person can seek understanding in recitation.",
+      "lesson": "siree.QG0"
+    },
+    {
+      "id": "QG0.7",
+      "insight": "Brides who walk in the Guru’s Will have a Spouse who neither dies nor leaves.",
+      "evidence": [
+        "sg.66.9PCG",
+        "sg.66.E45M",
+        "sg.66.1QQN"
+      ],
+      "misunderstanding": "That this concerns human marriage.",
+      "change": "A person can rest in an unending relationship with the One.",
+      "lesson": "siree.QG0"
+    },
+    {
+      "id": "QG0.8",
+      "insight": "Without the Guru virtues are not known, and without virtue no devotion; praise is received by grace.",
+      "evidence": [
+        "sg.67.7QAB",
+        "sg.67.J2SB",
+        "sg.67.J0LX"
+      ],
+      "misunderstanding": "That virtue earns grace.",
+      "change": "A person can learn virtue from the Guru.",
+      "lesson": "siree.QG0"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.66.RLJ5",
+      "to": "sg.66.RLJ5",
+      "role": "heading",
+      "lesson": "siree.QG0",
+      "why": "Raag and Mahalla 3 heading."
+    },
+    {
+      "from": "sg.66.CNLX",
+      "to": "sg.66.2TXA",
+      "role": "focus",
+      "lesson": "siree.QG0",
+      "why": "The Gurmukh remembers, radiant, in poise; rahao: become the servant of servants, serving the Guru is devotion."
+    },
+    {
+      "from": "sg.66.9PCG",
+      "to": "sg.66.AZX8",
+      "role": "support",
+      "lesson": "siree.QG0",
+      "why": "Brides walking in the Guru’s Will; recitation and garb without understanding: what servanthood is not."
+    },
+    {
+      "from": "sg.66.BZGK",
+      "to": "sg.67.XK1B",
+      "role": "support",
+      "lesson": "siree.QG0.maya",
+      "why": "Attachment to Maya loosened by the teaching; Maya devours the self-willed and even siddhas lose poise: sets up the question."
+    },
+    {
+      "from": "sg.67.CV7Q",
+      "to": "sg.67.EM27",
+      "role": "focus",
+      "lesson": "siree.QG0.maya",
+      "why": "What is Maya and what does it do? The soul bound in pain and pleasure acting in ego; the Word kills ego and Maya’s illusion goes."
+    },
+    {
+      "from": "sg.67.7QAB",
+      "to": "sg.67.J0LX",
+      "role": "context",
+      "lesson": "siree.QG0",
+      "why": "Virtues known through the Guru; the Lover of devotees; praise by grace: the close, read in place."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.QG0",
+      "origins": [
+        "siree.QG0"
+      ],
+      "focus": [
+        [
+          "sg.66.CNLX",
+          "sg.66.UQ1Q",
+          "sg.66.BC5T",
+          "sg.66.SW7A",
+          "sg.66.2TXA"
+        ]
+      ],
+      "teaching": "Become the servant of servants: take up humble tasks as service of the Guru, without the self-importance that makes them sting.",
+      "tension": "Resenting the “lowly” jobs and wanting a role that shows our status, even in seva.",
+      "seeds": {
+        "child": "At the gurdwara the older children always hand out prashad, and you are stuck collecting shoes again. You want a better job. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "You volunteered to coach the under-9s football team, and you hate it when parents treat you like the help. [Decision: how to read the situation. Protagonist: a teenage girl.]",
+        "young": "As a new trainee chef you are stuck peeling onions and scrubbing trays while others plate up, and the head chef never says thank you. [Decision: what to do. Protagonist: a young man.]",
+        "adult": "You were a surgeon in your home country. Here, as a new migrant, your first job is as a care assistant, and you are struggling to serve without bitterness. [Decision: what to let go of. Protagonist: a woman.]"
+      },
+      "avoid": "Do not present servanthood as accepting injustice, exploitation or caste roles; it is the inner stance of humility in serving the Guru. Do not suggest the adult’s frustration about lost status is sinful; it is a real tension. Keep garb and recitation as things that can mislead, not as wrong.",
+      "distinctFrom": "741 names humility as becoming the dust of all; 2N4 asks to serve the Guru without hesitation; MPH is beyond honour and insult. QG0 is servant of servants, finding devotion in the lowliest service."
+    },
+    {
+      "id": "siree.QG0.maya",
+      "origins": [],
+      "focus": [
+        [
+          "sg.67.CV7Q",
+          "sg.67.LQCE",
+          "sg.67.ZMW7",
+          "sg.67.227K",
+          "sg.67.SEKA",
+          "sg.67.EM27"
+        ]
+      ],
+      "teaching": "Maya is not just money or things; it is the self acting in ego, bound in pleasure and pain, and only the Word dissolves that illusion.",
+      "tension": "Thinking we are free of Maya because we do not chase money, while our mood and choices are governed by ego’s pleasures and pains.",
+      "seeds": {
+        "child": "Your Punjabi-school teacher says “don’t chase Maya”, so you think it means money. Then you notice you sulked all afternoon because your brother got the bigger bedroom. [Decision: what to notice. Protagonist: a girl.]",
+        "teen": "Your friends say Maya just means rich people’s greed. Then you notice how much your whole day rises and falls on whether your post does well. [Decision: what to notice. Protagonist: a teenage boy.]",
+        "young": "You gave away most of your possessions to live “free of Maya”, yet you lie awake replaying who slighted you at work. [Decision: how to read the situation. Protagonist: a young woman.]",
+        "adult": "You have always seen yourself as unworldly because you care little for money, but your need to control how your grown children live is eating you up. [Decision: what to let go of. Protagonist: a man.]"
+      },
+      "avoid": "Do not define Maya as the physical world, wealth or family to be rejected; the shabad defines it by ego-bound action in pain and pleasure. Do not suggest giving things away is wrong. Avoid making Maya a demon or an external enemy.",
+      "distinctFrom": "UY9 is attachment’s drugged sweet; TWC (next) opens with Maya’s attraction made by the Lord; K4B is meeting pleasure and pain alike. QG0.maya defines Maya by what it does in us, ego bound in pleasure and pain, dissolved by the Word."
+    }
+  ]
+}

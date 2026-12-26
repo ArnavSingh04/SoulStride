@@ -1,0 +1,71 @@
+{
+  "group": "group.LEC",
+  "read": "Siree Raag, Mahalla 3, shabad 38 (numbered 4|5|38), the fifth there by Guru Amar Das Ji. It follows shabad 37 (hearing and accepting the Word, the safflower dye that fades, everyone doing what they see others do) and precedes shabad 39 (the devotees’ trade in the Name; mind, why this laziness?). Stanza 1: those who meditate on the Name with one mind, reflecting through the Guru’s teaching, have faces ever bright in that True Court; they drink nectar for ever and ever, in love with the True Name. Rahao: brother, the Gurmukh always has honour (pat); meditating on the Lord always, the filth of haumai is washed out (Darpan supplies the Guru as the one who washes it out; other renderings make the remembering itself the washing). Stanza 2 mirrors the Rahao: the self-willed do not know the Name, and without the Name honour goes; the Word gives them no taste, attached as they are to the love of another (doojai bhaae); like worms of filth they fall into filth and are absorbed in filth (Darpan glosses the filth as vices). Stanza 3: fruitful is the life of those who walk in the True Guru’s love; they redeem their own line, and blessed is the mother who bore them; the Lord’s Name is meditated on by the one the Lord graces by His will. Stanza 4: those who, turned to the Guru, meditate on the Name and lose the self from within are pure inside and out and merge in the Truest of the True; Nanak, approved is the coming of those who meditate on the Lord through the Guru’s teaching. The movement runs from undivided remembrance and its nectar, through the Rahao’s honour-as-washing, to its mirror (no taste, absorbed in filth), then grace and the clean inner and outer life that is accepted.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=28",
+    "https://www.gurugranthdarpan.net/0028.html"
+  ],
+  "insights": [
+    {
+      "id": "LEC.1",
+      "insight": "Rahao: honour (pat) belongs to the one who turns to the Guru, and it comes as remembrance washes out the filth of haumai, not as the self adds to its picture or polishes it. Polishing in the other direction, by deleting achievements or performing modesty, keeps the ‘me’ at the centre and washes nothing.",
+      "evidence": ["sg.28.AJ9H", "sg.28.H254"],
+      "misunderstanding": "Honour is how I come across, so I can secure it by managing my picture, boastfully or modestly; looking humble is the same as the ‘me’ being washed out.",
+      "change": "Ask what the person in front of me needs rather than how I will look, keep plain facts that serve them, and return to the Name so the ‘me’ can be washed out.",
+      "lesson": "siree.38"
+    },
+    {
+      "id": "LEC.2",
+      "insight": "Attached to another love, the self-willed get no taste of the Word and lose honour; like worms in filth they fall into what they live in and are absorbed in it. One reading: what we are steeped in long enough becomes our measure of what is sweet or flat, honourable or shameful, and we stop noticing it.",
+      "evidence": ["sg.28.0GNG", "sg.28.WB0K", "sg.28.V935"],
+      "misunderstanding": "What feels like honour or shame, or sweet or dull, to me shows what is really worth having; and the worm image is an insult for other people.",
+      "change": "When something good tastes flat or something plain feels shameful, ask what I have been steeped in before trusting the feeling; never use the image on anyone.",
+      "lesson": "siree.38"
+    },
+    {
+      "id": "LEC.3",
+      "insight": "Single-minded remembrance through reflection on the Guru’s teaching is the positive counterpart of the lost taste: such faces are bright in the True Court and the Name is drunk as nectar for ever, in love with the True Name.",
+      "evidence": ["sg.28.5SR7", "sg.28.1EAB", "sg.28.6ZFW"],
+      "misunderstanding": "Sweetness in the Word either arrives by itself or not at all; divided attention is enough.",
+      "change": "Give the Word undivided attention for a short, real stretch, and keep returning when the mind wanders.",
+      "lesson": "siree.38"
+    },
+    {
+      "id": "LEC.4",
+      "insight": "The Name is meditated on by those the Lord graces by His will: remembrance is itself a gift, not a self-improvement achievement.",
+      "evidence": ["sg.28.CSP3"],
+      "misunderstanding": "Washing out the ‘me’ is a technique I perform by willpower and can take credit for.",
+      "change": "Keep returning to the Name without making the returning into a new source of pride.",
+      "lesson": "siree.38"
+    },
+    {
+      "id": "LEC.5",
+      "insight": "Those who lose the self from within through the Guru are pure inside and out and merge in Truth; their coming is approved. Inner washing and outer conduct match, rather than a modest outside over an unwashed ‘me’.",
+      "evidence": ["sg.28.UVN0", "sg.28.Q9GT", "sg.28.SJT9"],
+      "misunderstanding": "Outer modesty or a correct public face is enough.",
+      "change": "Let what I do outwardly come from what is being washed inwardly, not from how it will be seen.",
+      "lesson": "siree.38"
+    },
+    {
+      "id": "LEC.6",
+      "insight": "A life that walks in the True Guru’s love is fruitful; such people redeem their own line, and blessed is the mother who bore them.",
+      "evidence": ["sg.28.UJVP", "sg.28.BQRU"],
+      "misunderstanding": "A family’s or a mother’s honour is measured by how religious or successful the children turn out.",
+      "change": "Honour a Guru-facing life as a blessing that reaches others, without ranking families or parents by their children.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.28.EVNL", "to": "sg.28.EVNL", "role": "heading", "lesson": "siree.38", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+    {"from": "sg.28.5SR7", "to": "sg.28.1EAB", "role": "support", "lesson": "siree.38", "why": "Single-minded remembrance through the Guru’s teaching (paraphrased in every read as the opening contrast) and faces bright in the True Court (named in the young and adult reads)."},
+    {"from": "sg.28.6ZFW", "to": "sg.28.6ZFW", "role": "focus", "lesson": "siree.38", "why": "The Name drunk as nectar for ever: the taste that stanza 2 says the self-willed never get, excerpted beside the Rahao so the contrast is visible."},
+    {"from": "sg.28.AJ9H", "to": "sg.28.V935", "role": "focus", "lesson": "siree.38", "why": "The lesson’s anchor: the Rahao (honour for the Gurmukh, haumai washed out by remembrance) and its mirror (no Name, honour lost, no taste of the Word through another love, absorbed like worms in filth)."},
+    {"from": "sg.28.UJVP", "to": "sg.28.BQRU", "role": "context", "lesson": "siree.38", "why": "Fruitful life, family redeemed, mother blessed: read in place but not taught, so the lesson cannot be heard as ranking families or mothers by their children (see gaps)."},
+    {"from": "sg.28.CSP3", "to": "sg.28.CSP3", "role": "support", "lesson": "siree.38", "why": "Remembrance by the Lord’s grace and will; cited in the teen-to-adult reads so returning to the Name is not framed as self-improvement."},
+    {"from": "sg.28.UVN0", "to": "sg.28.Q9GT", "role": "focus", "lesson": "siree.38", "why": "Self lost from within through the Guru, pure inside and out: the young adult’s modest bio over an unwashed ‘me’ and every read’s closing line."},
+    {"from": "sg.28.SJT9", "to": "sg.28.SJT9", "role": "support", "lesson": "siree.38", "why": "Nanak’s closing: approved are those who meditate through the Guru’s teaching; named as ‘accepted’ in the adult read."}
+  ],
+  "gaps": [
+    {"ids": ["sg.28.UJVP", "sg.28.BQRU"], "why": "LEC.6 is not taught. In a short applied lesson ‘they redeem their line, blessed is the mother’ is easily heard as a verdict on families or mothers whose children differ, which the audit flagged. A future lesson could treat it as praise of a Guru-facing life with room for that care."}
+  ]
+}

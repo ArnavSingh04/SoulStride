@@ -1,0 +1,144 @@
+{
+ "group": "group.JTN",
+ "read": "Guru Nanak Dev Ji opens with the body burnt to dust and the mind rusted like slag by attachment to maya; faults turn into enemies while falsehood blows its trumpet; without the Word one wanders, and duality drowns whole boatloads. The rahao: mind, cross over through the Word with focused attention; whoever, facing the Guru, has not understood the Name keeps dying, being born, coming and going. Stanza 2: that body is called pure in which the True Name dwells; steeped in reverence and truth, its tongue tastes truth; under the True One’s glance the burning heat does not return. Stanza 3, a brief account of creation: from the True One came air, from air water, from water the three worlds, and the One’s light is merged in every heart; the Pure One is never stained, and those steeped in the Word gain honour. Stanza 4: when grace falls, this mind is content in truth; the five elements are dyed in reverence and true light shines in the mind; Nanak, faults are forgotten and the Guru preserves one’s honour.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=20",
+  "https://www.gurugranthdarpan.net/0019.html",
+  "https://www.gurugranthdarpan.net/0020.html"
+ ],
+ "insights": [
+  {
+   "id": "JTN.1",
+   "insight": "A divided mind, without the Word, wanders and drowns whole boatloads; the rahao calls the mind to cross by fixing attention on the Word.",
+   "evidence": [
+    "sg.19.3QX9",
+    "sg.19.GUJ3",
+    "sg.19.LL66"
+   ],
+   "misunderstanding": "Crossing is achieved by willpower or ritual alone.",
+   "change": "Bring a torn mind back to one focus, the Guru’s Word.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.2",
+   "insight": "A body is pure when the True Name dwells in it and the tongue tastes truth, not by ritual washing or appearance.",
+   "evidence": [
+    "sg.19.D91J",
+    "sg.19.P6DF",
+    "sg.19.4NTZ"
+   ],
+   "misunderstanding": "The line asks us to judge people’s purity by their clothes, food or rituals.",
+   "change": "Stop measuring one’s own or others’ purity by outward markers.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.3",
+   "insight": "The same light is merged in every heart and the Pure One is never stained; honour comes from being steeped in the Word.",
+   "evidence": [
+    "sg.19.JV9Y",
+    "sg.19.WHCE",
+    "sg.19.E32Q"
+   ],
+   "misunderstanding": "Some people are inherently impure; or the creation account is a science lesson.",
+   "change": "See the unstained light in the people one is tempted to look down on.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.4",
+   "insight": "Faults become enemies and falsehood trumpets itself while the mind rusts with attachment.",
+   "evidence": [
+    "sg.19.D4SH",
+    "sg.19.MG3U"
+   ],
+   "misunderstanding": "The burning body is a threat of hell.",
+   "change": "Notice how a fault one excuses starts to work against one.",
+   "lesson": "siree.15"
+  },
+  {
+   "id": "JTN.5",
+   "insight": "By grace the mind is content in truth, the elements are dyed in reverence, faults fade and the Guru preserves honour.",
+   "evidence": [
+    "sg.19.6XHD",
+    "sg.20.VXDY",
+    "sg.20.PUSL"
+   ],
+   "misunderstanding": "Honour must be defended by oneself at all costs.",
+   "change": "Trust the Guru with one’s honour instead of guarding an image.",
+   "lesson": "siree.15"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.19.YE2H",
+   "to": "sg.19.YE2H",
+   "role": "heading",
+   "lesson": "siree.15",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.19.D4SH",
+   "to": "sg.19.MG3U",
+   "role": "support",
+   "lesson": "siree.15",
+   "why": "Body to dust, mind rusted by attachment, faults turned enemy and falsehood’s trumpet."
+  },
+  {
+   "from": "sg.19.3QX9",
+   "to": "sg.19.P6DF",
+   "role": "focus",
+   "lesson": "siree.15",
+   "why": "Duality drowning boatloads, the rahao on crossing by the Word, and the body made pure by the Name with a tongue that tastes truth."
+  },
+  {
+   "from": "sg.19.4NTZ",
+   "to": "sg.19.4NTZ",
+   "role": "support",
+   "lesson": "siree.15",
+   "why": "Under the True One’s glance the burning heat does not return."
+  },
+  {
+   "from": "sg.19.JV9Y",
+   "to": "sg.19.E32Q",
+   "role": "support",
+   "lesson": "siree.15",
+   "why": "Creation from air and water and the light merged in every heart; the Pure One never stained."
+  },
+  {
+   "from": "sg.19.6XHD",
+   "to": "sg.20.PUSL",
+   "role": "support",
+   "lesson": "siree.15",
+   "why": "Grace, contentment in truth, faults fading and the Guru preserving honour."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.15",
+   "origins": [
+    "siree.15",
+    "siree.15.light"
+   ],
+   "focus": [
+    [
+     "sg.19.3QX9",
+     "sg.19.GUJ3",
+     "sg.19.LL66",
+     "sg.19.D91J",
+     "sg.19.P6DF"
+    ]
+   ],
+   "teaching": "It asks a person to seek purity not in outward markers but in the Name dwelling within, letting the Word gather a divided mind, because the same unstained light lives in every heart.",
+   "tension": "We try to make ourselves clean and acceptable from the outside while a divided mind keeps sinking us, and we judge others by markers we would hate to be judged by.",
+   "seeds": {
+    "child": "Boy, 9. You washed your hands and covered your head perfectly before Sukhmani Sahib, but all day you have been telling your mum your homework is done when it isn’t. [Decision · act: tell Mum the truth about homework]",
+    "teen": "Girl, 16. You are caught between two friend groups who dislike each other and have been telling each side what they want to hear. Now both want you at their event on the same night. [Decision · stop: telling each group what it wants to hear]",
+    "young": "Man, 23. You keep a strict routine of nitnem and a careful diet and quietly think of your lab partner as “impure” because she drinks. She is the one who drove you to A&E last month. [Decision · interpret: what makes someone pure]",
+    "adult": "Woman, 47. Your family has always kept separate cups for the cleaner. Your eight-year-old asks why Rani-ji can’t drink from the ordinary glasses. [Decision · act: what to do about the cups]"
+   },
+   "avoid": "Not an attack on bathing, hygiene or practice; “tan soochaa” is about the Name within. Never suggest judging people by clothes, diet or caste (the old misconception) and handle caste-linked purity customs carefully. The creation stanza is not a cosmology lesson. Treat the burning body and repeated births contemplatively, without threat.",
+   "distinctFrom": "MDE redraws clothing as qualities; JTN is about purity itself and the divided mind. 1Y3 (next) also has light in every heart, but centres on stubbornness and surrender; JTN centres on what makes a body pure. STK confesses vices; JTN warns how excused faults turn into enemies."
+  }
+ ]
+}

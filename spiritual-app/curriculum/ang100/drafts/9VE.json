@@ -1,0 +1,144 @@
+{
+ "group": "group.9VE",
+ "read": "Guru Nanak Dev Ji imagines the most extreme devotion possible: living for millions of years on air alone, sealed in a cave seeing neither sun nor moon and never sleeping; being cut to pieces again and again, ground in a mill, burnt and mixed with ash; flying like a bird through a hundred skies, unseen, eating and drinking nothing; and finally lakhs of maunds of paper read with love, ink that never runs out and a pen moving like the wind. Each stanza ends: even then I could not assess Your worth; how great shall I call Your Name? The rahao places the One beyond our measuring: the True Formless One abides in His own place; we listen and listen and speak, and, if it pleases Him, He awakens the longing. The shabad closes on the same admission, leaving praise as an ongoing response rather than a completed account.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=14",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+  "https://www.gurugranthdarpan.net/0014.html",
+  "https://www.gurugranthdarpan.net/0015.html"
+ ],
+ "insights": [
+  {
+   "id": "9VE.1",
+   "insight": "However long and severe the austerity, it does not let a person assess the One’s worth; devotion is not a way of measuring or mastering the Infinite.",
+   "evidence": [
+    "sg.14.C6X7",
+    "sg.14.08AQ",
+    "sg.14.7XC0"
+   ],
+   "misunderstanding": "Enough endurance or discipline will eventually earn complete knowledge of the One.",
+   "change": "Practise without keeping a score of how much one has endured or given up.",
+   "lesson": "siree.2"
+  },
+  {
+   "id": "9VE.2",
+   "insight": "Even heroic suffering (cut, ground, burnt) or vanishing from the world as an unseen bird gives no measure; hardship is not proof of spiritual worth.",
+   "evidence": [
+    "sg.14.B4KX",
+    "sg.14.8EQV",
+    "sg.14.3ACG",
+    "sg.14.6UU4"
+   ],
+   "misunderstanding": "The more one suffers or withdraws, the closer one must be.",
+   "change": "Stop using hardship or renunciation as evidence of one’s own standing.",
+   "lesson": "siree.2"
+  },
+  {
+   "id": "9VE.3",
+   "insight": "Endless paper and ink and reading with love still cannot write the greatness of the Name: the One exceeds every account, including a loving scholar’s.",
+   "evidence": [
+    "sg.15.V17S",
+    "sg.15.E3JV",
+    "sg.15.3VSK"
+   ],
+   "misunderstanding": "Study is pointless, or study done thoroughly enough will finally close the question.",
+   "change": "Keep reading and learning with love while letting go of the need for a final word.",
+   "lesson": "siree.2"
+  },
+  {
+   "id": "9VE.4",
+   "insight": "Rahao: the formless One abides in His own place; we keep listening and speaking, and the longing itself is awakened as it pleases Him. Praise is a response and a gift, not an achievement.",
+   "evidence": [
+    "sg.14.Y88L",
+    "sg.14.AXHS"
+   ],
+   "misunderstanding": "Since the One cannot be measured, praising or speaking of the One is futile.",
+   "change": "Treat the urge to listen and praise as something received, and keep returning to it.",
+   "lesson": "siree.2"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.14.6Z4H",
+   "to": "sg.14.6Z4H",
+   "role": "heading",
+   "lesson": "siree.2",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.14.C6X7",
+   "to": "sg.14.AXHS",
+   "role": "focus",
+   "lesson": "siree.2",
+   "why": "The first and starkest picture (ages on air, cave, no sleep), the first “even then” and the rahao that places the One beyond measuring."
+  },
+  {
+   "from": "sg.14.B4KX",
+   "to": "sg.14.8EQV",
+   "role": "support",
+   "lesson": "siree.2",
+   "why": "Second picture of repeated cutting, grinding and burning: suffering offered as proof, still no measure."
+  },
+  {
+   "from": "sg.14.Z90A",
+   "to": "sg.14.Z90A",
+   "role": "repeat",
+   "lesson": "siree.2",
+   "why": "Repeated admission “even then I could not assess Your worth”."
+  },
+  {
+   "from": "sg.14.3ACG",
+   "to": "sg.14.6UU4",
+   "role": "support",
+   "lesson": "siree.2",
+   "why": "Third picture of an unseen bird crossing a hundred skies without food: withdrawal as proof, still no measure."
+  },
+  {
+   "from": "sg.14.SXVA",
+   "to": "sg.14.SXVA",
+   "role": "repeat",
+   "lesson": "siree.2",
+   "why": "Repeated admission after the bird picture."
+  },
+  {
+   "from": "sg.15.V17S",
+   "to": "sg.15.3VSK",
+   "role": "focus",
+   "lesson": "siree.2",
+   "why": "Final picture of endless paper, ink and loving reading, which speaks most directly to a learner, closing on the same admission."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.2",
+   "origins": [
+    "siree.2"
+   ],
+   "focus": [
+    [
+     "sg.14.C6X7",
+     "sg.14.08AQ",
+     "sg.14.7XC0",
+     "sg.14.Y88L",
+     "sg.14.AXHS"
+    ],
+    [
+     "sg.15.V17S",
+     "sg.15.E3JV",
+     "sg.15.3VSK"
+    ]
+   ],
+   "teaching": "It asks a person to keep praising and studying the One without believing that endurance, suffering or endless learning will ever complete the account, because even the longing to praise is the One’s gift.",
+   "tension": "We want our effort to add up to arrival, a final understanding or proven devotion, and feel either proud or defeated when it doesn’t.",
+   "seeds": {
+    "child": "Boy, 9. Your little sister asks, “How big is Waheguru?” You try the biggest numbers you know, then “bigger than space”, and she keeps asking, “But bigger than that?” [Decision · interpret: what to answer his sister]",
+    "teen": "Girl, 16. At a youth camp a group dares each other to stay up all night doing simran to prove who is most serious. By 3 a.m. it has become a contest about who is still awake. [Decision · stop: keep competing or leave the contest]",
+    "young": "Man, 26. Your dissertation on how three traditions speak of God keeps overrunning the word limit because every source opens another. Your supervisor asks for a conclusion that honestly admits what cannot be concluded. [Decision · interpret: how to end the dissertation honestly]",
+    "adult": "Woman, 58. You have kept a notebook tally of every Sehaj Paath you’ve completed, now forty. Finishing the latest, you feel strangely flat and catch yourself wondering what number will finally make you feel close. [Decision · let go: the tally, and what tomorrow’s paath is for]"
+   },
+   "avoid": "Do not dismiss austerity, study or paath as worthless, and do not turn the shabad into despair about ever knowing the One; the rahao keeps listening and speaking alive. Stanza 2’s suffering is hypothetical: never glamorise self-harm or extreme deprivation. Avoid reducing it to “better tools or more data” (the old endless-pen story drifted there). “Nij thaae” speaks of the One’s own abiding beyond our measure, not of a distant or indifferent God.",
+   "distinctFrom": "4ZR fears allure making us forget; 9VE says even the most heroic devotion cannot measure the One. 9YX (next) turns from measuring the One to our own counted life. It echoes Japji’s themes of the inexpressible, but here the frame is the seeker’s own extreme effort and the rahao’s “if it pleases Him, He awakens the longing”."
+  }
+ ]
+}

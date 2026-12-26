@@ -1,0 +1,149 @@
+{
+ "group": "group.8AB",
+ "read": "Guru Ram Das Ji's Chhant in Siree Raag (Ghar 2), in the voice of a young bride speaking to her father (baabul) about her wedding to Hari. Stanza 1: how can the innocent young bride in her parents' home (peeearrai, this world) see Hari? By grace the Guru teaches her the ways of the in-laws' home (saahurarrai, the Lord's home); remembering always, she walks happily among friends, waving her arms freely in the Court; Naam clears what Dharam Raae's account says is owed. Stanza 2: 'Father, my wedding has happened; through the Guru I have found Hari' — the Guru's blazing wisdom cut ignorance, the jewel was found, the illness of haumai left, and the Spouse found is timeless, never dying. Stanza 3: Hari is True; the devotees form the wedding party; the bride who remembered Naam in her parents' home shines in her in-laws' home; Gurmukhs win the throw of life. Stanza 4: 'Father, give me Hari as my wedding gift and dowry; give Hari as clothing and honour to make my marriage beautiful'; the Guru has given this gift, whose glory fills the worlds and cannot be mixed with anything; any other dowry the self-willed lay out for show is false pride and a show of glass. Stanza 5: united with the Husband, the bride's vine grows; the Guru's line continues age after age through those who remember Naam; the Lord never perishes and keeps giving; Nanak says the saint and Hari are one.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=78",
+  "https://www.gurugranthdarpan.net/0078.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=79",
+  "https://www.gurugranthdarpan.net/0079.html"
+ ],
+ "insights": [
+  {
+   "id": "8AB.1",
+   "insight": "The innocent bride cannot see Hari by herself; grace and the Guru teach her the ways of the Lord's home while she is still in this world.",
+   "evidence": [
+    "sg.78.HVBM",
+    "sg.78.GEZE",
+    "sg.78.ML5A",
+    "sg.78.U54K"
+   ],
+   "misunderstanding": "That union is earned by social status or only happens after death.",
+   "change": "A person treats this life as the place where the ways of union are learned.",
+   "lesson": "siree.8AB"
+  },
+  {
+   "id": "8AB.2",
+   "insight": "Whoever remembers Naam in the parents' home (this life) is beautiful in the in-laws' home; what is practised here is what one carries there.",
+   "evidence": [
+    "sg.78.DDEN",
+    "sg.78.XJ64",
+    "sg.78.XKU5"
+   ],
+   "misunderstanding": "Reading the bride image as instructions about women's behaviour in marriage.",
+   "change": "Remembrance is seen as preparation rather than postponement.",
+   "lesson": "siree.8AB"
+  },
+  {
+   "id": "8AB.3",
+   "insight": "The true dowry is Hari — as gift, clothing and honour; any dowry kept to be displayed is false pride and glass beads.",
+   "evidence": [
+    "sg.78.NFRH",
+    "sg.79.D2GT",
+    "sg.79.G96V",
+    "sg.79.W69Y",
+    "sg.79.3JHX"
+   ],
+   "misunderstanding": "That the shabad endorses dowry if it is spiritual, or condemns all wedding gifts and celebration.",
+   "change": "At a big life moment a person asks what they are actually bringing, rather than what will be seen.",
+   "lesson": "siree.8AB"
+  },
+  {
+   "id": "8AB.4",
+   "insight": "Union bears fruit: the bride's vine grows and the Guru's line continues through every age in those who remember Naam.",
+   "evidence": [
+    "sg.79.NG0K",
+    "sg.79.5DBA",
+    "sg.79.7H3T",
+    "sg.79.DA62"
+   ],
+   "misunderstanding": "Taking 'peerree' as a literal family dynasty.",
+   "change": "A person sees their remembrance as part of a living line, not a private achievement.",
+   "lesson": "siree.8AB"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.78.GGXT",
+   "to": "sg.78.13GF",
+   "role": "heading",
+   "lesson": "siree.8AB",
+   "why": "Raag, Ghar 2 and Chhant heading naming Guru Ram Das Ji, then the Mool invocation."
+  },
+  {
+   "from": "sg.78.HVBM",
+   "to": "sg.78.U54K",
+   "role": "context",
+   "lesson": "siree.8AB",
+   "why": "Stanza 1: the innocent bride learns the ways of the Lord's home through the Guru (8AB.1); sets up the bride–father frame."
+  },
+  {
+   "from": "sg.78.2H4X",
+   "to": "sg.78.HLHH",
+   "role": "context",
+   "lesson": "siree.8AB",
+   "why": "Stanza 2: the wedding has happened, ignorance and haumai cut by the Guru's wisdom, the timeless Spouse."
+  },
+  {
+   "from": "sg.78.70E0",
+   "to": "sg.78.NB68",
+   "role": "support",
+   "lesson": "siree.8AB",
+   "why": "Stanza 3: whoever remembered Naam in the parents' home shines in the in-laws' home (8AB.2) — the preparation the dowry stanza names."
+  },
+  {
+   "from": "sg.78.NFRH",
+   "to": "sg.79.3JHX",
+   "role": "focus",
+   "lesson": "siree.8AB",
+   "why": "Stanza 4: 'Father, give me Hari as my dowry' and 'dowry kept for display is false pride, a show of glass' — the unit's distinctive teaching (8AB.3)."
+  },
+  {
+   "from": "sg.79.NG0K",
+   "to": "sg.79.DA62",
+   "role": "support",
+   "lesson": "siree.8AB",
+   "why": "Stanza 5: the bride's vine grows and the Guru's line continues through those who remember Naam (8AB.4); gives the lesson its fruitful ending."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.8AB",
+   "origins": [
+    "siree.8AB"
+   ],
+   "focus": [
+    [
+     "sg.78.NFRH",
+     "sg.79.D2GT",
+     "sg.79.KZ88",
+     "sg.79.G96V",
+     "sg.79.W69Y",
+     "sg.79.3JHX"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji's bride asks her father for Hari as her dowry, clothing and honour, and calls the dowry laid out for display false pride and glass beads — asking a person what they are really bringing into a new beginning.",
+   "tension": "The pull to display wealth, gifts and status at life's big moments, and the fear of being judged if the display is small.",
+   "seeds": {
+    "child": "It's your turn for show-and-tell. Everyone has been bringing new gadgets. You had planned to bring the kite you and your mum made from newspaper, but now you are begging Mum to buy something shiny tonight.",
+    "teen": "Your friends are pooling money to arrive at the leavers' dinner in a hired luxury car for the photos. Your share is more than you have, and you are thinking of borrowing it.",
+    "young": "Six weeks before your anand karaj you have spent every evening on outfits and the photo reveal, and not one talking with your fiancé about what you want your shared life to be centred on.",
+    "adult": "Relatives expect your daughter's wedding gifts to be laid out on a table for guests to inspect, as the family always has. Your daughter has asked you quietly not to."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "act"
+   },
+   "avoid": "Do not read the bride image as instructions about women's obedience or in-laws. Do not imply that weddings, gifts or celebration are wrong, or that dowry is acceptable if 'spiritual'; the stanza names display as false pride. Do not shame families with less or more wealth. Keep Hari as the dowry and honour at the centre rather than turning it into budgeting advice.",
+   "distinctFrom": "983 (Guru Arjan Dev Ji, next) counsels the mind as a dear friend; the Guru Arjan dakhna–chhant pairs that follow (5VL–H29) use the bride's longing for the Beloved. 8AB is the bride speaking to her father about what she carries into marriage, and alone names displayed dowry as false pride."
+  }
+ ]
+}

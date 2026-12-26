@@ -1,0 +1,142 @@
+{
+ "group": "group.AD1",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 4, begins with the awareness every being shares: there is one awareness in all beings, none was made without it; as their awareness is, so is their path; there is one account for coming and going. The rahao: soul, why are you so clever? The One gives and takes back without delay. Stanza 2 is intimate: all beings are Yours and You are theirs; Master, why would You be angry? Even if You were angry, You are theirs and they are Yours. Stanza 3: we spoil things with our twisted words, while You weigh everything on the scale of Your glance; where there is conduct, understanding is full; without conduct it keeps dwindling. Stanza 4: Nanak asks, what is a truly wise person like? One who recognises oneself and so understands the One, who reflects by the Guru’s grace; such a wise one is accepted in the court. One lesson (with the audit): the conduct and self-knowledge stanzas support the belonging rahao, since MHK and NFW already teach talk versus practice.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+  "https://www.gurugranthdarpan.net/0024.html",
+  "https://www.gurugranthdarpan.net/0025.html"
+ ],
+ "insights": [
+  {
+   "id": "AD1.1",
+   "insight": "Rahao: cleverness and scheming are pointless before the One who gives and takes back without delay.",
+   "evidence": [
+    "sg.25.ESBH",
+    "sg.25.8TS7"
+   ],
+   "misunderstanding": "Clever bargaining can secure outcomes from the One.",
+   "change": "Stop trying to engineer or bargain for outcomes and come plainly.",
+   "lesson": "siree.30"
+  },
+  {
+   "id": "AD1.2",
+   "insight": "All beings are Yours and You are theirs; even if anger arose, the belonging remains. The One is not an angry master to be managed.",
+   "evidence": [
+    "sg.25.NP5N",
+    "sg.25.2HNV",
+    "sg.25.V2KG",
+    "sg.25.YP6L"
+   ],
+   "misunderstanding": "The One is easily angered and must be appeased.",
+   "change": "Relate to the One from belonging rather than fear of anger.",
+   "lesson": "siree.30"
+  },
+  {
+   "id": "AD1.3",
+   "insight": "One awareness is in every being, and each path follows the awareness one has; there is one account for coming and going.",
+   "evidence": [
+    "sg.24.Q68D",
+    "sg.24.4C98",
+    "sg.25.RAW6",
+    "sg.25.YQLE"
+   ],
+   "misunderstanding": "Sharing awareness means everyone has to follow an identical path.",
+   "change": "Respect that others walk by the awareness they have.",
+   "lesson": "siree.30"
+  },
+  {
+   "id": "AD1.4",
+   "insight": "“We” spoil things with words: the speaker includes himself; the One weighs with a gracious glance, and understanding is made full by conduct.",
+   "evidence": [
+    "sg.25.7PFK",
+    "sg.25.5S6M",
+    "sg.25.VF3M",
+    "sg.25.2YXZ"
+   ],
+   "misunderstanding": "Knowledge and articulate speech are the same as understanding.",
+   "change": "Admit one’s own spoiled words and let one understanding become one act.",
+   "lesson": "siree.30"
+  },
+  {
+   "id": "AD1.5",
+   "insight": "The truly wise recognise themselves and reflect through the Guru’s grace.",
+   "evidence": [
+    "sg.25.1VVP",
+    "sg.25.EZKJ",
+    "sg.25.44WA",
+    "sg.25.35WZ"
+   ],
+   "misunderstanding": "A wise person is simply someone who can spot mistakes in everyone else’s speech.",
+   "change": "Turn the critical eye inward before outward.",
+   "lesson": "siree.30"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.24.X87P",
+   "to": "sg.24.X87P",
+   "role": "heading",
+   "lesson": "siree.30",
+   "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.24.Q68D",
+   "to": "sg.25.YQLE",
+   "role": "support",
+   "lesson": "siree.30",
+   "why": "One awareness in all beings, paths shaped by awareness, one account: the ground for dropping cleverness."
+  },
+  {
+   "from": "sg.25.ESBH",
+   "to": "sg.25.YP6L",
+   "role": "focus",
+   "lesson": "siree.30",
+   "why": "Rahao on cleverness and the One who gives and takes, then “You are theirs and they are Yours; why would You be angry?”"
+  },
+  {
+   "from": "sg.25.7PFK",
+   "to": "sg.25.2YXZ",
+   "role": "support",
+   "lesson": "siree.30",
+   "why": "“We” spoil words; the gracious scale; conduct makes understanding full. Supports the lesson’s next step."
+  },
+  {
+   "from": "sg.25.1VVP",
+   "to": "sg.25.35WZ",
+   "role": "support",
+   "lesson": "siree.30",
+   "why": "The wise know themselves and reflect by the Guru’s grace; such wisdom is accepted."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.30",
+   "origins": [
+    "siree.30",
+    "siree.30.deeds"
+   ],
+   "focus": [
+    [
+     "sg.25.ESBH",
+     "sg.25.8TS7",
+     "sg.25.NP5N",
+     "sg.25.2HNV",
+     "sg.25.V2KG",
+     "sg.25.YP6L"
+    ]
+   ],
+   "teaching": "It asks a person who fears they have lost the One’s favour to stop managing the One with cleverness and come from belonging, “You are theirs and they are Yours”, while honestly recognising their own spoiled words and letting understanding become conduct.",
+   "tension": "Fear of an angry God drives us to clever deals, grand gestures and staying away.",
+   "seeds": {
+    "child": "Girl, 7. You spilled juice on the new sofa and are inventing a story about the dog. Underneath, you are scared your mum will stop loving you. [Decision · act: tell her, or keep the story going]",
+    "teen": "Boy, 16. You have skipped Amrit vela for a month and feel Waheguru must be annoyed with you, so you have been avoiding nitnem altogether until you can “make up for it”. [Decision · interpret: what the gap means and whether to wait]",
+    "young": "Woman, 23. You keep bargaining: “If I get this job, I’ll do forty days of paath.” This morning you caught yourself raising the offer to sixty. [Decision · stop: the bargaining, and what to pray instead]",
+    "adult": "Man, 41. You grew up being told God would punish you. Tonight you hear yourself telling your six-year-old, “Waheguru will be angry with you.” [Decision · notice: what you are passing on, and what to say next]"
+   },
+   "avoid": "Do not turn “why would You be angry?” into a promise that nothing we do matters; it speaks of unbreakable belonging. Avoid fear-based theology and threats of divine punishment. “Lekhaa iko” is one account for all, not surveillance. Shared awareness does not erase differences in paths. Keep stanzas 3 and 4 as support; do not build a second words-versus-deeds lesson.",
+   "distinctFrom": "CWQ replaces fear with awe; AD1 replaces fear of an angry Master with mutual belonging and drops bargaining. GKL drops entitlement; AD1 drops cleverness. MHK and NFW carry talk versus practice; AD1 uses that only as its supporting step."
+  }
+ ]
+}

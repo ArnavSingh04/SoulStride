@@ -1,0 +1,90 @@
+{
+ "group": "group.7Y9",
+ "read": "Pauri 7 of the Siree Raag Vaar, by Guru Ram Das Ji. You Yourself are the water, You the fish, You Yourself the net; You cast the net and You are the moss (bait) within it. You Yourself are the lotus, untouched, in water hundreds of fathoms deep. You Yourself liberate, in a moment, with a single thought. Hari, nothing is outside You; seeing through the Guru's Shabad, one is delighted. Follows the saloks WJ0 (Guru Amar Das Ji) and TW2 (Guru Nanak Dev Ji).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "7Y9.1",
+   "insight": "The One is the water, the fish, the net, the one who casts it and even the bait — there is no part of the scene of catching and being caught that lies outside Hari.",
+   "evidence": [
+    "sg.85.53D6",
+    "sg.85.X0W1",
+    "sg.85.E9CF"
+   ],
+   "misunderstanding": "That the One is therefore responsible for every harm in a way that excuses wrongdoing, or that a trap is not to be escaped.",
+   "change": "A person who feels caught stops seeing the world as only hunters and hunted.",
+   "lesson": "siree.7Y9"
+  },
+  {
+   "id": "7Y9.2",
+   "insight": "The One is also the lotus untouched in deep water, and releases in a single moment of His attention; seen through the Shabad, this brings delight (nihaal).",
+   "evidence": [
+    "sg.85.PAEW",
+    "sg.85.G51X",
+    "sg.85.E9CF"
+   ],
+   "misunderstanding": "A promise of instant rescue from difficulty.",
+   "change": "Wonder and trust replace a sense of being trapped.",
+   "lesson": "siree.7Y9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.P1BN",
+   "to": "sg.85.P1BN",
+   "role": "heading",
+   "lesson": "siree.7Y9",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.85.53D6",
+   "to": "sg.85.E9CF",
+   "role": "focus",
+   "lesson": "siree.7Y9",
+   "why": "Water, fish, net, caster and bait; the untouched lotus in deep water; release in a moment; nothing outside You, seen through the Shabad — a contemplative whole."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.7Y9",
+   "origins": [
+    "siree.7Y9"
+   ],
+   "focus": [
+    [
+     "sg.85.53D6",
+     "sg.85.X0W1",
+     "sg.85.PAEW",
+     "sg.85.G51X",
+     "sg.85.E9CF"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji sees the One as the water, the fish, the net and the hand that casts it, and also as the lotus untouched in deep water — a contemplative vision in which nothing lies outside Hari, offered to anyone who feels caught.",
+   "tension": "Feeling trapped in a situation and seeing the world as divided into those who catch and those who are caught.",
+   "seeds": {
+    "child": "On a fishing trip you catch your first fish and suddenly feel sorry for it. Your father says you can let it go, and tells you the Guru once called Waheguru the water, the fish and the net all at once.",
+    "teen": "Exam season feels like a net: every adult, app and timetable seems to be closing in. Walking past the canal you see a lily sitting perfectly still on dark water.",
+    "young": "You work in debt collection and feel caught in a system that catches others. On your lunch break you wonder where the One could possibly be in any of this.",
+    "adult": "For three years a court case over your late brother's house has dragged on, with every side casting nets for the others. Sitting in the court corridor, you remember the line about the lotus untouched in deep water."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "notice",
+    "young": "interpret",
+    "adult": "let go"
+   },
+   "avoid": "Keep this contemplative; do not force a tidy moral. Do not use 'You are the net' to excuse harm, injustice or abuse, or to tell anyone not to leave a harmful situation. 'Ik nimakh' (in a moment) is grace, not a promise of instant rescue. Do not turn it into nature appreciation alone — the Shabad is how this is seen.",
+   "distinctFrom": "Read with WJ0 (lives spent saying 'I, I') and TW2 (strength held humbly): after the saloks expose the ego's trap and its humble alternative, the pauri widens the frame — even the net is within the One, and the One is also the lotus untouched. 983 uses the fish only as longing for water; 7Y9 makes the One every part of the scene."
+  }
+ ]
+}

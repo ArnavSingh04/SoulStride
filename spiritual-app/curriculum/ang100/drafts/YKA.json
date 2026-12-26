@@ -1,0 +1,91 @@
+{
+ "group": "group.YKA",
+ "read": "First salok before pauri 19 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). 'I remain united with my own Beloved, keeping Him enshrined within my heart; I praise that God forever and ever, through love for the Guru. Nanak: the one on whom He casts His glance of grace He unites with Himself — she is the true happy bride.' The emphasis falls on remaining (mil rahaa) and on holding the Beloved within (ur dhaar) — the continuation of union, sustained by praise and love of the Guru. Linked with 9TN and pauri ZXU.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "YKA.1",
+   "insight": "Union is not only a moment of meeting but a remaining: the Beloved is kept enshrined in the heart and praised 'forever and ever' through love of the Guru.",
+   "evidence": [
+    "sg.90.K6SM",
+    "sg.90.BWTQ"
+   ],
+   "misunderstanding": "That a single powerful experience is the goal, or that fading feelings mean failure.",
+   "change": "A person shifts from chasing spiritual highs to keeping the Beloved within through steady praise.",
+   "lesson": "siree.YKA"
+  },
+  {
+   "id": "YKA.2",
+   "insight": "The glance of grace is what unites; the happy bride is the one He unites.",
+   "evidence": [
+    "sg.90.ZQAA"
+   ],
+   "misunderstanding": "That the bride earns union by effort alone.",
+   "change": "Steadiness is held as gift, received with gratitude.",
+   "lesson": "siree.YKA"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.W90X",
+   "to": "sg.90.W90X",
+   "role": "heading",
+   "lesson": "siree.YKA",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.90.K6SM",
+   "to": "sg.90.BWTQ",
+   "role": "focus",
+   "lesson": "siree.YKA",
+   "why": "'I remain united with my Beloved, keeping Him in my heart; I praise Him forever through love for the Guru' — remaining in union (YKA.1)."
+  },
+  {
+   "from": "sg.90.ZQAA",
+   "to": "sg.90.ZQAA",
+   "role": "support",
+   "lesson": "siree.YKA",
+   "why": "The glance of grace unites; such is the happy bride (YKA.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.YKA",
+   "origins": [
+    "siree.YKA"
+   ],
+   "focus": [
+    [
+     "sg.90.K6SM",
+     "sg.90.BWTQ"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji speaks of remaining united with the Beloved — keeping Him enshrined in the heart and praising Him forever through love of the Guru — turning a person's attention from the moment of closeness to the steady keeping of it.",
+   "tension": "The glow after a moving experience fading within days, and the temptation to keep chasing the next high instead of tending what was given.",
+   "seeds": {
+    "child": "At the Gurpurab procession you sang all the way and felt so happy. Two days later it's an ordinary Tuesday and the feeling is gone. You ask your mum how to keep it.",
+    "teen": "After a week volunteering at a summer langar seva trip you came home glowing. Three weeks later you haven't opened your gutka once and you wonder if the trip was 'real'.",
+    "young": "The first months after you started an evening practice felt full of light. Now it feels ordinary, and you are tempted to look for a more intense retreat.",
+    "adult": "Five years after taking Amrit, the joy of that day has become a routine you keep mostly out of duty. You wonder how to hold it close again."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "ask",
+    "teen": "interpret",
+    "young": "stop",
+    "adult": "ask"
+   },
+   "avoid": "Do not suggest that feelings fading means God has left or that the learner is failing. Do not promise that practice restores a particular feeling. Keep the bride image as the soul. Do not make 'nadar' fatalistic.",
+   "distinctFrom": "Read with 9TN (Guru Amar Das Ji: serving the Guru, humans become godlike) and pauri ZXU (Guru Ram Das Ji: Hari Himself inspires devotion, faith and service). YKA is about remaining in union; 9TN about being transformed; the pauri says even devotion is His gift. 5FA (with A0K) described the Shabad-dyed bride; YKA adds the steady keeping of the Beloved within."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "group": "group.H29",
+ "read": "Fifth and closing chhant stanza of Guru Arjan Dev Ji's Siree Raag chhants (numbered 5|1|3), answering the dakhna in group.CV9. Those who speak (the Name) are sanctified, all who hear are blessed, and those who write it save their lineage. Those who have the company of the holy and the love of Hari's Naam reflect on the Supreme; reflecting on God, their lives are embellished, God having shown full grace. Taking them by the hand, Hari gives them His praise, and they do not wander through births or die. Meeting the kind, compassionate True Guru, lust, anger and greed are destroyed. The Master is beyond description; Nanak is a sacrifice. Taught with its dakhna as one lesson (siree.CV9).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "H29.1",
+   "insight": "Speaking, hearing and writing the praise each sanctify; no single way of taking part is the only valid one.",
+   "evidence": [
+    "sg.81.SZFD"
+   ],
+   "misunderstanding": "That only skilled singers or scholars truly take part.",
+   "change": "A person values the part they can play.",
+   "lesson": "siree.CV9"
+  },
+  {
+   "id": "H29.2",
+   "insight": "Holy company and love of Naam lead to reflection on the Supreme, which embellishes life by grace.",
+   "evidence": [
+    "sg.81.V3E4",
+    "sg.81.W7JB",
+    "sg.81.5LDK"
+   ],
+   "misunderstanding": "That reflection is purely intellectual.",
+   "change": "Study and devotion are held together.",
+   "lesson": "siree.CV9"
+  },
+  {
+   "id": "H29.3",
+   "insight": "Meeting the merciful Guru, lust, anger and greed are overcome; the Master remains beyond words, met with surrender.",
+   "evidence": [
+    "sg.81.5DDL",
+    "sg.81.6CAU"
+   ],
+   "misunderstanding": "That this is an instant cure for difficult emotions.",
+   "change": "A person brings their anger or greed into the Guru's company rather than hiding it.",
+   "lesson": "siree.CV9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.VM2B",
+   "to": "sg.81.VM2B",
+   "role": "heading",
+   "lesson": "siree.CV9",
+   "why": "'Chhant' sub-heading."
+  },
+  {
+   "from": "sg.81.SZFD",
+   "to": "sg.81.W7JB",
+   "role": "focus",
+   "lesson": "siree.CV9",
+   "why": "Speaking, hearing and writing all bless; sangat and love of Naam lead to reflection — excerpted with the CV9 dakhna."
+  },
+  {
+   "from": "sg.81.5LDK",
+   "to": "sg.81.6CAU",
+   "role": "support",
+   "lesson": "siree.CV9",
+   "why": "Hand taken, praise given, lust, anger and greed destroyed on meeting the Guru, the indescribable Master (H29.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": []
+}

@@ -1,0 +1,164 @@
+{
+ "group": "group.NHE",
+ "read": "Guru Nanak Dev Ji returns to the bride. Cursed is the life of the forsaken bride, robbed by love of another; like a wall of saline earth she crumbles day and night; without the Word there is no peace, and without the Beloved the pain does not leave. The rahao: young bride, what is adornment without your Beloved? You find no shelter at His door or home, and in the court the false are disgraced. Stanza 2: the wise True One never errs; He is the great farmer who first prepares the ground and then sows the seed of the true Name; from the one Name the nine treasures grow, and grace leaves its mark. Stanza 3: one who knows the Guru yet does not recognise Him, what conduct is that? The blind have forgotten the Name; the self-willed live in pitch darkness and coming and going does not end. Stanza 4: she buys sandalwood, saffron and vermilion for her hair parting, perfumes, betel and camphor; if the bride does not please her Husband, all of it is false display. Stanza 5: all indulgences are futile and ornaments corrupt; until the Word pierces within, how can she look beautiful at the Guru’s door? Nanak, blessed is the bride who loves her Husband.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=19",
+  "https://www.gurugranthdarpan.net/0018.html",
+  "https://www.gurugranthdarpan.net/0019.html"
+ ],
+ "insights": [
+  {
+   "id": "NHE.1",
+   "insight": "Rahao: adornment without the Beloved is pointless; outward preparation finds no shelter if love is absent.",
+   "evidence": [
+    "sg.18.EP5V",
+    "sg.19.KVSA"
+   ],
+   "misunderstanding": "Adornment, beauty or cultural dress is condemned in itself.",
+   "change": "Ask whether one’s preparations for devotion have replaced devotion.",
+   "lesson": "siree.13"
+  },
+  {
+   "id": "NHE.2",
+   "insight": "A life pulled by love of another crumbles like a saline wall; without the Word there is no peace and without the Beloved the pain stays.",
+   "evidence": [
+    "sg.18.YSFY",
+    "sg.18.AF2E",
+    "sg.18.AXGY"
+   ],
+   "misunderstanding": "“Dhrig jeevan” is a verdict on someone’s worth or marital status.",
+   "change": "Notice quiet erosion when attention is split.",
+   "lesson": "siree.13"
+  },
+  {
+   "id": "NHE.3",
+   "insight": "The One is the wise farmer who prepares the ground before sowing the Name; from one Name grow the nine treasures.",
+   "evidence": [
+    "sg.19.3DS0",
+    "sg.19.K4JU",
+    "sg.19.E3J9"
+   ],
+   "misunderstanding": "The seeker must prepare the whole field alone.",
+   "change": "Be patient with the slow preparation of the heart and receive the seed rather than manufacture it.",
+   "lesson": "siree.13"
+  },
+  {
+   "id": "NHE.4",
+   "insight": "Knowing of the Guru without recognising the Guru leaves one in darkness and repeating cycles.",
+   "evidence": [
+    "sg.19.7MFC",
+    "sg.19.VVSC",
+    "sg.19.UTX1"
+   ],
+   "misunderstanding": "Information about the Guru is the same as following.",
+   "change": "Move from knowing about to living by the Guru’s word.",
+   "lesson": "siree.13"
+  },
+  {
+   "id": "NHE.5",
+   "insight": "Costly perfumes and cosmetics are false display if they do not please the Beloved; until the Word pierces within, no one shines at the Guru’s door.",
+   "evidence": [
+    "sg.19.8MTR",
+    "sg.19.UNDV",
+    "sg.19.TXGX",
+    "sg.19.GADR",
+    "sg.19.CCZ7",
+    "sg.19.GFS2"
+   ],
+   "misunderstanding": "A beautiful display is enough to show love.",
+   "change": "Spend less effort on the look of devotion and more on letting the Word in.",
+   "lesson": "siree.13"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.18.4JVT",
+   "to": "sg.18.4JVT",
+   "role": "heading",
+   "lesson": "siree.13",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.18.YSFY",
+   "to": "sg.18.AF2E",
+   "role": "support",
+   "lesson": "siree.13",
+   "why": "The forsaken bride robbed by duality, crumbling like a saline wall: the erosion the rahao addresses."
+  },
+  {
+   "from": "sg.18.AXGY",
+   "to": "sg.19.KVSA",
+   "role": "focus",
+   "lesson": "siree.13",
+   "why": "No peace without the Word, no end of pain without the Beloved, and the rahao: what is adornment without Him?"
+  },
+  {
+   "from": "sg.19.3DS0",
+   "to": "sg.19.E3J9",
+   "role": "support",
+   "lesson": "siree.13",
+   "why": "The wise farmer prepares the ground and sows the Name: how inner beauty actually grows."
+  },
+  {
+   "from": "sg.19.7MFC",
+   "to": "sg.19.UTX1",
+   "role": "support",
+   "lesson": "siree.13",
+   "why": "Knowing yet not recognising the Guru; darkness and repeated cycles."
+  },
+  {
+   "from": "sg.19.8MTR",
+   "to": "sg.19.UNDV",
+   "role": "support",
+   "lesson": "siree.13",
+   "why": "Catalogue of bought adornments: sandalwood, saffron, vermilion, perfume, betel, camphor."
+  },
+  {
+   "from": "sg.19.TXGX",
+   "to": "sg.19.CCZ7",
+   "role": "focus",
+   "lesson": "siree.13",
+   "why": "If she does not please the Beloved all is false display; ornaments corrupt; until the Word pierces, no beauty at the Guru’s door."
+  },
+  {
+   "from": "sg.19.GFS2",
+   "to": "sg.19.GFS2",
+   "role": "support",
+   "lesson": "siree.13",
+   "why": "Closing blessing on the bride who loves her Husband."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.13",
+   "origins": [
+    "siree.13",
+    "siree.13.adorn"
+   ],
+   "focus": [
+    [
+     "sg.18.AXGY",
+     "sg.18.EP5V",
+     "sg.19.KVSA"
+    ],
+    [
+     "sg.19.TXGX",
+     "sg.19.GADR",
+     "sg.19.CCZ7"
+    ]
+   ],
+   "teaching": "It asks a person to notice when the outward preparations of devotion have taken the place of love, because no adornment shines at the Guru’s door until the Word has pierced within, a seed the wise Farmer sows.",
+   "tension": "We can pour care into how devotion looks while the relationship itself goes untended.",
+   "seeds": {
+    "child": "Boy, 8. You are making a glittery card for your mum and keep redoing the letters to impress her. When she asks you to help clear the table you snap, “I’m busy making your card!” [Decision · stop: perfecting the card, and help]",
+    "teen": "Girl, 15. You volunteer at the Gurpurab langar mainly to post photos. Halfway through, your phone dies and you wonder whether there is any point staying. [Decision · interpret: whether to stay without the photos]",
+    "young": "Man, 27. You spent weeks perfecting a corner of your room for your gutka, with a cloth, a lamp and a little shelf. You realise you have not actually opened the gutka in a fortnight. [Decision · act: open the gutka rather than adjust the corner]",
+    "adult": "Woman, 50. Your family is hosting an Akhand Paath and you have been consumed by catering, decorations and the guest list. On the last morning you realise you have not heard a single line in forty-eight hours. [Decision · prioritise: one hour of listening on the last morning]"
+   },
+   "avoid": "The bride and Husband are imagery for the soul and the One; do not make it advice on marriage, nor shame women’s adornment, cosmetics or cultural dress. “Dhrig jeevan dohaaganee” is not a verdict on widows, divorced or single people, or anyone’s worth. Treat “mar janamai” cycles contemplatively. The farmer image shows grace preparing the ground; avoid “do it all yourself”.",
+   "distinctFrom": "21S is about distance and the Guru as boat; NHE is about display replacing love. 4ZR fears allure distracting from the Name; NHE turns the allure on devotion’s own trappings. Later bride shabads by Guru Amardas Ji also address adornment; writers should keep NHE on the Word piercing within and the farmer sowing."
+  }
+ ]
+}

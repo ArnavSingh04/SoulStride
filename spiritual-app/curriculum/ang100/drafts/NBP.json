@@ -1,0 +1,80 @@
+{
+ "group": "group.NBP",
+ "read": "Second dakhna of Guru Arjan Dev Ji's Siree Raag chhants (Lahndi couplet), introducing the chhant in group.YHD: 'Beautiful in every place — I see no other at all. The doors were thrown open, Nanak, on meeting the True Guru.' The meeting with the Guru opens a closed door and the world is seen differently: the One beautiful everywhere, no 'second'. The chhant then turns this sight into unbroken remembrance. Taught with YHD as one lesson.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "NBP.1",
+   "insight": "Meeting the True Guru opens closed doors of perception, so that the One appears beautiful in every place and no one seems 'other'.",
+   "evidence": [
+    "sg.80.6VL5",
+    "sg.80.QSJ3"
+   ],
+   "misunderstanding": "That seeing the One everywhere denies real differences, harm or injustice.",
+   "change": "A person looks again at people and places they had written off as empty or alien.",
+   "lesson": "siree.NBP"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.7EGD",
+   "to": "sg.80.7EGD",
+   "role": "heading",
+   "lesson": "siree.NBP",
+   "why": "'Dakhanaa' sub-heading."
+  },
+  {
+   "from": "sg.80.6VL5",
+   "to": "sg.80.QSJ3",
+   "role": "focus",
+   "lesson": "siree.NBP",
+   "why": "The couplet: beauty everywhere, no other, doors opened by the Guru — opens the paired lesson."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.NBP",
+   "origins": [
+    "siree.NBP",
+    "siree.YHD"
+   ],
+   "focus": [
+    [
+     "sg.80.6VL5",
+     "sg.80.QSJ3"
+    ],
+    [
+     "sg.80.JMTS",
+     "sg.80.BF6P",
+     "sg.80.13G6"
+    ]
+   ],
+   "teaching": "When the Guru opens the doors, Guru Arjan Dev Ji finds the One beautiful in every place and no one 'other', and asks how anyone could then forget, even for an instant, the One who is their very life and knows the pain of every soul.",
+   "tension": "Sorting people and places into those where the Divine is present and those that are empty, alien or merely in the way.",
+   "seeds": {
+    "child": "The new boy next door has a stammer and the kids on your street call him weird. You've kept away too. Today he is sitting alone on his step while your game of football goes on.",
+    "teen": "A new student who hardly speaks English sits alone in the canteen. You have been treating him as part of the furniture. Today the teacher pairs you with him for a project.",
+    "young": "On a packed morning tram you are silently hating every elbow and backpack. The line 'beautiful in every place, no one else appears' feels impossible — and you wonder what it would change to try it for one stop.",
+    "adult": "As a night-shift security guard you see the same drunk regular every weekend, and you've started speaking to him as a nuisance rather than a person."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not turn 'koe na disai doojarro' into denial of harm or a demand to feel warm towards someone unsafe. Do not promise that wishes will be granted (man baanchhat fal) as a transaction. Keep 'saas giraas' as constant remembrance, not a rule about how to eat. The gamble image is about losing life's opportunity, not a threat.",
+   "distinctFrom": "5VL–WY5 (before) stays with the ache of a Beloved within yet unseen; NBP–YHD is the doors opening: the One seen in every place and person. 7BZ–F3Q (next) is about temptation losing its taste after nectar. Mapper A's 6CH (Ang 53) already teaches remembrance with each breath and bite, so this lesson centres 'no one appears as other' and uses saas giraas only as support."
+  }
+ ]
+}

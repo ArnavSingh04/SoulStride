@@ -1,0 +1,134 @@
+{
+ "group": "group.DPP",
+ "read": "Guru Ramdas Ji begins: receiving the Name, the mind is satisfied; without the Name life is cursed; if I meet a Guru-facing friend who shows me God, the treasure of virtues, I would cut myself into four pieces for the one who reveals the Name. The rahao: my Beloved, I live by meditating on the Name; without the Name there is no life; my True Guru, implant the Name in me. Stanza 2: the Name is a priceless jewel with the perfect True Guru; when one is committed to serving the True Guru, He brings out the jewel and reveals it; blessed, most fortunate, are those who come and meet the Guru. Stanza 3: those who have not met the True Guru are unfortunate and in the power of death; they wander in birth after birth, in hideous filth; do not even go near those within whom the outcast of anger lives (period caste-derived image). Stanza 4: the True Guru is a pool of nectar; the fortunate come and bathe; the filth of many lives is washed away and the pure Name implanted; servant Nanak attained the highest state, lovingly attuned to the True Guru.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=40",
+  "https://www.gurugranthdarpan.net/0040.html"
+ ],
+ "insights": [
+  {
+   "id": "DPP.1",
+   "insight": "Rahao: “I live by meditating on the Name; without it there is no life”: the Name is not an extra but what one lives by.",
+   "evidence": [
+    "sg.40.XHCZ",
+    "sg.40.PQB6",
+    "sg.40.5EW4"
+   ],
+   "misunderstanding": "The Name is one interest among many.",
+   "change": "Give the Name the place of breath and food in one’s day.",
+   "lesson": "siree.66"
+  },
+  {
+   "id": "DPP.2",
+   "insight": "Seek a Guru-facing friend who reveals the treasure of virtues, and honour such a friend wholeheartedly.",
+   "evidence": [
+    "sg.40.AX3S",
+    "sg.40.7N6Q"
+   ],
+   "misunderstanding": "Spiritual life is solitary.",
+   "change": "Look for companions who point to the Name.",
+   "lesson": "siree.66"
+  },
+  {
+   "id": "DPP.3",
+   "insight": "The priceless jewel of the Name is with the Guru, brought out and revealed through service.",
+   "evidence": [
+    "sg.40.Q1KP",
+    "sg.40.K0KJ",
+    "sg.40.V6SJ"
+   ],
+   "misunderstanding": "A jewel and a pool are prizes to collect after enough service.",
+   "change": "Serve as a way of receiving, not earning.",
+   "lesson": "siree.66"
+  },
+  {
+   "id": "DPP.4",
+   "insight": "Company shapes the mind: keep away from those ruled by anger.",
+   "evidence": [
+    "sg.40.0EZ7",
+    "sg.40.D14L",
+    "sg.40.UPZD"
+   ],
+   "misunderstanding": "The line labels some people as outcasts.",
+   "change": "Notice whose anger one is absorbing and step back from it.",
+   "lesson": "siree.66"
+  },
+  {
+   "id": "DPP.5",
+   "insight": "The Guru is a pool of nectar; bathing there washes the filth of many lives.",
+   "evidence": [
+    "sg.40.EPTY",
+    "sg.40.J6C6",
+    "sg.40.2EPK"
+   ],
+   "misunderstanding": "Purity comes from physical bathing.",
+   "change": "Bathe in the Guru’s Word.",
+   "lesson": "siree.66"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.40.03CZ",
+   "to": "sg.40.03CZ",
+   "role": "heading",
+   "lesson": "siree.66",
+   "why": "Siree Raag Mahalla 4 heading naming Guru Ramdas Ji."
+  },
+  {
+   "from": "sg.40.XHCZ",
+   "to": "sg.40.5EW4",
+   "role": "focus",
+   "lesson": "siree.66",
+   "why": "The Name satisfies and life is empty without it; seeking a Guru-facing friend who reveals it; the rahao: I live by the Name; implant it."
+  },
+  {
+   "from": "sg.40.Q1KP",
+   "to": "sg.40.V6SJ",
+   "role": "support",
+   "lesson": "siree.66",
+   "why": "The priceless jewel with the Guru, revealed through service."
+  },
+  {
+   "from": "sg.40.0EZ7",
+   "to": "sg.40.UPZD",
+   "role": "support",
+   "lesson": "siree.66",
+   "why": "Those without the Guru wander; keep away from those ruled by anger (caste-derived image glossed and flagged)."
+  },
+  {
+   "from": "sg.40.EPTY",
+   "to": "sg.40.2EPK",
+   "role": "support",
+   "lesson": "siree.66",
+   "why": "The Guru as a pool of nectar washing many lives’ filth; the highest state."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.66",
+   "origins": [
+    "siree.66"
+   ],
+   "focus": [
+    [
+     "sg.40.XHCZ",
+     "sg.40.AX3S",
+     "sg.40.7N6Q",
+     "sg.40.PQB6",
+     "sg.40.5EW4"
+    ]
+   ],
+   "teaching": "It asks a person to treat the Name as what they live by rather than an extra, seeking out Guru-facing friends who reveal it and stepping back from company ruled by anger.",
+   "tension": "We fill our lives with company and inputs that leave us angrier, while the Name we say we value waits as an optional extra.",
+   "seeds": {
+    "child": "Boy, 9. The group you play with at break spends every day angry at someone, and you come home grumpy. Another boy invites you to the chess club, where it is quiet. [Decision · prioritise: whose company at break]",
+    "teen": "Girl, 16. Your gaming group chat runs on rage, and since joining you snap more at home. A friend from youth group asks you to help with the little ones’ Gurmat class on Saturdays. [Decision · act: what to do with the two invitations]",
+    "young": "Man, 27. Your commute is all outrage podcasts. A colleague who keeps a gutka in his bag asks if you would like to read a shabad together at lunch. [Decision · act: accept the lunch invitation]",
+    "adult": "Woman, 44. Your nightly calls with a friend have become an hour of fury about everyone who has wronged her, and you end each call shaking. You keep meaning to join the Wednesday sangat. [Decision · prioritise: Wednesday evening]"
+   },
+   "avoid": "Line 12 uses “chanddaal” (a caste-derived term) as an image for anger; never apply it to people, gloss it in optional help and flag for sensitivity review. “Keep away” means not being ruled by angry company, not shunning people who are struggling. “Bhaagaheen” and wandering births are not verdicts on anyone. Do not make the jewel or pool into rewards for hours of service (the old misconception). “Cut myself into four pieces” is devotional hyperbole.",
+   "distinctFrom": "KWS finds the Guru in humble holy company; DPP makes the Name the breath of life and contrasts Guru-facing friends with company ruled by anger. 8WE (next) is about being beside the boat without boarding; DPP about what one lives by."
+  }
+ ]
+}

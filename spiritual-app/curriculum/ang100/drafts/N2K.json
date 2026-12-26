@@ -1,0 +1,175 @@
+{
+  "group": "group.N2K",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 12. Stanza 1: the self-willed one strays and is led astray, finding no place; without the Guru no one shows the way, and the blind come and go, robbed of the treasure of wisdom. The rahao: Baba, Maya misleads through doubt; the bride lost in doubt does not reach her Spouse’s embrace. Stanza 2: lost, she roams foreign lands and leaves her home, climbs mountains and deserts with a wavering mind; separated from the beginning, how can she meet? Robbed by pride she wails. Stanza 3: the Guru will reunite the separated through love of the Name; keep me as You will, who but You is my Husband? Stanza 4: reading and reading letters one goes astray, the wearers of religious dress are full of pride; what can bathing at pilgrimage do when the filth of pride is in the mind? Without the Guru, who can reason with the mind, which is king and sultan? Stanzas 5–7: the treasure of love is found by reflecting through the Guru; the bride sheds ego and is adorned with the Word, finding her Spouse at home; serving the Guru the mind becomes pure, ego leaves, the Name is lasting profit; it is received by grace, not seized; stay at the Guru’s feet and lose self-conceit. Stanza 8: everyone is within error; only the Guru, the Creator, does not err; the Guru’s teaching instructed the mind and it came to love the One; Nanak, the boundless Word unites.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=60",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=61",
+    "https://www.gurugranthdarpan.net/0060.html",
+    "https://www.gurugranthdarpan.net/0061.html"
+  ],
+  "insights": [
+    {
+      "id": "N2K.1",
+      "insight": "Study, religious dress and pilgrimage can feed pride rather than remove it; the mind rules like a king and sultan, and only the Guru can reason with it.",
+      "evidence": [
+        "sg.61.1NJ0",
+        "sg.61.4GU7",
+        "sg.61.BKUB"
+      ],
+      "misunderstanding": "That study, Sikh dress or pilgrimage are wrong in themselves.",
+      "change": "A person proud of their knowledge or observance can notice the sultan in their own mind and let the Guru’s teaching instruct it.",
+      "lesson": "siree.N2K"
+    },
+    {
+      "id": "N2K.2",
+      "insight": "Everyone is within error; only the Guru-Creator does not err, and the mind, once instructed, comes to love the One.",
+      "evidence": [
+        "sg.61.ULVK",
+        "sg.61.J1QP",
+        "sg.61.047U"
+      ],
+      "misunderstanding": "That admitting error means worthlessness, or that some people never err.",
+      "change": "A person can begin a hard conversation with “I may be wrong” and become teachable.",
+      "lesson": "siree.N2K"
+    },
+    {
+      "id": "N2K.3",
+      "insight": "Maya misleads through doubt, and the bride lost in doubt misses her Spouse’s embrace.",
+      "evidence": [
+        "sg.60.SUQH",
+        "sg.60.95A4"
+      ],
+      "misunderstanding": "That doubt or questioning is sinful.",
+      "change": "A person can name the confusion that keeps them from the One.",
+      "lesson": "siree.N2K"
+    },
+    {
+      "id": "N2K.4",
+      "insight": "The lost bride roams foreign lands, mountains and deserts with a wavering mind, robbed by pride.",
+      "evidence": [
+        "sg.60.MR0C",
+        "sg.60.N9CY",
+        "sg.60.HH0H"
+      ],
+      "misunderstanding": "That travel is condemned.",
+      "change": "A person can see how pride keeps them moving away from home.",
+      "lesson": "siree.N2K"
+    },
+    {
+      "id": "N2K.5",
+      "insight": "Love is found through reflection with the Guru; shedding ego, the bride finds her Spouse at home; it is received by grace, not seized.",
+      "evidence": [
+        "sg.61.7PFL",
+        "sg.61.V8DT",
+        "sg.61.UDVD",
+        "sg.61.LTHE",
+        "sg.61.JCGJ",
+        "sg.61.P2XW"
+      ],
+      "misunderstanding": "That effort is pointless.",
+      "change": "A person can stay at the Guru’s feet rather than grasping.",
+      "lesson": "siree.N2K"
+    },
+    {
+      "id": "N2K.6",
+      "insight": "Service of the Guru purifies the mind and the Word removes ego.",
+      "evidence": [
+        "sg.61.C509",
+        "sg.61.0QLB",
+        "sg.61.EU03"
+      ],
+      "misunderstanding": "That service is a self-improvement project.",
+      "change": "A person can serve to soften the sultan.",
+      "lesson": "siree.N2K"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.60.9Z1W",
+      "to": "sg.60.9Z1W",
+      "role": "heading",
+      "lesson": "siree.N2K",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 12."
+    },
+    {
+      "from": "sg.60.MD91",
+      "to": "sg.60.DRVT",
+      "role": "support",
+      "lesson": "siree.N2K",
+      "why": "The self-willed straying without a guide, robbed of wisdom: the lost state that frames the sultan mind."
+    },
+    {
+      "from": "sg.60.SUQH",
+      "to": "sg.60.95A4",
+      "role": "support",
+      "lesson": "siree.N2K",
+      "why": "Rahao: Maya misleads through doubt; the lost bride misses the Spouse’s embrace."
+    },
+    {
+      "from": "sg.60.MR0C",
+      "to": "sg.60.HH0H",
+      "role": "support",
+      "lesson": "siree.N2K",
+      "why": "Roaming foreign lands, mountains and deserts, robbed by pride: pride as what keeps her wandering."
+    },
+    {
+      "from": "sg.60.NT2U",
+      "to": "sg.61.9RY2",
+      "role": "context",
+      "lesson": "siree.N2K",
+      "why": "The Guru reunites through love of the Name; keep me as You will: read in place."
+    },
+    {
+      "from": "sg.61.1NJ0",
+      "to": "sg.61.BKUB",
+      "role": "focus",
+      "lesson": "siree.N2K",
+      "why": "Reading letters, religious dress and pilgrimage feed pride; who but the Guru can reason with the mind, king and sultan?"
+    },
+    {
+      "from": "sg.61.7PFL",
+      "to": "sg.61.P2XW",
+      "role": "support",
+      "lesson": "siree.N2K",
+      "why": "Love found through reflection, ego shed, the Spouse at home, service, grace not seized, staying at the Guru’s feet: how the sultan is instructed."
+    },
+    {
+      "from": "sg.61.ULVK",
+      "to": "sg.61.047U",
+      "role": "focus",
+      "lesson": "siree.N2K",
+      "why": "Everyone errs; only the Guru-Creator does not; the Guru’s teaching instructed the mind to love."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.N2K",
+      "origins": [
+        "siree.N2K"
+      ],
+      "focus": [
+        [
+          "sg.61.1NJ0",
+          "sg.61.4GU7",
+          "sg.61.BKUB"
+        ],
+        [
+          "sg.61.ULVK",
+          "sg.61.J1QP",
+          "sg.61.047U"
+        ]
+      ],
+      "teaching": "Recognise the sultan in your own mind that learning, dress and observance can flatter but not instruct, and let “everyone errs” open it to the Guru’s teaching.",
+      "tension": "Being unteachable, especially where we are most knowledgeable or devout, and the pride that keeps us from hearing correction.",
+      "seeds": {
+        "child": "You are sure the answer is 12 and will not let your partner check it. The teacher says you both got it wrong, and you want to argue with her too. [Decision: what to let go of. Protagonist: a girl.]",
+        "teen": "Having worked through a whole Gurbani translation app, you feel you know more than the granthi. When he explains a line differently, you roll your eyes. [Decision: what to ask of oneself or of the Guru. Protagonist: a teenage boy.]",
+        "young": "Since coming back from a pilgrimage to Hazur Sahib, you have become quick to judge friends who “don’t take Sikhi seriously”. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "Your adult daughter tells you, gently, that the way you speak to her husband hurts her. You already have twenty reasons why you are right. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not disparage study, Sikh appearance, bana or pilgrimage; the shabad targets pride in them. Do not shame questioning or doubt as such. Keep “everyone errs” from becoming a way to excuse harm or to say no one can be held to account.",
+      "distinctFrom": "22S is falseness of mind and tongue and talk versus living; 3Q1 is asking the Guru before acting; TWC (Ang 67) shows the scholar and the yogi straying and true Brahminhood. N2K is the sultan mind, flattered by learning and observance, that only the Guru can instruct."
+    }
+  ]
+}

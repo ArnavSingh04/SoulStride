@@ -1,0 +1,134 @@
+{
+ "group": "group.LEC",
+ "read": "Guru Amardas Ji begins: those who meditate on the Name single-mindedly, reflecting on the Guru’s teaching, have faces ever radiant in the True Court; they drink nectar forever, loving the True Name. The rahao: brother, the Guru-facing always have honour; meditating on the Lord, the filth of ego is washed away. Stanza 2: the self-willed do not know the Name, and without the Name honour goes; they have not tasted the Word, attached to love of another; like worms in manure they fall into manure and are absorbed in it. Stanza 3: fruitful is the life of those who walk in the will of the True Guru; they redeem their family, and blessed is the mother who bore them; meditate on the Lord’s Name, as He grants by His grace. Stanza 4: those who meditate on the Name through the Guru, removing self from within, are pure inside and out and merge in Truth; Nanak, approved is the coming of those who meditate on the Lord through the Guru’s teaching.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=28",
+  "https://www.gurugranthdarpan.net/0028.html"
+ ],
+ "insights": [
+  {
+   "id": "LEC.1",
+   "insight": "Rahao: honour comes as the filth of ego is washed away, not as praise accumulates.",
+   "evidence": [
+    "sg.28.AJ9H",
+    "sg.28.H254"
+   ],
+   "misunderstanding": "Receiving more praise proves I have less pride.",
+   "change": "Look for honour in what is being washed away, not in what is being added.",
+   "lesson": "siree.38"
+  },
+  {
+   "id": "LEC.2",
+   "insight": "Without the Word’s taste, attached to another love, one is like a worm content in manure: we acquire a taste for what we are immersed in.",
+   "evidence": [
+    "sg.28.0GNG",
+    "sg.28.WB0K",
+    "sg.28.V935"
+   ],
+   "misunderstanding": "The image is an insult to throw at people.",
+   "change": "Notice what one is steeped in and how it has shaped one’s taste.",
+   "lesson": "siree.38"
+  },
+  {
+   "id": "LEC.3",
+   "insight": "Single-minded remembrance through the Guru’s teaching makes faces radiant and the Name a daily nectar.",
+   "evidence": [
+    "sg.28.5SR7",
+    "sg.28.1EAB",
+    "sg.28.6ZFW"
+   ],
+   "misunderstanding": "Radiance is a reward for appearance.",
+   "change": "Give one part of the day to undivided remembrance.",
+   "lesson": "siree.38"
+  },
+  {
+   "id": "LEC.4",
+   "insight": "Walking in the Guru’s will makes a life fruitful and lifts one’s family; it is grace that enables remembrance.",
+   "evidence": [
+    "sg.28.UJVP",
+    "sg.28.BQRU",
+    "sg.28.CSP3"
+   ],
+   "misunderstanding": "Family honour depends on worldly success.",
+   "change": "Measure a family’s honour by how its members live.",
+   "lesson": "siree.38"
+  },
+  {
+   "id": "LEC.5",
+   "insight": "Removing self from within makes one pure inside and out.",
+   "evidence": [
+    "sg.28.UVN0",
+    "sg.28.Q9GT",
+    "sg.28.SJT9"
+   ],
+   "misunderstanding": "Outer purity is enough.",
+   "change": "Let inner and outer match.",
+   "lesson": "siree.38"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.28.EVNL",
+   "to": "sg.28.EVNL",
+   "role": "heading",
+   "lesson": "siree.38",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.28.5SR7",
+   "to": "sg.28.6ZFW",
+   "role": "support",
+   "lesson": "siree.38",
+   "why": "Single-minded remembrance, radiant faces and the nectar of the Name."
+  },
+  {
+   "from": "sg.28.AJ9H",
+   "to": "sg.28.V935",
+   "role": "focus",
+   "lesson": "siree.38",
+   "why": "Rahao on honour as ego is washed away, then the self-willed who lose honour, never taste the Word and stay content like worms in manure."
+  },
+  {
+   "from": "sg.28.UJVP",
+   "to": "sg.28.CSP3",
+   "role": "support",
+   "lesson": "siree.38",
+   "why": "A fruitful life in the Guru’s will lifts the family; remembrance by grace."
+  },
+  {
+   "from": "sg.28.UVN0",
+   "to": "sg.28.SJT9",
+   "role": "support",
+   "lesson": "siree.38",
+   "why": "Self removed; pure inside and out; approved lives."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.38",
+   "origins": [
+    "siree.38"
+   ],
+   "focus": [
+    [
+     "sg.28.AJ9H",
+     "sg.28.H254",
+     "sg.28.0GNG",
+     "sg.28.WB0K",
+     "sg.28.V935"
+    ]
+   ],
+   "teaching": "It asks a person to see that their taste is shaped by what they are steeped in, so that the Word can taste bland while ego feels like honour, and to seek honour in what remembrance washes away rather than in what praise adds.",
+   "tension": "We grow comfortable in whatever we are immersed in, mistake applause for honour, and find the Word strangely tasteless.",
+   "seeds": {
+    "child": "Boy, 9. After a month of loud gaming videos, the quiet shabad on the car radio sounds boring and you ask your dad to switch it off. [Decision · interpret: why it sounds boring, and whether to give it a few minutes]",
+    "teen": "Girl, 15. Your group chat runs on roasting people. When a friend posts something sincere about missing her dad, it feels awkward and your thumb is already typing a joke. [Decision · stop: the reflex joke]",
+    "young": "Man, 25. In your sales team everything is about “winning” and status, and the language has seeped into you. At the gurdwara the talk of humility now sounds naive to you. [Decision · notice: what his taste has been shaped by]",
+    "adult": "Woman, 52. In your circle honour is measured by the size of weddings. Your son wants a simple Anand Karaj and you are ashamed of what people will say. [Decision · let go: honour as display]"
+   },
+   "avoid": "The worm image is harsh period imagery about the self-willed condition; never apply it to any person or group, and keep it out of feedback directed at learners. “Dhan janedee maae” praises the mother; avoid implying that family honour depends on children’s religiosity or that parents are to blame. Grace (“kirapaa kare rajaae”) is not favouritism. Do not equate honour with reputation.",
+   "distinctFrom": "3HE contrasts copied colour with the Name’s steady light; LEC is about how immersion shapes taste and how honour comes as ego is washed away. STK ties honour to speech; 412 contrasts veneration with true honour; LEC locates honour in washing away ego."
+  }
+ ]
+}

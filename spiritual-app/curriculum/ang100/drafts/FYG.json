@@ -1,0 +1,131 @@
+{
+  "group": "group.FYG",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, Ghar 7 (shabad 27, 97). An intimate address to the Beloved as Father and Mother. Stanza 1: trusting You, Beloved, I have been playful and indulged like a child; children stray and slip, and You, Hari, are father and mother. The rahao is a candid admission: it is easy to say and have others say, but Your Will is hard to accept. Stanza 2: I take my pride and strength in You and know You as my own; You are within all and beyond all, Father without need of anyone. Stanza 3: Father, I do not know Your ways; then, addressing the saints, “bandhan mukat … meree raakhai mamataa”, which readings take either as the One who is free of bonds keeping me as His own, or as the One who frees from bonds and saves me from possessiveness. Stanza 4: the Master became kind and coming and going ended; meeting the Guru, Nanak recognised the Supreme.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=52",
+    "https://www.gurugranthdarpan.net/0051.html",
+    "https://www.gurugranthdarpan.net/0052.html"
+  ],
+  "insights": [
+    {
+      "id": "FYG.1",
+      "insight": "The rahao is honest about the gap: speaking of acceptance of the Will is easy, living it is hard, and the Guru names that difficulty rather than hiding it.",
+      "evidence": [
+        "sg.51.HKPZ",
+        "sg.51.7046"
+      ],
+      "misunderstanding": "That struggling to accept what happens is a failure of faith, or that the Will means pretending to be fine.",
+      "change": "A person can stop performing acceptance and bring the real difficulty to the Beloved in prayer.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.2",
+      "insight": "The relationship is a child’s trust: children stray and slip, and the One is father and mother, so mistakes and feelings can be brought rather than concealed.",
+      "evidence": [
+        "sg.51.W7F2",
+        "sg.51.T030"
+      ],
+      "misunderstanding": "That child-like trust means carelessness about one’s mistakes.",
+      "change": "A person can approach the Divine with their errors and their anger the way a child runs to a parent.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.3",
+      "insight": "Strength and pride are placed in the One known as one’s own, who is within all and beyond all, needing nothing, and whose ways the speaker admits not knowing.",
+      "evidence": [
+        "sg.51.KBGU",
+        "sg.51.1X7P",
+        "sg.51.QSL5"
+      ],
+      "misunderstanding": "That claiming God as one’s own means God takes one’s side against others.",
+      "change": "A person can hold confidence and not-knowing together.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.4",
+      "insight": "One reading: the One who is beyond all bonds nonetheless keeps me as His own; another: the One frees from bonds and preserves me from possessiveness. Both turn on the One’s care rather than the speaker’s achievement.",
+      "evidence": [
+        "sg.52.5PPG"
+      ],
+      "misunderstanding": "That one reading is the only correct one.",
+      "change": "A learner can hold the line as a statement of being held, whichever reading is followed.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.5",
+      "insight": "The ending is grace: the Master’s kindness ends coming and going, and the Guru brings recognition of the Supreme.",
+      "evidence": [
+        "sg.52.R7HA",
+        "sg.52.4DW1"
+      ],
+      "misunderstanding": "That acceptance is achieved by willpower.",
+      "change": "A person can let acceptance be something that grows through grace and the Guru.",
+      "lesson": "siree.FYG"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.51.EEVV",
+      "to": "sg.51.EEVV",
+      "role": "heading",
+      "lesson": "siree.FYG",
+      "why": "Raag, Mahalla 5 and Ghar 7 heading."
+    },
+    {
+      "from": "sg.51.W7F2",
+      "to": "sg.51.7046",
+      "role": "focus",
+      "lesson": "siree.FYG",
+      "why": "A child’s trust in the Father-Mother and the rahao’s admission that the Will is easy to speak of and hard to accept: the unit’s heart."
+    },
+    {
+      "from": "sg.51.KBGU",
+      "to": "sg.51.QSL5",
+      "role": "support",
+      "lesson": "siree.FYG",
+      "why": "Pride and strength in the One known as one’s own; within all and beyond; “I do not know Your ways”: deepens the trust."
+    },
+    {
+      "from": "sg.52.5PPG",
+      "to": "sg.52.5PPG",
+      "role": "support",
+      "lesson": "siree.FYG",
+      "why": "“Bandhan mukat … meree raakhai mamataa”: readings differ; taught as being held by the One, with the difference shown as optional help."
+    },
+    {
+      "from": "sg.52.R7HA",
+      "to": "sg.52.4DW1",
+      "role": "support",
+      "lesson": "siree.FYG",
+      "why": "The Master’s kindness ends coming and going; meeting the Guru, recognition: the grace-led close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.FYG",
+      "origins": [
+        "siree.FYG"
+      ],
+      "focus": [
+        [
+          "sg.51.W7F2",
+          "sg.51.T030",
+          "sg.51.HKPZ",
+          "sg.51.7046"
+        ]
+      ],
+      "teaching": "Bring the real difficulty of accepting the Will to the Beloved the way a child brings a mistake to a parent, instead of saying acceptance more easily than you feel it.",
+      "tension": "Saying “it is Waheguru’s will” while something in us is still angry, hurt or unconvinced, and fearing that admitting it means weak faith.",
+      "seeds": {
+        "child": "You said “it’s fine” when your best friend chose someone else as her partner for the class project, then slammed your bedroom door at home. Mum knocks and asks what really happened. [Decision: whether and what to say. Protagonist: a boy.]",
+        "teen": "After your dad loses his job, everyone at the gurdwara tells your family it is all Waheguru’s bhaana. You nod, then lie awake angry and wonder whether the anger means you do not believe. [Decision: what to ask of oneself or of the Guru. Protagonist: a teenage girl.]",
+        "young": "You turned down a job abroad to stay near your parents and told everyone you were at peace with it. Your friend’s first photos from the Singapore office show you that you are not, yet. [Decision: what to notice. Protagonist: a young man.]",
+        "adult": "Your father moved in with you after his fall. You told the family you are glad to have him, and you are, but you resent losing your evenings and feel guilty for resenting it. [Decision: what to do. Protagonist: a woman.]"
+      },
+      "avoid": "Never score or correct the learner’s grief or anger; the rahao itself says acceptance is hard. Do not present the Will as a demand to feel fine or as an explanation of why a particular event happened. Keep line 9’s two readings visible as one reading or another, not settled. Avoid treating child-like trust as permission for carelessness.",
+      "distinctFrom": "MPH (previous) is about stepping out of ledgers of merit and honour; 8SY stanzas on delight in the Will (Ang 72) treat the joy of bhaana. FYG is the honest gap between speaking of the Will and accepting it, held inside a child’s trust."
+    }
+  ]
+}

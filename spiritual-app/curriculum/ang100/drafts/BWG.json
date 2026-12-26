@@ -1,0 +1,92 @@
+{
+ "group": "group.BWG",
+ "read": "First salok before pauri 21, the last pauri of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). Soul and body all belong to Him; He is the support of all. Nanak: as Gurmukh, serve the Giver forever and ever. I am a sacrifice to those who meditate on the Formless Lord (nirankaar); their faces are forever radiant, and the whole world bows in reverence to them. Linked with S5Q and pauri F22.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "BWG.1",
+   "insight": "Because soul and body belong to the One who supports everyone, the fitting response is to serve the Giver always, as Gurmukh.",
+   "evidence": [
+    "sg.91.ECSG",
+    "sg.91.XXF8"
+   ],
+   "misunderstanding": "That owning nothing means caring for nothing.",
+   "change": "A person treats their life and body as held in trust for service.",
+   "lesson": "siree.BWG"
+  },
+  {
+   "id": "BWG.2",
+   "insight": "The Guru offers himself to those who remember the Formless; their faces shine — admiration is directed to remembrance, not to wealth or fame.",
+   "evidence": [
+    "sg.91.AXWK",
+    "sg.91.2SVQ"
+   ],
+   "misunderstanding": "That the devout should seek the world's bowing.",
+   "change": "A person notices whom they admire and why, and lets remembrance become what they look up to.",
+   "lesson": "siree.BWG"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.91.3V4W",
+   "to": "sg.91.3V4W",
+   "role": "heading",
+   "lesson": "siree.BWG",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.91.ECSG",
+   "to": "sg.91.XXF8",
+   "role": "support",
+   "lesson": "siree.BWG",
+   "why": "Soul and body belong to the Support of all; serve the Giver forever (BWG.1) — the ground of the admiration that follows."
+  },
+  {
+   "from": "sg.91.AXWK",
+   "to": "sg.91.2SVQ",
+   "role": "focus",
+   "lesson": "siree.BWG",
+   "why": "'I am a sacrifice to those who meditate on the Formless; their faces shine and the world bows to them' — whom the Guru admires (BWG.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.BWG",
+   "origins": [
+    "siree.BWG"
+   ],
+   "focus": [
+    [
+     "sg.91.AXWK",
+     "sg.91.2SVQ"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji, knowing that soul and body belong to the Giver, gives himself in admiration to those who remember the Formless — asking a person to look at whom they admire and what that admiration is teaching them to become.",
+   "tension": "Looking up to people for their fame, money or confidence, and quietly shaping one's own life to resemble theirs.",
+   "seeds": {
+    "child": "Your bedroom wall is covered with posters of a footballer famous for showing off. Your dad says the person he admires most is the man who has swept the gurdwara steps every morning for thirty years.",
+    "teen": "You follow a dozen accounts of rich young entrepreneurs and copy their morning routines. Your friend's quiet older sister, who volunteers every weekend at the animal shelter, has never crossed your mind as someone to look up to.",
+    "young": "Every speaker at your company's conference is celebrated for growth and speed. You realise the person whose calm you envy most is the night nurse who looked after your father.",
+    "adult": "At the gurdwara committee the large donors get the front seats and the long thanks. You notice the elderly woman who has quietly led Sukhmani Sahib every week for years is barely mentioned."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "speak"
+   },
+   "avoid": "Do not suggest that devotion earns public honour or that the devout should expect people to bow to them. Do not belittle donors, achievers or professions. 'Hau balihaaree' is the Guru's humility and admiration, not a demand for hero-worship.",
+   "distinctFrom": "Read with S5Q (Guru Amar Das Ji: turned around by the Guru, treasures follow while one stays at home within) and pauri F22 (Guru Ram Das Ji: the minstrel asks only for Naam and is robed in honour). BWG's radiant faces become the minstrel's robe of honour in the pauri. Z64 taught gift versus Giver; BWG turns that into service and into whom we admire. 65S had all bowing before the Naam; here the world bows to those who remember it."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "group": "group.9GV",
+ "read": "Guru Nanak Dev Ji, Siree Raag, second ghar, shabad 25, between the shabad of wealth, youth and flowers that last four days (2C9) and the body-as-field shabad (VYY). Stanza 1 sees the One as every part of love: aape raseea, aap ras, aape raavanhaar, the one who delights, the delight and the enjoyer; the One becomes the robe, the bed and the Husband. The Rahao: my Master, dyed in love, is pervading, filling everything. Stanza 2 is a fishing scene in which the One is the fisher and the fish, the water and the net, the net’s sinker and the bait inside. Stanza 3 turns personal and speaks to a companion (sakhee): my Beloved delights in many ways; every day He enjoys the happy brides; look at my state. Sahib Singh and Gurugranth Darpan take dekh as said to the friend (sakhee); some English translations leave the address open. Stanza 4 is Nanak’s benatee, now addressed to “You”: You are the lake and You are the swan; You are the lotus that opens by day and the water-lily that opens at night; You Yourself see and blossom. The shabad never resolves the bride’s lament by argument; it holds it beside the vision of the One in everything and ends in wonder.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "9GV.1",
+   "insight": "The One is the lover, the delight and the enjoyer, the robe, the bed and the Husband; the Rahao says the Master, dyed in love, fills everything. Love in all its parts, and every place, is the One’s presence.",
+   "evidence": ["sg.23.W0SS", "sg.23.U56G", "sg.23.LXAB"],
+   "misunderstanding": "The One is present only in some people and places, usually the ones that look blessed or close.",
+   "change": "Stop placing Waheguru only with the people who seem close; the Master fills my side of the room too.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.2",
+   "insight": "In the fishing scene the One is fisher and fish, water and net, sinker and bait: both sides of a scene of catching and being caught lie within one presence.",
+   "evidence": ["sg.23.MBVW", "sg.23.RLLJ"],
+   "misunderstanding": "The One is with whoever wins or catches, or only with the one who loses; or the image means every harm is deserved or caused by Waheguru.",
+   "change": "See the One on both sides without taking it as a verdict on who deserves what, and keep honest sadness for the one who is caught.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.3",
+   "insight": "The bride still says, to a friend, “Every day He enjoys the happy brides; look at my state.” Felt distance is voiced, not faked, argued away or turned against the others, and it sits inside a shabad that says the One fills everything.",
+   "evidence": ["sg.23.EJJ3", "sg.23.6BAX"],
+   "misunderstanding": "If the One is everywhere, feeling far is wrong or must be hidden; or the ones who seem close must be pretending; or I must be shut out.",
+   "change": "Say honestly to a trusted person, or to Waheguru, how far I feel; do not copy, doubt or compete with those who seem close.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.4",
+   "insight": "The shabad ends by turning from comparison to address: Nanak’s benatee says “You are the lake and You are the swan, the lotus and the night lily; You see and blossom.” The longing becomes prayer and wonder rather than a demand or a scoreboard.",
+   "evidence": ["sg.23.NQ64", "sg.23.SXPF"],
+   "misunderstanding": "The closing images are a riddle to solve, or the lament must be fixed before prayer can begin.",
+   "change": "Put down the measuring and give attention back to the words and to “You”, as I am.",
+   "lesson": "siree.25"
+  }
+ ],
+ "lines": [
+  {"from": "sg.23.W1CX", "to": "sg.23.W1CX", "role": "heading", "lesson": "siree.25", "why": "Siree Raag Mahalla 1, Ghar 2 heading naming Guru Nanak Dev Ji; read in place, not taught."},
+  {"from": "sg.23.W0SS", "to": "sg.23.LXAB", "role": "focus", "lesson": "siree.25", "why": "The One as lover, delight, enjoyer, robe, bed and Husband, and the Rahao that the Master dyed in love fills everything: the first excerpt and the ground for “Waheguru fills my side too”."},
+  {"from": "sg.23.MBVW", "to": "sg.23.RLLJ", "role": "support", "lesson": "siree.25", "why": "The fishing scene, taught in every read and carried by the child recall (heron and fish) as the One on both sides, without justifying harm."},
+  {"from": "sg.23.EJJ3", "to": "sg.23.SXPF", "role": "focus", "lesson": "siree.25", "why": "The bride’s lament to her friend and Nanak’s closing benatee of wonder: the second excerpt, carrying the stories’ honest speech and the turn from comparing to “You”."}
+ ],
+ "gaps": []
+}

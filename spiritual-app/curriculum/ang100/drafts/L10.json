@@ -1,0 +1,96 @@
+{
+ "group": "group.L10",
+ "read": "Pauri 14 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after three saloks of Guru Amar Das Ji (8ZJ, JH5, 8N8). Three lines begin 'satigur jinee dhiaaeaa' — those who have meditated on the True Guru: they do not suffer distress every morning (one reading of 'karr na savaahee'; another reads 'are not burnt to ashes'); they are satisfied and fulfilled; they have no fear of death. Those to whom Hari is kind fall at the True Guru's feet. Here and hereafter their faces are radiant, and they go to Hari's Court robed in honour.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "L10.1",
+   "insight": "Meditating on the True Guru changes the texture of ordinary life: one does not wake into distress each morning, is satisfied and fulfilled, and is not ruled by fear of death.",
+   "evidence": [
+    "sg.88.A43Y",
+    "sg.88.6WYB",
+    "sg.88.QYDR"
+   ],
+   "misunderstanding": "A promise that devotees never feel anxiety, want or fear.",
+   "change": "A person notices what their mornings, cravings and fears are resting on.",
+   "lesson": "siree.L10"
+  },
+  {
+   "id": "L10.2",
+   "insight": "This comes by Hari's kindness that brings one to the Guru's feet, and its fruit is radiance here and honour in the Court.",
+   "evidence": [
+    "sg.89.QDCG",
+    "sg.89.Y655"
+   ],
+   "misunderstanding": "That outward success marks a radiant face.",
+   "change": "Humility at the Guru's feet is seen as the doorway, not personal achievement.",
+   "lesson": "siree.L10"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.WRUH",
+   "to": "sg.88.WRUH",
+   "role": "heading",
+   "lesson": "siree.L10",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.88.A43Y",
+   "to": "sg.88.QYDR",
+   "role": "focus",
+   "lesson": "siree.L10",
+   "why": "Those who meditate on the True Guru: no morning distress, satisfied, no fear of death (L10.1)."
+  },
+  {
+   "from": "sg.89.QDCG",
+   "to": "sg.89.Y655",
+   "role": "support",
+   "lesson": "siree.L10",
+   "why": "By Hari's kindness at the Guru's feet; radiant here and hereafter, honoured in the Court (L10.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.L10",
+   "origins": [
+    "siree.L10"
+   ],
+   "focus": [
+    [
+     "sg.88.A43Y",
+     "sg.88.6WYB",
+     "sg.88.QYDR"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji describes those who meditate on the True Guru as waking without distress, satisfied and unafraid of death, inviting a person to notice what their mornings, their hunger for more and their fears are resting on.",
+   "tension": "Waking each day into anxiety, never feeling that enough is enough, and carrying a quiet dread of death.",
+   "seeds": {
+    "child": "Every school morning you wake with a knot in your tummy about spelling tests. Your dad starts each morning with a quiet Waheguru while he makes tea, and he asks if you'd like to sit with him first.",
+    "teen": "However many followers you gain, the first thing you do on waking is check whether it's enough. It never is.",
+    "young": "For years it has been 'one more' — promotion, trip, upgrade. A friend who works night shifts as a care assistant seems content with far less, and you want to ask her how.",
+    "adult": "Since your heart scare you lie awake each night afraid of dying. Your mother, who has meditated for decades, speaks of death calmly, and you wonder how."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "ask",
+    "adult": "interpret"
+   },
+   "avoid": "Do not promise freedom from anxiety, illness or fear, and do not imply anxious people lack faith or meditation; never diagnose. Keep 'one reading' of 'karr na savaahee' visible. 'Jam ddar naahee' is fearlessness in Naam, not a guarantee about death. Honour in the Court is not worldly status.",
+   "distinctFrom": "Read with Guru Amar Das Ji's three saloks: 8ZJ (life without reflection is as if dead), JH5 (the true devotee brings the running mind home) and 8N8 (the pretender's slander stains within). The saloks contrast lifeless, true and false devotion; the pauri shows the fruit of meditating on the Guru — mornings without distress, satisfaction, fearlessness. DGM (pauri 13) repeats the practice; L10 repeats its fruits."
+  }
+ ]
+}

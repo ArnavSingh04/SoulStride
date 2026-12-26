@@ -1,0 +1,61 @@
+{
+  "group": "group.741",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ang 51 (closing numbers 4/25/95). Stanza 1: gather the wealth of Hari, honour the True Guru and give up all vices; remember the One who shaped and adorned you, and you are delivered. Rahao: O mind, repeat the one boundless Name, of the One who gave breath, mind and body and is the support of the heart. Stanza 2: the world is drunk on desire, anger and pride; take the shelter of the saints and fall at their feet, and pain and darkness are dispelled. Stanza 3: practising truth, contentment and compassion is the excellent conduct; letting go of self and becoming the dust of all comes to the one the Formless Lord gives it to. Stanza 4: whatever is seen is You, Your own spread-out expanse; Nanak says the Guru has cut away doubt and all is contemplation of the Divine. The movement runs from the received self (shaped, adorned, given breath, mind and body) through the diagnosis of intoxication to the conduct that remembrance produces, and ends in seeing the One in all. Readings differ on sat in Ang line 10: most English renderings give truth, while Gurugranth Darpan glosses it as giving and service (daan, seva). Darpan also reads the sant of stanza 2 as the Guru, so the shelter there is the Guru’s shelter. The unit follows group.AJW (drop all cleverness and rest in the true Word) and precedes group.MPH (the devotee who stands apart from good and bad deeds, honour and dishonour). This one grounds remembrance in the gift of breath, mind and body and names its fruit as truthful, content, compassionate and humble conduct.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "741.1",
+      "insight": "Remembrance starts from the self as received: the One who shaped and adorned you gave breath, mind and body and is the heart’s support, so what I am is given before it is achieved and is not mine to prove or defend.",
+      "evidence": ["sg.51.8R1R", "sg.51.V4L2", "sg.51.K5KX"],
+      "misunderstanding": "That this is only a doctrine about creation, that it means the body does not matter, or that the heart’s support is a promise of healing or success.",
+      "change": "A person teased about their size, dropped a set, nursing an injury or recovering from surgery can start from gratitude to the Giver rather than from comparison, and stop defending, polishing or pushing what they are.",
+      "lesson": "siree.741"
+    },
+    {
+      "id": "741.2",
+      "insight": "The excellent conduct is concrete: truth (or, in one reading, giving and service), contentment and compassion practised, and dropping self-importance to be as dust to all; even that humility is named as the Formless One’s gift.",
+      "evidence": ["sg.51.5ZBZ", "sg.51.8T29"],
+      "misunderstanding": "That humility means self-contempt or silence under mockery, or that virtues are achievements to display.",
+      "change": "A person can tell the plain truth about where they are, start contentedly from there, give what they know away, own their sharpness, hand over a role and accept help without defending how they look.",
+      "lesson": "siree.741"
+    },
+    {
+      "id": "741.3",
+      "insight": "Desire, anger and pride intoxicate the whole world, and the stories locate that intoxication in the protagonist first: the nickname ready to fire, the face-saving lie, the run on a warned knee, the snap at the nurse.",
+      "evidence": ["sg.51.6GFX"],
+      "misunderstanding": "That other people are “drunk” and we are not.",
+      "change": "A person can recognise their own anger or pride in the moment and choose the sober response.",
+      "lesson": "siree.741"
+    },
+    {
+      "id": "741.4",
+      "insight": "When the Guru cuts doubt, all that is seen is the One’s own expanse, which grounds compassion toward the teaser, the rival and the helper alike.",
+      "evidence": ["sg.51.2K6Z", "sg.51.Z2AQ"],
+      "misunderstanding": "That seeing the Divine in all erases the difference between right and wrong conduct, or that it requires ignoring harm.",
+      "change": "A person can meet a rival’s bad news, a struggling classmate or a tired nurse as part of the One’s expanse rather than as a competitor or a service.",
+      "lesson": "siree.741"
+    },
+    {
+      "id": "741.5",
+      "insight": "The remedy the shabad offers for the world’s intoxication is the shelter of the saints, falling at their feet, where pain and darkness are dispelled.",
+      "evidence": ["sg.51.9FB2"],
+      "misunderstanding": "That any admired person nearby is the saint whose shelter is meant, or that seeking holy company is a technique for removing pain.",
+      "change": "A person can seek company that steadies them in remembrance rather than company that feeds comparison.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.51.C6WE", "to": "sg.51.C6WE", "role": "heading", "lesson": "siree.741", "why": "Siree Raag, Mahalla 5 heading."},
+    {"from": "sg.51.73AM", "to": "sg.51.8R1R", "role": "support", "lesson": "siree.741", "why": "Gather Hari’s wealth and remember the One who shaped and adorned you: the received-self theme that every read opens with."},
+    {"from": "sg.51.V4L2", "to": "sg.51.K5KX", "role": "focus", "lesson": "siree.741", "why": "Rahao and lead excerpt: repeat the one boundless Name of the Giver of breath, mind and body, the heart’s support."},
+    {"from": "sg.51.6GFX", "to": "sg.51.9FB2", "role": "support", "lesson": "siree.741", "why": "The world drunk on desire, anger and pride names the pull in each story; the saints’ shelter is read in every stage but not dramatised (see gaps)."},
+    {"from": "sg.51.5ZBZ", "to": "sg.51.8T29", "role": "focus", "lesson": "siree.741", "why": "Truth, contentment, compassion and becoming dust of all as gift: the conduct the scored decisions test, with the sat reading flagged."},
+    {"from": "sg.51.2K6Z", "to": "sg.51.Z2AQ", "role": "support", "lesson": "siree.741", "why": "All that is seen is You; the Guru cut doubt: the vision behind the compassion items (Owen, LeedsLauren, Tendai, Mahi)."}
+  ],
+  "gaps": [
+    {"ids": ["sg.51.9FB2"], "why": "The shelter of the saints is paraphrased in every read but not made a scored decision: casting a character in the stories as a saint would give someone a spiritual status the text does not, and seeking sangat as a pain remedy would distort it. Gurugranth Darpan reads sant here as the Guru, which a scored story could not dramatise faithfully either. Neighbouring units on sangat (for example group.LN4 and group.26Z) can carry it."}
+  ]
+}

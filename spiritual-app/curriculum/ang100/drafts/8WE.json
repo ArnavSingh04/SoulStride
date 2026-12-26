@@ -1,0 +1,145 @@
+{
+ "group": "group.8WE",
+ "read": "Guru Ramdas Ji begins: let me sing His virtues, unfold His virtues and speak His virtues, O mother; Guru-facing friends are full of virtue; meeting such friends, sing the Lord’s praises; diamond meets diamond and pierces the mind, dyed in the deep red of the Name. The rahao: my Lord of the universe, singing Your virtues my mind is satisfied; within is a thirst for the Lord’s Name; when the Guru is pleased He unites. Stanza 2: dye your minds, fortunate ones; the pleased Guru bestows His gift; the Guru implants the Name with love; without the True Guru the Name is not found, though one performs lakhs and crores of rituals. Stanza 3: without good fortune the True Guru is not met, though one sits at home, near and always close; within are ignorance, pain and doubt, a curtain hung between; without meeting the True Guru one does not become gold: the self-willed are iron that sinks right beside the boat. Stanza 4: the True Guru is the boat, the Lord’s Name; how can one board it? Whoever walks in the True Guru’s will comes and sits in the boat; Nanak, blessed, blessed are the fortunate whom the True Guru unites. One lesson (with the audit), climaxing in the boat stanza.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=40",
+  "https://www.gurugranthdarpan.net/0040.html"
+ ],
+ "insights": [
+  {
+   "id": "8WE.1",
+   "insight": "One can sit at home near the Guru, always close, yet stay behind a curtain of ignorance: iron sinks right beside the boat.",
+   "evidence": [
+    "sg.40.PBCP",
+    "sg.40.4SFB",
+    "sg.40.BY50"
+   ],
+   "misunderstanding": "Being near a source of guidance means I already follow it.",
+   "change": "Stop counting nearness as boarding.",
+   "lesson": "siree.67"
+  },
+  {
+   "id": "8WE.2",
+   "insight": "Boarding the boat of the Name means walking in the True Guru’s will.",
+   "evidence": [
+    "sg.40.R95C",
+    "sg.40.AW77"
+   ],
+   "misunderstanding": "Boarding is a single dramatic moment or a ritual.",
+   "change": "Take one concrete step of living by what one hears.",
+   "lesson": "siree.67"
+  },
+  {
+   "id": "8WE.3",
+   "insight": "Rahao: singing virtues satisfies, yet a thirst for the Name remains within; satisfaction and thirst live together.",
+   "evidence": [
+    "sg.40.L4FS",
+    "sg.40.H1CC"
+   ],
+   "misunderstanding": "If the mind has found contentment, the next line about thirst must be a mistake.",
+   "change": "Let satisfaction deepen thirst rather than end it.",
+   "lesson": "siree.67"
+  },
+  {
+   "id": "8WE.4",
+   "insight": "Singing virtues with Guru-facing friends, diamond meets diamond and the mind is dyed deep red.",
+   "evidence": [
+    "sg.40.PBL0",
+    "sg.40.69NK",
+    "sg.40.D1PQ"
+   ],
+   "misunderstanding": "Praise is a solitary performance.",
+   "change": "Sing praise in company.",
+   "lesson": "siree.67"
+  },
+  {
+   "id": "8WE.5",
+   "insight": "Without the Guru the Name is not found through crores of rituals; the pleased Guru implants it with love.",
+   "evidence": [
+    "sg.40.JLMY",
+    "sg.40.EERR",
+    "sg.40.VAFL"
+   ],
+   "misunderstanding": "Rituals add up to the Name.",
+   "change": "Seek the Guru’s gift rather than a ritual count.",
+   "lesson": "siree.67"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.40.HKW0",
+   "to": "sg.40.HKW0",
+   "role": "heading",
+   "lesson": "siree.67",
+   "why": "Siree Raag Mahalla 4 heading naming Guru Ramdas Ji."
+  },
+  {
+   "from": "sg.40.PBL0",
+   "to": "sg.40.D1PQ",
+   "role": "support",
+   "lesson": "siree.67",
+   "why": "Singing virtues with Guru-facing friends; diamond pierces diamond; deep red dye."
+  },
+  {
+   "from": "sg.40.L4FS",
+   "to": "sg.40.H1CC",
+   "role": "focus",
+   "lesson": "siree.67",
+   "why": "Rahao: singing satisfies, yet a thirst for the Name remains; the pleased Guru unites."
+  },
+  {
+   "from": "sg.40.JLMY",
+   "to": "sg.40.VAFL",
+   "role": "support",
+   "lesson": "siree.67",
+   "why": "Dye your minds; the Guru implants the Name; crores of rituals cannot replace it."
+  },
+  {
+   "from": "sg.40.PBCP",
+   "to": "sg.40.AW77",
+   "role": "focus",
+   "lesson": "siree.67",
+   "why": "Near at home yet unmet; the curtain within; iron sinking beside the boat; boarding by walking in the True Guru’s will."
+  },
+  {
+   "from": "sg.40.1YPT",
+   "to": "sg.40.1YPT",
+   "role": "support",
+   "lesson": "siree.67",
+   "why": "Blessed are those the True Guru unites."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.67",
+   "origins": [
+    "siree.67",
+    "siree.67.boat"
+   ],
+   "focus": [
+    [
+     "sg.40.L4FS",
+     "sg.40.H1CC"
+    ],
+    [
+     "sg.40.PBCP",
+     "sg.40.4SFB",
+     "sg.40.BY50",
+     "sg.40.R95C",
+     "sg.40.AW77"
+    ]
+   ],
+   "teaching": "It asks a person who has lived close to the Guru’s Word for years to face the shock of sinking beside the boat, and to board it the only way the shabad names: by walking in the True Guru’s will.",
+   "tension": "Familiarity and proximity feel like belonging, while our actual choices are still made by our own will.",
+   "seeds": {
+    "child": "Girl, 8. Every week you sit beside the pool while your brother has swimming lessons. You know every instruction by heart and have never once got in. [Decision · act: ask to join the lesson]",
+    "teen": "Boy, 15. For years you have sat beside your father’s morning paath and can recite much of it. When exam panic hits, you reach only for your own frantic plans. [Decision · act: one step of living by what he recites]",
+    "young": "Woman, 26. You set up the microphones for kirtan at the gurdwara every Sunday and have never actually sat down and listened. [Decision · prioritise: this Sunday]",
+    "adult": "Man, 52. For twenty years you have driven the ragi jatha to every programme and waited in the car park during the kirtan. Tonight the hall is warm and the door is open. [Decision · act: go in]"
+   },
+   "avoid": "“Bin bhaagaa” and “manmukh lohu” are not verdicts on any person; no fear of sinking. Avoid “more proximity” as the answer (another hour sitting nearby); the shabad’s answer is walking in the Guru’s will. Do not dismiss rituals people value; the point is that they do not replace the Guru’s gift. Avoid grandparent plots (the audit’s suggested seed is adapted to a father).",
+   "distinctFrom": "MHK’s frog lives beside the lotus without understanding; 8WE adds the answer, boarding by walking in the Guru’s will, and the rahao’s thirst within satisfaction. 21S makes the Guru the boat against distance; 8WE is about sinking while near. DPP makes the Name what one lives by."
+  }
+ ]
+}

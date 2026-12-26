@@ -1,0 +1,136 @@
+{
+ "group": "group.QNL",
+ "read": "Guru Arjan Dev Ji begins: whoever meditates on the Name is at peace and their face is radiant; the Name is found from the perfect Guru and is manifest in all the worlds; in the home of holy company the One True Lord dwells. The rahao: my mind, meditate on the Lord’s Name; the Name is the helper, always with you, and frees you hereafter. Stanza 2: what use are the honours of the world? The colour of maya is all insipid and in the end it perishes; the one in whose heart the Lord dwells is perfect and supreme. Stanza 3: become the dust of the feet of the holy and give up your self; give up all schemes and cleverness and attach yourself to the Guru’s feet; only one with destiny on the forehead receives this jewel. Stanza 4: brothers, it is received only by the one to whom God Himself gives it; that one serves the True Guru whose fever of ego is gone; Nanak has met the Guru and all his suffering is gone.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=45",
+  "https://www.gurugranthdarpan.net/0044.html",
+  "https://www.gurugranthdarpan.net/0045.html"
+ ],
+ "insights": [
+  {
+   "id": "QNL.1",
+   "insight": "What use are worldly honours? Maya’s colour is insipid and fades; true greatness is the Lord dwelling in the heart.",
+   "evidence": [
+    "sg.45.75ZQ",
+    "sg.45.RDGQ",
+    "sg.45.8RZT"
+   ],
+   "misunderstanding": "Being humble means pretending I did nothing.",
+   "change": "Let acclaim come and go without making it one’s identity.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.2",
+   "insight": "Rahao: the Name is the helper, always with you, and frees you hereafter; it stays when praise leaves.",
+   "evidence": [
+    "sg.45.670P",
+    "sg.45.S70J"
+   ],
+   "misunderstanding": "The Name helps only in the afterlife.",
+   "change": "Lean on the Name as a present companion.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.3",
+   "insight": "Be the dust of the holy, give up self and schemes, and attach to the Guru’s feet.",
+   "evidence": [
+    "sg.45.3Y79",
+    "sg.45.WKJR",
+    "sg.45.8KBG"
+   ],
+   "misunderstanding": "Humility means self-contempt.",
+   "change": "Give up one scheme for being noticed.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.4",
+   "insight": "Meditating on the Name brings peace and radiance; the One dwells in holy company.",
+   "evidence": [
+    "sg.44.G1GZ",
+    "sg.44.QM49",
+    "sg.44.A9QH"
+   ],
+   "misunderstanding": "Radiance means looking good.",
+   "change": "Seek sangat as the One’s home.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.5",
+   "insight": "It is received as God gives; serving the Guru, ego’s fever goes.",
+   "evidence": [
+    "sg.45.0WSW",
+    "sg.45.92WM",
+    "sg.45.F1F7"
+   ],
+   "misunderstanding": "Grace makes service pointless.",
+   "change": "Serve and let ego’s fever cool.",
+   "lesson": "siree.78"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.44.UFA3",
+   "to": "sg.44.UFA3",
+   "role": "heading",
+   "lesson": "siree.78",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.44.G1GZ",
+   "to": "sg.44.A9QH",
+   "role": "support",
+   "lesson": "siree.78",
+   "why": "Peace and radiance through the Name; the One dwelling in holy company."
+  },
+  {
+   "from": "sg.45.670P",
+   "to": "sg.45.8RZT",
+   "role": "focus",
+   "lesson": "siree.78",
+   "why": "Rahao: the Name as helper always with us; then the uselessness of worldly honours, maya’s fading colour, and greatness as the Lord within."
+  },
+  {
+   "from": "sg.45.3Y79",
+   "to": "sg.45.8KBG",
+   "role": "support",
+   "lesson": "siree.78",
+   "why": "Dust of the holy; giving up schemes; the jewel for the destined."
+  },
+  {
+   "from": "sg.45.0WSW",
+   "to": "sg.45.F1F7",
+   "role": "support",
+   "lesson": "siree.78",
+   "why": "Given by God; ego’s fever gone in service; suffering ended."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.78",
+   "origins": [
+    "siree.78"
+   ],
+   "focus": [
+    [
+     "sg.45.670P",
+     "sg.45.S70J",
+     "sg.45.75ZQ",
+     "sg.45.RDGQ",
+     "sg.45.8RZT"
+    ]
+   ],
+   "teaching": "It asks a person whose sense of worth rose with praise and sank when it faded to see that worldly honours are a colour that washes out, while the Name stays as a companion and true greatness is the Lord dwelling in the heart.",
+   "tension": "When applause stops we feel invisible, because we had let it tell us who we were.",
+   "seeds": {
+    "child": "Boy, 9. Last week you were “Star of the Week” with your photo on the board. This week it is someone else’s photo and you feel invisible. [Decision · interpret: what made last week good]",
+    "teen": "Girl, 16. Last year you were head girl; at your new sixth-form college nobody knows who you are. You are tempted to mention it in every conversation. [Decision · let go: the title as identity]",
+    "young": "Man, 28. Your start-up won an award and then folded. The congratulations have gone quiet and you wonder what is left of you. [Decision · notice: what stayed when the praise went]",
+    "adult": "Woman, 64. You retired as a respected head teacher and nobody calls for your opinion now. The farewell speeches feel far away. [Decision · prioritise: where she now looks for worth]"
+   },
+   "avoid": "Do not imply achievements are worthless or that one must pretend to have done nothing (the old misconception). Dust of the feet is humility in holy company, not self-contempt or deference to self-styled holy people. “Masatak bhaag” is not fatalism. Do not promise that the Name ends all suffering.",
+   "distinctFrom": "412 is about being worshipped and falsehood strengthened by repetition; LEC locates honour in washing away ego; QNL is about acclaim fading and the Name as the companion who stays. UN2 sets titles aside at departure; QNL is about the quiet after praise."
+  }
+ ]
+}

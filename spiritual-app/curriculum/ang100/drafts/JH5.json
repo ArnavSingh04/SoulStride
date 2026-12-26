@@ -1,0 +1,99 @@
+{
+ "group": "group.JH5",
+ "read": "Second of three saloks before pauri 14 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with 8ZJ, 8N8 and pauri L10. Guru Amar Das Ji redefines the 'bhagautee' (a name for a devotee known by outward devotional display): that one is a devotee who knows the Lord; by the Guru's grace recognises their own self; restrains the wandering mind and brings it back home to the One; dies while living (detached from craving while still in the world) and speaks Hari's Naam. Such a devotee is exalted; Nanak: they merge in the True One. Read as the counterpart of 8N8's pretender.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "JH5.1",
+   "insight": "A devotee is defined not by a label or outward display but by knowing the Lord and recognising oneself through the Guru's grace.",
+   "evidence": [
+    "sg.88.J8JS",
+    "sg.88.CUPJ"
+   ],
+   "misunderstanding": "That outward devotional forms are condemned.",
+   "change": "A person asks what they actually know of the Lord, not what they are called.",
+   "lesson": "siree.JH5"
+  },
+  {
+   "id": "JH5.2",
+   "insight": "The devotee's practice is to keep restraining the running mind and bringing it home to the One, and to 'die while living' — the mind dead to craving while life goes on.",
+   "evidence": [
+    "sg.88.3HLH",
+    "sg.88.1FMA"
+   ],
+   "misunderstanding": "Reading 'jeevat marai' as self-harm, withdrawal from life or neglecting duties.",
+   "change": "A person keeps gently bringing attention home rather than letting it run, and loosens a craving while staying fully engaged with life.",
+   "lesson": "siree.JH5"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.UF8R",
+   "to": "sg.88.UF8R",
+   "role": "heading",
+   "lesson": "siree.JH5",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.J8JS",
+   "to": "sg.88.CUPJ",
+   "role": "support",
+   "lesson": "siree.JH5",
+   "why": "The devotee knows the Lord and recognises self by grace (JH5.1)."
+  },
+  {
+   "from": "sg.88.3HLH",
+   "to": "sg.88.1FMA",
+   "role": "focus",
+   "lesson": "siree.JH5",
+   "why": "Restraining the running mind and bringing it home; dying while alive and speaking Naam (JH5.2)."
+  },
+  {
+   "from": "sg.88.PCFC",
+   "to": "sg.88.HPPJ",
+   "role": "support",
+   "lesson": "siree.JH5",
+   "why": "Such a devotee is exalted and merges in Truth."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.JH5",
+   "origins": [
+    "siree.JH5"
+   ],
+   "focus": [
+    [
+     "sg.88.3HLH",
+     "sg.88.1FMA"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji defines the true devotee as one who keeps bringing the running mind back home to the One and 'dies while living' — letting craving die while still fully alive — rather than one who carries the label.",
+   "tension": "A mind that keeps running off to every worry and craving, and the temptation to rely on being seen as devout instead of tending it.",
+   "seeds": {
+    "child": "During Ardaas your mind runs to the football match, then your lunch, then what your friend said. You keep fetching it back to the words, like a puppy that keeps escaping the garden.",
+    "teen": "In a class debate you're introduced as 'the religious one'. Afterwards a classmate asks you sincerely what you have actually come to know of Waheguru, and you only have outward things to say.",
+    "young": "Each evening your thoughts sprint between rent, your sister's wedding and work deadlines. You've begun sitting ten minutes to bring them home to one Naam, and they keep escaping.",
+    "adult": "Retired as a headmaster, your mind still runs after recognition; at the gurdwara no one knows your title, and you notice how much you want them to."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "interpret",
+    "young": "act",
+    "adult": "let go"
+   },
+   "avoid": "Never read 'jeevat marai' as encouragement of self-harm, ascetic withdrawal or abandoning family and work; it is the mind dead to craving while living. Do not mock other traditions' devotees; the salok redefines the word. Wandering attention is normal, not failure.",
+   "distinctFrom": "Read with 8N8 (the next salok: the pretender who calls himself a devotee with deceit inside) — JH5 is the true devotee, 8N8 the false; and with 8ZJ (unreflective life as if dead) and pauri L10 (those who meditate on the Guru are fulfilled). 9ML also has self-recognition through Gurmat but centres practised truth; JH5 centres bringing the mind home."
+  }
+ ]
+}

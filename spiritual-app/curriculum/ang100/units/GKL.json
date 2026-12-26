@@ -1,0 +1,50 @@
+{
+  "group": "group.GKL",
+  "read": "Siree Raag, Mahalla 1, Ghar 4, shabad 32 in the Raag, by Guru Nanak Dev Ji. It follows shabad 31 (the fish and the river), whose third stanza prays ‘as much as You give, that much I eat; there is no other door’ and which closes in the acceptance of whatever Hukam pleases the One. This shabad opens with a question: what can the created being do by holding pride in the mind? The gift is in the Giver’s hands; as it pleases the Giver, it is given or not given. What happens by the created one’s say-so? Rahao: the One is Himself True, and truth pleases Him; the (spiritually) blind one is unripe, raw, utterly raw. Stanza 2: the One whose trees and plants are the adornment of the garden names each according to its nature (dhaat); love (bhaau) is the flower and the fruit is obtained as written; one sows and oneself eats. Readings differ on this stanza: Gurugranth Darpan hears inner inclination as the blossom and the fruit as what one’s own deeds have written; other translations hear the flower and fruit of love obtained by what the One has written. Both keep the sowing line as responsibility, not fatalism. Stanza 3: the wall is unbaked and the mason (raaj) within it raw; the intellect (mat) without virtue is unsalted and its taste insipid. Nanak: when the One brings it about, it comes right; without the Name there is no shabaash (approval in the Court). The wall and mason are read as the body and the soul, or as the life and the mind that builds it. The movement runs from the creature’s claim, through the rahao’s diagnosis (truth pleases the True One; the blind remain raw), to images of what we cultivate and of a raw builder who is set right only by the One and the Name. Shabad 33 follows with the lamp that cannot burn without oil. One lesson (siree.32) replaces the deferred 2.7.0 lessons siree.32 and siree.32.fruit, as the audit directed (combine): the entitlement dilemma carries the first half, and the second half (sowing turned inward, the unsalted mind, the raw wall set right by the One) is folded into the reads, decisions and recalls. The 2.7.0 phul/phal sound task and the Gurmukhi word lookups are dropped. Kept from the audit’s ‘worth preserving’: the payslip guard (‘you could raise a missing hour on a payslip without claiming that every gift is due’) in the young read, a matching agreed-wage guard in the adult read, and the adult pension recall; the misconception ‘Declaring that something is due makes the Giver grant it’ (now the unit mistake); the guard against using sowing to judge others’ suffering (adult Bittu item, child trip recall); and the unsalted image as a mind without virtue (teen formula rival).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+    "https://www.gurugranthdarpan.net/0025.html"
+  ],
+  "insights": [
+    {
+      "id": "GKL.1",
+      "insight": "What pride can a created being hold? Every gift is in the Giver’s hands, given or withheld as the Giver pleases; the creature’s demand or say-so does not decide it. A gift is never wages for a record, however long.",
+      "evidence": ["sg.25.XRC2", "sg.25.PU87", "sg.25.2G5L", "sg.25.LLVZ"],
+      "misunderstanding": "Declaring that something is due, or insisting hard enough on my record, makes the Giver grant it; and a refusal means my record was not counted.",
+      "change": "Notice the inner account that says ‘I’m owed’, drop the demand without dropping the work, and let a gift to someone else be theirs.",
+      "lesson": "siree.32"
+    },
+    {
+      "id": "GKL.2",
+      "insight": "Rahao: the One is True and truth pleases the One. One reading: what pleases the True One is truth in me, not leverage, a clever case or a pious cover. Without insight we remain unripe, which is a call to ripen, not a permanent verdict.",
+      "evidence": ["sg.25.UCLA", "sg.25.1CC3"],
+      "misunderstanding": "Being unripe is a verdict on my worth; or truthfulness means hiding the hurt behind a clever case, confetti or a pious ‘I don’t mind’.",
+      "change": "Say the hurt and the wish truthfully, ask instead of demanding, and admit the raw place without despair.",
+      "lesson": "siree.32"
+    },
+    {
+      "id": "GKL.3",
+      "insight": "Each tree is named for its nature; love is the flower and the fruit comes as written; one sows and oneself eats. Turned inward, the line is about what I cultivate in my own mind and life, and it is never a verdict on why someone else suffers or on what a refusal says about my past.",
+      "evidence": ["sg.25.F3LG", "sg.25.16ZT"],
+      "misunderstanding": "The sowing line explains other people’s misfortune (or bad weather, or a visa list), or proves that my own loss was earned by something I cannot remember.",
+      "change": "Apply ‘we eat what we sow’ to what I am growing now, and keep it off other people.",
+      "lesson": "siree.32"
+    },
+    {
+      "id": "GKL.4",
+      "insight": "The wall is unbaked and the mason within it raw; a mind without virtue is unsalted and flat. It comes right when the One sets it right, and without the Name there is no shabaash. Work on the raw place and look to the One to set it right, rather than adding hours to a ledger or giving up.",
+      "evidence": ["sg.25.KQBY", "sg.25.0Q9T", "sg.25.UADG", "sg.25.4M8U"],
+      "misunderstanding": "I can fix myself entirely alone by doing more of the same, or, since the One sets things right, nothing I do matters.",
+      "change": "Take the step that was actually missing, stop counting, and ask the One to set the raw place right.",
+      "lesson": "siree.32"
+    }
+  ],
+  "lines": [
+    {"from": "sg.25.28KL", "to": "sg.25.28KL", "role": "heading", "lesson": "siree.32", "why": "Siree Raag, Mahalla 1, Ghar 4 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.25.XRC2", "to": "sg.25.1CC3", "role": "focus", "lesson": "siree.32", "why": "The opening question (what pride can a created being take; the gift in the Giver’s hand, given or not; what does the creature’s say-so decide) and the rahao (the True One loves truth; the blind are unripe). Every read quotes it, and it carries the child peas and bed thoughts, the teen place and bonus items, the young draft and plan items and the adult alarm, wife and pension items."},
+    {"from": "sg.25.72AM", "to": "sg.25.SDN5", "role": "context", "lesson": "siree.32", "why": "The trees and plants of the One who adorns them, each named for its nature. Paraphrased in the teen, young and adult reads as the frame for the sowing line; no decision rests on it."},
+    {"from": "sg.25.F3LG", "to": "sg.25.16ZT", "role": "focus", "lesson": "siree.32", "why": "Love as flower, fruit as written, one sows and oneself eats. The adult Bittu item turns the line inward against its use as a curse on a neighbour or as self-blame for a refusal, the teen place key applies it to what eleven drafts grew, and the child trip recall keeps it off a classmate and the weather. Readings of ‘fruit as written’ are named as differing in the adult read."},
+    {"from": "sg.25.KQBY", "to": "sg.25.4M8U", "role": "focus", "lesson": "siree.32", "why": "The raw wall and mason, the unsalted mind, the One who sets it right and no shabaash without the Name. The child read ties shabaash to the scene; the young read gives ‘one reading’ of the wall, and its example, plan and take lines work on the raw place while asking Waheguru to set it right; the teen formula rival uses the unsalted image for writing to please."}
+  ],
+  "gaps": []
+}

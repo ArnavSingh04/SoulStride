@@ -1,0 +1,133 @@
+{
+  "group": "group.LN4",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5 (shabad 29, 99). Stanza 1: honour the Guru, the Transcendent, with love of mind and body; the True Guru gives life and supports everyone; to practise (kamaavane) the True Guru’s words is true reflection; without being steeped in the holy company, attachment to Maya is all ash. The rahao: my friend, cherish the Name of Hari; in the holy company it settles in the mind and one’s labour (ghaal) is fulfilled. Stanzas 2 and 3 are a hymn to the Guru: mighty, boundless, pure, beyond the senses, without equal, the Creator and Doer, beyond whom nothing lies; the Guru is the pilgrimage, the wish-fulfilling tree, the giver of the Name who carries the world across; the Guru’s glory cannot be told. Stanza 4: every fruit the heart desires is with the True Guru; by what is written one receives the capital of the true Name; coming to the Guru’s refuge there is no more destruction; Nanak prays never to forget, for life, body and breath are Yours.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=52",
+    "https://www.gurugranthdarpan.net/0052.html"
+  ],
+  "insights": [
+    {
+      "id": "LN4.1",
+      "insight": "True reflection is practice: to live out (kamaavana) the Guru’s words; without the holy company’s colour, attachment ends as ash.",
+      "evidence": [
+        "sg.52.JYGW",
+        "sg.52.1GT6"
+      ],
+      "misunderstanding": "That understanding or quoting Gurbani is the same as living it.",
+      "change": "A person who knows the words can pick one teaching and practise it in a real relationship today.",
+      "lesson": "siree.LN4"
+    },
+    {
+      "id": "LN4.2",
+      "insight": "The rahao locates where the Name takes root: in the holy company, where one’s labour is brought to fulfilment rather than ground out alone.",
+      "evidence": [
+        "sg.52.2JLV",
+        "sg.52.2HP2"
+      ],
+      "misunderstanding": "That sangat is only a social gathering, or that solitary practice is worthless.",
+      "change": "A person struggling alone can join others in remembrance and let the effort be carried.",
+      "lesson": "siree.LN4"
+    },
+    {
+      "id": "LN4.3",
+      "insight": "The Guru is praised as beyond measure, the pilgrimage and the wish-fulfilling tree, the giver of the Name; the glory cannot be told.",
+      "evidence": [
+        "sg.52.2CY0",
+        "sg.52.H5BE",
+        "sg.52.RSUL",
+        "sg.52.697A",
+        "sg.52.S02M",
+        "sg.52.344J",
+        "sg.52.KCDG",
+        "sg.52.MXBS"
+      ],
+      "misunderstanding": "That this is a list of magical powers to petition for worldly wishes.",
+      "change": "A person can let wonder at the Guru’s greatness deepen trust rather than bargaining.",
+      "lesson": "siree.LN4"
+    },
+    {
+      "id": "LN4.4",
+      "insight": "The close is a prayer never to forget, because life, body and breath belong to the One.",
+      "evidence": [
+        "sg.52.NTEV",
+        "sg.52.8YTX",
+        "sg.52.JAAQ",
+        "sg.52.LGKB"
+      ],
+      "misunderstanding": "That “fruits the heart desires” promises whatever we want.",
+      "change": "A person can turn desire into the prayer not to forget.",
+      "lesson": "siree.LN4"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.52.ZT8X",
+      "to": "sg.52.ZT8X",
+      "role": "heading",
+      "lesson": "siree.LN4",
+      "why": "Raag and Mahalla 5 heading."
+    },
+    {
+      "from": "sg.52.5V3J",
+      "to": "sg.52.N3D5",
+      "role": "support",
+      "lesson": "siree.LN4",
+      "why": "Honour the Guru with love; the Guru gives life and support: the ground of the practice."
+    },
+    {
+      "from": "sg.52.JYGW",
+      "to": "sg.52.2HP2",
+      "role": "focus",
+      "lesson": "siree.LN4",
+      "why": "Practising the Guru’s words is true reflection; without sangat attachment is ash; rahao: cherish the Name, which settles in sangat and fulfils one’s labour."
+    },
+    {
+      "from": "sg.52.2CY0",
+      "to": "sg.52.MXBS",
+      "role": "context",
+      "lesson": "siree.LN4",
+      "why": "Two stanzas of praise of the Guru’s greatness; read in place as wonder, not as separate instructions."
+    },
+    {
+      "from": "sg.52.NTEV",
+      "to": "sg.52.JAAQ",
+      "role": "support",
+      "lesson": "siree.LN4",
+      "why": "Every desired fruit is with the Guru; the capital of the Name; no destruction in the refuge: read carefully as the Name, not worldly wishes."
+    },
+    {
+      "from": "sg.52.LGKB",
+      "to": "sg.52.LGKB",
+      "role": "support",
+      "lesson": "siree.LN4",
+      "why": "Prayer never to forget, for life, body and breath are Yours: the humble close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.LN4",
+      "origins": [
+        "siree.LN4"
+      ],
+      "focus": [
+        [
+          "sg.52.JYGW",
+          "sg.52.1GT6",
+          "sg.52.2JLV",
+          "sg.52.2HP2"
+        ]
+      ],
+      "teaching": "Treat the Guru’s words as something to practise, and practise them among others in sangat, where the Name settles and effort is fulfilled.",
+      "tension": "Knowing Gurbani well while struggling alone to live it, and preferring private effort to the humility of company.",
+      "seeds": {
+        "child": "You can recite the line about speaking sweetly and got a sticker for it, but you just shouted at your brother for touching your Lego. You can go back and say it differently. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "You keep setting a 5 a.m. alarm to do Nitnem alone and keep sleeping through it. A friend asks you to come to the Sunday morning youth simran circle instead. [Decision: what to do. Protagonist: a teenage girl.]",
+        "young": "You read Gurbani translations every night and post thoughtful threads about them. You still have not visited the friend in rehab whom you promised to see every week. [Decision: what to put first. Protagonist: a young man.]",
+        "adult": "Since moving cities for work you have kept your practice going alone and it feels dry. A colleague mentions a Thursday evening Sukhmani Sahib group, which means leaving the office on time. [Decision: what to put first. Protagonist: a woman.]"
+      },
+      "avoid": "Do not dismiss solitary practice or study; the point is practice and company. Do not read the Guru as a wish-fulfilling machine for worldly desires. Keep the long praise contemplative rather than turning each epithet into a rule.",
+      "distinctFrom": "26Z is gratitude for the gift and following those with the Name; 6CH is remembrance with every breath and bite. LN4 is kamaavana, living the words, and sangat as the place where the labour of remembrance bears fruit."
+    }
+  ]
+}

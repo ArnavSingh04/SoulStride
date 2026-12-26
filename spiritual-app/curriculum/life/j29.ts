@@ -3,215 +3,257 @@ import {story,type Unit} from './author';
 export const j29:Unit={
   id:'japji.29',origins:['japji.29'],topic:'giving',
   focus:[['jp.295','jp.296','jp.297','jp.298','jp.299']],
-  movement:'After the bowl and other images of a yogi in Pauri 28 comes a meal. Compassion serves spiritual wisdom. Sacred sound resounds in every heart. There is one Master of all, another taste in extraordinary powers, and an account that includes meeting and parting. The bow to the enduring One continues across the Ang. The same close returns in Pauris 30 and 31.',
-  insight:'If compassion serves wisdom, the heart in front of me matters as much as the words I am eager to share. The sound in every heart calls into question any ranking based on extraordinary experiences.',
-  tension:'I have words from Japji for this very moment. What if the person beside me has had enough of hearing them?',
-  mistake:['If I know more, the kindest thing is always to tell you all of it now.','मुझे ज़्यादा पता है तो भलाई इसी में है कि अभी तुम्हें सब बता दूँ।','ਮੈਨੂੰ ਵੱਧ ਪਤਾ ਏ ਤਾਂ ਭਲਾਈ ਇਸੇ ਵਿਚ ਏ ਕਿ ਹੁਣੇ ਤੈਨੂੰ ਸਾਰਾ ਕੁਝ ਦੱਸ ਦਿਆਂ।'],
-  change:'Find out what would help the other person receive the teaching. Be willing to wait, speak plainly or share more. Let a report of an experience stand without treating it as spiritual authority.',
-  later:'A quiet child, a correction at rehearsal, a proposed exclusion and a farewell test the impulse to decide how much wisdom another person can receive.',
-  caution:'Do not turn Naad into an audible test or offer techniques for obtaining special experiences. The pairing in jp.297 admits readings about union and separation with the One as well as connections in life. An arrival and a departure illustrate the pairing. We cannot pronounce on another person’s account or explain why they had to part.',
+  movement:'After the earrings, bowl, ashes and staff of Pauri 28, Guru Nanak Dev Ji turns to the meal the yogis share. Wisdom is the food and compassion is the one who serves it. The sacred sound rings in every heart. The Master of all holds everyone, and the lure of miraculous powers is a taste of another kind. Meeting and parting, these two, keep the world’s work moving, and each one’s portion comes by the account. The Pauri closes with the bow to the One, unstained and without beginning, the same through every age, the close it shares with Pauris 28, 30 and 31.',
+  insight:'Compassion decides how wisdom is served: how much, when, in what shape and to whom. It can serve that way because the sound already rings in every heart, so the person in front of me is not an empty plate waiting for my store, and no talk, correction, experience or explanation of mine is the measure of their heart. The same compassion lets meeting and parting both be real without turning the line into a reason handed to someone who is grieving.',
+  tension:'A girl who has learnt a five-part talk on seva and a hungry little sister who wants a few words, a boy asked to check a friend’s picture book that says the sacred sound lives in a few special hearts, a young woman asked to welcome newcomers after a moment in kirtan that her friend has never had, and a man who arrives at a station just as his nephew leaves, with a Japji line ready for his sister: each holds something true and has to decide how to serve it.',
+  mistake:['What I know or felt is what you need, served my way: all of it now, my experience as your yardstick, or a reason for the parting you grieve, as if your heart held nothing yet.','जो मुझे पता है या मैंने महसूस किया, वही तुम्हें चाहिए, और मेरे ढंग से परोसा हुआ: सब कुछ अभी, मेरा अनुभव तुम्हारा पैमाना, या उस बिछड़ने की वजह जिसका तुम्हें दुख है, जैसे तुम्हारे दिल में अभी कुछ है ही नहीं।','ਜੋ ਮੈਨੂੰ ਪਤਾ ਏ ਜਾਂ ਮੈਂ ਮਹਿਸੂਸ ਕੀਤਾ, ਓਹੀ ਤੈਨੂੰ ਚਾਹੀਦਾ ਏ, ਤੇ ਮੇਰੇ ਢੰਗ ਨਾਲ ਵਰਤਾਇਆ: ਸਾਰਾ ਕੁਝ ਹੁਣੇ, ਮੇਰਾ ਤਜਰਬਾ ਤੇਰਾ ਪੈਮਾਨਾ, ਜਾਂ ਉਸ ਵਿਛੋੜੇ ਦੀ ਵਜ੍ਹਾ ਜਿਹਦਾ ਤੈਨੂੰ ਦੁੱਖ ਏ, ਜਿਵੇਂ ਤੇਰੇ ਦਿਲ ਵਿਚ ਅਜੇ ਕੁਝ ਹੈ ਈ ਨਹੀਂ।'],
+  change:'Notice what the person in front of me has asked for and can take in: a spoonful, a second helping, a plain word, company before words. Serve what I know in their shape rather than mine, without holding back what they ask for. Share an experience as mine, never as anyone’s yardstick. Let meeting and parting both stand without offering anyone a reason for their parting.',
+  later:'A classmate of another faith asking what happens at the gurdwara, a teammate who jokes that he isn’t wired for anything spiritual, a langar coordinator who wants to sideline a volunteer for talking about her vision, and a foster carer in tears because the boy she prayed would go home is going, test the same serving in new places.',
+  caution:'Do not turn Naad into an audible test or a reward, or offer techniques for obtaining special experiences. Commentators read the naad line differently: as a statement that the sound rings in every heart, as part of the counsel (let the sound in every heart be the yogi’s horn at the meal), or (Darpan) as what follows when wisdom is the meal and compassion serves it. Each reading points to every heart, not a few. Ridh sidh are miraculous powers. Reporting an experience is not a claim to them, and no story pronounces on anyone’s inner life. Sanjog and vijog admit readings about union and separation with the One as well as meetings and partings in life. Lekhe aavahi bhaag is not a verdict to pass on another person’s loss, and no story explains why anyone had to go. Compassion serving wisdom is not permission to withhold it: every stage shares the teaching when it is asked for.',
   stories:{
     child:story(`
 # Just a little, please
-scene “Just a little, please.” At langar your cousin Anu holds out her plate. The woman serving rice stops halfway through a spoonful. Then Anu asks you, “What’s seva? Just a few words. I’m hungry.” You’ve just learnt a whole talk about seva for school.
-read Guru Nanak Dev Ji asks us to imagine a meal. The food is wisdom about Waheguru. Who serves it? Compassion. Think how the woman noticed just how much Anu wanted. Then we hear of Naad, a sacred sound in every heart. Anu’s too.
-? rice | Anu points at the woman. “Is that seva?” | What could you serve Anu in words right now?
-+ little | “Yes. She’s helping us with love. Enjoy your rice.” | A few words help her see what seva looks like. Now she can eat.
-- talk | “Yes. Listen while you eat. I’ll give you my whole talk.” | You’ve got so much to share. Anu asked for just a little this time.
-? more | After lunch Anu asks, “Can I hear your talk now?” | What could you say as you remember that spoon?
-- enough | “You know what seva is now. Let’s leave it there.” | The first little bit helped. Did you notice she’s asking for another helping?
-+ go | “Yes! Want to hear how we can help too?” | Compassion can serve a little or a lot. Anu gets to tell you when she’s ready.
-take I noticed when the spoon stopped. I can do that with my words too.
-today Who’s good at noticing when you’ve got a question?
-@ quiet | At kirtan your little brother stays quiet. A friend whispers, “Let’s teach him to sing so Naad can reach him too.” | What do you remember about your brother’s heart?
-+ his | “Let’s ask if he wants to. Naad’s in his heart already.” | Every heart includes the little one sitting quietly beside you.
-- soon | “Good idea. Then his heart can have that sound like ours.” | He may sing one day. Would he have to wait till then to be part of “every heart”?
+scene “Just a little, please.” At langar your little sister Anu holds out her plate. The sevadar serving rice stops halfway through a spoonful. Then Anu tugs your sleeve. “What’s seva? Just a few words. I’m hungry.” You learnt a whole talk on seva for school assembly. It has five parts, and you know every one.
+? first | Anu is waiting, plate in hand. | What do you give her in words right now?
+- talk | “Eat, and I’ll tell you my whole talk. It’s got five parts, and it’s really good.” | You want to give her your very best. But she asked for a few words, and she’s hungry. The talk can wait until she wants it.
++ spoon | Point at the sevadar’s spoon. “That’s seva. Helping people, with love.” | A few words, and something she can see. Now she can eat, and ask for more when she wants it.
+- later | “You’re too little to get it yet. I’ll explain when you’re older.” | You want her to understand it properly one day. But she asked now, and a few words can fit a small heart today.
+read Guru Nanak Dev Ji asks us to imagine a meal. The food is wisdom about Waheguru. Who serves it? Compassion, the kindness that notices what someone needs. Then Guru Ji says a sacred sound, Naad, rings in every heart. That means Anu’s heart too, however small she is. One Master holds everyone, big and small.
+? more | After lunch Anu licks her spoon. “Now can I hear your talk? All five parts?” | What do you do?
+- enough | Tell her she knows enough now. Little bits are best. | You remember the spoon that stopped halfway. But now she’s asking for a second helping. The point is noticing what she wants, not always giving a little.
+- plates | Take her to help stack plates instead. Seva is doing, not talking. | Doing seva together is a lovely idea, and you could do it afterwards. But she asked for your words, and she’s hungry for them now.
++ all | Tell her the whole talk, and stop whenever she has a question. | Compassion can serve a little or a lot. This time she’s asked for all of it, so you serve it her way, with room for her questions.
+take I watched the spoon stop. I can serve my words like that: a little or a lot, to anyone who asks.
+today Next time someone asks you something, notice how much they want before you answer.
+@ hall | In class, Zaid hears you went to the gurdwara. “What do you do there?” The girl next to you whispers, “Don’t bother. He’s not Sikh. He won’t get it.” | What do you do?
+- all | Tell him everything: kirtan, langar, the Gurus and all five parts of your seva talk. | You know so much, and you want him to get the full picture. But he asked one question. A whole talk could bury it.
++ one | Tell him one thing he might like: at langar everyone sits on the floor and eats together. | One small helping, served his way. If he wants more, he can ask. The sacred sound is in his heart too.
+- skip | Say, “It’s a bit hard to explain,” and go back to your work, like she says. | It really is hard to explain, and you don’t want to get it wrong. But her reason was that his heart can’t understand. Guru Nanak Dev Ji spoke of every heart.
     `,`
 # बस थोड़ा सा
-scene “बस थोड़ा सा देना।” लंगर में मौसी की बेटी अनु ने थाली आगे की। चावल परोसने वाली आंटी ने आधा चम्मच डालते ही हाथ रोक लिया। फिर अनु ने तुमसे पूछा, “सेवा क्या है? बस थोड़ा सा बताओ। भूख लगी है।” तुमने तो स्कूल के लिए सेवा पर पूरा भाषण याद किया है।
-read गुरु नानक देव जी एक ऐसे भोजन की तस्वीर दिखाते हैं जिसमें वाहेगुरु के बारे में मिला ज्ञान ही खाना है। कौन परोसता है? दया। जैसे आंटी ने देखा कि अनु को कितना चाहिए। फिर नाद की बात आती है। ये पवित्र धुन हर दिल में गूँजती है। अनु के भी।
-? rice | अनु ने आंटी की तरफ़ इशारा किया। “ये सेवा है?” | अभी अनु को बातों में क्या परोसोगे?
-+ little | “हाँ। वो प्यार से हमारी मदद कर रही हैं। मज़े से चावल खाओ।” | थोड़े से बोलों से उसे दिख गया कि सेवा कैसी होती है। अब वो खाना खा सकती है।
-- talk | “हाँ। तुम खाते-खाते सुनो। मैं अपना पूरा भाषण सुना देता हूँ।” | तुम्हारे पास बताने को कितना कुछ है। इस बार अनु ने थोड़ा सा ही माँगा था।
-? more | खाने के बाद अनु ने पूछा, “अब अपना भाषण सुनाओगे?” | वो चम्मच याद करके क्या कहोगे?
-- enough | “सेवा क्या है ये तो अब तुम्हें पता है। इतना ही काफ़ी है।” | थोड़ी सी बात उसके काम आई। देखा, अब वो और माँग रही है?
-+ go | “हाँ! सुनोगी कि हम भी कैसे मदद कर सकते हैं?” | दया थोड़ा भी परोस सकती है और ज़्यादा भी। अनु बता सकती है कि वो कब तैयार है।
-take मैंने देखा कि चम्मच कब रुका। बात करते हुए मैं भी ऐसे रुक सकता हूँ।
-today कौन जल्दी समझ जाता है कि तुम्हें कुछ पूछना है?
-@ quiet | कीर्तन में तुम्हारा छोटा भाई चुप बैठा है। सहेली कहती है, “उसे गाना सिखाएँ ताकि नाद उसके दिल तक भी पहुँचे।” | भाई के दिल के बारे में क्या याद आता है?
-+ his | “पूछें, उसका भी मन है क्या? नाद तो उसके दिल में पहले से है।” | हर दिल में उस नन्हे का दिल भी है जो तुम्हारे पास चुप बैठा है।
-- soon | “अच्छा सोचा। फिर हमारे दिल की तरह उसके दिल में भी नाद गूँजेगा।” | वो किसी दिन गाएगा भी। “हर दिल” में शामिल होने के लिए क्या तब तक इंतज़ार करना पड़ेगा?
+scene “बस थोड़ा सा देना।” लंगर में तुम्हारी छोटी बहन अनु ने थाली आगे की। चावल परोस रहीं सेवादार आंटी ने आधे चम्मच पर ही हाथ रोक लिया। फिर अनु ने तुम्हारी बाँह खींची। “सेवा क्या होती है? बस थोड़ा सा बताओ। भूख लगी है।” तुमने स्कूल की सभा के लिए सेवा पर पूरा भाषण याद किया है। उसके पाँच हिस्से हैं, और तुम्हें हर एक याद है।
+? first | अनु थाली पकड़े इंतज़ार कर रही है। | अभी उसे बातों में क्या परोसोगी?
+- talk | “तुम खाओ, मैं अपना पूरा भाषण सुनाती हूँ। पाँच हिस्से हैं, और बहुत अच्छा है।” | तुम उसे अपना सबसे अच्छा देना चाहती हो। पर उसने थोड़ी सी बात माँगी थी, और उसे भूख लगी है। भाषण तब तक रुक सकता है जब तक वो ख़ुद न माँगे।
++ spoon | आंटी के चम्मच की तरफ़ इशारा करो। “ये सेवा है। प्यार से लोगों की मदद।” | थोड़े से बोल, और साथ में कुछ जो वो देख सके। अब वो खा सकती है, और जब चाहे और पूछ सकती है।
+- later | “तुम अभी छोटी हो, समझ नहीं पाओगी। बड़ी हो जाओ, तब बताऊँगी।” | तुम चाहती हो कि एक दिन वो इसे ठीक से समझे। पर उसने अभी पूछा है, और थोड़े से बोल छोटे से दिल में भी समा सकते हैं।
+read गुरु नानक देव जी एक भोजन की तस्वीर दिखाते हैं। उसमें खाना है वाहेगुरु के बारे में ज्ञान। परोसता कौन है? दया, यानी वो प्यार जो देख लेता है कि किसे क्या चाहिए। फिर गुरु जी कहते हैं कि नाद, एक पवित्र धुन, हर दिल में गूँजती है। यानी अनु के दिल में भी, चाहे वो कितनी भी छोटी हो। एक ही मालिक सबको थामे हुए है, छोटे-बड़े सबको।
+? more | खाने के बाद अनु चम्मच चाटते हुए बोली, “अब अपना भाषण सुनाओगी? पाँचों हिस्से?” | तुम क्या करोगी?
+- enough | उसे कहो कि अब उसे काफ़ी पता है। थोड़ा-थोड़ा ही अच्छा होता है। | तुम्हें वो चम्मच याद है जो आधे पर रुक गया था। पर अब वो दूसरी बार माँग रही है। असली बात ये देखना है कि उसे क्या चाहिए, हर बार कम देना नहीं।
+- plates | बातें छोड़ो, उसे थालियाँ समेटने में साथ ले चलो। सेवा तो करने से होती है। | साथ मिलकर सेवा करना बहुत अच्छा ख़याल है, बाद में ज़रूर करना। पर उसने तुम्हारी बात सुनने को कहा है, और अभी उसे उसी की भूख है।
++ all | उसे पूरा भाषण सुनाओ, और जब भी वो कुछ पूछना चाहे, रुक जाओ। | दया थोड़ा भी परोस सकती है और ज़्यादा भी। इस बार उसने सब माँगा है, तो तुम उसके ढंग से परोसती हो, उसके सवालों के लिए जगह रखकर।
+take मैंने देखा कि चम्मच कब रुका। मैं भी अपनी बातें ऐसे ही परोस सकती हूँ: थोड़ी या ज़्यादा, जो भी पूछे उसे।
+today अगली बार कोई तुमसे कुछ पूछे, तो जवाब देने से पहले देखना कि उसे कितना चाहिए।
+@ hall | क्लास में ज़ैद ने सुना कि तुम गुरुद्वारे गई थीं। “वहाँ क्या करते हो?” बगल वाली लड़की फुसफुसाई, “रहने दो। वो सिख नहीं है। उसे समझ नहीं आएगा।” | तुम क्या करोगी?
+- all | उसे सब कुछ बता दो: कीर्तन, लंगर, गुरु साहिबान, और अपने सेवा वाले भाषण के पाँचों हिस्से। | तुम्हें इतना कुछ पता है, और तुम चाहती हो कि उसे पूरी तस्वीर मिले। पर उसने एक ही सवाल पूछा था। पूरा भाषण उस सवाल को दबा सकता है।
++ one | उसे एक बात बताओ जो उसे अच्छी लगे: वहाँ सब ज़मीन पर बैठकर साथ खाते हैं। | एक छोटी सी कटोरी, उसके हिसाब से। और चाहिए तो वो पूछ सकता है। पवित्र धुन उसके दिल में भी है।
+- skip | कहो, “ये समझाना थोड़ा मुश्किल है,” और बगल वाली की बात मानकर अपने काम में लग जाओ। | सच में समझाना मुश्किल लगता है, और ग़लत बोलने का डर भी है। पर उस लड़की की वजह ये थी कि उसका दिल समझ ही नहीं सकता। गुरु नानक देव जी ने हर दिल की बात कही थी।
     `,`
 # ਬੱਸ ਥੋੜ੍ਹੇ ਜਿਹੇ
-scene “ਬੱਸ ਥੋੜ੍ਹੇ ਜਿਹੇ ਦਿਓ।” ਲੰਗਰ ਵਿਚ ਮਾਸੀ ਦੀ ਧੀ ਅਨੂ ਨੇ ਥਾਲੀ ਅੱਗੇ ਕੀਤੀ। ਆਂਟੀ ਜੀ ਨੇ ਚੌਲ ਵਰਤਾਉਂਦਿਆਂ ਅੱਧਾ ਚਮਚਾ ਪਾ ਕੇ ਈ ਹੱਥ ਰੋਕ ਲਿਆ। ਫੇਰ ਅਨੂ ਨੇ ਤੈਨੂੰ ਪੁੱਛਿਆ, “ਸੇਵਾ ਕੀ ਏ? ਬੱਸ ਥੋੜ੍ਹਾ ਜਿਹਾ ਦੱਸੀਂ। ਭੁੱਖ ਲੱਗੀ ਏ।” ਤੂੰ ਤਾਂ ਸਕੂਲ ਲਈ ਸੇਵਾ ਉੱਤੇ ਸਾਰਾ ਭਾਸ਼ਣ ਚੇਤੇ ਕੀਤਾ ਹੋਇਆ ਏ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਜਿਹੇ ਭੋਜਨ ਦੀ ਤਸਵੀਰ ਵਿਖਾਉਂਦੇ ਨੇ ਜਿੱਥੇ ਵਾਹਿਗੁਰੂ ਬਾਰੇ ਮਿਲਿਆ ਗਿਆਨ ਈ ਖਾਣਾ ਏ। ਵਰਤਾਉਂਦਾ ਕੌਣ ਏ? ਦਇਆ। ਜਿਵੇਂ ਆਂਟੀ ਜੀ ਨੇ ਵੇਖਿਆ ਕਿ ਅਨੂ ਨੂੰ ਕਿੰਨਾ ਚਾਹੀਦਾ ਏ। ਫੇਰ ਨਾਦ ਦੀ ਗੱਲ ਆਉਂਦੀ ਏ। ਇਹ ਪਵਿੱਤਰ ਧੁਨ ਹਰ ਦਿਲ ਵਿਚ ਵੱਜਦੀ ਏ। ਅਨੂ ਦੇ ਵੀ।
-? rice | ਅਨੂ ਨੇ ਆਂਟੀ ਵੱਲ ਇਸ਼ਾਰਾ ਕੀਤਾ। “ਇਹ ਸੇਵਾ ਏ?” | ਹੁਣ ਅਨੂ ਨੂੰ ਗੱਲਾਂ ਵਿਚ ਕੀ ਵਰਤਾਏਂਗਾ?
-+ little | “ਹਾਂ। ਉਹ ਪਿਆਰ ਨਾਲ ਸਾਡੀ ਮਦਦ ਕਰ ਰਹੇ ਨੇ। ਸੁਆਦ ਨਾਲ ਚੌਲ ਖਾ।” | ਥੋੜ੍ਹੇ ਜਿਹੇ ਬੋਲਾਂ ਨਾਲ ਉਹਨੂੰ ਦਿੱਸ ਗਿਆ ਕਿ ਸੇਵਾ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਏ। ਹੁਣ ਉਹ ਰੋਟੀ ਖਾ ਸਕਦੀ ਏ।
-- talk | “ਹਾਂ। ਤੂੰ ਖਾਂਦੀ ਖਾਂਦੀ ਸੁਣ। ਮੈਂ ਆਪਣਾ ਸਾਰਾ ਭਾਸ਼ਣ ਸੁਣਾ ਦਿੰਨਾਂ।” | ਤੇਰੇ ਕੋਲ ਦੱਸਣ ਨੂੰ ਕਿੰਨਾ ਕੁਝ ਏ। ਐਤਕੀਂ ਅਨੂ ਨੇ ਥੋੜ੍ਹਾ ਜਿਹਾ ਈ ਮੰਗਿਆ ਸੀ।
-? more | ਰੋਟੀ ਖਾ ਕੇ ਅਨੂ ਨੇ ਪੁੱਛਿਆ, “ਹੁਣ ਆਪਣਾ ਭਾਸ਼ਣ ਸੁਣਾਏਂਗਾ?” | ਉਹ ਚਮਚਾ ਚੇਤੇ ਕਰ ਕੇ ਕੀ ਆਖੇਂਗਾ?
-- enough | “ਸੇਵਾ ਕੀ ਏ ਇਹ ਤਾਂ ਹੁਣ ਤੈਨੂੰ ਪਤਾ ਏ। ਐਨਾ ਈ ਬਥੇਰਾ ਏ।” | ਥੋੜ੍ਹੀ ਜਿਹੀ ਗੱਲ ਉਹਦੇ ਕੰਮ ਆਈ। ਵੇਖਿਆ, ਹੁਣ ਉਹ ਹੋਰ ਮੰਗ ਰਹੀ ਏ?
-+ go | “ਹਾਂ! ਸੁਣੇਂਗੀ ਕਿ ਆਪਾਂ ਵੀ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦੇ ਆਂ?” | ਦਇਆ ਥੋੜ੍ਹਾ ਵੀ ਵਰਤਾ ਸਕਦੀ ਏ ਤੇ ਬਹੁਤਾ ਵੀ। ਅਨੂ ਦੱਸ ਸਕਦੀ ਏ ਕਿ ਉਹ ਕਦੋਂ ਤਿਆਰ ਏ।
-take ਮੈਂ ਵੇਖਿਆ ਕਿ ਚਮਚਾ ਕਦੋਂ ਰੁਕਿਆ। ਗੱਲ ਕਰਦਿਆਂ ਮੈਂ ਵੀ ਇੰਜ ਰੁਕ ਸਕਦਾਂ।
-today ਕੀਹਨੂੰ ਛੇਤੀ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਤੂੰ ਕੁਝ ਪੁੱਛਣਾ ਏ?
-@ quiet | ਕੀਰਤਨ ਵਿਚ ਤੇਰਾ ਨਿੱਕਾ ਵੀਰ ਚੁੱਪ ਬੈਠਾ ਏ। ਸਹੇਲੀ ਆਖਦੀ ਏ, “ਉਹਨੂੰ ਗਾਉਣਾ ਸਿਖਾਈਏ ਤਾਂ ਜੋ ਨਾਦ ਉਹਦੇ ਦਿਲ ਤਕ ਵੀ ਪਹੁੰਚੇ।” | ਵੀਰ ਦੇ ਦਿਲ ਬਾਰੇ ਕੀ ਚੇਤੇ ਆਉਂਦਾ ਏ?
-+ his | “ਪੁੱਛੀਏ, ਉਹਦਾ ਵੀ ਜੀਅ ਕਰਦਾ ਏ? ਨਾਦ ਤਾਂ ਉਹਦੇ ਦਿਲ ਵਿਚ ਪਹਿਲਾਂ ਈ ਏ।” | ਹਰ ਦਿਲ ਵਿਚ ਉਸ ਨਿੱਕੇ ਦਾ ਦਿਲ ਵੀ ਆਉਂਦਾ ਏ ਜਿਹੜਾ ਤੇਰੇ ਕੋਲ ਚੁੱਪ ਬੈਠਾ ਏ।
-- soon | “ਚੰਗਾ ਸੋਚਿਆ। ਫੇਰ ਸਾਡੇ ਦਿਲਾਂ ਵਾਂਗ ਉਹਦੇ ਦਿਲ ਵਿਚ ਵੀ ਨਾਦ ਵੱਜੂ।” | ਉਹ ਕਿਸੇ ਦਿਨ ਗਾਊ ਵੀ। “ਹਰ ਦਿਲ” ਵਿਚ ਆਉਣ ਲਈ ਕੀ ਓਦੋਂ ਤਕ ਉਡੀਕਣਾ ਪਊ?
+scene “ਬੱਸ ਥੋੜ੍ਹੇ ਜਿਹੇ ਪਾਇਓ।” ਲੰਗਰ ਵਿਚ ਤੇਰੀ ਨਿੱਕੀ ਭੈਣ ਅਨੂ ਨੇ ਥਾਲੀ ਅੱਗੇ ਕੀਤੀ। ਚੌਲ ਵਰਤਾਉਂਦਿਆਂ ਸੇਵਾਦਾਰ ਆਂਟੀ ਜੀ ਨੇ ਅੱਧਾ ਚਮਚਾ ਪਾ ਕੇ ਈ ਹੱਥ ਰੋਕ ਲਿਆ। ਫੇਰ ਅਨੂ ਨੇ ਤੇਰੀ ਬਾਂਹ ਖਿੱਚੀ। “ਸੇਵਾ ਕੀ ਹੁੰਦੀ ਏ? ਬੱਸ ਥੋੜ੍ਹਾ ਜਿਹਾ ਦੱਸ। ਭੁੱਖ ਲੱਗੀ ਏ।” ਤੂੰ ਸਕੂਲ ਦੀ ਸਭਾ ਲਈ ਸੇਵਾ ਉੱਤੇ ਸਾਰਾ ਭਾਸ਼ਣ ਚੇਤੇ ਕੀਤਾ ਹੋਇਆ ਏ। ਉਹਦੇ ਪੰਜ ਹਿੱਸੇ ਨੇ, ਤੇ ਤੈਨੂੰ ਹਰ ਇਕ ਯਾਦ ਏ।
+? first | ਅਨੂ ਥਾਲੀ ਫੜੀ ਉਡੀਕ ਰਹੀ ਏ। | ਹੁਣੇ ਉਹਨੂੰ ਗੱਲਾਂ ਵਿਚ ਕੀ ਵਰਤਾਏਂਗੀ?
+- talk | “ਤੂੰ ਖਾ, ਮੈਂ ਆਪਣਾ ਸਾਰਾ ਭਾਸ਼ਣ ਸੁਣਾਉਂਦੀ ਹਾਂ। ਪੰਜ ਹਿੱਸੇ ਨੇ, ਤੇ ਬੜਾ ਸੋਹਣਾ ਏ।” | ਤੂੰ ਉਹਨੂੰ ਆਪਣਾ ਸਭ ਤੋਂ ਵਧੀਆ ਦੇਣਾ ਚਾਹੁੰਦੀ ਏਂ। ਪਰ ਉਹਨੇ ਥੋੜ੍ਹੀ ਜਿਹੀ ਗੱਲ ਮੰਗੀ ਸੀ, ਤੇ ਉਹਨੂੰ ਭੁੱਖ ਲੱਗੀ ਏ। ਭਾਸ਼ਣ ਓਦੋਂ ਤਕ ਉਡੀਕ ਸਕਦਾ ਏ ਜਦੋਂ ਤਕ ਉਹ ਆਪ ਨਾ ਮੰਗੇ।
++ spoon | ਆਂਟੀ ਜੀ ਦੇ ਚਮਚੇ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ। “ਇਹ ਸੇਵਾ ਏ। ਪਿਆਰ ਨਾਲ ਲੋਕਾਂ ਦੀ ਮਦਦ।” | ਥੋੜ੍ਹੇ ਜਿਹੇ ਬੋਲ, ਤੇ ਨਾਲ ਕੁਝ ਜੋ ਉਹ ਵੇਖ ਸਕੇ। ਹੁਣ ਉਹ ਖਾ ਸਕਦੀ ਏ, ਤੇ ਜਦੋਂ ਜੀਅ ਕਰੇ ਹੋਰ ਪੁੱਛ ਸਕਦੀ ਏ।
+- later | “ਤੂੰ ਅਜੇ ਨਿੱਕੀ ਏਂ, ਤੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਉਣੀ। ਵੱਡੀ ਹੋ ਜਾ, ਫੇਰ ਦੱਸਾਂਗੀ।” | ਤੂੰ ਚਾਹੁੰਦੀ ਏਂ ਕਿ ਇਕ ਦਿਨ ਉਹ ਇਹਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਮਝੇ। ਪਰ ਉਹਨੇ ਹੁਣ ਪੁੱਛਿਆ ਏ, ਤੇ ਥੋੜ੍ਹੇ ਜਿਹੇ ਬੋਲ ਨਿੱਕੇ ਜਿਹੇ ਦਿਲ ਵਿਚ ਵੀ ਸਮਾ ਸਕਦੇ ਨੇ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਇਕ ਭੋਜਨ ਦੀ ਤਸਵੀਰ ਵਿਖਾਉਂਦੇ ਨੇ। ਉਹਦੇ ਵਿਚ ਖਾਣਾ ਏ ਵਾਹਿਗੁਰੂ ਬਾਰੇ ਗਿਆਨ। ਵਰਤਾਉਂਦਾ ਕੌਣ ਏ? ਦਇਆ, ਭਾਵ ਉਹ ਪਿਆਰ ਜਿਹੜਾ ਵੇਖ ਲੈਂਦਾ ਏ ਕਿ ਕੀਹਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ। ਫੇਰ ਗੁਰੂ ਜੀ ਆਖਦੇ ਨੇ ਕਿ ਨਾਦ, ਇਕ ਪਵਿੱਤਰ ਧੁਨ, ਹਰ ਦਿਲ ਵਿਚ ਵੱਜਦੀ ਏ। ਭਾਵ ਅਨੂ ਦੇ ਦਿਲ ਵਿਚ ਵੀ, ਭਾਵੇਂ ਉਹ ਕਿੰਨੀ ਵੀ ਨਿੱਕੀ ਹੋਵੇ। ਇਕੋ ਮਾਲਕ ਨੇ ਸਭ ਨੂੰ ਥੰਮ੍ਹਿਆ ਹੋਇਆ ਏ, ਨਿੱਕੇ ਵੱਡੇ ਸਭ ਨੂੰ।
+? more | ਰੋਟੀ ਖਾ ਕੇ ਅਨੂ ਚਮਚਾ ਚੱਟਦੀ ਬੋਲੀ, “ਹੁਣ ਆਪਣਾ ਭਾਸ਼ਣ ਸੁਣਾਏਂਗੀ? ਪੰਜੇ ਹਿੱਸੇ?” | ਤੂੰ ਕੀ ਕਰੇਂਗੀ?
+- enough | ਉਹਨੂੰ ਆਖ ਕਿ ਹੁਣ ਉਹਨੂੰ ਬਥੇਰਾ ਪਤਾ ਏ। ਥੋੜ੍ਹਾ ਥੋੜ੍ਹਾ ਈ ਚੰਗਾ ਹੁੰਦਾ ਏ। | ਤੈਨੂੰ ਉਹ ਚਮਚਾ ਚੇਤੇ ਏ ਜਿਹੜਾ ਅੱਧ ਵਿਚ ਰੁਕ ਗਿਆ ਸੀ। ਪਰ ਹੁਣ ਉਹ ਦੂਜੀ ਵਾਰ ਮੰਗ ਰਹੀ ਏ। ਅਸਲ ਗੱਲ ਇਹ ਵੇਖਣਾ ਏ ਕਿ ਉਹਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ, ਹਰ ਵਾਰ ਘੱਟ ਦੇਣਾ ਨਹੀਂ।
+- plates | ਗੱਲਾਂ ਛੱਡ, ਉਹਨੂੰ ਥਾਲੀਆਂ ਸਮੇਟਣ ਲਈ ਨਾਲ ਲੈ ਚੱਲ। ਸੇਵਾ ਤਾਂ ਕਰਨ ਨਾਲ ਹੁੰਦੀ ਏ। | ਰਲ਼ ਕੇ ਸੇਵਾ ਕਰਨਾ ਬੜਾ ਸੋਹਣਾ ਖ਼ਿਆਲ ਏ, ਮਗਰੋਂ ਜ਼ਰੂਰ ਕਰਿਓ। ਪਰ ਉਹਨੇ ਤੇਰੀ ਗੱਲ ਸੁਣਨ ਨੂੰ ਆਖਿਆ ਏ, ਤੇ ਹੁਣੇ ਉਹਨੂੰ ਇਹਦੀ ਈ ਭੁੱਖ ਏ।
++ all | ਉਹਨੂੰ ਸਾਰਾ ਭਾਸ਼ਣ ਸੁਣਾ, ਤੇ ਜਦੋਂ ਵੀ ਉਹ ਕੁਝ ਪੁੱਛਣਾ ਚਾਹੇ, ਰੁਕ ਜਾਈਂ। | ਦਇਆ ਥੋੜ੍ਹਾ ਵੀ ਵਰਤਾ ਸਕਦੀ ਏ ਤੇ ਬਹੁਤਾ ਵੀ। ਐਤਕੀਂ ਉਹਨੇ ਸਾਰਾ ਮੰਗਿਆ ਏ, ਤਾਂ ਤੂੰ ਉਹਦੇ ਢੰਗ ਨਾਲ ਵਰਤਾਉਂਦੀ ਏਂ, ਉਹਦੇ ਸਵਾਲਾਂ ਲਈ ਥਾਂ ਰੱਖ ਕੇ।
+take ਮੈਂ ਵੇਖਿਆ ਕਿ ਚਮਚਾ ਕਦੋਂ ਰੁਕਿਆ। ਮੈਂ ਵੀ ਆਪਣੀਆਂ ਗੱਲਾਂ ਇੰਜ ਈ ਵਰਤਾ ਸਕਦੀ ਹਾਂ: ਥੋੜ੍ਹੀਆਂ ਜਾਂ ਬਹੁਤੀਆਂ, ਜਿਹੜਾ ਵੀ ਪੁੱਛੇ ਉਹਨੂੰ।
+today ਅਗਲੀ ਵਾਰ ਕੋਈ ਤੈਨੂੰ ਕੁਝ ਪੁੱਛੇ, ਤਾਂ ਜਵਾਬ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਵੇਖੀਂ ਕਿ ਉਹਨੂੰ ਕਿੰਨਾ ਚਾਹੀਦਾ ਏ।
+@ hall | ਜਮਾਤ ਵਿਚ ਜ਼ੈਦ ਨੇ ਸੁਣਿਆ ਕਿ ਤੂੰ ਗੁਰਦੁਆਰੇ ਗਈ ਸੀ। “ਉੱਥੇ ਕੀ ਕਰਦੇ ਓ?” ਨਾਲ ਬੈਠੀ ਕੁੜੀ ਨੇ ਹੌਲੀ ਜਿਹੀ ਆਖਿਆ, “ਰਹਿਣ ਦੇ। ਉਹ ਸਿੱਖ ਨਹੀਂ। ਉਹਨੂੰ ਸਮਝ ਨਹੀਂ ਆਉਣੀ।” | ਤੂੰ ਕੀ ਕਰੇਂਗੀ?
+- all | ਉਹਨੂੰ ਸਭ ਕੁਝ ਦੱਸ ਦੇ: ਕੀਰਤਨ, ਲੰਗਰ, ਗੁਰੂ ਸਾਹਿਬਾਨ, ਤੇ ਆਪਣੇ ਸੇਵਾ ਵਾਲੇ ਭਾਸ਼ਣ ਦੇ ਪੰਜੇ ਹਿੱਸੇ। | ਤੈਨੂੰ ਐਨਾ ਕੁਝ ਪਤਾ ਏ, ਤੇ ਤੂੰ ਚਾਹੁੰਦੀ ਏਂ ਕਿ ਉਹਨੂੰ ਪੂਰੀ ਤਸਵੀਰ ਮਿਲੇ। ਪਰ ਉਹਨੇ ਇਕੋ ਸਵਾਲ ਪੁੱਛਿਆ ਸੀ। ਸਾਰਾ ਭਾਸ਼ਣ ਉਸ ਸਵਾਲ ਨੂੰ ਦੱਬ ਸਕਦਾ ਏ।
++ one | ਉਹਨੂੰ ਇਕ ਗੱਲ ਦੱਸ ਜਿਹੜੀ ਉਹਨੂੰ ਚੰਗੀ ਲੱਗੇ: ਉੱਥੇ ਸਾਰੇ ਭੁੰਜੇ ਬਹਿ ਕੇ ਇਕੱਠੇ ਖਾਂਦੇ ਨੇ। | ਇਕ ਨਿੱਕੀ ਜਿਹੀ ਕੌਲੀ, ਉਹਦੇ ਹਿਸਾਬ ਨਾਲ। ਹੋਰ ਚਾਹੀਦਾ ਹੋਊ ਤਾਂ ਉਹ ਪੁੱਛ ਸਕਦਾ ਏ। ਪਵਿੱਤਰ ਧੁਨ ਉਹਦੇ ਦਿਲ ਵਿਚ ਵੀ ਏ।
+- skip | ਆਖ, “ਇਹ ਸਮਝਾਉਣਾ ਰਤਾ ਔਖਾ ਏ,” ਤੇ ਨਾਲ ਵਾਲੀ ਦੀ ਗੱਲ ਮੰਨ ਕੇ ਆਪਣੇ ਕੰਮ ਲੱਗ ਜਾ। | ਸੱਚੀਂ ਸਮਝਾਉਣਾ ਔਖਾ ਲੱਗਦਾ ਏ, ਤੇ ਗ਼ਲਤ ਆਖਣ ਦਾ ਡਰ ਵੀ ਏ। ਪਰ ਉਸ ਕੁੜੀ ਦੀ ਵਜ੍ਹਾ ਇਹ ਸੀ ਕਿ ਉਹਦਾ ਦਿਲ ਸਮਝ ਈ ਨਹੀਂ ਸਕਦਾ। ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੇ ਹਰ ਦਿਲ ਦੀ ਗੱਲ ਕੀਤੀ ਸੀ।
     `),
     teen:story(`
 # Six paper hearts
-scene Mehar unfolds the book she’s made for the little kids at the gurdwara. Six paper hearts open out across your desk. The gold one plays a tune when you press it. Under it she’s written, “Naad lives in a few special hearts.” She reads it to them tomorrow. “Will you check I got the meaning right?”
+scene Mehar unfolds the book she’s made for the little kids at the gurdwara. Six paper hearts open out across your desk. The gold one plays a tune when you press it. Under it she’s written, “Naad lives in a few special hearts.” She’s reading it to the kids tomorrow. “Will you check I got the meaning right?”
 ~ You’ve read the same Pauri. What might make you hesitate?
 = She spent six Saturdays making this. | You remember watching her wire up that little speaker.
-= Last time I corrected her she went quiet. | Maybe you can find a different way to tell her this time.
-read Drawing on the meal shared by yogis, Guru Nanak Dev Ji pictures spiritual wisdom as food. Compassion serves it. Then comes Naad, the sacred sound resounding in every heart. You can see a place where Mehar’s words and the Pauri part company. How might compassion serve what you know?
-? check | “Well?” she asks. | What could you say tonight?
-- wait | “The kids will love it. I’ll tell you what I noticed after you’ve read it to them.” | You want to protect her excitement. Tomorrow the children will go home thinking that sound belongs to a few.
-+ tell | “I love how it opens out. Can we look at the bit about every heart together?” | You answered the question she trusted you with. You can help her find the words the children need.
+= Last time I corrected her, she went quiet. | Maybe there’s a different way to tell her this time.
+= I’m not sure I know enough myself. | That’s honest. You can still share what you do know, and say where it comes from.
+read Drawing on the meal yogis share, Guru Nanak Dev Ji pictures spiritual wisdom as the food. Compassion is the one who serves it. Then comes Naad, the sacred sound ringing in every heart. The Master of all holds everyone.
+? check | “Well?” Mehar asks, pen in hand. | What do you do tonight?
+- wait | Say the kids will love it, and mention that line tomorrow, after she’s read it to them. | You want to protect her excitement. But she asked you tonight, and tomorrow the kids go home thinking the sound belongs to a few.
++ plain | Tell her straight that the Pauri leaves no heart out, then let her choose the new words herself. | She trusted you with the question, so you answer it. The book stays hers, and so do the words the kids will hear.
+- pen | Take her pen and change it to “every heart” yourself, so it’s right for tomorrow. | It’s quick, and it’s accurate. But it’s her book and her work. Served like that, what you know lands as a correction, not a gift.
 ? gold | “That heart’s my grandad’s. He taught me to sing. If it’s every heart, is it wrong to make his special?” | What would you want her to know?
-+ music | “He can be special to you. Could you draw his tune across all six?” | She draws a trail of notes from the gold heart through the other five. The tune can help a child imagine the line.
-- same | “I’d make all six gold. Every heart means we shouldn’t let any one stand out.” | All gold could look lovely. Does a sacred sound in every heart mean you can’t honour someone who taught you?
-take I nearly kept quiet to be kind. We kept the gold heart and changed a few words.
-today When someone asks what you really think, what would help you tell them with care?
-@ beat | A friend practising tabla for kirtan keeps losing the beat. “Show me where to come in. Just that bit.” You’ve spotted three things that could help. | What might you serve first?
-- three | “Let’s do the three things together. I can show you how they all fit.” | The links could help later. Where has your friend asked you to start?
-+ start | “Tap it with me. I’ll nod where you come in. Want to try?” | You’re making what you know available in a way your friend can use.
+- same | “Make all six gold. If it’s every heart, none of them should stand out.” | It sounds fair, and all gold would look lovely. But does a sound in every heart mean she can’t honour the man who taught her?
+- big | “Keep his gold and make it the biggest. He’s the one who taught you to sing.” | It honours him, and he matters so much to her. But a biggest heart brings the ranking back: a few special hearts again.
++ tune | “Keep his gold, and draw each of the other five a note of its own.” | His heart stays gold because he taught her to sing. Every other heart gets its own note, so the kids can see the sound in each of them, not handed out by one.
+take I nearly kept quiet to be kind, then nearly took her pen. Compassion found another way: say it plainly and let her words carry it.
+today When someone asks what you really think, tell them plainly. Then hand the pen back.
+@ chat | In your football team’s group chat, Kofi posts a clip: “Some people are just born spiritual. The rest of us aren’t wired for it.” He adds, “That’s me, then.” Someone tags you: “You go to the gurdwara. True?” | What do you do?
+- post | Reply in the chat with the whole Pauri and what each line means, so nobody believes the clip. | It’s generous and accurate. But Kofi is one person who has just written himself off. A wall of text in a team chat serves your knowledge more than his heart.
+- leave | Leave it. It’s a joke in a team chat, and faith talk there could go badly. | You’re sparing him and the chat a lecture, and that risk is real. But he said “That’s me,” and nobody answered that part.
++ dm | Message Kofi on his own: you don’t think anyone’s left out, him included. | One plain line, served to the person who needed it, where he can answer. You haven’t ranked his heart or yours.
     `,`
 # काग़ज़ के छह दिल
-scene मेहर ने गुरुद्वारे के छोटे बच्चों के लिए एक किताब बनाई है। खुलते ही काग़ज़ के छह दिल तुम्हारी मेज़ पर फैल गए। सुनहरे दिल को दबाओ तो धुन बजती है। नीचे लिखा है, “नाद कुछ ख़ास दिलों में रहता है।” कल वो बच्चों को पढ़कर सुनाएगी। “ज़रा देखोगे कि मैंने मतलब सही समझा है?”
+scene मेहर ने गुरुद्वारे के छोटे बच्चों के लिए एक किताब बनाई है। खुलते ही काग़ज़ के छह दिल तुम्हारी मेज़ पर फैल जाते हैं। सुनहरे दिल को दबाओ तो धुन बजती है। उसके नीचे लिखा है, “नाद कुछ ख़ास दिलों में रहता है।” कल वो ये बच्चों को पढ़कर सुनाएगी। “ज़रा देखोगे कि मैंने मतलब सही समझा है?”
 ~ तुमने भी ये पौड़ी पढ़ी है। किस बात की झिझक हो सकती है?
 = छह शनिवार लगे हैं इसे बनाने में। | याद है कैसे वो नन्हे से स्पीकर के तार जोड़ रही थी।
-= पिछली बार मैंने ग़लती बताई तो एकदम चुप हो गई थी। | इस बार बताने का कोई और तरीक़ा सोच सकते हो।
-read गुरु नानक देव जी योगियों के भोजन की मिसाल लेते हैं। यहाँ खाना है आत्मिक ज्ञान। दया उसे परोसती है। फिर बात आती है नाद की, हर दिल में गूँजने वाली पवित्र धुन की। एक जगह मेहर की बात पौड़ी से अलग है। जो तुम जानते हो उसे दया कैसे परोसेगी?
-? check | “तो?” वो पूछती है। | आज शाम क्या कह सकते हो?
-- wait | “बच्चों को बहुत पसंद आएगी। जो मैंने देखा वो कल तुम्हारे सुनाने के बाद बताऊँगा।” | तुम उसका उत्साह बनाए रखना चाहते हो। कल बच्चे ये सोचकर जाएँगे कि वो धुन बस कुछ ही दिलों में है।
-+ tell | “खोलते ही सारे दिल दिखते हैं! हर दिल वाली बात साथ में देखें?” | उसने भरोसे से पूछा था। अब तुम उसके साथ मिलकर बच्चों के लिए सही बोल ढूँढ़ सकते हो।
-? gold | “वो दिल मेरे नानाजी का है। उन्होंने मुझे गाना सिखाया। अगर हर दिल की बात है तो उनका दिल ख़ास बनाना ग़लत है?” | उसे क्या बताना चाहोगे?
-+ music | “वो तुम्हारे लिए ख़ास हो सकते हैं। उनकी धुन की लड़ी छहों दिलों पर बना दोगी?” | वो सुनहरे दिल से बाक़ी पाँचों तक सुरों की एक लड़ी बना देती है। इस धुन से बच्चे उस पंक्ति की तस्वीर सोच सकते हैं।
-- same | “मैं तो छहों सुनहरे बना दूँ। हर दिल मतलब कोई भी अलग से न चमके।” | सारे सुनहरे भी सुंदर लगेंगे। हर दिल में नाद होने से क्या गाना सिखाने वाले का मान नहीं कर सकते?
-take उसका दिल रखने के लिए मैं चुप रहने वाला था। हमने सुनहरा दिल रखा और थोड़े से बोल बदल दिए।
-today कोई पूछे कि तुम्हें सच में क्या लगता है तो उसकी परवाह करते हुए कैसे बताओगे?
-@ beat | दोस्त कीर्तन के लिए तबले की प्रैक्टिस कर रहा है। बार-बार ताल छूट रही है। “बस दिखा दो कि कहाँ से बजाना है।” तुम्हें तीन बातें दिखी हैं जिनसे मदद हो सकती है। | पहले क्या परोसोगे?
-- three | “तीनों बातें साथ कर लेते हैं। दिखाता हूँ ये कैसे जुड़ी हैं।” | तीनों का मेल बाद में काम आ सकता है। दोस्त ने कहाँ से शुरू करने को कहा है?
-+ start | “मेरे साथ थाप दो। जब शुरू करना हो मैं सिर हिलाऊँगा। करें?” | तुमने अपनी समझ उसे ऐसे दी कि उसके काम आ सके।
+= पिछली बार मैंने ग़लती बताई तो वो एकदम चुप हो गई थी। | शायद इस बार बताने का कोई और तरीक़ा हो।
+= पता नहीं मैं ख़ुद भी कितना जानता हूँ। | ये ईमानदार बात है। जो जानते हो वो फिर भी बता सकते हो, और ये भी कि वो कहाँ से आया।
+read योगी जिस भोजन को मिल-बाँटकर खाते हैं, उसी की मिसाल लेकर गुरु नानक देव जी आत्मिक ज्ञान को भोजन कहते हैं। उसे परोसने वाली दया है। फिर बात आती है नाद की, उस पवित्र धुन की जो हर दिल में गूँजती है। सबका नाथ एक है, जो सबको थामे है।
+? check | “तो?” मेहर हाथ में पेन लिए पूछती है। | आज शाम तुम क्या करोगे?
+- wait | कहो कि बच्चों को बहुत पसंद आएगी, और उस पंक्ति की बात कल, उसके सुनाने के बाद ही करो। | तुम उसका उत्साह बचाना चाहते हो। पर उसने आज पूछा है, और कल बच्चे ये सोचकर घर जाएँगे कि वो धुन कुछ ही दिलों की है।
++ plain | उसे सीधे बताओ कि पौड़ी किसी दिल को बाहर नहीं छोड़ती, फिर नए शब्द उसे ख़ुद चुनने दो। | उसने भरोसे से सवाल पूछा था, तो तुमने जवाब दिया। किताब उसी की रहती है, और बच्चों तक पहुँचने वाले शब्द भी।
+- pen | उसका पेन लेकर ख़ुद ही “हर दिल में” लिख दो, ताकि कल बच्चों के लिए सब ठीक रहे। | ये जल्दी भी है और सही भी। पर किताब उसकी है, मेहनत उसकी है। ऐसे परोसी जाए तो तुम्हारी समझ तोहफ़ा नहीं, बस सुधार बनकर पहुँचती है।
+? gold | “वो दिल मेरे नानाजी का है। उन्होंने मुझे गाना सिखाया। अगर हर दिल की बात है तो उनका दिल ख़ास बनाना ग़लत है?” | तुम उसे क्या बताना चाहोगे?
+- same | “छहों सुनहरे बना दो। हर दिल की बात है तो कोई भी अलग से न चमके।” | सुनने में बराबरी लगती है, और सारे सुनहरे सुंदर भी लगेंगे। पर क्या हर दिल में नाद होने का मतलब है कि वो गाना सिखाने वाले का मान नहीं कर सकती?
+- big | “उनका दिल सुनहरा रखो और सबसे बड़ा बना दो। गाना तो उन्होंने ही सिखाया।” | इससे नानाजी का मान होता है, और वो उसके लिए बहुत मायने रखते हैं। पर सबसे बड़ा दिल फिर से दर्जे बना देता है: फिर वही कुछ ख़ास दिल।
++ tune | “उनका सुनहरा रहने दो, और बाक़ी पाँचों पर भी अपना-अपना सुर बना दो।” | नानाजी का दिल सुनहरा रहता है, क्योंकि गाना उन्होंने सिखाया। बाक़ी हर दिल को भी अपना सुर मिलता है, तो बच्चे देख पाते हैं कि धुन हर दिल में है, किसी एक से बँटकर नहीं आती।
+take उसका दिल रखने के लिए मैं चुप रहने वाला था, फिर उसका पेन लेने वाला था। दया ने एक और रास्ता दिखाया: सीधी बात कहो, और शब्द उसके रहने दो।
+today कोई पूछे कि तुम्हें सच में क्या लगता है, तो सीधे बताओ। फिर पेन उसी को लौटा दो।
+@ chat | फ़ुटबॉल टीम के ग्रुप चैट में कोफ़ी एक वीडियो डालता है: “कुछ लोग पैदाइशी रूहानी होते हैं। बाक़ी हम जैसे उस तरह बने ही नहीं।” फिर लिखता है, “मतलब मैं तो गया।” कोई तुम्हें टैग करता है: “तुम तो गुरुद्वारे जाते हो। सच है?” | तुम क्या करोगे?
+- post | चैट में पूरी पौड़ी और हर पंक्ति का मतलब लिख दो, ताकि कोई उस वीडियो की बात न माने। | ये खुले दिल से दिया गया सही जवाब है। पर कोफ़ी एक इंसान है जिसने अभी ख़ुद को बाहर कर लिया। टीम चैट में लंबा लेख उसके दिल से ज़्यादा तुम्हारी जानकारी परोसता है।
+- leave | छोड़ दो। टीम चैट में मज़ाक़ चल रहा है, और वहाँ धर्म की बात उल्टी पड़ सकती है। | तुम उसे और चैट को भाषण से बचा रहे हो, और ये ख़तरा असली है। पर उसने लिखा “मैं तो गया”, और उस बात का किसी ने जवाब नहीं दिया।
++ dm | कोफ़ी को अलग से मैसेज करो कि तुम्हारे हिसाब से कोई भी बाहर नहीं छूटता, वो भी नहीं। | एक सीधी सी बात, उसी को परोसी जिसे ज़रूरत थी, जहाँ वो जवाब दे सके। तुमने न उसके दिल का दर्जा तय किया, न अपने का।
     `,`
 # ਕਾਗ਼ਜ਼ ਦੇ ਛੇ ਦਿਲ
-scene ਮੇਹਰ ਨੇ ਗੁਰਦੁਆਰੇ ਦੇ ਨਿੱਕੇ ਬੱਚਿਆਂ ਲਈ ਇਕ ਕਿਤਾਬ ਬਣਾਈ ਏ। ਖੁੱਲ੍ਹਦਿਆਂ ਈ ਕਾਗ਼ਜ਼ ਦੇ ਛੇ ਦਿਲ ਤੇਰੇ ਮੇਜ਼ ’ਤੇ ਫੈਲ ਗਏ। ਸੁਨਹਿਰੇ ਦਿਲ ਨੂੰ ਦੱਬੋ ਤਾਂ ਧੁਨ ਵੱਜਦੀ ਏ। ਹੇਠਾਂ ਲਿਖਿਐ, “ਨਾਦ ਕੁਝ ਖ਼ਾਸ ਦਿਲਾਂ ਵਿਚ ਵੱਸਦਾ ਏ।” ਭਲਕੇ ਉਹਨੇ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਣੀ ਏ। “ਰਤਾ ਵੇਖੇਂਗਾ ਕਿ ਮੈਂ ਮਤਲਬ ਠੀਕ ਸਮਝਿਆ ਏ?”
+scene ਮੇਹਰ ਨੇ ਗੁਰਦੁਆਰੇ ਦੇ ਨਿੱਕੇ ਬੱਚਿਆਂ ਲਈ ਇਕ ਕਿਤਾਬ ਬਣਾਈ ਏ। ਖੁੱਲ੍ਹਦਿਆਂ ਈ ਕਾਗ਼ਜ਼ ਦੇ ਛੇ ਦਿਲ ਤੇਰੇ ਮੇਜ਼ ’ਤੇ ਫੈਲ ਜਾਂਦੇ ਨੇ। ਸੁਨਹਿਰੇ ਦਿਲ ਨੂੰ ਦੱਬੋ ਤਾਂ ਧੁਨ ਵੱਜਦੀ ਏ। ਹੇਠਾਂ ਲਿਖਿਐ, “ਨਾਦ ਕੁਝ ਖ਼ਾਸ ਦਿਲਾਂ ਵਿਚ ਵੱਸਦਾ ਏ।” ਭਲਕੇ ਉਹਨੇ ਇਹ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਣੀ ਏ। “ਰਤਾ ਵੇਖੇਂਗਾ ਕਿ ਮੈਂ ਮਤਲਬ ਠੀਕ ਸਮਝਿਆ ਏ?”
 ~ ਤੂੰ ਵੀ ਇਹ ਪਉੜੀ ਪੜ੍ਹੀ ਏ। ਕਾਹਦੀ ਝਿਜਕ ਹੋ ਸਕਦੀ ਏ?
 = ਛੇ ਸ਼ਨਿੱਚਰਵਾਰ ਲੱਗੇ ਨੇ ਇਹਨੂੰ ਬਣਾਉਣ ਵਿਚ। | ਚੇਤੇ ਏ ਕਿਵੇਂ ਉਹ ਨਿੱਕੇ ਜਿਹੇ ਸਪੀਕਰ ਦੀਆਂ ਤਾਰਾਂ ਜੋੜ ਰਹੀ ਸੀ।
-= ਪਿਛਲੀ ਵਾਰ ਮੈਂ ਭੁੱਲ ਦੱਸੀ ਤਾਂ ਜਮਾਂ ਚੁੱਪ ਹੋ ਗਈ ਸੀ। | ਐਤਕੀਂ ਦੱਸਣ ਦਾ ਕੋਈ ਹੋਰ ਢੰਗ ਸੋਚ ਸਕਦੈਂ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀਆਂ ਦੇ ਭੋਜਨ ਦੀ ਮਿਸਾਲ ਲੈਂਦੇ ਨੇ। ਇੱਥੇ ਖਾਣਾ ਏ ਆਤਮਕ ਗਿਆਨ। ਦਇਆ ਉਹਨੂੰ ਵਰਤਾਉਂਦੀ ਏ। ਫੇਰ ਗੱਲ ਆਉਂਦੀ ਏ ਨਾਦ ਦੀ, ਹਰ ਦਿਲ ਵਿਚ ਵੱਜਦੀ ਪਵਿੱਤਰ ਧੁਨ ਦੀ। ਇਕ ਥਾਂ ਮੇਹਰ ਦੀ ਗੱਲ ਪਉੜੀ ਤੋਂ ਵੱਖਰੀ ਏ। ਜੋ ਤੂੰ ਜਾਣਦੈਂ ਉਹ ਦਇਆ ਕਿਵੇਂ ਵਰਤਾਊ?
-? check | “ਫੇਰ?” ਉਹ ਪੁੱਛਦੀ ਏ। | ਅੱਜ ਸ਼ਾਮ ਕੀ ਆਖ ਸਕਦੈਂ?
-- wait | “ਬੱਚਿਆਂ ਨੂੰ ਬੜੀ ਪਸੰਦ ਆਊ। ਜੋ ਮੈਂ ਵੇਖਿਆ ਉਹ ਭਲਕੇ ਤੇਰੇ ਸੁਣਾਉਣ ਪਿੱਛੋਂ ਦੱਸਾਂਗਾ।” | ਤੂੰ ਉਹਦਾ ਚਾਅ ਬਣਿਆ ਰੱਖਣਾ ਚਾਹੁੰਨੈਂ। ਭਲਕੇ ਬੱਚੇ ਇਹ ਸੋਚ ਕੇ ਜਾਣਗੇ ਕਿ ਉਹ ਧੁਨ ਬੱਸ ਕੁਝ ਈ ਦਿਲਾਂ ਵਿਚ ਏ।
-+ tell | “ਖੋਲ੍ਹਦਿਆਂ ਈ ਸਾਰੇ ਦਿਲ ਦਿਸ ਪੈਂਦੇ ਨੇ! ਹਰ ਦਿਲ ਵਾਲੀ ਗੱਲ ਰਲ਼ ਕੇ ਵੇਖੀਏ?” | ਉਹਨੇ ਭਰੋਸੇ ਨਾਲ ਪੁੱਛਿਆ ਸੀ। ਹੁਣ ਤੂੰ ਉਹਦੇ ਨਾਲ ਰਲ਼ ਕੇ ਬੱਚਿਆਂ ਲਈ ਠੀਕ ਬੋਲ ਲੱਭ ਸਕਦੈਂ।
-? gold | “ਉਹ ਦਿਲ ਮੇਰੇ ਨਾਨਾ ਜੀ ਦਾ ਏ। ਉਹਨਾਂ ਨੇ ਮੈਨੂੰ ਗਾਉਣਾ ਸਿਖਾਇਆ। ਜੇ ਹਰ ਦਿਲ ਦੀ ਗੱਲ ਏ ਤਾਂ ਉਹਨਾਂ ਦਾ ਦਿਲ ਖ਼ਾਸ ਬਣਾਉਣਾ ਗ਼ਲਤ ਏ?” | ਉਹਨੂੰ ਕੀ ਦੱਸਣਾ ਚਾਹੇਂਗਾ?
-+ music | “ਉਹ ਤੇਰੇ ਲਈ ਖ਼ਾਸ ਹੋ ਸਕਦੇ ਨੇ। ਉਹਨਾਂ ਦੀ ਧੁਨ ਦੀ ਲੜੀ ਛੇਆਂ ਦਿਲਾਂ ਉੱਤੇ ਬਣਾ ਦੇਵੇਂਗੀ?” | ਉਹ ਸੁਨਹਿਰੇ ਦਿਲ ਤੋਂ ਬਾਕੀ ਪੰਜਾਂ ਤਕ ਸੁਰਾਂ ਦੀ ਇਕ ਲੜੀ ਬਣਾ ਦਿੰਦੀ ਏ। ਇਸ ਧੁਨ ਨਾਲ ਬੱਚੇ ਉਸ ਤੁਕ ਦੀ ਤਸਵੀਰ ਮਨ ਵਿਚ ਬਣਾ ਸਕਦੇ ਨੇ।
-- same | “ਮੈਂ ਤਾਂ ਛੇ ਦੇ ਛੇ ਸੁਨਹਿਰੇ ਬਣਾ ਦਿਆਂ। ਹਰ ਦਿਲ ਭਾਵ ਕੋਈ ਵੀ ਵੱਖਰਾ ਨਾ ਚਮਕੇ।” | ਸਾਰੇ ਸੁਨਹਿਰੇ ਵੀ ਸੋਹਣੇ ਲੱਗਣਗੇ। ਹਰ ਦਿਲ ਵਿਚ ਨਾਦ ਹੋਣ ਕਰ ਕੇ ਕੀ ਗਾਉਣਾ ਸਿਖਾਉਣ ਵਾਲੇ ਦਾ ਮਾਣ ਨਹੀਂ ਕਰ ਸਕਦੇ?
-take ਉਹਦਾ ਦਿਲ ਰੱਖਣ ਲਈ ਮੈਂ ਚੁੱਪ ਰਹਿਣ ਲੱਗਾ ਸੀ। ਆਪਾਂ ਸੁਨਹਿਰਾ ਦਿਲ ਰੱਖਿਆ ਤੇ ਥੋੜ੍ਹੇ ਜਿਹੇ ਬੋਲ ਬਦਲ ਦਿੱਤੇ।
-today ਕੋਈ ਪੁੱਛੇ ਕਿ ਤੈਨੂੰ ਸੱਚੀਂ ਕੀ ਲੱਗਦਾ ਏ ਤਾਂ ਉਹਦਾ ਖ਼ਿਆਲ ਰੱਖਦਿਆਂ ਕਿਵੇਂ ਦੱਸੇਂਗਾ?
-@ beat | ਦੋਸਤ ਕੀਰਤਨ ਲਈ ਤਬਲੇ ਦਾ ਰਿਆਜ਼ ਕਰ ਰਿਹਾ ਏ। ਮੁੜ ਮੁੜ ਤਾਲ ਖੁੰਝਦੀ ਏ। “ਬੱਸ ਵਿਖਾ ਦੇ ਕਿ ਕਿੱਥੋਂ ਵਜਾਉਣਾ ਏ।” ਤੈਨੂੰ ਤਿੰਨ ਗੱਲਾਂ ਦਿੱਸੀਆਂ ਨੇ ਜਿਹਨਾਂ ਨਾਲ ਮਦਦ ਹੋ ਸਕਦੀ ਏ। | ਪਹਿਲਾਂ ਕੀ ਵਰਤਾਏਂਗਾ?
-- three | “ਤਿੰਨੇ ਗੱਲਾਂ ਰਲ਼ ਕੇ ਕਰ ਲੈਂਦੇ ਆਂ। ਵਿਖਾਉਨਾਂ ਇਹ ਕਿਵੇਂ ਜੁੜੀਆਂ ਨੇ।” | ਤਿੰਨਾਂ ਦਾ ਮੇਲ ਮਗਰੋਂ ਕੰਮ ਆ ਸਕਦਾ ਏ। ਦੋਸਤ ਨੇ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਕਰਨ ਨੂੰ ਆਖਿਆ ਏ?
-+ start | “ਮੇਰੇ ਨਾਲ ਥਾਪ ਦੇ। ਜਦੋਂ ਸ਼ੁਰੂ ਕਰਨਾ ਹੋਊ ਮੈਂ ਸਿਰ ਹਿਲਾਊਂ। ਕਰੀਏ?” | ਤੂੰ ਆਪਣੀ ਸਮਝ ਉਹਨੂੰ ਇੰਜ ਦਿੱਤੀ ਕਿ ਉਹਦੇ ਕੰਮ ਆ ਸਕੇ।
+= ਪਿਛਲੀ ਵਾਰ ਮੈਂ ਭੁੱਲ ਦੱਸੀ ਤਾਂ ਉਹ ਜਮਾਂ ਚੁੱਪ ਹੋ ਗਈ ਸੀ। | ਸ਼ਾਇਦ ਐਤਕੀਂ ਦੱਸਣ ਦਾ ਕੋਈ ਹੋਰ ਢੰਗ ਹੋਵੇ।
+= ਪਤਾ ਨਹੀਂ ਮੈਂ ਆਪ ਵੀ ਕਿੰਨਾ ਕੁ ਜਾਣਦਾ ਹਾਂ। | ਇਹ ਸੱਚੀ ਗੱਲ ਏ। ਜੋ ਜਾਣਦੈਂ ਉਹ ਫੇਰ ਵੀ ਦੱਸ ਸਕਦੈਂ, ਤੇ ਇਹ ਵੀ ਕਿ ਉਹ ਕਿੱਥੋਂ ਆਇਆ।
+read ਜੋਗੀ ਜਿਹੜਾ ਭੋਜਨ ਰਲ਼ ਕੇ ਛਕਦੇ ਨੇ, ਉਹਦੀ ਮਿਸਾਲ ਲੈ ਕੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਆਤਮਕ ਗਿਆਨ ਨੂੰ ਭੋਜਨ ਆਖਦੇ ਨੇ। ਉਹਨੂੰ ਵਰਤਾਉਣ ਵਾਲੀ ਦਇਆ ਏ। ਫੇਰ ਗੱਲ ਆਉਂਦੀ ਏ ਨਾਦ ਦੀ, ਉਸ ਪਵਿੱਤਰ ਧੁਨ ਦੀ ਜਿਹੜੀ ਹਰ ਦਿਲ ਵਿਚ ਵੱਜਦੀ ਏ। ਸਭ ਦਾ ਨਾਥ ਇਕ ਏ, ਜਿਹਨੇ ਸਭ ਨੂੰ ਥੰਮ੍ਹਿਆ ਹੋਇਆ ਏ।
+? check | “ਫੇਰ?” ਮੇਹਰ ਹੱਥ ਵਿਚ ਪੈੱਨ ਫੜੀ ਪੁੱਛਦੀ ਏ। | ਅੱਜ ਸ਼ਾਮ ਤੂੰ ਕੀ ਕਰੇਂਗਾ?
+- wait | ਆਖ ਕਿ ਬੱਚਿਆਂ ਨੂੰ ਬੜੀ ਪਸੰਦ ਆਊ, ਤੇ ਉਸ ਸਤਰ ਦੀ ਗੱਲ ਭਲਕੇ, ਉਹਦੇ ਸੁਣਾਉਣ ਤੋਂ ਪਿੱਛੋਂ ਈ ਕਰੀਂ। | ਤੂੰ ਉਹਦਾ ਚਾਅ ਬਚਾਉਣਾ ਚਾਹੁੰਨੈਂ। ਪਰ ਉਹਨੇ ਅੱਜ ਪੁੱਛਿਆ ਏ, ਤੇ ਭਲਕੇ ਬੱਚੇ ਇਹ ਸੋਚ ਕੇ ਘਰ ਜਾਣਗੇ ਕਿ ਉਹ ਧੁਨ ਕੁਝ ਕੁ ਦਿਲਾਂ ਦੀ ਈ ਏ।
++ plain | ਉਹਨੂੰ ਸਿੱਧਾ ਦੱਸ ਕਿ ਪਉੜੀ ਕਿਸੇ ਦਿਲ ਨੂੰ ਬਾਹਰ ਨਹੀਂ ਛੱਡਦੀ, ਫੇਰ ਨਵੇਂ ਬੋਲ ਉਹਨੂੰ ਆਪ ਚੁਣਨ ਦੇ। | ਉਹਨੇ ਭਰੋਸੇ ਨਾਲ ਸਵਾਲ ਪੁੱਛਿਆ ਸੀ, ਤੇ ਤੂੰ ਜਵਾਬ ਦਿੱਤਾ। ਕਿਤਾਬ ਉਹਦੀ ਈ ਰਹਿੰਦੀ ਏ, ਤੇ ਬੱਚਿਆਂ ਤਕ ਪਹੁੰਚਣ ਵਾਲੇ ਬੋਲ ਵੀ।
+- pen | ਉਹਦਾ ਪੈੱਨ ਲੈ ਕੇ ਆਪ ਈ “ਹਰ ਦਿਲ ਵਿਚ” ਲਿਖ ਦੇ, ਤਾਂ ਜੋ ਭਲਕੇ ਲਈ ਸਭ ਠੀਕ ਰਹੇ। | ਇਹ ਛੇਤੀ ਵੀ ਏ ਤੇ ਠੀਕ ਵੀ। ਪਰ ਕਿਤਾਬ ਉਹਦੀ ਏ, ਮਿਹਨਤ ਉਹਦੀ ਏ। ਇੰਜ ਵਰਤਾਈ ਤੇਰੀ ਸਮਝ ਸੁਗਾਤ ਨਹੀਂ, ਨਿਰੀ ਸੋਧ ਬਣ ਕੇ ਪਹੁੰਚਦੀ ਏ।
+? gold | “ਉਹ ਦਿਲ ਮੇਰੇ ਨਾਨਾ ਜੀ ਦਾ ਏ। ਉਹਨਾਂ ਨੇ ਮੈਨੂੰ ਗਾਉਣਾ ਸਿਖਾਇਆ। ਜੇ ਹਰ ਦਿਲ ਦੀ ਗੱਲ ਏ ਤਾਂ ਉਹਨਾਂ ਦਾ ਦਿਲ ਖ਼ਾਸ ਬਣਾਉਣਾ ਗ਼ਲਤ ਏ?” | ਤੂੰ ਉਹਨੂੰ ਕੀ ਦੱਸਣਾ ਚਾਹੇਂਗਾ?
+- same | “ਛੇ ਦੇ ਛੇ ਸੁਨਹਿਰੇ ਬਣਾ ਦੇ। ਹਰ ਦਿਲ ਦੀ ਗੱਲ ਏ ਤਾਂ ਕੋਈ ਵੀ ਵੱਖਰਾ ਨਾ ਚਮਕੇ।” | ਸੁਣਨ ਨੂੰ ਬਰਾਬਰੀ ਲੱਗਦੀ ਏ, ਤੇ ਸਾਰੇ ਸੁਨਹਿਰੇ ਸੋਹਣੇ ਵੀ ਲੱਗਣਗੇ। ਪਰ ਕੀ ਹਰ ਦਿਲ ਵਿਚ ਨਾਦ ਹੋਣ ਦਾ ਮਤਲਬ ਏ ਕਿ ਉਹ ਗਾਉਣਾ ਸਿਖਾਉਣ ਵਾਲੇ ਦਾ ਮਾਣ ਨਹੀਂ ਕਰ ਸਕਦੀ?
+- big | “ਉਹਨਾਂ ਦਾ ਦਿਲ ਸੁਨਹਿਰਾ ਰੱਖ ਤੇ ਸਭ ਤੋਂ ਵੱਡਾ ਬਣਾ ਦੇ। ਗਾਉਣਾ ਤਾਂ ਉਹਨਾਂ ਨੇ ਈ ਸਿਖਾਇਆ।” | ਇਹਦੇ ਨਾਲ ਨਾਨਾ ਜੀ ਦਾ ਮਾਣ ਹੁੰਦਾ ਏ, ਤੇ ਉਹ ਉਹਦੇ ਲਈ ਬੜੇ ਮਾਇਨੇ ਰੱਖਦੇ ਨੇ। ਪਰ ਸਭ ਤੋਂ ਵੱਡਾ ਦਿਲ ਮੁੜ ਦਰਜੇ ਬਣਾ ਦਿੰਦਾ ਏ: ਫੇਰ ਓਹੀ ਕੁਝ ਖ਼ਾਸ ਦਿਲ।
++ tune | “ਉਹਨਾਂ ਦਾ ਸੁਨਹਿਰਾ ਰਹਿਣ ਦੇ, ਤੇ ਬਾਕੀ ਪੰਜਾਂ ’ਤੇ ਵੀ ਆਪੋ ਆਪਣਾ ਸੁਰ ਬਣਾ ਦੇ।” | ਨਾਨਾ ਜੀ ਦਾ ਦਿਲ ਸੁਨਹਿਰਾ ਰਹਿੰਦਾ ਏ, ਕਿਉਂਕਿ ਗਾਉਣਾ ਉਹਨਾਂ ਨੇ ਸਿਖਾਇਆ। ਬਾਕੀ ਹਰ ਦਿਲ ਨੂੰ ਵੀ ਆਪਣਾ ਸੁਰ ਮਿਲਦਾ ਏ, ਸੋ ਬੱਚੇ ਵੇਖ ਸਕਦੇ ਨੇ ਕਿ ਧੁਨ ਹਰ ਦਿਲ ਵਿਚ ਏ, ਕਿਸੇ ਇਕ ਤੋਂ ਵੰਡੀ ਨਹੀਂ ਜਾਂਦੀ।
+take ਉਹਦਾ ਦਿਲ ਰੱਖਣ ਲਈ ਮੈਂ ਚੁੱਪ ਰਹਿਣ ਲੱਗਾ ਸੀ, ਫੇਰ ਉਹਦਾ ਪੈੱਨ ਫੜਨ ਲੱਗਾ ਸੀ। ਦਇਆ ਨੇ ਇਕ ਹੋਰ ਰਾਹ ਵਿਖਾਇਆ: ਗੱਲ ਸਿੱਧੀ ਆਖ, ਤੇ ਬੋਲ ਉਹਦੇ ਰਹਿਣ ਦੇ।
+today ਕੋਈ ਪੁੱਛੇ ਕਿ ਤੈਨੂੰ ਸੱਚੀਂ ਕੀ ਲੱਗਦਾ ਏ, ਤਾਂ ਸਿੱਧਾ ਦੱਸੀਂ। ਫੇਰ ਪੈੱਨ ਉਹਨੂੰ ਈ ਮੋੜ ਦੇਈਂ।
+@ chat | ਫੁੱਟਬਾਲ ਟੀਮ ਦੇ ਗਰੁੱਪ ਚੈਟ ਵਿਚ ਕੋਫ਼ੀ ਇਕ ਵੀਡੀਓ ਪਾਉਂਦਾ ਏ: “ਕੁਝ ਲੋਕ ਜਮਾਂਦਰੂ ਈ ਰੂਹਾਨੀ ਹੁੰਦੇ ਨੇ। ਬਾਕੀ ਸਾਡੇ ਵਰਗੇ ਉਸ ਤਰ੍ਹਾਂ ਬਣੇ ਈ ਨਹੀਂ।” ਫੇਰ ਲਿਖਦਾ ਏ, “ਮਤਲਬ ਮੈਂ ਤਾਂ ਗਿਆ।” ਕੋਈ ਤੈਨੂੰ ਟੈਗ ਕਰਦਾ ਏ: “ਤੂੰ ਤਾਂ ਗੁਰਦੁਆਰੇ ਜਾਨੈਂ। ਸੱਚ ਏ?” | ਤੂੰ ਕੀ ਕਰੇਂਗਾ?
+- post | ਚੈਟ ਵਿਚ ਸਾਰੀ ਪਉੜੀ ਤੇ ਹਰ ਤੁਕ ਦਾ ਮਤਲਬ ਲਿਖ ਦੇ, ਤਾਂ ਜੋ ਕੋਈ ਉਸ ਵੀਡੀਓ ਦੀ ਗੱਲ ਨਾ ਮੰਨੇ। | ਇਹ ਖੁੱਲ੍ਹੇ ਦਿਲ ਨਾਲ ਦਿੱਤਾ ਠੀਕ ਜਵਾਬ ਏ। ਪਰ ਕੋਫ਼ੀ ਇਕ ਬੰਦਾ ਏ ਜਿਹਨੇ ਹੁਣੇ ਆਪਣੇ ਆਪ ਨੂੰ ਬਾਹਰ ਕੱਢ ਲਿਆ। ਟੀਮ ਚੈਟ ਵਿਚ ਲੰਮਾ ਲੇਖ ਉਹਦੇ ਦਿਲ ਨਾਲੋਂ ਵੱਧ ਤੇਰੀ ਜਾਣਕਾਰੀ ਵਰਤਾਉਂਦਾ ਏ।
+- leave | ਰਹਿਣ ਦੇ। ਟੀਮ ਚੈਟ ਵਿਚ ਮਖ਼ੌਲ ਚੱਲ ਰਿਹਾ ਏ, ਤੇ ਓਥੇ ਧਰਮ ਦੀ ਗੱਲ ਪੁੱਠੀ ਪੈ ਸਕਦੀ ਏ। | ਤੂੰ ਉਹਨੂੰ ਤੇ ਚੈਟ ਨੂੰ ਭਾਸ਼ਣ ਤੋਂ ਬਚਾ ਰਿਹਾ ਏਂ, ਤੇ ਇਹ ਖ਼ਤਰਾ ਅਸਲੀ ਏ। ਪਰ ਉਹਨੇ ਲਿਖਿਆ “ਮੈਂ ਤਾਂ ਗਿਆ”, ਤੇ ਉਸ ਗੱਲ ਦਾ ਕਿਸੇ ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ।
++ dm | ਕੋਫ਼ੀ ਨੂੰ ਵੱਖਰਾ ਸੁਨੇਹਾ ਭੇਜ ਕਿ ਤੇਰੇ ਹਿਸਾਬ ਨਾਲ ਕੋਈ ਵੀ ਬਾਹਰ ਨਹੀਂ ਰਹਿੰਦਾ, ਉਹ ਵੀ ਨਹੀਂ। | ਇਕ ਸਿੱਧੀ ਜਿਹੀ ਗੱਲ, ਉਸੇ ਨੂੰ ਵਰਤਾਈ ਜਿਹਨੂੰ ਲੋੜ ਸੀ, ਜਿੱਥੇ ਉਹ ਜਵਾਬ ਦੇ ਸਕੇ। ਤੂੰ ਨਾ ਉਹਦੇ ਦਿਲ ਦਾ ਦਰਜਾ ਮਿੱਥਿਆ, ਨਾ ਆਪਣੇ ਦਾ।
     `),
     young:story(`
 # Why they asked me
-scene You described a moment after kirtan. “It was as if one note went on singing inside me.” Now you’ve been asked to welcome newcomers to the Friday group. It’s the first time anyone’s trusted you with that. You text your friend Neha. “Will you do it with me?”
-? text | “They said I should wait. I’ve never felt anything like that. Am I missing something?” | What can you tell her from your own experience?
-- future | “It took me years too. You’ll know you’re ready when you feel it.” | You’re trying to give her hope. How did your moment become a sign she has to wait for?
-+ own | “I know what it meant to me. It can’t tell me there’s anything missing in you.” | You’re free to value what happened. Neha’s inner life is still hers to tell you about.
-read Guru Nanak Dev Ji pictures compassion serving a meal of wisdom. Naad, the sacred sound, resounds in every heart. One Master holds us all. There’s another taste here too, the attraction of extraordinary powers. The Pauri ends in a bow to the One. What draws you to the role?
-? choose | The organiser explains, “You could show the beginners what they should be listening for.” You still want the place. | What could you ask them to consider?
-+ small | “I’d love to help. Let Neha and me each welcome a newcomer. See how we listen.” | You can look for compassion in how someone serves. The Pauri gives no test for deciding whose heart holds the sound.
-- tell | “I could describe what I felt. They could compare and see how far they’ve come.” | A story could encourage someone. Should they use your experience as a test of what’s happening in their hearts?
-take One note meant a great deal to me. It gave me no way to rank our two hearts.
-today What would you like someone to ask you before they offer spiritual advice?
-@ exclude | A different group refuses to let a volunteer help. “She talks about an extraordinary experience. Japji warns about the taste for powers.” | What might be worth asking?
-- rule | “Could we keep that rule? It would stop people joining just to feel special.” | You want to avoid chasing status. Sharing a moment like yours is no proof of powers, or of a wish to acquire them.
-+ service | “Have we seen her sit with someone new? What does she do with her story then?” | There’s a difference between sharing something precious and using it to claim authority.
+scene After Friday kirtan last month, you told the organiser, Mrs Dhillon, about a moment: “It was as if one note went on singing inside me.” Now she’s asked you to welcome newcomers to the Friday group and say a few words at the start. It’s the first time anyone’s trusted you with this. Your friend Neha has come every Friday for two years. She’s heard why you were asked. She texts: “Congrats! Honestly, I’ve never felt anything like that. Am I doing it wrong?”
+? text | Neha’s message sits on your screen. | What do you text back?
+- future | “It took me years too. Keep coming, and one Friday you’ll feel it.” | You want to give her hope. But your moment has just become the thing she has to wait for.
++ own | “It meant a lot to me. It doesn’t mean anything’s missing in you.” | You can treasure what happened without making it a measure. What’s in Neha’s heart is hers to tell you.
+- drop | “Honestly, feelings don’t matter. Forget about mine and just keep coming.” | You want to take the pressure off, and that’s kind. But it waves away your moment and tells her what her inner life should be, when she asked about herself.
+read Guru Nanak Dev Ji takes the meal the yogis share and gives it new meaning. Wisdom is the food, and compassion serves it. The sacred sound rings in every heart. One Master holds everyone. The lure of miraculous powers is another taste altogether. Meeting and parting keep the world moving, and the Pauri closes with a bow to the One.
+? talk | Mrs Dhillon emails: “For your welcome, why not tell them what to listen for during kirtan, so they know when it’s working?” | What do you plan for Friday?
++ ask | Share your moment briefly, as one person’s story, then ask each newcomer what brought them to kirtan. | Your moment is served as yours, not as a test. Asking what brought them assumes something is already moving in them.
+- listen | Describe the note you heard in kirtan and what to listen for, so newcomers know what to hope for. | It’s honest and concrete, and beginners like something to go on. But your moment becomes a yardstick each of them holds against their own heart.
+- facts | Leave your moment out and keep to the practical things: where to sit, where shoes go, when langar is. | It keeps the welcome from being about you, and practical help matters. But you were asked to serve something, and holding back the one story you have isn’t the only humble choice.
+take One note meant a great deal to me. I can share it as mine without making it anyone’s yardstick.
+today Before you offer someone spiritual advice, ask what is already happening for them.
+@ roti | Months later, in the gurdwara kitchen, the langar coordinator wants Mrs Bhatia to stop leading the roti team. “She keeps telling everyone about a vision she had. Japji warns about the taste for powers.” | What do you suggest?
+- rule | “Agreed. Someone who keeps talking about visions shouldn’t lead a team here, however kind she is.” | You want to keep status-seeking out of seva, and that matters. But telling of an experience isn’t a claim to powers, and a rule like that ranks hearts by what they report.
+- tell | “Keep her, but I’ll explain the Pauri to her, so she stops making quite so much of her vision.” | You want to keep her and correct her gently. But you’d be passing a verdict on her inner life, with the Pauri as your evidence.
++ watch | “Watch how she leads first: whether her story makes room for others or sets her above them.” | The Pauri calls the relish for powers another taste. If something like it is here, you’d see it in how she treats the team, not in what she felt.
     `,`
 # मुझे क्यों चुना?
-scene कीर्तन के बाद आपने एक बात बताई थी। “ऐसा लगा जैसे एक सुर मेरे अंदर गूँजता रह गया।” अब आपसे कहा गया है कि शुक्रवार की बैठक में नए लोगों का स्वागत करें। पहली बार किसी ने ये ज़िम्मेदारी सौंपी है। आप सहेली नेहा को मैसेज करते हैं, “मेरे साथ करोगी?”
-? text | “मुझे तो अभी रुकने को कहा है। मैंने कभी ऐसा महसूस नहीं किया। मुझमें कोई कमी है क्या?” | अपने अनुभव से उसे क्या बता सकते हैं?
-- future | “मुझे भी सालों लगे। जब ऐसा लगेगा तब तुम्हें पता चलेगा कि तुम तैयार हो।” | आप उसे उम्मीद देना चाहते हैं। जो आपको एक पल महसूस हुआ उसका इंतज़ार करना उसके लिए ज़रूरी कैसे हो गया?
-+ own | “मेरे लिए उस पल का क्या मतलब था ये जानता हूँ। उससे ये तो नहीं कह सकता कि तुममें कोई कमी है।” | आपके लिए वो पल क़ीमती हो सकता है। नेहा के मन की बात आप उससे सुन सकते हैं।
-read गुरु नानक देव जी के इस चित्र में दया ज्ञान का भोजन परोसती है। हर दिल में नाद की पवित्र धुन गूँजती है। सबका नाथ एक है। चमत्कारी शक्तियों के चाव को एक अलग ही स्वाद कहा है। पौड़ी के आख़िर में उसी एक को नमन है। इस ज़िम्मेदारी में आपको किस बात का चाव है?
-? choose | बैठक बुलाने वाले कहते हैं, “आप नए लोगों को बता सकेंगे कि उन्हें क्या सुनने की कोशिश करनी है।” ज़िम्मेदारी लेने का मन अब भी है। | आप उन्हें क्या सुझाव दे सकते हैं?
-+ small | “मुझे ख़ुशी होगी। नेहा और मुझे एक-एक नए साथी से मिलने दें। देखिए हम कैसे सुनते हैं।” | सेवा के ढंग में दया देख सकते हैं। किसके दिल में नाद है ये परखने की कोई परीक्षा पौड़ी में नहीं है।
-- tell | “अपना अनुभव बता दूँगा। उससे अपने अनुभव की तुलना करके वो देख सकेंगे कि कितनी तरक़्क़ी हुई।” | आपकी बात से किसी का हौसला बढ़ सकता है। पर क्या आपके अनुभव से वो अपने दिल की बात परखें?
-take मेरे लिए एक सुर की बहुत क़ीमत थी। उससे ये कैसे पता चलता कि हम दोनों में से कौन आगे है?
-today कोई आपको धर्म के बारे में सलाह दे तो उससे पहले आप चाहेंगे कि वो आपसे क्या पूछे?
-@ exclude | दूसरी जगह एक सेवादार को मना कर दिया गया। “वो अपने एक अनोखे अनुभव की बात करती हैं। जपजी साहिब में सिद्धियों के चाव से सावधान किया है।” | कौन सा सवाल काम आ सकता है?
-- rule | “ये नियम रहने दें? इससे कोई सिर्फ़ ख़ास बनने के लिए नहीं आएगा।” | आप दिखावे से बचना चाहते हैं। अपना अनुभव बताने से क्या साबित होता है कि उनके पास कोई शक्ति है या वो उसकी चाह रखती हैं?
-+ service | “किसी नए साथी के पास उन्हें बैठते देखा है? तब अपना क़िस्सा कैसे सुनाती हैं?” | अपनी क़ीमती बात किसी को बताने और उसके ज़रिए दूसरों पर हक़ जताने में फ़र्क़ है।
+scene पिछले महीने शुक्रवार के कीर्तन के बाद आपने संयोजक, मिसेज़ ढिल्लों, को एक पल के बारे में बताया था: “ऐसा लगा जैसे एक सुर मेरे अंदर गूँजता रह गया।” अब उन्होंने कहा है कि शुक्रवार की बैठक में नए लोगों का स्वागत करें, और शुरू में दो शब्द कहें। पहली बार किसी ने आपको ये ज़िम्मेदारी सौंपी है। आपकी सहेली नेहा दो साल से हर शुक्रवार आती है। उसे पता चल गया कि आपको क्यों चुना गया। वो मैसेज करती है: “बधाई हो! सच कहूँ, मैंने कभी ऐसा कुछ महसूस नहीं किया। मैं कुछ ग़लत कर रही हूँ क्या?”
+? text | नेहा का मैसेज स्क्रीन पर है। | आप जवाब में क्या लिखेंगी?
+- future | “मुझे भी सालों लगे। आती रहो, किसी शुक्रवार तुम्हें भी महसूस होगा।” | आप उसे उम्मीद देना चाहती हैं। पर आपका वो पल अब ऐसी चीज़ बन गया जिसका उसे इंतज़ार करना है।
++ own | “मेरे लिए उसका बहुत मतलब था। उससे ये पता नहीं चलता कि तुममें कुछ कमी है।” | जो हुआ उसे आप सँजोकर रख सकती हैं, उसे पैमाना बनाए बिना। नेहा के दिल में क्या है, ये वही बता सकती है।
+- drop | “सच कहूँ तो एहसासों से कुछ नहीं होता। मेरे वाले को भूल जाओ, बस आती रहो।” | आप उस पर से बोझ हटाना चाहती हैं, और ये दया है। पर इससे आपका पल भी हल्का पड़ जाता है, और आप उसे बता देती हैं कि उसके मन में क्या होना चाहिए, जबकि उसने अपने बारे में पूछा था।
+read गुरु नानक देव जी योगियों के साझा भोजन को नया अर्थ देते हैं। ज्ञान भोजन है, और दया उसे परोसती है। पवित्र धुन हर दिल में गूँजती है। सबका नाथ एक है, जो सबको थामे है। चमत्कारी शक्तियों का चाव एक अलग ही स्वाद है। मिलना और बिछड़ना दुनिया को चलाते हैं, और पौड़ी उसी एक को नमन के साथ पूरी होती है।
+? talk | मिसेज़ ढिल्लों का ईमेल आता है: “स्वागत में उन्हें बता दीजिए कि कीर्तन में क्या सुनने की कोशिश करें, ताकि पता चले कि असर हो रहा है।” | शुक्रवार के लिए आप क्या सोचती हैं?
++ ask | अपना पल थोड़े में, एक इंसान की बात की तरह बताएँ, फिर हर नए साथी से पूछें कि उन्हें कीर्तन तक क्या लाया। | आपका पल आपका ही रहकर परोसा जाता है, इम्तिहान बनकर नहीं। ये पूछना कि उन्हें क्या लाया, मानकर चलता है कि उनके अंदर पहले से कुछ चल रहा है।
+- listen | कीर्तन में सुना वो सुर बताएँ, और ये भी कि क्या सुनना है, ताकि नए लोगों को पता हो कि किस बात की उम्मीद रखें। | ये सच्चा भी है और ठोस भी, और नए लोगों को शुरुआत के लिए एक सहारा मिल जाता है। पर आपका पल एक पैमाना बन जाता है, जिस पर हर कोई अपना दिल नापेगा।
+- facts | अपना पल छोड़ दें, बस काम की बातें बताएँ: कहाँ बैठना है, जूते कहाँ रखने हैं, लंगर कब है। | इससे स्वागत आपके बारे में नहीं बनता, और ऐसी मदद भी काम की है। पर आपको कुछ परोसने को कहा गया था, और अपनी इकलौती बात रोक लेना ही अकेला विनम्र रास्ता नहीं है।
+take मेरे लिए एक सुर बहुत क़ीमती था। मैं उसे अपना कहकर बाँट सकती हूँ, किसी के लिए पैमाना बनाए बिना।
+today किसी को धर्म की सलाह देने से पहले पूछें कि उनके साथ पहले से क्या हो रहा है।
+@ roti | कुछ महीने बाद, गुरुद्वारे के लंगर में संयोजक चाहते हैं कि मिसेज़ भाटिया रोटी वाली टीम की अगुवाई छोड़ दें। “वो सबको अपने एक दर्शन के बारे में बताती रहती हैं। जपजी साहिब सिद्धियों के चाव से सावधान करता है।” | आप क्या सुझाव देंगी?
+- rule | “ठीक है। जो बार-बार दर्शन की बातें करें, वो यहाँ टीम की अगुवाई न करें, चाहे कितनी भी भली हों।” | आप सेवा में रुतबे की भूख नहीं आने देना चाहतीं, और ये मायने रखता है। पर अपना अनुभव बताना सिद्धियों का दावा नहीं है, और ऐसा नियम दिलों को उनकी बताई बातों से ऊँचा-नीचा करता है।
+- tell | “उन्हें रहने दें, पर मैं उन्हें पौड़ी समझा दूँगी, ताकि वो अपने दर्शन को इतना बड़ा न बनाया करें।” | आप उन्हें रखना भी चाहती हैं और प्यार से सुधारना भी। पर इससे आप उनके मन के अनुभव पर फ़ैसला सुना देंगी, पौड़ी को सबूत बनाकर।
++ watch | “पहले देखें वो अगुवाई कैसे करती हैं: उनकी बात दूसरों को जगह देती है, या उन्हें बाक़ियों से ऊपर रखती है।” | पौड़ी चमत्कारी शक्तियों के चाव को एक अलग ही स्वाद कहती है। अगर ऐसा कुछ यहाँ है, तो वो इसमें दिखेगा कि वो टीम के साथ कैसे पेश आती हैं, इसमें नहीं कि उन्होंने क्या महसूस किया।
     `,`
 # ਮੈਨੂੰ ਕਾਹਤੋਂ ਚੁਣਿਆ?
-scene ਕੀਰਤਨ ਪਿੱਛੋਂ ਤੁਸੀਂ ਇਕ ਗੱਲ ਦੱਸੀ ਸੀ। “ਇੰਜ ਲੱਗਾ ਜਿਵੇਂ ਇਕ ਸੁਰ ਮੇਰੇ ਅੰਦਰ ਗੂੰਜਦਾ ਰਹਿ ਗਿਆ।” ਹੁਣ ਤੁਹਾਨੂੰ ਕਿਹਾ ਏ ਕਿ ਸ਼ੁੱਕਰਵਾਰ ਦੀ ਬੈਠਕ ਵਿਚ ਨਵੇਂ ਆਉਣ ਵਾਲਿਆਂ ਨੂੰ ਜੀ ਆਇਆਂ ਆਖੋ। ਪਹਿਲੀ ਵਾਰ ਕਿਸੇ ਨੇ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀ ਸੌਂਪੀ ਏ। ਤੁਸੀਂ ਸਹੇਲੀ ਨੇਹਾ ਨੂੰ ਸੁਨੇਹਾ ਭੇਜਦੇ ਹੋ, “ਮੇਰੇ ਨਾਲ ਕਰੇਂਗੀ?”
-? text | “ਮੈਨੂੰ ਤਾਂ ਅਜੇ ਰੁਕਣ ਲਈ ਕਿਹੈ। ਮੈਨੂੰ ਕਦੇ ਇੰਜ ਮਹਿਸੂਸ ਨਹੀਂ ਹੋਇਆ। ਮੇਰੇ ਵਿਚ ਕੋਈ ਘਾਟ ਏ?” | ਆਪਣੇ ਤਜਰਬੇ ਤੋਂ ਉਹਨੂੰ ਕੀ ਦੱਸ ਸਕਦੇ ਹੋ?
-- future | “ਮੈਨੂੰ ਵੀ ਸਾਲ ਲੱਗੇ। ਜਦੋਂ ਇੰਜ ਲੱਗੂ ਓਦੋਂ ਤੈਨੂੰ ਪਤਾ ਲੱਗ ਜਾਊ ਕਿ ਤੂੰ ਤਿਆਰ ਏਂ।” | ਤੁਸੀਂ ਉਹਨੂੰ ਆਸ ਦੇਣੀ ਚਾਹੁੰਦੇ ਹੋ। ਜੋ ਤੁਹਾਨੂੰ ਇਕ ਪਲ ਮਹਿਸੂਸ ਹੋਇਆ ਉਹਦੀ ਉਡੀਕ ਕਰਨੀ ਉਹਦੇ ਲਈ ਕਿਵੇਂ ਜ਼ਰੂਰੀ ਹੋ ਗਈ?
-+ own | “ਮੇਰੇ ਲਈ ਉਸ ਪਲ ਦਾ ਕੀ ਮਤਲਬ ਸੀ ਇਹ ਜਾਣਦਾਂ। ਉਹਤੋਂ ਇਹ ਤਾਂ ਨਹੀਂ ਆਖ ਸਕਦਾ ਕਿ ਤੇਰੇ ਵਿਚ ਕੋਈ ਘਾਟ ਏ।” | ਤੁਹਾਡੇ ਲਈ ਉਹ ਪਲ ਕੀਮਤੀ ਹੋ ਸਕਦਾ ਏ। ਨੇਹਾ ਦੇ ਮਨ ਦੀ ਗੱਲ ਤੁਸੀਂ ਉਹਦੇ ਕੋਲੋਂ ਸੁਣ ਸਕਦੇ ਹੋ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਇਸ ਤਸਵੀਰ ਵਿਚ ਦਇਆ ਗਿਆਨ ਦਾ ਭੋਜਨ ਵਰਤਾਉਂਦੀ ਏ। ਹਰ ਦਿਲ ਵਿਚ ਨਾਦ ਦੀ ਪਵਿੱਤਰ ਧੁਨ ਵੱਜਦੀ ਏ। ਸਾਰਿਆਂ ਦਾ ਨਾਥ ਇਕ ਏ। ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦੇ ਚਸਕੇ ਨੂੰ ਇਕ ਹੋਰ ਈ ਸੁਆਦ ਆਖਿਆ ਏ। ਪਉੜੀ ਦੇ ਅਖ਼ੀਰ ਵਿਚ ਉਸੇ ਇਕ ਨੂੰ ਨਮਸਕਾਰ ਏ। ਇਸ ਜ਼ਿੰਮੇਵਾਰੀ ਵਿਚ ਤੁਹਾਨੂੰ ਕਾਹਦਾ ਚਾਅ ਏ?
-? choose | ਬੈਠਕ ਸੱਦਣ ਵਾਲੇ ਆਖਦੇ ਨੇ, “ਤੁਸੀਂ ਨਵੇਂ ਆਏ ਸਾਥੀਆਂ ਨੂੰ ਦੱਸ ਸਕੋਗੇ ਕਿ ਉਹਨਾਂ ਨੇ ਕੀ ਸੁਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਨੀ ਏ।” ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਨੂੰ ਅਜੇ ਵੀ ਜੀਅ ਕਰਦਾ ਏ। | ਤੁਸੀਂ ਕੀ ਸਲਾਹ ਦੇ ਸਕਦੇ ਹੋ?
-+ small | “ਮੈਨੂੰ ਬੜਾ ਚਾਅ ਹੋਊ। ਨੇਹਾ ਤੇ ਮੈਨੂੰ ਇਕ ਇਕ ਨਵੇਂ ਸਾਥੀ ਨੂੰ ਮਿਲਣ ਦਿਓ। ਵੇਖੋ ਅਸੀਂ ਕਿਵੇਂ ਸੁਣਦੇ ਆਂ।” | ਸੇਵਾ ਦੇ ਢੰਗ ਵਿਚ ਦਇਆ ਵੇਖ ਸਕਦੇ ਹੋ। ਕੀਹਦੇ ਦਿਲ ਵਿਚ ਨਾਦ ਏ, ਇਹ ਪਰਖਣ ਦਾ ਕੋਈ ਇਮਤਿਹਾਨ ਪਉੜੀ ਵਿਚ ਨਹੀਂ।
-- tell | “ਆਪਣਾ ਤਜਰਬਾ ਦੱਸ ਦਿਆਂਗਾ। ਆਪਣੇ ਨਾਲ ਮੇਲ ਕੇ ਉਹ ਵੇਖ ਸਕਣਗੇ ਕਿ ਕਿੰਨੀ ਕੁ ਤਰੱਕੀ ਹੋਈ ਏ।” | ਤੁਹਾਡੀ ਗੱਲ ਤੋਂ ਕਿਸੇ ਦਾ ਹੌਸਲਾ ਵਧ ਸਕਦਾ ਏ। ਪਰ ਕੀ ਤੁਹਾਡੇ ਤਜਰਬੇ ਤੋਂ ਉਹ ਆਪਣੇ ਦਿਲ ਦੀ ਗੱਲ ਪਰਖਣ?
-take ਮੇਰੇ ਲਈ ਇਕ ਸੁਰ ਬੜਾ ਕੀਮਤੀ ਸੀ। ਉਹਤੋਂ ਕਿਵੇਂ ਪਤਾ ਲੱਗਦਾ ਕਿ ਸਾਡੇ ਦੋਹਾਂ ਵਿਚੋਂ ਕੌਣ ਅੱਗੇ ਏ?
-today ਕੋਈ ਤੁਹਾਨੂੰ ਧਰਮ ਬਾਰੇ ਸਲਾਹ ਦੇਵੇ ਤਾਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਚਾਹੋਗੇ ਕਿ ਉਹ ਤੁਹਾਨੂੰ ਕੀ ਪੁੱਛੇ?
-@ exclude | ਹੋਰ ਥਾਂ ਇਕ ਸੇਵਾਦਾਰ ਨੂੰ ਨਾਂਹ ਕਰ ਦਿੱਤੀ ਗਈ। “ਉਹ ਆਪਣੇ ਇਕ ਅਨੋਖੇ ਤਜਰਬੇ ਦੀ ਗੱਲ ਕਰਦੇ ਨੇ। ਜਪੁਜੀ ਸਾਹਿਬ ਵਿਚ ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦੇ ਚਸਕੇ ਤੋਂ ਖ਼ਬਰਦਾਰ ਕੀਤਾ ਏ।” | ਕਿਹੜਾ ਸਵਾਲ ਕੰਮ ਆ ਸਕਦਾ ਏ?
-- rule | “ਇਹ ਨੇਮ ਰਹਿਣ ਦਈਏ? ਇਹਦੇ ਨਾਲ ਕੋਈ ਨਿਰਾ ਖ਼ਾਸ ਬਣਨ ਲਈ ਨਹੀਂ ਆਊ।” | ਤੁਸੀਂ ਵਿਖਾਵੇ ਤੋਂ ਬਚਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਆਪਣਾ ਤਜਰਬਾ ਦੱਸਣ ਨਾਲ ਕੀ ਇਹ ਸਿੱਧ ਹੁੰਦਾ ਏ ਕਿ ਉਹਨਾਂ ਕੋਲ ਕੋਈ ਸ਼ਕਤੀ ਏ ਜਾਂ ਉਹ ਇਹ ਚਾਹੁੰਦੇ ਨੇ?
-+ service | “ਕਿਸੇ ਨਵੇਂ ਸਾਥੀ ਕੋਲ ਉਹਨਾਂ ਨੂੰ ਬਹਿੰਦਿਆਂ ਵੇਖਿਆ ਏ? ਓਦੋਂ ਉਹ ਆਪਣੀ ਗੱਲ ਕਿਵੇਂ ਸੁਣਾਉਂਦੇ ਨੇ?” | ਆਪਣੀ ਕੀਮਤੀ ਗੱਲ ਕਿਸੇ ਨੂੰ ਦੱਸਣ ਤੇ ਉਹਦੇ ਸਿਰ ’ਤੇ ਦੂਜਿਆਂ ਉੱਤੇ ਹੱਕ ਜਤਾਉਣ ਵਿਚ ਫ਼ਰਕ ਏ।
+scene ਪਿਛਲੇ ਮਹੀਨੇ ਸ਼ੁੱਕਰਵਾਰ ਦੇ ਕੀਰਤਨ ਪਿੱਛੋਂ ਤੁਸੀਂ ਪ੍ਰਬੰਧਕ, ਮਿਸਿਜ਼ ਢਿੱਲੋਂ, ਨੂੰ ਇਕ ਪਲ ਬਾਰੇ ਦੱਸਿਆ ਸੀ: “ਇੰਜ ਲੱਗਾ ਜਿਵੇਂ ਇਕ ਸੁਰ ਮੇਰੇ ਅੰਦਰ ਗੂੰਜਦਾ ਰਹਿ ਗਿਆ।” ਹੁਣ ਉਹਨਾਂ ਨੇ ਆਖਿਆ ਏ ਕਿ ਸ਼ੁੱਕਰਵਾਰ ਦੀ ਬੈਠਕ ਵਿਚ ਨਵੇਂ ਆਉਣ ਵਾਲਿਆਂ ਨੂੰ ਜੀ ਆਇਆਂ ਆਖੋ, ਤੇ ਸ਼ੁਰੂ ਵਿਚ ਦੋ ਗੱਲਾਂ ਕਰੋ। ਪਹਿਲੀ ਵਾਰ ਕਿਸੇ ਨੇ ਤੁਹਾਨੂੰ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀ ਸੌਂਪੀ ਏ। ਤੁਹਾਡੀ ਸਹੇਲੀ ਨੇਹਾ ਦੋ ਸਾਲਾਂ ਤੋਂ ਹਰ ਸ਼ੁੱਕਰਵਾਰ ਆਉਂਦੀ ਏ। ਉਹਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਕਿ ਤੁਹਾਨੂੰ ਕਾਹਤੋਂ ਚੁਣਿਆ। ਉਹ ਸੁਨੇਹਾ ਭੇਜਦੀ ਏ: “ਵਧਾਈਆਂ! ਸੱਚ ਦੱਸਾਂ, ਮੈਨੂੰ ਕਦੇ ਇੰਜ ਦਾ ਕੁਝ ਮਹਿਸੂਸ ਨਹੀਂ ਹੋਇਆ। ਮੈਂ ਕੁਝ ਗ਼ਲਤ ਕਰ ਰਹੀ ਆਂ?”
+? text | ਨੇਹਾ ਦਾ ਸੁਨੇਹਾ ਸਕਰੀਨ ’ਤੇ ਏ। | ਤੁਸੀਂ ਜਵਾਬ ਵਿਚ ਕੀ ਲਿਖੋਗੇ?
+- future | “ਮੈਨੂੰ ਵੀ ਸਾਲ ਲੱਗੇ। ਆਉਂਦੀ ਰਹਿ, ਕਿਸੇ ਸ਼ੁੱਕਰਵਾਰ ਤੈਨੂੰ ਵੀ ਮਹਿਸੂਸ ਹੋਊ।” | ਤੁਸੀਂ ਉਹਨੂੰ ਆਸ ਦੇਣੀ ਚਾਹੁੰਦੇ ਹੋ। ਪਰ ਤੁਹਾਡਾ ਉਹ ਪਲ ਹੁਣ ਅਜਿਹੀ ਚੀਜ਼ ਬਣ ਗਿਆ ਜਿਹਦੀ ਉਹਨੇ ਉਡੀਕ ਕਰਨੀ ਏ।
++ own | “ਮੇਰੇ ਲਈ ਉਹਦਾ ਬੜਾ ਮਤਲਬ ਸੀ। ਉਹਤੋਂ ਇਹ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਤੇਰੇ ਵਿਚ ਕੋਈ ਘਾਟ ਏ।” | ਜੋ ਹੋਇਆ ਉਹ ਤੁਸੀਂ ਸਾਂਭ ਕੇ ਰੱਖ ਸਕਦੇ ਹੋ, ਉਹਨੂੰ ਪੈਮਾਨਾ ਬਣਾਏ ਬਿਨਾਂ। ਨੇਹਾ ਦੇ ਦਿਲ ਵਿਚ ਕੀ ਏ, ਇਹ ਉਹੀ ਦੱਸ ਸਕਦੀ ਏ।
+- drop | “ਸੱਚ ਪੁੱਛੇਂ ਤਾਂ ਅਹਿਸਾਸਾਂ ਦਾ ਕੋਈ ਮੁੱਲ ਨਹੀਂ। ਮੇਰੇ ਵਾਲਾ ਭੁੱਲ ਜਾ, ਬੱਸ ਆਉਂਦੀ ਰਹਿ।” | ਤੁਸੀਂ ਉਹਦੇ ਸਿਰੋਂ ਭਾਰ ਲਾਹੁਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤੇ ਇਹ ਦਇਆ ਏ। ਪਰ ਇਹਦੇ ਨਾਲ ਤੁਹਾਡਾ ਪਲ ਵੀ ਹੌਲਾ ਪੈ ਜਾਂਦਾ ਏ, ਤੇ ਤੁਸੀਂ ਉਹਨੂੰ ਦੱਸ ਦਿੰਦੇ ਹੋ ਕਿ ਉਹਦੇ ਮਨ ਵਿਚ ਕੀ ਹੋਣਾ ਚਾਹੀਦਾ ਏ, ਜਦੋਂ ਕਿ ਉਹਨੇ ਆਪਣੇ ਬਾਰੇ ਪੁੱਛਿਆ ਸੀ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜੋਗੀਆਂ ਦੇ ਸਾਂਝੇ ਭੋਜਨ ਨੂੰ ਨਵਾਂ ਅਰਥ ਦਿੰਦੇ ਨੇ। ਗਿਆਨ ਭੋਜਨ ਏ, ਤੇ ਦਇਆ ਉਹਨੂੰ ਵਰਤਾਉਂਦੀ ਏ। ਪਵਿੱਤਰ ਧੁਨ ਹਰ ਦਿਲ ਵਿਚ ਵੱਜਦੀ ਏ। ਸਭ ਦਾ ਨਾਥ ਇਕ ਏ, ਜਿਹਨੇ ਸਭ ਨੂੰ ਥੰਮ੍ਹਿਆ ਹੋਇਆ ਏ। ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦਾ ਚਸਕਾ ਹੋਰ ਈ ਸੁਆਦ ਏ। ਮੇਲ ਤੇ ਵਿਛੋੜਾ ਜਗਤ ਦੀ ਕਾਰ ਚਲਾਉਂਦੇ ਨੇ, ਤੇ ਪਉੜੀ ਉਸੇ ਇਕ ਨੂੰ ਨਮਸਕਾਰ ਨਾਲ ਪੂਰੀ ਹੁੰਦੀ ਏ।
+? talk | ਮਿਸਿਜ਼ ਢਿੱਲੋਂ ਦੀ ਈਮੇਲ ਆਉਂਦੀ ਏ: “ਜੀ ਆਇਆਂ ਆਖਦਿਆਂ ਉਹਨਾਂ ਨੂੰ ਦੱਸ ਦਿਓ ਕਿ ਕੀਰਤਨ ਵਿਚ ਕੀ ਸੁਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਨ, ਤਾਂ ਜੋ ਪਤਾ ਲੱਗੇ ਕਿ ਅਸਰ ਹੋ ਰਿਹਾ ਏ।” | ਸ਼ੁੱਕਰਵਾਰ ਲਈ ਤੁਸੀਂ ਕੀ ਸੋਚਦੇ ਹੋ?
++ ask | ਆਪਣਾ ਪਲ ਥੋੜ੍ਹੇ ਵਿਚ, ਇਕ ਜਣੇ ਦੀ ਗੱਲ ਵਾਂਗ ਦੱਸੋ, ਫੇਰ ਹਰ ਨਵੇਂ ਸਾਥੀ ਨੂੰ ਪੁੱਛੋ ਕਿ ਉਹਨਾਂ ਨੂੰ ਕੀਰਤਨ ਤਕ ਕੀ ਲਿਆਇਆ। | ਤੁਹਾਡਾ ਪਲ ਤੁਹਾਡਾ ਈ ਰਹਿ ਕੇ ਵਰਤਾਇਆ ਜਾਂਦਾ ਏ, ਇਮਤਿਹਾਨ ਬਣ ਕੇ ਨਹੀਂ। ਇਹ ਪੁੱਛਣਾ ਕਿ ਉਹਨਾਂ ਨੂੰ ਕੀ ਲਿਆਇਆ, ਮੰਨ ਕੇ ਤੁਰਦਾ ਏ ਕਿ ਉਹਨਾਂ ਅੰਦਰ ਪਹਿਲਾਂ ਈ ਕੁਝ ਚੱਲ ਰਿਹਾ ਏ।
+- listen | ਕੀਰਤਨ ਵਿਚ ਸੁਣਿਆ ਉਹ ਸੁਰ ਦੱਸੋ, ਤੇ ਇਹ ਵੀ ਕਿ ਕੀ ਸੁਣਨਾ ਏ, ਤਾਂ ਜੋ ਨਵਿਆਂ ਨੂੰ ਪਤਾ ਹੋਵੇ ਕਿ ਕਾਹਦੀ ਆਸ ਰੱਖਣ। | ਇਹ ਸੱਚਾ ਵੀ ਏ ਤੇ ਠੋਸ ਵੀ, ਤੇ ਨਵਿਆਂ ਨੂੰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਕੋਈ ਸਹਾਰਾ ਮਿਲ ਜਾਂਦਾ ਏ। ਪਰ ਤੁਹਾਡਾ ਪਲ ਇਕ ਪੈਮਾਨਾ ਬਣ ਜਾਂਦਾ ਏ ਜਿਹਦੇ ਨਾਲ ਹਰ ਕੋਈ ਆਪਣਾ ਦਿਲ ਮਿਣੂ।
+- facts | ਆਪਣਾ ਪਲ ਛੱਡ ਦਿਓ, ਬੱਸ ਕੰਮ ਦੀਆਂ ਗੱਲਾਂ ਦੱਸੋ: ਕਿੱਥੇ ਬਹਿਣਾ ਏ, ਜੋੜੇ ਕਿੱਥੇ ਰੱਖਣੇ ਨੇ, ਲੰਗਰ ਕਦੋਂ ਏ। | ਇਸ ਨਾਲ ਜੀ ਆਇਆਂ ਤੁਹਾਡੇ ਬਾਰੇ ਨਹੀਂ ਬਣਦਾ, ਤੇ ਅਜਿਹੀ ਮਦਦ ਵੀ ਕੰਮ ਦੀ ਏ। ਪਰ ਤੁਹਾਨੂੰ ਕੁਝ ਵਰਤਾਉਣ ਲਈ ਆਖਿਆ ਗਿਆ ਸੀ, ਤੇ ਆਪਣੀ ਇਕੋ ਗੱਲ ਰੋਕ ਲੈਣਾ ਈ ਇਕੱਲਾ ਨਿਮਰ ਰਾਹ ਨਹੀਂ।
+take ਮੇਰੇ ਲਈ ਇਕ ਸੁਰ ਬੜਾ ਕੀਮਤੀ ਸੀ। ਮੈਂ ਉਹਨੂੰ ਆਪਣਾ ਆਖ ਕੇ ਸਾਂਝਾ ਕਰ ਸਕਦੀ ਹਾਂ, ਕਿਸੇ ਲਈ ਪੈਮਾਨਾ ਬਣਾਏ ਬਿਨਾਂ।
+today ਕਿਸੇ ਨੂੰ ਧਰਮ ਬਾਰੇ ਸਲਾਹ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਉਹਨਾਂ ਨਾਲ ਪਹਿਲਾਂ ਈ ਕੀ ਹੋ ਰਿਹਾ ਏ।
+@ roti | ਕੁਝ ਮਹੀਨਿਆਂ ਪਿੱਛੋਂ ਗੁਰਦੁਆਰੇ ਦੇ ਲੰਗਰ ਵਿਚ ਪ੍ਰਬੰਧਕ ਚਾਹੁੰਦੇ ਨੇ ਕਿ ਮਿਸਿਜ਼ ਭਾਟੀਆ ਪ੍ਰਸ਼ਾਦੇ ਪਕਾਉਣ ਵਾਲੀ ਟੋਲੀ ਦੀ ਅਗਵਾਈ ਛੱਡ ਦੇਣ। “ਉਹ ਸਭ ਨੂੰ ਆਪਣੇ ਇਕ ਦਰਸ਼ਨ ਬਾਰੇ ਦੱਸਦੇ ਰਹਿੰਦੇ ਨੇ। ਜਪੁਜੀ ਸਾਹਿਬ ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦੇ ਚਸਕੇ ਤੋਂ ਖ਼ਬਰਦਾਰ ਕਰਦਾ ਏ।” | ਤੁਸੀਂ ਕੀ ਸੁਝਾਅ ਦਿਓਗੇ?
+- rule | “ਠੀਕ ਏ। ਜਿਹੜੇ ਮੁੜ ਮੁੜ ਦਰਸ਼ਨਾਂ ਦੀਆਂ ਗੱਲਾਂ ਕਰਨ, ਉਹ ਏਥੇ ਟੋਲੀ ਦੀ ਅਗਵਾਈ ਨਾ ਕਰਨ, ਭਾਵੇਂ ਕਿੰਨੇ ਵੀ ਭਲੇ ਹੋਣ।” | ਤੁਸੀਂ ਸੇਵਾ ਵਿਚ ਰੁਤਬੇ ਦੀ ਭੁੱਖ ਨਹੀਂ ਆਉਣ ਦੇਣਾ ਚਾਹੁੰਦੇ, ਤੇ ਇਹ ਮਾਇਨੇ ਰੱਖਦਾ ਏ। ਪਰ ਆਪਣਾ ਤਜਰਬਾ ਦੱਸਣਾ ਸਿੱਧੀਆਂ ਦਾ ਦਾਅਵਾ ਨਹੀਂ, ਤੇ ਅਜਿਹਾ ਨੇਮ ਦਿਲਾਂ ਨੂੰ ਉਹਨਾਂ ਦੀਆਂ ਦੱਸੀਆਂ ਗੱਲਾਂ ਨਾਲ ਉੱਚਾ ਨੀਵਾਂ ਕਰਦਾ ਏ।
+- tell | “ਉਹਨਾਂ ਨੂੰ ਰਹਿਣ ਦਿਓ, ਪਰ ਮੈਂ ਉਹਨਾਂ ਨੂੰ ਪਉੜੀ ਸਮਝਾ ਦਿਆਂਗੀ ਤਾਂ ਜੋ ਉਹ ਆਪਣੇ ਦਰਸ਼ਨ ਨੂੰ ਐਨਾ ਵੱਡਾ ਨਾ ਬਣਾਉਣ।” | ਤੁਸੀਂ ਉਹਨਾਂ ਨੂੰ ਰੱਖਣਾ ਵੀ ਚਾਹੁੰਦੇ ਹੋ ਤੇ ਪਿਆਰ ਨਾਲ ਸੋਧਣਾ ਵੀ। ਪਰ ਇੰਜ ਤੁਸੀਂ ਉਹਨਾਂ ਦੇ ਮਨ ਦੇ ਤਜਰਬੇ ’ਤੇ ਫ਼ੈਸਲਾ ਸੁਣਾ ਦਿਓਗੇ, ਪਉੜੀ ਨੂੰ ਸਬੂਤ ਬਣਾ ਕੇ।
++ watch | “ਪਹਿਲਾਂ ਵੇਖੀਏ ਉਹ ਅਗਵਾਈ ਕਿਵੇਂ ਕਰਦੇ ਨੇ: ਉਹਨਾਂ ਦੀ ਗੱਲ ਦੂਜਿਆਂ ਨੂੰ ਥਾਂ ਦਿੰਦੀ ਏ, ਜਾਂ ਉਹਨਾਂ ਨੂੰ ਬਾਕੀਆਂ ਤੋਂ ਉੱਤੇ ਰੱਖਦੀ ਏ।” | ਪਉੜੀ ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦੇ ਚਸਕੇ ਨੂੰ ਹੋਰ ਈ ਸੁਆਦ ਆਖਦੀ ਏ। ਜੇ ਏਥੇ ਇਹੋ ਜਿਹਾ ਕੁਝ ਹੈ, ਤਾਂ ਉਹ ਇਹਦੇ ਵਿਚ ਦਿਸੂ ਕਿ ਉਹ ਟੋਲੀ ਨਾਲ ਕਿਵੇਂ ਵਰਤਦੇ ਨੇ, ਇਹਦੇ ਵਿਚ ਨਹੀਂ ਕਿ ਉਹਨਾਂ ਨੇ ਕੀ ਮਹਿਸੂਸ ਕੀਤਾ।
     `),
     adult:story(`
 # Two trains
-scene Your train pulls in just as your nephew’s leaves. He’s gone away for his first job. Your sister is waiting with two cups of tea. “At least one of you is coming home,” she says. “Three people have already told me it was written.” You were about to offer her a line from Japji.
-~ What were you hoping the words would do?
-= Give her something to hold on to. | They helped you once. You’ve never forgotten who sat with you that day.
+scene Your train pulls in just as your nephew’s pulls out. He’s off to his first job, three hundred miles away. Your sister is waiting on the platform with two cups of tea. “At least one of you is coming home,” she says. “Three people have already told me it was written.” You were about to offer her the line from Japji about meeting and parting, the one that steadied you once.
+~ What were you hoping the line would do?
+= Give her something to hold on to. | It held you once. You’ve never forgotten who sat with you that day.
 = Help me find a way into this conversation. | You’d been looking forward to a week with her. Now you hardly know what to say.
-read In the meal Guru Nanak Dev Ji describes, spiritual wisdom is the food and compassion serves it. The sacred sound resounds in every heart. Meeting and parting come into the picture, and what falls to our share. Then we bow to the One who remains the same through every age.
-? tea | “I don’t know how I’m going to open his bedroom door tonight.” She’s still holding out your tea. | If compassion does the serving, what might you offer now?
-+ company | “I’ll miss him too. Would you like me there when you open it?” | You take the tea. You can offer to stand beside her at the very door she’s afraid to open.
-- plan | “Think how well it’s worked out. I’ve been sent to you just as he had to go.” | Your arrival could be a comfort. Can you know why the two trains came and went together?
-? words | Later she brings up Japji herself. “What are those words about meeting and parting? I’d like to hear them.” | What might compassion serve this time?
-- protect | “Let’s wait till you feel better. You’ve heard enough about things being written.” | You remember how she felt at the station. What is she asking for now?
-+ both | “I hear both trains in that line. Let’s read on together till we bow to the One.” | You can share the words that helped you, all the way to the enduring One, without explaining her son’s departure for her.
-take I had a line ready at the station. I heard it differently when she asked for it.
-today Has anyone ever known when you wanted words from Gurbani and when you needed company first?
-@ wedding | At a wedding a friend wipes her eyes. The couple are moving overseas. “I prayed so long for them to be together. Why am I crying?” | What might the two trains help you say?
-+ tears | “You can be glad they’ve found each other and still feel the parting. I’ll miss them too.” | You’re making room for both movements of the Pauri in one moment of her life.
-- cheer | “Think of how long you waited for this day. There’ll be time to miss them later.” | You want her to enjoy the wedding. Do meeting and parting have to take turns?
+= Show her the timing means something. | Arriving just as he left feels too exact to mean nothing. Wanting it to mean something is human.
+read In the meal Guru Nanak Dev Ji describes, spiritual wisdom is the food and compassion serves it. The sacred sound rings in every heart. One Master holds all, and the lure of miraculous powers is another taste. Then comes the line you remembered: sanjog and vijog, meeting and parting, these two keep the world’s work going, and each one’s portion comes by the account. One reading hears in it the One’s order, bringing beings together and drawing them apart. The Pauri ends with a bow to the One who stays the same through every age.
+? tea | “I don’t know how I’m going to open his bedroom door tonight.” She’s still holding out your tea. | What do you offer her now?
+- line | Tell her the line now: meeting and parting both run the world, so this parting has its place too. | It’s true to the Pauri, and it once steadied you. But she’s just counted three people telling her it was written. Served now, it lands as a fourth reason, when she spoke about a door.
++ door | Take the tea. “I’ll miss him too. Shall I be there when you open it?” | You serve company before words, at the very door she’s afraid to open. The line will still be there when she wants it.
+- sent | “I arrive just as he leaves. Don’t you think I was sent to you for this?” | Your arrival could comfort her. But can you know why the two trains came and went together? That offers her a reason, not company.
+? words | Later, at her kitchen table, she brings up Japji herself. “What are those words about meeting and parting? I’d like to hear them.” | What do you do?
+- protect | Suggest leaving it until she feels steadier. She’s heard enough about things being written. | You remember the platform and want to protect her. But she’s asking now, and holding the words back decides for her.
++ both | “I hear both trains in that line. Let’s read the Japji words together, right to the bow.” | You share the words that held you, all the way to the One who stays the same, without explaining her son’s leaving for her.
+- explain | Read it, then explain how meeting and parting come by the account, so she can see why he had to go. | You know this line well and want to give her all of it. But no one can tell her why her son had to go, and she asked to hear the words.
+take At the station I had a line ready to explain things. When she asked for it, we read it together, and I heard both trains in it.
+today Before you offer Gurbani to someone hurting, notice whether they’re asking for words or for company.
+@ foster | For two years your neighbour Joan has fostered a boy called Toby. Next week he goes home to his mum. At his goodbye tea she wipes her eyes. “I prayed for this every night. Now it’s happening, and I can’t stop crying.” | What do you say?
++ both | “You can be glad he’s going home and still grieve the goodbye. I’m here for both.” | You make room for both movements in one moment of her life, and you stay beside her in it.
+- meant | “Your prayers were answered. It was meant to be, so try to be happy for him.” | It honours her faith, and you want her to have the joy she prayed for. But it turns the meeting into a reason she shouldn’t feel the parting.
+- teach | Tell her the line from Japji about meeting and parting, and what it has taught you. | It’s the wisdom that held you, and the sacred sound rings in her heart too. But she hasn’t asked for a teaching. Right now she’s asking you to stay with her tears.
     `,`
 # दो रेलगाड़ियाँ
-scene आपकी गाड़ी स्टेशन पर पहुँची तो भानजे की छूट रही थी। वो पहली नौकरी के लिए दूसरे शहर जा रहा है। बहन चाय के दो कप लिए खड़ी है। “चलो, कोई तो घर आ रहा है,” वो बोली। “तीन लोग मुझे बता चुके हैं कि ये सब लिखा था।” आप भी उसे जपजी साहिब की एक पंक्ति सुनाने वाले थे।
-~ उन बोलों से क्या उम्मीद थी?
-= उसे कुछ सहारा मिलेगा। | कभी उन बोलों ने आपको सहारा दिया था। उस दिन आपके पास कौन बैठा था ये आज तक याद है।
+scene आपकी गाड़ी प्लेटफ़ॉर्म पर लगी ही थी कि भानजे की गाड़ी चल पड़ी। वो पहली नौकरी के लिए पाँच सौ किलोमीटर दूर जा रहा है। बहन चाय के दो कप लिए खड़ी है। “चलो, कोई तो घर आ रहा है,” वो कहती है। “तीन लोग मुझे बता चुके हैं कि ये सब लिखा था।” आप उसे जपजी साहिब की मिलने और बिछड़ने वाली वो पंक्ति सुनाने ही वाले थे, जिसने कभी आपको थामा था।
+~ उस पंक्ति से आपको क्या उम्मीद थी?
+= उसे कुछ सहारा मिलेगा। | कभी उन बोलों ने आपको सहारा दिया था। उस दिन आपके पास कौन बैठा था, ये आज तक याद है।
 = मुझे बात शुरू करने का कोई रास्ता मिलेगा। | कितने चाव से एक हफ़्ता उसके साथ बिताने आए थे। अभी समझ नहीं आ रहा कि क्या कहें।
-read गुरु नानक देव जी जिस भोजन की बात करते हैं उसमें आत्मिक ज्ञान खाना है और दया उसे परोसती है। हर दिल में नाद की पवित्र धुन गूँजती है। मिलना और बिछड़ना साथ आते हैं। लेखे में जो हमारे हिस्से आए उसका ज़िक्र भी है। आख़िर में उस एक को नमन है जो हर युग में एक सा रहता है।
-? tea | “पता नहीं आज रात उसके कमरे का दरवाज़ा कैसे खोलूँगी।” चाय का कप अभी भी आपकी तरफ़ बढ़ा हुआ है। | अगर परोसने वाली दया है तो अभी आप क्या देंगे?
-+ company | “मुझे भी उसकी याद आएगी। दरवाज़ा खोलते वक़्त मैं साथ रहूँ?” | आपने चाय ले ली। जिस दरवाज़े को खोलने से वो डर रही है, वहीं आप उसके साथ खड़े हो सकते हैं।
-- plan | “सोचो, सब कितने अच्छे से हुआ है। उसके जाने के वक़्त ही मुझे तुम्हारे पास भेज दिया।” | आपके आने से सहारा मिल सकता है। दोनों गाड़ियाँ एक ही वक़्त पर क्यों मिलीं ये आप कैसे जानेंगे?
-? words | बाद में वो ख़ुद जपजी साहिब की बात छेड़ती है। “मिलने और बिछड़ने वाले बोल क्या हैं? सुनने का मन है।” | इस बार दया क्या परोसेगी?
-- protect | “मन ज़रा सँभलने दो। क्या लिखा था इस बारे में तुम बहुत सुन चुकी हो।” | आपको याद है स्टेशन पर उसे कैसा लग रहा था। अब वो क्या चाहती है?
-+ both | “चलो पढ़ें। मुझे तो उन बोलों में अपनी दोनों गाड़ियाँ सुनाई देती हैं। आगे नमन वाले बोल भी पढ़ें?” | जिन बोलों ने सहारा दिया उन्हें नमन तक साथ पढ़ सकते हैं। बेटे के जाने की वजह बताना ज़रूरी नहीं।
-take स्टेशन पर मेरे पास एक पंक्ति तैयार थी। जब उसने सुनाने को कहा तो वही पंक्ति कुछ और सुनाई दी।
-today किसने ये समझा कि कब आपका मन गुरबाणी सुनने को था और कब पहले किसी का साथ चाहिए था?
-@ wedding | शादी में सहेली आँखें पोंछ रही है। नया जोड़ा विदेश जा रहा है। “इतने दिन अरदास की कि ये दोनों मिल जाएँ। आज रो क्यों रही हूँ?” | दोनों रेलगाड़ियाँ याद करके उससे क्या कह सकते हैं?
-+ tears | “दोनों के मिलने की ख़ुशी भी हो सकती है और बिछड़ने का दुख भी। मुझे भी उनकी याद आएगी।” | उसकी ज़िंदगी के एक ही पल में पौड़ी की दोनों बातों की जगह है।
-- cheer | “सोचो, इस दिन का कितना इंतज़ार था तुम्हें। उन्हें याद करने का तो बाद में भी वक़्त मिलेगा।” | आप चाहते हैं कि वो शादी की ख़ुशी मनाए। क्या मिलने और बिछड़ने की अलग-अलग बारी होनी ज़रूरी है?
+= उसे दिखेगा कि इस वक़्त का कोई मतलब है। | ठीक उसी पल पहुँचना इतना सटीक लगता है कि बेमतलब नहीं हो सकता। ऐसा चाहना इंसानी है।
+read गुरु नानक देव जी जिस भोजन की बात करते हैं उसमें आत्मिक ज्ञान भोजन है, और दया उसे परोसती है। हर दिल में पवित्र धुन गूँजती है। सबका नाथ एक है, और चमत्कारी शक्तियों का चाव एक अलग ही स्वाद है। फिर वो पंक्ति आती है जो आपको याद थी: संजोग और विजोग, यानी मिलना और बिछड़ना, ये दोनों दुनिया का काम चलाते हैं, और लेखे के हिसाब से हर एक का हिस्सा आता है। एक अर्थ में इसमें उस एक का हुक्म सुनाई देता है जो जीवों को मिलाता भी है और अलग भी करता है। पौड़ी उस एक को नमन के साथ पूरी होती है जो हर युग में एक सा रहता है।
+? tea | “पता नहीं आज रात उसके कमरे का दरवाज़ा कैसे खोलूँगी।” चाय का कप अब भी आपकी तरफ़ बढ़ा हुआ है। | अभी आप उसे क्या देंगे?
+- line | उसे अभी वो पंक्ति सुना दें: मिलना और बिछड़ना दोनों दुनिया चलाते हैं, तो इस बिछड़ने की भी अपनी जगह है। | ये पौड़ी के हिसाब से सच है, और कभी इसने आपको थामा था। पर वो अभी गिनकर बता चुकी है कि तीन लोगों ने कहा ये लिखा था। अभी सुनाई गई तो ये चौथी वजह बनकर पहुँचेगी, जबकि उसने दरवाज़े की बात की थी।
++ door | चाय ले लें। “मुझे भी उसकी याद आएगी। दरवाज़ा खोलते वक़्त मैं साथ रहूँ?” | आप बातों से पहले साथ परोसते हैं, उसी दरवाज़े पर जिसे खोलने से वो डर रही है। पंक्ति तब भी वहीं होगी जब वो उसे चाहेगी।
+- sent | “मैं ठीक उसी वक़्त पहुँचा जब वो गया। तुम्हें नहीं लगता कि मुझे इसीलिए भेजा गया?” | आपके आने से उसे सहारा मिल सकता है। पर क्या आप जान सकते हैं कि दोनों गाड़ियाँ एक ही वक़्त क्यों आईं और गईं? इससे उसे साथ नहीं, एक और वजह मिलती है।
+? words | बाद में रसोई की मेज़ पर वो ख़ुद जपजी साहिब की बात छेड़ती है। “मिलने और बिछड़ने वाले बोल क्या हैं? सुनने का मन है।” | आप क्या करेंगे?
+- protect | कहें कि जब मन थोड़ा सँभल जाए तब पढ़ेंगे। “लिखा था” वाली बातें वो पहले ही बहुत सुन चुकी है। | आपको प्लेटफ़ॉर्म याद है और आप उसे बचाना चाहते हैं। पर वो अभी माँग रही है, और बोल रोक लेना उसकी जगह ख़ुद फ़ैसला कर देना है।
++ both | “मुझे उस पंक्ति में आज की दोनों गाड़ियाँ सुनाई देती हैं। जपजी साहिब के वो बोल साथ पढ़ें, नमन तक।” | जिन बोलों ने आपको थामा, उन्हें आप उस एक तक साथ पढ़ते हैं जो हमेशा एक सा रहता है, बेटे के जाने की वजह बताए बिना।
+- explain | पढ़कर समझाएँ कि मिलना और बिछड़ना लेखे से आते हैं, ताकि वो देख सके कि उसे क्यों जाना पड़ा। | आप इस पंक्ति को अच्छी तरह जानते हैं और उसे सब कुछ देना चाहते हैं। पर कोई उसे नहीं बता सकता कि उसके बेटे को क्यों जाना पड़ा, और उसने तो बस बोल सुनने को कहा था।
+take स्टेशन पर मेरे पास समझाने के लिए एक पंक्ति तैयार थी। जब उसने ख़ुद माँगी, तो हमने उसे साथ पढ़ा, और मुझे उसमें दोनों गाड़ियाँ सुनाई दीं।
+today किसी दुखी इंसान को गुरबाणी सुनाने से पहले देखें कि वो बोल माँग रहा है या साथ।
+@ foster | दो साल से आपकी पड़ोसन जोन टोबी नाम के एक लड़के को फ़ॉस्टर माँ बनकर पाल रही है। अगले हफ़्ते वो अपनी माँ के पास घर लौट रहा है। विदाई की चाय पर जोन आँखें पोंछती है। “हर रात यही प्रार्थना की थी। अब ये हो रहा है, और मेरे आँसू नहीं रुक रहे।” | आप क्या कहेंगे?
++ both | “वो घर जा रहा है, इसकी ख़ुशी भी हो सकती है और विदाई का दुख भी। मैं दोनों में तुम्हारे साथ हूँ।” | आप उसकी ज़िंदगी के एक ही पल में दोनों के लिए जगह बनाते हैं, और उस पल में उसके साथ खड़े रहते हैं।
+- meant | “तुम्हारी प्रार्थना सुन ली गई। ये तो होना ही था, तो अब उसके लिए ख़ुश रहने की कोशिश करो।” | इससे उसकी आस्था का मान होता है, और आप चाहते हैं कि उसे वो ख़ुशी मिले जिसकी उसने प्रार्थना की थी। पर इससे मिलना एक वजह बन जाता है कि वो बिछड़ने को महसूस न करे।
+- teach | उसे जपजी साहिब की मिलने-बिछड़ने वाली पंक्ति बताएँ, और ये भी कि उसने आपको क्या सिखाया। | ये वो समझ है जिसने आपको थामा, और पवित्र धुन उसके दिल में भी गूँजती है। पर उसने कोई सीख नहीं माँगी। अभी वो चाहती है कि कोई उसके आँसुओं के साथ रहे।
     `,`
 # ਦੋ ਗੱਡੀਆਂ
-scene ਤੁਹਾਡੀ ਗੱਡੀ ਸਟੇਸ਼ਨ ’ਤੇ ਪਹੁੰਚੀ ਤਾਂ ਭਾਣਜੇ ਦੀ ਤੁਰ ਰਹੀ ਸੀ। ਉਹ ਪਹਿਲੀ ਨੌਕਰੀ ਲਈ ਦੂਜੇ ਸ਼ਹਿਰ ਜਾ ਰਿਹਾ ਏ। ਭੈਣ ਚਾਹ ਦੇ ਦੋ ਕੱਪ ਲਈ ਖੜ੍ਹੀ ਏ। “ਚਲੋ, ਕੋਈ ਤਾਂ ਘਰ ਆ ਰਿਹੈ,” ਉਹ ਆਖਦੀ ਏ। “ਤਿੰਨ ਜਣੇ ਮੈਨੂੰ ਦੱਸ ਚੁੱਕੇ ਨੇ ਕਿ ਇਹ ਸਭ ਲਿਖਿਆ ਸੀ।” ਤੁਸੀਂ ਵੀ ਉਹਨੂੰ ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਇਕ ਤੁਕ ਸੁਣਾਉਣ ਲੱਗੇ ਸੀ।
-~ ਉਹਨਾਂ ਬੋਲਾਂ ਤੋਂ ਕੀ ਆਸ ਸੀ?
-= ਉਹਨੂੰ ਕੁਝ ਆਸਰਾ ਮਿਲੂ। | ਕਦੇ ਉਹਨਾਂ ਬੋਲਾਂ ਨੇ ਤੁਹਾਨੂੰ ਆਸਰਾ ਦਿੱਤਾ ਸੀ। ਉਸ ਦਿਨ ਤੁਹਾਡੇ ਕੋਲ ਕੌਣ ਬੈਠਾ ਸੀ ਇਹ ਅੱਜ ਤਕ ਚੇਤੇ ਏ।
+scene ਤੁਹਾਡੀ ਗੱਡੀ ਪਲੇਟਫ਼ਾਰਮ ’ਤੇ ਲੱਗੀ ਈ ਸੀ ਕਿ ਭਾਣਜੇ ਦੀ ਗੱਡੀ ਤੁਰ ਪਈ। ਉਹ ਪਹਿਲੀ ਨੌਕਰੀ ਲਈ ਪੰਜ ਸੌ ਕਿਲੋਮੀਟਰ ਦੂਰ ਜਾ ਰਿਹਾ ਏ। ਭੈਣ ਚਾਹ ਦੇ ਦੋ ਕੱਪ ਫੜੀ ਖੜ੍ਹੀ ਏ। “ਚਲੋ, ਕੋਈ ਤਾਂ ਘਰ ਆ ਰਿਹੈ,” ਉਹ ਆਖਦੀ ਏ। “ਤਿੰਨ ਜਣੇ ਮੈਨੂੰ ਦੱਸ ਚੁੱਕੇ ਨੇ ਕਿ ਇਹ ਸਭ ਲਿਖਿਆ ਸੀ।” ਤੁਸੀਂ ਵੀ ਉਹਨੂੰ ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਮੇਲ ਤੇ ਵਿਛੋੜੇ ਵਾਲੀ ਉਹ ਤੁਕ ਸੁਣਾਉਣ ਈ ਲੱਗੇ ਸੀ, ਜਿਹਨੇ ਕਦੇ ਤੁਹਾਨੂੰ ਥੰਮ੍ਹਿਆ ਸੀ।
+~ ਉਸ ਤੁਕ ਤੋਂ ਤੁਹਾਨੂੰ ਕੀ ਆਸ ਸੀ?
+= ਉਹਨੂੰ ਕੁਝ ਆਸਰਾ ਮਿਲੂ। | ਕਦੇ ਉਹਨਾਂ ਬੋਲਾਂ ਨੇ ਤੁਹਾਨੂੰ ਆਸਰਾ ਦਿੱਤਾ ਸੀ। ਉਸ ਦਿਨ ਤੁਹਾਡੇ ਕੋਲ ਕੌਣ ਬੈਠਾ ਸੀ, ਇਹ ਅੱਜ ਤਕ ਚੇਤੇ ਏ।
 = ਮੈਨੂੰ ਗੱਲ ਤੋਰਨ ਦਾ ਕੋਈ ਰਾਹ ਲੱਭੂ। | ਕਿੰਨੇ ਚਾਅ ਨਾਲ ਇਕ ਹਫ਼ਤਾ ਉਹਦੇ ਨਾਲ ਬਿਤਾਉਣ ਆਏ ਸੀ। ਹੁਣ ਸੁੱਝ ਨਹੀਂ ਰਿਹਾ ਕਿ ਕੀ ਆਖੀਏ।
-read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜਿਹੜੇ ਭੋਜਨ ਦੀ ਗੱਲ ਕਰਦੇ ਨੇ ਉਹਦੇ ਵਿਚ ਆਤਮਕ ਗਿਆਨ ਖਾਣਾ ਏ ਤੇ ਦਇਆ ਉਹਨੂੰ ਵਰਤਾਉਂਦੀ ਏ। ਹਰ ਦਿਲ ਵਿਚ ਨਾਦ ਦੀ ਪਵਿੱਤਰ ਧੁਨ ਵੱਜਦੀ ਏ। ਸੰਜੋਗ ਤੇ ਵਿਜੋਗ, ਭਾਵ ਮੇਲ ਤੇ ਵਿਛੋੜਾ, ਇਕੱਠੇ ਆਉਂਦੇ ਨੇ। ਲੇਖੇ ਵਿਚ ਜੋ ਸਾਡੇ ਹਿੱਸੇ ਆਵੇ ਉਹਦਾ ਜ਼ਿਕਰ ਵੀ ਏ। ਅਖ਼ੀਰ ਵਿਚ ਉਸ ਇਕ ਨੂੰ ਨਮਸਕਾਰ ਏ ਜਿਹੜਾ ਹਰ ਜੁਗ ਵਿਚ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਏ।
-? tea | “ਪਤਾ ਨਹੀਂ ਅੱਜ ਰਾਤੀਂ ਉਹਦੇ ਕਮਰੇ ਦਾ ਬੂਹਾ ਕਿਵੇਂ ਖੋਲ੍ਹਾਂਗੀ।” ਚਾਹ ਦਾ ਕੱਪ ਅਜੇ ਵੀ ਤੁਹਾਡੇ ਵੱਲ ਵਧਾਇਆ ਹੋਇਆ ਏ। | ਜੇ ਵਰਤਾਉਣ ਵਾਲੀ ਦਇਆ ਏ ਤਾਂ ਹੁਣ ਤੁਸੀਂ ਕੀ ਦਿਓਗੇ?
-+ company | “ਮੈਨੂੰ ਵੀ ਉਹਦੀ ਯਾਦ ਆਊ। ਬੂਹਾ ਖੋਲ੍ਹਣ ਵੇਲੇ ਮੈਂ ਨਾਲ ਹੋਵਾਂ?” | ਤੁਸੀਂ ਚਾਹ ਲੈ ਲਈ। ਜਿਹੜਾ ਬੂਹਾ ਖੋਲ੍ਹਣ ਤੋਂ ਉਹ ਡਰ ਰਹੀ ਏ, ਉੱਥੇ ਈ ਤੁਸੀਂ ਉਹਦੇ ਨਾਲ ਖੜ੍ਹ ਸਕਦੇ ਹੋ।
-- plan | “ਸੋਚ, ਸਭ ਕਿੰਨਾ ਚੰਗਾ ਹੋਇਆ। ਉਹਦੇ ਜਾਣ ਵੇਲੇ ਈ ਮੈਨੂੰ ਤੇਰੇ ਕੋਲ ਭੇਜ ਦਿੱਤਾ।” | ਤੁਹਾਡੇ ਆਉਣ ਨਾਲ ਆਸਰਾ ਮਿਲ ਸਕਦਾ ਏ। ਦੋਵੇਂ ਗੱਡੀਆਂ ਇਕੋ ਵੇਲੇ ਕਿਉਂ ਮਿਲੀਆਂ, ਇਹ ਤੁਸੀਂ ਕਿਵੇਂ ਜਾਣੋਗੇ?
-? words | ਮਗਰੋਂ ਉਹ ਆਪ ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਗੱਲ ਛੇੜਦੀ ਏ। “ਮੇਲ ਤੇ ਵਿਛੋੜੇ ਵਾਲੇ ਬੋਲ ਕੀ ਨੇ? ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ।” | ਐਤਕੀਂ ਦਇਆ ਕੀ ਵਰਤਾਊ?
-- protect | “ਮਨ ਰਤਾ ਸੰਭਲਣ ਦੇ। ਕੀ ਲਿਖਿਆ ਸੀ, ਉਹਦੇ ਬਾਰੇ ਤੂੰ ਬਥੇਰਾ ਸੁਣ ਚੁੱਕੀ ਏਂ।” | ਤੁਹਾਨੂੰ ਚੇਤੇ ਏ ਸਟੇਸ਼ਨ ’ਤੇ ਉਹਦੇ ਮਨ ਦਾ ਕੀ ਹਾਲ ਸੀ। ਹੁਣ ਉਹ ਕੀ ਚਾਹੁੰਦੀ ਏ?
-+ both | “ਚੱਲ, ਪੜ੍ਹੀਏ। ਮੈਨੂੰ ਤਾਂ ਉਹਨਾਂ ਬੋਲਾਂ ਵਿਚ ਆਪਣੀਆਂ ਦੋਵੇਂ ਗੱਡੀਆਂ ਸੁਣਦੀਆਂ ਨੇ। ਅੱਗੇ ਨਮਸਕਾਰ ਵਾਲੇ ਬੋਲ ਵੀ ਪੜ੍ਹੀਏ?” | ਜਿਹਨਾਂ ਬੋਲਾਂ ਨੇ ਆਸਰਾ ਦਿੱਤਾ ਉਹ ਨਮਸਕਾਰ ਤਕ ਰਲ਼ ਕੇ ਪੜ੍ਹ ਸਕਦੇ ਹੋ। ਪੁੱਤ ਦੇ ਜਾਣ ਦੀ ਵਜ੍ਹਾ ਦੱਸਣੀ ਜ਼ਰੂਰੀ ਨਹੀਂ।
-take ਸਟੇਸ਼ਨ ’ਤੇ ਮੇਰੇ ਕੋਲ ਇਕ ਤੁਕ ਤਿਆਰ ਸੀ। ਜਦੋਂ ਉਹਨੇ ਸੁਣਾਉਣ ਲਈ ਕਿਹਾ ਤਾਂ ਓਹੀ ਤੁਕ ਕੁਝ ਹੋਰ ਸੁਣਾਈ ਦਿੱਤੀ।
-today ਕੀਹਨੇ ਇਹ ਸਮਝਿਆ ਕਿ ਕਦੋਂ ਤੁਹਾਡਾ ਜੀਅ ਗੁਰਬਾਣੀ ਸੁਣਨ ਨੂੰ ਸੀ ਤੇ ਕਦੋਂ ਪਹਿਲਾਂ ਕਿਸੇ ਦਾ ਸਾਥ ਚਾਹੀਦਾ ਸੀ?
-@ wedding | ਵਿਆਹ ਵਿਚ ਸਹੇਲੀ ਅੱਖਾਂ ਪੂੰਝ ਰਹੀ ਏ। ਨਵਾਂ ਜੋੜਾ ਪਰਦੇਸ ਜਾ ਰਿਹਾ ਏ। “ਐਨੇ ਦਿਨ ਅਰਦਾਸ ਕੀਤੀ ਕਿ ਇਹ ਦੋਵੇਂ ਮਿਲ ਜਾਣ। ਅੱਜ ਰੋ ਕਾਹਤੋਂ ਰਹੀ ਆਂ?” | ਦੋਵੇਂ ਗੱਡੀਆਂ ਚੇਤੇ ਕਰ ਕੇ ਉਹਨੂੰ ਕੀ ਆਖ ਸਕਦੇ ਹੋ?
-+ tears | “ਦੋਹਾਂ ਦੇ ਮਿਲਣ ਦਾ ਚਾਅ ਵੀ ਹੋ ਸਕਦਾ ਏ ਤੇ ਵਿਛੜਨ ਦਾ ਦੁੱਖ ਵੀ। ਮੈਨੂੰ ਵੀ ਉਹਨਾਂ ਦੀ ਯਾਦ ਆਊ।” | ਉਹਦੀ ਜ਼ਿੰਦਗੀ ਦੇ ਇਕੋ ਪਲ ਵਿਚ ਪਉੜੀ ਦੀਆਂ ਦੋਹਾਂ ਗੱਲਾਂ ਲਈ ਥਾਂ ਏ।
-- cheer | “ਸੋਚ, ਇਸ ਦਿਨ ਦੀ ਕਿੰਨੀ ਉਡੀਕ ਸੀ ਤੈਨੂੰ। ਉਹਨਾਂ ਨੂੰ ਚੇਤੇ ਕਰਨ ਦਾ ਤਾਂ ਮਗਰੋਂ ਵੀ ਵੇਲਾ ਮਿਲੂ।” | ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਉਹ ਵਿਆਹ ਦੀ ਖ਼ੁਸ਼ੀ ਮਨਾਵੇ। ਕੀ ਮੇਲ ਤੇ ਵਿਛੋੜੇ ਦੀ ਵੱਖ ਵੱਖ ਵਾਰੀ ਹੋਣੀ ਜ਼ਰੂਰੀ ਏ?
+= ਉਹਨੂੰ ਦਿੱਸੂ ਕਿ ਇਸ ਵੇਲੇ ਦਾ ਕੋਈ ਮਤਲਬ ਏ। | ਐਨ ਉਸੇ ਪਲ ਪਹੁੰਚਣਾ ਐਨਾ ਸਟੀਕ ਲੱਗਦਾ ਏ ਕਿ ਬੇਮਤਲਬ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਇੰਜ ਚਾਹੁਣਾ ਇਨਸਾਨੀ ਏ।
+read ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਜਿਹੜੇ ਭੋਜਨ ਦੀ ਗੱਲ ਕਰਦੇ ਨੇ ਉਹਦੇ ਵਿਚ ਆਤਮਕ ਗਿਆਨ ਭੋਜਨ ਏ, ਤੇ ਦਇਆ ਉਹਨੂੰ ਵਰਤਾਉਂਦੀ ਏ। ਹਰ ਦਿਲ ਵਿਚ ਪਵਿੱਤਰ ਧੁਨ ਵੱਜਦੀ ਏ। ਸਭ ਦਾ ਨਾਥ ਇਕ ਏ, ਤੇ ਰਿੱਧੀਆਂ ਸਿੱਧੀਆਂ ਦਾ ਚਸਕਾ ਹੋਰ ਈ ਸੁਆਦ ਏ। ਫੇਰ ਉਹ ਤੁਕ ਆਉਂਦੀ ਏ ਜਿਹੜੀ ਤੁਹਾਨੂੰ ਚੇਤੇ ਸੀ: ਸੰਜੋਗ ਤੇ ਵਿਜੋਗ, ਭਾਵ ਮੇਲ ਤੇ ਵਿਛੋੜਾ, ਇਹ ਦੋਵੇਂ ਜਗਤ ਦੀ ਕਾਰ ਚਲਾਉਂਦੇ ਨੇ, ਤੇ ਲੇਖੇ ਮੁਤਾਬਕ ਹਰ ਇਕ ਦੇ ਹਿੱਸੇ ਆਉਂਦੇ ਨੇ। ਇਕ ਅਰਥ ਮੁਤਾਬਕ ਇਹਦੇ ਵਿਚ ਉਸ ਇਕ ਦਾ ਹੁਕਮ ਸੁਣਦਾ ਏ ਜਿਹੜਾ ਜੀਆਂ ਨੂੰ ਮੇਲਦਾ ਵੀ ਏ ਤੇ ਵਿਛੋੜਦਾ ਵੀ। ਪਉੜੀ ਉਸ ਇਕ ਨੂੰ ਨਮਸਕਾਰ ਨਾਲ ਮੁੱਕਦੀ ਏ ਜਿਹੜਾ ਹਰ ਜੁਗ ਵਿਚ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਏ।
+? tea | “ਪਤਾ ਨਹੀਂ ਅੱਜ ਰਾਤੀਂ ਉਹਦੇ ਕਮਰੇ ਦਾ ਬੂਹਾ ਕਿਵੇਂ ਖੋਲ੍ਹਾਂਗੀ।” ਚਾਹ ਦਾ ਕੱਪ ਅਜੇ ਵੀ ਤੁਹਾਡੇ ਵੱਲ ਵਧਾਇਆ ਹੋਇਆ ਏ। | ਹੁਣ ਤੁਸੀਂ ਉਹਨੂੰ ਕੀ ਦਿਓਗੇ?
+- line | ਉਹਨੂੰ ਹੁਣੇ ਉਹ ਤੁਕ ਸੁਣਾ ਦਿਓ: ਮੇਲ ਤੇ ਵਿਛੋੜਾ ਦੋਵੇਂ ਜਗਤ ਚਲਾਉਂਦੇ ਨੇ, ਸੋ ਇਸ ਵਿਛੋੜੇ ਦੀ ਵੀ ਆਪਣੀ ਥਾਂ ਏ। | ਇਹ ਪਉੜੀ ਮੁਤਾਬਕ ਸੱਚ ਏ, ਤੇ ਕਦੇ ਇਹਨੇ ਤੁਹਾਨੂੰ ਥੰਮ੍ਹਿਆ ਸੀ। ਪਰ ਉਹ ਹੁਣੇ ਗਿਣ ਕੇ ਦੱਸ ਚੁੱਕੀ ਏ ਕਿ ਤਿੰਨ ਜਣਿਆਂ ਨੇ ਆਖਿਆ ਇਹ ਲਿਖਿਆ ਸੀ। ਹੁਣੇ ਸੁਣਾਈ ਤਾਂ ਇਹ ਚੌਥੀ ਵਜ੍ਹਾ ਬਣ ਕੇ ਪਹੁੰਚੂ, ਜਦੋਂ ਕਿ ਉਹਨੇ ਬੂਹੇ ਦੀ ਗੱਲ ਕੀਤੀ ਸੀ।
++ door | ਚਾਹ ਫੜ ਲਓ। “ਮੈਨੂੰ ਵੀ ਉਹਦੀ ਯਾਦ ਆਊ। ਬੂਹਾ ਖੋਲ੍ਹਣ ਵੇਲੇ ਮੈਂ ਨਾਲ ਹੋਵਾਂ?” | ਤੁਸੀਂ ਗੱਲਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸਾਥ ਵਰਤਾਉਂਦੇ ਹੋ, ਉਸੇ ਬੂਹੇ ’ਤੇ ਜਿਹਨੂੰ ਖੋਲ੍ਹਣ ਤੋਂ ਉਹ ਡਰ ਰਹੀ ਏ। ਤੁਕ ਓਦੋਂ ਵੀ ਓਥੇ ਈ ਹੋਊ ਜਦੋਂ ਉਹ ਉਹਨੂੰ ਚਾਹੂ।
+- sent | “ਮੈਂ ਐਨ ਉਸੇ ਵੇਲੇ ਪਹੁੰਚਿਆ ਜਦੋਂ ਉਹ ਗਿਆ। ਤੈਨੂੰ ਨਹੀਂ ਲੱਗਦਾ ਮੈਨੂੰ ਏਸੇ ਲਈ ਭੇਜਿਆ ਗਿਆ?” | ਤੁਹਾਡੇ ਆਉਣ ਨਾਲ ਉਹਨੂੰ ਆਸਰਾ ਮਿਲ ਸਕਦਾ ਏ। ਪਰ ਕੀ ਤੁਸੀਂ ਜਾਣ ਸਕਦੇ ਹੋ ਕਿ ਦੋਵੇਂ ਗੱਡੀਆਂ ਇਕੋ ਵੇਲੇ ਕਿਉਂ ਆਈਆਂ ਤੇ ਗਈਆਂ? ਇਸ ਨਾਲ ਉਹਨੂੰ ਸਾਥ ਨਹੀਂ, ਇਕ ਹੋਰ ਵਜ੍ਹਾ ਮਿਲਦੀ ਏ।
+? words | ਮਗਰੋਂ ਰਸੋਈ ਦੇ ਮੇਜ਼ ’ਤੇ ਉਹ ਆਪ ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਗੱਲ ਛੇੜਦੀ ਏ। “ਮੇਲ ਤੇ ਵਿਛੋੜੇ ਵਾਲੇ ਬੋਲ ਕੀ ਨੇ? ਸੁਣਨ ਨੂੰ ਜੀਅ ਕਰਦਾ ਏ।” | ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ?
+- protect | ਆਖੋ ਕਿ ਮਨ ਸੰਭਲ ਜਾਵੇ ਤਾਂ ਪੜ੍ਹਾਂਗੇ। “ਲਿਖਿਆ ਸੀ” ਵਾਲੀਆਂ ਗੱਲਾਂ ਉਹ ਬਥੇਰੀਆਂ ਸੁਣ ਚੁੱਕੀ ਏ। | ਤੁਹਾਨੂੰ ਪਲੇਟਫ਼ਾਰਮ ਚੇਤੇ ਏ ਤੇ ਤੁਸੀਂ ਉਹਨੂੰ ਬਚਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਪਰ ਉਹ ਹੁਣ ਮੰਗ ਰਹੀ ਏ, ਤੇ ਬੋਲ ਰੋਕ ਲੈਣਾ ਉਹਦੀ ਥਾਂ ਆਪ ਫ਼ੈਸਲਾ ਕਰਨਾ ਏ।
++ both | “ਮੈਨੂੰ ਉਸ ਤੁਕ ਵਿਚ ਅੱਜ ਦੀਆਂ ਦੋਵੇਂ ਗੱਡੀਆਂ ਸੁਣਦੀਆਂ ਨੇ। ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਉਹ ਬੋਲ ਰਲ਼ ਕੇ ਪੜ੍ਹੀਏ, ਨਮਸਕਾਰ ਤਕ।” | ਜਿਹਨਾਂ ਬੋਲਾਂ ਨੇ ਤੁਹਾਨੂੰ ਥੰਮ੍ਹਿਆ, ਉਹ ਤੁਸੀਂ ਉਸ ਇਕ ਤਕ ਰਲ਼ ਕੇ ਪੜ੍ਹਦੇ ਹੋ ਜਿਹੜਾ ਸਦਾ ਇਕੋ ਜਿਹਾ ਏ, ਪੁੱਤ ਦੇ ਜਾਣ ਦੀ ਵਜ੍ਹਾ ਦੱਸੇ ਬਿਨਾਂ।
+- explain | ਪੜ੍ਹ ਕੇ ਸਮਝਾਓ ਕਿ ਮੇਲ ਤੇ ਵਿਛੋੜਾ ਲੇਖੇ ਨਾਲ ਆਉਂਦੇ ਨੇ, ਤਾਂ ਜੋ ਉਹਨੂੰ ਦਿੱਸੇ ਕਿ ਉਹਨੂੰ ਕਿਉਂ ਜਾਣਾ ਪਿਆ। | ਤੁਸੀਂ ਇਹ ਤੁਕ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣਦੇ ਹੋ ਤੇ ਉਹਨੂੰ ਸਾਰਾ ਕੁਝ ਦੇਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਪਰ ਕੋਈ ਵੀ ਉਹਨੂੰ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਉਹਦੇ ਪੁੱਤ ਨੂੰ ਕਿਉਂ ਜਾਣਾ ਪਿਆ, ਤੇ ਉਹਨੇ ਤਾਂ ਬੱਸ ਬੋਲ ਸੁਣਨ ਨੂੰ ਆਖਿਆ ਸੀ।
+take ਸਟੇਸ਼ਨ ’ਤੇ ਮੇਰੇ ਕੋਲ ਸਮਝਾਉਣ ਲਈ ਇਕ ਤੁਕ ਤਿਆਰ ਸੀ। ਜਦੋਂ ਉਹਨੇ ਆਪ ਮੰਗੀ, ਤਾਂ ਅਸੀਂ ਉਹ ਰਲ਼ ਕੇ ਪੜ੍ਹੀ, ਤੇ ਮੈਨੂੰ ਉਹਦੇ ਵਿਚ ਦੋਵੇਂ ਗੱਡੀਆਂ ਸੁਣੀਆਂ।
+today ਕਿਸੇ ਦੁਖੀ ਜੀਅ ਨੂੰ ਗੁਰਬਾਣੀ ਸੁਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਉਹ ਬੋਲ ਮੰਗ ਰਿਹਾ ਏ ਜਾਂ ਸਾਥ।
+@ foster | ਦੋ ਸਾਲਾਂ ਤੋਂ ਤੁਹਾਡੀ ਗੁਆਂਢਣ ਜੋਨ ਟੋਬੀ ਨਾਂ ਦੇ ਇਕ ਮੁੰਡੇ ਨੂੰ ਫ਼ੌਸਟਰ ਮਾਂ ਬਣ ਕੇ ਪਾਲ ਰਹੀ ਏ। ਅਗਲੇ ਹਫ਼ਤੇ ਉਹ ਆਪਣੀ ਮਾਂ ਕੋਲ ਘਰ ਮੁੜ ਰਿਹਾ ਏ। ਵਿਦਾਇਗੀ ਦੀ ਚਾਹ ’ਤੇ ਜੋਨ ਅੱਖਾਂ ਪੂੰਝਦੀ ਏ। “ਹਰ ਰਾਤ ਇਹੋ ਪ੍ਰਾਰਥਨਾ ਕੀਤੀ ਸੀ। ਹੁਣ ਇਹ ਹੋ ਰਿਹਾ ਏ, ਤੇ ਮੇਰੇ ਹੰਝੂ ਨਹੀਂ ਰੁਕਦੇ।” | ਤੁਸੀਂ ਕੀ ਆਖੋਗੇ?
++ both | “ਉਹ ਘਰ ਜਾ ਰਿਹਾ ਏ, ਇਹਦੀ ਖ਼ੁਸ਼ੀ ਵੀ ਹੋ ਸਕਦੀ ਏ ਤੇ ਵਿਦਾਇਗੀ ਦਾ ਦੁੱਖ ਵੀ। ਮੈਂ ਦੋਹਾਂ ਵਿਚ ਤੇਰੇ ਨਾਲ ਹਾਂ।” | ਤੁਸੀਂ ਉਹਦੀ ਜ਼ਿੰਦਗੀ ਦੇ ਇਕੋ ਪਲ ਵਿਚ ਦੋਹਾਂ ਲਈ ਥਾਂ ਬਣਾਉਂਦੇ ਹੋ, ਤੇ ਉਸ ਪਲ ਵਿਚ ਉਹਦੇ ਨਾਲ ਖੜ੍ਹੇ ਰਹਿੰਦੇ ਹੋ।
+- meant | “ਤੇਰੀ ਪ੍ਰਾਰਥਨਾ ਸੁਣੀ ਗਈ। ਇਹ ਤਾਂ ਹੋਣਾ ਈ ਸੀ, ਸੋ ਹੁਣ ਉਹਦੇ ਲਈ ਖ਼ੁਸ਼ ਰਹਿਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ।” | ਇਹਦੇ ਨਾਲ ਉਹਦੀ ਸ਼ਰਧਾ ਦਾ ਮਾਣ ਹੁੰਦਾ ਏ, ਤੇ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਉਹਨੂੰ ਉਹ ਖ਼ੁਸ਼ੀ ਮਿਲੇ ਜਿਹਦੀ ਉਹਨੇ ਪ੍ਰਾਰਥਨਾ ਕੀਤੀ ਸੀ। ਪਰ ਇੰਜ ਮੇਲ ਇਕ ਵਜ੍ਹਾ ਬਣ ਜਾਂਦਾ ਏ ਕਿ ਉਹ ਵਿਛੋੜਾ ਮਹਿਸੂਸ ਨਾ ਕਰੇ।
+- teach | ਉਹਨੂੰ ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਮੇਲ ਤੇ ਵਿਛੋੜੇ ਵਾਲੀ ਤੁਕ ਦੱਸੋ, ਤੇ ਇਹ ਵੀ ਕਿ ਉਹਨੇ ਤੁਹਾਨੂੰ ਕੀ ਸਿਖਾਇਆ। | ਇਹ ਉਹ ਸਮਝ ਏ ਜਿਹਨੇ ਤੁਹਾਨੂੰ ਥੰਮ੍ਹਿਆ, ਤੇ ਪਵਿੱਤਰ ਧੁਨ ਉਹਦੇ ਦਿਲ ਵਿਚ ਵੀ ਵੱਜਦੀ ਏ। ਪਰ ਉਹਨੇ ਕੋਈ ਸਿੱਖਿਆ ਨਹੀਂ ਮੰਗੀ। ਹੁਣੇ ਉਹ ਚਾਹੁੰਦੀ ਏ ਕਿ ਕੋਈ ਉਹਦੇ ਹੰਝੂਆਂ ਨਾਲ ਖੜ੍ਹਾ ਰਹੇ।
     `),
   }
 };

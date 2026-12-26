@@ -1,0 +1,72 @@
+{
+  "group": "group.KWS",
+  "read": "Siree Raag, Mahalla 1, shabad 12 (Ang 18), by Guru Nanak Dev Ji. It follows shabad 11, where meeting the True One takes fear away and the true merchandise is traded through the Guru, and precedes shabad 13, where a life robbed by duality crumbles like a wall of salty earth. Stanza 1: as metal melts back into metal, the one who praises merges into the One praised; a deep crimson, the true dye, takes hold; the contented who remember the Lord with single love meet the True One. Rahao, addressed to ‘bhaaee’: be the dust of the feet of the saintly; in the gathering of the saintly the Guru is found, pictured as the wish-giving cow whose gift is liberation. Stanza 2: high and lovely is the place, and above it the Lord’s mansion; door, home and mansion are reached through truthful conduct and love; through the Guru the mind is taught by reflecting on the all-pervading One within. Stanza 3: deeds done under the three qualities bring hope and anxiety (aas andesa); without the Guru how will the trikuttee be released? Prof. Sahib Singh reads it as the frown of fretful irritation; others read it as the threefold knot of the qualities. Meeting in poise (sahaj) brings peace; the mansion is recognised in one’s own home when the Lord’s glance of grace washes the dirt away. Stanza 4: without the Guru the dirt does not go; without the Lord how can one dwell at home? Reflect on the one Word and give up other hopes; Nanak is ever a sacrifice to the one who has seen and helps others see. The movement runs from merging through praise, through the call to humility in holy company, to the inner mansion recognised by grace and the single Word that replaces the swing of many hopes. The inward line (nij ghar) and the pause (sant sabhaa) belong together: the mansion is within, and the Guru through whom it is recognised is found in humble company.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+    "https://www.gurugranthdarpan.net/0018.html"
+  ],
+  "insights": [
+    {
+      "id": "KWS.1",
+      "insight": "The pause asks for the humility of dust at the feet of the saintly: in their gathering the Guru is found. Humility here means being willing to sit low and learn from people one might overlook, not deferring to an impressive figure and not thinking less of oneself.",
+      "evidence": ["sg.18.VHUC", "sg.18.BP5D"],
+      "misunderstanding": "Spiritual life is a private matter of my own effort, and people I think I am ahead of (a six-year-old, an old granthi, a retired bus driver, a young granthi) have nothing to show me.",
+      "change": "Sit among others as one of them, let a smaller or older or younger person correct or teach me, and follow rather than lead when my place is underneath.",
+      "lesson": "siree.12"
+    },
+    {
+      "id": "KWS.2",
+      "insight": "Deeds driven by the three qualities keep a person swinging between hope and dread. That knot is not untied by more private calculation, checking, technique or display; it loosens through the Guru, in poise, and the mansion is recognised within by grace.",
+      "evidence": ["sg.18.FBJX", "sg.18.E6MR", "sg.18.XKTJ"],
+      "misunderstanding": "One more look at the numbers, one more pass through the notes, a better method or a plan for every outcome will settle the mind; trikuttee is a yogic point to work on.",
+      "change": "Notice the hope-dread loop as a loop, stop feeding it with one more check or plan, and turn to the Word and to company instead.",
+      "lesson": "siree.12"
+    },
+    {
+      "id": "KWS.3",
+      "insight": "The mansion is recognised in one’s own home, yet the Guru through whom it is recognised is found in holy company. ‘Within’ and ‘together’ are not rivals; ‘it’s all within’ can become a cover for staying apart, hiding or standing above.",
+      "evidence": ["sg.18.XKTJ", "sg.18.870D", "sg.18.VHUC", "sg.18.BP5D"],
+      "misunderstanding": "If the Divine is within, I have nothing to learn from others and no need to sit with them; or, the high mansion is somewhere far from ordinary life.",
+      "change": "Keep private practice and still sit with others; hear what someone is saying when they say ‘it’s all inside’ but miss the voices of the group.",
+      "lesson": "siree.12"
+    },
+    {
+      "id": "KWS.4",
+      "insight": "Reflect on the one Word and let other hopes go; Nanak honours the one who has seen and helps others see, whom many readings identify as the Guru.",
+      "evidence": ["sg.18.Z4UQ", "sg.18.YU5G"],
+      "misunderstanding": "Giving up other hopes means giving up responsibilities or plans, or Gurbani is background to keep playing while the hoping keeps watch.",
+      "change": "In a sleepless loop, close the portal and read one shabad slowly, leaving the papers until after sleep; be willing to learn from whoever is explaining the Word, even someone much younger.",
+      "lesson": "siree.12"
+    },
+    {
+      "id": "KWS.5",
+      "insight": "As metal melts into metal, the one who praises merges into the One praised; the lasting dye takes hold in the contented who remember the One with single love.",
+      "evidence": ["sg.18.4TPZ", "sg.18.2RSN", "sg.18.YK0Y"],
+      "misunderstanding": "Praise is a performance directed at an audience, measured by response.",
+      "change": "Let kirtan absorb attention rather than turning it into something played for followers.",
+      "lesson": "siree.12"
+    },
+    {
+      "id": "KWS.6",
+      "insight": "The high mansion is reached through truthful conduct and love, and without the Guru the dirt does not go; without the One there is no dwelling at home.",
+      "evidence": ["sg.18.EDPS", "sg.18.6AMN", "sg.18.7WXH"],
+      "misunderstanding": "The way to the mansion is a technique or a place rather than truthful living and love.",
+      "change": "Let truthful conduct and love, not effort to arrive somewhere, be the way to the door.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.18.33AV", "to": "sg.18.33AV", "role": "heading", "lesson": "siree.12", "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji; every read names him."},
+    {"from": "sg.18.4TPZ", "to": "sg.18.4TPZ", "role": "support", "lesson": "siree.12", "why": "Metal melting into metal opens the teen read; the teen ‘post’ feedback contrasts praise that absorbs with kirtan turned into something played for an audience."},
+    {"from": "sg.18.2RSN", "to": "sg.18.YK0Y", "role": "context", "lesson": "siree.12", "why": "The lasting crimson dye and the contented who meet the True One are read in place and named in the movement, but no item rests on them."},
+    {"from": "sg.18.VHUC", "to": "sg.18.BP5D", "role": "focus", "lesson": "siree.12", "why": "The rahao opens the reader: be the dust of the feet of the saintly; in their gathering the Guru is found. Every stage turns on it: the child learning from a six-year-old and walking at the back, the teen following an old granthi’s pace and sitting among Year 9s, the young analyst letting go of rating a humble kirtan, the former principal asking a young granthi before correcting him."},
+    {"from": "sg.18.EDPS", "to": "sg.18.870D", "role": "support", "lesson": "siree.12", "why": "The high and lovely mansion and the mind taught by reflecting on the One within are read in the child, teen and adult reads so that ‘within’ is affirmed before the stories show how it can become a reason to stay apart. Truthful conduct and love (6AMN) are named in the movement only; see the gap."},
+    {"from": "sg.18.FBJX", "to": "sg.18.XKTJ", "role": "focus", "lesson": "siree.12", "why": "The hope-dread knot of the three qualities, loosened through the Guru in poise, and the mansion recognised in one’s own home by grace. Tested in the child’s worry about being laughed at, the teen’s view counts, the young analyst’s 2 a.m. scenarios and mother’s hospital app, and the adult’s immigration portal. Trikuttee is given as one reading (the frown of fretting and irritation, after Prof. Sahib Singh) in the teen and adult reads, with the threefold-knot reading beside it for adults."},
+    {"from": "sg.18.7WXH", "to": "sg.18.7WXH", "role": "context", "lesson": "siree.12", "why": "Without the Guru the dirt does not go; without the One no dwelling at home. Read in place as the hinge into the last verse; not separately tested."},
+    {"from": "sg.18.Z4UQ", "to": "sg.18.Z4UQ", "role": "focus", "lesson": "siree.12", "why": "Reflect on the one Word and let other hopes go: read in the young and adult stages and enacted in the adult portal item, where reading one shabad slowly and leaving the papers until after sleep is set against planning for every outcome and Gurbani playing in the background while refreshing."},
+    {"from": "sg.18.YU5G", "to": "sg.18.YU5G", "role": "support", "lesson": "siree.12", "why": "Nanak honours the one who has seen and helps others see. Read in the adult stage with the note that many readings (Prof. Sahib Singh among them) take this one to be the Guru, so no character is cast in that role; the adult items ask only that the former principal learn from whoever is explaining the Word, not that anyone be honoured as the one who shows."}
+  ],
+  "gaps": [
+    {"ids": ["sg.18.EDPS", "sg.18.6AMN", "sg.18.7WXH"], "why": "Truthful conduct and love as the way to the door, and the Guru removing dirt, are part of the shabad’s movement but are not scored here: four stages already carry humility in company, the hope-dread knot and ‘within’ versus ‘together’. Truthful conduct is taught directly in neighbouring Siree Raag lessons (siree.44 on practising truth, siree.11 on truthful dealing)."}
+  ]
+}

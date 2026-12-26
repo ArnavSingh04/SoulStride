@@ -1,0 +1,131 @@
+{
+  "group": "group.WJD",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5 (shabad 23, 93 in the raag). Four couplets and a rahao in the bride idiom. Stanza 1: the body-bride lives at ease only as long as her companion, the life within, stays; when the companion rises and leaves, she mingles with dust. The rahao is the speaker’s own state: the mind has turned in longing (bairaag) with a yearning to see the Beloved, “blessed is Your place”. Stanza 2 repeats the pattern socially: while the spouse lives in the house everyone says “ji, ji”; once he rises and goes, no one asks after you. Stanza 3 gives the counsel: in this parental home (peeearrai), serve the Spouse so that you live in peace in the in-laws’ home (saahurarrai); meet the Guru and learn the way of living (chaj achaar), and pain will not cling. Stanza 4: everyone must go to that home, everyone is to be sent; Nanak calls blessed the brides who love their Spouse. The movement runs from dependence on a departing companion, through longing, to learning the conduct of love now.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.gurugranthdarpan.net/0050.html",
+    "https://www.gurugranthdarpan.net/0051.html"
+  ],
+  "insights": [
+    {
+      "id": "WJD.1",
+      "insight": "The pause is longing, not dismissal: seeing how much depends on what will leave turns the mind toward the Beloved’s presence, “blessed is Your place”.",
+      "evidence": [
+        "sg.50.NTAU",
+        "sg.50.J3BP"
+      ],
+      "misunderstanding": "That bairaag here means coldness toward life or the people around us.",
+      "change": "A person can let a reminder of impermanence become longing for the Divine rather than cynicism or dread.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.2",
+      "insight": "This life is the parental home where the bride learns, from the Guru, the conduct and manners of love (chaj achaar) that make her at ease in the Spouse’s home; what is practised now is what one carries.",
+      "evidence": [
+        "sg.50.9647",
+        "sg.50.FV4H"
+      ],
+      "misunderstanding": "That the lines prescribe how women or daughters-in-law should behave, or that serving now is a transaction for comfort later.",
+      "change": "A person can start learning, today and from the Guru’s teaching, the habits of love they hope will define them, instead of postponing them.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.3",
+      "insight": "The “ji, ji” people offer follows the presence in the house, not us: respect tied to what we have or hold falls silent when it leaves.",
+      "evidence": [
+        "sg.50.5HHL",
+        "sg.50.V8MN"
+      ],
+      "misunderstanding": "That people’s respect is fake and should be despised.",
+      "change": "A person can enjoy respect without building identity on it and can notice what in them is actually being cultivated.",
+      "lesson": "siree.WJD"
+    },
+    {
+      "id": "WJD.4",
+      "insight": "The body’s ease lasts while its companion stays and everyone is to be “sent”; the bride who loves the Spouse is called blessed, so love, not dread, is the answer to the shared departure.",
+      "evidence": [
+        "sg.50.T86P",
+        "sg.50.HMRW",
+        "sg.50.DN46",
+        "sg.51.F6J1"
+      ],
+      "misunderstanding": "That the dust image is meant to frighten or to disparage the body.",
+      "change": "A person can treat the body and its time as a home for love rather than something to fear losing.",
+      "lesson": "siree.WJD"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.50.UFED",
+      "to": "sg.50.UFED",
+      "role": "heading",
+      "lesson": "siree.WJD",
+      "why": "Raag and Mahalla 5 heading."
+    },
+    {
+      "from": "sg.50.T86P",
+      "to": "sg.50.HMRW",
+      "role": "support",
+      "lesson": "siree.WJD",
+      "why": "Body-bride at ease only while the companion stays sets up the dependence the rahao answers."
+    },
+    {
+      "from": "sg.50.NTAU",
+      "to": "sg.50.J3BP",
+      "role": "focus",
+      "lesson": "siree.WJD",
+      "why": "Rahao: longing to see the Beloved, “blessed is Your place”; the turn the lesson centres on."
+    },
+    {
+      "from": "sg.50.5HHL",
+      "to": "sg.50.V8MN",
+      "role": "support",
+      "lesson": "siree.WJD",
+      "why": "“Ji, ji” while the spouse is home, silence when he goes: a vivid social mirror of stanza 1 and a good opening for an adult dilemma."
+    },
+    {
+      "from": "sg.50.9647",
+      "to": "sg.50.FV4H",
+      "role": "focus",
+      "lesson": "siree.WJD",
+      "why": "Serve the Spouse in this parental home and learn chaj achaar from the Guru: the practical counsel the decision tests."
+    },
+    {
+      "from": "sg.50.DN46",
+      "to": "sg.51.F6J1",
+      "role": "support",
+      "lesson": "siree.WJD",
+      "why": "Everyone is to be sent; blessed are the brides who love the Spouse: the shared horizon and the closing blessing."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.WJD",
+      "origins": [
+        "siree.WJD"
+      ],
+      "focus": [
+        [
+          "sg.50.NTAU",
+          "sg.50.J3BP"
+        ],
+        [
+          "sg.50.9647",
+          "sg.50.FV4H"
+        ]
+      ],
+      "teaching": "Let the longing for the Beloved turn into learning, now and from the Guru, the conduct of love you want to carry with you.",
+      "tension": "We assume there will be time later to become the person we mean to be, and we lean on borrowed respect in the meantime.",
+      "seeds": {
+        "child": "Your older brother is learning Japji Sahib by heart this summer and asks if you want to learn the first pauri with him. You say you will do it when you are his age. [Decision: what to do. Protagonist: a boy.]",
+        "teen": "Your dad asks you to sit with him for Rehras most evenings this summer before you start sixth-form college in another town. You keep saying you will learn it properly when you have more time. [Decision: what to put first. Protagonist: a teenage girl.]",
+        "young": "In your last year living at home before a master’s abroad, your mother keeps offering to show you how she starts the day with Japji and a few minutes of stillness. You plan to work out your own habits once you land. [Decision: what to do. Protagonist: a young man.]",
+        "adult": "For eleven years as branch manager everyone called you “ji”. Six weeks after redundancy the work WhatsApp group has gone quiet, and you are asking what you actually cultivated in yourself while the title was there. [Decision: how to read the situation. Protagonist: a woman.]"
+      },
+      "avoid": "Do not present the bride, parental home and in-laws imagery as instructions about real marriages, women’s conduct or in-laws. Do not literalise “dust” to disparage the body or frighten. Bairaag here is longing for the Beloved, not withdrawal from people. Do not frame learning conduct as earning comfort later; it is love learned from the Guru.",
+      "distinctFrom": "0T7 (previous shabad) is the herdsman’s borrowed pasture and “mine”; LDR and P6Q list what does not stay. WJD alone frames this life as the peeearrai where chaj achaar is learned from the Guru, prompted by the rahao’s longing; its “ji, ji” stanza is about borrowed respect, not possessions."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "group": "group.3Q1",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, ashtapadi 8. Stanza 1: listen, mind, lost and crazed: fall at the Guru’s feet; remember Hari’s Name and death itself is afraid and pain runs away; the separated bride suffers greatly, so how can her marriage last? The rahao: brother, I have no other place; the Guru gave me the treasure of the Name as my wealth, and I am devoted to the Guru. Stanza 2: through the Guru’s teaching comes honour and praise, may I be with such people; I cannot live a moment without the One, without the Name I die; blind as I am, may I not forget the Name, holding to that support I reach home. Stanza 3: those whose guru is blind, the disciples find no place; without the True Guru the Name is not found, and without the Name what is the point? One comes and goes in regret, like a crow in an empty house. Stanza 4: without the Name the body suffers like a wall of salt-eaten clay; the palace is not reached until truth is in the mind; dyed in the Word one reaches home and lasting freedom. Stanza 5: I ask my Guru and act as the Guru tells me; praising through the Word, the One dwells in the mind and ego’s pain is burnt; in poise comes union, the true meeting the True. Stanzas 6–7: those dyed in the Word are pure, leaving desire, anger and ego; whoever dies in the Word dies once and need not die again; without the Word the world wanders in birth and death. Stanza 8: everyone praises themselves to be greatest of the great; without the Guru the self is not recognised, and what comes of mere talking and listening? Nanak, recognising through the Word, no one acts out of ego.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=57",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=58",
+    "https://www.gurugranthdarpan.net/0057.html",
+    "https://www.gurugranthdarpan.net/0058.html"
+  ],
+  "insights": [
+    {
+      "id": "3Q1.1",
+      "insight": "The speaker asks the Guru and then acts as the Guru says: consulting the Guru’s teaching precedes action, and praise through the Word burns the pain of ego.",
+      "evidence": [
+        "sg.58.FJK5",
+        "sg.58.GWUW",
+        "sg.58.A4PT"
+      ],
+      "misunderstanding": "That this means outsourcing conscience, or treating a randomly opened page as a fortune-teller.",
+      "change": "A person can pause before a significant act to ask how the Guru’s teaching would have them act, and then actually do it.",
+      "lesson": "siree.3Q1"
+    },
+    {
+      "id": "3Q1.2",
+      "insight": "Those whose guide is blind find no place: whom we consult shapes where we end up, and without the Name the coming and going ends in regret like a crow in an empty house.",
+      "evidence": [
+        "sg.58.NR5K",
+        "sg.58.W2U5",
+        "sg.58.H437"
+      ],
+      "misunderstanding": "That all teachers or advice outside one tradition are worthless, or a licence to sneer at others’ guides.",
+      "change": "A person can examine whose voice actually steers their decisions.",
+      "lesson": "siree.3Q1"
+    },
+    {
+      "id": "3Q1.3",
+      "insight": "The rahao: I have no other place; the Name given by the Guru is my wealth.",
+      "evidence": [
+        "sg.58.UDYL",
+        "sg.58.LWYQ"
+      ],
+      "misunderstanding": "That other supports in life are forbidden.",
+      "change": "A person can name where they really take refuge.",
+      "lesson": "siree.3Q1"
+    },
+    {
+      "id": "3Q1.4",
+      "insight": "Dying in the Word, ego’s death, is a death after which one need not die again.",
+      "evidence": [
+        "sg.58.FJTG",
+        "sg.58.G898",
+        "sg.58.2JWJ"
+      ],
+      "misunderstanding": "That this speaks of physical death or self-harm.",
+      "change": "A person can let a small ego-death, admitting fault or yielding, happen through the Word.",
+      "lesson": "siree.3Q1"
+    },
+    {
+      "id": "3Q1.5",
+      "insight": "Everyone praises themselves to be greatest; without the Guru the self is not recognised, and talk changes nothing.",
+      "evidence": [
+        "sg.58.3266",
+        "sg.58.63DT",
+        "sg.58.RNHZ"
+      ],
+      "misunderstanding": "That confidence or self-respect is wrong.",
+      "change": "A person can let the Word, not self-praise, show them who they are.",
+      "lesson": "siree.3Q1"
+    },
+    {
+      "id": "3Q1.6",
+      "insight": "Without the Name the body is like a salt-eaten wall; truth in the mind is the way to the palace.",
+      "evidence": [
+        "sg.58.9WNY",
+        "sg.58.M6Z9",
+        "sg.58.68VB"
+      ],
+      "misunderstanding": "That the body is despised.",
+      "change": "A person can attend to what is quietly eroding them.",
+      "lesson": "siree.3Q1"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.57.6F37",
+      "to": "sg.57.6F37",
+      "role": "heading",
+      "lesson": "siree.3Q1",
+      "why": "Raag and Mahalla 1 heading for ashtapadi 8."
+    },
+    {
+      "from": "sg.57.XBGP",
+      "to": "sg.57.G4DE",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "Listen, lost mind, fall at the Guru’s feet; remembrance puts fear and pain to flight; the separated bride: the opening appeal."
+    },
+    {
+      "from": "sg.58.UDYL",
+      "to": "sg.58.LWYQ",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "Rahao: no other place; the Name given by the Guru is my wealth: the refuge that makes consulting the Guru natural."
+    },
+    {
+      "from": "sg.58.VMV4",
+      "to": "sg.58.FM75",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "Honour through the Guru’s teaching; blind as I am, may I not forget the Name, my support home."
+    },
+    {
+      "from": "sg.58.NR5K",
+      "to": "sg.58.H437",
+      "role": "focus",
+      "lesson": "siree.3Q1",
+      "why": "Disciples of a blind guide find no place; without the Name, regret like a crow in an empty house."
+    },
+    {
+      "from": "sg.58.9WNY",
+      "to": "sg.58.68VB",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "A body without the Name like a salt-eaten wall; truth in the mind reaches the palace."
+    },
+    {
+      "from": "sg.58.FJK5",
+      "to": "sg.58.A4PT",
+      "role": "focus",
+      "lesson": "siree.3Q1",
+      "why": "“I ask my Guru and act as the Guru tells”; praise through the Word burns ego’s pain; union in poise."
+    },
+    {
+      "from": "sg.58.YZJK",
+      "to": "sg.58.2JWJ",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "Those dyed in the Word leave desire, anger and ego; dying in the Word, one need not die again."
+    },
+    {
+      "from": "sg.58.3266",
+      "to": "sg.58.RNHZ",
+      "role": "support",
+      "lesson": "siree.3Q1",
+      "why": "Everyone praises themselves; without the Guru the self is not recognised: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.3Q1",
+      "origins": [
+        "siree.3Q1"
+      ],
+      "focus": [
+        [
+          "sg.58.FJK5",
+          "sg.58.GWUW",
+          "sg.58.A4PT"
+        ],
+        [
+          "sg.58.NR5K",
+          "sg.58.W2U5",
+          "sg.58.H437"
+        ]
+      ],
+      "teaching": "Before you act, ask the Guru and then do as the Guru’s teaching says, and notice whose blind guidance you have been following instead.",
+      "tension": "Acting first and asking later, or taking our real direction from voices that cannot see where they are going.",
+      "seeds": {
+        "child": "Your friend says the best way to get back at Simran is to leave her out of the game at break. You are not sure, and you have to decide whose voice to ask before the bell. [Decision: what to do. Protagonist: a girl.]",
+        "teen": "Most of your advice about life now comes from a fitness influencer who has never met you. This week he says to cut off anyone who “drains your energy”, and you are looking at your mum’s name in your phone. [Decision: how to read the situation. Protagonist: a teenage boy.]",
+        "young": "You have been offered a promotion that would make you your best friend’s manager. You have asked the group chat and watched three careers videos, but have not once asked what the Guru’s teaching would have you do. [Decision: what to ask of oneself or of the Guru. Protagonist: a young woman.]",
+        "adult": "You usually pause with Gurbani before big decisions. Today your brother’s message about your father’s house has you so sure you are right that you are about to reply without stopping. [Decision: what to stop doing. Protagonist: a man.]"
+      },
+      "avoid": "Do not present “asking the Guru” as fortune-telling or randomly opening a page for instructions; it is consulting and living by the Guru’s teaching. Do not sneer at people who follow other teachers; the “blind guide” is about any guidance without the Name, including our own ego. Keep “dying in the Word” clearly as ego-death.",
+      "distinctFrom": "LN4 is practising the Guru’s words in sangat; 22S is talk versus living. 3Q1 is the order of things: ask the Guru, then act, and examine whose guidance actually steers us."
+    }
+  ]
+}

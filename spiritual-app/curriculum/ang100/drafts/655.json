@@ -1,0 +1,94 @@
+{
+ "group": "group.655",
+ "read": "Pauri 18 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Amar Das Ji's saloks 2Y8 and NVB. The devotees have faith (parateet) that Hari knows everything; no one is as wise as Hari, who weighs what is right. Why feel bitter anxiety (kaarraa andesaa) when He does not strike anyone unjustly? The Master is True and His justice is true; the one who does wrong is defeated. Devotees, praise Him with palms joined: Hari carries His humble devotees across.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "655.1",
+   "insight": "Because Hari knows everything and judges rightly, the devotee's trust (parateet) dissolves bitter anxiety about being misjudged or wronged.",
+   "evidence": [
+    "sg.90.R9FP",
+    "sg.90.N5AL",
+    "sg.90.B6KC"
+   ],
+   "misunderstanding": "That worry means lack of faith, or that nothing unfair ever happens.",
+   "change": "A person who is churning over an outcome they cannot control hands it over and turns to praise.",
+   "lesson": "siree.655"
+  },
+  {
+   "id": "655.2",
+   "insight": "True Master, true justice: wrongdoing does not finally win; devotees respond with joined palms and praise.",
+   "evidence": [
+    "sg.90.RLNE",
+    "sg.90.9V8E"
+   ],
+   "misunderstanding": "A promise of visible vindication soon.",
+   "change": "Praise replaces rumination.",
+   "lesson": "siree.655"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.9V9T",
+   "to": "sg.90.9V9T",
+   "role": "heading",
+   "lesson": "siree.655",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.90.R9FP",
+   "to": "sg.90.B6KC",
+   "role": "focus",
+   "lesson": "siree.655",
+   "why": "Devotees' trust that Hari knows all and weighs justly — so why bitter anxiety? (655.1)."
+  },
+  {
+   "from": "sg.90.RLNE",
+   "to": "sg.90.9V8E",
+   "role": "support",
+   "lesson": "siree.655",
+   "why": "True justice, wrongdoing defeated, praise with joined palms, the devotees carried across (655.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.655",
+   "origins": [
+    "siree.655"
+   ],
+   "focus": [
+    [
+     "sg.90.R9FP",
+     "sg.90.N5AL",
+     "sg.90.B6KC"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji asks why the devotee should be eaten up by bitter anxiety when Hari knows everything and never strikes unjustly — inviting a person to trust the One who sees the whole truth when others may not.",
+   "tension": "Lying awake replaying an unfair situation, rehearsing every way it might go wrong because no one seems to see the truth.",
+   "seeds": {
+    "child": "Someone took the class pencil case and the teacher looked straight at you. Even though you didn't do it, you've had a tummy ache all day thinking everyone believes it.",
+    "teen": "Your coach dropped you after another player told her you'd been mocking her. It isn't true, and you've spent three nights composing messages you never send.",
+    "young": "Your new team believes you leaked a confidential report and has started leaving you out of meetings. You've stopped sleeping well and keep rehearsing your defence in the shower.",
+    "adult": "A customer has made a false complaint against you at work and there is an investigation. Until the meeting next month you can't stop replaying it."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "let go",
+    "young": "stop",
+    "adult": "let go"
+   },
+   "avoid": "Do not shame worry as weak faith or tell the learner to do nothing; trust can include speaking up and seeking fair processes. Do not promise that the truth will come out or that accusers will be punished. Keep 'paapee nar haaradaa' as the order of truth, not revenge.",
+   "distinctFrom": "Read with 2Y8 (Naam in the mind, an honour no one can erase) and NVB (Maya as servant; understanding Hukam): the saloks show what grace gives, the pauri draws the consequence — no need for bitter anxiety. DXW (pauri 16) proclaims justice driving out the false; 655 applies it to the devotee's own anxious mind."
+  }
+ ]
+}

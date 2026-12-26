@@ -1,0 +1,83 @@
+{
+ "group": "group.09B",
+ "read": "Second salok before pauri 3 of the Siree Raag Vaar, headed Mahalla 2 (Guru Angad Dev Ji). The One you love — go before Him having died (to self); cursed is life in the world lived apart from, or after, Him. Darpan reads the 'dying' as erasing self-pride before the Beloved and the second line as a life lived with one's back to Him; another common reading is 'to live on after the Beloved is gone is a wasted life'. Linked with VEE and pauri A18.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "09B.1",
+   "insight": "Love for the Beloved asks the self — its pride and its terms — to be laid down; one goes before the Beloved having 'died' to ego.",
+   "evidence": [
+    "sg.83.WJ8H"
+   ],
+   "misunderstanding": "Any literal reading about physical death or self-harm, or a call to erase oneself for a human partner.",
+   "change": "A person notices the conditions their ego places on love for the Divine and lets one of them go.",
+   "lesson": "siree.09B"
+  },
+  {
+   "id": "09B.2",
+   "insight": "A life lived turned away from the Beloved is a wasted life, however full it looks.",
+   "evidence": [
+    "sg.83.6PRC"
+   ],
+   "misunderstanding": "That 'dhrig' is a verdict on any person's worth.",
+   "change": "A person turns to face what they love rather than living around it.",
+   "lesson": "siree.09B"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.8DPK",
+   "to": "sg.83.8DPK",
+   "role": "heading",
+   "lesson": "siree.09B",
+   "why": "Heading naming Mahalla 2 (Guru Angad Dev Ji)."
+  },
+  {
+   "from": "sg.83.WJ8H",
+   "to": "sg.83.6PRC",
+   "role": "focus",
+   "lesson": "siree.09B",
+   "why": "The whole salok: go before the Beloved with the self laid down; a life lived apart from Him is wasted."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.09B",
+   "origins": [
+    "siree.09B"
+   ],
+   "focus": [
+    [
+     "sg.83.WJ8H",
+     "sg.83.6PRC"
+    ]
+   ],
+   "teaching": "Guru Angad Dev Ji says love for the Beloved means going before Him with the self laid down, and that a life lived with one's back to that love is wasted — asking a person where their devotion still comes with conditions.",
+   "tension": "Loving the Divine on one's own terms: devotion that holds on to pride, preferences and the need to be heard.",
+   "seeds": {
+    "child": "You asked Waheguru for a sunny sports day and it is pouring. You decide you are not saying your bedtime prayer tonight.",
+    "teen": "You loved youth kirtan for years, but you stopped going when the new organiser changed the format. You start to wonder how much of your love depended on things being your way.",
+    "young": "You only wake for amrit vela on days you feel proud of yourself, and on days you've messed up you hide from it — as if you had to arrive already good.",
+    "adult": "After the committee overruled your plan for the gurdwara library you stopped going. A year on, you realise your love had quietly become a condition: listen to me."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "interpret",
+    "young": "notice",
+    "adult": "let go"
+   },
+   "avoid": "This salok must never be taught as literal death, self-harm or self-erasure in a human relationship; 'mar chaleeai' is the death of haumai before the Divine Beloved. Do not apply 'dhrig jeevan' as a verdict on anyone, including the grieving or doubting. Keep both readings of 'paachhai' visible if the writer quotes it. Flag for scholarly review.",
+   "distinctFrom": "Read with VEE (caste, fame and self-praise are futile) and pauri A18 (Gurmukhs gain the true profit and free others): VEE removes the claims of status, 09B removes the self's conditions on love, and A18 shows the fruit. FCZ–0T2 show love winning the Beloved; 09B shows what love costs the ego."
+  }
+ ]
+}

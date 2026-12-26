@@ -1,0 +1,94 @@
+{
+ "group": "group.5DN",
+ "read": "Pauri 6 of the Siree Raag Vaar, by Guru Ram Das Ji, built on a fivefold refrain 'har kee vaddiaaee vaddee hai' — great is Hari's greatness: the kirtan (praise) is Hari's own; His justice is righteous; He gives each soul its fruit; He does not listen to what the slanderer (chugal) says; He gives gifts without being asked. Follows Guru Amar Das Ji's saloks 2A1 and 02W on writing and reading in duality.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "5DN.1",
+   "insight": "Hari's greatness is praised through particular qualities: righteous justice, giving each its fruit, refusing to listen to the slanderer, and giving unasked.",
+   "evidence": [
+    "sg.84.M5J1",
+    "sg.84.SE06",
+    "sg.84.2S3U",
+    "sg.84.029F",
+    "sg.84.3PQE"
+   ],
+   "misunderstanding": "Reading the qualities as a transactional promise ('He will give me what I want').",
+   "change": "Praise becomes specific and attentive rather than generic.",
+   "lesson": "siree.5DN"
+  },
+  {
+   "id": "5DN.2",
+   "insight": "The One whose greatness we sing does not listen to the backbiter; praising that greatness invites a person to stop lending their ears to slander.",
+   "evidence": [
+    "sg.84.029F"
+   ],
+   "misunderstanding": "That one must never hear any complaint or warning about another person.",
+   "change": "When gossip arrives, a person declines to pass it on or believe it.",
+   "lesson": "siree.5DN"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.WGBW",
+   "to": "sg.84.WGBW",
+   "role": "heading",
+   "lesson": "siree.5DN",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.84.M5J1",
+   "to": "sg.84.2S3U",
+   "role": "support",
+   "lesson": "siree.5DN",
+   "why": "Great is Hari's greatness: kirtan, righteous justice, fruit to each soul (5DN.1) — the praise that frames the focus."
+  },
+  {
+   "from": "sg.84.029F",
+   "to": "sg.84.3PQE",
+   "role": "focus",
+   "lesson": "siree.5DN",
+   "why": "He does not listen to the slanderer and gives unasked (5DN.2) — the pauri's most distinctive qualities."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.5DN",
+   "origins": [
+    "siree.5DN"
+   ],
+   "focus": [
+    [
+     "sg.84.029F",
+     "sg.84.3PQE"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji sings Hari's greatness through specific qualities — just judgment, fruit to every soul, deafness to the slanderer, gifts given unasked — and invites a person whose praise is sincere to stop lending their ears to backbiting.",
+   "tension": "The pleasure of hearing and passing on slander about someone, and how quickly a whispered story changes how we treat them.",
+   "seeds": {
+    "child": "At break a girl whispers that your table-partner copied her spelling test and that nobody should play with her. She is waiting to see whether you will.",
+    "teen": "In the changing room two girls are laughing about a rumour that a classmate cheated in the maths test. They turn to you: 'You sit next to her — did she?'",
+    "young": "Your colleague tells you over lunch that the new hire 'only got the job through connections', and you notice you are colder to her all afternoon.",
+    "adult": "The street's WhatsApp group is buzzing with a rumour about the family who just moved in. You are about to forward it to your husband."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "speak",
+    "young": "stop",
+    "adult": "stop"
+   },
+   "avoid": "Do not suggest that warnings about real harm should be ignored; the pauri names the chugal (slanderer) and backbiting. Do not turn 'fal hai jeea kaa' or 'apuchhiaa daan' into a promise of reward. Keep the lesson as praise first, application second.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks 2A1–02W (writing and reading in duality are hollow; without Naam no one is steady): the pauri answers with true speech — kirtan of Hari's greatness — and the refusal to hear slander. VW2 (pauri 5) is about fear and hiding; 5DN is about praise and the ears we lend."
+  }
+ ]
+}

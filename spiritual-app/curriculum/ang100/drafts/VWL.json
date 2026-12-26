@@ -1,0 +1,273 @@
+{
+ "group": "group.VWL",
+ "read": "Guru Ram Das Ji's Vanajaaraa (the travelling trader) in Siree Raag, with the full Mool Mantar. Six stanzas, each followed by its own two-line rahao, so the 'pause' moves six times (positions 8–9, 15–16, 22–23, 29–30, 36–37, 43–44). Stanza 1: Hari's Naam is supreme; He created and sustains all and pervades every heart; those who fix their minds on Maya leave weeping; Naam is the friend at the end. Rahao: 'I have no one but Hari; in the Guru's sanctuary, trader friend, He is found by great fortune.' Stanza 2: without the saints no one has found the Name; deeds done in haumai are like the son of a prostitute who has no (father's) name; one gains the Father's lineage only when the Guru is pleased and shows grace; the fortunate love Hari day and night; recognising the Supreme, make His praise your work. Rahao: the mind longs for Hari; the perfect Guru implanted Naam. Stanza 3: while youth and breath remain, meditate on Naam; Hari goes along and releases at the end; those who never remembered leave regretting. Rahao: love Hari; through the Shabad one is carried across. Stanza 4: Hari Himself creates, gives and takes back; Himself leads astray in doubt and Himself gives understanding; rare Gurmukhs' minds are illumined; Nanak's lotus has blossomed. Rahao: run to the Guru's shelter, dear soul, and every sin and pain is removed. Stanza 5: He dwells in every heart — how is He found? Meeting the perfect Guru He comes to dwell in the mind; Naam is my support, my liberation and wisdom, my faith, my caste and my honour (jat pat). Rahao: through the Guru's words all is known to come from Hari. Stanza 6: those with destiny come to the Guru; in the spirit of a servant the Guru reveals Naam; blessed is the trade and the traders who have loaded Hari as capital; Gurmukhs' faces are radiant at the Door. Rahao: meditate with every breath and morsel; love wells up in Gurmukhs whose provisions for the road are Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=82",
+  "https://www.gurugranthdarpan.net/0082.html"
+ ],
+ "insights": [
+  {
+   "id": "VWL.1",
+   "insight": "Deeds done in haumai have no true name — like a child society refuses a father's name; a person receives the Father's identity only when the Guru is pleased and grants grace.",
+   "evidence": [
+    "sg.82.KFFG",
+    "sg.82.BJK9",
+    "sg.82.5E1F",
+    "sg.82.8UTB"
+   ],
+   "misunderstanding": "Reading the simile as a judgment on people born outside marriage or on sex workers, rather than an image for ego-deeds without a true source.",
+   "change": "A person stops trying to make a name through self-promoting deeds and seeks belonging in the Guru's grace.",
+   "lesson": "siree.VWL"
+  },
+  {
+   "id": "VWL.2",
+   "insight": "Naam is support, liberation, faith, caste and honour (jat pat) — identity is given by Naam, and all are born from the same Hari, not ranked by birth.",
+   "evidence": [
+    "sg.82.CGER",
+    "sg.82.S2UJ",
+    "sg.82.0F3L",
+    "sg.82.CDSP"
+   ],
+   "misunderstanding": "That this is merely poetic and leaves caste and status hierarchies intact.",
+   "change": "A person refuses to measure themselves or others by family status, title or caste.",
+   "lesson": "siree.VWL"
+  },
+  {
+   "id": "VWL.3",
+   "insight": "The One in every heart is found by meeting the perfect Guru, who implants Naam.",
+   "evidence": [
+    "sg.82.TJC7",
+    "sg.82.9220",
+    "sg.82.J2XF"
+   ],
+   "misunderstanding": "That because God is within, no Guru is needed.",
+   "change": "A person seeks the Guru's Word rather than relying on their own sense of being spiritual.",
+   "lesson": "siree.VWL"
+  },
+  {
+   "id": "VWL.4",
+   "insight": "Hari Himself creates, gives and takes, leads astray in doubt and gives understanding; rare Gurmukhs' minds are illumined.",
+   "evidence": [
+    "sg.82.S98A",
+    "sg.82.C64G",
+    "sg.82.6BM7",
+    "sg.82.MZC8"
+   ],
+   "misunderstanding": "That people in doubt are to be blamed or are beyond help.",
+   "change": "Doubt is met with humility and a run to the Guru's shelter.",
+   "lesson": null
+  },
+  {
+   "id": "VWL.5",
+   "insight": "While youth and breath remain, remember Naam; Hari goes along at departure, and forgetting leaves regret.",
+   "evidence": [
+    "sg.82.E3Y6",
+    "sg.82.X1E6",
+    "sg.82.UZNQ"
+   ],
+   "misunderstanding": "Fear-driven urgency.",
+   "change": "Remembrance is not postponed.",
+   "lesson": null
+  },
+  {
+   "id": "VWL.6",
+   "insight": "Those who come to the Guru in the spirit of a servant (sevak bhaae) are shown Naam; blessed are the traders whose capital is Hari and whose provisions for the road are Naam with every breath.",
+   "evidence": [
+    "sg.82.S6YH",
+    "sg.82.AUMM",
+    "sg.82.ALJ6",
+    "sg.82.03JN",
+    "sg.82.HC3Y"
+   ],
+   "misunderstanding": "That spiritual life is a transaction for profit, or that work and trade are condemned.",
+   "change": "A person approaches the Guru and sangat as a servant rather than a customer, and asks what they are actually carrying.",
+   "lesson": "siree.VWL.trade"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.CNCG",
+   "to": "sg.81.23WB",
+   "role": "heading",
+   "lesson": "siree.VWL",
+   "why": "Vanajaaraa heading naming Guru Ram Das Ji, then the full Mool Mantar."
+  },
+  {
+   "from": "sg.81.NQKR",
+   "to": "sg.81.G982",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "Stanza 1: supreme Naam, Maya-attached depart weeping, Naam the friend at the end — frames the trader's journey."
+  },
+  {
+   "from": "sg.81.ECW5",
+   "to": "sg.81.H8J4",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "First rahao: 'I have no one but Hari', found in the Guru's sanctuary; keeps the moving refrain visible."
+  },
+  {
+   "from": "sg.82.KFFG",
+   "to": "sg.82.GXS8",
+   "role": "focus",
+   "lesson": "siree.VWL",
+   "why": "Stanza 2: ego-deeds without a name like a child refused a father's name; the Father's lineage given by the Guru's grace (VWL.1)."
+  },
+  {
+   "from": "sg.82.BZ2E",
+   "to": "sg.82.TJC7",
+   "role": "support",
+   "lesson": "siree.VWL",
+   "why": "Second rahao: the perfect Guru implanted Naam — the grace by which the 'name' is received (VWL.3)."
+  },
+  {
+   "from": "sg.82.E3Y6",
+   "to": "sg.82.Y5YA",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "Stanza 3: while youth and breath remain; regret of forgetting (VWL.5), covered in substance by the Pahare lessons."
+  },
+  {
+   "from": "sg.82.UTTP",
+   "to": "sg.82.9XHZ",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "Third rahao: love Hari, the Shabad carries across."
+  },
+  {
+   "from": "sg.82.S98A",
+   "to": "sg.82.MZC8",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "Stanza 4: Hari Himself leads astray and gives understanding; rare Gurmukhs illumined (VWL.4, recorded as a gap)."
+  },
+  {
+   "from": "sg.82.3ERU",
+   "to": "sg.82.0NTA",
+   "role": "context",
+   "lesson": "siree.VWL",
+   "why": "Fourth rahao: run to the Guru's shelter, dear soul."
+  },
+  {
+   "from": "sg.82.9220",
+   "to": "sg.82.J2XF",
+   "role": "support",
+   "lesson": "siree.VWL",
+   "why": "Stanza 5 opening: the One in every heart found by meeting the perfect Guru (VWL.3)."
+  },
+  {
+   "from": "sg.82.CGER",
+   "to": "sg.82.0F3L",
+   "role": "focus",
+   "lesson": "siree.VWL",
+   "why": "Naam as support, faith, caste and honour (jat pat) — the second excerpt of the identity lesson (VWL.2)."
+  },
+  {
+   "from": "sg.82.R615",
+   "to": "sg.82.CDSP",
+   "role": "support",
+   "lesson": "siree.VWL",
+   "why": "Fifth rahao: everything comes from Hari — no birth outranks another (VWL.2)."
+  },
+  {
+   "from": "sg.82.TZAV",
+   "to": "sg.82.HC3Y",
+   "role": "focus",
+   "lesson": "siree.VWL.trade",
+   "why": "Stanza 6 and last rahao: servant spirit, blessed traders with Hari as capital, Naam as provisions for the road (VWL.6)."
+  }
+ ],
+ "gaps": [
+  {
+   "insight": "VWL.4",
+   "reason": "Hari Himself giving doubt and understanding is a recurring Hukam theme taught more fully in other units; here it is read as context so the two VWL lessons stay focused. Writers may mention it in passing."
+  },
+  {
+   "insight": "VWL.5",
+   "reason": "'While youth and breath remain' is taught in substance by the Pahare lessons LZR, Z64 and NPD just before; repeating it would duplicate them."
+  }
+ ],
+ "proposals": [
+  {
+   "id": "siree.VWL",
+   "origins": [
+    "siree.VWL"
+   ],
+   "focus": [
+    [
+     "sg.82.KFFG",
+     "sg.82.BJK9",
+     "sg.82.5E1F",
+     "sg.82.8UTB",
+     "sg.82.GXS8"
+    ],
+    [
+     "sg.82.CGER",
+     "sg.82.S2UJ",
+     "sg.82.0F3L"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji says that deeds done in haumai leave a person without a true name, and that real lineage, caste and honour are given only by the Naam the Guru implants — so a person can stop earning or defending a name and receive one.",
+   "tension": "Seeking identity and worth from family status, caste, titles or self-promoting deeds, and the anxiety of being found 'nobody'.",
+   "seeds": {
+    "child": "On your first day at a new school the others ask what your dad does, and everyone seems to be sorted by the answer. Your dad cleans offices at night, and you are about to say he 'runs a business'.",
+    "teen": "At a family dinner the adults turn down a marriage proposal because of the boy's caste, and everyone nods. Your best friend has that surname — and you notice you nodded too.",
+    "young": "At networking events you introduce yourself by your university and your father's company. Tonight someone asks what you actually care about, and you have nothing to say.",
+    "adult": "Your engineering degree isn't recognised in the country you moved to, so you stack shelves on night shifts. At a community event the host introduces you as 'the one who works at the supermarket'."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "speak",
+    "teen": "notice",
+    "young": "notice",
+    "adult": "interpret"
+   },
+   "avoid": "Handle the simile of line 11 with great care: it is an image for ego-deeds without a true source, never a verdict on anyone's birth, parentage or work; do not repeat it in children's stories. Do not imply family names, heritage or careers are worthless — the point is where worth comes from. 'Jat pat' from Naam must not be softened into 'caste does not matter to me personally' while hierarchies are kept.",
+   "distinctFrom": "8AB (Guru Ram Das Ji's bride and dowry) asks what we bring into union; VWL asks where our name comes from. Later Siree Vaar pauris praise Gurmukhs in general terms; this lesson alone names Naam as 'jat pat'. The second VWL lesson (siree.VWL.trade) takes the servant-trader of the last stanza."
+  },
+  {
+   "id": "siree.VWL.trade",
+   "origins": [],
+   "focus": [
+    [
+     "sg.82.TZAV",
+     "sg.82.S6YH",
+     "sg.82.AUMM",
+     "sg.82.ALJ6",
+     "sg.82.UXZG",
+     "sg.82.03JN",
+     "sg.82.HC3Y"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji blesses the traders who come to the Guru in the spirit of a servant and load Hari as their capital, carrying Naam with every breath as provisions for the road.",
+   "tension": "Approaching spiritual life as a customer — what will I get from it? — or as a side business, instead of as the main trade and in the spirit of a servant.",
+   "seeds": {
+    "child": "You only like going to the gurdwara children's class when there are prizes. This week there are none, but the teacher needs someone to help set out the floor mats before everyone arrives.",
+    "teen": "You joined the peer-mentoring scheme mostly for your college application. Your mentee, a nervous eleven-year-old, now waits for you by the lockers every Wednesday.",
+    "young": "At your first woodwork class you ask how soon you can make furniture to sell. The carpenter hands you a broom and asks you to start by caring for the tools.",
+    "adult": "Doing the shop's year-end accounts, you have planned your children's university fund to the last rupee. You realise you have never asked what provisions you yourself are carrying for the longer road."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "prioritise",
+    "young": "act",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not condemn trade, profit or saving; Gurbani uses the trader as a positive image. 'Poorab likhiaa' (destiny) must not become a judgment on who is excluded. Avoid turning 'saas giraas' into a counting rule. Keep Naam, not good works, as the capital.",
+   "distinctFrom": "983 also mentions loading the profitable cargo but teaches befriending the mind; Z64 warns against hoarding wealth. VWL.trade is about the servant's posture before the Guru and Naam as both capital and road provisions. The primary VWL lesson (siree.VWL) is about identity from Naam."
+  }
+ ]
+}

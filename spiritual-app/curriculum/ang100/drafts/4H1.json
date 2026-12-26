@@ -1,0 +1,134 @@
+{
+ "group": "group.4H1",
+ "read": "Guru Nanak Dev Ji uses the language of jewellers. Dear ones, remember the Lord; take the Guru’s counsel and speak the Name; put the mind to the touchstone of truth and weigh it on a full scale; no one can price the jewel in the heart, which is beyond price. The rahao, addressed to “Bhaaee”: the Lord is a diamond found in the Guru; in true company the True Guru is found; praise through the Word day and night. Stanza 2: take truth as merchandise, wealth and capital, found in the Guru’s light; as water puts out fire, craving dies by becoming the servant of servants; then death’s messenger cannot touch, and one crosses the terrifying ocean. Stanza 3: the Guru-facing dislike falsehood, steeped in truth and loving it; those turned away dislike truth, building falsehood on falsehood; steeped in truth and united by the Guru, they merge in the True One. Stanza 4: within the mind are ruby, jewel and diamond, the Name; the Name is the true merchandise and wealth, deep and profound in every heart; Nanak, the Guru-facing find this diamond when the Lord is kind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=22",
+  "https://www.gurugranthdarpan.net/0022.html"
+ ],
+ "insights": [
+  {
+   "id": "4H1.1",
+   "insight": "Test one’s own mind on the touchstone of truth and weigh it honestly; the jewel in the heart cannot be priced.",
+   "evidence": [
+    "sg.22.VRTP",
+    "sg.22.LZDH",
+    "sg.22.AY6D"
+   ],
+   "misunderstanding": "Anything that can be tested must have a price, so worth is a score.",
+   "change": "Examine one’s motives honestly without turning one’s worth into a number.",
+   "lesson": "siree.21"
+  },
+  {
+   "id": "4H1.2",
+   "insight": "Rahao: the Lord is a diamond found in the Guru, and the Guru is found in true company.",
+   "evidence": [
+    "sg.22.JT2F",
+    "sg.22.9LFZ"
+   ],
+   "misunderstanding": "The diamond is found by solitary cleverness.",
+   "change": "Seek the Guru in sangat and the Word.",
+   "lesson": "siree.21"
+  },
+  {
+   "id": "4H1.3",
+   "insight": "Craving dies as fire dies in water, by becoming the servant of servants.",
+   "evidence": [
+    "sg.22.WFN3",
+    "sg.22.M8AD",
+    "sg.22.PG8U"
+   ],
+   "misunderstanding": "Craving is cured by acquiring the craved thing.",
+   "change": "Answer craving with humble service.",
+   "lesson": "siree.21"
+  },
+  {
+   "id": "4H1.4",
+   "insight": "The Guru-facing come to dislike falsehood; those turned away build falsehood on falsehood.",
+   "evidence": [
+    "sg.22.1BU2",
+    "sg.22.ZFC0",
+    "sg.22.4QHW"
+   ],
+   "misunderstanding": "Liking truth is a fixed temperament some people lack.",
+   "change": "Let a taste for truth grow by staying close to it.",
+   "lesson": "siree.21"
+  },
+  {
+   "id": "4H1.5",
+   "insight": "The Name is the jewel and lasting wealth within every heart, found through the Guru by the Lord’s kindness.",
+   "evidence": [
+    "sg.22.5WQG",
+    "sg.22.214A",
+    "sg.22.33JK"
+   ],
+   "misunderstanding": "Only some hearts contain the jewel.",
+   "change": "Look for the jewel within rather than outside.",
+   "lesson": "siree.21"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.22.SU63",
+   "to": "sg.22.SU63",
+   "role": "heading",
+   "lesson": "siree.21",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.22.VRTP",
+   "to": "sg.22.9LFZ",
+   "role": "focus",
+   "lesson": "siree.21",
+   "why": "The touchstone and full scale for the mind, the priceless jewel in the heart, and the rahao: the diamond found in the Guru through true company."
+  },
+  {
+   "from": "sg.22.WFN3",
+   "to": "sg.22.PG8U",
+   "role": "support",
+   "lesson": "siree.21",
+   "why": "Truth as merchandise; craving quenched like fire by water through serving the servants."
+  },
+  {
+   "from": "sg.22.1BU2",
+   "to": "sg.22.4QHW",
+   "role": "support",
+   "lesson": "siree.21",
+   "why": "The Guru-facing dislike falsehood; the turned-away build falsehood on falsehood."
+  },
+  {
+   "from": "sg.22.5WQG",
+   "to": "sg.22.33JK",
+   "role": "support",
+   "lesson": "siree.21",
+   "why": "The Name as ruby, jewel and diamond in every heart, found by the Lord’s kindness."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.21",
+   "origins": [
+    "siree.21"
+   ],
+   "focus": [
+    [
+     "sg.22.VRTP",
+     "sg.22.LZDH",
+     "sg.22.AY6D",
+     "sg.22.JT2F",
+     "sg.22.9LFZ"
+    ]
+   ],
+   "teaching": "It asks a person to test their own mind honestly on the touchstone of truth while refusing to put a price on the priceless jewel within, which is found through the Guru in true company.",
+   "tension": "We either avoid honest self-examination or let it collapse into pricing ourselves by scores and rankings.",
+   "seeds": {
+    "child": "Boy, 10. You find a five-pound note in the playground and no one saw. Your friend says, “Finders keepers,” and you can feel yourself deciding. [Decision · act: keep or hand in the note]",
+    "teen": "Girl, 16. A revision app gives you a daily “predicted grade” and your mood rises and falls with it. Your teacher asks what you would want to be true of yourself if no one ever scored it. [Decision · interpret: what the score means about her]",
+    "young": "Man, 25. At an interview you are asked to describe a failure. You have a polished story that makes it sound like a success, and a true one that is less flattering. [Decision · act: which story to tell]",
+    "adult": "Woman, 53. As a jeweller you rub gold on the touchstone every day. Today a valued customer’s bangle tests a carat lower than she believes, and you are tempted to round the reading up. [Decision · act: report the true reading]"
+   },
+   "avoid": "Do not turn the jewel imagery into a lesson about money, jewellery or market value; the jewel is the Name and its worth is beyond price. “Daasan daas” is humble service, not servility to any person. Death’s messenger and the terrifying ocean are contemplative images. Avoid making self-examination into self-scoring.",
+   "distinctFrom": "9VE says no effort can measure the One; 4H1 asks us to measure our own minds by truth while leaving the jewel unpriced. CWQ’s second lesson trades truth amid meeting and parting; 4H1 is about self-testing. DHQ treats greed; 4H1 adds craving quenched by serving the servants."
+  }
+ ]
+}

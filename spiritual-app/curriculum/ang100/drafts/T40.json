@@ -1,0 +1,112 @@
+{
+ "group": "group.T40",
+ "read": "First salok before pauri 16 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). The soul-bride puts on fine clothes but is ugly in conduct, with a counterfeit, false mind; she does not walk in her Husband's will, and foolishly she gives orders instead. She who walks in the Guru's will is rid of all pain. What the Creator wrote from the beginning cannot be erased. She hands mind and body to her Husband and enshrines love for the Shabad. Without Naam no one has found Him — reflect in your heart and see. Nanak: she is beautiful and graceful whom the Creator delights in. The bride is every soul.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "T40.1",
+   "insight": "Outward adornment cannot cover a false mind; the telling sign is whether one walks in the Beloved's will or tries to give orders to Him.",
+   "evidence": [
+    "sg.89.5Q11",
+    "sg.89.LWD9",
+    "sg.89.6QWM"
+   ],
+   "misunderstanding": "Reading 'kuroop' as physical ugliness or the bride image as instructions for wives.",
+   "change": "A person notices when their prayers and plans have become orders to life and to the Divine.",
+   "lesson": "siree.T40"
+  },
+  {
+   "id": "T40.2",
+   "insight": "True beauty is surrender of mind and body to the Beloved and love of the Shabad; without Naam no one has found Him.",
+   "evidence": [
+    "sg.89.K5YK",
+    "sg.89.7USD",
+    "sg.89.PHRF"
+   ],
+   "misunderstanding": "That surrender means passivity or giving up responsibility.",
+   "change": "A person offers rather than demands.",
+   "lesson": "siree.T40"
+  },
+  {
+   "id": "T40.3",
+   "insight": "The Creator's primal writ cannot be erased; walking in the Guru's will is the response, not resistance.",
+   "evidence": [
+    "sg.89.FU8E"
+   ],
+   "misunderstanding": "Fatalism, or using the line to explain someone's suffering.",
+   "change": "Acceptance of what cannot be changed frees energy for what can be offered.",
+   "lesson": "siree.T40"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.89.RL2M",
+   "to": "sg.89.RL2M",
+   "role": "heading",
+   "lesson": "siree.T40",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.89.5Q11",
+   "to": "sg.89.6QWM",
+   "role": "focus",
+   "lesson": "siree.T40",
+   "why": "Fine clothes over a false mind, giving orders instead of walking in the Will, and the contrast of walking in the Guru's will (T40.1)."
+  },
+  {
+   "from": "sg.89.FU8E",
+   "to": "sg.89.FU8E",
+   "role": "support",
+   "lesson": "siree.T40",
+   "why": "The primal writ cannot be erased (T40.3) — why commanding is futile."
+  },
+  {
+   "from": "sg.89.K5YK",
+   "to": "sg.89.PHRF",
+   "role": "support",
+   "lesson": "siree.T40",
+   "why": "Mind and body surrendered, love of the Shabad, no one finds Him without Naam; the graceful bride (T40.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.T40",
+   "origins": [
+    "siree.T40"
+   ],
+   "focus": [
+    [
+     "sg.89.5Q11",
+     "sg.89.LWD9",
+     "sg.89.6QWM"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji contrasts the dressed-up bride who gives orders with the one who walks in the Guru's will, asking a person whether their outward devotion covers a mind that is really trying to command the Beloved.",
+   "tension": "Treating prayer and devotion as a way to place orders with life, while keeping up a beautiful outward show.",
+   "seeds": {
+    "child": "Before your swimming badge test you pray, 'Waheguru, you have to make me pass', and then you sulk at God all the way home when you don't.",
+    "teen": "You wear your best dastaar to the gurdwara and everyone calls you a model young Sikh. At home you snap orders at your mother about when dinner should be ready.",
+    "young": "Your prayers have become a list of deadlines: this flat by June, this promotion by Christmas. A friend asks when you last prayed without asking for anything.",
+    "adult": "As chair of the gurdwara committee you dress and speak exactly right, yet you notice every meeting must end with your decision."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "let go"
+   },
+   "avoid": "The bride is every soul; do not read this as instructions about wives obeying husbands or as judgment on women's dress. 'Kuroop' and 'kulakhanee' describe conduct, not appearance. Do not turn line 5 into fatalism or into an explanation of anyone's misfortune. Surrender is not passivity or giving up responsibilities.",
+   "distinctFrom": "Read with 3M9 (Guru Amar Das Ji: rising early for many rites while love is elsewhere) and pauri DXW (Guru Ram Das Ji: Hari sits in judgment, drives out the false, honours the truthful). Both saloks expose falseness dressed in devotion — fine clothes, early rites — and the pauri says the all-pervading Judge sees through it. 8AB's bride asks for Hari as dowry; T40's bride is exposed for giving orders."
+  }
+ ]
+}

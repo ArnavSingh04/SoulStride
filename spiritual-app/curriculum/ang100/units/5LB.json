@@ -1,0 +1,58 @@
+{
+  "group": "group.5LB",
+  "read": "Siree Raag shabad 45 (closing numbers 4/12/45), by Guru Amar Das Ji on Ang 31, after shabad 44 (stay in the True One through the Guru’s teaching) and before shabad 46 (self-willed deeds as a bride’s ornaments without the Husband). Stanza 1: leaving the nectar, people are lured by poison and do service that is alien to them (Darpan: begaani, serving others and flattering them for worldly gain); they lose their own dharma, the duty of a human life, do not understand, and day after day passes in pain; blind and self-willed, they do not remember and drown without water. The rahao: mind, always go to the Lord’s shelter (bhajahu, Darpan: go, take refuge); when the Guru’s Word dwells within, the Lord is not forgotten. Stanza 2: this body is Maya’s puppet with ego and baseness placed inside; in coming and going, birth and death, the self-willed lose their honour; serving the True Guru brings lasting peace and light merges in light. Stanza 3: the True Guru’s service is very easy (sukhaalee, a home of comforts) and the one who serves gains the fruit longed for; with the Lord in the mind come restraint, truth, discipline and a pure body, and one stays in bliss day and night, meeting the Beloved. Stanza 4: the Guru offers himself to those in the True Guru’s sanctuary; at the True Door they receive true greatness and merge in Truth with ease; Nanak, it is found by grace, and the Guru-facing are united. The movement runs from a hard, alien servitude that exhausts a person to an easy one that brings joy.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=31",
+    "https://www.gurugranthdarpan.net/0031.html"
+  ],
+  "insights": [
+    {
+      "id": "5LB.1",
+      "insight": "Leaving the nectar for poison, a person can spend themselves serving what is alien to them, lose their own purpose without noticing, and drown where there is no water: overwhelmed day and night by something that does not truly claim them.",
+      "evidence": ["sg.31.1ZMF", "sg.31.1Q6L", "sg.31.DM4K"],
+      "misunderstanding": "Whatever has hold of me has to be served; the drowning picture is about some other, worse kind of person, or about a river.",
+      "change": "Notice what has taken the master’s place (cards, a poll, a rank, a score, an argument) and what it is costing.",
+      "lesson": "siree.45"
+    },
+    {
+      "id": "5LB.2",
+      "insight": "The rahao turns the mind to the Lord’s shelter, always, and says how remembrance holds: when the Guru’s Word dwells within, the Lord is not forgotten, even where the pull is strongest.",
+      "evidence": ["sg.31.RQGC", "sg.31.NVN8"],
+      "misunderstanding": "Turning to the Guru is one more heavy job that can wait until the pull lets go, or the Word can be put to work for the pull.",
+      "change": "Give the Word a real place in the very day the pull is strongest: a song with Dad, kirtan with Mum, a page on the bus, a shabad at bedtime.",
+      "lesson": "siree.45"
+    },
+    {
+      "id": "5LB.3",
+      "insight": "Against the exhausting alien service, the True Guru’s service is called very easy and joyful; restraint, truth and discipline come with the Lord in the mind, not as a penance one must first complete.",
+      "evidence": ["sg.31.WAB8", "sg.31.RJKQ", "sg.31.GYAH"],
+      "misunderstanding": "Coming back has to be earned with a vow, a perfect record or a heavy plan.",
+      "change": "Return lightly and now, without a vow made in shame or guilt.",
+      "lesson": "siree.45"
+    },
+    {
+      "id": "5LB.4",
+      "insight": "The body is Maya’s puppet with ego placed inside; the self-willed lose honour in coming and going, while serving the True Guru brings lasting peace and light merges in light.",
+      "evidence": ["sg.31.194V", "sg.31.RHQ2", "sg.31.1DF8"],
+      "misunderstanding": "The body is contemptible, or lost honour is a threat of punishment.",
+      "change": "Ask what is pulling one’s strings, without despising the body or fearing the imagery.",
+      "lesson": "siree.45"
+    },
+    {
+      "id": "5LB.5",
+      "insight": "True greatness is given at the True Door, by grace, to those in the Guru’s sanctuary; it is not the honour a crowd, a chat or a ranking grants.",
+      "evidence": ["sg.31.5AKS", "sg.31.KQSV", "sg.31.RRAP"],
+      "misunderstanding": "Honour is earned by scores, status or what others think.",
+      "change": "Stand plainly in front of others without needing their scale to say what one, or one’s child, is worth.",
+      "lesson": "siree.45"
+    }
+  ],
+  "lines": [
+    {"from": "sg.31.TBVF", "to": "sg.31.TBVF", "role": "heading", "lesson": "siree.45", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+    {"from": "sg.31.1ZMF", "to": "sg.31.NVN8", "role": "focus", "lesson": "siree.45", "why": "The first excerpt: nectar left for poison, alien service, lost dharma and drowning without water, with the rahao on the Lord’s shelter and the Word within. Every stage’s scene and decisions rest on it."},
+    {"from": "sg.31.194V", "to": "sg.31.1DF8", "role": "support", "lesson": "siree.45", "why": "Maya’s puppet and lost honour support the teen notice item (what has been pulling your strings) and the adult gate item (the chat’s honour), taught without fear."},
+    {"from": "sg.31.WAB8", "to": "sg.31.GYAH", "role": "focus", "lesson": "siree.45", "why": "The second excerpt: the True Guru’s service called very easy and joyful. It answers the vow and penance rivals and the misconception that returning is one more heavy job."},
+    {"from": "sg.31.5AKS", "to": "sg.31.RRAP", "role": "support", "lesson": "siree.45", "why": "True greatness at the True Door by grace, read in the adult stage against the honour a parents’ chat hands out; context only for the other stages."}
+  ],
+  "gaps": []
+}

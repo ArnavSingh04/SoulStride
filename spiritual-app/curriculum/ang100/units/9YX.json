@@ -1,0 +1,59 @@
+{
+ "group": "group.9YX",
+ "read": "Siree Raag, Mahalla 1, shabad 3 (Ang 15), by Guru Nanak Dev Ji; it follows the shabad on lakhs of pages that cannot tell the One’s worth and precedes the shabad naming greed, falsehood, slander and anger in the harshest terms of the day. Stanza 1 lists the most ordinary acts, speaking, eating, walking the road, hearing and seeing, drawing breath, and says each comes lekhai: within a measure, for a limited time (Sahib Singh), or as preordained (Sant Singh Khalsa). Must I go and ask the learned about that? The rahao, addressed to Baba: maya’s arrangement is a deception; the blind one has forgotten the Name and has neither this nor that (Sahib Singh: maya does not stay with him and the Name does not come to him). Stanza 2: from birth to death a life can go in gathering; where the account is explained no one goes along, and all who weep tie bundles of straw. Stanza 3 reads two ways: everyone asks for more and no one for less, no one has found the limit and no one grew great by asking (Sahib Singh); or everyone calls the One great, no one can estimate that worth and speaking does not add to it (Sant Singh Khalsa); either way, You alone are the true Master among countless beings and worlds. Stanza 4 turns: those who are low among the low by caste, the very lowest of the low, Nanak is in their company; why compete with or imitate the great (Sahib Singh: the wealthy, the holders of maya)? Where the lowly are cared for, there is Your glance of grace, Your gift. The unit is taught as two lessons, as the 2.7.0 pair and the audit both split it: siree.3 takes the counted acts, the rahao and the gathering; siree.3.lowly takes the closing turn to the lowest and away from the great. siree.3.beside, the earlier lesson on the closing stanza, is folded into siree.3’s origins so progress is kept, and the closing stanza gets the new ID siree.3.lowly.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15",
+  "https://www.gurugranthdarpan.net/0015.html"
+ ],
+ "insights": [
+  {
+   "id": "9YX.1",
+   "insight": "Speech, food, steps, hearing, sight and even breath come lekhai, within a measure for a limited time (Sahib Singh; Sant Singh Khalsa: as preordained), and this is plain enough that no scholar need be asked.",
+   "evidence": ["sg.15.E1AC", "sg.15.J72A", "sg.15.Q6E1"],
+   "misunderstanding": "Lekhai is a surveillance ledger, a score to beat or a debt to settle in bulk; or it is a fatalism in which choices do not matter.",
+   "change": "Treat each ordinary word, meal, walk and breath as given within a measure, and stop turning the measure into a target, a research question or a backlog.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.2",
+   "insight": "Rahao: maya’s arrangement is a deception; blinded by it a person forgets the Name and is left with neither this nor that: what was chased does not stay and the Name is never received.",
+   "evidence": ["sg.15.VULP", "sg.15.2JP8"],
+   "misunderstanding": "Work, money, phones and learning are evil and must be renounced; or the Name can wait until what I am chasing is secured.",
+   "change": "Recognise “more” and “later” as the con and remember the Name in the counted moment now, keeping work, family and good tools.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.3",
+   "insight": "From birth to death a life can go in gathering; where the account is explained no one goes along and those who weep tie only straw; in one reading, everyone asks for more and no one for less.",
+   "evidence": ["sg.15.C9TN", "sg.15.ZTBF", "sg.15.YG3A", "sg.15.VXLH"],
+   "misunderstanding": "The imagery is a threat about death, a verdict on the dead or a comment on how anyone grieves.",
+   "change": "Hold the images contemplatively, let them question “more” as the default aim, and begin with today rather than a settlement.",
+   "lesson": "siree.3"
+  },
+  {
+   "id": "9YX.4",
+   "insight": "No one has found the limit (of asking, or of the One’s worth) and words make no one great; the One alone is the true Master among countless beings and worlds, so rank among people is no prize.",
+   "evidence": ["sg.15.4BJV", "sg.15.ZZ8J"],
+   "misunderstanding": "Some people’s greatness rivals the One’s, so a seat among them is worth competing for.",
+   "change": "Let go of racing for the company or approval of the important.",
+   "lesson": "siree.3.lowly"
+  },
+  {
+   "id": "9YX.5",
+   "insight": "Nanak keeps company with those placed lowest by caste, the lowest of the low, refuses to compete with or imitate the great, and finds the One’s glance of grace where the lowly are cared for.",
+   "evidence": ["sg.15.RFV7", "sg.15.GLEZ", "sg.15.PY7S"],
+   "misunderstanding": "Speaking well of people at the bottom from a seat among the important is the same as standing with them; or care for the lowly is a display that earns grace.",
+   "change": "Go where the people pushed lowest are, keep their company, let them speak and choose, and give care on their terms.",
+   "lesson": "siree.3.lowly"
+  }
+ ],
+ "lines": [
+  {"from": "sg.15.260S", "to": "sg.15.260S", "role": "heading", "lesson": "siree.3", "why": "Siree Raag, Mahalla 1 heading naming Guru Nanak Dev Ji, whom every read in both lessons credits."},
+  {"from": "sg.15.E1AC", "to": "sg.15.2JP8", "role": "focus", "lesson": "siree.3", "why": "The excerpt: the inventory of counted acts, the light question about asking the learned, and the rahao on maya’s deception and neither this nor that. Every stage meets a show that sells more or later (double gems, a feed, double speed, thirty years to square), with rivals built on the score, ask-an-expert and properly-later misreadings."},
+  {"from": "sg.15.C9TN", "to": "sg.15.YG3A", "role": "support", "lesson": "siree.3", "why": "Gathering from birth to death, no one going along and the straw bundles of the weepers. Named in the teen and adult reads; the adult story begins after a friend’s bhog and reads the images as contemplative, never as a threat or a comment on grief."},
+  {"from": "sg.15.VXLH", "to": "sg.15.VXLH", "role": "support", "lesson": "siree.3", "why": "In Sahib Singh’s reading everyone asks for more and no one for less, the craving the rahao calls a con; named as one reading, and as a later line or stanza, in the child and young reads of siree.3 (and in the adult read of siree.3.lowly) because Sant Singh Khalsa reads the line as praise."},
+  {"from": "sg.15.4BJV", "to": "sg.15.ZZ8J", "role": "support", "lesson": "siree.3.lowly", "why": "Words make no one great and the One alone is the true Master: the hinge into refusing rivalry with the great, cited in every read of the second lesson; the teen and adult reads note that stanza 3 is read two ways, and the child and young reads keep to what both readings share."},
+  {"from": "sg.15.RFV7", "to": "sg.15.PY7S", "role": "focus", "lesson": "siree.3.lowly", "why": "The excerpt: Nanak’s company with those placed lowest by caste, why compete with the great, and grace where the lowly are cared for. Caste is named plainly in every read; the stories (coach seats, a kitchen porter’s back step, cleaners writing their own page, a fence against an estate) test company and care against speaking about people from a seat among the important."}
+ ],
+ "gaps": []
+}

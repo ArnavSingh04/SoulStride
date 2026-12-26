@@ -1,0 +1,60 @@
+{
+  "group": "group.FYG",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ghar 7, Angs 51–52 (closing numbers 4/27/97). The shabad speaks to the Beloved in a child’s voice. Stanza 1: trusting You, Beloved, I have played like a fondly indulged child (Darpan: passed my days in fond indulgence); children forget and slip, and You, Hari, are father and mother. Rahao: saying it, and having it said, is easy; Your Will (bhaana) is hard to accept (Darpan: merely saying one accepts is easy, accepting is hard). Stanza 2: I take my pride and strength (maan, taan) in You and know You as my own; You are within all and beyond all, a Father who depends on no one. Stanza 3: Father, I do not know the way to please You (Darpan and the course aid take jugataa as the method of pleasing; some English translations render it ‘Your way’); then, addressed to the saints, a line read two ways: the One who frees from bonds keeps my claim of belonging, ‘mine’ (Darpan, course aid), or He frees from bondage and saves me from possessiveness (SriGranth English). Stanza 4: the Master became kind and coming and going ended; meeting the Guru, Nanak recognised the Supreme. The movement runs from a child’s trust, through a candid admission that words of acceptance outrun the living of it, to strength placed in the One, an admitted lack of method, being held all the same, and grace through the Guru. It follows group.MPH, which says that talking of spiritual things and being spoken of for it is a way of seeking a name and only a rare Gurmukh is free of mere talk (the same words kahan kahaavan), and it precedes group.26Z, thanks to the True Guru for the gift of Naam.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=51",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=52",
+    "https://www.gurugranthdarpan.net/0051.html",
+    "https://www.gurugranthdarpan.net/0052.html"
+  ],
+  "insights": [
+    {
+      "id": "FYG.1",
+      "insight": "The Rahao is candid about a gap: saying that one accepts the Will, and having others say it of you, comes easily; living the Will is hard. The shabad names the gap instead of hiding it, so words of acceptance are not proof of acceptance and the struggle is not proof of failed trust.",
+      "evidence": ["sg.51.HKPZ", "sg.51.7046"],
+      "misunderstanding": "Once I have said I accept it I should be fine, and if I am not I had better hide it; or, since the words outran me, they were fake and the trust was never real.",
+      "change": "Notice where my words of acceptance have run ahead of me, stop performing them, and say honestly where I am without throwing the trust away.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.2",
+      "insight": "The relationship is a child’s trust in the Father-Mother. Relying on that love the child plays freely; children forget and slip, and the One is father and mother. Slips and hard days are brought, not tidied up first.",
+      "evidence": ["sg.51.W7F2", "sg.51.T030"],
+      "misunderstanding": "I may come to Waheguru only when I have been good or feel at peace; or, a child’s trust means carelessness about my slips.",
+      "change": "Bring the real day, the slip and the sorrow, to Waheguru as a child runs to a parent, and repair what is mine to repair.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.3",
+      "insight": "Pride and strength are placed in the One, known as one’s own, who is within all and beyond all and needs no one. Strength does not rest on proving that I am coping or on having everything under control.",
+      "evidence": ["sg.51.KBGU", "sg.51.1X7P"],
+      "misunderstanding": "Accepting the Will means proving I can carry everything myself; or, calling the One my own means the One owes me a better outcome.",
+      "change": "Let help in, ask others to carry part of the load, and keep the One close without bargaining for a result.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.4",
+      "insight": "The speaker admits not knowing the way to please the Father, yet is held: one reading, the One who frees from bonds keeps my claim of belonging; another, frees me from bonds and keeps me from possessiveness. Either way, acceptance is not reached by method, promise or performance.",
+      "evidence": ["sg.51.QSL5", "sg.52.5PPG"],
+      "misunderstanding": "There is a technique (a promise, a pushed-down feeling, a perfect record, a devotional formula about reasons) that will make me acceptable or explain what happened.",
+      "change": "Drop the formula, say “I don’t know”, and take the next small step while trusting the relationship.",
+      "lesson": "siree.FYG"
+    },
+    {
+      "id": "FYG.5",
+      "insight": "The close is grace: the Master’s kindness ends coming and going, and meeting the Guru, Nanak recognises the Supreme. Acceptance grows by grace and through the Guru, not on a deadline set by willpower.",
+      "evidence": ["sg.52.R7HA", "sg.52.4DW1"],
+      "misunderstanding": "Acceptance is a feat I must complete before I act, sit with the sangat or come to the Guru.",
+      "change": "Act and stay near the Guru’s words before I feel ready, letting acceptance come as a gift.",
+      "lesson": "siree.FYG"
+    }
+  ],
+  "lines": [
+    {"from": "sg.51.EEVV", "to": "sg.51.EEVV", "role": "heading", "lesson": "siree.FYG", "why": "Siree Raag, Mahalla 5, Ghar 7 heading; named in each read as Guru Arjan Dev Ji in Siree Raag."},
+    {"from": "sg.51.W7F2", "to": "sg.51.7046", "role": "focus", "lesson": "siree.FYG", "why": "The child’s trust in the Father-Mother and the Rahao’s admission that saying is easy and accepting the Will is hard: the unit’s heart, enacted in every stage’s gap between said and lived acceptance."},
+    {"from": "sg.51.KBGU", "to": "sg.51.1X7P", "role": "support", "lesson": "siree.FYG", "why": "Pride and strength in the One known as one’s own, within all and beyond: paraphrased in the young and adult reads (the teen read carries only the first of these lines) and applied where the mother lets help in at 3 a.m. and her strength stops resting on proving she can carry every check alone."},
+    {"from": "sg.51.QSL5", "to": "sg.52.5PPG", "role": "focus", "lesson": "siree.FYG", "why": "Not knowing the way to please, yet being held, with line 9’s two readings shown in the young and adult reads: grounds the rejection of formulas, promises and performed acceptance, the young man’s reading of his own line as meant but ahead of him, and the mother’s “I don’t know why” to her daughter."},
+    {"from": "sg.52.R7HA", "to": "sg.52.4DW1", "role": "support", "lesson": "siree.FYG", "why": "Grace and meeting the Guru close every read; taught as acceptance growing by grace rather than by deadline, as in the teen boxes item."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,139 @@
+{
+ "group": "group.UUS",
+ "read": "Guru Arjan Dev Ji begins: meeting the True Guru all pain has gone and the Lord’s peace has come to dwell in the mind; the divine light within is lit, attuned to the One; meeting the holy, the face shines, as destined; sing the virtues of the Lord of the universe daily, pure through the true Name. The rahao: my mind, through the Guru’s Word there is peace; service to the perfect Guru never goes to waste. Stanza 2: the mind’s desires are fulfilled, the treasure of the Name obtained; recognise the Creator, the Inner Knower, always with you; by the Guru’s grace the face shines, through remembrance of the Name, giving and cleansing (naam, daan, isnaan); lust, anger and greed are destroyed and all pride is given up. Stanza 3: the profit of the Name is earned and the task completed; in grace God has united and given His own Name; coming and going have ended, He Himself has become merciful; the true mansion and home are found, recognising the Guru’s Word. Stanza 4: He protects His devotees by His grace; their faces shine here and hereafter, cherishing the True One’s virtues; day and night they cherish His virtues, dyed in His boundless love; Nanak is ever a sacrifice to the Supreme Lord, the ocean of peace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=46",
+  "https://www.gurugranthdarpan.net/0046.html"
+ ],
+ "insights": [
+  {
+   "id": "UUS.1",
+   "insight": "Rahao: service to the perfect Guru never goes to waste, even when its fruit is not visible to us.",
+   "evidence": [
+    "sg.46.7100",
+    "sg.46.MEU3"
+   ],
+   "misunderstanding": "If I cannot see results, my service is wasted.",
+   "change": "Keep serving faithfully without demanding visible results.",
+   "lesson": "siree.81"
+  },
+  {
+   "id": "UUS.2",
+   "insight": "The Inner Knower is always with us; through remembrance, giving and cleansing, lust, anger, greed and pride fall away.",
+   "evidence": [
+    "sg.46.TT5Z",
+    "sg.46.K26B",
+    "sg.46.RW58",
+    "sg.46.CAZK"
+   ],
+   "misunderstanding": "I can tell how someone lives by looking at their face.",
+   "change": "Practise remembrance, giving and cleansing as a quiet daily pattern.",
+   "lesson": "siree.81"
+  },
+  {
+   "id": "UUS.3",
+   "insight": "Meeting the Guru, pain goes, inner light is lit, and daily praise purifies.",
+   "evidence": [
+    "sg.46.866E",
+    "sg.46.ZDZ5",
+    "sg.46.3ZZZ",
+    "sg.46.MJDR"
+   ],
+   "misunderstanding": "A radiant face is about appearance.",
+   "change": "Let praise shape one’s inner state.",
+   "lesson": "siree.81"
+  },
+  {
+   "id": "UUS.4",
+   "insight": "The profit of the Name is earned; coming and going end by His mercy; the true home is found in the Word.",
+   "evidence": [
+    "sg.46.N6HG",
+    "sg.46.1YV6",
+    "sg.46.M2HS",
+    "sg.46.76VP"
+   ],
+   "misunderstanding": "Profit means worldly gain.",
+   "change": "Count the Name as the day’s profit.",
+   "lesson": "siree.81"
+  },
+  {
+   "id": "UUS.5",
+   "insight": "He protects His devotees; dyed in His love, they cherish virtues day and night.",
+   "evidence": [
+    "sg.46.NXFT",
+    "sg.46.ZQT0",
+    "sg.46.CBYQ",
+    "sg.46.CNNC"
+   ],
+   "misunderstanding": "Protection means no hardship.",
+   "change": "Rest in His care through hardship.",
+   "lesson": "siree.81"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.46.LZ8L",
+   "to": "sg.46.LZ8L",
+   "role": "heading",
+   "lesson": "siree.81",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.46.866E",
+   "to": "sg.46.MJDR",
+   "role": "support",
+   "lesson": "siree.81",
+   "why": "Meeting the Guru, pain goes and light is lit; daily praise of the Lord."
+  },
+  {
+   "from": "sg.46.7100",
+   "to": "sg.46.CAZK",
+   "role": "focus",
+   "lesson": "siree.81",
+   "why": "Rahao: peace through the Word; service of the perfect Guru never wasted; then the Inner Knower always with us and naam, daan, isnaan clearing lust, anger, greed and pride."
+  },
+  {
+   "from": "sg.46.N6HG",
+   "to": "sg.46.76VP",
+   "role": "support",
+   "lesson": "siree.81",
+   "why": "The profit of the Name; union and mercy; the true home in the Word."
+  },
+  {
+   "from": "sg.46.NXFT",
+   "to": "sg.46.CNNC",
+   "role": "support",
+   "lesson": "siree.81",
+   "why": "Protection of devotees; faces bright here and hereafter; ocean of peace."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.81",
+   "origins": [
+    "siree.81"
+   ],
+   "focus": [
+    [
+     "sg.46.7100",
+     "sg.46.MEU3",
+     "sg.46.TT5Z",
+     "sg.46.K26B",
+     "sg.46.RW58",
+     "sg.46.CAZK"
+    ]
+   ],
+   "teaching": "It asks a person who feels their service or practice is going nowhere to trust that no service of the perfect Guru is ever wasted, and to keep the quiet pattern of remembrance, giving and cleansing in which the Inner Knower is always with them.",
+   "tension": "When we cannot see the fruit of our seva or practice, we are tempted to decide it was wasted and stop.",
+   "seeds": {
+    "child": "Girl, 9. You have watered the gurdwara’s flower bed every Sunday for a month and nothing has bloomed. You want to give up. [Decision · interpret: whether the watering was wasted]",
+    "teen": "Boy, 16. After two years of harmonium practice you still play clumsily, and your friends have all quit. You wonder if it was all wasted. [Decision · act: keep practising or stop]",
+    "young": "Woman, 25. For a year you have volunteered at a night shelter, and the same people come back every week. Nothing seems to change. [Decision · interpret: what her service is for]",
+    "adult": "Man, 61. For decades you have quietly cleaned the gurdwara’s shoe room, and no one has ever thanked you. A younger volunteer asks why you keep doing it. [Decision · act: how he answers, and whether he carries on]"
+   },
+   "avoid": "“Birathaa jaae na koe” is not a promise of visible results or rewards; the point is that service is never wasted before the One. Do not judge people’s devotion by their faces (the old misconception); “mukh oojalaa” is inner radiance. Naam, daan, isnaan should be explained in its Gurmat sense. Avoid credit-seeking plots.",
+   "distinctFrom": "5LB calls the Guru’s service very easy and NFW very hard; UUS says it is never wasted, for those who see no results. 63C asks for oil, wick and flame; UUS keeps the lamp going when nothing seems to change."
+  }
+ ]
+}

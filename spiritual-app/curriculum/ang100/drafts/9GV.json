@@ -1,0 +1,117 @@
+{
+ "group": "group.9GV",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 2, sees the One as every part of love: the One is the lover, the sweetness and the enjoyer; the One is the robe, the bed and the Husband. The rahao: my Master, dyed in love, is fully pervading everywhere. Stanza 2 pictures a fishing scene: the One is the fisherman and the fish, the water and the net, the net’s weight and the jewel-like bait within. Stanza 3 turns personal: my Beloved delights in so many ways, my friend; He enjoys the happy brides every day; look at my condition. Stanza 4: Nanak prays: You are the lake and You are the swan; You are the lotus and the water-lily; You see and You blossom with joy.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=23",
+  "https://www.gurugranthdarpan.net/0023.html"
+ ],
+ "insights": [
+  {
+   "id": "9GV.1",
+   "insight": "The One is lover, sweetness and enjoyer, robe, bed and Husband; love itself, in all its parts, is the One’s presence.",
+   "evidence": [
+    "sg.23.W0SS",
+    "sg.23.U56G",
+    "sg.23.LXAB"
+   ],
+   "misunderstanding": "The One is an object we must reach from outside.",
+   "change": "Look at moments of love and enjoyment as places of the One’s presence.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.2",
+   "insight": "Even the fishing scene, fisher and fish, net and bait, is the One: both sides of a drama are within one presence.",
+   "evidence": [
+    "sg.23.MBVW",
+    "sg.23.RLLJ"
+   ],
+   "misunderstanding": "The One is only in what is pleasant or on our side.",
+   "change": "See the One in both parties of a struggle before taking sides.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.3",
+   "insight": "Yet the speaker still feels apart: “He enjoys the happy brides daily; look at my condition”. Honest felt distance coexists with seeing the One everywhere.",
+   "evidence": [
+    "sg.23.EJJ3",
+    "sg.23.6BAX"
+   ],
+   "misunderstanding": "If the One is everything, feeling far away is wrong or impossible.",
+   "change": "Pray honestly from one’s felt distance instead of pretending.",
+   "lesson": "siree.25"
+  },
+  {
+   "id": "9GV.4",
+   "insight": "The prayer ends in wonder: You are lake and swan, lotus and water-lily; You see and You delight.",
+   "evidence": [
+    "sg.23.NQ64",
+    "sg.23.SXPF"
+   ],
+   "misunderstanding": "This is a riddle to solve.",
+   "change": "End prayer in wonder rather than in a demand.",
+   "lesson": "siree.25"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.23.W1CX",
+   "to": "sg.23.W1CX",
+   "role": "heading",
+   "lesson": "siree.25",
+   "why": "Siree Raag Mahalla 1 Ghar 2 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.23.W0SS",
+   "to": "sg.23.LXAB",
+   "role": "focus",
+   "lesson": "siree.25",
+   "why": "The One as lover, sweetness, enjoyer, robe, bed and Husband, and the rahao: the Master dyed in love pervades all."
+  },
+  {
+   "from": "sg.23.MBVW",
+   "to": "sg.23.RLLJ",
+   "role": "support",
+   "lesson": "siree.25",
+   "why": "The fishing scene: the One as fisher, fish, water, net, weight and bait."
+  },
+  {
+   "from": "sg.23.EJJ3",
+   "to": "sg.23.SXPF",
+   "role": "focus",
+   "lesson": "siree.25",
+   "why": "The personal turn, “look at my condition”, and Nanak’s prayer of wonder: lake and swan, lotus and lily."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.25",
+   "origins": [
+    "siree.25"
+   ],
+   "focus": [
+    [
+     "sg.23.W0SS",
+     "sg.23.U56G",
+     "sg.23.LXAB"
+    ],
+    [
+     "sg.23.EJJ3",
+     "sg.23.6BAX",
+     "sg.23.NQ64",
+     "sg.23.SXPF"
+    ]
+   ],
+   "teaching": "It asks a person to hold together two true things, that the One is everything, both sides of every drama, and that they may still feel apart, and to bring that felt distance into honest prayer that ends in wonder.",
+   "tension": "We are told the One is everywhere, yet we feel left out while others seem close, and we do not know whether to pretend or despair.",
+   "seeds": {
+    "child": "Boy, 7. At the park pond you watch a heron catch a fish. You feel sorry for the fish and amazed by the heron at the same time, and ask your mum whose side Waheguru is on. [Decision · interpret: whose side Waheguru is on]",
+    "teen": "Girl, 15. At a youth camp everyone seems moved during the late-night kirtan and some are in tears. You feel nothing and wonder whether something is wrong with you. [Decision · interpret: what feeling nothing means]",
+    "young": "Man, 27. As a junior mediator you sit between two neighbours who each describe the other as the predator. Driving home you notice you have quietly picked a side. [Decision · notice: the side he has picked]",
+    "adult": "Woman, 54. Caring for your mother, who has dementia, some days you feel the One in her face; other days you feel utterly abandoned. Tonight, at the end of a hard day, you sit down to say Rehras. [Decision · act: how to begin Rehras tonight]"
+   },
+   "avoid": "Keep this contemplative: do not reduce it to a tidy rule or a puzzle about the word “aape” (the old lesson’s focus). The fishing scene is not a justification of harm or a comment on fishing or diet. The bride imagery is devotional; “look at my condition” is honest longing, not self-pity to be corrected. Do not score how close or far a learner feels; never imply that feeling nothing means failure.",
+   "distinctFrom": "21S answers distance with the Guru as boat; 9GV holds distance inside the vision that the One is everything, and turns it into prayer. 1Y3 and JTN speak of light in every heart; 9GV extends the One to every role in a scene, including hunter and hunted."
+  }
+ ]
+}

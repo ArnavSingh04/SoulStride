@@ -1,0 +1,135 @@
+{
+ "group": "group.CWQ",
+ "read": "Guru Nanak Dev Ji opens with relief: it went well, I was saved, ego has died within; the very messengers who tormented me now serve me, because I trust the True Guru; I have given up pointless scheming; the True One is carefree. The rahao addresses the mind: meeting the True One, fear departs; without the fear (awe) of the One, how can anyone become fearless? The Guru-facing one merges in the Word. Stanza 2: how much can be said? Speaking never ends; so many beggars, one Giver; when the One who owns life and breath dwells in the mind, there is peace. Stanza 3: the world is a dream, a play staged in an instant; by union we meet, by separation we rise and depart; what pleases the One happens, nothing else can be done. Stanza 4: through the Guru buy the real merchandise, with truth as goods and capital; those who trade in truth are applauded by the perfect Guru; Nanak, the one with the true merchandise recognises the real thing. One lesson (with the audit): the dream-play names what our fears cling to, and truthful dealing is the step that follows from awe.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=18",
+  "https://www.gurugranthdarpan.net/0018.html"
+ ],
+ "insights": [
+  {
+   "id": "CWQ.1",
+   "insight": "When ego dies, the forces that tormented a person become servants, and anxious scheming can be dropped because the True One is carefree.",
+   "evidence": [
+    "sg.18.NRKV",
+    "sg.18.8RVK",
+    "sg.18.NEAB"
+   ],
+   "misunderstanding": "Relief comes from finally controlling every outcome.",
+   "change": "Notice the schemes one runs out of fear and set one down.",
+   "lesson": "siree.11"
+  },
+  {
+   "id": "CWQ.2",
+   "insight": "Rahao paradox: fear departs on meeting the True One, yet no one becomes fearless without awe of the One; reverence displaces the many fears (bhau read as awe, one reading).",
+   "evidence": [
+    "sg.18.ZUAZ",
+    "sg.18.HKFM"
+   ],
+   "misunderstanding": "A person who feels nervous must have missed the teaching, or any fear is holy.",
+   "change": "Let reverence for the One outweigh fear of people and outcomes.",
+   "lesson": "siree.11"
+  },
+  {
+   "id": "CWQ.3",
+   "insight": "Speaking never ends and there are countless beggars but one Giver; peace comes when the owner of breath dwells in the mind.",
+   "evidence": [
+    "sg.18.BHTD",
+    "sg.18.TLBT",
+    "sg.18.ES5R"
+   ],
+   "misunderstanding": "More words or requests secure peace.",
+   "change": "Ask less anxiously and remember the Giver more.",
+   "lesson": "siree.11"
+  },
+  {
+   "id": "CWQ.4",
+   "insight": "The world is a dream-play in which people meet and part as the One wills; much of what we fear losing was always passing.",
+   "evidence": [
+    "sg.18.BVFN",
+    "sg.18.BFYK",
+    "sg.18.784K"
+   ],
+   "misunderstanding": "Meetings and partings are meaningless, or nothing we do matters.",
+   "change": "Hold people and arrangements without clutching at them out of fear.",
+   "lesson": "siree.11"
+  },
+  {
+   "id": "CWQ.5",
+   "insight": "The lasting trade is truth, bought through the Guru as both capital and goods; it lets one recognise what is real.",
+   "evidence": [
+    "sg.18.WA6A",
+    "sg.18.YBNL",
+    "sg.18.QWQF"
+   ],
+   "misunderstanding": "Only what one ends up holding matters.",
+   "change": "Deal truthfully even when fear suggests a cover-up.",
+   "lesson": "siree.11"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.18.16DH",
+   "to": "sg.18.16DH",
+   "role": "heading",
+   "lesson": "siree.11",
+   "why": "Siree Raag Mahalla 1 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.18.NRKV",
+   "to": "sg.18.HKFM",
+   "role": "focus",
+   "lesson": "siree.11",
+   "why": "Relief as ego dies, tormentors turned servants, scheming dropped, and the rahao’s paradox of awe and fearlessness."
+  },
+  {
+   "from": "sg.18.BHTD",
+   "to": "sg.18.ES5R",
+   "role": "support",
+   "lesson": "siree.11",
+   "why": "Endless speech, many beggars and one Giver; peace when the owner of breath dwells in the mind."
+  },
+  {
+   "from": "sg.18.BVFN",
+   "to": "sg.18.784K",
+   "role": "support",
+   "lesson": "siree.11",
+   "why": "The dream-play of meeting and parting under the One’s will: what our fears cling to."
+  },
+  {
+   "from": "sg.18.WA6A",
+   "to": "sg.18.QWQF",
+   "role": "support",
+   "lesson": "siree.11",
+   "why": "The trade in truth through the Guru: truthful dealing as the step that follows from awe."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.11",
+   "origins": [
+    "siree.11",
+    "siree.11.trade"
+   ],
+   "focus": [
+    [
+     "sg.18.NRKV",
+     "sg.18.8RVK",
+     "sg.18.NEAB",
+     "sg.18.ZUAZ",
+     "sg.18.HKFM"
+    ]
+   ],
+   "teaching": "It asks a person to let awe of the True One loosen their many lesser fears, of people, outcomes and losing what will part anyway, so that with ego dying they can drop anxious scheming and deal truthfully.",
+   "tension": "Fear of people and outcomes drives us to endless scheming and small cover-ups, while reverence for the One is what actually frees us.",
+   "seeds": {
+    "child": "Boy, 8. Playing cricket you cracked a neighbour’s window and you have avoided her street for a week, taking the long way to school. [Decision · act: whether to knock on her door today]",
+    "teen": "Girl, 15. You failed a mock exam and the letter has been in your bag for three days. Your dad asks over dinner how the exams went. [Decision · act: what to do with the letter tonight]",
+    "young": "Man, 25. In your new job you are so afraid of your manager that you say yes to everything and stay up writing back-up plans for meetings that haven’t been called. [Decision · stop: which fear-driven habit to drop this week]",
+    "adult": "Woman, 46. Your small firm faces a tax audit next week. You have lain awake rehearsing worst cases and are tempted to quietly reclassify one old expense before they arrive. [Decision · let go: the scheme, and how to deal truthfully]"
+   },
+   "avoid": "Distinguish “bhau” (awe, reverence) from terror and label it as one reading; never teach that the One wants us frightened, and do not sanctify fear-based parenting or management. Do not say anxious feelings mean spiritual failure or promise that faith removes all fear. “Doot” are images of tormenting forces; avoid demonology. The dream image does not make love or relationships unreal, and “avar na karanaa jaae” is not fatalism. The trade stanza is not a business-ethics module.",
+   "distinctFrom": "KPT takes sorrow to the One; CWQ is about fear and awe. 9YX names counted days; CWQ uses the passing dream-play to show what fear clings to. FVR and 4H1 develop truth as merchandise at length; here truthful dealing is the closing step after fear loosens."
+  }
+ ]
+}

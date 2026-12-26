@@ -1,0 +1,161 @@
+{
+ "group": "group.FKC",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 4, speaks a confession in the first person, addressed to the Creator. One dog (greed, in Sahib Singh’s reading) and two bitches (hope and craving) are with me, barking every morning; falsehood is my knife and I feed on what is not mine; Creator, I live like a predator. The rahao: I have neither the counsel of honour nor the work of good deeds; I am deformed and fearsome; Your one Name carries the world across; this is my hope and this my support. Stanza 2: my mouth slanders day and night; I spy on others’ homes; lust and anger, like outcasts, live in my body. Stanza 3: my intent is a snare though my dress is angelic; I am a cheat cheating the land; I am very clever and carry a heavy load. Stanza 4: I have not appreciated what You have done for me; I am ungrateful; what face shall I show, a wicked thief? Nanak, the lowly, speaks after reflection. Each stanza ends: Creator, I live like a predator.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+  "https://www.gurugranthdarpan.net/0024.html"
+ ],
+ "insights": [
+  {
+   "id": "FKC.1",
+   "insight": "Rahao: with no honourable counsel and no good deeds to point to, the speaker’s hope and support is the Name that carries the whole world.",
+   "evidence": [
+    "sg.24.ZSFU",
+    "sg.24.HGP5",
+    "sg.24.C2DT",
+    "sg.24.EV3Y"
+   ],
+   "misunderstanding": "One must deny or minimise faults to have hope again, or improve first before turning to the One.",
+   "change": "Bring the honest truth about oneself to the One without first cleaning it up.",
+   "lesson": "siree.29"
+  },
+  {
+   "id": "FKC.2",
+   "insight": "An angelic appearance can hide a snare; cleverness is a burden, not a defence.",
+   "evidence": [
+    "sg.24.JCTH",
+    "sg.24.6EJQ",
+    "sg.24.D6XS"
+   ],
+   "misunderstanding": "Looking devout means being devout.",
+   "change": "Notice the gap between how one appears and what one intends.",
+   "lesson": "siree.29"
+  },
+  {
+   "id": "FKC.3",
+   "insight": "Greed, hope and craving bark every morning; falsehood and taking what is not one’s own make one a predator.",
+   "evidence": [
+    "sg.24.3818",
+    "sg.24.P9H4",
+    "sg.24.8YDA",
+    "sg.24.MZL8"
+   ],
+   "misunderstanding": "These animals and labels are for describing other people.",
+   "change": "Name one’s own morning “barking” honestly.",
+   "lesson": "siree.29"
+  },
+  {
+   "id": "FKC.4",
+   "insight": "Slander, prying into others’ lives, lust and anger dwell within; ingratitude leaves one unable to show one’s face.",
+   "evidence": [
+    "sg.24.EDLH",
+    "sg.24.GH4M",
+    "sg.24.3RQQ",
+    "sg.24.5HU4",
+    "sg.24.HYV8",
+    "sg.24.GUZ5"
+   ],
+   "misunderstanding": "Such confession means self-hatred or that the Guru is describing his own life literally.",
+   "change": "Use confession as a doorway to gratitude and hope rather than shame.",
+   "lesson": "siree.29"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.24.BHM8",
+   "to": "sg.24.BHM8",
+   "role": "heading",
+   "lesson": "siree.29",
+   "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.24.3818",
+   "to": "sg.24.MZL8",
+   "role": "support",
+   "lesson": "siree.29",
+   "why": "The dogs of greed, hope and craving, falsehood’s knife and the first refrain “I live like a predator”."
+  },
+  {
+   "from": "sg.24.ZSFU",
+   "to": "sg.24.EV3Y",
+   "role": "focus",
+   "lesson": "siree.29",
+   "why": "Four-line rahao: no counsel, no deeds, a fearsome form, and the one Name as hope and support."
+  },
+  {
+   "from": "sg.24.EDLH",
+   "to": "sg.24.3RQQ",
+   "role": "support",
+   "lesson": "siree.29",
+   "why": "Slander, prying, lust and anger dwelling within."
+  },
+  {
+   "from": "sg.24.4GE8",
+   "to": "sg.24.4GE8",
+   "role": "repeat",
+   "lesson": "siree.29",
+   "why": "Refrain “Creator, I live like a predator” after the second stanza."
+  },
+  {
+   "from": "sg.24.JCTH",
+   "to": "sg.24.D6XS",
+   "role": "focus",
+   "lesson": "siree.29",
+   "why": "Snare-like intent in angelic dress, cheating the land, cleverness as a heavy load."
+  },
+  {
+   "from": "sg.24.4N0E",
+   "to": "sg.24.4N0E",
+   "role": "repeat",
+   "lesson": "siree.29",
+   "why": "Refrain after the third stanza."
+  },
+  {
+   "from": "sg.24.5HU4",
+   "to": "sg.24.GUZ5",
+   "role": "support",
+   "lesson": "siree.29",
+   "why": "Ingratitude, the thief who cannot show his face, and Nanak speaking humbly after reflection."
+  },
+  {
+   "from": "sg.24.JHLB",
+   "to": "sg.24.JHLB",
+   "role": "repeat",
+   "lesson": "siree.29",
+   "why": "Closing refrain and numbering."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.29",
+   "origins": [
+    "siree.29",
+    "siree.29.voice"
+   ],
+   "focus": [
+    [
+     "sg.24.ZSFU",
+     "sg.24.HGP5",
+     "sg.24.C2DT",
+     "sg.24.EV3Y"
+    ],
+    [
+     "sg.24.JCTH",
+     "sg.24.6EJQ",
+     "sg.24.D6XS"
+    ]
+   ],
+   "teaching": "It asks a person to make a full, unflattering confession before the Creator, including the gap between a devout appearance and a snaring intent, and to find hope not in their own record but in the Name that carries the world.",
+   "tension": "We protect a good image and fear that admitting what is really inside would leave no ground to stand on.",
+   "seeds": {
+    "child": "Boy, 8. You broke your mum’s favourite mug, hid the pieces and said the cat did it. At bedtime ardaas you can’t find any words. [Decision · act: tell the truth in ardaas and to Mum]",
+    "teen": "Girl, 16. Your profile is full of wholesome, “blessed” posts while in private messages you have been mocking a classmate for weeks. Her parents have just emailed the school. [Decision · act: what to do now the email has come]",
+    "young": "Man, 30. At work you volunteer for every charity day and people call you “the good one”, yet for a year you have padded your expense claims. A new colleague says she wants to be like you. [Decision · act: stop the claims and come clean]",
+    "adult": "Woman, 57. As gurdwara treasurer you once “borrowed” from the fund in a crisis, repaid it quietly and never told anyone. At the annual meeting everyone stands to thank you for your honesty. [Decision · act: whether to speak at the meeting]"
+   },
+   "avoid": "This is the Guru’s exemplary confession in humility, not literal biography; never suggest Guru Nanak was a thief or predator. Do not encourage public self-abasement, scrupulosity or self-hatred; the movement is towards hope in the Name. The caste-derived terms (“chanddaal”, “neech sanaat”) and “haraamakhor” must not be reproduced as labels; gloss in optional help and flag for sensitivity review. The dogs are inner tendencies (Sahib Singh: greed, hope, craving).",
+   "distinctFrom": "STK also turns harsh images on oneself but centres on speech that brings honour; FKC is a complete confession with no defence that lands on the Name as the only hope, and names hypocrisy (angelic dress, snaring intent). 412 addresses falsehood repeated in public; FKC is private confession before the Creator."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "group": "group.FJC",
+ "read": "Guru Arjan Dev Ji, Maajh (Ang 100), on what pleases the Lord and the saints' belonging. Stanza 1: singing Your praise is by Your command and Will; that alone is spiritual wisdom and meditation which pleases You; that alone is chanting which pleases God; in accepting Your Will is perfect wisdom. Stanza 2: only that one sings Your ambrosial Naam who is pleasing to Your mind, Master; You belong to the saints and the saints are Yours; the saints' minds are content in You. Stanza 3: You cherish the saints; the saints play with You, Gopaal; Your saints are very dear to You — You are the saints' breath of life. Stanza 4: my mind is a sacrifice to those saints who know You and are pleasing to Your mind; in their company I have found lasting peace; Nanak is satisfied and fulfilled with Hari's essence.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html"
+ ],
+ "insights": [
+  {
+   "id": "FJC.1",
+   "insight": "Wisdom, meditation and chanting are measured by one test — whether they please the Lord; perfect wisdom lies in accepting His Will.",
+   "evidence": [
+    "sg.100.HV5B",
+    "sg.100.Z5MX",
+    "sg.100.Q5GQ"
+   ],
+   "misunderstanding": "That any practice is fine as long as one feels good, or that pleasing God means anxious perfectionism.",
+   "change": "A person stops scoring their practice by quantity or polish and asks whether it is offered in love and acceptance.",
+   "lesson": "maajh.FJC"
+  },
+  {
+   "id": "FJC.2",
+   "insight": "The saints and the Lord belong to each other so fully that the saints 'play' with Gopaal; devotion is a relationship of mutual delight, not grim duty.",
+   "evidence": [
+    "sg.100.H37W",
+    "sg.100.WFNY",
+    "sg.100.EEEB",
+    "sg.100.F8FK"
+   ],
+   "misunderstanding": "That 'play' means irreverence, or that the saints are a closed elite.",
+   "change": "Practice can carry warmth and joy rather than fear.",
+   "lesson": "maajh.FJC"
+  },
+  {
+   "id": "FJC.3",
+   "insight": "Peace is found in the company of those who know the Lord; their satisfaction is Hari's essence.",
+   "evidence": [
+    "sg.100.Y7WV",
+    "sg.100.9SS7",
+    "sg.100.DJJ8"
+   ],
+   "misunderstanding": "Worship of particular people.",
+   "change": "A person seeks company that knows and loves the Lord.",
+   "lesson": "maajh.FJC"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.100.HFPU",
+   "to": "sg.100.HFPU",
+   "role": "heading",
+   "lesson": "maajh.FJC",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.100.HV5B",
+   "to": "sg.100.Q5GQ",
+   "role": "support",
+   "lesson": "maajh.FJC",
+   "why": "Stanza 1: praise is by His Will; true wisdom, meditation and chanting are what please Him (FJC.1) — the measure the focus lives by."
+  },
+  {
+   "from": "sg.100.ZZF9",
+   "to": "sg.100.F8FK",
+   "role": "focus",
+   "lesson": "maajh.FJC",
+   "why": "Stanzas 2–3: You are the saints' and they are Yours; You cherish them; the saints play with You, Gopaal; You are their breath of life (FJC.2)."
+  },
+  {
+   "from": "sg.100.Y7WV",
+   "to": "sg.100.DJJ8",
+   "role": "support",
+   "lesson": "maajh.FJC",
+   "why": "Stanza 4: sacrifice to the saints who know You; lasting peace in their company (FJC.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.FJC",
+   "origins": [
+    "maajh.FJC"
+   ],
+   "focus": [
+    [
+     "sg.100.ZZF9",
+     "sg.100.77B5",
+     "sg.100.H37W",
+     "sg.100.WFNY",
+     "sg.100.EEEB",
+     "sg.100.F8FK"
+    ]
+   ],
+   "teaching": "Guru Arjan Dev Ji measures every practice by whether it pleases the Lord and pictures the saints and the Lord belonging so fully to each other that they play together — inviting a person whose devotion has become anxious scorekeeping to rediscover it as a relationship of mutual delight.",
+   "tension": "Turning devotion into anxious performance — counting, correcting, fearing failure — and losing the warmth of belonging.",
+   "seeds": {
+    "child": "Your little brother sings Japji Sahib loudly at bath time, splashing and getting half the words wrong. You are about to tell him he's doing it all wrong.",
+    "teen": "You have become so worried about saying your Nitnem with perfect pronunciation and posture that you now dread it every morning.",
+    "young": "You treat your morning simran like a shift you must clock in for. The day you oversleep you feel you've let God down the way you'd let down a strict boss.",
+    "adult": "You grew up with a fearful, strict faith. When your daughter and her friends laugh and clap while singing shabads at a sleepover, your first instinct is to tell them it's disrespectful."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "stop",
+    "teen": "let go",
+    "young": "let go",
+    "adult": "stop"
+   },
+   "avoid": "Do not suggest that reverence, care in recitation or discipline are unimportant; the point is the spirit of belonging behind them. Do not present 'pleasing God' as anxious perfectionism or as a measure of anyone's worth. Do not make the saints a closed elite or encourage veneration of individuals. Keep acceptance of the Will (bhaanai poor giaanaa) as wisdom, not passivity.",
+   "distinctFrom": "F07 (Siree Vaar, Guru Amar Das Ji) judges a raag by the love of Truth it carries; FJC judges all practice by whether it pleases the Lord and adds the saints' playful belonging. NA5 (Maajh) is about living inside the Will; FJC about the delight of those who please Him. W9Z (next) multiplies images of the mind soaked in Hari."
+  }
+ ]
+}

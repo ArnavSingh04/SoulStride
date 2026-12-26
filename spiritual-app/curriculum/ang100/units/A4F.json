@@ -1,0 +1,60 @@
+{
+  "group": "group.A4F",
+  "read": "Siree Raag, Mahalla 1, Ghar 4, shabad 31 in the Raag, by Guru Nanak Dev Ji. It follows shabad 30, where the soul is asked why it plays clever when the One gives and takes back without delay, and where all beings are the One’s and the One is theirs. The speaker here is a little fish (machhulee, feminine in the text) addressing the river: You are the river, all-knowing and all-seeing (daanaa beenaa); how can I, a fish, find Your limit? Wherever I look, You are there; taken out of You, I burst and die. Rahao: I know neither the fisherman nor the net; when pain strikes, then I remember You. Readings differ on the stress: many hear a confession (only when pain strikes do I remember You), and Gurugranth Darpan glosses it as ‘then it is You I remember’, with the pain as inner suffering; the fisherman and net are the dangers the fish cannot see (one reading: death and its snare). Stanza 2 deepens the confession: You are fully present, yet I took You to be far; whatever I do is done in Your presence; You see it and I deny it; I am at neither Your work nor Your Name. Stanza 3 turns to dependence and prayer: as much as You give, that much I eat; there is no other door, so to which door could I go? Nanak makes one prayer: life and body are all in Your keeping. Stanza 4 widens the view: the One is near, far and in between; the One sees and hears and by His power makes the world; Nanak, whatever pleases Him, that Hukam is accepted. Shabad 32 follows with the created being’s pride and the gifts in the Giver’s hand. The movement runs from the fish’s immersion and limited sight, through the honest admission of remembering in pain and of taking the One to be far, to the one prayer of a being with no other door and acceptance of Hukam. One lesson (siree.31) replaces the deferred 2.7.0 lessons siree.31 and siree.31.prayer, as the audit directed: the ‘prayer’ ending is folded in as the close of the same movement.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+    "https://www.gurugranthdarpan.net/0025.html"
+  ],
+  "insights": [
+    {
+      "id": "A4F.1",
+      "insight": "The speaker lives in the One as a fish in a river: unable to find its limit, unable to live outside it, and finding it wherever it looks. The fish never left the river.",
+      "evidence": ["sg.25.C0AV", "sg.25.SD60"],
+      "misunderstanding": "The One is somewhere else, to be reached or visited when there is a need, and is absent on ordinary days.",
+      "change": "Notice the One in an ordinary or happy moment, not only at the edge of a crisis.",
+      "lesson": "siree.31"
+    },
+    {
+      "id": "A4F.2",
+      "insight": "Rahao: I know neither the fisherman nor the net; when pain strikes, then I remember You. Whether heard as a confession (only then) or as where the fish turns (to You alone), the line makes turning in pain honest, not fraudulent, and it is said without self-condemnation.",
+      "evidence": ["sg.25.72LS", "sg.25.GP5G"],
+      "misunderstanding": "Turning to the One only when it hurts is fake, so I should hide it, deny it, pretend I always pray, or keep away until I deserve to come.",
+      "change": "Say honestly when I remember and when I forget, and turn anyway, as I am.",
+      "lesson": "siree.31"
+    },
+    {
+      "id": "A4F.3",
+      "insight": "Stanza 2 takes the confession further: You fill everything, yet I took You to be far; whatever I do is done in Your presence; You see, and I deny; I am at neither Your work nor Your Name. The distance was the speaker’s perception; recognition, not distance, changes.",
+      "evidence": ["sg.25.X5PY", "sg.25.R8V0", "sg.25.MQK4", "sg.25.NBHR"],
+      "misunderstanding": "The One moved away while I forgot, or the One’s seeing is surveillance to be managed with a cover story.",
+      "change": "Stop disowning or dressing up what I do, and stop treating the One as far away.",
+      "lesson": "siree.31"
+    },
+    {
+      "id": "A4F.4",
+      "insight": "Stanza 3: I eat what You give; there is no other door; Nanak makes one prayer: life and body are all in Your keeping. The prayer is neither a bargain nor an offering of a slice of the day: everything is already given and already held, and no one has to earn a place at the only door or send someone else to it.",
+      "evidence": ["sg.25.W3N2", "sg.25.1G1F", "sg.25.T34Y", "sg.25.NT10"],
+      "misunderstanding": "Having no other door is despair; or I must bargain, earn my way back, or rely on someone more devout whose prayer counts for more.",
+      "change": "Come as I am, without a bargain, and place the whole of life in the One’s keeping; keep the door open for others who come in grief.",
+      "lesson": "siree.31"
+    },
+    {
+      "id": "A4F.5",
+      "insight": "Stanza 4: the One is near, far and in between, sees, hears and makes the world; whatever pleases the One, that Hukam is accepted. In the shabad acceptance follows Nanak’s prayer rather than replacing it.",
+      "evidence": ["sg.25.NZMV", "sg.25.J72N", "sg.25.HJ4E"],
+      "misunderstanding": "Accepting Hukam means I should stop asking, or treat whatever happens in illness as simply meant.",
+      "change": "Keep asking while resting in Hukam; acceptance is trust, not resignation.",
+      "lesson": "siree.31"
+    }
+  ],
+  "lines": [
+    {"from": "sg.25.LGVM", "to": "sg.25.LGVM", "role": "heading", "lesson": "siree.31", "why": "Siree Raag, Mahalla 1, Ghar 4 heading naming Guru Nanak Dev Ji."},
+    {"from": "sg.25.C0AV", "to": "sg.25.GP5G", "role": "focus", "lesson": "siree.31", "why": "The fish in the all-knowing river, dying outside it, and the Rahao: not knowing fisherman or net, remembering You when pain strikes. Every stage’s read quotes it."},
+    {"from": "sg.25.X5PY", "to": "sg.25.X5PY", "role": "focus", "lesson": "siree.31", "why": "You fill everything, yet I took You to be far: the line that makes the change one of recognition, not distance. Quoted in all four reads; the audit kept ‘the fish had thought the river far away’."},
+    {"from": "sg.25.R8V0", "to": "sg.25.MQK4", "role": "support", "lesson": "siree.31", "why": "Whatever I do is in Your presence; You see and I deny. The adult read quotes ‘You see, and I deny’; the teen and adult deny rivals apply it to the speaker’s own disowning, never as surveillance."},
+    {"from": "sg.25.NBHR", "to": "sg.25.NBHR", "role": "context", "lesson": "siree.31", "why": "Neither at Your work nor at Your Name closes the confession; read in place in the map, not quoted in the stories."},
+    {"from": "sg.25.W3N2", "to": "sg.25.NT10", "role": "focus", "lesson": "siree.31", "why": "I eat what You give; no other door; Nanak’s one prayer that life and body are in Your keeping. Carries the young and adult decisions against bargaining, delegating or earning one’s way back, and the prior siree.31.prayer contrast between offering a part and recognising all as given."},
+    {"from": "sg.25.NZMV", "to": "sg.25.HJ4E", "role": "support", "lesson": "siree.31", "why": "Near, far and in between; seeing, hearing, making; whatever pleases the One is the accepted Hukam. Taught in the adult read and tested in the adult night decision as acceptance alongside prayer, not fatalism."}
+  ],
+  "gaps": []
+}

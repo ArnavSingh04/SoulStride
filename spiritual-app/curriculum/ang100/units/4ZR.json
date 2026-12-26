@@ -1,0 +1,54 @@
+{
+ "group": "group.4ZR",
+ "read": "The unit opens Siree Raag straight after Sohila: Ik Oankar Satgur Prasad and the heading Raag Siree Raag, Mahalla 1, Ghar 1. Guru Nanak Dev Ji then builds four escalating “what if” pictures in the first person: a palace of pearls set with gems and plastered with musk, saffron, aloe wood and sandalwood, so that delight wells up; a floor of diamonds and rubies, a jewelled bed and a captivating woman, a jewel on her face, making loving gestures; becoming a siddh who summons spiritual powers and riches, vanishes and appears at will and is revered by people; and becoming a sultan who gathers armies, sets foot on a throne and sits commanding (SriGranth adds collecting taxes; Darpan reads ‘enforcing my command’), of which Nanak says it is all wind (passing like a gust in one reading, empty and worthless in another). Every stanza ends with the same refrain: lest, seeing this, I go astray, forget You, and Your Name not come to mind. The rahao after the first stanza answers from experience: without Hari the self burns away; I asked my own Guru and saw there is no other place (of refuge). The shabad closes ॥੪॥੧॥. It never condemns the things themselves; it measures each, from luxury to intimacy to spiritual power and reverence to rule, by whether remembrance survives it. The next unit, 9VE, turns to the One whose worth no austerity can measure.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=14",
+  "https://www.gurugranthdarpan.net/0014.html"
+ ],
+ "insights": [
+  {
+   "id": "4ZR.1",
+   "insight": "The refrain names the danger precisely: not beauty or fragrance itself but that, seeing it, I go astray and the Name stops coming to mind. The fear is of forgetting, not of having.",
+   "evidence": ["sg.14.QG3S", "sg.14.8MYA", "sg.14.T1KV"],
+   "misunderstanding": "Either delight in beautiful things is itself condemned and must be given up, or a good thing is harmless and cannot pull me from the Name.",
+   "change": "A person can enjoy a good thing, notice honestly when it has crowded remembrance out, and set it aside for the moment of remembrance without disowning it.",
+   "lesson": "siree.1"
+  },
+  {
+   "id": "4ZR.2",
+   "insight": "The list escalates from luxury to intimate allure to miraculous powers and public reverence to rule: even spiritual attainment and being revered stand on the list of things that can make one forget.",
+   "evidence": ["sg.14.WKBU", "sg.14.JN37", "sg.14.3A5Q", "sg.14.CGL7", "sg.14.YSFS"],
+   "misunderstanding": "Only material wealth distracts; spiritual standing or a devout reputation is safe ground.",
+   "change": "Notice the pull of other people’s reverence for one’s own devotion as clearly as the pull of possessions, and meet it by pointing it back to the Guru and the sangat rather than taking it or pushing people away.",
+   "lesson": "siree.1"
+  },
+  {
+   "id": "4ZR.3",
+   "insight": "“Naanakaa sabh vaau”: a whole sultanate, with armies, throne and command, is wind, whether read as passing like a gust or as empty of real worth.",
+   "evidence": ["sg.14.YSFS", "sg.14.0YTQ", "sg.14.38DF"],
+   "misunderstanding": "Responsibility, rank and authority are worthless and should be dropped, or, once won, they must be chased back when they slip.",
+   "change": "Hold a rank or position lightly, as something passing, carry the duty it brings, and let it blow past rather than chase it back at the cost of remembrance.",
+   "lesson": "siree.1"
+  },
+  {
+   "id": "4ZR.4",
+   "insight": "The rahao turns from imagined having to experience: without the Lord the self burns; asking the Guru shows there is no other resting place.",
+   "evidence": ["sg.14.HSEE", "sg.14.Y5V4"],
+   "misunderstanding": "“Jal bal jaau” is a threat of punishment or a sign to quit, or the next gain will finally settle the ache.",
+   "change": "When an ache remains in the middle of having, stop asking the next acquisition or title to settle it and turn to the Guru’s word.",
+   "lesson": "siree.1"
+  }
+ ],
+ "lines": [
+  {"from": "sg.14.6QG7", "to": "sg.14.6QG7", "role": "heading", "lesson": "siree.1", "why": "Mool invocation opening Siree Raag; read as the frame, not taught as the insight."},
+  {"from": "sg.14.V3RU", "to": "sg.14.V3RU", "role": "heading", "lesson": "siree.1", "why": "Raag, Mahalla 1 and Ghar 1 heading; every read names Guru Nanak Dev Ji and this as the first shabad of Siree Raag."},
+  {"from": "sg.14.QG3S", "to": "sg.14.Y5V4", "role": "focus", "lesson": "siree.1", "why": "First picture (pearls, gems, perfumes), the first refrain and the rahao: delight, the fear of forgetting and “no other place” in one excerpt; the child pens, teen ardas and young simran scenes enact it."},
+  {"from": "sg.14.WKBU", "to": "sg.14.JN37", "role": "support", "lesson": "siree.1", "why": "Second picture (jewelled floor and bed, an enchanting beauty) shows the allure growing more intimate; named plainly in the teen, young and adult reads and honoured as joy in the young wedding recall, never as a warning about women."},
+  {"from": "sg.14.VP8Y", "to": "sg.14.VP8Y", "role": "repeat", "lesson": "siree.1", "why": "Refrain repeated after the second picture; taught at its first occurrence."},
+  {"from": "sg.14.3A5Q", "to": "sg.14.CGL7", "role": "focus", "lesson": "siree.1", "why": "Third picture: miraculous powers and people’s reverence, the evidence that spiritual standing is on the same list; the adult story of an ardas people call “heard” and a mother bending to touch his feet rests on it."},
+  {"from": "sg.14.18JP", "to": "sg.14.18JP", "role": "repeat", "lesson": "siree.1", "why": "Refrain repeated after the siddh picture."},
+  {"from": "sg.14.YSFS", "to": "sg.14.0YTQ", "role": "focus", "lesson": "siree.1", "why": "Final picture of a sultan with armies, throne and command, and Nanak’s verdict “all is wind”; the teen rank reset and the young team lead’s position test holding rank lightly."},
+  {"from": "sg.14.38DF", "to": "sg.14.38DF", "role": "repeat", "lesson": "siree.1", "why": "Closing refrain with ॥੪॥੧॥; taught at its first occurrence."}
+ ],
+ "gaps": []
+}

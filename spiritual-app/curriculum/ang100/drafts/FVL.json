@@ -1,0 +1,74 @@
+{
+ "group": "group.FVL",
+ "read": "Second salok before pauri 4 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji). The Guru's company is not obtained in this way — by being near or far; Nanak, the True Guru is met only when the mind remains in His presence (hadoor). Linked with MEU and pauri H54.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "FVL.1",
+   "insight": "Closeness to the Guru is not physical nearness or distance; the Guru is met when the mind stays present.",
+   "evidence": [
+    "sg.84.A1K8",
+    "sg.84.SU5Y"
+   ],
+   "misunderstanding": "That attending sangat or the gurdwara does not matter, or that distance is an excuse.",
+   "change": "A person who is near but absent, or far but longing, re-centres on presence of mind.",
+   "lesson": "siree.FVL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.J7ZR",
+   "to": "sg.84.J7ZR",
+   "role": "heading",
+   "lesson": "siree.FVL",
+   "why": "Heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.84.A1K8",
+   "to": "sg.84.SU5Y",
+   "role": "focus",
+   "lesson": "siree.FVL",
+   "why": "The whole salok: the Guru's company is not won by nearness or distance; met when the mind stays present."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.FVL",
+   "origins": [
+    "siree.FVL"
+   ],
+   "focus": [
+    [
+     "sg.84.A1K8",
+     "sg.84.SU5Y"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says the Guru's company is not a matter of being near or far but of the mind staying in His presence, so a person can be close while far away, or far while sitting in the front row.",
+   "tension": "Measuring closeness to the Guru by physical presence and attendance, while the mind wanders — or feeling cut off when circumstances keep one away.",
+   "seeds": {
+    "child": "You sit right at the front in the gurdwara every week, but today you spent the whole kirtan planning your Minecraft build.",
+    "teen": "You are sitting beside your parents at Sunday diwan, phone on silent in your pocket, counting the minutes until you can check it.",
+    "young": "Your flat is a five-minute walk from the gurdwara and you haven't been inside for a year. A friend posted overseas tells you she listens to the hukamnama every morning before her shift.",
+    "adult": "Caring for your bedridden husband, you haven't been to sangat in months and feel the Guru must be far from you now."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "notice",
+    "teen": "stop",
+    "young": "prioritise",
+    "adult": "interpret"
+   },
+   "avoid": "Do not suggest that going to the gurdwara or sangat is unimportant; the salok refuses physical measures alone. Do not shame people who cannot attend, or those whose minds wander — the line names where meeting happens. Avoid making 'presence' a performance of concentration.",
+   "distinctFrom": "Read with MEU (Guru Nanak Dev Ji: law without understanding cannot carry across) and pauri H54 (the One in every land and scripture): FVL brings the theme inward — not law, not location, but the present mind. 5VL–WY5 speak of longing for the glimpse in sangat; FVL says the meeting itself depends on the mind's presence."
+  }
+ ]
+}

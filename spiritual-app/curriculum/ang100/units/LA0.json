@@ -1,0 +1,70 @@
+{
+  "group": "group.LA0",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, the sixth ashtapadi (॥੮॥੬॥), Ang 56–57. It follows the fifth ashtapadi (group.22S: the tongue made false and the Word that washes it, living over telling) and precedes the seventh (group.K4B: purity known through the Guru). Stanza 1: chanting, austerity, restraint, dwelling at a pilgrimage place, merit, charity and good deeds, what are they without the True One? As one sows, so one reaps; without virtue life is wasted. The rahao addresses the soul as a young bride (mundhe): in being a servant of virtues there is peace; letting faults go, one merges through the Guru’s teaching in the Perfect One. Stanza 2: the trader without capital (raas) looks to the four directions and does not understand his own mool, while the goods (vasat) stay at the door of his own house; without the merchandise (vakhar) there is great pain, and the false are robbed by falsehood. Stanza 3: profit, fresh day and night, comes to the one who examines the jewel with reflection; finding the goods in one’s own house, one leaves with the work done; trade with the traders, and as Gurmukh reflect on the Divine. Stanza 4: the company of saints is found when the Uniter unites; one so united, with boundless light within, is not separated and rests on the true seat in love of the True One. Stanza 5: those who recognise themselves find the palace within their own house; steeped in the True One they receive the True One, known through the three worlds. Stanza 6: the bride who knows her Beloved is with her is called into the palace and enjoyed in love; the Beloved is won by her virtues. Stanza 7, in the bride’s voice: lost, I climb the desert, then the mountain, and wander the forest; without the Guru there is no understanding; forgetting the Name I keep coming and going. Stanza 8: go and ask the travellers who set out as servants; they know their King and meet no barrier at His door; Nanak, the One alone pervades, there is no other. Readings: mool is taken by most commentators (e.g. Gurugranth Darpan) as the Lord, one’s root and source; in trade usage it is also the principal, which the lessons offer only as a lexical note. ‘Ghar baar’ is glossed by Gurugranth Darpan as within (the heart-home) and rendered by SriGranth as within the door of one’s own house; the reads say the goods are at the door of his own house and add that one common reading takes the house as one’s own heart, so the stories’ literal homes stay applications. The traders (vanjaare) are usually read as fellow seekers, the holy company.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=56",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=57",
+    "https://www.gurugranthdarpan.net/0056.html",
+    "https://www.gurugranthdarpan.net/0057.html"
+  ],
+  "insights": [
+    {
+      "id": "LA0.1",
+      "insight": "The trader without capital scans the four directions and does not understand his own root, while the goods wait at the door of his own house; chasing false goods, the false are robbed.",
+      "evidence": ["sg.56.0WVF", "sg.56.BTCQ", "sg.56.9BC5"],
+      "misunderstanding": "That outward search, travel, study or new practice is forbidden, or that the point is consumer-shaming.",
+      "change": "A person restlessly seeking the next website, club, city, course or expert can ask what they already carry that they have not looked at.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.2",
+      "insight": "Profit is fresh day and night for the one who examines the jewel with reflection; the goods are found at home, and the examining is done in trade with fellow traders, turned to the Guru.",
+      "evidence": ["sg.56.A14S", "sg.56.74VD", "sg.56.VZX3"],
+      "misunderstanding": "That freshness requires novelty, or that inner work is solitary.",
+      "change": "A person can return to the same line, practice or Name more than once and with someone who shares it, instead of switching to something new.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.3",
+      "insight": "Read through the rahao, the capital is virtue and the Name received through the Guru’s teaching; serving virtue and letting faults go brings peace.",
+      "evidence": ["sg.56.GCW0", "sg.56.S73J"],
+      "misunderstanding": "That this is a demand for perfection, or that the bride imagery is about women or marriage.",
+      "change": "A person can stop treating themselves as empty-handed and recognise the capital already given.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.4",
+      "insight": "Chanting, austerity, discipline, pilgrimage, charity and good deeds are questioned, not dismissed: what are they without the True One? As one sows, so one reaps.",
+      "evidence": ["sg.56.JE1W", "sg.56.7FUH", "sg.56.RG2M"],
+      "misunderstanding": "That practices or charity are worthless, that recitation without full understanding is empty, or that sowing and reaping is a threat.",
+      "change": "A person can keep a long practice and ask whether it is being looked at with reflection.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.5",
+      "insight": "Those who recognise themselves find the palace within their own house.",
+      "evidence": ["sg.56.SQ55", "sg.56.LET6", "sg.57.LZ4W"],
+      "misunderstanding": "That self-knowledge means self-absorption or a personality type.",
+      "change": "A person who keeps changing place can look at what travels with them before the next move.",
+      "lesson": "siree.LA0"
+    },
+    {
+      "id": "LA0.6",
+      "insight": "Wandering desert, mountain and forest without the Guru brings no understanding; the travellers who set out as servants know their King and meet no barrier.",
+      "evidence": ["sg.57.CUQZ", "sg.57.22YR", "sg.57.SMQQ", "sg.57.2WRB", "sg.57.23M3"],
+      "misunderstanding": "That pilgrimage or travel is condemned, or that any named person is declared a realised servant.",
+      "change": "A person can learn beside someone who has walked a path in service rather than collect one more distant source.",
+      "lesson": "siree.LA0"
+    }
+  ],
+  "lines": [
+    {"from": "sg.56.YGTM", "to": "sg.56.YGTM", "role": "heading", "lesson": "siree.LA0", "why": "Siree Raag Mahalla 1 heading for the sixth ashtapadi."},
+    {"from": "sg.56.JE1W", "to": "sg.56.RG2M", "role": "support", "lesson": "siree.LA0", "why": "Stanza 1 questions practices and good works without the True One; every read cites it, and the adult read guards against dismissing chanting."},
+    {"from": "sg.56.GCW0", "to": "sg.56.VZX3", "role": "focus", "lesson": "siree.LA0", "why": "Rahao (servant of virtue, faults let go, merging through Gurmat) frames the trader without capital, the goods at his own door, the jewel examined for fresh profit and trading with fellow traders: the lesson’s centre."},
+    {"from": "sg.56.ZD2X", "to": "sg.56.CH4S", "role": "context", "lesson": "siree.LA0", "why": "The company of saints found when the Uniter unites, and the light within: read in place behind the trading-with-traders application."},
+    {"from": "sg.56.SQ55", "to": "sg.57.LZ4W", "role": "support", "lesson": "siree.LA0", "why": "Recognising oneself finds the palace within the house; the young-adult read uses it for the restlessness that travels from city to city."},
+    {"from": "sg.57.QYLF", "to": "sg.57.QZ5P", "role": "context", "lesson": "siree.LA0", "why": "The bride who knows her Beloved is with her, won by virtues: read in place as spiritual imagery, not applied to relationships."},
+    {"from": "sg.57.CUQZ", "to": "sg.57.ABMW", "role": "support", "lesson": "siree.LA0", "why": "Wandering desert, mountain and forest without the Guru, and the travellers who set out as servants; used in the reads and in the child and adult recalls (asking someone who has walked it)."}
+  ],
+  "gaps": []
+}

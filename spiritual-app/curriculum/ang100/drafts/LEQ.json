@@ -1,0 +1,133 @@
+{
+ "group": "group.LEQ",
+ "read": "Guru Ram Das Ji in Raag Maajh. Through the Guru's wisdom I have found Hari's sublime taste; my mind is dyed in Hari's love and drinks it; with my mouth I chant Hari's Naam and my mind overflows with the taste. Come, saints, embrace me; tell me the story of my Beloved; O saints of Hari, meet me — I would give my mind to the one who utters Gurbani with their mouth. By great fortune the Lord has united me with His saints; the perfect Guru has put Hari's taste in my mouth; the unfortunate do not find the True Guru, and the self-willed keep entering wombs. God Himself, the Merciful, has shown mercy and removed all the filth of haumai and poison. Nanak: in the shops and towns of the body the Gurmukhs buy the merchandise of Hari.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "LEQ.1",
+   "insight": "'I would give my mind to the one who utters Gurbani': what we give our mind to is our real offering, and the Guru asks to give it to those who tell of the Beloved.",
+   "evidence": [
+    "sg.95.Z85P",
+    "sg.95.ASU9",
+    "sg.95.0UFP"
+   ],
+   "misunderstanding": "Handing one's judgement over to any charismatic speaker.",
+   "change": "A person notices to whom they give their attention and trust each day, and chooses voices that speak of the Beloved.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.2",
+   "insight": "Through the Guru's wisdom Hari's taste is found and overflows in the dyed mind.",
+   "evidence": [
+    "sg.95.23Q7",
+    "sg.95.TXBU",
+    "sg.95.MVYJ"
+   ],
+   "misunderstanding": "That the taste is a mood to chase.",
+   "change": "Delight is received through the Guru rather than manufactured.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.3",
+   "insight": "God's mercy removes the filth of haumai, and within the body's own shops and towns the Gurmukh trades for Hari.",
+   "evidence": [
+    "sg.95.9GNX",
+    "sg.95.KMMH",
+    "sg.95.FNRC"
+   ],
+   "misunderstanding": "That the body is despised, or that this market means outward commerce.",
+   "change": "A person sees their own daily life as the marketplace where Naam is acquired.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.4",
+   "insight": "Meeting saints and the Guru is fortune; the self-willed who miss the Guru keep circling.",
+   "evidence": [
+    "sg.95.4KFR",
+    "sg.95.NWR4",
+    "sg.95.5PLQ"
+   ],
+   "misunderstanding": "A verdict on who is unfortunate.",
+   "change": "Gratitude for the company one has been given.",
+   "lesson": "maajh.LEQ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.95.1ZSF",
+   "to": "sg.95.1ZSF",
+   "role": "heading",
+   "lesson": "maajh.LEQ",
+   "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."
+  },
+  {
+   "from": "sg.95.23Q7",
+   "to": "sg.95.MVYJ",
+   "role": "support",
+   "lesson": "maajh.LEQ",
+   "why": "Stanza 1: Hari's taste found through the Guru's wisdom, the mind dyed and overflowing (LEQ.2)."
+  },
+  {
+   "from": "sg.95.Z85P",
+   "to": "sg.95.0UFP",
+   "role": "focus",
+   "lesson": "maajh.LEQ",
+   "why": "Stanza 2: come saints, embrace me, tell me my Beloved's story — I would give my mind to the one who speaks Gurbani (LEQ.1)."
+  },
+  {
+   "from": "sg.95.4KFR",
+   "to": "sg.95.5PLQ",
+   "role": "context",
+   "lesson": "maajh.LEQ",
+   "why": "Stanza 3: fortune unites with saints; the Guru places the taste in the mouth; the self-willed keep circling (LEQ.4)."
+  },
+  {
+   "from": "sg.95.9GNX",
+   "to": "sg.95.FNRC",
+   "role": "support",
+   "lesson": "maajh.LEQ",
+   "why": "Stanza 4: mercy removes haumai's filth; in the body's shops and towns the Gurmukhs buy Hari's merchandise (LEQ.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "maajh.LEQ",
+   "origins": [
+    "maajh.LEQ"
+   ],
+   "focus": [
+    [
+     "sg.95.Z85P",
+     "sg.95.ASU9",
+     "sg.95.0UFP"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji asks the saints to embrace him and tell him his Beloved's story, offering to give his very mind to whoever speaks the Guru's Word — asking a person to whom they are giving their mind each day.",
+   "tension": "Giving our mind — attention, trust, imagination — freely to voices that scatter it, while being sparing with those who speak of the Beloved.",
+   "seeds": {
+    "child": "You know every word of your favourite cartoon's theme song. Your dad has asked three times whether you'd like to hear the story of how the langar began, and each time you said 'later'.",
+    "teen": "You give two hours a day to a streamer whose opinions you now repeat word for word. You have never given that attention to the one teacher at the gurdwara whose talks actually move you.",
+    "young": "Your commute is full of podcasts about productivity. A friend recommends a series of talks on the Maajh shabads and you wonder whether to give your mind to it for a month.",
+    "adult": "Your evenings go on political news that leaves you angry and sleepless. Your mother keeps inviting you to the Thursday katha at her gurdwara."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "prioritise",
+    "teen": "notice",
+    "young": "prioritise",
+    "adult": "act"
+   },
+   "avoid": "Do not read 'man devaa' as giving up one's judgement to any religious speaker; it is giving the mind to the Guru's Word spoken by the saints. 'Bhaagaheen' and 'garabh joonee' are not verdicts on people. The body's 'hatt pattan' is not contempt for the body or for commerce. Do not frame the news, games or podcasts as evil; the question is where the mind is given.",
+   "distinctFrom": "5ZU (before) names hunger and grime without sangat; LEQ is about giving one's mind in exchange for the Beloved's story. VWL.trade (Siree Raag) uses traders and capital; LEQ's market is inside the body. 9RA (next) serves the devotees with one's hands."
+  }
+ ]
+}

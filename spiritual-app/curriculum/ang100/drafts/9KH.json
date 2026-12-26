@@ -1,0 +1,92 @@
+{
+ "group": "group.9KH",
+ "read": "Second salok before pauri 10 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); linked with B6Z and pauri MGY. Those who served the True Guru obtained the Name — reflect and understand this. Lasting peace and calm dwell in the mind, and the crying and clamour (kook pukaar) come to an end. The self consumes its own self (ego is eaten away), and the mind becomes pure through reflecting on the Guru's Shabad. Nanak: those imbued with the Shabad are liberated; they love Hari with affection.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "9KH.1",
+   "insight": "Serving the True Guru brings a peace in which the inner and outer clamour — crying out, complaining, shouting to be heard — falls silent.",
+   "evidence": [
+    "sg.86.41TP",
+    "sg.86.2Z4X"
+   ],
+   "misunderstanding": "That peace means suppressing real grievances or never speaking up.",
+   "change": "A person notices how much of their day is 'kook pukaar' and what quiets it.",
+   "lesson": "siree.9KH"
+  },
+  {
+   "id": "9KH.2",
+   "insight": "Through reflection on the Shabad the self consumes its own ego and the mind becomes pure; liberation is being dyed in the Shabad and loving Hari.",
+   "evidence": [
+    "sg.86.SZL9",
+    "sg.86.G746"
+   ],
+   "misunderstanding": "That ego is removed by self-hatred.",
+   "change": "Reflection on the Guru's Word is used to loosen self-importance gently.",
+   "lesson": "siree.9KH"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.2L8X",
+   "to": "sg.86.2L8X",
+   "role": "heading",
+   "lesson": "siree.9KH",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.86.41TP",
+   "to": "sg.86.2Z4X",
+   "role": "focus",
+   "lesson": "siree.9KH",
+   "why": "Serving the Guru, Naam obtained; peace dwells within and the clamour ends (9KH.1)."
+  },
+  {
+   "from": "sg.86.SZL9",
+   "to": "sg.86.G746",
+   "role": "support",
+   "lesson": "siree.9KH",
+   "why": "Ego consumes itself, the mind made pure by the Shabad; liberation in love (9KH.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.9KH",
+   "origins": [
+    "siree.9KH"
+   ],
+   "focus": [
+    [
+     "sg.86.41TP",
+     "sg.86.2Z4X"
+    ]
+   ],
+   "teaching": "Guru Amar Das Ji says that those who serve the True Guru find a lasting calm in which the crying and clamour inside them come to an end, as the ego is consumed through reflection on the Shabad.",
+   "tension": "Living in constant inner and outer clamour — complaining, protesting, needing to be heard — and mistaking the noise for strength.",
+   "seeds": {
+    "child": "On the long car journey you have asked 'are we there yet?' and complained about your seat for two hours. Your little brother has fallen asleep listening to the kirtan your dad put on.",
+    "teen": "Every evening you post a rant about something that annoyed you that day. Your friend asks when you last had a quiet hour.",
+    "young": "Your flat's group chat is mostly your messages about dishes, noise and bins. You realise you dread going home — and so does everyone else who lives there.",
+    "adult": "Every phone call with your sister turns into a list of grievances about your mother's care, and you hang up more wound up each time."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "let go",
+    "teen": "stop",
+    "young": "notice",
+    "adult": "stop"
+   },
+   "avoid": "Do not suggest that speaking up about injustice or abuse is ego. 'Chookai kook pukaar' is the fruit of peace, not a demand to be silent. Do not promise instant calm. Keep the Guru's Shabad, not a breathing technique, at the centre.",
+   "distinctFrom": "Read with B6Z (the first salok: the pandit who shouts his reading aloud and instructs the world without understanding) — the loud 'kookadaa' is answered by the calm where 'kook pukaar' ends. Pauri MGY (Guru Ram Das Ji) adds that stubborn effort finds nothing; service is accepted through the Guru by Hari's will. 983 counsels the mind kindly; 9KH describes the quiet that service brings."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "group": "group.E7F",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, Ghar 5 (2|27), in very short lines. It opens with the rahao: I do not know what pleases You; mind, search out the way. Then a catalogue: meditators fix their meditation, the learned practise their knowledge, yet who has known the Lord? Devotees keep their disciplines, yogis declare themselves liberated, ascetics are absorbed in austerity; the silent keep silence, renunciants and celibates their vows, the detached their detachment; devotion has nine forms, the pandit proclaims the Vedas, the householder keeps the householder’s dharma; some repeat one word, take many forms or go naked, wear patched robes, perform or keep vigil, bathe at pilgrimage places; some fast, avoid others’ touch, hide from sight, are wise in their own minds. Stanza 7: no one calls themselves deficient, all say they have found the One; but the devotee is the one whom the One unites. Stanza 8: all arguments and devices I have abandoned and sought shelter; Nanak has fallen at the Guru’s feet.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=71",
+    "https://www.gurugranthdarpan.net/0071.html"
+  ],
+  "insights": [
+    {
+      "id": "E7F.1",
+      "insight": "The rahao begins from honest not-knowing: “I do not know what pleases You”, and keeps the mind searching for the way.",
+      "evidence": [
+        "sg.71.54CA",
+        "sg.71.AYGC"
+      ],
+      "misunderstanding": "That not knowing means scepticism or giving up.",
+      "change": "A person sure of their spiritual method can begin again from humble seeking.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.2",
+      "insight": "No one calls their own way deficient and all claim to have found the One; the devotee is the one whom the One unites.",
+      "evidence": [
+        "sg.71.CRXZ",
+        "sg.71.0Z3T",
+        "sg.71.7H2H"
+      ],
+      "misunderstanding": "That all paths are equally valid, or that all are worthless.",
+      "change": "A person can stop measuring others against their own routine and pray to be united.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.3",
+      "insight": "Leaving all arguments and devices behind, the speaker seeks shelter and falls at the Guru’s feet.",
+      "evidence": [
+        "sg.71.KYVR",
+        "sg.71.6A92",
+        "sg.71.96X0"
+      ],
+      "misunderstanding": "That practice and discipline must be abandoned.",
+      "change": "A person can hold their practice as refuge-seeking, not proof.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.4",
+      "insight": "Many sincere paths are named, meditation, learning, discipline, yoga, austerity, silence, renunciation, celibacy, detachment, devotion, Vedic recitation, householding, pilgrimage, fasting; none brings knowing by itself.",
+      "evidence": [
+        "sg.71.B6TT",
+        "sg.71.NMM8",
+        "sg.71.9MRE",
+        "sg.71.7RSN",
+        "sg.71.EB5F",
+        "sg.71.K74T",
+        "sg.71.CQYF",
+        "sg.71.CJKB",
+        "sg.71.J49Z",
+        "sg.71.BLM2",
+        "sg.71.MESE",
+        "sg.71.9F8H",
+        "sg.71.KR08",
+        "sg.71.WJZF",
+        "sg.71.2M18",
+        "sg.71.5JHP",
+        "sg.71.2417",
+        "sg.71.8MH5"
+      ],
+      "misunderstanding": "That these paths, including the householder’s, are being mocked or condemned.",
+      "change": "A person can respect others’ disciplines while not resting on their own.",
+      "lesson": "siree.E7F"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.71.28BC",
+      "to": "sg.71.28BC",
+      "role": "heading",
+      "lesson": "siree.E7F",
+      "why": "Raag, Mahalla 5 and Ghar 5 heading."
+    },
+    {
+      "from": "sg.71.54CA",
+      "to": "sg.71.AYGC",
+      "role": "focus",
+      "lesson": "siree.E7F",
+      "why": "Rahao at the opening: I do not know what pleases You; mind, search out the way."
+    },
+    {
+      "from": "sg.71.B6TT",
+      "to": "sg.71.9MRE",
+      "role": "support",
+      "lesson": "siree.E7F",
+      "why": "Meditators and the learned, yet who has known the Lord?: the question that runs through the catalogue."
+    },
+    {
+      "from": "sg.71.7RSN",
+      "to": "sg.71.8MH5",
+      "role": "context",
+      "lesson": "siree.E7F",
+      "why": "The catalogue of paths, including the householder’s dharma: read in place, without mocking any path."
+    },
+    {
+      "from": "sg.71.CRXZ",
+      "to": "sg.71.96X0",
+      "role": "focus",
+      "lesson": "siree.E7F",
+      "why": "None calls their way deficient, all claim to have found; the devotee is whom the One unites; all devices left for refuge at the Guru’s feet."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.E7F",
+      "origins": [
+        "siree.E7F"
+      ],
+      "focus": [
+        [
+          "sg.71.54CA",
+          "sg.71.AYGC"
+        ],
+        [
+          "sg.71.CRXZ",
+          "sg.71.0Z3T",
+          "sg.71.7H2H",
+          "sg.71.KYVR",
+          "sg.71.6A92",
+          "sg.71.96X0"
+        ]
+      ],
+      "teaching": "Where every path claims to have arrived, begin from “I do not know what pleases You”, keep seeking, and let your methods give way to refuge at the Guru’s feet.",
+      "tension": "Certainty that our own practice is the real one, and the quiet habit of measuring other people’s devotion against it.",
+      "seeds": {
+        "child": "You have just learned to tie your patka the “proper” way, and you tell your friend that his way is wrong. He goes quiet and pulls his off. [Decision: what to let go of. Protagonist: a boy.]",
+        "teen": "In an online thread you, a friend who fasts and a friend who meditates are arguing about whose practice is “more real”, and you are winning. [Decision: what to stop doing. Protagonist: a teenage girl.]",
+        "young": "At a university interfaith panel, every speaker before you says their path is complete. Now it is your turn to speak about Sikhi. [Decision: whether and what to say. Protagonist: a young woman.]",
+        "adult": "You are the parent who does everything “right”, Amrit Vela, Sukhmani on Sundays, langar seva, and you have begun quietly ranking other families against your routine. [Decision: what to notice. Protagonist: a man.]"
+      },
+      "avoid": "Do not mock or rank any path, including other religions, renunciants or householders; the householder is named among the paths to show no path is self-sufficient, not to condemn household life. Do not turn the lesson into relativism (“all paths are the same”) or into abandoning practice. Keep the refuge at the Guru’s feet.",
+      "distinctFrom": "G6Z is the limit of words before the One; N2K is pride in learning and observance; MPH is freedom from ledgers. E7F is the catalogue of paths that all claim arrival, and the not-knowing that seeks refuge."
+    }
+  ]
+}

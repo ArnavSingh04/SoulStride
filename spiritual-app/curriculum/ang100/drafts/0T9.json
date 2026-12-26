@@ -1,0 +1,123 @@
+{
+ "group": "group.0T9",
+ "read": "Bhagat Ravidas Ji in Siree Raag, the last Bhagat shabad of Siree Raag. 'You are me and I am You — what difference is there between us? Like gold and the bracelet made of it, like water and its waves.' Rahao: 'If we did not do wrong, O Infinite One, how would You have the name Purifier of the fallen (patit paavan)?' You are the Master, the Inner-knower; the servant is known through the Lord, and the Lord through the servant. Grant me the understanding to worship You as long as I have this body; Ravidas asks: if only someone would help me understand that the One is equally present in all (sam dal). Ravidas speaks with intimate boldness: the gap felt between devotee and Lord is ignorance, and human failing is where the Lord's purifying name is known.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=93",
+  "https://www.gurugranthdarpan.net/0093.html"
+ ],
+ "insights": [
+  {
+   "id": "0T9.1",
+   "insight": "There is no real gap between the Lord and the devotee: gold and bracelet, water and wave are one substance in different forms.",
+   "evidence": [
+    "sg.93.Y2F1",
+    "sg.93.6M96"
+   ],
+   "misunderstanding": "An ego-claim 'I am God', or erasing the loving relationship of servant and Master the shabad keeps.",
+   "change": "A person who feels far away and unworthy recognises a nearness that does not depend on their record.",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.2",
+   "insight": "Ravidas's daring rahao: if we never did wrong, how would the Lord be known as Purifier of the fallen? Failings are where grace is revealed.",
+   "evidence": [
+    "sg.93.D886",
+    "sg.93.EQKY"
+   ],
+   "misunderstanding": "That wrongdoing is excused or encouraged because grace will follow.",
+   "change": "Shame stops being a reason to stay away; a person brings their failing to the Purifier.",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.3",
+   "insight": "Lord and servant make each other known; the servant's life reveals the Master, and the Master gives the servant their identity.",
+   "evidence": [
+    "sg.93.RCD3",
+    "sg.93.J4V6"
+   ],
+   "misunderstanding": "That a devotee's status comes from birth or position.",
+   "change": "A person sees that their life can make the Lord known, whatever others think of them.",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.4",
+   "insight": "Ravidas asks for understanding so that his whole embodied life becomes worship, and for someone to help him see the One equally in all.",
+   "evidence": [
+    "sg.93.91V2",
+    "sg.93.C9U0"
+   ],
+   "misunderstanding": "That understanding is achieved by oneself rather than asked for.",
+   "change": "Prayer becomes a request for sight of the One in everyone.",
+   "lesson": "siree.0T9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.93.XBAW",
+   "to": "sg.93.XBAW",
+   "role": "heading",
+   "lesson": "siree.0T9",
+   "why": "Raag heading; the shabad is by Bhagat Ravidas Ji (named in its last line and the plan)."
+  },
+  {
+   "from": "sg.93.Y2F1",
+   "to": "sg.93.EQKY",
+   "role": "focus",
+   "lesson": "siree.0T9",
+   "why": "'You and I — what difference? Gold and bracelet, water and wave' and the rahao: without our wrongs how would You be Purifier of the fallen? (0T9.1, 0T9.2)"
+  },
+  {
+   "from": "sg.93.RCD3",
+   "to": "sg.93.J4V6",
+   "role": "support",
+   "lesson": "siree.0T9",
+   "why": "Master and inner-knower; the servant known through the Lord and the Lord through the servant (0T9.3)."
+  },
+  {
+   "from": "sg.93.91V2",
+   "to": "sg.93.C9U0",
+   "role": "support",
+   "lesson": "siree.0T9",
+   "why": "Prayer for understanding to worship with the body and to see the One equally in all (0T9.4)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.0T9",
+   "origins": [
+    "siree.0T9"
+   ],
+   "focus": [
+    [
+     "sg.93.Y2F1",
+     "sg.93.6M96",
+     "sg.93.D886",
+     "sg.93.EQKY"
+    ]
+   ],
+   "teaching": "Bhagat Ravidas Ji dares to say there is no real difference between the Lord and His servant — gold and bracelet, water and wave — and that human wrongs are exactly where the Lord is known as Purifier of the fallen, so no failing makes a person too far away to turn back.",
+   "tension": "Feeling too sinful, low or far away to approach the Divine, and staying away out of shame.",
+   "seeds": {
+    "child": "After shouting at your mum you don't want to say your bedtime prayer, because you feel you have been too bad to talk to Waheguru tonight.",
+    "teen": "For months you lied to your parents about where you went after school. Now it's out, and you feel you can't sit with them for Rehras any more — like you've gone too far.",
+    "young": "After two years away from any practice you open your Nitnem app one night, then close it again. You feel you'd be a fraud to start now.",
+    "adult": "Five years sober, you are asked to read the ardaas at your nephew's naming ceremony. You want to refuse because 'everyone knows what I was'."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "interpret",
+    "young": "act",
+    "adult": "act"
+   },
+   "avoid": "Do not read the rahao as permission to do wrong or as a joke about sin; it is a devotee's bold trust in grace. Do not turn 'tohee mohee' into a claim to divinity or erase the servant–Master love. Do not mention or imply anyone's caste as relevant to their nearness; Ravidas's 'sam dal' asks to see the One equally in all. No diagnosis or verdict on anyone's past; treat recovery and failure with dignity.",
+   "distinctFrom": "VWL (Guru Ram Das Ji) says Naam gives true caste and honour; 0T9 says failings do not separate the devotee from the Lord. FCZ–0T2 (Guru Arjan Dev Ji) shows the Beloved making a person His own; Ravidas's distinct voice is intimate argument with the Lord about sin and grace. The Maajh shabads that follow (from HXD) turn to longing for the Guru's darshan."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "group": "group.Q0W",
+ "read": "Bhagat Trilochan Ji in Siree Raag. Attachment to Maya is so great in the mind that age and death are forgotten; seeing family, one blossoms like a lotus, and deceitfully eyes others' homes (one reading: others' possessions or spouses). Rahao: death's mighty messengers have come running, and I cannot stand before them; some rare friend (a saint) comes, and I say, 'Meet me, my Beethula (the Lord beyond Maya), take me in Your arms; meet me, my all-pervading Lord, and release me.' Stanza 2: forgetting countless pleasures and kingdoms (one reading: lost in them), one acts as if immortal in the world-ocean; plundered by Maya, one does not remember and wastes life in laziness. Stanza 3: one must walk a terrible road where sun and moon do not enter; the attachment to Maya is forgotten when the world is left. Stanza 4: today it has become clear in my mind — I see the Dharam Raae; there the mighty are crushed, and I cannot stand before them. Stanza 5: if someone instructs me, then I see Narayan pervading forest and grass; 'O dear Lord, You Yourself know everything,' says Trilochan.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "Q0W.1",
+   "insight": "Maya makes a person forget age and death and live as if immortal, blooming over one's own while eyeing what belongs to others.",
+   "evidence": [
+    "sg.92.Y21P",
+    "sg.92.J3ZS",
+    "sg.92.5QV4",
+    "sg.92.YX9V"
+   ],
+   "misunderstanding": "That delight in one's family is itself wrong.",
+   "change": "A person notices the habit of living as though there were endless time.",
+   "lesson": "siree.Q0W"
+  },
+  {
+   "id": "Q0W.2",
+   "insight": "When mortality becomes vivid, Trilochan's response is not despair but a cry for the Beloved's embrace — 'meet me, take me in Your arms, release me' — prompted by a rare friend.",
+   "evidence": [
+    "sg.92.2787",
+    "sg.92.NUMY",
+    "sg.92.R82S",
+    "sg.92.ESHJ",
+    "sg.92.FZ01"
+   ],
+   "misunderstanding": "Using the messengers of death to frighten, or reading the prayer as bargaining.",
+   "change": "Fear is turned into prayer and into seeking a friend who points to the Lord.",
+   "lesson": "siree.Q0W"
+  },
+  {
+   "id": "Q0W.3",
+   "insight": "Guidance from someone opens sight: Narayan is seen in forest and grass, and the One who knows everything is trusted.",
+   "evidence": [
+    "sg.92.SU5F",
+    "sg.92.PLN9",
+    "sg.92.9FS9"
+   ],
+   "misunderstanding": "That awareness of the judge of deeds is the end point.",
+   "change": "Awakening to mortality widens into seeing the Lord everywhere and trusting Him.",
+   "lesson": "siree.Q0W"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.92.ZHXX",
+   "to": "sg.92.ZHXX",
+   "role": "heading",
+   "lesson": "siree.Q0W",
+   "why": "Heading naming Bhagat Trilochan Ji in Siree Raag."
+  },
+  {
+   "from": "sg.92.Y21P",
+   "to": "sg.92.J3ZS",
+   "role": "context",
+   "lesson": "siree.Q0W",
+   "why": "Stanza 1: attachment forgets age and death; delight in family while eyeing others' homes — the condition the rahao answers (Q0W.1)."
+  },
+  {
+   "from": "sg.92.2787",
+   "to": "sg.92.FZ01",
+   "role": "focus",
+   "lesson": "siree.Q0W",
+   "why": "Rahao: death's messengers, 'I cannot stand before them', a rare friend, 'Meet me, my Beethula, take me in Your arms, release me' (Q0W.2)."
+  },
+  {
+   "from": "sg.92.5QV4",
+   "to": "sg.92.YX9V",
+   "role": "context",
+   "lesson": "siree.Q0W",
+   "why": "Stanza 2: acting immortal, plundered by Maya, life wasted in laziness."
+  },
+  {
+   "from": "sg.92.GQ3M",
+   "to": "sg.92.USN9",
+   "role": "context",
+   "lesson": "siree.Q0W",
+   "why": "Stanza 3: the dark road where sun and moon do not enter; attachment let go only when the world is left."
+  },
+  {
+   "from": "sg.92.SU5F",
+   "to": "sg.92.J8R2",
+   "role": "support",
+   "lesson": "siree.Q0W",
+   "why": "Stanza 4: 'today it has become clear in my mind' — the awakening that gives the rahao's cry its urgency."
+  },
+  {
+   "from": "sg.92.PLN9",
+   "to": "sg.92.9FS9",
+   "role": "support",
+   "lesson": "siree.Q0W",
+   "why": "Stanza 5: with someone's instruction Narayan is seen in forest and grass; 'You know everything' — the trust the lesson closes on (Q0W.3)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.Q0W",
+   "origins": [
+    "siree.Q0W"
+   ],
+   "focus": [
+    [
+     "sg.92.2787",
+     "sg.92.NUMY",
+     "sg.92.R82S",
+     "sg.92.ESHJ",
+     "sg.92.FZ01"
+    ]
+   ],
+   "teaching": "Bhagat Trilochan Ji describes the moment when mortality suddenly becomes real and, instead of despair or distraction, turns it into a cry to the Beloved — 'meet me, hold me, set me free' — and into listening to the friend who helps him see the Lord in every blade of grass.",
+   "tension": "Living as if there were endless time, then, when death becomes vivid, either panicking or quickly numbing the feeling and carrying on as before.",
+   "seeds": {
+    "child": "After the fire drill at school you can't stop thinking about what might happen at night. Your big sister climbs into your bed and asks if you want to say the bedtime prayer slowly, together.",
+    "teen": "Your father's hospital bed has been moved into the front room. At night you hear him whisper 'Waheguru, hold me' and it scares you. You can sit with him, or put your headphones in.",
+    "young": "A near miss on the motorway leaves you shaking on the hard shoulder. A week later you are speeding again and planning ten years ahead as if they were guaranteed.",
+    "adult": "Signing your will at the solicitor's, you feel the floor tilt. A friend who sat with her own mother at the end asks whether you'd like to have tea and talk about what really matters."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "act",
+    "young": "stop",
+    "adult": "speak"
+   },
+   "avoid": "Do not use the messengers of death, the dark road or Dharam Raae to frighten; teach them as contemplative imagery that wakes the soul, answered by love. Do not read 'kuttanb dekh bigaseh' as condemning family love. 'Par ghar joheh' has more than one reading; do not sexualise it in younger stages. No promise of escaping death; 'lehi chhaddaae' is release by the Lord.",
+   "distinctFrom": "SQT (Kabir, before) asks how the enticed world can understand and answers with Hukam; Q0W is a personal cry when mortality becomes vivid. 23C (Beni) traces the stages of life and asks who is freed by dying. The Pahare (LZR, Z64, NPD) map life's watches; Trilochan stays with one moment of awakening and the embrace he asks for."
+  }
+ ]
+}

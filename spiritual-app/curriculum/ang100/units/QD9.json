@@ -1,0 +1,50 @@
+{
+ "group": "group.QD9",
+ "read": "Shabad 28 of Siree Raag (Mahalla 1, Ghar 4, Ang 24). Guru Nanak Dev Ji follows the farmer-and-frog shabad (siree.27) by addressing the religious office-holders of his day, the mullah who teaches and leads prayer and the qazi who judges, in their own vocabulary and with respect. Stanza 1: He alone is the Maula, the Master, who made the world bloom (maulaa, mauliaa) and turn green and holds water and earth bound together; blessed is the Creator. Rahao: “Death, mullah, death”; so (bhee) live in awe of the Creator. Stanza 2: only then are you a mullah, only then a qazi, when you know the Name of God; however much you have read, no one stays when the water clock (paaee) fills. Stanza 3: he alone is a qazi who has given up self and made the One Name his support; the True Creator is, will be, is not born and does not pass. Stanza 4: you offer prayer at the five times and read the scriptures and the Quran; Nanak says the grave is calling, and eating and drinking are over. The shabad moves from the Creator who remains, through the office-holder who does not, to the one thing that makes the office true. The confession of the barking dogs (siree.29) follows.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=24",
+  "https://www.gurugranthdarpan.net/0024.html"
+ ],
+ "insights": [
+  {
+   "id": "QD9.1",
+   "insight": "A religious title becomes true only “then”: when its holder knows the Name of God, has given up self and makes the One Name his support. Appointment and learning do not make it true.",
+   "evidence": ["sg.24.WTKU", "sg.24.5GE7", "sg.24.9C6X"],
+   "misunderstanding": "My title and everything I’ve learned are what hold me up.",
+   "change": "In a role, say plainly what I am not, keep learning without standing on it, and set “me” aside so that the Name, not the badge, is the support.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.2",
+   "insight": "The rahao reminds the office-holder that death comes to him too, and turns that certainty into awe of the Creator rather than dread or self-importance.",
+   "evidence": ["sg.24.UFD7", "sg.24.ZLDS"],
+   "misunderstanding": "The line is meant to frighten, or death is someone else’s concern while I hold the title.",
+   "change": "When a title meets its limit (a colleague’s death, one’s own biopsy, a public challenge), lean on the Name in awe of the Creator instead of on expertise.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.3",
+   "insight": "Guru Nanak names the Creator in his listeners’ own words, the Maula who makes the world green and holds water and earth together, the True Creator who is and will be while every title-holder passes.",
+   "evidence": ["sg.24.1WWA", "sg.24.7L15", "sg.24.93T1"],
+   "misunderstanding": "The shabad is a criticism of Islam, or the One belongs to one community’s vocabulary.",
+   "change": "Hear the question as addressed to every religious title, one’s own included, and lean on the One who remains.",
+   "lesson": "siree.28"
+  },
+  {
+   "id": "QD9.4",
+   "insight": "Five prayers and reading the scriptures do not stop the grave’s call; observance and learning are not dismissed but cannot be what one stands on.",
+   "evidence": ["sg.24.MHXK", "sg.24.M1WN"],
+   "misunderstanding": "Prayer and scripture are being dismissed, or doing enough practice secures the outcome.",
+   "change": "Keep practice and study, and notice when either is being used as a guarantee or a credential rather than a way to the Name.",
+   "lesson": "siree.28"
+  }
+ ],
+ "lines": [
+  {"from": "sg.24.2VHH", "to": "sg.24.2VHH", "role": "heading", "lesson": "siree.28", "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."},
+  {"from": "sg.24.1WWA", "to": "sg.24.7L15", "role": "support", "lesson": "siree.28", "why": "The true Maula who makes the world bloom green and holds water and earth: the Creator named in the listeners’ own word, opening every stage’s read before the title-holder is addressed."},
+  {"from": "sg.24.UFD7", "to": "sg.24.9C6X", "role": "focus", "lesson": "siree.28", "why": "Rahao on death and awe, then what makes a mullah or qazi true: knowing the Name, giving up self and the One Name as support, since reading does not stop the water clock. The quiz captain, the Discord admin asked “Did someone make you a giani?”, the workplace Faith Network Lead told “You barely knew him” and the doctor in a paper gown each turn on these lines."},
+  {"from": "sg.24.93T1", "to": "sg.24.93T1", "role": "support", "lesson": "siree.28", "why": "The True Creator who is, will be and does not pass, set against the title-holder who does not stay; the adult key leans on “the One who is and will be”."},
+  {"from": "sg.24.MHXK", "to": "sg.24.M1WN", "role": "focus", "lesson": "siree.28", "why": "Five prayers and the scriptures, and the grave’s call: observance and reading do not stay death. Excerpted for the adult’s 3 a.m. choice between papers, Nitnem kept as a guarantee and simply sitting with Waheguru, and read in the young stage before a colleague’s memorial and a first meeting where six unbroken years of Nitnem are counted and compared; prayer and practice are honoured throughout."}
+ ],
+ "gaps": []
+}

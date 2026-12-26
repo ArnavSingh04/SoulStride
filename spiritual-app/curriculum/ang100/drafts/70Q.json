@@ -1,0 +1,167 @@
+{
+  "group": "group.70Q",
+  "read": "Guru Amar Das Ji, the first of his Siree Raag ashtapadis (Mahalla 3, Ghar 1), with the Mool Mantar invocation. Stanza 1: when grace comes through the Guru, devotion is practised; without the Guru there is no devotion; when the One unites and one understands, one becomes pure; Hari is true and true is the Bani, and through the Word union comes. The rahao: brother, why did the one without devotion come into the world? Not serving the perfect Guru, life is wasted. Stanza 2: Hari, life of the world and Giver, forgives and unites; what can these creatures say? Through the Guru the One gives honour and has service done. Stanza 3: seeing family, the mind is lured by attachment, yet it does not go along at the end; serving the True Guru the treasure of virtue is found; my friend Hari is the helper at the end. Stanzas 4–5: in this parental home (peeearrai) the Giver is present; the self-willed lose honour, the blind find no place without the Guru and leave regretting; the Guru’s teaching places the Giver in the mind, devotion day and night removes ego and attachment; “one becomes like the one one is dyed in” (jis siau raataa taiso hovai), and merges in truth. Stanzas 6–7: grace brings love and reflection on the Word; serving the Guru, poise arises and ego and craving die; the ever-pure Lord is found with a pure mind; the Name dwells within and ego’s pain leaves. Stanza 8: talking within one’s own mind and having others talk does not remove ego without the Guru; Hari, lover of devotees, by grace dwells in the mind; Nanak, awareness and honour are the One’s gift through the Guru.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=64",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=65",
+    "https://www.gurugranthdarpan.net/0064.html",
+    "https://www.gurugranthdarpan.net/0065.html"
+  ],
+  "insights": [
+    {
+      "id": "70Q.1",
+      "insight": "In this life, the Guru’s teaching places the Giver in the mind, daily devotion clears ego and attachment, and one becomes like what one is dyed in.",
+      "evidence": [
+        "sg.65.MCZP",
+        "sg.65.8MLQ",
+        "sg.65.ZXGP"
+      ],
+      "misunderstanding": "That we are fixed as we are, or that this is a threat about bad company.",
+      "change": "A person can notice what is colouring them through the hours they give it, and choose to be dyed in remembrance.",
+      "lesson": "siree.70Q"
+    },
+    {
+      "id": "70Q.2",
+      "insight": "The rahao asks what a life is for if it has no devotion; serving the perfect Guru is the purpose.",
+      "evidence": [
+        "sg.64.YWVX",
+        "sg.64.PTHB"
+      ],
+      "misunderstanding": "That this is a verdict on anyone’s worth or a judgement that their life has been wasted.",
+      "change": "A person can ask the question of their own day, gently, and begin.",
+      "lesson": "siree.70Q"
+    },
+    {
+      "id": "70Q.3",
+      "insight": "Devotion itself is a grace through the Guru; understanding brings purity and the Word brings union.",
+      "evidence": [
+        "sg.64.YX6Q",
+        "sg.64.C7SZ",
+        "sg.64.5FGN"
+      ],
+      "misunderstanding": "That devotion is a personal achievement.",
+      "change": "A person can receive devotion rather than prove it.",
+      "lesson": "siree.70Q"
+    },
+    {
+      "id": "70Q.4",
+      "insight": "Family attracts and does not go along; Hari is the friend at the end, found by serving the Guru.",
+      "evidence": [
+        "sg.64.1SQ7",
+        "sg.65.AQXH",
+        "sg.65.2JAL"
+      ],
+      "misunderstanding": "That family love is wrong.",
+      "change": "A person can love family while resting ultimate trust in the One.",
+      "lesson": "siree.70Q"
+    },
+    {
+      "id": "70Q.5",
+      "insight": "In this very life the Giver is present; without the Guru the path is hard to see and forgetting the Giver ends in regret.",
+      "evidence": [
+        "sg.65.FJ8R",
+        "sg.65.QGK9",
+        "sg.65.TDPQ"
+      ],
+      "misunderstanding": "That regret is a punishment to fear.",
+      "change": "A person can remember the Giver now, not later.",
+      "lesson": "siree.70Q"
+    },
+    {
+      "id": "70Q.6",
+      "insight": "Talking to oneself or being talked about does not remove ego; the Lover of devotees dwells within by grace.",
+      "evidence": [
+        "sg.65.WYSA",
+        "sg.65.3S9J",
+        "sg.65.D88D"
+      ],
+      "misunderstanding": "That self-talk or reflection is useless.",
+      "change": "A person can move from inner commentary to receptive remembrance.",
+      "lesson": "siree.70Q"
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.64.8P3E",
+      "to": "sg.64.Q3CC",
+      "role": "heading",
+      "lesson": "siree.70Q",
+      "why": "Heading naming Mahalla 3, Ghar 1, ashtapadis, and the Mool Mantar invocation: the start of Guru Amar Das Ji’s series."
+    },
+    {
+      "from": "sg.64.YX6Q",
+      "to": "sg.64.5FGN",
+      "role": "support",
+      "lesson": "siree.70Q",
+      "why": "Devotion through the Guru’s grace; understanding brings purity; union through the Word."
+    },
+    {
+      "from": "sg.64.YWVX",
+      "to": "sg.64.PTHB",
+      "role": "support",
+      "lesson": "siree.70Q",
+      "why": "Rahao: why come into the world without devotion? Read as a searching question, not a verdict."
+    },
+    {
+      "from": "sg.64.14B2",
+      "to": "sg.64.5TCY",
+      "role": "context",
+      "lesson": "siree.70Q",
+      "why": "The Giver forgives and unites; what can creatures say; honour through the Guru: read in place."
+    },
+    {
+      "from": "sg.64.1SQ7",
+      "to": "sg.65.TDPQ",
+      "role": "support",
+      "lesson": "siree.70Q",
+      "why": "Family attracts but does not go along; the friend at the end; in this parental home the self-willed lose their way: sets up stanza 5."
+    },
+    {
+      "from": "sg.65.MCZP",
+      "to": "sg.65.ZXGP",
+      "role": "focus",
+      "lesson": "siree.70Q",
+      "why": "In this life the Guru’s teaching places the Giver in the mind; daily devotion clears ego; one becomes like what one is dyed in."
+    },
+    {
+      "from": "sg.65.16MN",
+      "to": "sg.65.4X8J",
+      "role": "context",
+      "lesson": "siree.70Q",
+      "why": "Grace, reflection, poise, the pure Lord and the Name within: read in place as the fruit of being dyed."
+    },
+    {
+      "from": "sg.65.WYSA",
+      "to": "sg.65.D88D",
+      "role": "support",
+      "lesson": "siree.70Q",
+      "why": "Self-talk does not remove ego without the Guru; awareness and honour are gifts: the close."
+    }
+  ],
+  "gaps": [],
+  "proposals": [
+    {
+      "id": "siree.70Q",
+      "origins": [
+        "siree.70Q"
+      ],
+      "focus": [
+        [
+          "sg.65.MCZP",
+          "sg.65.8MLQ",
+          "sg.65.ZXGP"
+        ]
+      ],
+      "teaching": "You become like what you are dyed in, so let the Guru’s teaching keep the Giver in your mind day by day in this life.",
+      "tension": "We absorb the colour of what we spend our hours with, voices, feeds, worries, and only notice when someone else points out the change.",
+      "seeds": {
+        "child": "You have watched so many prank videos that you pranked your sister and made her cry, and you realise you did not even think first. [Decision: what to notice. Protagonist: a girl.]",
+        "teen": "After a summer of following “alpha” self-improvement accounts, a friend tells you that you have started talking about girls the way those men do. [Decision: what to stop doing. Protagonist: a teenage boy.]",
+        "young": "You joined a team that complains all day. Six months later you notice cynicism has become your normal voice, even on calls with your parents. [Decision: what to notice. Protagonist: a young woman.]",
+        "adult": "You listen to angry talk radio on every commute, and your teenage son says you sound like the presenters now, and he does not mean it kindly. [Decision: what to do. Protagonist: a man.]"
+      },
+      "avoid": "Do not use the rahao (“why come into the world without devotion?”) as a verdict on anyone’s life or worth. Do not reduce the teaching to “avoid bad company”; the point is being dyed in remembrance through the Guru. Do not condemn family attachment.",
+      "distinctFrom": "WJD (Ang 50) also uses the parental home but asks for learning conduct; 6CH is remembrance with every breath and bite. 70Q is the dyeing principle: one becomes like what one is coloured by, so be dyed in the Giver through the Guru."
+    }
+  ]
+}

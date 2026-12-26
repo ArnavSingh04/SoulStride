@@ -1,0 +1,94 @@
+{
+ "group": "group.UP0",
+ "read": "Pauri 1 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), following the two saloks of Guru Amar Das Ji (F07, WRL). Hari alone is the Creator, there is one Court; the command is His alone — keep the One in mind. Without Him there is no other: cast off fear, doubt and dread. Praise that Hari who protects you outside and at home. Whoever Hari is kind to meditates on Hari and crosses the terrifying ocean of fear.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "UP0.1",
+   "insight": "There is one Creator and one Court whose command alone stands; keeping that One in mind dissolves fear and doubt of every other authority.",
+   "evidence": [
+    "sg.83.L2JX",
+    "sg.83.6K33",
+    "sg.83.2SZ3"
+   ],
+   "misunderstanding": "That this dismisses legitimate authority, law or responsibility to others.",
+   "change": "A person notices the many 'courts' (opinions, bosses, crowds) they live in fear of and loosens their hold.",
+   "lesson": "siree.UP0"
+  },
+  {
+   "id": "UP0.2",
+   "insight": "The One protects at home and outside; remembrance by grace carries a person across the ocean of fear.",
+   "evidence": [
+    "sg.83.QNAV",
+    "sg.83.ANPL"
+   ],
+   "misunderstanding": "A promise that nothing bad will happen.",
+   "change": "Fear is met with praise and remembrance rather than more vigilance.",
+   "lesson": "siree.UP0"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.BGWB",
+   "to": "sg.83.BGWB",
+   "role": "heading",
+   "lesson": "siree.UP0",
+   "why": "'Paurree' heading; the pauris are by Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.83.L2JX",
+   "to": "sg.83.2SZ3",
+   "role": "focus",
+   "lesson": "siree.UP0",
+   "why": "One Creator, one Court, one command; no other — cast off fear and doubt (UP0.1)."
+  },
+  {
+   "from": "sg.83.QNAV",
+   "to": "sg.83.ANPL",
+   "role": "support",
+   "lesson": "siree.UP0",
+   "why": "Praise the One who protects at home and outside; by grace remembrance crosses fear (UP0.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.UP0",
+   "origins": [
+    "siree.UP0"
+   ],
+   "focus": [
+    [
+     "sg.83.L2JX",
+     "sg.83.6K33",
+     "sg.83.2SZ3"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji declares one Creator and one Court whose command alone stands, inviting a person to stop living in fear of the many lesser courts of opinion around them and to keep the One in mind.",
+   "tension": "Living in fear of many judges — 'what will people say?', the group, the boss — and the doubt that makes every decision anxious.",
+   "seeds": {
+    "child": "The older kids decide who can play at the climbing frame, and everyone does what they say. Today they tell you not to let the new girl join, and you're scared to be left out next.",
+    "teen": "Before every post you run it past three friends because you are terrified of what the class group chat will say about you.",
+    "young": "Each morning you read your manager's mood from her first message and spend the day shaping yourself around it.",
+    "adult": "You want to let your daughter study art abroad, but you keep hearing what the community will say — 'log ki kehnge' — more loudly than anything she tells you."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "stop",
+    "young": "let go",
+    "adult": "prioritise"
+   },
+   "avoid": "Do not suggest that one should ignore law, parents, teachers or fair authority; the point is fear and doubt, not responsibility. Do not promise protection from all harm. Keep 'deebaan' (court) as the Divine Court, not a political statement.",
+   "distinctFrom": "Read with the two saloks F07 (love of Truth is the measure) and WRL (love needs sight given by grace): the saloks speak of love and sight, the pauri names the One Court that love is directed to and that frees from fear. VKN (pauri 2, next) turns to the One who sets everyone to work and delights in His own creation."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "group": "group.MGY",
+ "read": "Pauri 10 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks B6Z and 9KH. Service of Hari is fruitful; through it the Gurmukh is accepted. Whoever pleases Hari meets the Guru and meditates on Hari's Naam. Through the Guru's Shabad Hari is found and carries one across. By stubbornness of mind (manahatth) no one has found Him — go and ask the Vedas. Nanak: only the one whom Hari attaches to His service serves Him.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "MGY.1",
+   "insight": "No one has found Hari by stubborn force of mind (manahatth); service through the Guru's Shabad is what bears fruit.",
+   "evidence": [
+    "sg.86.30MM",
+    "sg.86.GLUX",
+    "sg.86.1RBA"
+   ],
+   "misunderstanding": "That effort and discipline are useless.",
+   "change": "A person who is gritting their teeth to force spiritual results softens into service.",
+   "lesson": "siree.MGY"
+  },
+  {
+   "id": "MGY.2",
+   "insight": "Even the service itself is Hari's gift: whom He pleases meets the Guru, and only the one He attaches serves.",
+   "evidence": [
+    "sg.86.5Y5G",
+    "sg.86.PU0V"
+   ],
+   "misunderstanding": "Passivity — 'if He wants me He'll attach me'.",
+   "change": "Service is offered with gratitude rather than as personal achievement.",
+   "lesson": "siree.MGY"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.3HC3",
+   "to": "sg.86.3HC3",
+   "role": "heading",
+   "lesson": "siree.MGY",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.86.30MM",
+   "to": "sg.86.5Y5G",
+   "role": "support",
+   "lesson": "siree.MGY",
+   "why": "Service is fruitful and accepted; by Hari's pleasure one meets the Guru (MGY.2)."
+  },
+  {
+   "from": "sg.86.GLUX",
+   "to": "sg.86.PU0V",
+   "role": "focus",
+   "lesson": "siree.MGY",
+   "why": "Found through the Shabad, never by stubbornness of mind; only the one Hari attaches serves (MGY.1, MGY.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.MGY",
+   "origins": [
+    "siree.MGY"
+   ],
+   "focus": [
+    [
+     "sg.86.GLUX",
+     "sg.86.1RBA",
+     "sg.86.PU0V"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji says no one has ever found Hari by stubborn force of mind, but through the Guru's Shabad and a service that is itself Hari's gift — inviting a person to set down spiritual grit and take up grateful service.",
+   "tension": "Trying to force spiritual progress by sheer willpower and stubborn effort, and feeling bitter when it does not come.",
+   "seeds": {
+    "child": "You've decided you will NOT stop until you can sit perfectly still for all of Rehras, and you keep getting cross with yourself. The granthi asks if you'd rather help hand out the karah parshad tonight.",
+    "teen": "You vowed to read the whole of Sukhmani Sahib every day this month by willpower alone. By day nine you're reading it angrily and snapping at everyone.",
+    "young": "You've set yourself a target of a hundred malas a day and track it in an app. It has become a contest with yourself that you mostly lose.",
+    "adult": "You have been determined to 'fix' your spiritual life the way you fixed your business, with targets and reviews. A friend invites you to simply wash dishes at the langar on Sunday."
+   },
+   "protagonists": {
+    "child": "boy",
+    "teen": "girl",
+    "young": "man",
+    "adult": "woman"
+   },
+   "decisions": {
+    "child": "act",
+    "teen": "let go",
+    "young": "let go",
+    "adult": "act"
+   },
+   "avoid": "Do not belittle discipline, Nitnem or commitment; the target is manahatth (stubborn self-will). Do not suggest that grace means doing nothing. 'Puchhahu vedaa jaae' is a rhetorical appeal, not an endorsement of a scripture outside SGGS as authority.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks B6Z (loud instruction without inner recognition) and 9KH (service ends the clamour): the saloks set the preacher's noise against the servant's peace; the pauri says that stubborn effort never found Hari and service is His gift. 2NL (pauri 9) is about asking at the one Door; 3WY (pauri 11, next) about acceptance in Hari's court."
+  }
+ ]
+}

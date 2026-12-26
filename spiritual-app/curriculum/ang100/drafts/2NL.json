@@ -1,0 +1,110 @@
+{
+ "group": "group.2NL",
+ "read": "Pauri 9 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), after Guru Amar Das Ji's saloks L3A and 9ML. All are Yours and You are everyone's; You are the capital (raas) of all. Everyone begs from You, offering prayer every day. Whoever You give to receives everything; to some You are far, to some near. Without You there is no place to ask from — see this for yourself in your mind, anyone. All praise You; at Your Door the Gurmukhs are illumined.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "2NL.1",
+   "insight": "Everyone, rich or poor, learned or not, is asking from the same One every day; there is no other door to ask from — and anyone can check this in their own mind.",
+   "evidence": [
+    "sg.86.AAUZ",
+    "sg.86.LM1S",
+    "sg.86.CWW1"
+   ],
+   "misunderstanding": "That asking of people, institutions or help services is wrong.",
+   "change": "A person drops the pride of self-sufficiency and the contempt for those who ask.",
+   "lesson": "siree.2NL"
+  },
+  {
+   "id": "2NL.2",
+   "insight": "To some the One seems far, to some near; what is given is received in full, and Gurmukhs are illumined at the Door.",
+   "evidence": [
+    "sg.86.H24L",
+    "sg.86.NLN8"
+   ],
+   "misunderstanding": "That those who feel God is far are rejected.",
+   "change": "Feeling far becomes a reason to turn to the Door, not to give up.",
+   "lesson": "siree.2NL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.86.LZ5K",
+   "to": "sg.86.LZ5K",
+   "role": "heading",
+   "lesson": "siree.2NL",
+   "why": "'Paurree' heading; Guru Ram Das Ji."
+  },
+  {
+   "from": "sg.86.AAUZ",
+   "to": "sg.86.LM1S",
+   "role": "focus",
+   "lesson": "siree.2NL",
+   "why": "All are Yours, You are everyone's capital; all beg from You daily in prayer (2NL.1)."
+  },
+  {
+   "from": "sg.86.H24L",
+   "to": "sg.86.H24L",
+   "role": "support",
+   "lesson": "siree.2NL",
+   "why": "Whoever You give receives everything; far to some, near to others (2NL.2)."
+  },
+  {
+   "from": "sg.86.CWW1",
+   "to": "sg.86.CWW1",
+   "role": "focus",
+   "lesson": "siree.2NL",
+   "why": "No other place to ask — see for yourself in your mind (2NL.1)."
+  },
+  {
+   "from": "sg.86.NLN8",
+   "to": "sg.86.NLN8",
+   "role": "support",
+   "lesson": "siree.2NL",
+   "why": "All praise You; Gurmukhs illumined at the Door (2NL.2)."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.2NL",
+   "origins": [
+    "siree.2NL"
+   ],
+   "focus": [
+    [
+     "sg.86.AAUZ",
+     "sg.86.LM1S"
+    ],
+    [
+     "sg.86.CWW1"
+    ]
+   ],
+   "teaching": "Guru Ram Das Ji reminds a person that everyone — however self-sufficient they look — is asking from the same One each day, and invites them to see for themselves that there is no other door, so that pride in not needing and contempt for those who ask both fall away.",
+   "tension": "The pride of self-sufficiency, and the feeling that asking — in prayer or from others — is weakness.",
+   "seeds": {
+    "child": "At the food-bank collection a classmate laughs that people who take the food are 'beggars'. You remember your mum's morning ardaas, where she asks Waheguru for the day's bread like everyone else.",
+    "teen": "Your family does an ardaas before every long journey. Lately you roll your eyes and say you don't need to ask anyone for anything.",
+    "young": "Three months out of work, you've applied everywhere and messaged every contact, but praying for help feels like admitting weakness.",
+    "adult": "Relatives have always come to you for loans and advice. Now your wife is seriously ill, there is nothing to buy, and you sit in the gurdwara not knowing how to ask."
+   },
+   "protagonists": {
+    "child": "girl",
+    "teen": "boy",
+    "young": "woman",
+    "adult": "man"
+   },
+   "decisions": {
+    "child": "interpret",
+    "teen": "interpret",
+    "young": "ask",
+    "adult": "ask"
+   },
+   "avoid": "Do not suggest prayer replaces practical help, medical care or asking people for support. Do not imply those who receive less have been rejected, or that 'jis toon dehi' explains anyone's poverty. 'Mangade' is the condition of all creatures, not a judgment on beggars.",
+   "distinctFrom": "Read with Guru Amar Das Ji's saloks L3A (learned reading for Maya, forgetting the Giver) and 9ML (service and self-recognition): the scholar of L3A and the servant of 9ML both stand at the one Door of 2NL. FBA (pauri 8) is about earning by deceit versus remembrance; 2NL is about the humility of asking. MGY (pauri 10, next) continues with the Gurmukh's way."
+  }
+ ]
+}

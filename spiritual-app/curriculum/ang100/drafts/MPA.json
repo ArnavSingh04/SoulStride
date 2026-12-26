@@ -1,0 +1,124 @@
+{
+ "group": "group.MPA",
+ "read": "Guru Arjan Dev Ji begins: make the effort (udam) and meditate on the Lord; the fortunate earn this wealth; in the company of the saints, remembering the Lord, the filth of countless lives is cut away. The rahao: my mind, chant the Lord’s Name; enjoy the fruit of your heart’s wishes, and all sorrow and suffering will go. Stanza 2: the God for whose sake I took this body, I have seen with me; He pervades water, land and sky, and looks on all with His gracious glance. Stanza 3: mind and body have become pure, attached in love to the True One; whoever meditates on the feet of the Supreme Lord has done all chanting and austerities. Stanza 4: the Lord’s Name is the nectar, jewel, gem and ruby; servant Nanak sings the Lord’s virtues in peace, poise, bliss and delight.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+  "https://www.gurugranthdarpan.net/0048.html"
+ ],
+ "insights": [
+  {
+   "id": "MPA.1",
+   "insight": "“Udam kar”: make the effort to remember; remembrance is an active practice, earned like wealth, and done in holy company.",
+   "evidence": [
+    "sg.48.4VZ3",
+    "sg.48.LF1P"
+   ],
+   "misunderstanding": "Spiritual life simply happens to some people and not others.",
+   "change": "Take one deliberate step of practice this week.",
+   "lesson": "siree.87"
+  },
+  {
+   "id": "MPA.2",
+   "insight": "The One for whose sake I took this body I have seen beside me: life has a purpose, and its object is near.",
+   "evidence": [
+    "sg.48.B8BQ",
+    "sg.48.1KGN"
+   ],
+   "misunderstanding": "The purpose of life is far away or unknowable.",
+   "change": "Ask what one’s body and life are for, and look close.",
+   "lesson": "siree.87"
+  },
+  {
+   "id": "MPA.3",
+   "insight": "Rahao: chanting the Name, the heart’s wishes are fulfilled and sorrow goes.",
+   "evidence": [
+    "sg.48.Q7VQ",
+    "sg.48.DMFD"
+   ],
+   "misunderstanding": "A reward for practice must be something I can collect.",
+   "change": "Let fulfilment be measured by the lifting of sorrow, not by things gained.",
+   "lesson": "siree.87"
+  },
+  {
+   "id": "MPA.4",
+   "insight": "Loving the True One purifies mind and body; meditation on His feet contains all disciplines.",
+   "evidence": [
+    "sg.48.Z0CH",
+    "sg.48.VRYN"
+   ],
+   "misunderstanding": "Many disciplines are needed in addition to love.",
+   "change": "Let love be the core of discipline.",
+   "lesson": "siree.87"
+  },
+  {
+   "id": "MPA.5",
+   "insight": "The Name is nectar and jewels; singing it brings peace, poise and joy.",
+   "evidence": [
+    "sg.48.UA0N",
+    "sg.48.EM3U"
+   ],
+   "misunderstanding": "The jewels are material.",
+   "change": "Sing for the joy of it.",
+   "lesson": "siree.87"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.48.KYYF",
+   "to": "sg.48.KYYF",
+   "role": "heading",
+   "lesson": "siree.87",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.48.4VZ3",
+   "to": "sg.48.1KGN",
+   "role": "focus",
+   "lesson": "siree.87",
+   "why": "Make the effort to remember; earn the wealth in holy company; the rahao on fulfilment and sorrow lifted; the One for whose sake I took this body seen beside me."
+  },
+  {
+   "from": "sg.48.Z0CH",
+   "to": "sg.48.VRYN",
+   "role": "support",
+   "lesson": "siree.87",
+   "why": "Mind and body purified by love; meditation on His feet includes all disciplines."
+  },
+  {
+   "from": "sg.48.UA0N",
+   "to": "sg.48.EM3U",
+   "role": "support",
+   "lesson": "siree.87",
+   "why": "The Name as nectar and jewels; singing in peace and joy."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.87",
+   "origins": [
+    "siree.87"
+   ],
+   "focus": [
+    [
+     "sg.48.4VZ3",
+     "sg.48.LF1P",
+     "sg.48.Q7VQ",
+     "sg.48.DMFD",
+     "sg.48.B8BQ",
+     "sg.48.1KGN"
+    ]
+   ],
+   "teaching": "It asks a person who waits for spiritual life to “happen” to make the effort, udam, to remember in holy company, because the One for whose sake they took this body is already beside them.",
+   "tension": "We treat devotion as a temperament some people have, and wait instead of beginning.",
+   "seeds": {
+    "child": "Girl, 8. You want to learn your first shabad but keep waiting for your mum to have time to sit with you. The recording is on the tablet beside you. [Decision · act: start on her own]",
+    "teen": "Boy, 15. You keep saying “I’m just not a spiritual person” as if it were fixed. Your friend says it is practice, like football. [Decision · interpret: fixed trait or practice]",
+    "young": "Woman, 24. You assumed spiritual life would come to you some day. A mentor at work, who goes to sangat every Thursday, says, “Make the effort: come with me this week.” [Decision · act: go on Thursday]",
+    "adult": "Man, 47. At a work away-day you are asked, “What is your life for?” You realise you have never once asked why you were given this body and this life. [Decision · interpret: what his life is for]"
+   },
+   "avoid": "“Udam” does not mean earning grace by effort; it is the active response the shabad asks for, held with grace (“vaddabhaagee”). “Man ichhe fal” is not a promise that wishes are granted as one wants (old misconception). The jewels are the Name, not wealth. Do not shame people who have not begun.",
+   "distinctFrom": "36H says now is the time while breath lasts; YW5 says do not wait for the right time; MPA stresses effort (udam) and the purpose for which the body was given. HYC values one loving moment; MPA asks one to make the effort to begin."
+  }
+ ]
+}

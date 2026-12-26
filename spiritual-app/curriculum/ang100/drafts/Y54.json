@@ -1,0 +1,120 @@
+{
+ "group": "group.Y54",
+ "read": "Guru Arjan Dev Ji begins: the mind’s pleasures are many and colourful, and the sights that delight it lead it astray; even kings under royal canopies are caught in anxiety. The rahao: brother, I have found peace in holy company; the Creator wrote my destiny, and pain and anxiety are erased. Stanza 2: I have wandered through all places and spaces; the wealthy and great landowners fell crying “mine, mine”. Stanza 3: they gave orders without hesitation and acted with arrogance; they brought everyone under their control, but without the Name they were mixed with dust. Stanza 4: millions of gods as servants, siddhs and seekers standing at the door, a weighty, vast lordship: Nanak says all of it is a dream.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=42",
+  "https://www.gurugranthdarpan.net/0042.html"
+ ],
+ "insights": [
+  {
+   "id": "Y54.1",
+   "insight": "Even crowned rulers live in anxiety; control and power do not bring peace.",
+   "evidence": [
+    "sg.42.5TM0",
+    "sg.42.D6K5"
+   ],
+   "misunderstanding": "When everyone obeys me, I will have peace of mind.",
+   "change": "Notice how control increases anxiety rather than ending it.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.2",
+   "insight": "Rahao: peace is found in holy company, and pain and anxiety are erased.",
+   "evidence": [
+    "sg.42.K6PP",
+    "sg.42.UYVK"
+   ],
+   "misunderstanding": "Peace is found by securing more control.",
+   "change": "Seek sangat when anxious instead of tightening one’s grip.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.3",
+   "insight": "Great landowners fall crying “mine, mine”; commands and control end in dust without the Name.",
+   "evidence": [
+    "sg.42.0QT0",
+    "sg.42.RR2S",
+    "sg.42.U206",
+    "sg.42.ULPD"
+   ],
+   "misunderstanding": "What I own and control will last.",
+   "change": "Loosen “mine” over people and things.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.4",
+   "insight": "Even vast lordship with countless servants at the door is a dream.",
+   "evidence": [
+    "sg.42.4XSU",
+    "sg.42.0NRJ"
+   ],
+   "misunderstanding": "The dream image means nothing matters.",
+   "change": "Hold authority as passing.",
+   "lesson": "siree.72"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.42.A75Y",
+   "to": "sg.42.A75Y",
+   "role": "heading",
+   "lesson": "siree.72",
+   "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.42.5TM0",
+   "to": "sg.42.UYVK",
+   "role": "focus",
+   "lesson": "siree.72",
+   "why": "Pleasures and sights mislead; crowned kings live in anxiety; the rahao: peace in holy company, anxiety erased."
+  },
+  {
+   "from": "sg.42.0QT0",
+   "to": "sg.42.RR2S",
+   "role": "support",
+   "lesson": "siree.72",
+   "why": "Wandering everywhere; landowners fall crying “mine, mine”."
+  },
+  {
+   "from": "sg.42.U206",
+   "to": "sg.42.ULPD",
+   "role": "support",
+   "lesson": "siree.72",
+   "why": "Commanding and controlling everyone, yet dust without the Name."
+  },
+  {
+   "from": "sg.42.4XSU",
+   "to": "sg.42.0NRJ",
+   "role": "support",
+   "lesson": "siree.72",
+   "why": "Countless servants at the door; vast lordship as a dream."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.72",
+   "origins": [
+    "siree.72"
+   ],
+   "focus": [
+    [
+     "sg.42.5TM0",
+     "sg.42.D6K5",
+     "sg.42.K6PP",
+     "sg.42.UYVK"
+    ]
+   ],
+   "teaching": "It asks a person who seeks peace through control to notice that even those under royal canopies live in anxiety, and to look for peace instead in holy company.",
+   "tension": "We tighten our grip on people and outcomes to feel safe, and the tighter the grip, the more anxious we become.",
+   "seeds": {
+    "child": "Boy, 8. You are the boss of the playground game and make all the rules, yet you spend every break worried someone will start a different game without you. [Decision · let go: control of the game]",
+    "teen": "Girl, 15. You run the most-followed account in your year and control every post, but you check it obsessively in case anyone turns on you. [Decision · notice: what the control is costing her]",
+    "young": "Man, 27. You have organised your whole life into spreadsheets of control, money, fitness and friends’ birthdays, and you are more anxious than ever. A friend invites you to sit in sangat on Sunday. [Decision · prioritise: Sunday morning]",
+    "adult": "Woman, 51. At the head of a large household and family business, everyone defers to you, yet you lie awake checking accounts. Your sister says you seemed happiest at the simple Sukhmani group last month. [Decision · act: return to the group]"
+   },
+   "avoid": "Do not condemn leadership or responsibility; the point is that control does not bring peace. “Likhiaa lekh” is not fatalism. The dream image is not nihilism. Do not diagnose anxiety; “sahasaa” is the unease of the grasping mind. Avoid captaincy plots, already used elsewhere.",
+   "distinctFrom": "4ZR lists ruling a kingdom among allures that make one forget; Y54 centres on the anxiety of control and peace in holy company. 2GS confronts arrogance justified by family; Y54 the unease beneath power. KWS finds the Guru in holy company for the hope-anxiety knot; Y54 for the anxiety of control."
+  }
+ ]
+}

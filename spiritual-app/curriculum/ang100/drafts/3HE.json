@@ -1,0 +1,175 @@
+{
+ "group": "group.3HE",
+ "read": "Guru Amardas Ji begins: those who hear and accept dwell in their own inner home; through the Guru’s teaching they praise the True One and find the Lord, the treasure of virtues; those dyed in the Word are pure, and the heart where the Lord dwells is lit. The rahao: my mind, meditate on the pure Lord; those with it written on their forehead from the beginning stay lovingly attuned through the Guru. Stanza 2: saints, look with grace: the Lord is near and fills everything; those who recognise this through the Guru see Him ever present; He dwells in the minds of the virtuous and seems far from those without virtue; the self-willed grieve without the Name. Stanza 3: those who heard and accepted the Guru’s Word meditate on the Lord; steeped in devotion day and night, mind and body become pure; the false colour of safflower fades and leaves one weeping, while the one lit within by the Name is steady forever. Stanza 4: having received this precious life, if one does not remember the Name with love, once the foot slips there is no staying and no place ahead; that moment does not return and one leaves regretting; those blessed with grace are saved. Stanza 5: everyone acts by watching others, but the self-willed do not understand; the Guru-facing whose hearts are pure have their service accepted; they sing and read the Lord’s virtues daily; Nanak, their speech is true, attuned to the Name.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=27",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=28",
+  "https://www.gurugranthdarpan.net/0027.html",
+  "https://www.gurugranthdarpan.net/0028.html"
+ ],
+ "insights": [
+  {
+   "id": "3HE.1",
+   "insight": "The safflower’s bright colour fades and leaves grief; the light of the Name within is steady forever. A borrowed or surface colour does not last.",
+   "evidence": [
+    "sg.27.0C6W",
+    "sg.27.2RMP"
+   ],
+   "misunderstanding": "Something bright at first will stay just as strong.",
+   "change": "Look for a practice that holds when the first glow fades.",
+   "lesson": "siree.37"
+  },
+  {
+   "id": "3HE.2",
+   "insight": "“Dekhaa dekhee”: acting by watching others yields no understanding; only a heart purified through the Guru offers accepted service.",
+   "evidence": [
+    "sg.28.XB6V",
+    "sg.28.P5EM"
+   ],
+   "misunderstanding": "Copying devout people’s outward habits makes one devout.",
+   "change": "Ask what one has actually heard and accepted, rather than copying.",
+   "lesson": "siree.37"
+  },
+  {
+   "id": "3HE.3",
+   "insight": "Those who hear and accept the Word dwell in their own home and become steady; hearing must become acceptance.",
+   "evidence": [
+    "sg.27.CBFX",
+    "sg.27.44S9",
+    "sg.27.XSAU",
+    "sg.27.HH3B",
+    "sg.27.42BJ",
+    "sg.27.AQB8"
+   ],
+   "misunderstanding": "Hearing alone is enough.",
+   "change": "Let one teaching be accepted inwardly, not just heard.",
+   "lesson": "siree.37"
+  },
+  {
+   "id": "3HE.4",
+   "insight": "The Lord is near and everywhere; virtue brings closeness and its absence a sense of distance.",
+   "evidence": [
+    "sg.27.DF47",
+    "sg.27.EX7K",
+    "sg.27.LC49",
+    "sg.27.D698"
+   ],
+   "misunderstanding": "The One is far away.",
+   "change": "Look closely at what is near.",
+   "lesson": "siree.37"
+  },
+  {
+   "id": "3HE.5",
+   "insight": "Precious life can slip by; the lost moment does not return; grace saves through loving attention.",
+   "evidence": [
+    "sg.28.5Y9G",
+    "sg.28.KBBG",
+    "sg.28.QT07",
+    "sg.28.Z68G"
+   ],
+   "misunderstanding": "This is a fear tactic about death or punishment.",
+   "change": "Use the present moment rather than waiting for a better one.",
+   "lesson": "siree.37"
+  },
+  {
+   "id": "3HE.6",
+   "insight": "Rahao: meditate on the pure Lord; those with destiny stay attuned through the Guru.",
+   "evidence": [
+    "sg.27.J9VE",
+    "sg.27.R9WH"
+   ],
+   "misunderstanding": "Destiny decides everything, so effort is pointless.",
+   "change": "Keep meditating without worrying about whether one is “chosen”.",
+   "lesson": "siree.37"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.27.18XF",
+   "to": "sg.27.18XF",
+   "role": "heading",
+   "lesson": "siree.37",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.27.CBFX",
+   "to": "sg.27.HH3B",
+   "role": "support",
+   "lesson": "siree.37",
+   "why": "Hearing and accepting leads to the inner home; the heart lit by the Lord."
+  },
+  {
+   "from": "sg.27.J9VE",
+   "to": "sg.27.R9WH",
+   "role": "support",
+   "lesson": "siree.37",
+   "why": "Rahao: meditate on the pure Lord; the destined stay attuned (glossed against fatalism)."
+  },
+  {
+   "from": "sg.27.DF47",
+   "to": "sg.27.D698",
+   "role": "support",
+   "lesson": "siree.37",
+   "why": "The Lord near and everywhere; virtue and closeness; the self-willed grieve."
+  },
+  {
+   "from": "sg.27.42BJ",
+   "to": "sg.27.2RMP",
+   "role": "focus",
+   "lesson": "siree.37",
+   "why": "Hearing and accepting the Word, purifying devotion, the safflower colour that fades and the Name’s steady light."
+  },
+  {
+   "from": "sg.28.5Y9G",
+   "to": "sg.28.Z68G",
+   "role": "support",
+   "lesson": "siree.37",
+   "why": "Precious life, the slipping foot and the moment that does not return; grace saves."
+  },
+  {
+   "from": "sg.28.XB6V",
+   "to": "sg.28.P5EM",
+   "role": "focus",
+   "lesson": "siree.37",
+   "why": "“Everyone acts by watching others” set against the purified heart whose service is accepted."
+  },
+  {
+   "from": "sg.28.BQ50",
+   "to": "sg.28.0DBB",
+   "role": "support",
+   "lesson": "siree.37",
+   "why": "Daily singing and reading of virtues; true speech attuned to the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.37",
+   "origins": [
+    "siree.37"
+   ],
+   "focus": [
+    [
+     "sg.27.42BJ",
+     "sg.27.AQB8",
+     "sg.27.0C6W",
+     "sg.27.2RMP"
+    ],
+    [
+     "sg.28.XB6V",
+     "sg.28.P5EM"
+    ]
+   ],
+   "teaching": "It asks a person to notice when their devotion is borrowed colour, copied by watching others, and to seek instead the Word heard and accepted within, whose light stays steady when the safflower dye fades.",
+   "tension": "We copy the visible habits of people who seem spiritual, feel a bright glow, and are left flat when it fades.",
+   "seeds": {
+    "child": "Girl, 9. At the Gurpurab kirtan you copy the older girls who sway with their eyes closed because it looks holy. On the way home your friend asks what the shabad was about, and you have no idea. [Decision · notice: what she actually heard, and what to listen for next time]",
+    "teen": "Boy, 15. A “5 a.m. spiritual glow-up” trend is everywhere and you copied it for a week: cold shower, nitnem, a photo of the sunrise. Today the alarm goes and you feel nothing at all. [Decision · interpret: what the fading means, and what to keep]",
+    "young": "Woman, 26. Your friends came back from a retreat glowing, so you booked the same one. On day three you feel nothing and are tempted to post the same glowing words anyway. [Decision · stop: performing a borrowed experience]",
+    "adult": "Man, 47. After a friend’s dramatic renewal of faith you adopted his entire nitnem list overnight. Three weeks in you resent it and are about to drop the lot. [Decision · prioritise: one practice that is truly his own to keep]"
+   },
+   "avoid": "Do not mock people who sway, wake early or attend retreats; the point is copying without hearing and accepting. Do not shame learners whose feeling fades; the shabad points to the Name’s steadiness, not to constant emotion. “Dhur masatak likhiaa” and the slipping foot are not fatalism or threats. The safflower image is about lasting versus fading colour, not a comment on dress.",
+   "distinctFrom": "NHE critiques the adornments of devotion; 3HE critiques borrowed devotion copied from others and contrasts the safflower’s fading colour with steady inner light. TBP is about changing place; 3HE about imitating people. 2C9’s brief season of youth is about time; 3HE is about the source of devotion."
+  }
+ ]
+}

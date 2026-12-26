@@ -1,0 +1,120 @@
+{
+ "group": "group.GKL",
+ "read": "Guru Nanak Dev Ji, in Siree Raag Ghar 4, asks what pride a created being can take: the gifts are in the Giver’s hands, given or withheld as He pleases; what can the creature’s demand achieve? The rahao: the One is True and loves truth; the blind one is unripe, wholly unripe. Stanza 2: His are the trees and plants arrayed; as each one’s nature, so its name; love flowers and fruit comes as is written; we ourselves sow and we ourselves eat. Stanza 3: the wall is unbaked and the mason within is unskilled; intellect without virtue is like unsalted, insipid food; Nanak, the One alone makes things right; without the Name there is no approval.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=25",
+  "https://www.gurugranthdarpan.net/0025.html"
+ ],
+ "insights": [
+  {
+   "id": "GKL.1",
+   "insight": "What pride can a creature claim? Gifts are in the Giver’s hands; demanding them as owed changes nothing.",
+   "evidence": [
+    "sg.25.XRC2",
+    "sg.25.PU87",
+    "sg.25.2G5L",
+    "sg.25.LLVZ"
+   ],
+   "misunderstanding": "Declaring that something is due makes the Giver grant it.",
+   "change": "Replace entitlement with gratitude and asking.",
+   "lesson": "siree.32"
+  },
+  {
+   "id": "GKL.2",
+   "insight": "Rahao: the True One loves truth; without insight we are unripe, wholly unripe.",
+   "evidence": [
+    "sg.25.UCLA",
+    "sg.25.1CC3"
+   ],
+   "misunderstanding": "Being unripe is a permanent verdict.",
+   "change": "Admit one’s own unripeness without despair.",
+   "lesson": "siree.32"
+  },
+  {
+   "id": "GKL.3",
+   "insight": "We sow and we ourselves eat: responsibility for what we cultivate, with love as the flower.",
+   "evidence": [
+    "sg.25.72AM",
+    "sg.25.SDN5",
+    "sg.25.F3LG",
+    "sg.25.16ZT"
+   ],
+   "misunderstanding": "The sowing image explains why other people suffer.",
+   "change": "Apply “we eat what we sow” to oneself, never as a verdict on others’ misfortune.",
+   "lesson": "siree.32"
+  },
+  {
+   "id": "GKL.4",
+   "insight": "A fragile wall with an unskilled mason, wisdom without virtue like unsalted food: only the One sets things right, and without the Name there is no approval.",
+   "evidence": [
+    "sg.25.KQBY",
+    "sg.25.0Q9T",
+    "sg.25.UADG",
+    "sg.25.4M8U"
+   ],
+   "misunderstanding": "We can fix ourselves entirely alone.",
+   "change": "Work on oneself while looking to the One to set it right.",
+   "lesson": "siree.32"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.25.28KL",
+   "to": "sg.25.28KL",
+   "role": "heading",
+   "lesson": "siree.32",
+   "why": "Siree Raag Mahalla 1 Ghar 4 heading naming Guru Nanak Dev Ji."
+  },
+  {
+   "from": "sg.25.XRC2",
+   "to": "sg.25.1CC3",
+   "role": "focus",
+   "lesson": "siree.32",
+   "why": "The creature’s pride and demands set against the Giver’s hand, and the rahao: the True One loves truth; the blind are unripe."
+  },
+  {
+   "from": "sg.25.72AM",
+   "to": "sg.25.16ZT",
+   "role": "support",
+   "lesson": "siree.32",
+   "why": "Trees named by their nature, love as flower, fruit as written; we sow and we eat."
+  },
+  {
+   "from": "sg.25.KQBY",
+   "to": "sg.25.4M8U",
+   "role": "support",
+   "lesson": "siree.32",
+   "why": "Unbaked wall, unskilled mason, unsalted wisdom; only the One sets it right through the Name."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.32",
+   "origins": [
+    "siree.32",
+    "siree.32.fruit"
+   ],
+   "focus": [
+    [
+     "sg.25.XRC2",
+     "sg.25.PU87",
+     "sg.25.2G5L",
+     "sg.25.LLVZ",
+     "sg.25.UCLA",
+     "sg.25.1CC3"
+    ]
+   ],
+   "teaching": "It asks a person to drop the pride that treats gifts as owed, to own what they themselves have sown, and to admit their unripeness while looking to the One to set things right.",
+   "tension": "We keep an inner account of what we deserve and feel cheated when the gift goes elsewhere.",
+   "seeds": {
+    "child": "Boy, 8. You were good all year, so you decided you deserve the big Lego set for your birthday. You open a smaller present and feel a sulk coming. [Decision · let go: the sulk]",
+    "teen": "Girl, 16. You have helped at the gurdwara youth programme for three years and expected to give the Vaisakhi speech. A newer kid has been chosen. [Decision · interpret: what the choice says about her]",
+    "young": "Man, 26. You are sure you are owed a promotion after two years. In your review your manager says you have coasted, and you are drafting an angry reply. [Decision · stop: the angry reply]",
+    "adult": "Woman, 55. After years of seva, your business is failing. You catch yourself thinking Waheguru owes you, and you are tempted to stop the seva in protest. [Decision · interpret: whether Waheguru owes her; stop or continue seva]"
+   },
+   "avoid": "Never use “aap beej aape hee khaae” to explain or judge other people’s suffering (the old misconception) or to blame victims. “Fal likhiaa” is not fatalism. Do not say people are worthless or permanently unripe. The Giver’s freedom is not arbitrary cruelty.",
+   "distinctFrom": "AD1 drops bargaining for belonging; GKL drops entitlement and owns what one sows. 4ZR and 412 address allure and fame; GKL addresses the sense of being owed. VYY and MHK use farming for patient tending; GKL’s sowing is about responsibility without entitlement."
+  }
+ ]
+}

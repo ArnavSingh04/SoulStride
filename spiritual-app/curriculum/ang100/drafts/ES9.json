@@ -1,0 +1,150 @@
+{
+ "group": "group.ES9",
+ "read": "Guru Amardas Ji begins with a question: whom shall I serve, what shall I chant? I will go and ask the True Guru; accept the True Guru’s will and remove self from within; such service makes the Name dwell in the mind; through the Name peace is found, adorned by the true Word. The rahao: my mind, stay awake night and day and remember the Lord; protect your crop, or the cranes will descend on the field (one reading: old age and death). Stanza 2: the mind’s desires are fulfilled as the Word fills it; devotion in reverence and love, day and night, sees the Lord ever present; dyed in the true Word, doubt leaves the body; the pure, fathomless Master is found. Stanza 3: those who stay awake are saved; those asleep are robbed; not recognising the true Word, life passes like a dream; like a guest in a deserted house, one leaves as one came; the self-willed life is wasted; what face will one show? Stanza 4: everything is He Himself, but in ego this cannot be said; through the Guru’s Word He is recognised and ego’s pain is removed; I fall at the feet of those who serve their True Guru; Nanak, I am a sacrifice to those found true at the true door.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=34",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=35",
+  "https://www.gurugranthdarpan.net/0034.html",
+  "https://www.gurugranthdarpan.net/0035.html"
+ ],
+ "insights": [
+  {
+   "id": "ES9.1",
+   "insight": "Rahao: stay awake and guard the crop growing in you, because the cranes will descend on the field; vigilance protects what has been sown.",
+   "evidence": [
+    "sg.34.P5MP",
+    "sg.34.2A6C"
+   ],
+   "misunderstanding": "Staying awake in the shabad is a rule about sleep.",
+   "change": "Notice what is nibbling away at one’s practice and guard it.",
+   "lesson": "siree.54"
+  },
+  {
+   "id": "ES9.2",
+   "insight": "Those awake are saved, sleepers are robbed; life passes like a dream, and one leaves like a guest from a deserted house, as empty as one came.",
+   "evidence": [
+    "sg.34.T7R4",
+    "sg.34.76VD",
+    "sg.34.L0PA",
+    "sg.35.VJYE"
+   ],
+   "misunderstanding": "This is meant to frighten.",
+   "change": "Treat the present as the harvest time to protect.",
+   "lesson": "siree.54"
+  },
+  {
+   "id": "ES9.3",
+   "insight": "“Whom shall I serve, what shall I chant? I will ask the Guru”: accepting the Guru’s will is the service that makes the Name dwell.",
+   "evidence": [
+    "sg.34.ZBB6",
+    "sg.34.HCY0",
+    "sg.34.H8VN",
+    "sg.34.F8MB"
+   ],
+   "misunderstanding": "One should design one’s own spiritual path from scratch.",
+   "change": "Ask the Guru’s Word what to do, and accept it.",
+   "lesson": "siree.54"
+  },
+  {
+   "id": "ES9.4",
+   "insight": "Devotion in reverence and love sees the Lord ever present; doubt leaves.",
+   "evidence": [
+    "sg.34.GXZQ",
+    "sg.34.PYCT",
+    "sg.34.HA3M",
+    "sg.34.0DNM"
+   ],
+   "misunderstanding": "Devotion is only fear.",
+   "change": "Join reverence with love.",
+   "lesson": "siree.54"
+  },
+  {
+   "id": "ES9.5",
+   "insight": "The One is everything, but ego cannot say it; through the Word He is recognised.",
+   "evidence": [
+    "sg.35.MG2R",
+    "sg.35.P75L",
+    "sg.35.SZ9Y",
+    "sg.35.5RQN"
+   ],
+   "misunderstanding": "Saying “all is One” is enough.",
+   "change": "Let recognition come through the Word, not slogans.",
+   "lesson": "siree.54"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.34.55BM",
+   "to": "sg.34.55BM",
+   "role": "heading",
+   "lesson": "siree.54",
+   "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji."
+  },
+  {
+   "from": "sg.34.ZBB6",
+   "to": "sg.34.F8MB",
+   "role": "support",
+   "lesson": "siree.54",
+   "why": "Whom to serve, what to chant: ask the Guru, accept the Guru’s will."
+  },
+  {
+   "from": "sg.34.P5MP",
+   "to": "sg.34.2A6C",
+   "role": "focus",
+   "lesson": "siree.54",
+   "why": "Rahao: stay awake, remember the Lord, guard the crop before the cranes descend."
+  },
+  {
+   "from": "sg.34.GXZQ",
+   "to": "sg.34.0DNM",
+   "role": "support",
+   "lesson": "siree.54",
+   "why": "Desires fulfilled in the Word; devotion in reverence and love; doubt gone."
+  },
+  {
+   "from": "sg.34.T7R4",
+   "to": "sg.35.VJYE",
+   "role": "focus",
+   "lesson": "siree.54",
+   "why": "The awake saved and sleepers robbed; life like a dream; the guest leaving a deserted house as he came."
+  },
+  {
+   "from": "sg.35.MG2R",
+   "to": "sg.35.5RQN",
+   "role": "support",
+   "lesson": "siree.54",
+   "why": "The One is everything yet ego cannot say it; recognition through the Word; honour to the true."
+  }
+ ],
+ "gaps": [],
+ "proposals": [
+  {
+   "id": "siree.54",
+   "origins": [
+    "siree.54"
+   ],
+   "focus": [
+    [
+     "sg.34.P5MP",
+     "sg.34.2A6C"
+    ],
+    [
+     "sg.34.T7R4",
+     "sg.34.76VD",
+     "sg.34.L0PA",
+     "sg.35.VJYE"
+    ]
+   ],
+   "teaching": "It asks a person to stay awake and guard what is growing in them, a practice or a turning towards the One, before the cranes of distraction and passing time descend on the field and the dream of life slips by.",
+   "tension": "Something good has started to grow in us, and we sleep while ordinary pressures quietly eat it.",
+   "seeds": {
+    "child": "Boy, 8. You grew sunflower seedlings on the balcony for a school project. Every afternoon you spend on the tablet, the pigeons peck a few more of them. [Decision · act: how to guard them]",
+    "teen": "Girl, 16. Since camp you have kept a short daily practice, but exam season and late-night scrolling are eating it; you have now skipped three days. [Decision · notice: what is nibbling her practice, and guard one time]",
+    "young": "Man, 27. Your new habit of evening sangat is being eaten by “just one more” work task, and your manager now expects you online at 8 p.m. [Decision · prioritise: guarding Thursday evenings]",
+    "adult": "Woman, 58. You planned to deepen your practice as retirement neared, but every week fills with other people’s errands and the years feel like birds landing on a field. [Decision · let go: one errand to protect the field]"
+   },
+   "avoid": "“Jaag” is spiritual wakefulness, not a rule about sleep (the old misconception). The cranes as old age or death is one reading; present it lightly, without fear. Do not shame people for being tired or busy. “Kiaa muhu desee” is a searching question, not a threat. 2C9 also uses sleeping and robbery; keep ES9 on guarding a crop already sown.",
+   "distinctFrom": "2C9 is about the brief season of youth and being robbed while asleep at home; ES9 is about guarding a crop already growing. YW5 (next) also uses farming but for devotion that does not wait for the right time. 36H says now is the time; ES9 says protect what has begun."
+  }
+ ]
+}
