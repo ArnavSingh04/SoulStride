@@ -68,6 +68,18 @@ export function checkUnit(u:Unit,file=''){
       if(!v[k]?.trim()||!script[v.locale].test(v[k]))issues.push(`${where}${v.locale}.${v.stage} ${k} needs words in its own script`);
     for(const q of [...v.exercises,v.recall])positions.push(q.options.findIndex(o=>o.id===q.correctId));
   }
+  // scripts/teaching-review.cjs fails any sentence over twice the stage's soft length.
+  const soft={child:22,teen:26,young:30,adult:30};
+  const count=(s:string)=>s.trim().split(/\s+/u).filter(w=>/[\p{L}\p{N}]/u.test(w)).length;
+  for(const v of views){
+    const prose=[v.title,v.scene,v.explanation,v.goal,v.reflection,v.misconception,
+      ...(v.pause?[v.pause.prompt,...v.pause.choices.flatMap(c=>[c.text,c.response])]:[]),
+      ...[...v.exercises,v.recall].flatMap(q=>[q.prompt,q.situation??'',...q.options.flatMap(o=>[o.text,o.feedback])])];
+    for(const text of prose)for(const sentence of text.split(/[.!?।॥…]+/u)){
+      const n=count(sentence);
+      if(n>2*soft[v.stage])issues.push(`${where}${v.locale}.${v.stage} sentence of ${n} words (limit ${2*soft[v.stage]}): ${sentence.trim().slice(0,60)}…`);
+    }
+  }
   for(const n of new Set(positions))if(positions.length>=12&&positions.filter(i=>i===n).length/positions.length>0.85)
     issues.push(where+'key sits at authored option '+(n+1)+' in over 85% of items; vary the order of + and - rows (all three languages alike)');
   // Authoring diagnostics, not gates. Inspect each before release.
