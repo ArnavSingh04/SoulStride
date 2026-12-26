@@ -116,6 +116,14 @@ async function run(){
       validateBlock(await object(prior.chunks[lessonKey(before[0],legacy)]),
         prior.catalog.filter(e=>e.batch===batch),legacy);
       console.log('2.8 access, continuity and 108 deferred Siree entries passed');
+    }else if(m.previous==='2.9.0'){
+      // The Ang 100 successor continues the published 2.9.0 edition.
+      const prior=validateManifest(await object({
+        sha256:'5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a',bytes:327544
+      }));
+      a.equal(prior.version,m.previous);
+      validateManifest(m,prior);
+      console.log('Successor',m.version,'continues 2.9.0 with',m.catalog.length,'lessons');
     }else if(m.version!==classic.version)validateManifest(m,classic);
     for(const ang of [1,709,1429])validateAngs(await object(m.chunks[angKey(ang)]),ang);
     for(const [batch,locale,stage] of [[0,'en','young'],[1,'hi','teen'],[m.catalog.at(-1)!.batch,'pa','adult']] as const){
