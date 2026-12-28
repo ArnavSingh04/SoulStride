@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "baseline": {
     "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
     "branch": "codex/soulstride-next-20261214",
@@ -173,9 +173,12 @@
       "commit": "a0041c2"
     },
     "edition": {
-      "version": "2.10.0",
-      "pointer": "existing teaching channel",
-      "proof": "tests/preview120.test.ts"
+      "next": "2.11.0",
+      "previous": "2.10.0",
+      "published": [
+        "2.10.0 813e8acb…"
+      ],
+      "chaining": "441d316"
     },
     "remaining": {
       "jobs": 183,
@@ -210,7 +213,7 @@
     "play": "checklist bb32062"
   },
   "lastSuccessfulCommand": "git push origin claude/ang100-lessons (2bb5a7f); Workflow V1 launched",
-  "next": "Merge edition chaining (2.11.0); continue N3 then R4/N4 in source order; build family 124 with QA fixes; publish private installer.",
+  "next": "Commit N3 when done; continue R4/N4; build 124 when memory allows; cut 2.11.0 per RELEASE.md after next batches.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -231,7 +234,8 @@
       "commit": "6ba66bf",
       "installed": false,
       "qa": "done: evidence/ang100/android/README.md (205d1ba)",
-      "nextBuild": ">=124 (LAB 122, 123 used)"
+      "nextBuild": ">=124 (LAB 122, 123 used)",
+      "build124": "held: killed for low memory; rebuild from 0ae5763+ when RAM allows"
     },
     "staging": {
       "alias": 38,
