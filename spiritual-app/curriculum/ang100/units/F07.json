@@ -1,0 +1,42 @@
+{
+  "group": "group.F07",
+  "read": "Opening of the Siree Raag Vaar (Ang 83). After the Mool invocation, the heading names the Vaar as Mahalla 4 'with saloks': its pauris are by Guru Ram Das Ji, and saloks by other Gurus stand beside them (Prof. Sahib Singh notes the saloks were likely set there later, probably by Guru Arjan Dev Ji). This first salok is headed Mahalla 3 and is by Guru Amar Das Ji. Among the raags Siree Raag is supreme, if through it one holds love for the True One (je sach dhare piaar); then the True Lord dwells in the mind for ever and understanding becomes steady and boundless. Reflecting on the Guru's Shabad, one finds the priceless jewel; tongue, mind and body become true. Nanak: serving the True Guru (following the Guru's guidance), one deals in truth for ever (sadaa sach vaapaar). The praise of the raag is real and conditional: its excellence rests on the love of Truth it carries. It is followed by a second salok of Guru Amar Das Ji (group.WRL) and then pauri 1 of Guru Ram Das Ji (group.UP0).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+    "https://www.gurugranthdarpan.net/0083.html"
+  ],
+  "insights": [
+    {
+      "id": "F07.1",
+      "insight": "Siree Raag is praised as the best of raags 'if' through it one holds love for the True One. A fine, rightly honoured form is at its best when it carries love of Truth; neither its rank nor its polish makes the offering true by itself, and the form is not dismissed either.",
+      "evidence": ["sg.83.LX2V", "sg.83.NQRG"],
+      "misunderstanding": "Either that the salok ranks raags as musical prestige (so the correct raag makes singing worthy by itself and others can be ranked by it), or that form and craft don't matter and only feeling counts.",
+      "change": "A person keeps their craft and measure, asks what it carries, and stops using it either as a ladder over others or as something to hide.",
+      "lesson": "siree.F07"
+    },
+    {
+      "id": "F07.2",
+      "insight": "When the True One dwells in the mind, understanding becomes steady (nihchal mat): not tossed by scores, applause, comments or the offering box.",
+      "evidence": ["sg.83.NQRG"],
+      "misunderstanding": "That steadiness comes from controlling the audience, perfecting the performance or shielding oneself from praise and criticism.",
+      "change": "A person notices when attention swings with a judge's pen, a comment count or the golak, and returns to what the work is for.",
+      "lesson": "siree.F07"
+    },
+    {
+      "id": "F07.3",
+      "insight": "Reflection on the Guru's Word yields the priceless jewel and makes tongue, mind and body true; serving the True Guru turns a whole life, livelihood included, into a trade (vaapaar) in truth.",
+      "evidence": ["sg.83.RBWA", "sg.83.K7VG", "sg.83.3DFK"],
+      "misunderstanding": "That truthfulness is only not lying in speech, or that earning a living from sacred work must corrupt it.",
+      "change": "A person lines up words, thought and conduct, and lets their paid or praised work deal in truth.",
+      "lesson": "siree.F07"
+    }
+  ],
+  "lines": [
+    {"from": "sg.83.4RJC", "to": "sg.83.4RJC", "role": "heading", "lesson": "siree.F07", "why": "Mool invocation opening the Vaar."},
+    {"from": "sg.83.5ZVU", "to": "sg.83.9YL8", "role": "heading", "lesson": "siree.F07", "why": "Vaar heading (Mahalla 4, with saloks) and the salok heading (Mahalla 3); every read names Guru Ram Das Ji's pauris and Guru Amar Das Ji's salok."},
+    {"from": "sg.83.LX2V", "to": "sg.83.NQRG", "role": "focus", "lesson": "siree.F07", "why": "First excerpt: the conditional praise of Siree Raag ('je') and the steady, boundless understanding of the mind where the True One dwells (F07.1, F07.2)."},
+    {"from": "sg.83.RBWA", "to": "sg.83.RBWA", "role": "support", "lesson": "siree.F07", "why": "The priceless jewel found by reflecting on the Guru's Shabad: taught in every read and in the 'learn what the line means' moves (child, teen)."},
+    {"from": "sg.83.K7VG", "to": "sg.83.3DFK", "role": "focus", "lesson": "siree.F07", "why": "Second excerpt: tongue, mind and body true, and the trade in truth; carries the recalls (pledge, statement, tribute) and the adult ragi's livelihood (F07.3)."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,32 @@
+{
+  "group": "group.H54",
+  "read": "Pauri 4 of the Vaar in Siree Raag (Mahalla 4), by Guru Ram Das Ji, Ang 84, closing number 4. It follows salok MEU, in which Guru Nanak Dev Ji, using the vocabulary of the mosque, says that debating the sharia without understanding carries no one across, asks that faith be the prostration and the mind's mastery the aim, and ends that wherever he looks the One is present; and salok FVL, in which Guru Amar Das Ji says the Guru's company is not reached by nearness or distance but when the mind stays present. The pauri then widens the view to the whole cosmos: the seven continents (deep), seven seas, nine regions (nav khandd), four Vedas and eighteen Puranas. Hari, You pervade (varatadaa) all of them, and You are dear to all (Darpan: ਸਭ ਨੂੰ ਪਿਆਰਾ ਲੱਗਦਾ ਹੈਂ; one reading: all are dear to You). All beings and creatures meditate on You, Hari, holder of the bow (saarag paan). I am a sacrifice to the Gurmukhs who worship Hari. You Yourself pervade all, staging Your wondrous play (choj viddaanaa). There is no rahao; the pauri moves from geography and scripture, to all creatures, to the Gurmukhs, and ends in wonder. The next pauri (VW2) turns inward: the One within and without knows everything done.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+    "https://www.gurugranthdarpan.net/0084.html"
+  ],
+  "insights": [
+    {
+      "id": "H54.1",
+      "insight": "No continent, sea, region or scripture is empty of Hari; the One is dear to all and every creature remembers Him. An unfamiliar place, language or people can therefore be met expecting the One to be there already.",
+      "evidence": ["sg.84.1CZC", "sg.84.853C", "sg.84.28P3"],
+      "misunderstanding": "That Waheguru belongs to one's own place, people or language, so the unfamiliar is empty or threatening; or the opposite flattening, that because the One is everywhere every scripture is the Guru and one's own path no longer matters.",
+      "change": "A person keeps their own remembrance in a new land, among other faiths or in another language, and meets what is unfamiliar expecting the One rather than suspecting it.",
+      "lesson": "siree.H54"
+    },
+    {
+      "id": "H54.2",
+      "insight": "Guru Ram Das Ji gives himself to the Gurmukhs who worship Hari, and ends in wonder at the One's own play in all of it. The pauri's breadth is held together with reverence for those who remember through the Guru.",
+      "evidence": ["sg.84.HFC8", "sg.84.GS05"],
+      "misunderstanding": "Hero-worship of impressive individuals, or treating wonder at the One's play as sightseeing among other people's devotions.",
+      "change": "Honour those who remember Hari through the Guru, including those who open the Guru's word to others; let wonder replace both suspicion and spectacle.",
+      "lesson": "siree.H54"
+    }
+  ],
+  "lines": [
+    {"from": "sg.84.XFU5", "to": "sg.84.XFU5", "role": "heading", "lesson": "siree.H54", "why": "'Paurree' heading for Guru Ram Das Ji's fourth pauri of the Vaar."},
+    {"from": "sg.84.1CZC", "to": "sg.84.28P3", "role": "focus", "lesson": "siree.H54", "why": "Continents, seas, regions, Vedas and Puranas all pervaded by Hari, dear to all, remembered by every creature (H54.1): the Scottish coast, Fort Kochi, the Indian Ocean and a daughter in New Zealand who prays in English."},
+    {"from": "sg.84.HFC8", "to": "sg.84.GS05", "role": "support", "lesson": "siree.H54", "why": "Sacrifice to the Gurmukhs who worship and wonder at the One's play (H54.2): taught in every read, applied in keeping one's own Japji, paath and Rehras amid the unfamiliar and in backing a granthi who opens the Hukamnama to children, without giving any character a spiritual status."}
+  ],
+  "gaps": []
+}

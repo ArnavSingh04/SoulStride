@@ -1,0 +1,47 @@
+{
+  "group": "group.A18",
+  "read": "Guru Ram Das Ji, Siree Raag ki Vaar (Mahalla 4), Pauri 3, Ang 83 (closing number 3). The pauri follows two saloks on the same Ang: Guru Nanak Dev Ji's (group.VEE), that pride in caste and name is empty, all beings live under one shade, and calling oneself good proves nothing until honour is credited in the reckoning; and Guru Angad Dev Ji's (group.09B), that one goes before the Beloved with the self laid down and that life lived turned away from that love is worthless. The pauri addresses the Creator: You Yourself fashioned the earth and set the sun and moon as its two lamps; You built fourteen market-stalls (the worlds, in Darpan's gloss the realms of creation) where trade is carried on. To some Hari gives the profit: to those who become Gurmukh. Death's grip (jamkaal) does not take hold of those who drink the true nectar. They themselves are released along with their families, and following them the whole world is released. There is no rahao; the pauri moves from the Creator's lit marketplace, to the profit given to the Gurmukh, to the nectar that frees, and ends on release spreading outward from one person to family and world. The next salok (group.MEU, Guru Nanak Dev Ji) turns to the One who made nature and dwells in it.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+    "https://www.gurugranthdarpan.net/0083.html"
+  ],
+  "insights": [
+    {
+      "id": "A18.1",
+      "insight": "The world is the Creator's lamp-lit marketplace, built for trade; the pauri does not condemn the trading. The profit that matters is given by Hari, and it is given to those who become Gurmukh.",
+      "evidence": ["sg.83.AQYR", "sg.83.8WJC", "sg.83.6JPH"],
+      "misunderstanding": "That worldly trade, work and earning are condemned, or that the profit means material gain or a result one can produce and show.",
+      "change": "Ask what the day's trading is for, and treat the real profit as Hari's gift rather than a return to count or a result to prove to others.",
+      "lesson": "siree.A18"
+    },
+    {
+      "id": "A18.2",
+      "insight": "Death's grip does not take hold of those who drink the true nectar, and their release is not solitary: they are freed with their families, and following them the whole world is freed. In one reading, others are carried along by walking the way such people walk, so turning to the Guru is never a purely private matter.",
+      "evidence": ["sg.83.9329", "sg.83.9UX3"],
+      "misunderstanding": "That inner life is sealed off and touches no one, or the opposite: that a relative's devotion guarantees another's salvation, or that drinking the nectar prevents bodily death.",
+      "change": "See that what I turn to in ordinary days reaches the people near me, and let them come along at their own pace without hiding it, pushing it or taking charge of it.",
+      "lesson": "siree.A18"
+    },
+    {
+      "id": "A18.3",
+      "insight": "Read after the preceding salok (calling oneself good proves nothing) and the pauri's own 'Hari gives', the spreading release is not a badge or an achievement. Those who follow are not the follower-count of the one they follow, and their way to the Guru is not that person's to carry.",
+      "evidence": ["sg.83.6JPH", "sg.83.9UX3"],
+      "misunderstanding": "That if others follow me I have earned credit, or that I am now responsible for keeping them on the path.",
+      "change": "Be glad when what I live reaches someone, without boasting, counting, managing or promising to carry them.",
+      "lesson": "siree.A18"
+    }
+  ],
+  "lines": [
+    {"from": "sg.83.BL5A", "to": "sg.83.BL5A", "role": "heading", "lesson": "siree.A18",
+     "why": "'Paurree' heading for Pauri 3 of the Siree Raag Vaar by Guru Ram Das Ji, whom every read field names; it marks the turn from the saloks of Guru Nanak Dev Ji and Guru Angad Dev Ji, which the reads place as context."},
+    {"from": "sg.83.AQYR", "to": "sg.83.8WJC", "role": "support", "lesson": "siree.A18",
+     "why": "The earth with sun and moon as two lamps and the fourteen market-stalls frame the pauri (A18.1). Given in every read as the Creator's own marketplace, and carried in the young adult's Sunday dal, where Fergus asks a market question ('nobody pays you back') and the 'favour' rival turns the dal into a deal."},
+    {"from": "sg.83.6JPH", "to": "sg.83.6JPH", "role": "focus", "lesson": "siree.A18",
+     "why": "Hari gives the profit to those who become Gurmukh (A18.1, A18.3). Opens the excerpt; taught in feedback that the profit is Hari's to give: the child's 'boast', the teen's 'promise', the young adult's stairwell 'lost', the adult's 'wrong' and 'room'."},
+    {"from": "sg.83.9329", "to": "sg.83.9329", "role": "focus", "lesson": "siree.A18",
+     "why": "Death's grip does not take hold of those who drink the true nectar (A18.2). Taught as death's grip and fear, without threat; it stands behind the child's thunderstorm recall, where the 'magic' rival treats the Name as a trick and the caution note blocks any promise against bodily death."},
+    {"from": "sg.83.9UX3", "to": "sg.83.9UX3", "role": "focus", "lesson": "siree.A18",
+     "why": "Freed with their families, and following them the whole world is freed (A18.2, A18.3): the pauri's distinctive close and the centre of the lesson. Taught through Marek's family, Prabhnoor and her mother, Harbir's seven o'clock, the dal corridor, and Dilpreet on the stair, with 'one reading' marked in the teen, young adult and adult reads."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,34 @@
+{
+ "group": "group.MEU",
+ "read": "Guru Nanak Dev Ji's salok (headed Salok Mahalla 1) opens the fourth stanza of Siree Raag ki Vaar, after Guru Ram Das Ji's third pauri on the earth, the sun and moon as lamps and the fourteen shops of trade. It speaks in the vocabulary of Muslim devotion (bandaa, sareeat, sijadaa, makhasood, maujood). Having made creation, the One dwells in it; whoever reflects on the time given becomes a true servant (bandaa). Creation is His power and its worth cannot be found; even if it were found, it could not be told. People deliberate over sareeat, religious law, but without understanding how will they cross? Make sidak, steadfast trust, the prostration (sijadaa) and the mind the aim (makhasood); wherever I look, there the One is present. There is no rahao; the salok ends at the numeral 1. Guru Amar Das Ji's salok FVL (the Guru's company is found not by being near or far but when the mind stays present) and Guru Ram Das Ji's pauri H54 (Hari pervading every continent, sea, Veda and Purana) complete the stanza.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0083.html",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "MEU.1",
+   "insight": "Deliberating over religious law without understanding carries no one across. Guru Nanak keeps the prostration and the aim and moves them inward: steady trust is the bowing, and one's own mind is what practice aims at.",
+   "evidence": ["sg.84.VYKL", "sg.84.R590", "sg.84.3J45"],
+   "misunderstanding": "That the salok rejects Islam, sharia, Rehat Maryada, correct recitation or disciplined practice; or, the opposite, that getting the form right and being right about it is what counts.",
+   "change": "A person notices when arguing, policing or worrying over the correct form has replaced bowing, keeps the practice, asks what it is for and brings the attention back to their own mind.",
+   "lesson": "siree.MEU"
+  },
+  {
+   "id": "MEU.2",
+   "insight": "The Creator dwells in creation, whose worth is beyond pricing or telling; reflecting on the time given makes a true servant, and the One is present wherever one looks, not only where the form is done right.",
+   "evidence": ["sg.83.5GWH", "sg.84.GAZ4", "sg.84.4FS0", "sg.84.02GN", "sg.84.WNKQ"],
+   "misunderstanding": "Pantheism that erases the Creator, or reading the last line as nature appreciation alone.",
+   "change": "A woodland lunch, a rented room above a tyre shop or a slurred morning recitation is not outside the One's presence.",
+   "lesson": "siree.MEU"
+  }
+ ],
+ "lines": [
+  {"from": "sg.83.BRWU", "to": "sg.83.BRWU", "role": "heading", "lesson": "siree.MEU", "why": "Salok heading naming Mahalla 1, Guru Nanak Dev Ji; every read names him and places the salok in the Vaar."},
+  {"from": "sg.83.5GWH", "to": "sg.84.02GN", "role": "support", "lesson": "siree.MEU", "why": "Creator dwelling in creation, the true servant who reflects on the time given, worth beyond pricing or telling (MEU.2). Taught in the teen, young and adult reads as the ground for the focus, and behind the woodland and Bergen settings."},
+  {"from": "sg.84.VYKL", "to": "sg.84.WNKQ", "role": "focus", "lesson": "siree.MEU", "why": "Law deliberated without understanding cannot carry across; trust as the prostration and the mind as the aim; the One present wherever one looks (MEU.1, MEU.2). Every stage's decisions turn on these four lines."}
+ ],
+ "gaps": []
+}

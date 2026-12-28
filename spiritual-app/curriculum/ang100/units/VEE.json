@@ -1,0 +1,31 @@
+{
+  "group": "group.VEE",
+  "read": "Siree Raag Vaar (Mahalla 4, with saloks), Ang 83: the first salok before pauri 3, headed Salok Mahalla 1 (Guru Nanak Dev Ji). It follows Guru Ram Das Ji’s pauri 2, in which the One creates all, sets each to its work and pervades every place, and precedes Guru Angad Dev Ji’s salok 09B (go before the Beloved with the self laid down) and Guru Ram Das Ji’s pauri A18 (the earth lit by sun and moon, fourteen shops of trade, the Gurmukh’s profit). Four lines, no rahao. Line 1: caste is fakarr, empty, a hollow boast; name (naau, here renown or reputation, not Naam) is fakarr. Line 2: all beings have one shade. SriGranth renders it as the One Lord giving shade to all; Gurugranth Darpan glosses chhaau as likeness, a single form, so no one is inherently higher. Line 3: if anyone calls himself good. Line 4: Nanak, that is truly (par) known only when honour is credited in the account (pat lekhai paae); Darpan places this at the reckoning in the True Court. The salok ends there, numbered 1.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+    "https://www.gurugranthdarpan.net/0083.html"
+  ],
+  "insights": [
+    {
+      "id": "VEE.1",
+      "insight": "Caste and name or reputation are empty grounds for worth; under one shade (one shelter, or one shared likeness) no one is born above another.",
+      "evidence": ["sg.83.SB5E", "sg.83.SF1P"],
+      "misunderstanding": "That caste pride is only bad manners, so it is fine to rank people by birth or family name as long as one is polite, or to defend someone by pointing to their good family.",
+      "change": "A person stops using birth, family name or borrowed renown as a credential or a ranking, for themselves or for others, and says plainly when someone is being ranked by birth.",
+      "lesson": "siree.VEE"
+    },
+    {
+      "id": "VEE.2",
+      "insight": "Calling oneself good settles nothing; goodness is truly known only when honour is credited in the Lord’s account, which is no one’s to write about themselves or to award to another.",
+      "evidence": ["sg.83.U341", "sg.83.EWPL"],
+      "misunderstanding": "That one should anxiously wait for a verdict, that false modesty is the answer, or that others’ praise or an award is the reckoning.",
+      "change": "A person stops vouching for their own goodness, says what was actually done, and receives praise without building on it.",
+      "lesson": "siree.VEE"
+    }
+  ],
+  "lines": [
+    {"from": "sg.83.ECAW", "to": "sg.83.ECAW", "role": "heading", "lesson": "siree.VEE", "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji); each read names him and places the salok in the Vaar."},
+    {"from": "sg.83.SB5E", "to": "sg.83.EWPL", "role": "focus", "lesson": "siree.VEE", "why": "The whole four-line salok: caste and name are hollow, one shade over all beings, and self-proclaimed goodness known only when honour is credited in the account. Its two halves need each other, so the excerpt keeps all four lines."}
+  ],
+  "gaps": []
+}

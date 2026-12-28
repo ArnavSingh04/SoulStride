@@ -1,0 +1,57 @@
+{
+ "group": "group.VW2",
+ "read": "Pauri 5 of the Siree Raag ki Vaar, by Guru Ram Das Ji (heading 'Paurree'). It follows Guru Amar Das Ji's saloks DN7 and UTJ: why call for pen and inkpot when love written in the heart never breaks, while pen, ink and what they write pass away; what is seen does not go along, so stay attuned to the Truth the True Guru has made firm. Guru Ram Das Ji then addresses Hari directly: You alone are within and without, You know the secret. Whatever is done, Hari knows; O my mind, remember Hari. The one who commits wrong lives in fear, the one who lives by dharma blossoms. You Yourself are true and Your justice is true; why then should one be afraid? It closes: Nanak, those who recognise the True One merge in the Truth (numbered 5). There is no rahao. After the saloks 2A1 and 02W, Pauri 6 (5DN) sings Hari's greatness in justice by dharma and in not listening to the slanderer.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+  "https://www.gurugranthdarpan.net/0084.html"
+ ],
+ "insights": [
+  {
+   "id": "VW2.1",
+   "insight": "The One within and without already knows every deed and secret, and the mind's answer is remembrance. The pauri places fear in the wrongdoing rather than in the One: fear is the shadow that wrongdoing casts, while right living blossoms, so the way out of that fear is to stop and bring the thing into the open, not to control better what is seen.",
+   "evidence": [
+    "sg.84.B3R1",
+    "sg.84.887Q",
+    "sg.84.VD38"
+   ],
+   "misunderstanding": "Turning the pauri into surveillance and threat ('God is watching, be afraid'), or treating the fear as a problem of exposure to be managed by hiding better.",
+   "change": "A person asks what a fear is stuck to, stops what they are doing or hiding, and stops using the One as a threat for themselves or others.",
+   "lesson": "siree.VW2"
+  },
+  {
+   "id": "VW2.2",
+   "insight": "Because the One and the One's justice are true, there is no ground for fear before that knowing; a person who stands in the truth need not manage what others see or think, and recognising the True One, merges in Truth.",
+   "evidence": [
+    "sg.84.XHN4",
+    "sg.84.0NYD"
+   ],
+   "misunderstanding": "That true justice means people will get what they deserve, or be cleared, in this life, or that the truth always comes out on time.",
+   "change": "When misjudged, a person says what happened plainly once and stops building a defence out of fear, without being promised vindication.",
+   "lesson": "siree.VW2"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.84.QM2X",
+   "to": "sg.84.QM2X",
+   "role": "heading",
+   "lesson": "siree.VW2",
+   "why": "'Paurree' heading for Guru Ram Das Ji's Pauri 5; every read names the Guru and places the pauri after Guru Amar Das Ji's saloks."
+  },
+  {
+   "from": "sg.84.B3R1",
+   "to": "sg.84.XHN4",
+   "role": "focus",
+   "lesson": "siree.VW2",
+   "why": "The excerpt: Hari within and without knows the secret and every deed, so the mind remembers Hari (VW2.1); the wrongdoer fears and the one living by dharma blossoms (the child's invented pony, the teen's bought coursework); true One, true justice, why fear (VW2.2: the misjudged nursery assistant, the father who used Waheguru as a threat)."
+  },
+  {
+   "from": "sg.84.0NYD",
+   "to": "sg.84.0NYD",
+   "role": "support",
+   "lesson": "siree.VW2",
+   "why": "The pauri's resolution, closing every read: those who recognise the True One merge in Truth; taught as the end of the movement rather than as a separate application."
+  }
+ ],
+ "gaps": []
+}

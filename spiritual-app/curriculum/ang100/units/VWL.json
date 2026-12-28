@@ -1,0 +1,56 @@
+{
+  "group": "group.VWL",
+  "read": "Guru Ram Das Ji's Vanajaaraa (the travelling trader) in Siree Raag, headed by the short invocation Ik Oankaar, Sat Naam, Gur Prasaad and following Guru Arjan Dev Ji's chhant on the priceless Name (group.H29). Six verses, each with its own two-line pause, address the listener as 'trader friend' (vanajaariaa mitraa). Verse 1: Hari's Name is highest; the One created and sustains every being and pervades every heart; those who fix the mind on Maya leave weeping; the Name is the friend at the end. Pause: I have no one but Hari; in the Guru's sanctuary, by great fortune, He is found. Verse 2: without the saintly company none has found the Name; deeds done in haumai are 'nameless', like a child society refuses a father's name (an image from the society of the day for ego-deeds without a true source); one belongs to the Father's family only when the Guru is pleased and gives grace; the fortunate love Hari day and night; make the praise of Hari your deed. Pause: the mind longs for Hari; the perfect Guru has planted the Name firmly. Verse 3: while youth and breath remain, remember the Name; Hari goes along and releases at the end; those who never remembered leave regretting. Pause: love Hari; through the Shabad one is carried across. Verse 4: Hari Himself creates, gives and takes, leads astray in doubt and gives understanding; rare Gurmukhs' minds are illumined; Nanak's lotus has blossomed. Pause: run to the Guru's shelter, dear soul, and wrongs and pain are removed. Verse 5: the One dwells in every heart; how is He found? By meeting the perfect Guru He comes to dwell in the mind; the Name is my ground and support, my liberation and understanding, my trust (visaahu), my standing and honour (jat pat). Pause: through the Guru's words all is known to come from Hari. Verse 6: those for whom it was written come to the Guru; in the spirit of a servant the Guru reveals the Name; blessed the trade and traders who load the cargo of Hari's capital; Gurmukhs' faces are radiant at the Door; they find the Guru on whom the treasure of virtue is pleased. Final pause: meditate with every breath and mouthful; love wells up in Gurmukhs whose provisions for the road (raharaas) are the Name. The shabad moves from Maya's traders leaving in tears to traders whose cargo goes with them.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=82",
+    "https://www.gurugranthdarpan.net/0081.html",
+    "https://www.gurugranthdarpan.net/0082.html"
+  ],
+  "insights": [
+    {"id": "VWL.1", "insight": "Deeds done in haumai, however pious or impressive, give no true name; belonging to the Father's family is given when the Guru is pleased, and the work that follows is praise.",
+     "evidence": ["sg.82.KFFG", "sg.82.BJK9", "sg.82.5E1F", "sg.82.8UTB", "sg.82.GXS8", "sg.82.TJC7"],
+     "misunderstanding": "Reading the simile as a verdict on people born outside marriage, on sex workers or on anyone's parentage; or concluding that good deeds and visible service are themselves the problem.",
+     "change": "A person notices when a good deed, a correction or a performance is building or repairing a name, and lets it be service or praise instead.", "lesson": "siree.VWL"},
+    {"id": "VWL.2", "insight": "The Name is ground, support, trust, standing and honour (jat pat): what birth, office and reputation were supposed to give is given by the Name, so a lost or missing title does not make a person nobody.",
+     "evidence": ["sg.82.CGER", "sg.82.S2UJ", "sg.82.0F3L", "sg.82.CDSP"],
+     "misunderstanding": "That this is private sentiment that leaves caste and status hierarchies intact, or that it makes careers, qualifications and family names worthless.",
+     "change": "A person stops guarding or inflating their standing, serves where they can be seen, keeps working at their craft and refuses to rank others by title or background.", "lesson": "siree.VWL"},
+    {"id": "VWL.3", "insight": "The One who dwells in every heart is found by meeting the perfect Guru, who plants the Name firmly; the saintly company is where the Name is found.",
+     "evidence": ["sg.82.KFFG", "sg.82.TJC7", "sg.82.9220", "sg.82.J2XF"],
+     "misunderstanding": "That because God is within, no Guru or sangat is needed.",
+     "change": "A person stays in the sangat and the Guru's Word rather than withdrawing when their standing there is questioned.", "lesson": "siree.VWL"},
+    {"id": "VWL.4", "insight": "Hari Himself creates, gives and takes, leads astray in doubt and gives understanding; rare Gurmukhs' minds are illumined.",
+     "evidence": ["sg.82.S98A", "sg.82.C64G", "sg.82.6BM7", "sg.82.MZC8"],
+     "misunderstanding": "That people in doubt are to blame or beyond help.",
+     "change": "Doubt is met with humility and a run to the Guru's shelter.", "lesson": null},
+    {"id": "VWL.5", "insight": "While youth and breath remain, remember the Name; Hari goes along at departure, and forgetting leaves regret.",
+     "evidence": ["sg.82.E3Y6", "sg.82.X1E6", "sg.82.UZNQ"],
+     "misunderstanding": "Fear-driven urgency or a threat of punishment.",
+     "change": "Remembrance is not postponed.", "lesson": null},
+    {"id": "VWL.6", "insight": "In the spirit of a servant the Guru reveals the Name; blessed are the trade and traders whose cargo is Hari's capital, carried with every breath and mouthful as provisions for the road.",
+     "evidence": ["sg.82.TZAV", "sg.82.S6YH", "sg.82.AUMM", "sg.82.ALJ6", "sg.82.UXZG", "sg.82.03JN", "sg.82.HC3Y"],
+     "misunderstanding": "That spiritual life is a transaction (service for a reward), that trade and profit are condemned, that 'poorab likhiaa' shuts some people out, or that 'saas giraas' is a counting rule.",
+     "change": "A person approaches the Guru's house and any learning as a sevak rather than a customer, and lets the Name travel with one ordinary task, breath or meal.", "lesson": "siree.VWL.trade"}
+  ],
+  "lines": [
+    {"from": "sg.81.CNCG", "to": "sg.81.23WB", "role": "heading", "lesson": "siree.VWL", "why": "Siree Raag Mahalla 4 Vanajaaraa heading and the short invocation (Ik Oankaar, Sat Naam, Gur Prasaad)."},
+    {"from": "sg.81.NQKR", "to": "sg.81.G982", "role": "context", "lesson": "siree.VWL", "why": "Verse 1: the Name highest, Maya's traders leave weeping, the Name the friend at the end; frames the journey that verse 6 completes."},
+    {"from": "sg.81.ECW5", "to": "sg.81.H8J4", "role": "context", "lesson": "siree.VWL", "why": "First pause: no one but Hari, found in the Guru's sanctuary; introduces 'trader friend'."},
+    {"from": "sg.82.KFFG", "to": "sg.82.TJC7", "role": "focus", "lesson": "siree.VWL", "why": "Verse 2 and its pause: ego-deeds leave a person nameless, belonging given by the Guru's grace, praise as the deed, the Name planted by the perfect Guru (VWL.1, VWL.3). The simile is explained in the young and adult reads only."},
+    {"from": "sg.82.E3Y6", "to": "sg.82.Y5YA", "role": "context", "lesson": "siree.VWL", "why": "Verse 3: remember while youth and breath remain (VWL.5, recorded as a gap)."},
+    {"from": "sg.82.UTTP", "to": "sg.82.9XHZ", "role": "context", "lesson": "siree.VWL", "why": "Third pause: love Hari, the Shabad carries across."},
+    {"from": "sg.82.S98A", "to": "sg.82.MZC8", "role": "context", "lesson": "siree.VWL", "why": "Verse 4: Hari leads astray and gives understanding (VWL.4, recorded as a gap)."},
+    {"from": "sg.82.3ERU", "to": "sg.82.0NTA", "role": "context", "lesson": "siree.VWL", "why": "Fourth pause: run to the Guru's shelter, dear soul."},
+    {"from": "sg.82.9220", "to": "sg.82.J2XF", "role": "support", "lesson": "siree.VWL", "why": "Verse 5 opening: the One in every heart found by meeting the perfect Guru; named in the adult read (VWL.3)."},
+    {"from": "sg.82.CGER", "to": "sg.82.0F3L", "role": "focus", "lesson": "siree.VWL", "why": "The Name as ground, support, liberation, understanding, trust, standing and honour (VWL.2); the second excerpt."},
+    {"from": "sg.82.R615", "to": "sg.82.CDSP", "role": "support", "lesson": "siree.VWL", "why": "Fifth pause: through the Guru's words all is known to come from Hari, so no birth outranks another (VWL.2)."},
+    {"from": "sg.82.TZAV", "to": "sg.82.HC3Y", "role": "focus", "lesson": "siree.VWL.trade", "why": "Verse 6 and the final pause: servant spirit, blessed traders with Hari's capital as cargo, every breath and mouthful, the Name as provisions for the road (VWL.6)."}
+  ],
+  "gaps": [
+    {"ids": ["sg.82.S98A", "sg.82.C64G", "sg.82.6BM7", "sg.82.7G2B", "sg.82.MZC8"],
+     "why": "VWL.4 (Hari Himself gives doubt and understanding) is read in place but not taught. It is a recurring Hukam theme taught more fully elsewhere, and adding it would blur both VWL lessons, one on where a name comes from and one on the servant-trader's cargo."},
+    {"ids": ["sg.82.E3Y6", "sg.82.X1E6", "sg.82.PQQ5", "sg.82.UZNQ", "sg.82.Y5YA"],
+     "why": "VWL.5 ('while youth and breath remain') is taught in substance by the Pahare lessons just before (siree.LZR, siree.Z64, siree.NPD); repeating it would duplicate them and pull towards fear-driven urgency. The trade lesson's 'every breath and mouthful' carries the positive side of the same call."}
+  ]
+}
