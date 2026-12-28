@@ -156,15 +156,23 @@
         "angs": "25-32"
       },
       "N3": {
-        "status": "running (relaunched)",
+        "status": "done",
         "runId": "wf_cf4d7216-fab",
-        "angs": "68-81"
+        "commit": "e5d4669",
+        "angs": "68-81",
+        "lessons": 24
       },
       "V1": {
         "status": "done",
         "runId": "wf_d8f04f50-6b2",
         "commit": "2043eaa",
         "lessons": 20
+      },
+      "R4": {
+        "status": "running",
+        "runId": "wf_1f1f62b9-b55",
+        "angs": "32-39",
+        "lessons": 16
       }
     },
     "drafts": {
@@ -181,14 +189,14 @@
       "chaining": "441d316"
     },
     "remaining": {
-      "jobs": 183,
-      "lessons": 209,
-      "japjiToSohilaRevisions": 20
+      "jobs": 122,
+      "rewriteJobs": 43,
+      "newJobs": 79,
+      "lessons": 138
     },
     "lessonCount": {
-      "newOrRewritten": 87,
-      "revised": 21,
-      "note": "87 new/rewritten Siree + japji.33; 20 more audited revisions"
+      "newOrRewritten": 111,
+      "revised": 21
     },
     "stagedEdition": {
       "version": "2.10.0",
@@ -198,7 +206,15 @@
       "through": "sg.68.PWTE",
       "activated": true,
       "contentCommit": "7ad4eeb",
-      "ledger": "4febbcc"
+      "ledger": "4febbcc",
+      "next": {
+        "version": "2.11.0",
+        "digest": "58f5b8b8…",
+        "lessons": 215,
+        "archived": 47,
+        "through": "sg.81.6CAU",
+        "activated": false
+      }
     }
   },
   "workstreams": {
@@ -212,7 +228,7 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "git push origin claude/ang100-lessons (2bb5a7f); Workflow V1 launched",
+  "lastSuccessfulCommand": "Batch N3 committed e5d4669; R4 launched",
   "next": "Commit N3 when done; continue R4/N4; build 124 when memory allows; cut 2.11.0 per RELEASE.md after next batches.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
