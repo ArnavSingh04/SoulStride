@@ -77,9 +77,10 @@ function common(data,ids){
   return {stories,inventory,seen};
 }
 
-// The brief's assertions for the published 2.9.0 edition, unchanged.
+// The brief's assertions for the published 2.9.0 edition, unchanged, except
+// that the ledger's record of 2.9.0 is now one of several published editions.
 function baseline(data){
-  const book=readJSON('curriculum/ledger.json').courseTeaching;
+  const book=readJSON('curriculum/ledger.json').courseTeaching.published.find(x=>x.version==='2.9.0');
   check(sha(data.manifestBytes)===book.sha256,'2.9.0 manifest digest');
   check(sha(data.packBytes)===book.reviewDigest,'2.9.0 review digest');
   check(data.manifest.version===data.pack.version&&data.pack.version===book.version&&book.version==='2.9.0','version 2.9.0');
@@ -110,11 +111,24 @@ function baseline(data){
 
 // Successor expectations. Staged: a valid prefix with named remainders.
 // Release: the whole Ang 100 scope with shippable decisions.
-function successor(data,{release=false,maps=decisionMaps(),distribution=true}={}){
+const rank=v=>v.split('.').reduce((n,p)=>n*100000+Number(p),0);
+// Published interim editions after 2.9.0, as stored byte for byte.
+function storedEditions(){
+  const published=readJSON('curriculum/ledger.json').courseTeaching.published,dir=join(app,'curriculum/editions');
+  return (fs.existsSync(dir)?fs.readdirSync(dir).filter(v=>/^\d+\.\d+\.\d+$/.test(v)):[]).map(version=>{
+    const bytes=fs.readFileSync(join(dir,version,'manifest.json'));
+    check(sha(bytes)===published.find(p=>p.version===version)?.sha256,'stored '+version+' is the published edition');
+    return {version,manifest:JSON.parse(bytes)};
+  }).sort((a,b)=>rank(a.version)-rank(b.version));
+}
+function successor(data,{release=false,maps=decisionMaps(),distribution=true,editions=storedEditions()}={}){
   const {manifest,pack}=data;
-  check(manifest.version===pack.version&&manifest.previous===pack.previous&&pack.previous==='2.9.0','successor of 2.9.0');
   const book=readJSON('curriculum/ledger.json').courseTeaching;
+  const versions=book.published.map(x=>x.version),newest=versions.reduce((a,b)=>rank(a)>rank(b)?a:b);
   const locked=book.published.find(x=>x.version===manifest.version);
+  check(manifest.version===pack.version&&manifest.previous===pack.previous&&versions.includes(pack.previous)&&
+    rank(pack.previous)>=rank('2.9.0')&&rank(pack.version)>rank(pack.previous),'successor of a published edition');
+  if(!locked)check(pack.previous===newest,'follows the newest published edition '+newest);
   if(locked)check(sha(data.manifestBytes)===locked.sha256&&sha(data.packBytes)===locked.reviewDigest,'published digests');
   if(distribution){
     objects(data);
@@ -125,6 +139,18 @@ function successor(data,{release=false,maps=decisionMaps(),distribution=true}={}
   const archive=JSON.parse(data.read?data.read('archive-2.7.json'):fs.readFileSync(join(data.root,'archive-2.7.json')));
   check(equal(inventory.slice(0,185).map(r=>r.id),archive.objectives.map(o=>o.id)),'2.7.0 identities first');
   check(equal(seen.slice(0,2035),ids.slice(0,2035)),'2.9.0 occurrences first');
+  // Every earlier published edition a phone can hold: same inventory prefix,
+  // every identity and destination, every authored story's first excerpt.
+  const chained=editions.filter(e=>rank(e.version)<rank(manifest.version));
+  for(const e of chained){
+    const rows=e.manifest.teaching.inventory;
+    check(equal(inventory.slice(0,rows.length),rows),e.version+' inventory kept');
+    for(const old of e.manifest.catalog){
+      const peer=manifest.catalog.find(x=>x.id===old.id)??manifest.catalog.find(x=>x.focus.origins.includes(old.id));
+      check(peer,e.version+' '+old.id+' keeps a destination');
+      if(!old.focus.archived)check(!peer.focus.archived&&equal(peer.focus.spans[0],old.focus.spans[0]),e.version+' '+old.id+' keeps its first excerpt');
+    }
+  }
   const {groups,remaining}=mapGroups(ids,seen);
   for(const g of groups.filter(g=>g.order[1]<=seen.length)){
     const rows=inventory.filter(r=>r.passageId===g.id).flatMap(r=>r.lineIds);
@@ -155,7 +181,8 @@ function successor(data,{release=false,maps=decisionMaps(),distribution=true}={}
     check(!remaining.length&&!deferred.length&&inventory.length===331,'no remaining group or deferred lesson');
     check(shipped.length===237&&!undecided.length,'shippable decisions: '+undecided.slice(0,6).join('; '));
   }
-  return {version:manifest.version,lessons:stories.length,inventory:inventory.length,mapped:seen.length,
+  return {version:manifest.version,previous:manifest.previous,chain:chained.map(e=>e.version),
+    lessons:stories.length,inventory:inventory.length,mapped:seen.length,
     last:seen.at(-1),next:ids[seen.length],remainingGroups:remaining.length,deferred:deferred.length,
     decidedUnits:shipped.length-new Set(undecided.map(x=>x.split(' ')[0])).size,undecided:undecided.length,release};
 }
@@ -167,7 +194,7 @@ function decisionMaps(dir=join(app,'curriculum/ang100/units')){
   }
   return maps;
 }
-module.exports={baseline,successor,load,readerRows,decisionMaps};
+module.exports={baseline,successor,load,readerRows,decisionMaps,storedEditions};
 if(require.main===module){
   const args=process.argv;
   const root=args.includes('--dist')?args[args.indexOf('--dist')+1]:'dist';

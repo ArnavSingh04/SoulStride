@@ -86,3 +86,19 @@ export function fixtureDecisions(lessons:Unit[]){
   }
   return maps;
 }
+// The real lessons and decision maps, completed with placeholders for every
+// review unit nobody has authored yet: a release-shaped edition that must
+// still chain onto the published interim editions.
+export function fixtureCompletion(existing:Unit[],decisions:Map<string,Decision>){
+  const plan=loadPlan(),claimed=new Set(existing.flatMap(u=>u.origins)),extra:Unit[]=[];
+  serial=10000;
+  for(const u of plan.units){
+    const ids=(u.kind==='rewrite'?u.prior:[u.primary]).filter(k=>!claimed.has(k));
+    if(!ids.length)continue;
+    const lines=body(u);
+    extra.push(fixtureUnit(ids[0],ids,[lines.slice(0,Math.min(4,lines.length))]));
+  }
+  const lessons=[...existing,...extra],filled=fixtureDecisions(lessons);
+  const maps=new Map(plan.units.map(u=>[u.group,decisions.get(u.group)??filled.get(u.group)!]));
+  return {lessons,decisions:maps,placeholders:extra.length};
+}

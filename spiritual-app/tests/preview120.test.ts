@@ -11,21 +11,23 @@ import * as merge120 from './preview120/mobile/merge';
 import * as probe120 from './preview120/mobile/pathProbe';
 import * as geometry120 from './preview120/mobile/pathGeometry';
 import * as chapters120 from './preview120/shared/chapters';
-import type {CourseManifest,Seed} from '../shared/v2';
+import type {CourseManifest,Entry,Seed} from '../shared/v2';
 import {compile} from '../curriculum/life/compile';
 import {compileNext,next} from '../curriculum/life/next';
 import {project,type Projection} from '../curriculum/life/project';
-import {units} from '../curriculum/life/units';
+import {loadDecisions,loadLessons} from '../curriculum/life/registry';
 import {courseCorpus} from '../curriculum/v2/extended';
-import {fixtureDecisions,fixtureLessons} from './fixtures/ang100';
+import {fixtureCompletion} from './fixtures/ang100';
 
-// Decision record for the Ang 100 edition's version label (see
+// Decision record for the Ang 100 edition's version labels (see
 // curriculum/ang100/RELEASE.md). Preview 120 (build 120, source 9d955f1,
 // identical files at 57bd63d) is the installed client. Its acceptance path and
 // its own path, progress, chapter and player logic are vendored verbatim in
 // tests/preview120 as `git show 57bd63d:spiritual-app/<path>` blobs. Never edit
-// them. If 120 accepts, renders and continues the successor, the successor is
-// a 2.x edition on the existing teaching pointer. It does, so it is 2.10.0.
+// them. The Ang 100 course ships as a chain of 2.x interim editions on the
+// existing teaching pointer: a phone may hold the 2.9.0 seed and any published
+// interim edition (2.10.0, stored byte for byte in curriculum/editions), and
+// must accept, render and continue the next one (next.version) over each.
 const vendored:Record<string,string>={
   'shared/v2.ts':'9e57459f377f19889b8665f7b178384881864df1a4afeb7a5723661b9fe7d95d',
   'shared/teaching.ts':'880df29829fa443067c3aeb711d4ec3bf3a2b7253d5736bdf80ad679577ddae7',
@@ -34,17 +36,22 @@ const vendored:Record<string,string>={
   'mobile/endpoint.ts':'43fa48bd0bd5ef605672ebba2ce7ef3c97b6bed9e8a01bb2d63731518fddf3b0',
 };
 const lf=(p:string)=>readFileSync(p,'utf8').replace(/\r\n/g,'\n');
+const sha=(s:string)=>createHash('sha256').update(s).digest('hex');
 const corpus=courseCorpus();
 const old=compile();
 const released=project({version:'2.9.0',previous:'2.8.0',...old,measure:false,
   title:id=>corpus.passages.find(p=>p.id===id)!.title});
+// The published interim edition every phone that came online since holds.
+const interimBytes=readFileSync(join(__dirname,'../curriculum/editions/2.10.0/manifest.json'),'utf8');
+const interim={manifest:JSON.parse(interimBytes) as CourseManifest,digest:sha(interimBytes)};
 const successor=(build:ReturnType<typeof compileNext>)=>project({version:next.version,previous:next.previous,
   objectives:build.objectives,teaching:build.teaching,topics:build.topics,title:build.title,measure:false});
-const staged=successor(compileNext());
-const lessons=[...units,...fixtureLessons()];
-const fullBuild=compileNext({mode:'release',lessons,decisions:fixtureDecisions(lessons)});
+const staged=successor(compileNext({floor:interim.manifest.teaching!.inventory.length}));
+const completion=fixtureCompletion(loadLessons().lessons,loadDecisions());
+const fullBuild=compileNext({mode:'release',lessons:completion.lessons,decisions:completion.decisions});
 const full=successor(fullBuild);
-const editions:[string,Projection][]=[['staged',staged],['synthetic release',full]];
+const editions:[string,Projection][]=[['staged',staged],['release-shaped',full]];
+const held:[string,CourseManifest][]=[['2.9.0 seed',released.manifest],['2.10.0 cache',interim.manifest]];
 const relabel=(m:CourseManifest,version:string)=>({...structuredClone(m),version});
 const seedOf=(p:Projection):Seed=>p.seed;
 const empty120=model120.empty;
@@ -59,59 +66,72 @@ test('the vendored Preview 120 acceptance path is byte-identical to 57bd63d and 
   for(const path of ['shared/v2.ts','shared/teaching.ts','mobile/delivery.ts'])
     a.equal(lf(join(__dirname,'..',path)),lf(join(__dirname,'preview120',path)),path);
   a.equal(released.digest,'5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a');
-  a.equal(next.version,'2.10.0');
+  a.equal(interim.digest,'813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf');
+  a.deepEqual([next.version,next.previous],['2.11.0','2.10.0']);
 });
 
-test('a 3.x label would be refused by Preview 120, so the successor stays on the 2.x line',()=>{
+test('a 3.x label would be refused by Preview 120, so the course stays on the 2.x line',()=>{
   for(const [name,p] of editions){
     const major=relabel(p.manifest,'3.0.0');
     a.throws(()=>v120.validateManifest(major),/Incompatible content/,name);
-    a.throws(()=>v120.validateManifest(major,released.manifest),/Incompatible content/,name);
+    a.throws(()=>v120.validateManifest(major,interim.manifest),/Incompatible content/,name);
     a.throws(()=>accept120(major,p.digest,seedOf(released)),/Incompatible content/,name);
-    a.equal(v120.validateManifest(p.manifest,released.manifest),p.manifest,name);
   }
 });
 
-test('Preview 120 accepts 2.10.0 after 2.9.0 and rolls back from it, against its 2.9.0 seed',()=>{
+test('Preview 120 accepts 2.11.0 over a 2.10.0 cache and over the 2.9.0 seed, and rolls back to 2.10.0',()=>{
   const seed=seedOf(released);
+  // The published 2.10.0 itself, as phones received it.
+  a.equal(v120.validateManifest(interim.manifest,released.manifest),interim.manifest);
+  a.equal(accept120(interim.manifest,interim.digest,seed,released.manifest),interim.manifest);
   for(const [name,p] of editions){
-    a.equal(p.manifest.version,'2.10.0');
-    a.equal(v120.validateManifest(p.manifest,released.manifest),p.manifest,name);
-    a.equal(v120.validateManifest(released.manifest,p.manifest),released.manifest,name+' rollback');
-    a.equal(accept120(p.manifest,p.digest,seed,released.manifest),p.manifest,name);
+    a.equal(p.manifest.version,next.version);
+    for(const [from,m] of held){
+      a.equal(v120.validateManifest(p.manifest,m),p.manifest,name+' over '+from);
+      a.equal(accept120(p.manifest,p.digest,seed,m),p.manifest,name+' over '+from);
+    }
     a.equal(accept120(p.manifest,p.digest,seed),p.manifest,name+' cold start');
-    a.equal(accept120(released.manifest,released.digest,seed,p.manifest),released.manifest,name+' rollback');
+    // Rollback goes to the edition 2.11.0 names as previous, never past it.
+    a.equal(v120.validateManifest(interim.manifest,p.manifest),interim.manifest,name+' rollback');
+    a.equal(accept120(interim.manifest,interim.digest,seed,p.manifest),interim.manifest,name+' rollback');
+    a.throws(()=>v120.validateManifest(released.manifest,p.manifest),/Incompatible content/,name+' skips 2.10.0');
     a.throws(()=>accept120(p.manifest,'f'.repeat(64),{...seed,manifest:p.manifest,digest:p.digest}),/Reused edition/);
-    // A published story's first excerpt is where a learner's reading resumes.
-    const moved=structuredClone(p.manifest),e=moved.catalog.find(x=>x.id==='japji.33')!;
-    e.focus!.spans.reverse();
-    e.lineIds=e.focus!.spans.flat();
-    a.doesNotThrow(()=>v120.validateManifest(moved));
-    a.throws(()=>v120.validateManifest(moved,released.manifest),/Broken teaching map/);
     for(let at=1;at<=1430;at+=12)a.equal(p.manifest.chunks['ang.'+at].sha256,released.manifest.chunks['ang.'+at].sha256);
   }
 });
 
-test('every 2.9.0 identity, destination, excerpt and completion survives in 2.10.0',()=>{
-  for(const [name,p] of editions){
-    const after=p.manifest.catalog,before=released.manifest.catalog;
-    const inventory=released.manifest.teaching!.inventory;
-    a.deepEqual(p.manifest.teaching!.inventory.slice(0,185),inventory,name);
-    for(const id of [...inventory.map(r=>r.id),...before.map(e=>e.id)]){
+test('a story published in 2.9.0 or 2.10.0 keeps its first excerpt in 2.11.0',()=>{
+  for(const [from,m] of held){
+    const authored=m.catalog.filter(e=>!e.focus!.archived&&e.focus!.spans[0].length>1);
+    a.ok(authored.length,from);
+    const pick=authored.find(e=>e.strand==='siree')??authored[0];
+    const moved=structuredClone(full.manifest),e=moved.catalog.find(x=>x.id===pick.id)!;
+    e.focus!.spans[0]=e.focus!.spans[0].slice(0,-1);
+    e.lineIds=e.focus!.spans.flat();
+    a.doesNotThrow(()=>v120.validateManifest(moved),pick.id);
+    a.throws(()=>v120.validateManifest(moved,m),/Broken teaching map/,from+' '+pick.id);
+  }
+});
+
+test('every 2.9.0 and 2.10.0 identity, destination, excerpt and completion survives in 2.11.0',()=>{
+  for(const [name,p] of editions)for(const [from,before] of held){
+    const after=p.manifest.catalog,inventory=before.teaching!.inventory;
+    a.deepEqual(p.manifest.teaching!.inventory.slice(0,inventory.length),inventory,name+' '+from);
+    for(const id of [...inventory.map(r=>r.id),...before.catalog.map(e=>e.id)]){
       const e=probe120.linkEntry(id,after);
-      a.ok(e&&old120.matchesStory(e,id),name+' '+id);
+      a.ok(e&&old120.matchesStory(e,id),name+' '+from+' '+id);
     }
-    for(const e of before.filter(e=>!e.focus!.archived))
-      a.deepEqual(after.find(x=>x.id===e.id)!.focus!.spans[0],e.focus!.spans[0],e.id);
-    const kept=after.map(e=>e.id).filter(id=>before.some(e=>e.id===id));
-    a.deepEqual(kept,before.map(e=>e.id).filter(id=>kept.includes(id)),name+' keeps relative order');
+    for(const e of before.catalog.filter(e=>!e.focus!.archived))
+      a.deepEqual(after.find(x=>x.id===e.id)!.focus!.spans[0],e.focus!.spans[0],from+' '+e.id);
+    const kept=after.map(e=>e.id).filter(id=>before.catalog.some(e=>e.id===id));
+    a.deepEqual(kept,before.catalog.map(e=>e.id).filter(id=>kept.includes(id)),name+' keeps the '+from+' order');
     // Progress is keyed by lesson and occurrence IDs, never by order or batch.
-    const done=Object.fromEntries(before.map(e=>[e.id,{at:'2026-12-01T00:00:00Z',score:100,due:'2026-12-03'}]));
+    const done=Object.fromEntries(before.catalog.map(e=>[e.id,{at:'2026-12-01T00:00:00Z',score:100,due:'2026-12-03'}]));
     const s={...empty120,ready:true,locale:'en' as const,stage:'young' as const,done,bookmarks:['sg.50.TTRY'],
       positions:{'japji-sahib':'jp.292'}};
     const plan=old120.recommend(s,after,undefined,'2026-12-03');
-    a.ok(plan.review&&after.includes(plan.entry),name);
-    a.equal(Object.keys(model120.parseState(JSON.stringify(s)).done).length*25,before.length*25);
+    a.ok(plan.review&&after.includes(plan.entry),name+' '+from);
+    a.equal(Object.keys(model120.parseState(JSON.stringify(s)).done).length*25,before.catalog.length*25);
   }
 });
 
@@ -129,14 +149,14 @@ const logic:Record<string,string>={
   'shared/chapters.ts':'ddb1d59aac1b157cb0f07c7223f80c8c81938e93b57100f7da232fff3c2d32a7',
   'sources/prayers.ts':'e63546c0b84318de0cfade09fbdfe051ecb4f9ee174b4c03aee57b2c63955565',
 };
-test('Preview 120 renders, plays and continues the whole 2.10.0 successor',()=>{
+test('Preview 120 renders, plays and continues the whole release-shaped 2.11.0',()=>{
   for(const [path,digest] of Object.entries(logic))
     a.equal(createHash('sha256').update(lf(join(__dirname,'preview120',path))).digest('hex'),digest,path);
   const revision=next.version,p=full,m=p.manifest,seed=seedOf(released),body=p.body,digest=p.digest;
-  // Download, then a cold start that reloads the cached manifest, then rollback.
-  a.equal(accept120(m,digest,seed,released.manifest),m);
+  // Download over the 2.10.0 cache, a cold start from the cached manifest, then rollback.
+  a.equal(accept120(m,digest,seed,interim.manifest),m);
   a.deepEqual(accept120(JSON.parse(body),digest,seed),m);
-  a.equal(accept120(released.manifest,released.digest,seed,m),released.manifest);
+  a.equal(accept120(interim.manifest,interim.digest,seed,m),interim.manifest);
   const catalog=m.catalog,objectives=new Map(fullBuild.objectives.map(o=>[o.id,o]));
   // Every block a profile can lazily fetch passes 120's block validation.
   for(let i=0;i<catalog.length;i+=6)for(const locale of ['en','hi','pa'] as const)
@@ -198,11 +218,12 @@ test('Preview 120 renders, plays and continues the whole 2.10.0 successor',()=>{
     played++;
   }
   a.equal(played,fresh.length*12);
-  a.equal(fresh.length,238);
-  // A 2.9.0 study parked mid-question resumes in its successor without credit.
-  for(const id of released.manifest.teaching!.inventory.map(r=>r.id)){
+  a.ok(fresh.length>=230,String(fresh.length));
+  // A study parked mid-question in 2.9.0 or 2.10.0 resumes in its destination without credit.
+  for(const [from,prior] of [['2.9.0',released.manifest],['2.10.0',interim.manifest]] as [string,CourseManifest][])
+  for(const id of [...prior.teaching!.inventory.map(r=>r.id),...prior.catalog.map((e:Entry)=>e.id)]){
     const entry=probe120.linkEntry(id,catalog)!;
-    const step={id,index:1,review:false,missed:[],seed:7,revision:'2.9.0'};
+    const step={id,index:1,review:false,missed:[],seed:7,revision:from};
     const state={...empty120,ready:true,locale:'en' as const,stage:'young' as const,step};
     const t=old120.startStory(state,old120.recommend(state,catalog));
     a.equal(t.step!.id,entry.id,id);

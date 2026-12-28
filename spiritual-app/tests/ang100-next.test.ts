@@ -6,6 +6,9 @@ import {project} from '../curriculum/life/project';
 import {throughAng100} from '../curriculum/life/scope';
 import {units} from '../curriculum/life/units';
 import {published29} from '../curriculum/life/published';
+import {chain,storedEditions,successorIssues} from '../curriculum/life/editions';
+import {loadLessons} from '../curriculum/life/registry';
+import {courseCorpus} from '../curriculum/v2/extended';
 import type {Unit} from '../curriculum/life/author';
 import {sections} from '../curriculum/ang100/sections';
 import {byAng,occurrences} from '../curriculum/ang100/coverage';
@@ -57,7 +60,9 @@ test('a partial edition ships contiguous new groups, keeps unauthored Siree arch
   const archived=b.objectives.filter(o=>o.focus.archived);
   a.equal(archived.length,106);
   for(const o of archived)a.deepEqual(o.variants,b.archive.find(x=>x.id===o.id)!.variants);
-  const p=projectNext(b),prior=projectNext({...b,...released,title:b.title} as NextBuild);
+  // A hypothetical partial edition directly after 2.9.0 (the chain is tested below).
+  const p={...projectNext(b)},prior=projectNext({...b,...released,title:b.title} as NextBuild);
+  p.manifest={...p.manifest,previous:'2.9.0'};
   a.equal(validateManifest(p.manifest),p.manifest);
   const m29={...prior.manifest,version:'2.9.0',previous:'2.8.0'};
   a.equal(validateManifest(p.manifest,m29),p.manifest);
@@ -180,4 +185,31 @@ test('release gates reject missing lessons, foreign maps, skipped pages, mixed a
   a.throws(()=>compileNext({mode:'release',lessons:unclaimed,decisions:maps}),/must claim it/);
   const twice=[...all,{...fixture[0],id:'siree.1.again'}];
   a.throws(()=>compileNext({mode:'release',lessons:twice,decisions:maps}),/claimed twice/);
+});
+
+test('the staged successor chains onto every published edition and cannot withdraw a published row',()=>{
+  const corpus=courseCorpus();
+  const p29=project({version:'2.9.0',previous:'2.8.0',...released,measure:false,title:id=>corpus.passages.find(x=>x.id===id)!.title});
+  const editions=chain({manifest:p29.manifest,digest:p29.digest});
+  a.deepEqual(editions.map(e=>e.version),['2.9.0','2.10.0']);
+  a.deepEqual(storedEditions().map(e=>[e.version,e.sha256]),
+    [['2.10.0','813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf']]);
+  const interim=editions[1].manifest,floor=interim.teaching!.inventory.length;
+  const b=compileNext({floor}),p=projectNext(b);
+  a.deepEqual([p.manifest.version,p.manifest.previous],['2.11.0','2.10.0']);
+  a.deepEqual(successorIssues(p.manifest,editions),[]);
+  a.ok(p.manifest.teaching!.inventory.length>=floor);
+  // A story first published in 2.10.0 keeps its first excerpt.
+  const story=interim.catalog.find(e=>!e.focus!.archived&&e.strand==='siree'&&e.focus!.spans[0].length>1)!;
+  const moved=structuredClone(p.manifest),e=moved.catalog.find(x=>x.id===story.id)!;
+  e.focus!.spans[0]=e.focus!.spans[0].slice(0,-1);
+  e.lineIds=e.focus!.spans.flat();
+  a.match(successorIssues(moved,editions).join('\n'),new RegExp('2\\.10\\.0 '+story.id.replaceAll('.','\\.')+' changed its first excerpt'));
+  // Each edition follows the newest published one and rolls back to it only.
+  a.match(successorIssues({...p.manifest,previous:'2.9.0'},editions).join('\n'),/must follow 2\.10\.0/);
+  // A staged build may not drop a new group that 2.10.0 already shipped.
+  const last=interim.teaching!.inventory.at(-1)!;
+  const lessons=loadLessons().lessons.filter(u=>!u.origins.includes(last.id));
+  a.throws(()=>compileNext({lessons,floor}),/A published edition already ships rows up to /);
+  a.equal(compileNext({lessons}).teaching.inventory.length,floor-1);
 });
