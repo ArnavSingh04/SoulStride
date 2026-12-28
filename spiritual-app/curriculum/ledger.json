@@ -7456,12 +7456,12 @@
   },
   "courseTeaching": {
     "schema": 1,
-    "version": "2.10.0",
-    "sha256": "813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf",
-    "reviewDigest": "068492d5ebcc3c34495ac2d32573d86268823a4fd5dd68a7d897a52cd5456f45",
-    "previous": "2.9.0",
+    "version": "2.11.0",
+    "sha256": "7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d",
+    "reviewDigest": "c092eef2ed58adc333e79b0ecdd5e2dbc0c3368111c98c7cad50c94ae5bd9160",
+    "previous": "2.10.0",
     "inventory": "5d973899ec5bff58e6d5e06b6e60f712f6b340d2513ce995f4225c347f4f55ef",
-    "next": "sg.68.38NS",
+    "next": "sg.81.CNCG",
     "claims": [],
     "published": [
       {
@@ -7490,54 +7490,63 @@
         "build": 121,
         "objectives": 191,
         "variants": 2292
+      },
+      {
+        "version": "2.11.0",
+        "sha256": "7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d",
+        "reviewDigest": "c092eef2ed58adc333e79b0ecdd5e2dbc0c3368111c98c7cad50c94ae5bd9160",
+        "commit": "41354e4fa1cf3e1a9e05ed7a5149c1d0076bf552",
+        "build": 121,
+        "objectives": 211,
+        "variants": 2532
       }
     ],
-    "occurrences": 2737,
-    "distinctExcerptLines": 1691,
-    "excerptReferences": 1691,
-    "archived": 47,
+    "occurrences": 3252,
+    "distinctExcerptLines": 1466,
+    "excerptReferences": 1466,
+    "archived": 0,
     "editorial": {
       "scope": "curriculum/life/README.md",
       "all": {
-        "questions": 8181,
-        "chance": 35.55,
+        "questions": 7845,
+        "chance": 35.64,
         "positions": {
-          "1": 2574,
-          "2": 3213,
-          "3": 2394
+          "1": 2376,
+          "2": 3084,
+          "3": 2385
         },
         "chars": {
-          "longest": 29.76,
-          "shortest": 36.12,
-          "uniqueLongest": 2189
+          "longest": 30.52,
+          "shortest": 32.4,
+          "uniqueLongest": 2252
         },
         "words": {
-          "longest": 34.34,
-          "shortest": 34.86,
-          "uniqueLongest": 1946
+          "longest": 33.96,
+          "shortest": 32.99,
+          "uniqueLongest": 2091
         }
       },
       "application": {
-        "questions": 4761,
-        "chance": 35.69,
+        "questions": 5313,
+        "chance": 35.44,
         "positions": {
-          "1": 1503,
-          "2": 1812,
-          "3": 1446
+          "1": 1638,
+          "2": 2094,
+          "3": 1581
         },
         "chars": {
-          "longest": 30.15,
-          "shortest": 35.42,
-          "uniqueLongest": 1327
+          "longest": 28.66,
+          "shortest": 33.6,
+          "uniqueLongest": 1430
         },
         "words": {
-          "longest": 34.54,
-          "shortest": 34.2,
-          "uniqueLongest": 1217
+          "longest": 32.39,
+          "shortest": 34.16,
+          "uniqueLongest": 1340
         }
       },
-      "nearFlags": 100089,
-      "lengthFlags": 11
+      "nearFlags": 278178,
+      "lengthFlags": 1
     },
     "objectives": [
       {
@@ -10375,30 +10384,24 @@
         ],
         "spans": [
           [
-            "sg.32.LU33",
-            "sg.32.QDYH",
-            "sg.32.V606",
-            "sg.32.UFZQ",
-            "sg.32.ZAYL",
-            "sg.32.LNKE",
             "sg.32.3DRA",
             "sg.32.3RP6",
             "sg.32.GP6G",
             "sg.32.JUZF",
             "sg.32.7CQQ",
-            "sg.32.CZAV",
-            "sg.32.44AJ",
-            "sg.32.LHRS",
-            "sg.32.NDZ8"
+            "sg.32.CZAV"
+          ],
+          [
+            "sg.32.ZAYL",
+            "sg.32.LNKE"
           ]
         ],
         "context": [
           "sg.32.LU33",
           "sg.32.NDZ8"
         ],
-        "archived": true,
-        "focus": "Trace a homecoming from the mind to the closing line.",
-        "assessed": 48,
+        "focus": "Coming back isn’t a case I have to win. I can let the account go and stay with the Word.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10408,30 +10411,26 @@
         ],
         "spans": [
           [
-            "sg.32.5V64",
-            "sg.32.RQY7",
-            "sg.32.VQB5",
-            "sg.33.4GQR",
             "sg.33.1AAK",
             "sg.33.DG93",
             "sg.33.WLTT",
             "sg.33.WW11",
-            "sg.33.FZS7",
+            "sg.33.FZS7"
+          ],
+          [
+            "sg.32.VQB5"
+          ],
+          [
             "sg.33.N91H",
-            "sg.33.EXLQ",
-            "sg.33.ADK4",
-            "sg.33.FULQ",
-            "sg.33.ER8J",
-            "sg.33.4VSS"
+            "sg.33.EXLQ"
           ]
         ],
         "context": [
           "sg.32.5V64",
           "sg.33.4VSS"
         ],
-        "archived": true,
-        "focus": "Use the image of tasting to tell talking about Naam from knowing it.",
-        "assessed": 48,
+        "focus": "What happened in March isn’t mine to repeat. I can keep coming to the Guru’s door at whatever hour my life allows.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -10441,18 +10440,13 @@
         ],
         "spans": [
           [
-            "sg.33.9K4L",
             "sg.33.4CW5",
             "sg.33.WFZ8",
             "sg.33.5NSP",
             "sg.33.W1Q3",
-            "sg.33.QSBB",
-            "sg.33.KNEB",
-            "sg.33.BKV8",
-            "sg.33.0BJU",
-            "sg.33.49KN",
-            "sg.33.BRRV",
-            "sg.33.3R2S",
+            "sg.33.QSBB"
+          ],
+          [
             "sg.33.XLW0",
             "sg.33.7S6P",
             "sg.33.X68F"
@@ -10462,9 +10456,8 @@
           "sg.33.9K4L",
           "sg.33.X68F"
         ],
-        "archived": true,
-        "focus": "Trace what happens to pride from the first line to the last.",
-        "assessed": 48,
+        "focus": "No trick of mine was going to make this mind let go. With the Guru’s Word as shelter, I stopped waiting to be fixed, let my image die a little, and stayed close.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10474,30 +10467,22 @@
         ],
         "spans": [
           [
-            "sg.33.9U54",
-            "sg.33.6QHD",
-            "sg.33.F48D",
-            "sg.33.6A1G",
             "sg.33.NR2F",
-            "sg.33.0ZYL",
-            "sg.33.FB1A",
-            "sg.33.V1A5",
-            "sg.33.W5NP",
-            "sg.33.3N97",
-            "sg.33.GWLR",
-            "sg.33.SWX1",
-            "sg.34.GX99",
-            "sg.34.BNLE",
-            "sg.34.1AX0"
+            "sg.33.0ZYL"
+          ],
+          [
+            "sg.33.V1A5"
+          ],
+          [
+            "sg.34.GX99"
           ]
         ],
         "context": [
           "sg.33.9U54",
           "sg.34.1AX0"
         ],
-        "archived": true,
-        "focus": "Read “within you” alongside the call to serve the Guru.",
-        "assessed": 48,
+        "focus": "Hari dwells within me. That doesn’t make every certainty I feel Hari’s. I can bring it to the Guru’s Word and let correction in.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10507,38 +10492,26 @@
         ],
         "spans": [
           [
-            "sg.34.UHHF",
-            "sg.34.VQHA",
             "sg.34.3NGN",
             "sg.34.JXXR",
             "sg.34.80J1",
             "sg.34.CARK",
             "sg.34.HHMM",
             "sg.34.WXPC",
-            "sg.34.F6ZA",
-            "sg.34.55LF",
-            "sg.34.UT8C",
-            "sg.34.UGSJ",
-            "sg.34.UXC3",
-            "sg.34.AEVG",
-            "sg.34.4XLV",
+            "sg.34.F6ZA"
+          ],
+          [
             "sg.34.9C0R",
             "sg.34.5VJE",
-            "sg.34.SYPF",
-            "sg.34.D40Z",
-            "sg.34.L0JE",
-            "sg.34.YB5F",
-            "sg.34.GL54",
-            "sg.34.124H"
+            "sg.34.SYPF"
           ]
         ],
         "context": [
           "sg.34.UHHF",
           "sg.34.124H"
         ],
-        "archived": true,
-        "focus": "Follow the thought from seeing Hari near to making truth part of a task.",
-        "assessed": 48,
+        "focus": "The shift isn’t a break from the One the kirtan praised. My work is true when it serves the person on the line, not the screen.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10548,34 +10521,27 @@
         ],
         "spans": [
           [
-            "sg.34.55BM",
-            "sg.34.ZBB6",
-            "sg.34.HCY0",
-            "sg.34.H8VN",
-            "sg.34.F8MB",
             "sg.34.P5MP",
-            "sg.34.2A6C",
-            "sg.34.GXZQ",
-            "sg.34.PYCT",
-            "sg.34.HA3M",
-            "sg.34.0DNM",
+            "sg.34.2A6C"
+          ],
+          [
             "sg.34.T7R4",
             "sg.34.76VD",
             "sg.34.L0PA",
-            "sg.35.VJYE",
-            "sg.35.MG2R",
-            "sg.35.P75L",
-            "sg.35.SZ9Y",
-            "sg.35.5RQN"
+            "sg.35.VJYE"
+          ],
+          [
+            "sg.34.ZBB6",
+            "sg.34.HCY0",
+            "sg.34.H8VN"
           ]
         ],
         "context": [
           "sg.34.55BM",
           "sg.35.5RQN"
         ],
-        "archived": true,
-        "focus": "Read the crane and the field as a call to care for our attention while there is time.",
-        "assessed": 48,
+        "focus": "When I don’t know what to serve, I can stop shopping for plans, ask the Guru, and let what has already started keep growing.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10585,34 +10551,27 @@
         ],
         "spans": [
           [
-            "sg.35.3NXE",
             "sg.35.SAKY",
             "sg.35.BQ73",
             "sg.35.5CUS",
             "sg.35.DHHG",
             "sg.35.1LH3",
-            "sg.35.4R75",
+            "sg.35.4R75"
+          ],
+          [
             "sg.35.2BJ7",
-            "sg.35.EWF2",
-            "sg.35.U0YX",
-            "sg.35.ZYWS",
-            "sg.35.VC0M",
-            "sg.35.SKPR",
-            "sg.35.8Z12",
-            "sg.35.49NB",
-            "sg.35.V8HB",
-            "sg.35.TXDL",
-            "sg.35.TRB3",
-            "sg.35.65KM"
+            "sg.35.EWF2"
+          ],
+          [
+            "sg.35.VC0M"
           ]
         ],
         "context": [
           "sg.35.3NXE",
           "sg.35.65KM"
         ],
-        "archived": true,
-        "focus": "Distinguish a helpful time for practice from waiting for the only right moment.",
-        "assessed": 48,
+        "focus": "I can keep a time without hunting for the perfect one. Devotion is true when the Lord dwells in the mind, on a night shift as much as at home.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10622,21 +10581,10 @@
         ],
         "spans": [
           [
-            "sg.35.6Y77",
-            "sg.35.BCB3",
-            "sg.35.XSEG",
-            "sg.35.BR80",
-            "sg.35.1NSE",
             "sg.35.8HF7",
-            "sg.35.R148",
-            "sg.35.U7U4",
-            "sg.35.SH8J",
-            "sg.35.WUJ7",
-            "sg.35.AAF1",
-            "sg.35.PXV9",
-            "sg.35.7JXH",
-            "sg.35.R8PA",
-            "sg.35.SQ8C",
+            "sg.35.R148"
+          ],
+          [
             "sg.36.3P4D",
             "sg.36.2WQU",
             "sg.36.2N2P",
@@ -10647,9 +10595,8 @@
           "sg.35.6Y77",
           "sg.36.JPCK"
         ],
-        "archived": true,
-        "focus": "Follow the shift from the mind’s stain to the question about denial.",
-        "assessed": 48,
+        "focus": "A true excuse can still be covering for me, and the habit goes wherever I go. I don’t have to keep defending; the Word puts me right.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10659,20 +10606,16 @@
         ],
         "spans": [
           [
-            "sg.36.G9H3",
-            "sg.36.4RPZ",
-            "sg.36.9XHK",
-            "sg.36.QZYK",
             "sg.36.TZS6",
-            "sg.36.P2P6",
+            "sg.36.P2P6"
+          ],
+          [
             "sg.36.TC4W",
             "sg.36.GT32",
             "sg.36.NSGP",
-            "sg.36.NX3Q",
-            "sg.36.M7BK",
-            "sg.36.REPM",
-            "sg.36.BYUP",
-            "sg.36.KR8T",
+            "sg.36.NX3Q"
+          ],
+          [
             "sg.36.367R"
           ]
         ],
@@ -10680,9 +10623,8 @@
           "sg.36.G9H3",
           "sg.36.367R"
         ],
-        "archived": true,
-        "focus": "Hear two uses of “peace” and ask what kind of counting troubles the mind.",
-        "assessed": 48,
+        "focus": "The app can share the work. The list in my head only measures me against Daksh, and there’s no rest in it. I can ask for what I need and let the counting go.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10692,34 +10634,24 @@
         ],
         "spans": [
           [
-            "sg.36.VQ91",
-            "sg.36.4K05",
-            "sg.36.1X2K",
-            "sg.36.AJ9T",
-            "sg.36.U9TA",
             "sg.36.U5ZX",
-            "sg.36.6FHF",
-            "sg.36.KFZ2",
-            "sg.36.VWHW",
-            "sg.36.Z24R",
-            "sg.36.QCZ1",
+            "sg.36.6FHF"
+          ],
+          [
             "sg.36.DL7Y",
-            "sg.36.M3X7",
-            "sg.36.SP2J",
-            "sg.36.GV37",
+            "sg.36.M3X7"
+          ],
+          [
             "sg.36.9AXN",
-            "sg.36.DF2L",
-            "sg.36.7Z92",
-            "sg.36.04Z7"
+            "sg.36.DF2L"
           ]
         ],
         "context": [
           "sg.36.VQ91",
           "sg.36.04Z7"
         ],
-        "archived": true,
-        "focus": "Travel from singing to colour and taste in a stanza about devotion.",
-        "assessed": 48,
+        "focus": "What has begun came without a chart, and it can grow without fear. My part is to keep singing my line.",
+        "assessed": 30,
         "recall": 12
       },
       {
@@ -10729,34 +10661,25 @@
         ],
         "spans": [
           [
-            "sg.36.5AQX",
-            "sg.36.Z6K3",
-            "sg.36.5XVR",
-            "sg.37.L8MM",
-            "sg.37.URBV",
-            "sg.37.SGBR",
-            "sg.37.7VT8",
-            "sg.37.XEDN",
-            "sg.37.V4M4",
-            "sg.37.UFB4",
-            "sg.37.R63N",
-            "sg.37.WD55",
-            "sg.37.WUAG",
-            "sg.37.0RY1",
-            "sg.37.EVNN",
             "sg.37.41YL",
             "sg.37.G1VG",
             "sg.37.YQU8",
             "sg.37.TGB2"
+          ],
+          [
+            "sg.37.SGBR",
+            "sg.37.7VT8"
+          ],
+          [
+            "sg.37.0RY1"
           ]
         ],
         "context": [
           "sg.36.5AQX",
           "sg.37.TGB2"
         ],
-        "archived": true,
-        "focus": "Listen for weariness twice and see what changes when the speaker says “my pain”.",
-        "assessed": 48,
+        "focus": "No friend can be on call for the whole ache, and they don’t have to be. I can bring it to the Word and still ring Simi tonight.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -10766,34 +10689,26 @@
         ],
         "spans": [
           [
-            "sg.37.HK9S",
-            "sg.37.V5VL",
-            "sg.37.1XXG",
-            "sg.37.YUYY",
-            "sg.37.U2ST",
             "sg.37.B4H1",
             "sg.37.FWTA",
             "sg.37.5G5U",
-            "sg.37.0YU6",
-            "sg.37.F7PG",
-            "sg.37.A3G8",
-            "sg.37.MK86",
-            "sg.37.H7LP",
-            "sg.37.TYVT",
-            "sg.37.N6DF",
-            "sg.37.CJF4",
-            "sg.37.2ZLS",
-            "sg.37.F2J9",
-            "sg.37.XLVE"
+            "sg.37.0YU6"
+          ],
+          [
+            "sg.37.V5VL",
+            "sg.37.1XXG",
+            "sg.37.YUYY"
+          ],
+          [
+            "sg.37.H7LP"
           ]
         ],
         "context": [
           "sg.37.HK9S",
           "sg.37.XLVE"
         ],
-        "archived": true,
-        "focus": "Read the opening beside the line after the pause to see what “watching” can mean.",
-        "assessed": 48,
+        "focus": "Mum was in the Maker’s care long before she was in mine. I can do my part, and stop carrying the rest of her day in my chest.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -10803,34 +10718,23 @@
         ],
         "spans": [
           [
-            "sg.37.K9CY",
             "sg.37.0KT5",
             "sg.37.516G",
             "sg.37.R25M",
             "sg.37.R5NK",
             "sg.38.YZMJ",
-            "sg.38.9ZUE",
-            "sg.38.DB0R",
-            "sg.38.PLWQ",
-            "sg.38.GRRN",
-            "sg.38.6TUL",
-            "sg.38.N3VW",
-            "sg.38.6RGR",
-            "sg.38.BBQX",
-            "sg.38.BD26",
-            "sg.38.VWCZ",
-            "sg.38.YHH3",
-            "sg.38.16XJ",
-            "sg.38.3FY5"
+            "sg.38.9ZUE"
+          ],
+          [
+            "sg.38.BBQX"
           ]
         ],
         "context": [
           "sg.37.K9CY",
           "sg.38.3FY5"
         ],
-        "archived": true,
-        "focus": "Follow the change of voice from “listen” to “come, friends” in the image of a soul as a bride.",
-        "assessed": 48,
+        "focus": "Running things isn’t the same as knowing the One they’re for. I can sit with people who keep the practice, and let them bring me along.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10840,30 +10744,28 @@
         ],
         "spans": [
           [
-            "sg.38.JGMR",
             "sg.38.8KU3",
             "sg.38.KR39",
             "sg.38.BYTR",
             "sg.38.GSDV",
             "sg.38.TM58",
-            "sg.38.X52S",
-            "sg.38.A7MT",
-            "sg.38.RHBN",
-            "sg.38.QU9K",
-            "sg.38.VGHS",
+            "sg.38.X52S"
+          ],
+          [
+            "sg.38.RHBN"
+          ],
+          [
             "sg.38.9QX3",
             "sg.38.AY5T",
-            "sg.38.JWQ3",
-            "sg.38.Q200"
+            "sg.38.JWQ3"
           ]
         ],
         "context": [
           "sg.38.JGMR",
           "sg.38.Q200"
         ],
-        "archived": true,
-        "focus": "Find what adorns the soul-bride and trace a question at a door back to a home.",
-        "assessed": 48,
+        "focus": "Jaiveer’s closeness to Waheguru isn’t a race I’m losing. I can honour it, and start walking the Guru’s way myself.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10873,34 +10775,24 @@
         ],
         "spans": [
           [
-            "sg.38.2SGE",
-            "sg.38.FSEL",
-            "sg.38.JZE0",
-            "sg.38.9XAS",
-            "sg.38.9QKX",
             "sg.38.H92C",
             "sg.38.TMWA",
             "sg.38.YEAV",
             "sg.38.K9DC",
             "sg.38.13MZ",
             "sg.39.B2S5",
-            "sg.39.Z7XD",
-            "sg.39.X4MP",
-            "sg.39.8DFB",
-            "sg.39.CBR7",
-            "sg.39.ZR1X",
-            "sg.39.P7E2",
-            "sg.39.AEFP",
-            "sg.39.4AJ7"
+            "sg.39.Z7XD"
+          ],
+          [
+            "sg.39.CBR7"
           ]
         ],
         "context": [
           "sg.38.2SGE",
           "sg.39.4AJ7"
         ],
-        "archived": true,
-        "focus": "Notice who serves whom in a surprising scene of judgement.",
-        "assessed": 48,
+        "focus": "Being served, or being the speaker, doesn’t make me higher. I can name the pride where it showed up and skip the fine talk.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10910,85 +10802,52 @@
         ],
         "spans": [
           [
-            "sg.39.L32K",
-            "sg.39.FGXW",
-            "sg.39.DVDQ",
-            "sg.39.GGQ7",
-            "sg.39.HWMG",
             "sg.39.85DQ",
-            "sg.39.Q2WN",
-            "sg.39.64WP",
-            "sg.39.9854",
-            "sg.39.TXZT",
-            "sg.39.M9SB",
+            "sg.39.Q2WN"
+          ],
+          [
             "sg.39.WZ56",
-            "sg.39.9U69",
-            "sg.39.5CQH",
-            "sg.39.8UU9",
-            "sg.39.GUKW",
-            "sg.39.YCCB",
-            "sg.39.2KN5",
-            "sg.39.N0J4"
+            "sg.39.9U69"
+          ],
+          [
+            "sg.39.DVDQ",
+            "sg.39.GGQ7"
           ]
         ],
         "context": [
           "sg.39.L32K",
           "sg.39.N0J4"
         ],
-        "archived": true,
-        "focus": "Hear the stain of ego in a boast and compare two ways of using the tongue.",
-        "assessed": 48,
+        "focus": "I can give Gareth all my skill and still not be the one who makes him walk. Letting go of that claim is a relief, not a defeat.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "siree.65",
         "origins": [
-          "siree.65"
-        ],
-        "spans": [
-          [
-            "sg.39.CG24",
-            "sg.39.P5D8",
-            "sg.39.A59X",
-            "sg.39.R3H6",
-            "sg.39.AP2G",
-            "sg.39.D1QL",
-            "sg.39.CAPG",
-            "sg.39.XB11",
-            "sg.39.5MT8"
-          ]
-        ],
-        "context": [
-          "sg.39.CG24",
-          "sg.40.48UT"
-        ],
-        "archived": true,
-        "focus": "Follow the longing through a question at home, a question for friends and a direct appeal to the Guru.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "siree.65.dye",
-        "origins": [
+          "siree.65",
           "siree.65.dye"
         ],
         "spans": [
           [
+            "sg.39.P5D8",
+            "sg.39.A59X",
+            "sg.39.R3H6",
+            "sg.39.AP2G",
+            "sg.39.D1QL"
+          ],
+          [
             "sg.39.A0Z3",
             "sg.40.MDBG",
-            "sg.40.HVZW",
-            "sg.40.ZSAZ",
-            "sg.40.W135",
-            "sg.40.48UT"
+            "sg.40.HVZW"
           ]
         ],
         "context": [
           "sg.39.CG24",
           "sg.40.48UT"
         ],
-        "archived": true,
-        "focus": "Notice what a thousand clever plans cannot do. Listen for the change from trying to control the meeting to asking for help.",
-        "assessed": 48,
+        "focus": "Holding out and trying harder are both ways of setting terms. I can come back as I am, not knowing, and ask.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -10998,62 +10857,25 @@
         ],
         "spans": [
           [
-            "sg.40.03CZ",
             "sg.40.XHCZ",
             "sg.40.AX3S",
             "sg.40.7N6Q",
             "sg.40.PQB6",
-            "sg.40.5EW4",
-            "sg.40.Q1KP",
-            "sg.40.K0KJ",
-            "sg.40.V6SJ",
-            "sg.40.0EZ7",
-            "sg.40.D14L",
-            "sg.40.UPZD",
-            "sg.40.EPTY",
-            "sg.40.J6C6",
-            "sg.40.2EPK"
+            "sg.40.5EW4"
           ]
         ],
         "context": [
           "sg.40.03CZ",
           "sg.40.2EPK"
         ],
-        "archived": true,
-        "focus": "Keep track of two images. What is called a priceless jewel? Who is pictured as a pool of amrit?",
-        "assessed": 48,
+        "focus": "I don’t want my days to run on a grievance. The Name is what I want to live by, with friends who keep pointing me to it.",
+        "assessed": 30,
         "recall": 12
       },
       {
         "id": "siree.67",
         "origins": [
-          "siree.67"
-        ],
-        "spans": [
-          [
-            "sg.40.HKW0",
-            "sg.40.PBL0",
-            "sg.40.69NK",
-            "sg.40.D1PQ",
-            "sg.40.L4FS",
-            "sg.40.H1CC",
-            "sg.40.JLMY",
-            "sg.40.EERR",
-            "sg.40.VAFL"
-          ]
-        ],
-        "context": [
-          "sg.40.HKW0",
-          "sg.40.1YPT"
-        ],
-        "archived": true,
-        "focus": "Follow a word repeated three times into a pause where contentment and thirst live side by side.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "siree.67.boat",
-        "origins": [
+          "siree.67",
           "siree.67.boat"
         ],
         "spans": [
@@ -11062,57 +10884,42 @@
             "sg.40.4SFB",
             "sg.40.BY50",
             "sg.40.R95C",
-            "sg.40.AW77",
-            "sg.40.1YPT"
+            "sg.40.AW77"
+          ],
+          [
+            "sg.40.L4FS",
+            "sg.40.H1CC"
           ]
         ],
         "context": [
           "sg.40.HKW0",
           "sg.40.1YPT"
         ],
-        "archived": true,
-        "focus": "Read two pictures of nearness. Distinguish being beside a boat from the way the speaker describes boarding it.",
-        "assessed": 48,
+        "focus": "Four years beside the kirtan are a gift. I get on board when the Guru’s way, not my bruised pride, decides what I do next.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "siree.68",
         "origins": [
-          "siree.68"
+          "siree.68",
+          "siree.68.water"
         ],
         "spans": [
           [
-            "sg.41.0W1S",
             "sg.41.MHEG",
             "sg.41.BFM6",
             "sg.41.A1RJ",
             "sg.41.H2SK",
             "sg.41.5A7Y",
             "sg.41.WEXP",
-            "sg.41.7GGS",
-            "sg.41.RZU8"
-          ]
-        ],
-        "context": [
-          "sg.41.0W1S",
-          "sg.41.1VSG"
-        ],
-        "archived": true,
-        "focus": "Read the words of a seeker asking for the way. Hear how a word for having no honour meets a word for honour.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "siree.68.water",
-        "origins": [
-          "siree.68.water"
-        ],
-        "spans": [
+            "sg.41.7GGS"
+          ],
           [
             "sg.41.NGJC",
-            "sg.41.DRJE",
-            "sg.41.02XB",
-            "sg.41.TM2D",
+            "sg.41.DRJE"
+          ],
+          [
             "sg.41.0087",
             "sg.41.1VSG"
           ]
@@ -11121,50 +10928,33 @@
           "sg.41.0W1S",
           "sg.41.1VSG"
         ],
-        "archived": true,
-        "focus": "Move from a longing shared across the world to a closing image of water meeting water.",
-        "assessed": 48,
+        "focus": "My place isn’t something I earn before I ask the way. It is given. Those who have walked the way can show me, and I can pass the welcome on.",
+        "assessed": 24,
         "recall": 12
       },
       {
         "id": "siree.69",
         "origins": [
-          "siree.69"
-        ],
-        "spans": [
-          [
-            "sg.41.K1T4",
-            "sg.41.UKR2",
-            "sg.41.VLDT",
-            "sg.41.ADUN",
-            "sg.41.7Y5M",
-            "sg.41.UKM4",
-            "sg.41.WHN2",
-            "sg.41.FF3A",
-            "sg.41.PP33"
-          ]
-        ],
-        "context": [
-          "sg.41.K1T4",
-          "sg.41.4KZM"
-        ],
-        "archived": true,
-        "focus": "Follow a question about taste through a silence. Listen for the Friend at the pause and the jewel named afterwards.",
-        "assessed": 48,
-        "recall": 12
-      },
-      {
-        "id": "siree.69.green",
-        "origins": [
+          "siree.69",
           "siree.69.green"
         ],
         "spans": [
           [
+            "sg.41.UKR2",
+            "sg.41.VLDT",
+            "sg.41.ADUN",
+            "sg.41.7Y5M",
+            "sg.41.UKM4"
+          ],
+          [
+            "sg.41.FF3A"
+          ],
+          [
             "sg.41.0GBD",
             "sg.41.KC8Z",
-            "sg.41.AV38",
-            "sg.41.URJD",
-            "sg.41.XW37",
+            "sg.41.AV38"
+          ],
+          [
             "sg.41.4KZM"
           ]
         ],
@@ -11172,9 +10962,8 @@
           "sg.41.K1T4",
           "sg.41.4KZM"
         ],
-        "archived": true,
-        "focus": "Hear the difference between a taste being everywhere and tasting it. Then follow a sound from Hari to the greening of body and mind.",
-        "assessed": 48,
+        "focus": "I came looking for a method. I was handed cups to carry and the Guru’s word to say yes to.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11184,30 +10973,27 @@
         ],
         "spans": [
           [
-            "sg.41.8FQJ",
             "sg.41.217R",
             "sg.41.JJ93",
             "sg.41.XV1Z",
             "sg.41.LDLZ",
-            "sg.41.JJLH",
+            "sg.41.JJLH"
+          ],
+          [
             "sg.41.ZU0X",
-            "sg.42.R4PL",
-            "sg.42.BGA8",
-            "sg.42.T760",
-            "sg.42.K3KQ",
-            "sg.42.UNGF",
+            "sg.42.R4PL"
+          ],
+          [
             "sg.42.VKJB",
-            "sg.42.8S7U",
-            "sg.42.7V5U"
+            "sg.42.8S7U"
           ]
         ],
         "context": [
           "sg.41.8FQJ",
           "sg.42.7V5U"
         ],
-        "archived": true,
-        "focus": "Notice time passing in three opening pictures. Read on to the Friend at the pause and to the company sought in the closing prayer.",
-        "assessed": 48,
+        "focus": "I can love Taranpreet with everything and still not lean my whole weight on her. The One is the friend who stays, and that makes room for both of us.",
+        "assessed": 30,
         "recall": 12
       },
       {
@@ -11217,24 +11003,18 @@
         ],
         "spans": [
           [
-            "sg.42.1RW8",
             "sg.42.DMMJ",
             "sg.42.2EGX",
             "sg.42.1WNB",
             "sg.42.PF68",
             "sg.42.GYZX",
-            "sg.42.V27Q",
-            "sg.42.4H79",
-            "sg.42.EDB7",
-            "sg.42.BK6T",
-            "sg.42.S70R",
+            "sg.42.V27Q"
+          ],
+          [
             "sg.42.7QZ2",
-            "sg.42.B0Z8",
-            "sg.42.HPAH",
-            "sg.42.CDYS",
-            "sg.42.SVVA",
-            "sg.42.FHR0",
-            "sg.42.817M",
+            "sg.42.B0Z8"
+          ],
+          [
             "sg.42.QHNF"
           ]
         ],
@@ -11242,9 +11022,8 @@
           "sg.42.1RW8",
           "sg.42.QHNF"
         ],
-        "archived": true,
-        "focus": "Follow the same word for being absorbed from the first question to the last line.",
-        "assessed": 48,
+        "focus": "What I give was first given to me. Paying for my family doesn’t make me the one who runs their lives. The Giver of peace is Waheguru.",
+        "assessed": 30,
         "recall": 12
       },
       {
@@ -11254,26 +11033,22 @@
         ],
         "spans": [
           [
-            "sg.42.A75Y",
             "sg.42.5TM0",
             "sg.42.D6K5",
             "sg.42.K6PP",
-            "sg.42.UYVK",
-            "sg.42.0QT0",
-            "sg.42.RR2S",
+            "sg.42.UYVK"
+          ],
+          [
             "sg.42.U206",
-            "sg.42.ULPD",
-            "sg.42.4XSU",
-            "sg.42.0NRJ"
+            "sg.42.ULPD"
           ]
         ],
         "context": [
           "sg.42.A75Y",
           "sg.42.0NRJ"
         ],
-        "archived": true,
-        "focus": "Listen for unease under a royal canopy and peace in holy company.",
-        "assessed": 48,
+        "focus": "Holding every rule in place hasn’t given me peace. I can keep good routines and still spend time where I’m not in charge.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11283,19 +11058,17 @@
         ],
         "spans": [
           [
-            "sg.43.HZ0D",
             "sg.43.LGVW",
             "sg.43.3QZ5",
             "sg.43.FHT8",
             "sg.43.X06F",
-            "sg.43.7VSH",
-            "sg.43.XWVN",
-            "sg.43.L9TB",
-            "sg.43.BQJD",
+            "sg.43.7VSH"
+          ],
+          [
             "sg.43.MBYM",
-            "sg.43.ZR2W",
-            "sg.43.FS69",
-            "sg.43.9B41",
+            "sg.43.ZR2W"
+          ],
+          [
             "sg.43.GX9M",
             "sg.43.U9T1"
           ]
@@ -11304,9 +11077,8 @@
           "sg.43.HZ0D",
           "sg.43.U9T1"
         ],
-        "archived": true,
-        "focus": "Ask what counts as gain while the night slips away.",
-        "assessed": 48,
+        "focus": "I can look after my body without making it my whole project or my protector. What I came to earn needs my first attention.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11316,18 +11088,15 @@
         ],
         "spans": [
           [
-            "sg.43.AYS7",
-            "sg.43.A5W9",
-            "sg.43.0JY1",
-            "sg.43.19LS",
-            "sg.43.R1KC",
-            "sg.43.VJTP",
-            "sg.43.7H2G",
-            "sg.43.R7S3",
-            "sg.43.BVMN",
             "sg.43.J3VU",
             "sg.43.LG4K",
-            "sg.43.4C4A",
+            "sg.43.4C4A"
+          ],
+          [
+            "sg.43.R1KC",
+            "sg.43.VJTP"
+          ],
+          [
             "sg.43.JH2X",
             "sg.43.QZRL",
             "sg.43.YPCN"
@@ -11337,9 +11106,8 @@
           "sg.43.AYS7",
           "sg.43.YPCN"
         ],
-        "archived": true,
-        "focus": "Compare daybreak with the discovery at the end of the shabad.",
-        "assessed": 48,
+        "focus": "Sleep, work and the call home aren’t the problem. The Giver never came into them. I don’t have to see my destiny to get in the van.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11349,34 +11117,27 @@
         ],
         "spans": [
           [
-            "sg.43.UZLQ",
             "sg.43.QW7N",
             "sg.43.3QAJ",
             "sg.43.DXY1",
             "sg.43.Z2RP",
             "sg.43.77QC",
-            "sg.43.980G",
-            "sg.43.7UB9",
-            "sg.43.J7LM",
-            "sg.43.9F8S",
-            "sg.43.KCHA",
+            "sg.43.980G"
+          ],
+          [
             "sg.43.N0B8",
-            "sg.44.6RNP",
-            "sg.44.S6LG",
-            "sg.44.DVTY",
-            "sg.44.3S1F",
-            "sg.44.9F7H",
-            "sg.44.ZARE",
-            "sg.44.9Z9R"
+            "sg.44.6RNP"
+          ],
+          [
+            "sg.44.ZARE"
           ]
         ],
         "context": [
           "sg.43.UZLQ",
           "sg.44.9Z9R"
         ],
-        "archived": true,
-        "focus": "Find the surprising request that comes after many hopes become one.",
-        "assessed": 48,
+        "focus": "Teg’s life isn’t mine to run. My hope can rest in the One, and I can ask to be of real use to him.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11386,30 +11147,26 @@
         ],
         "spans": [
           [
-            "sg.44.T98F",
-            "sg.44.SNWG",
-            "sg.44.JFAW",
-            "sg.44.XL02",
             "sg.44.Y3D5",
-            "sg.44.39XJ",
+            "sg.44.39XJ"
+          ],
+          [
+            "sg.44.SNWG"
+          ],
+          [
             "sg.44.YDNT",
-            "sg.44.PL95",
-            "sg.44.HBL6",
-            "sg.44.A0XR",
-            "sg.44.Y5C6",
-            "sg.44.7WE7",
-            "sg.44.C7SN",
-            "sg.44.A6SF",
-            "sg.44.HVVG"
+            "sg.44.PL95"
+          ],
+          [
+            "sg.44.A0XR"
           ]
         ],
         "context": [
           "sg.44.T98F",
           "sg.44.HVVG"
         ],
-        "archived": true,
-        "focus": "Read the move from a vast number to one instant. What gives that time value?",
-        "assessed": 48,
+        "focus": "PR matters, and I’ll keep working for it. But it won’t set everything. Twenty minutes with the One, given with love, already count.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11419,20 +11176,18 @@
         ],
         "spans": [
           [
-            "sg.44.ABZP",
             "sg.44.HL3U",
             "sg.44.1HHR",
             "sg.44.4RTU",
             "sg.44.DR1U",
-            "sg.44.GZRK",
-            "sg.44.JQEL",
-            "sg.44.QH61",
-            "sg.44.971N",
+            "sg.44.GZRK"
+          ],
+          [
             "sg.44.3RJT",
             "sg.44.XFBK",
-            "sg.44.BNXA",
-            "sg.44.2XV4",
-            "sg.44.1V3U",
+            "sg.44.BNXA"
+          ],
+          [
             "sg.44.5YNM"
           ]
         ],
@@ -11440,9 +11195,8 @@
           "sg.44.ABZP",
           "sg.44.5YNM"
         ],
-        "archived": true,
-        "focus": "See how a voice can keep praising and still say it cannot name the worth of the One.",
-        "assessed": 48,
+        "focus": "My ardaas isn’t a visa application. I can do my part, say the fear plainly and ask to stay close to Waheguru whatever comes.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11452,30 +11206,26 @@
         ],
         "spans": [
           [
-            "sg.44.UFA3",
-            "sg.44.G1GZ",
-            "sg.44.QM49",
-            "sg.44.A9QH",
             "sg.45.670P",
             "sg.45.S70J",
             "sg.45.75ZQ",
             "sg.45.RDGQ",
-            "sg.45.8RZT",
+            "sg.45.8RZT"
+          ],
+          [
             "sg.45.3Y79",
-            "sg.45.WKJR",
-            "sg.45.8KBG",
-            "sg.45.0WSW",
-            "sg.45.92WM",
-            "sg.45.F1F7"
+            "sg.45.WKJR"
+          ],
+          [
+            "sg.45.92WM"
           ]
         ],
         "context": [
           "sg.44.UFA3",
           "sg.45.F1F7"
         ],
-        "archived": true,
-        "focus": "Follow a fading colour to the image of dust. What could change when praise fades?",
-        "assessed": 48,
+        "focus": "The list was a colour, and it faded. The Name keeps me company at 1 a.m. and at the tandoor, with a queue or without one.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11485,30 +11235,26 @@
         ],
         "spans": [
           [
-            "sg.45.GPR8",
             "sg.45.NAML",
             "sg.45.VE39",
             "sg.45.2S1K",
             "sg.45.HDYZ",
-            "sg.45.2QU7",
+            "sg.45.2QU7"
+          ],
+          [
             "sg.45.LSD8",
-            "sg.45.5D9J",
-            "sg.45.V7X7",
-            "sg.45.SWHK",
-            "sg.45.XAGB",
-            "sg.45.6CBN",
-            "sg.45.XUXY",
-            "sg.45.ME2P",
-            "sg.45.RL7A"
+            "sg.45.5D9J"
+          ],
+          [
+            "sg.45.SWHK"
           ]
         ],
         "context": [
           "sg.45.GPR8",
           "sg.45.RL7A"
         ],
-        "archived": true,
-        "focus": "Track the same small word through names for loved ones and places.",
-        "assessed": 48,
+        "focus": "Loving someone far away doesn’t mean holding their life together from here. I can drop the schemes, keep loving, and leave the keeping to the One.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11518,30 +11264,19 @@
         ],
         "spans": [
           [
-            "sg.45.4EZ1",
-            "sg.45.X5M6",
-            "sg.45.EZ3R",
-            "sg.45.7UYZ",
             "sg.45.U443",
             "sg.45.MST8",
             "sg.45.85KE",
             "sg.45.HPDC",
-            "sg.45.S4KQ",
-            "sg.45.Z3AL",
-            "sg.45.HWYQ",
-            "sg.45.M03R",
-            "sg.45.5D0K",
-            "sg.45.LP25",
-            "sg.45.475N"
+            "sg.45.S4KQ"
           ]
         ],
         "context": [
           "sg.45.4EZ1",
           "sg.45.475N"
         ],
-        "archived": true,
-        "focus": "Hear two close sounds in one line and tell what leaves from what takes its place.",
-        "assessed": 48,
+        "focus": "My reading is love, not a payment. I can bring Mum, and my fear, to the sangat, and leave the cherishing to the One.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11551,34 +11286,20 @@
         ],
         "spans": [
           [
-            "sg.46.LZ8L",
-            "sg.46.866E",
-            "sg.46.ZDZ5",
-            "sg.46.3ZZZ",
-            "sg.46.MJDR",
             "sg.46.7100",
             "sg.46.MEU3",
             "sg.46.TT5Z",
             "sg.46.K26B",
             "sg.46.RW58",
-            "sg.46.CAZK",
-            "sg.46.N6HG",
-            "sg.46.1YV6",
-            "sg.46.M2HS",
-            "sg.46.76VP",
-            "sg.46.NXFT",
-            "sg.46.ZQT0",
-            "sg.46.CBYQ",
-            "sg.46.CNNC"
+            "sg.46.CAZK"
           ]
         ],
         "context": [
           "sg.46.LZ8L",
           "sg.46.CNNC"
         ],
-        "archived": true,
-        "focus": "Follow the bright face through three stanzas. Use the neighbouring lines to understand the image.",
-        "assessed": 48,
+        "focus": "I don’t have to see how it ends for my service to count, or prove it by running myself down.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11588,19 +11309,15 @@
         ],
         "spans": [
           [
-            "sg.46.Q570",
-            "sg.46.VD8D",
-            "sg.46.EXA3",
-            "sg.46.XZQ9",
-            "sg.46.VQ3E",
-            "sg.46.9KFW",
-            "sg.46.MC3J",
-            "sg.46.NEYL",
-            "sg.46.6V11",
             "sg.46.2SXJ",
             "sg.46.MA41",
-            "sg.46.VMKT",
-            "sg.46.LQPV",
+            "sg.46.VMKT"
+          ],
+          [
+            "sg.46.VQ3E",
+            "sg.46.9KFW"
+          ],
+          [
             "sg.46.F7ZY",
             "sg.46.27G6"
           ]
@@ -11609,9 +11326,8 @@
           "sg.46.Q570",
           "sg.46.27G6"
         ],
-        "archived": true,
-        "focus": "Connect the ruler above rulers with the honour of those others overlook.",
-        "assessed": 48,
+        "focus": "My footing was never my title or my pay. I can live by the One’s strength, let help in, and offer what I have without needing it to make me somebody.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11621,24 +11337,14 @@
         ],
         "spans": [
           [
-            "sg.46.7XX8",
             "sg.46.UKN9",
             "sg.46.2GS8",
             "sg.46.BLD3",
             "sg.46.MN1E",
             "sg.46.DG4R",
-            "sg.47.P8YL",
-            "sg.47.K1HH",
-            "sg.47.D53T",
-            "sg.47.42JS",
-            "sg.47.6BKE",
-            "sg.47.7TEF",
-            "sg.47.Z7ZW",
-            "sg.47.B2Y3",
-            "sg.47.6XR3",
-            "sg.47.R1HD",
-            "sg.47.CMGD",
-            "sg.47.LYD6",
+            "sg.47.P8YL"
+          ],
+          [
             "sg.47.V2YQ"
           ]
         ],
@@ -11646,9 +11352,8 @@
           "sg.46.7XX8",
           "sg.47.V2YQ"
         ],
-        "archived": true,
-        "focus": "Follow the Friend from the pause to the last line. Who still receives care?",
-        "assessed": 48,
+        "focus": "The Friend in this shabad keeps caring for people who give nothing back, and looks after me on my ungrateful days too. My care for Mr Sandhu can rest there, not on his thanks.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11658,30 +11363,24 @@
         ],
         "spans": [
           [
-            "sg.47.FB19",
             "sg.47.XVXW",
             "sg.47.6HN1",
             "sg.47.9X58",
             "sg.47.TW5K",
-            "sg.47.3VWT",
-            "sg.47.WEKQ",
-            "sg.47.D18V",
-            "sg.47.URF6",
+            "sg.47.3VWT"
+          ],
+          [
             "sg.47.79D2",
             "sg.47.C8M5",
-            "sg.47.960P",
-            "sg.47.F9D6",
-            "sg.47.MLBA",
-            "sg.47.G68H"
+            "sg.47.960P"
           ]
         ],
         "context": [
           "sg.47.FB19",
           "sg.47.G68H"
         ],
-        "archived": true,
-        "focus": "Notice the puzzle of calling someone far away who is present within and outside.",
-        "assessed": 48,
+        "focus": "I don’t have to fly anywhere to be near the One. The ache can be here, and so can the shelter.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11691,18 +11390,17 @@
         ],
         "spans": [
           [
-            "sg.47.KAEG",
             "sg.47.E44X",
             "sg.47.KE2N",
             "sg.47.CQMR",
             "sg.47.NYVZ",
-            "sg.47.GGMW",
-            "sg.47.VX0Q",
-            "sg.47.FXR3",
-            "sg.47.HG26",
+            "sg.47.GGMW"
+          ],
+          [
             "sg.47.YCEL",
-            "sg.47.H6QW",
-            "sg.48.AYEW",
+            "sg.47.H6QW"
+          ],
+          [
             "sg.48.JC3D",
             "sg.48.1H04",
             "sg.48.CVYG"
@@ -11712,9 +11410,8 @@
           "sg.47.KAEG",
           "sg.48.CVYG"
         ],
-        "archived": true,
-        "focus": "Hear the difference between claiming something as mine and speaking to my own mind.",
-        "assessed": 48,
+        "focus": "My title and my flat were never the whole account. I can answer my mind with the Name and keep holy company every day, job or no job.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11724,30 +11421,21 @@
         ],
         "spans": [
           [
-            "sg.48.50LN",
-            "sg.48.M8TH",
-            "sg.48.K9P6",
-            "sg.48.1RL5",
-            "sg.48.AEGW",
-            "sg.48.8ZV2",
-            "sg.48.FSV0",
-            "sg.48.0SEJ",
-            "sg.48.WNTR",
             "sg.48.HU9K",
             "sg.48.1PA9",
-            "sg.48.J9AR",
-            "sg.48.35T9",
-            "sg.48.2MYR",
-            "sg.48.VZEP"
+            "sg.48.J9AR"
+          ],
+          [
+            "sg.48.AEGW",
+            "sg.48.8ZV2"
           ]
         ],
         "context": [
           "sg.48.50LN",
           "sg.48.VZEP"
         ],
-        "archived": true,
-        "focus": "Listen for a question about hiding an action and the answer in the next line.",
-        "assessed": 48,
+        "focus": "I don’t need a cover story to stay close to the Guru. I can give the people it concerns a plain truth, and keep remembering in the ordinary hours.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11757,26 +11445,20 @@
         ],
         "spans": [
           [
-            "sg.48.KYYF",
             "sg.48.4VZ3",
             "sg.48.LF1P",
             "sg.48.Q7VQ",
             "sg.48.DMFD",
             "sg.48.B8BQ",
-            "sg.48.1KGN",
-            "sg.48.Z0CH",
-            "sg.48.VRYN",
-            "sg.48.UA0N",
-            "sg.48.EM3U"
+            "sg.48.1KGN"
           ]
         ],
         "context": [
           "sg.48.KYYF",
           "sg.48.EM3U"
         ],
-        "archived": true,
-        "focus": "Use the jewels at the end to understand the wealth earned at the beginning.",
-        "assessed": 48,
+        "focus": "The fruit isn’t a result I collect and show. I can keep making the effort, sit with people remembering, and let the Name be the wealth.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11786,34 +11468,26 @@
         ],
         "spans": [
           [
-            "sg.48.STRX",
             "sg.48.5Q9F",
             "sg.48.VRTQ",
             "sg.48.HMV5",
             "sg.48.07T8",
             "sg.48.0RUK",
-            "sg.48.X58H",
-            "sg.48.P61R",
-            "sg.48.HUMR",
-            "sg.49.6ZDF",
-            "sg.49.3Z17",
-            "sg.49.H56W",
-            "sg.49.USTG",
-            "sg.49.L5EL",
-            "sg.49.2QP8",
-            "sg.49.57H6",
-            "sg.49.GT85",
-            "sg.49.6H3G",
-            "sg.49.NULY"
+            "sg.48.X58H"
+          ],
+          [
+            "sg.49.H56W"
+          ],
+          [
+            "sg.49.6H3G"
           ]
         ],
         "context": [
           "sg.48.STRX",
           "sg.49.NULY"
         ],
-        "archived": true,
-        "focus": "Read a question about counting beside a line about tasting. What can a number leave out?",
-        "assessed": 48,
+        "focus": "A good start isn’t found in a chart or proved by a busy month. It’s a start that turns towards the Giver.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11823,20 +11497,17 @@
         ],
         "spans": [
           [
-            "sg.49.RSQ9",
-            "sg.49.K406",
-            "sg.49.2XJS",
-            "sg.49.Y4RX",
             "sg.49.UTC0",
             "sg.49.B03K",
             "sg.49.UMGC",
             "sg.49.607Y",
-            "sg.49.B00E",
+            "sg.49.B00E"
+          ],
+          [
             "sg.49.H9PG",
-            "sg.49.AQLB",
-            "sg.49.G7AG",
-            "sg.49.91BN",
-            "sg.49.S3Z7",
+            "sg.49.AQLB"
+          ],
+          [
             "sg.49.EKDB"
           ]
         ],
@@ -11844,9 +11515,8 @@
           "sg.49.RSQ9",
           "sg.49.EKDB"
         ],
-        "archived": true,
-        "focus": "Trace hunger and sweetness through the same two words for mind and body.",
-        "assessed": 48,
+        "focus": "Shalini is my wife, not the end of my hunger. I can love her fully, and bring the hunger to the Guru with tonight’s breath.",
+        "assessed": 27,
         "recall": 12
       },
       {
@@ -11856,23 +11526,14 @@
         ],
         "spans": [
           [
-            "sg.49.QVTP",
             "sg.49.VQ1D",
             "sg.49.39X3",
             "sg.49.A9FX",
             "sg.49.XY4P",
             "sg.49.3R1T",
-            "sg.49.H984",
-            "sg.49.TL23",
-            "sg.49.89WU",
-            "sg.49.0KC8",
-            "sg.49.UV91",
-            "sg.49.EERT",
-            "sg.49.HNZB",
-            "sg.49.EHAY",
-            "sg.49.EW80",
-            "sg.50.K7NV",
-            "sg.50.2EC9",
+            "sg.49.H984"
+          ],
+          [
             "sg.50.EAC0",
             "sg.50.W4PR"
           ]
@@ -11881,9 +11542,8 @@
           "sg.49.QVTP",
           "sg.50.W4PR"
         ],
-        "archived": true,
-        "focus": "Open the bundle prepared for the soul’s journey. Use the first and last lines to work out what it carries.",
-        "assessed": 48,
+        "focus": "Aanchal is precious to me. She was never meant to be the one place I rest. No one is as great as the Guru, and I come to the Guru’s Word with others.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -11893,19 +11553,18 @@
         ],
         "spans": [
           [
-            "sg.50.AAYK",
             "sg.50.NJZX",
             "sg.50.3KD3",
             "sg.50.EPTG",
             "sg.50.5GN7",
-            "sg.50.SPLG",
-            "sg.50.MZS8",
-            "sg.50.5RXV",
-            "sg.50.ZZTC",
+            "sg.50.SPLG"
+          ],
+          [
             "sg.50.EKPA",
             "sg.50.4TAF",
-            "sg.50.GF51",
-            "sg.50.HEUU",
+            "sg.50.GF51"
+          ],
+          [
             "sg.50.105A",
             "sg.50.TTRY"
           ]
@@ -11914,9 +11573,8 @@
           "sg.50.AAYK",
           "sg.50.TTRY"
         ],
-        "archived": true,
-        "focus": "Pair the first sweet taste with the grain inside the net. What can desire keep us from seeing?",
-        "assessed": 48,
+        "focus": "The first logo was sweet. The chase turned bitter. I don’t need a smarter scheme to escape it. I can stop letting the hunger make my plans, and let the Guru’s way set the pace.",
+        "assessed": 24,
         "recall": 12
       },
       {
@@ -12830,8 +12488,598 @@
         "focus": "My study is a gift, but it isn’t the measure of who knows the One. Being right about a line and knowing the One are not the same thing.",
         "assessed": 24,
         "recall": 12
+      },
+      {
+        "id": "siree.4R6",
+        "origins": [
+          "siree.4R6"
+        ],
+        "spans": [
+          [
+            "sg.68.UKQD",
+            "sg.68.A5HG",
+            "sg.68.NG7Z",
+            "sg.68.T926"
+          ],
+          [
+            "sg.68.P0FV",
+            "sg.68.3KDS",
+            "sg.68.9ESB"
+          ]
+        ],
+        "context": [
+          "sg.68.38NS",
+          "sg.68.S5E8"
+        ],
+        "focus": "The forum timelines and my brightest smile haven’t settled me. Sahaj wells up from the Word, not from knowing the date. I can come to the Word now, before the letter arrives.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.59D",
+        "origins": [
+          "siree.59D"
+        ],
+        "spans": [
+          [
+            "sg.69.7D7V",
+            "sg.69.N3FA",
+            "sg.69.N2TV",
+            "sg.69.3XUS"
+          ]
+        ],
+        "context": [
+          "sg.69.4P70",
+          "sg.69.24NX"
+        ],
+        "focus": "This year wasn’t my choice, and the Name isn’t waiting for me in some better place. Wherever I’m kept, I can give my attention to the Guru and live there.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.2N4",
+        "origins": [
+          "siree.2N4"
+        ],
+        "spans": [
+          [
+            "sg.69.A590",
+            "sg.69.3ER3"
+          ],
+          [
+            "sg.69.N4G2",
+            "sg.69.A18S"
+          ]
+        ],
+        "context": [
+          "sg.69.AS8D",
+          "sg.70.68CV"
+        ],
+        "focus": "My seva doesn’t need a hiding place. Being seen isn’t the dirt the Guru means.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.DDS",
+        "origins": [
+          "siree.DDS"
+        ],
+        "spans": [
+          [
+            "sg.70.DJAH",
+            "sg.70.TEV5",
+            "sg.70.MPLP",
+            "sg.70.UNGB",
+            "sg.70.4A7D",
+            "sg.70.10CW"
+          ]
+        ],
+        "context": [
+          "sg.70.RANJ",
+          "sg.71.WC7E"
+        ],
+        "focus": "I don’t need the team, or even my family, on my side before I can stand. The One is strength when I have none, and I can still take the practical step.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.DDS.secure",
+        "origins": [],
+        "spans": [
+          [
+            "sg.71.2GWG",
+            "sg.71.LJZY",
+            "sg.71.QGUK",
+            "sg.71.S91D"
+          ]
+        ],
+        "context": [
+          "sg.70.RANJ",
+          "sg.71.WC7E"
+        ],
+        "focus": "Good years can be when the One slips most easily from mind. I can let a reminder of death become a reminder of the Giver, without fear and without handing it to someone else.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.E7F",
+        "origins": [
+          "siree.E7F"
+        ],
+        "spans": [
+          [
+            "sg.71.54CA",
+            "sg.71.AYGC"
+          ],
+          [
+            "sg.71.BLM2",
+            "sg.71.MESE",
+            "sg.71.9F8H"
+          ],
+          [
+            "sg.71.CRXZ",
+            "sg.71.0Z3T",
+            "sg.71.7H2H",
+            "sg.71.KYVR",
+            "sg.71.6A92",
+            "sg.71.96X0"
+          ]
+        ],
+        "context": [
+          "sg.71.28BC",
+          "sg.71.96X0"
+        ],
+        "focus": "Whatever came on day thirty-one was given, not produced. I can keep looking, and offer the mornings without promising anyone a result.",
+        "assessed": 33,
+        "recall": 12
+      },
+      {
+        "id": "siree.8SY",
+        "origins": [
+          "siree.8SY"
+        ],
+        "spans": [
+          [
+            "sg.72.YFH2",
+            "sg.72.N8Q5",
+            "sg.72.E8WV"
+          ],
+          [
+            "sg.72.6JMQ",
+            "sg.72.YK0Q",
+            "sg.72.K46C"
+          ],
+          [
+            "sg.71.ES93"
+          ]
+        ],
+        "context": [
+          "sg.71.BMCD",
+          "sg.73.HHLP"
+        ],
+        "focus": "A society can do many good things. The sangat in it is wherever the One Name is spoken, even if that’s four people on a Tuesday.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.8SY.will",
+        "origins": [],
+        "spans": [
+          [
+            "sg.72.P9DF",
+            "sg.72.MEJG",
+            "sg.72.5EEZ",
+            "sg.72.HR45",
+            "sg.72.40KY",
+            "sg.72.GT3H"
+          ]
+        ],
+        "context": [
+          "sg.71.BMCD",
+          "sg.73.HHLP"
+        ],
+        "focus": "Accepting the Will isn’t writing “I’m fine”. It’s letting the fear be real, putting the doubting questions down, and letting the shabad live in me even when I can’t sing it.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.8SY.grace",
+        "origins": [],
+        "spans": [
+          [
+            "sg.72.WMXH",
+            "sg.72.QKJB",
+            "sg.72.CNUK"
+          ]
+        ],
+        "context": [
+          "sg.71.BMCD",
+          "sg.73.HHLP"
+        ],
+        "focus": "My closeness to Waheguru isn’t a score I have to keep up. I can come as I am, even at three in the morning.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.70K",
+        "origins": [
+          "siree.70K"
+        ],
+        "spans": [
+          [
+            "sg.73.9HAA",
+            "sg.73.FR1D",
+            "sg.73.NNL9",
+            "sg.73.4G6V",
+            "sg.73.BVF9",
+            "sg.73.ZSN8"
+          ],
+          [
+            "sg.73.SLAV",
+            "sg.73.GSXS"
+          ]
+        ],
+        "context": [
+          "sg.73.AZCP",
+          "sg.74.C4B6"
+        ],
+        "focus": "Board marks were never mine to promise. My teaching, offered truthfully and in hope, is mine to give.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.70K.dharamsaal",
+        "origins": [],
+        "spans": [
+          [
+            "sg.73.DCEA",
+            "sg.73.JXEU",
+            "sg.73.EQ9L"
+          ],
+          [
+            "sg.74.2TA7",
+            "sg.74.BADE",
+            "sg.74.Z6BE"
+          ]
+        ],
+        "context": [
+          "sg.73.AZCP",
+          "sg.74.C4B6"
+        ],
+        "focus": "Running the club means doing the serving, not collecting it. I can make it a place where nobody has to be pushed around to belong.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.70K.wrestler",
+        "origins": [],
+        "spans": [
+          [
+            "sg.74.VEJ5",
+            "sg.74.7B1Y",
+            "sg.74.GZQE",
+            "sg.74.LX4D",
+            "sg.74.STJR",
+            "sg.74.R9MQ"
+          ]
+        ],
+        "context": [
+          "sg.73.AZCP",
+          "sg.74.C4B6"
+        ],
+        "focus": "The opponent this morning wasn’t Ines. It was my need to win, and I don’t throw that by myself.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.GY8",
+        "origins": [
+          "siree.GY8"
+        ],
+        "spans": [
+          [
+            "sg.75.3TWM",
+            "sg.75.HQ9T",
+            "sg.75.90W7",
+            "sg.75.W9FL",
+            "sg.75.GKVM"
+          ]
+        ],
+        "context": [
+          "sg.74.LQME",
+          "sg.75.DB3Y"
+        ],
+        "focus": "People who lift me up are a gift. Their “ours” doesn’t make me theirs, and they didn’t make me. I can keep my own work and my own words.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.GY8.harvest",
+        "origins": [],
+        "spans": [
+          [
+            "sg.75.QZ13",
+            "sg.75.E5VZ"
+          ],
+          [
+            "sg.75.P0VW",
+            "sg.75.DB3Y"
+          ]
+        ],
+        "context": [
+          "sg.74.LQME",
+          "sg.75.DB3Y"
+        ],
+        "focus": "What I love is what I’m building. Dharam belongs inside the deal, and a good deed can be a friend I keep now, not someday.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.LZR",
+        "origins": [
+          "siree.LZR"
+        ],
+        "spans": [
+          [
+            "sg.76.NY67",
+            "sg.76.3YCB",
+            "sg.76.R0YS",
+            "sg.76.ZXM2",
+            "sg.76.JH81",
+            "sg.76.J6ZS"
+          ],
+          [
+            "sg.76.G64P",
+            "sg.76.FSVJ",
+            "sg.76.VWJX",
+            "sg.76.397K"
+          ]
+        ],
+        "context": [
+          "sg.75.BK4K",
+          "sg.76.397K"
+        ],
+        "focus": "Grey hair is a sign that the watches move. I can keep my goals and still grow what goes with me through every one of them.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.Z64",
+        "origins": [
+          "siree.Z64"
+        ],
+        "spans": [
+          [
+            "sg.76.T8S7",
+            "sg.76.6T1X",
+            "sg.76.DVRC",
+            "sg.76.0PVF",
+            "sg.76.5A7B",
+            "sg.76.EM6Q"
+          ],
+          [
+            "sg.76.5KT9",
+            "sg.76.ZSXL"
+          ]
+        ],
+        "context": [
+          "sg.76.HNEL",
+          "sg.77.9VAL"
+        ],
+        "focus": "Emre’s quick mind was given to him, not to my review. I can feed it without counting what it pays me back.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.NPD",
+        "origins": [
+          "siree.NPD"
+        ],
+        "spans": [
+          [
+            "sg.78.JDAA"
+          ],
+          [
+            "sg.78.9A0R"
+          ],
+          [
+            "sg.77.1GEU"
+          ]
+        ],
+        "context": [
+          "sg.77.72DD",
+          "sg.78.JH3G"
+        ],
+        "focus": "Even my good deeds are sown in a field, and they aren’t mine to boast of. I can stop, make room and sow again, in the Guru’s light.",
+        "assessed": 30,
+        "recall": 12
+      },
+      {
+        "id": "siree.8AB",
+        "origins": [
+          "siree.8AB"
+        ],
+        "spans": [
+          [
+            "sg.78.NFRH",
+            "sg.79.D2GT",
+            "sg.79.KZ88",
+            "sg.79.G96V",
+            "sg.79.W69Y",
+            "sg.79.3JHX"
+          ],
+          [
+            "sg.78.70E0",
+            "sg.78.DDEN",
+            "sg.78.XJ64"
+          ]
+        ],
+        "context": [
+          "sg.78.GGXT",
+          "sg.79.DA62"
+        ],
+        "focus": "Sunday’s honour isn’t mine to stage. I can receive it with folded hands, put it away, and get back to the work.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.983",
+        "origins": [
+          "siree.983"
+        ],
+        "spans": [
+          [
+            "sg.79.4YBR",
+            "sg.79.8WEC",
+            "sg.79.17ER",
+            "sg.79.TY4D",
+            "sg.79.JRA3",
+            "sg.79.WLBH"
+          ],
+          [
+            "sg.80.D761",
+            "sg.80.5HE0",
+            "sg.80.1KM1"
+          ]
+        ],
+        "context": [
+          "sg.79.WEE4",
+          "sg.80.G0LP"
+        ],
+        "focus": "My mind isn’t only restless; it’s thirsty. I can stop handing it more noise and take it, doubts and all, to where the Word is sung.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.5VL",
+        "origins": [
+          "siree.5VL",
+          "siree.WY5"
+        ],
+        "spans": [
+          [
+            "sg.80.RMKV",
+            "sg.80.XS8D"
+          ],
+          [
+            "sg.80.HMW1",
+            "sg.80.KL5D",
+            "sg.80.375L",
+            "sg.80.S74T",
+            "sg.80.SC1W",
+            "sg.80.BCKS"
+          ]
+        ],
+        "context": [
+          "sg.80.N9BH",
+          "sg.80.BCKS"
+        ],
+        "focus": "I don’t need a room to sound right before I take shelter in it. I can come as someone who misses the Beloved, not as the best ears there.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.NBP",
+        "origins": [
+          "siree.NBP",
+          "siree.YHD"
+        ],
+        "spans": [
+          [
+            "sg.80.6VL5",
+            "sg.80.QSJ3"
+          ],
+          [
+            "sg.80.BF6P",
+            "sg.80.13G6",
+            "sg.80.KZXZ"
+          ]
+        ],
+        "context": [
+          "sg.80.7EGD",
+          "sg.80.0J10"
+        ],
+        "focus": "The Beautiful One was on the 7:52 all along. I don’t have to force a feeling; I can let a line of the Guru’s words open my eyes, one morning at a time.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.7BZ",
+        "origins": [
+          "siree.7BZ",
+          "siree.F3Q"
+        ],
+        "spans": [
+          [
+            "sg.80.TWKV",
+            "sg.80.585S"
+          ],
+          [
+            "sg.80.UN06",
+            "sg.81.56BQ",
+            "sg.81.BAU2",
+            "sg.81.QG0J"
+          ]
+        ],
+        "context": [
+          "sg.80.44A7",
+          "sg.81.9ZV0"
+        ],
+        "focus": "The parcels lost their pull when something sweeter came, not when I built a stronger fence. I can keep going back, humbly, to where the Name is shared.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.FCZ",
+        "origins": [
+          "siree.FCZ",
+          "siree.0T2"
+        ],
+        "spans": [
+          [
+            "sg.81.CR1V",
+            "sg.81.0HYQ"
+          ],
+          [
+            "sg.81.0FHS",
+            "sg.81.UL43",
+            "sg.81.X7QF"
+          ]
+        ],
+        "context": [
+          "sg.81.8NF0",
+          "sg.81.7SHW"
+        ],
+        "focus": "I don’t have to settle every account before I’m held. With Bibi Swarn, and with Waheguru, I can let the embrace come first and let my faults be named inside it.",
+        "assessed": 24,
+        "recall": 12
+      },
+      {
+        "id": "siree.CV9",
+        "origins": [
+          "siree.CV9",
+          "siree.H29"
+        ],
+        "spans": [
+          [
+            "sg.81.YA52",
+            "sg.81.4ZTZ"
+          ],
+          [
+            "sg.81.SZFD",
+            "sg.81.V3E4",
+            "sg.81.W7JB"
+          ]
+        ],
+        "context": [
+          "sg.81.DH28",
+          "sg.81.6CAU"
+        ],
+        "focus": "I can’t price what I heard that night, and I don’t have to. Hearing is a real way of taking part.",
+        "assessed": 24,
+        "recall": 12
       }
     ],
-    "contentCommit": "7ad4eeb618be818a9c3bf9b6b6d9492bd54d6824"
+    "contentCommit": "41354e4fa1cf3e1a9e05ed7a5149c1d0076bf552"
   }
 }

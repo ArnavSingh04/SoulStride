@@ -1,0 +1,59 @@
+{
+ "group": "group.MLH",
+ "read": "Siree Raag shabad 86 by Guru Arjan Dev Ji, following shabad 85, which closes in the sanctuary of the One who is Master of every heart. It opens in that refuge: the Guru has been kind and I have come into my God’s sanctuary (Darpan: the one on whom the Guru is kind comes into God’s refuge; the lesson does not fix the order); through the True Guru’s teaching all entanglements are destroyed; the heart is held by the Name and made joyful by the nectar glance. Rahao: my mind, cherish (attend carefully to) the True Guru’s service; God shows kindness (Darpan: to the one who makes this effort); do not let the One slip from the mind for even a blink. Stanza 2: sing daily the praises of Gobind, who cuts away faults; I have tried and seen the whole spread of things, and there is no peace without the Lord’s Name; steeped in praise with ease, one crosses the terrifying ocean. Stanza 3: the merit of pilgrimages, fasts and lakhs of disciplines is found in the dust of the saadhoo’s feet (Darpan: the Guru; others: the holy); from whom does one hide what one does in secret, when the One sees, ever present? My God pervades every place and the spaces between. Stanza 4: true is the sovereignty, true the command, true the seat; true the creative power set in place, and in truth the world was made; Nanak, let the True Name be remembered; I am forever a sacrifice. Shabad 87 follows with effort and remembrance in holy company.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+  "https://www.gurugranthdarpan.net/0048.html"
+ ],
+ "insights": [
+  {
+   "id": "MLH.1",
+   "insight": "From whom does one hide what one does in secret, when the One is ever present and fills every place? Read beside the rahao, this is the nearness of the kind One, not inspection: a hidden corner of life is not a safe backstage but a tangle kept up alone.",
+   "evidence": ["sg.48.1PA9", "sg.48.J9AR", "sg.48.8ZV2"],
+   "misunderstanding": "Either I keep it hidden and handle it myself, or being honest means everyone has to know everything.",
+   "change": "Bring a hidden thing plainly to the people it concerns, without broadcasting it, staging a confession or making anyone my inspector; keep others’ confidences without keeping up stories for them.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.2",
+   "insight": "Rahao: cherish the True Guru’s service; the One is kind; do not forget that One for even a blink. Remembrance belongs to the private hours as well as the public ones.",
+   "evidence": ["sg.48.AEGW", "sg.48.8ZV2"],
+   "misunderstanding": "Remembrance is for the gurdwara and the rota, and has to be earned back by attendance after a lapse.",
+   "change": "Remember the One in the van, the bedroom, the bus to work, in ordinary hours nobody sees.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.3",
+   "insight": "The worth of pilgrimages, fasts and countless disciplines is found in the dust of the saadhoo’s feet: in humility, not in display or a tally.",
+   "evidence": ["sg.48.HU9K"],
+   "misunderstanding": "A public show of discipline, or a pile of extra practice, can cover or pay off what is hidden.",
+   "change": "Let go of the iron image and the make-up paath; return humbly and ordinarily.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.4",
+   "insight": "Having tried the whole spread of things, there is no peace without the Name; steeped in praise with ease, one crosses over.",
+   "evidence": ["sg.48.FSV0", "sg.48.0SEJ", "sg.48.WNTR"],
+   "misunderstanding": "One more clever arrangement will bring peace.",
+   "change": "Stop managing the arrangement that keeps the hiding going.",
+   "lesson": "siree.86"
+  },
+  {
+   "id": "MLH.5",
+   "insight": "In the refuge the Guru is kind and the True Guru’s teaching destroys all entanglements; the shabad ends on the True One’s true reign, command and creation, and the True Name.",
+   "evidence": ["sg.48.M8TH", "sg.48.K9P6", "sg.48.1RL5", "sg.48.35T9", "sg.48.2MYR", "sg.48.VZEP"],
+   "misunderstanding": "Entanglements are untangled by cleverness or self-reliance alone.",
+   "change": "Bring the tangle into the Guru’s refuge rather than working it out in secret.",
+   "lesson": "siree.86"
+  }
+ ],
+ "lines": [
+  {"from": "sg.48.50LN", "to": "sg.48.50LN", "role": "heading", "lesson": "siree.86", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.48.M8TH", "to": "sg.48.1RL5", "role": "support", "lesson": "siree.86", "why": "The refuge that frames the hiding question: the Guru is kind and the teaching ends entanglements; taught in every read as the shabad’s starting point."},
+  {"from": "sg.48.AEGW", "to": "sg.48.8ZV2", "role": "focus", "lesson": "siree.86", "why": "Rahao: cherish the True Guru’s service and do not forget the kind One for a blink; it supplies the kind presence the hiding line refers to and the private-hours remembrance in each stage."},
+  {"from": "sg.48.FSV0", "to": "sg.48.WNTR", "role": "support", "lesson": "siree.86", "why": "Daily praise and ‘I have tried the whole spread, no peace without the Name’; read in teen, young and adult as the end of managing clever arrangements."},
+  {"from": "sg.48.HU9K", "to": "sg.48.J9AR", "role": "focus", "lesson": "siree.86", "why": "Disciplines find their worth in humility; from whom do you hide, when the One is ever present and fills every place: the lesson’s anchor and opening excerpt."},
+  {"from": "sg.48.35T9", "to": "sg.48.VZEP", "role": "context", "lesson": "siree.86", "why": "True reign, command, creation and the True Name with Nanak’s sacrifice; named as the shabad’s close in the teen, young and adult reads."}
+ ],
+ "gaps": []
+}

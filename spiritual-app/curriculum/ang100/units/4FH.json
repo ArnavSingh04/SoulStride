@@ -1,0 +1,63 @@
+{
+  "group": "group.4FH",
+  "read": "Siree Raag, Mahalla 5, shabad 13 of Guru Arjan Dev Ji (83 in the Raag), Angs 46–47. It follows shabad 82 (my mind, take refuge in the One; I live by Your strength; the One honours those without honour and forgives) and precedes shabad 84 (the One who gave mind, body and wealth and placed light within is thought far away; jewels and kin are not the final shelter). Stanza 1: love has taken hold for the True One, who does not die and does not come and go; that One is not parted even by parting, for the One pervades all; the One destroys the pain of the lowly and is met through a servant’s true love (sat bhaae; another reading: loves the servant truly); the wondrous, stainless One, the Guru has united me with, O mother. Rahao: brother, make that Lord your friend; love bound up in attachment to maya is cursed (dhrig), for no one in it is seen at peace. Stanza 2: wise, generous, gentle, pure, of boundless form; companion and helper, very great, lofty, infinite; not known as child or old, with a court that never shifts; whatever is asked of the One is received; support of the unsupported. Stanza 3: seeing the One, wrongs are taken away and mind and body grow calm; meditate on the One with one mind and put off the mind’s doubt; treasure of virtues, ever new, complete in giving; adore always and forget neither day nor night. Stanza 4: those with such destiny written have Gobind as companion; I offer body, mind and wealth, and sacrifice this life; the One sees and hears, ever present, pervading every heart; Nanak, the Lord cherishes even the ungrateful (akirataghanaa no paaladaa) and is ever forgiving. The movement runs from love that has found an undying Friend, through the pause’s call to friendship and its contrast with maya’s attachment, to a portrait of the Friend, an offering of oneself, and a last line that widens the Friend’s care to those who give nothing back. Gurugranth Darpan glosses maaeaa moh as attachment to wealth and worldly relationships and dhrig as deserving reproach; the lesson keeps the text’s condemnation on the attachment, not on people.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=46",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=47",
+    "https://www.gurugranthdarpan.net/0046.html",
+    "https://www.gurugranthdarpan.net/0047.html"
+  ],
+  "insights": [
+    {
+      "id": "4FH.1",
+      "insight": "The pause: make that Lord your friend, the One who does not die, come and go, or truly part from us, because the One pervades all; love bound in attachment to maya leaves no one at peace. Applied: a heart leaning on what comes and goes, including thanks and return from people, cannot rest; befriending the One gives care a footing that does not drift.",
+      "evidence": ["sg.46.UKN9", "sg.46.2GS8", "sg.46.DG4R", "sg.47.P8YL"],
+      "misunderstanding": "Human friendship is worthless and only Waheguru counts, or the One is a distant ruler rather than a friend.",
+      "change": "Take the hurt of drifting or ungrateful bonds to the One as to a friend, while keeping human friendships open.",
+      "lesson": "siree.83"
+    },
+    {
+      "id": "4FH.2",
+      "insight": "The Lord cherishes even the ungrateful and is ever forgiving. In one reading the line is a mirror as well as praise: each of us is looked after on days we forget the Giver. Care modelled on this does not wait for thanks.",
+      "evidence": ["sg.47.V2YQ"],
+      "misunderstanding": "Care that isn’t thanked or returned is wasted.",
+      "change": "Keep giving what is needed without collecting thanks, and give thanks freely to others instead of requiring it.",
+      "lesson": "siree.83"
+    },
+    {
+      "id": "4FH.3",
+      "insight": "The Friend is wise, generous, gentle, companion and helper, neither young nor old, the support of the unsupported, and what is asked of the One is received.",
+      "evidence": ["sg.46.BLD3", "sg.47.K1HH", "sg.47.D53T", "sg.47.42JS", "sg.47.6BKE"],
+      "misunderstanding": "Jo mangeeai soee paaeeai is a guarantee that every request is granted as I want it, or a test of whether the One is listening.",
+      "change": "Bring one’s need and hurt to the One as to a friend, without turning asking into a bargain.",
+      "lesson": "siree.83"
+    },
+    {
+      "id": "4FH.4",
+      "insight": "Seeing the One, wrongs are taken away and mind and body grow calm; meditate on the One with one mind and put off doubt; the treasure of virtues is ever new and complete in giving; remember day and night.",
+      "evidence": ["sg.47.7TEF", "sg.47.Z7ZW", "sg.47.B2Y3", "sg.47.6XR3"],
+      "misunderstanding": "Remembrance is a duty to keep up rather than a turning to a Friend whose giving never runs out.",
+      "change": "Return to the One with one mind, day and night.",
+      "lesson": null
+    },
+    {
+      "id": "4FH.5",
+      "insight": "Those whose lot it is have Gobind as companion; the voice offers body, mind, wealth and life; the One sees and hears, present in every heart.",
+      "evidence": ["sg.47.R1HD", "sg.47.CMGD", "sg.47.LYD6"],
+      "misunderstanding": "The One’s seeing and hearing is a record kept against those who wrong me, or offering everything means abandoning duties.",
+      "change": "Trust that the One sees and hears without turning that into a ledger; offer one’s life inside one’s work and relationships.",
+      "lesson": "siree.83"
+    }
+  ],
+  "lines": [
+    {"from": "sg.46.7XX8", "to": "sg.46.7XX8", "role": "heading", "lesson": "siree.83", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.46.UKN9", "to": "sg.47.P8YL", "role": "focus", "lesson": "siree.83", "why": "Love for the undying One who cannot be parted from us, the destroyer of the lowly’s pain, and the pause that asks the listener to make that Lord a friend and names maya’s attachment as the love that brings no peace; the first excerpt."},
+    {"from": "sg.47.K1HH", "to": "sg.47.6BKE", "role": "support", "lesson": "siree.83", "why": "The portrait of the Friend (companion and helper, never young or old, support of the unsupported, what is asked is received) named in the teen, young and adult reads; the young read affirms asking without making it a guarantee."},
+    {"from": "sg.47.7TEF", "to": "sg.47.6XR3", "role": "context", "lesson": "siree.83", "why": "Seeing the One, one-minded meditation and ever-new gifts are read in place (“always new”, “ever new and complete in giving”) but not taught; recorded as a gap."},
+    {"from": "sg.47.R1HD", "to": "sg.47.LYD6", "role": "support", "lesson": "siree.83", "why": "Gobind as companion, the offering of body, mind and wealth, and the One who sees and hears in every heart; the young rival that turns seeing and hearing into a record kept against a patient is answered from this line."},
+    {"from": "sg.47.V2YQ", "to": "sg.47.V2YQ", "role": "focus", "lesson": "siree.83", "why": "The Lord cherishes even the ungrateful and is ever forgiving: the second excerpt and the hinge of every stage, offered in the young and adult reads as one reading that is also a mirror."}
+  ],
+  "gaps": [
+    "4FH.4 (sg.47.7TEF–sg.47.6XR3): seeing the One, one-minded meditation that puts off doubt, ever-new gifts and day-and-night remembrance are read in place but not taught; adding them would split a lesson already centred on friendship and care for the ungrateful. A later lesson on one-minded remembrance could take them up."
+  ]
+}

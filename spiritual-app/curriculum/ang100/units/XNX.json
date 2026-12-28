@@ -1,0 +1,58 @@
+{
+  "group": "group.XNX",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, the shabad numbered 14 (84 in the Siree Raag sequence). Stanza 1: the One who gave mind, body and wealth, kept them and shaped them with ease, who set every ability in place and put a boundless light within, is to be remembered always and kept enshrined in the heart. The Rahao: my mind, there is no other besides Hari; stay always in the One’s shelter and no suffering will take hold. Stanza 2: jewels, precious things, gold and silver are dust; mother, father, sons and relatives are all false (passing) ties; the self-willed do not know the One who made them, described in a harsh period image as an impure beast. Stanza 3: the One pervades within and without, yet is thought far away; craving clings and the mind stays absorbed, with ego and falsehood within; without devotion and the Name, whole boatloads come and go. Stanza 4 turns to prayer: Creator, protect us and show mercy to all beings and creatures; without the One there is no protector, and death’s fear is terrible; Nanak asks never to forget the Name, by Hari’s kindness. It follows the shabad of the Friend who never leaves (group.4FH) and precedes the “my body, my wealth” shabad (group.5BC).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=47",
+    "https://www.gurugranthdarpan.net/0047.html"
+  ],
+  "insights": [
+    {
+      "id": "XNX.1",
+      "insight": "Mind, body, wealth, every ability and the boundless light within were placed and are kept by the One; the gift is not the shelter and is not self-made.",
+      "evidence": ["sg.47.XVXW", "sg.47.6HN1", "sg.47.9X58"],
+      "misunderstanding": "My abilities are simply mine, so the Giver is irrelevant while they work, and I am lost when they falter.",
+      "change": "Keep using the gift while remembering the Giver in it, and let the gift stop being what holds me up.",
+      "lesson": "siree.84"
+    },
+    {
+      "id": "XNX.2",
+      "insight": "The One pervades within and without, yet is thought far away, while craving, ego and falsehood fill the space within.",
+      "evidence": ["sg.47.79D2", "sg.47.C8M5", "sg.47.960P"],
+      "misunderstanding": "The distance described here is a trip I need to make: to a holy place, a better time or a better self before I can turn.",
+      "change": "Turn to the One here, now, as I am, without waiting for a place or time.",
+      "lesson": "siree.84"
+    },
+    {
+      "id": "XNX.3",
+      "insight": "Rahao: without Hari there is no other; staying in the One’s shelter, suffering does not take hold.",
+      "evidence": ["sg.47.TW5K", "sg.47.3VWT"],
+      "misunderstanding": "Shelter means pain will not come, so if it comes the shelter failed or I did it wrong.",
+      "change": "Stay in the shelter when pain comes, letting it be present without letting it take over.",
+      "lesson": "siree.84"
+    },
+    {
+      "id": "XNX.4",
+      "insight": "Gold is dust and kinship ties pass; the deeper loss is not knowing the Maker. Family is not the final shelter, and care is not withdrawn.",
+      "evidence": ["sg.47.WEKQ", "sg.47.D18V", "sg.47.URF6"],
+      "misunderstanding": "Gurbani calls family ties false, so caring for family does not matter.",
+      "change": "Keep caring for family and ask for help plainly, without making any person the final refuge.",
+      "lesson": "siree.84"
+    },
+    {
+      "id": "XNX.5",
+      "insight": "Nanak prays for protection and mercy on all beings and never to forget the Name.",
+      "evidence": ["sg.47.F9D6", "sg.47.MLBA", "sg.47.G68H"],
+      "misunderstanding": "Prayer is only for oneself and those on my side.",
+      "change": "Hold even an absent or disappointing relative within the prayer for all beings.",
+      "lesson": "siree.84"
+    }
+  ],
+  "lines": [
+    {"from": "sg.47.FB19", "to": "sg.47.FB19", "role": "heading", "lesson": "siree.84", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.47.XVXW", "to": "sg.47.3VWT", "role": "focus", "lesson": "siree.84", "why": "The One gave and keeps mind, body and wealth, every ability and the boundless light within; the Rahao: no other besides Hari, and in that shelter suffering does not take hold. Taught as gifts that are not the shelter (teen brain, child sister) and as pain that need not take over."},
+    {"from": "sg.47.WEKQ", "to": "sg.47.URF6", "role": "support", "lesson": "siree.84", "why": "Gold as dust and kinship ties passing, the adult son’s question about caring for Biji; read as ‘passing, not worthless’, with the harsh image glossed as a state of forgetting, never a label for a person."},
+    {"from": "sg.47.79D2", "to": "sg.47.960P", "role": "focus", "lesson": "siree.84", "why": "Pervading within and without yet thought far away, with craving, ego and falsehood within: the child’s sky and Sunday gurdwara, the April trip to Amritsar, the gutka saved for when things settle, the teen hiding how slow he got."},
+    {"from": "sg.47.F9D6", "to": "sg.47.G68H", "role": "support", "lesson": "siree.84", "why": "Prayer for mercy on all beings and never to forget the Name, applied to the absent sister in the adult item; death’s fear kept contemplative and not used as a threat."}
+  ],
+  "gaps": []
+}

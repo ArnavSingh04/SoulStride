@@ -1,0 +1,42 @@
+{
+  "group": "group.UUS",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ang 46 (closing numbers 4/11/81). It follows group.K2W (siree.80: fear of birth and death leaves when loving devotion enters) and precedes group.YYN (siree.82, 'mai dhar teree', refuge and the honour of the honourless). Stanza 1: meeting the True Guru, all sorrow goes and the Lord's peace comes to dwell in the mind; the light within shines, attuned to the One; meeting the holy, the face is made bright, as was written; sing the virtues of the Lord of the universe daily and be made pure through the True Name. Rahao: my mind, through the Guru's Word there is peace; no one's service (chaakaree) of the perfect Guru goes to waste. Stanza 2: the mind's longings are fulfilled and the treasure of the Name is found; the Creator, the Inner Knower, is always with you (pachhaan read either as 'recognise' or, in Gurugranth Darpan, as a familiar friend); by the Guru's grace the face is made bright through jap naam, daan, isnaan (remembrance, giving to others, clean living); lust, anger and greed are destroyed and all pride is given up. Stanza 3: the profit of the Name is earned and the work is complete; in grace the Lord unites and gives His own Name; coming and going end, He Himself is merciful; the true mansion and home are found by recognising the Guru's Word. Stanza 4: the Lord protects His devotees by His grace; their faces are bright here and hereafter, cherishing the True One's virtues day and night, dyed in boundless love; Nanak is ever a sacrifice to the Transcendent Lord, the ocean of peace. The movement runs from what meeting the Guru does, through the Rahao's claim that service is never wasted, to a list of what that service yields (all inner: Name, stilled longing, the Knower of hearts recognised, vices and pride falling away), then to the Name as profit, protection of the devotees and praise.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=46",
+    "https://www.gurugranthdarpan.net/0046.html"
+  ],
+  "insights": [
+    {
+      "id": "UUS.1",
+      "insight": "Rahao and stanza 2 together: no one's service of the perfect Guru goes to waste, and its yield is named, not as a visible outcome but as the Name's treasure, stilled longing, the Knower of hearts recognised as always present, and lust, anger, greed and pride wearing away. Service does not need its visible result to count.",
+      "evidence": ["sg.46.7100", "sg.46.MEU3", "sg.46.TT5Z", "sg.46.K26B", "sg.46.RW58", "sg.46.CAZK"],
+      "misunderstanding": "If I can't see my service working, it was wasted; or, the other way round, it will surely pay off in a reward, a cure or thanks.",
+      "change": "When the result doesn't show, refuse both 'wasted' and 'it will surely pay off', let anger and pride go, and keep serving (or rest honestly) in remembrance of the One who knows every heart.",
+      "lesson": "siree.81"
+    },
+    {
+      "id": "UUS.2",
+      "insight": "Meeting the True Guru, sorrow goes, peace dwells in the mind and the light within is lit; daily singing of the Lord's virtues purifies through the True Name. Mukh oojalaa is honour and radiance given by grace, not appearance.",
+      "evidence": ["sg.46.866E", "sg.46.ZDZ5", "sg.46.3ZZZ", "sg.46.MJDR"],
+      "misunderstanding": "I can tell how someone lives, or how devoted they are, by looking at their face.",
+      "change": "Read 'bright face' as honour by grace; never judge another's devotion by looks or results.",
+      "lesson": "siree.81"
+    },
+    {
+      "id": "UUS.3",
+      "insight": "The Name is the profit and the work completed; union and the Name are given in grace; the true home is found by recognising the Guru's Word; the One protects the devotees, who cherish His virtues day and night.",
+      "evidence": ["sg.46.N6HG", "sg.46.1YV6", "sg.46.76VP", "sg.46.NXFT", "sg.46.CBYQ"],
+      "misunderstanding": "Profit means worldly gain, and protection means no hardship.",
+      "change": "Count the Name as the day's real gain; do not read protection as a promise that things will go to plan.",
+      "lesson": "siree.81"
+    }
+  ],
+  "lines": [
+    {"from": "sg.46.LZ8L", "to": "sg.46.LZ8L", "role": "heading", "lesson": "siree.81", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji; every read names him and places the shabad on Ang 46."},
+    {"from": "sg.46.866E", "to": "sg.46.MJDR", "role": "context", "lesson": "siree.81", "why": "Stanza 1 (meeting the Guru, sorrow gone, light within, daily praise) opens every read as the setting for the pause; the bright-face line stays in the caution, not the stories."},
+    {"from": "sg.46.7100", "to": "sg.46.CAZK", "role": "focus", "lesson": "siree.81", "why": "The Rahao (peace through the Word; no one's service of the perfect Guru wasted) and stanza 2, which names where service goes: Name, stilled longing, the Knower of hearts always present, naam daan isnaan, and anger, greed and pride falling away. Every stage tests this: a canal path messy again, a fail by two marks, a caller who logs off, a relapse."},
+    {"from": "sg.46.N6HG", "to": "sg.46.76VP", "role": "context", "lesson": "siree.81", "why": "Stanza 3 (the Name as profit, union in grace, the true home in the Word) is named in the adult read as the shabad's own measure of gain; not staged as a story."},
+    {"from": "sg.46.NXFT", "to": "sg.46.CNNC", "role": "context", "lesson": "siree.81", "why": "Stanza 4 (protection of the devotees, faces bright here and hereafter, praise of the ocean of peace) closes the teen, young and adult reads; protection is kept from becoming a promise that the person served will recover or succeed."}
+  ],
+  "gaps": []
+}
