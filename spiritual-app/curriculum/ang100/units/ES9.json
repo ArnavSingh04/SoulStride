@@ -1,0 +1,66 @@
+{
+  "group": "group.ES9",
+  "read": "Siree Raag, Mahalla 3, shabad 21 of Guru Amar Das Ji (54 in the Raag), Ang 34–35. It follows shabad 53, where the mind is told to see Hari always present and frantic running stops in love of the True One, and precedes shabad 55, which asks when devotion can happen if one keeps weighing the right time, and sows the Name in the field with ease. Stanza 1 opens with the speaker’s own question: whom shall I serve, what shall I chant? I will go and ask the True Guru. I accept the True Guru’s will and empty self from within; this is the service and work by which the Name comes to dwell in the mind; through the Name alone peace is found, and one is adorned by the true Word. Rahao: my mind, stay awake night and day (anadin jaag) and remember Hari; guard your own crop (aapanee khetee rakh lai), for the crane (koonj) will come down on the field. Prof. Sahib Singh reads the crane as old age, which arrives as cranes land on a ripe field; the course notes say “perhaps old age”. Stanza 2: the mind’s desires are fulfilled (Sahib Singh: stilled, no longer chasing) as the Word fills it; those who worship in awe and love (bhai bhaae) day and night see Hari ever present; the mind dyed in the true Word, doubt leaves the body; the pure Master, true and deep in virtue, is found. Stanza 3: those who stay awake are saved and the sleepers robbed; not recognising the true Word, life passes like a dream; like a guest at an empty house, one goes as one came; the self-willed life is wasted, and what face will one show on going? Stanza 4: everything is the One alone, yet in ego this cannot be said; through the Guru’s Word the One is recognised and the pain of ego removed from within; I fall at the feet of those who serve their True Guru; Nanak, those found true at the true door, I am a sacrifice to them. The movement runs from not knowing what to serve, through the call to wake and guard what is growing, to what devotion sees, what sleep costs, and the humility that honours those who serve.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=34",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=35",
+    "https://www.gurugranthdarpan.net/0034.html",
+    "https://www.gurugranthdarpan.net/0035.html"
+  ],
+  "insights": [
+    {
+      "id": "ES9.1",
+      "insight": "Rahao: the mind is told to stay awake night and day, remembering Hari, and to guard its own crop because the crane will land. Something has already been sown; wakefulness is the mind’s remembering through ordinary days, and guarding is noticing what is quietly eating the crop and looking after it in the form one has now.",
+      "evidence": ["sg.34.P5MP", "sg.34.2A6C"],
+      "misunderstanding": "Staying awake in the shabad is a rule about sleep or a single heroic push, and what has started growing will look after itself.",
+      "change": "Notice what has been sown and what is eating it (a race, an absence, a new plan, a changed body), and guard it today, in the form available, without waiting for others or better conditions.",
+      "lesson": "siree.54"
+    },
+    {
+      "id": "ES9.2",
+      "insight": "Those who stay awake are saved and the sleepers robbed; not recognising the true Word, life passes like a dream, and one leaves like a guest at an empty house, as one came. “What face will one show?” is a searching question about where one’s days go.",
+      "evidence": ["sg.34.T7R4", "sg.34.76VD", "sg.34.L0PA", "sg.35.VJYE"],
+      "misunderstanding": "The robbery and “what face will you show?” are threats to frighten people, or a verdict on anyone who has lapsed.",
+      "change": "Treat a lapse as a call to wake and return now, without shame, and without using the shabad as a warning against others.",
+      "lesson": "siree.54"
+    },
+    {
+      "id": "ES9.3",
+      "insight": "“Whom shall I serve, what shall I chant? I will go and ask the True Guru.” Accepting the Guru’s will and emptying self from within is itself the service by which the Name comes to dwell in the mind.",
+      "evidence": ["sg.34.ZBB6", "sg.34.HCY0", "sg.34.H8VN"],
+      "misunderstanding": "When unsure what to practise or serve, I should keep collecting plans and design my own, or turn seva into my own contest.",
+      "change": "Take the question to the Guru’s Word and accept what it gives, even when it is not what I would choose; let “me” step aside in seva.",
+      "lesson": "siree.54"
+    },
+    {
+      "id": "ES9.4",
+      "insight": "Those who worship in awe and love, day and night, see Hari ever present; when the mind is dyed in the true Word, doubt leaves.",
+      "evidence": ["sg.34.PYCT", "sg.34.HA3M"],
+      "misunderstanding": "Only one outward form of practice counts, and doubt about whether mine counts is settled by rules about form.",
+      "change": "Let the Word, received in the form that reaches me, settle the doubt; keep reverence and love together.",
+      "lesson": "siree.54"
+    },
+    {
+      "id": "ES9.5",
+      "insight": "Everything is the One alone, yet in ego this cannot be said; through the Guru’s Word the One is recognised and ego’s pain removed. The Guru falls at the feet of those who serve their True Guru and honours those found true at the true door.",
+      "evidence": ["sg.35.MG2R", "sg.35.P75L", "sg.35.SZ9Y", "sg.35.5RQN"],
+      "misunderstanding": "Saying “all is One” is enough, whatever the ego is doing.",
+      "change": "Let recognition come through the Guru’s Word and humble honour for those who serve, not through slogans.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.34.55BM", "to": "sg.34.55BM", "role": "heading", "lesson": "siree.54", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+    {"from": "sg.34.ZBB6", "to": "sg.34.H8VN", "role": "focus", "lesson": "siree.54", "why": "Whom to serve, what to chant: ask the True Guru, accept the will, empty self; this is the service. The young story (seven tabs, accepting Thursday’s hukamnama) and the child story (seva turned into a race) are built on it."},
+    {"from": "sg.34.F8MB", "to": "sg.34.F8MB", "role": "context", "lesson": "siree.54", "why": "Peace through the Name and adornment by the true Word close stanza 1; read in place, not taught as its own insight."},
+    {"from": "sg.34.P5MP", "to": "sg.34.2A6C", "role": "focus", "lesson": "siree.54", "why": "Rahao and centre of the lesson: wake and remember Hari night and day; guard your own crop before the crane lands. Every stage’s first decision turns on what is quietly eating a crop already growing."},
+    {"from": "sg.34.GXZQ", "to": "sg.34.GXZQ", "role": "context", "lesson": "siree.54", "why": "The mind’s desires fulfilled (or, with Sahib Singh, stilled) as the Word fills it; readings differ and the lesson does not rest on it."},
+    {"from": "sg.34.PYCT", "to": "sg.34.HA3M", "role": "support", "lesson": "siree.54", "why": "Devotion in awe and love sees Hari ever present; doubt leaves the mind dyed in the Word. The adult read renders it and the adult doubt decision and twins recall answer from it."},
+    {"from": "sg.34.0DNM", "to": "sg.34.0DNM", "role": "context", "lesson": "siree.54", "why": "The pure, fathomless Master found closes stanza 2; read in place."},
+    {"from": "sg.34.T7R4", "to": "sg.35.VJYE", "role": "focus", "lesson": "siree.54", "why": "The awake saved and the sleepers robbed; life like a dream; the guest at an empty house; what face will one show. The teen read renders all four lines and the teen face decision and recall refuse shame and threat."},
+    {"from": "sg.35.MG2R", "to": "sg.35.5RQN", "role": "context", "lesson": "siree.54", "why": "Stanza 4 (ego cannot say that all is the One; recognition through the Guru’s Word; the Guru bows to those who serve) is read in place in the young and adult reads but not tested; see gaps."}
+  ],
+  "gaps": [
+    {"ids": ["sg.35.MG2R", "sg.35.P75L", "sg.35.SZ9Y", "sg.35.5RQN"], "why": "Insight ES9.5 (in ego it cannot be said that all is the One; recognition through the Guru’s Word; honour for those who serve the True Guru) is read in place in the young read (MG2R–P75L) and the adult read (SZ9Y) but no decision tests it. The lesson’s centre is guarding a crop already growing; a story about the limits of saying “all is One” in ego would need its own dilemma and belongs with the haumai lessons nearby."}
+  ]
+}
