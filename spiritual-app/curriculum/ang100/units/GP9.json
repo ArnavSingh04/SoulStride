@@ -1,0 +1,59 @@
+{
+ "group": "group.GP9",
+ "read": "Guru Arjan Dev Ji (Siree Raag, Mahalla 5, Ang 50; it follows the shabad praising the True Guru as a deep ocean of peace and precedes the herder shabad of group.0T7). Stanza 1: thinking it sweet, I ate it, and a bitter taste arose; one makes brothers, friends and companions and stays absorbed in maya (bikhiaa) to no end (Darpan reads baad as the strife maya keeps stirring among them; SriGranth as ‘in vain’); departure comes without delay, and without the Name one is left stunned (bisamaad; Darpan instead reads it as the wonder that, apart from the Name, all passes so quickly). Rahao: my mind, commit yourself to the True Guru’s service; whatever is seen will perish; give up your own mind’s counsel (man kee mat tiaag). Stanza 2: like a maddened dog running in all ten directions, the greedy creature does not discern and eats everything, fit and unfit; intoxicated by lust and anger, it falls into birth again and again. Stanza 3: maya has spread its net and placed bait inside; the bird of craving is caught and, O mother (maae is an address), cannot get out; not knowing the One who made it, it keeps coming and going. Stanza 4: the world is enticed in many ways and forms; only those whom the all-powerful, infinite Lord protects are kept; Hari’s people are freed through loving attunement (liv) to Hari, and Nanak is forever a sacrifice. The movement runs from a sweet taste turned bitter, through the restless dog and the trapped bird, to a change of counsel (the Guru’s service instead of the mind’s own reasoning) and ends on protection and love, not on willpower.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+  "https://www.gurugranthdarpan.net/0050.html"
+ ],
+ "insights": [
+  {
+   "id": "GP9.1",
+   "insight": "The bait is genuinely sweet and the bird in the net is the mind’s own craving; once caught it cannot get itself out, so the mind’s clever escape plans tend to keep the bait and tighten the net.",
+   "evidence": ["sg.50.NJZX", "sg.50.EKPA", "sg.50.4TAF", "sg.50.GF51"],
+   "misunderstanding": "Either anything pleasant is a trap to run from, or I can outsmart the trap with a clever plan of my own.",
+   "change": "Recognise a sweet start turned bitter and notice when the escape plan is the same craving in new clothes (a cover story, ‘use the anger’, a passive-income course, one last call).",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.2",
+   "insight": "The Rahao answers with a change of counsel, not a cleverer plan: give up the mind’s own reasoning and take up the True Guru’s service, because all that is seen passes.",
+   "evidence": ["sg.50.5GN7", "sg.50.SPLG"],
+   "misunderstanding": "Serving the Guru is one more item for a busy, self-managed life, or a private repair job done in secret.",
+   "change": "Stop being the only judge of one’s own craving: let the Guru’s way and trusted people steer, and turn restless attention toward service with others.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.3",
+   "insight": "Greed runs like a maddened dog in ten directions and eats fit and unfit; lust and anger intoxicate.",
+   "evidence": ["sg.50.MZS8", "sg.50.5RXV", "sg.50.ZZTC"],
+   "misunderstanding": "The image is an insult aimed at other people, or proof that earning, sport or friendship are bad.",
+   "change": "Notice where a craving has attention running everywhere (five incomes, a roar to chase) without renouncing the good things themselves.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.4",
+   "insight": "Companions gathered inside the same pull do not free one another, and departure comes without delay; without the Name one is left stunned.",
+   "evidence": ["sg.50.3KD3", "sg.50.EPTG"],
+   "misunderstanding": "Friendship itself is the problem.",
+   "change": "See when a shared pull, or a cheering crowd, is feeding the craving, while keeping the friends who stay.",
+   "lesson": "siree.91"
+  },
+  {
+   "id": "GP9.5",
+   "insight": "The world is enticed in countless ways; those the infinite Lord protects are kept, and Hari’s people are freed through loving attunement rather than by their own force.",
+   "evidence": ["sg.50.HEUU", "sg.50.105A", "sg.50.TTRY"],
+   "misunderstanding": "Escape depends entirely on my willpower.",
+   "change": "Lean on the One who keeps and on loving attention, instead of relying on willpower alone.",
+   "lesson": "siree.91"
+  }
+ ],
+ "lines": [
+  {"from": "sg.50.AAYK", "to": "sg.50.AAYK", "role": "heading", "lesson": "siree.91", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.50.NJZX", "to": "sg.50.SPLG", "role": "focus", "lesson": "siree.91", "why": "Opening excerpt: sweet turned bitter, companions held in the same pull, sudden departure, and the Rahao that replaces the mind’s own counsel with the True Guru’s service."},
+  {"from": "sg.50.MZS8", "to": "sg.50.ZZTC", "role": "support", "lesson": "siree.91", "why": "The maddened dog of greed and the intoxication of lust and anger; carried in the teen, young and adult reads (the child read keeps to the net and the bird) and in the teen anger and young multi-income stories."},
+  {"from": "sg.50.EKPA", "to": "sg.50.GF51", "role": "focus", "lesson": "siree.91", "why": "The net with bait inside and the bird of craving that cannot free itself; the image every decision tests."},
+  {"from": "sg.50.HEUU", "to": "sg.50.HEUU", "role": "support", "lesson": "siree.91", "why": "The world enticed in countless ways; read in the young and adult reads as the setting of the closing turn."},
+  {"from": "sg.50.105A", "to": "sg.50.TTRY", "role": "focus", "lesson": "siree.91", "why": "The close: protection by the infinite Lord and release through loving attunement, which keeps the remedy from becoming willpower."}
+ ],
+ "gaps": []
+}

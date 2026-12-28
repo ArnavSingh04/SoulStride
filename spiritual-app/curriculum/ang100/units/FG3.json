@@ -1,0 +1,61 @@
+{
+  "group": "group.FG3",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Angs 49–50 (closing numbers 4/20/90). The shabad opens by calling the saintly, addressed as brothers, to meet together and cherish the True Name, and to tie up provisions (tosaa) for the soul that go along here and hereafter; they are obtained from the perfect Guru through His gracious glance, and the gift comes by grace to the one on whom He is kind. Rahao: O my mind, none is as great as the Guru; no second place comes into view; through the Guru one meets the True One (Sahib Singh reads it the other way round: the True One is the One who joins a person to the Guru). Stanza 2: whoever goes and sees the Guru obtains all treasures; fortunate, O mother, are those whose minds are attached to the Guru’s feet; the Guru is the Giver, all-powerful, pervading all; the Guru is Parmesar and Parbrahm, who carries the drowning across. Stanza 3: with what mouth can the Guru, the all-powerful Cause of causes, be praised? Those foreheads on which the Guru has placed His hand stay steady; the Guru gave the nectar of the Name to drink, provision (or, in Sahib Singh’s gloss of path, the regimen or remedy) for the path of birth and death; serving the Guru, the destroyer of fear, pain is gone. Stanza 4: the True Guru is deep and profound, an ocean of peace, destroyer of faults; whoever serves their Guru is not struck by death’s messenger; I have searched the universe and nothing weighs equal to the Guru; the True Guru has given the treasure of the Name, and Nanak’s mind is adorned with peace. The movement runs from a shared call to pack the soul’s provision, through the Rahao’s confession that no other place appears, to praise that runs out of words and ends in the peace of the Name received. It follows group.KV5 (siree.89: a hunger for the One, searching all four directions) and precedes group.GP9 (siree.91: sweet turned bitter, the mind’s own cleverness). KV5 searches for the One; FG3 declares the search ended in the Guru; GP9 warns against trusting the mind’s own cleverness.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=49",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=50",
+    "https://www.gurugranthdarpan.net/0049.html",
+    "https://www.gurugranthdarpan.net/0050.html"
+  ],
+  "insights": [
+    {
+      "id": "FG3.1",
+      "insight": "Rahao: none is as great as the Guru; no second place comes into view; through the Guru one meets the True One. Among every person, voice and tool a mind leans on, the Guru alone holds this place.",
+      "evidence": ["sg.49.3R1T", "sg.49.H984"],
+      "misunderstanding": "My steadiness rests on one person or voice I can lean on, even if that’s only me.",
+      "change": "Keep valuing helpers, teachers, partners and tools without putting any of them where the Guru stands; bring the question that frightens or unsettles to the Guru’s Word.",
+      "lesson": "siree.90"
+    },
+    {
+      "id": "FG3.2",
+      "insight": "The opening is a shared call: friends meet together to cherish the True Name and tie up the soul’s provision that goes along here and hereafter. The provision is the Name, not an object, and it is cherished in company.",
+      "evidence": ["sg.49.VQ1D", "sg.49.39X3"],
+      "misunderstanding": "The bundle must be an object packed before a trip, or something I carry alone.",
+      "change": "Let others gather with me to read, sing and cherish the Name, especially when life narrows.",
+      "lesson": "siree.90"
+    },
+    {
+      "id": "FG3.3",
+      "insight": "The provision is received from the perfect Guru through a gracious glance; it comes by grace, not by being earned through fear, repetition or more reassurance.",
+      "evidence": ["sg.49.A9FX", "sg.49.XY4P"],
+      "misunderstanding": "Waheguru only listens if I do everything perfectly, so I must do it twice to be safe.",
+      "change": "Approach the Guru as the Giver who gives out of kindness, not as someone to be frightened of.",
+      "lesson": "siree.90"
+    },
+    {
+      "id": "FG3.4",
+      "insight": "Stanzas 2 and 3 praise the Guru as Giver, all-powerful, Parmesar and Parbrahm, who carries the drowning across; those on whose foreheads the Guru’s hand rests stay steady, and fear and pain go. Steadiness is credited to the Guru’s hand, not to collecting more answers.",
+      "evidence": ["sg.49.TL23", "sg.49.89WU", "sg.49.0KC8", "sg.49.UV91", "sg.49.EERT", "sg.49.HNZB", "sg.49.EHAY", "sg.49.EW80"],
+      "misunderstanding": "“Gur paramesar” lets any living teacher, sant or healer claim the Guru’s place.",
+      "change": "Honour the Guru as Gurmat understands the Guru, and decline to put any person, however kind or holy-seeming, in that place, without contempt for them.",
+      "lesson": "siree.90"
+    },
+    {
+      "id": "FG3.5",
+      "insight": "The True Guru is a deep ocean of peace; searching the universe, nothing weighs equal to the Guru, who gives the treasure of the Name, and the mind is adorned with peace. Death’s messenger is spiritual imagery for fear losing its grip, not a promise about the body.",
+      "evidence": ["sg.50.K7NV", "sg.50.2EC9", "sg.50.EAC0", "sg.50.W4PR"],
+      "misunderstanding": "Death’s messenger is a threat, and serving the Guru guarantees that nothing bad will happen.",
+      "change": "Rest in the Guru’s gift without asking it for promises about exams, illness or outcomes.",
+      "lesson": "siree.90"
+    }
+  ],
+  "lines": [
+    {"from": "sg.49.QVTP", "to": "sg.49.QVTP", "role": "heading", "lesson": "siree.90", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.49.VQ1D", "to": "sg.49.H984", "role": "focus", "lesson": "siree.90", "why": "Friends meet to cherish the Name and tie up the soul’s provision, received by grace from the perfect Guru; the Rahao: none as great as the Guru, no second place. Carries every stage’s decision."},
+    {"from": "sg.49.TL23", "to": "sg.49.UV91", "role": "support", "lesson": "siree.90", "why": "The Guru as Giver and as Parmesar who carries the drowning across; read in the child and young stages, handled in the caution so it never endorses a living human guru."},
+    {"from": "sg.49.EERT", "to": "sg.49.EW80", "role": "support", "lesson": "siree.90", "why": "Praise beyond words; the Guru’s hand keeps foreheads steady; fear and pain go. Grounds the steadiness that the teen’s chatbot and the child’s brother cannot give."},
+    {"from": "sg.50.K7NV", "to": "sg.50.2EC9", "role": "support", "lesson": "siree.90", "why": "Ocean of peace; death’s messenger does not strike the one who serves. Kept as spiritual imagery; not quoted as a promise in any stage."},
+    {"from": "sg.50.EAC0", "to": "sg.50.W4PR", "role": "focus", "lesson": "siree.90", "why": "Searching the universe, nothing weighs equal to the Guru, who gives the treasure of the Name; closes every read and answers the Rahao."}
+  ],
+  "gaps": []
+}

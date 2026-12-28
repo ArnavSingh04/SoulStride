@@ -1,0 +1,57 @@
+{
+  "group": "group.MPA",
+  "read": "Siree Raag shabad 87 (Ang 48) by Guru Arjan Dev Ji, between shabad 86 (from whom can one hide when the One is ever present) and shabad 88 (the true omen is whatever leads to remembering the Name). It opens in the language of work and wages: make the effort (udam) and remember Hari; by great fortune (vaddabhaagee), earn this wealth; in the company of saints, remembering scrubs off the grime of many lifetimes. The rahao is addressed to the Guru’s own mind: chant Ram’s Name; enjoy the fruit the mind longs for, and all grief and anguish end. Stanza 2 turns: the Lord for whose sake this body was taken is seen alongside, pervading water, land and sky, beholding all with a glance of grace. Stanza 3: mind and body become pure as love for the True One takes hold; whoever dwells on the feet of the Supreme Lord has done every chant and austerity. Stanza 4 names the wealth: the Lord’s Name is gems, jewels, rubies and nectar; servant Nanak sings the Lord’s virtues in peace, poise, bliss and delight.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+    "https://www.gurugranthdarpan.net/0048.html"
+  ],
+  "insights": [
+    {
+      "id": "MPA.1",
+      "insight": "Udam kar: remembering is real effort, spoken of like earning a living, and it is done in holy company; the effort is held within grace (vaddabhaagee), not a way of buying it.",
+      "evidence": ["sg.48.4VZ3", "sg.48.LF1P"],
+      "misunderstanding": "Effort only makes sense while someone is counting it, or the remembering can be done just as well alone in bed.",
+      "change": "Keep turning up to remember with others after the form is signed or the chart is gone.",
+      "lesson": "siree.87"
+    },
+    {
+      "id": "MPA.2",
+      "insight": "The rahao affirms the fruit the mind longs for and the end of grief, as the fruit of chanting the Name; it is tasted in remembering, not handed out as a separate prize, guarantee or score.",
+      "evidence": ["sg.48.Q7VQ", "sg.48.DMFD"],
+      "misunderstanding": "A reward for practice must be something I can collect, show or promise to others.",
+      "change": "Stop asking the practice for a payout to point to, and keep the Guru’s promise whole instead of trimming it into an advertisement.",
+      "lesson": "siree.87"
+    },
+    {
+      "id": "MPA.3",
+      "insight": "The turn: the One for whose sake this body was taken is seen alongside, pervading water, land and sky; the purpose of the effort is near, not waiting at the end of a chart, a graph or a full hall.",
+      "evidence": ["sg.48.B8BQ", "sg.48.1KGN"],
+      "misunderstanding": "What the effort is for lies further on, once results or numbers arrive.",
+      "change": "Look for the One in the room of four, the pool, the forty minutes on the carpet.",
+      "lesson": "siree.87"
+    },
+    {
+      "id": "MPA.4",
+      "insight": "Love for the True One makes mind and body clean, and holding to the Lord’s feet counts as every chant and austerity; disciplines are not a pile of points to be stacked.",
+      "evidence": ["sg.48.Z0CH", "sg.48.VRYN"],
+      "misunderstanding": "Devotion is a scoreboard of disciplines, and a missed morning cancels it.",
+      "change": "Keep the practices and drop the score.",
+      "lesson": "siree.87"
+    },
+    {
+      "id": "MPA.5",
+      "insight": "The wealth earned at the start is named at the end: the Name itself is the gems, rubies and nectar, sung in peace, poise and bliss.",
+      "evidence": ["sg.48.UA0N", "sg.48.EM3U"],
+      "misunderstanding": "The jewels and wealth are material gain or an outside reward.",
+      "change": "Read the earning language through the closing stanza: the treasure is the Name and its singing.",
+      "lesson": "siree.87"
+    }
+  ],
+  "lines": [
+    {"from": "sg.48.KYYF", "to": "sg.48.KYYF", "role": "heading", "lesson": "siree.87", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji as the author."},
+    {"from": "sg.48.4VZ3", "to": "sg.48.1KGN", "role": "focus", "lesson": "siree.87", "why": "Udam and earning in holy company, the rahao on the fruit and grief ending, and the turn to the One seen alongside: the whole arc the four stories test."},
+    {"from": "sg.48.Z0CH", "to": "sg.48.VRYN", "role": "support", "lesson": "siree.87", "why": "Love purifies and holding to the Lord’s feet is every chant and austerity; carries the teen points spreadsheet and is read in teen, young and adult."},
+    {"from": "sg.48.UA0N", "to": "sg.48.EM3U", "role": "support", "lesson": "siree.87", "why": "Names the wealth as the Name itself (jewels and nectar), which every stage’s read uses to interpret the opening language of earning."}
+  ],
+  "gaps": []
+}

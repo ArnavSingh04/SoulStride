@@ -1,0 +1,63 @@
+{
+  "group": "group.X4T",
+  "read": "Guru Arjan Dev Ji, Siree Raag, shabad 88 (Mahalla 5, 18th), between shabad 87 (effort to remember the Lord in holy company) and shabad 89 (the hunger of body and mind for the pure Master). Stanza 1 opens on the measuring tools of the day: that alone is the true shastra and that alone the true omen (saun) by which the Lord’s Name is repeated (Prof. Sahib Singh reads “that alone” as the Guru, the true shastra and omen-book; others read it as whatever leads to the Name). The Guru has given the wealth of the Lord’s lotus feet and the one without a place has found a place; the true capital and true discipline is singing His virtues through all eight watches; by grace God is met and dying, coming and going end. Rahao: my mind, love and remember the Lord always with one love (ik rang); He pervades every heart and is always with us as helper. Stanza 2: how can I count the measure of the joys of remembering Govind? Those who taste are satisfied, and the soul (jind) knows that taste; in the saints’ company the forgiving Beloved dwells in the mind; whoever has served their own Lord is king of kings. Stanza 3: the occasion (ausar) when the Lord’s praise and virtues are sung is worth millions of holy baths; no gift equals a tongue that utters His virtues; casting a merciful glance, the Lord dwells in mind and body; life, body and wealth are His and I am forever a sacrifice. Stanza 4: one whom the Creator unites is never parted; the true Creator has cut His servants’ bonds; He has set the strayed on the path without weighing virtues and faults; Nanak takes the refuge of the One who is the support of every heart. The shabad moves from rejecting outside reckonings of time and fortune, through uncountable joy and the worth of the moment of praise, to grace that does not first audit the strayed.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=48",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=49",
+    "https://www.gurugranthdarpan.net/0048.html",
+    "https://www.gurugranthdarpan.net/0049.html"
+  ],
+  "insights": [
+    {
+      "id": "X4T.1",
+      "insight": "The true shastra and the true omen is whatever leads to repeating the Name (in Sahib Singh’s reading, the Guru himself): signs, lucky hours and omen-books are not the measure of a good beginning.",
+      "evidence": ["sg.48.5Q9F"],
+      "misunderstanding": "A beginning must wait for a good sign or an auspicious date, and remembrance or paath can serve as a stronger charm against a bad one.",
+      "change": "Begin in remembrance; honour people who keep dates and customs without letting a sign, or the later outcome, deliver the verdict.",
+      "lesson": "siree.88"
+    },
+    {
+      "id": "X4T.2",
+      "insight": "Rahao: love the Lord always with one love; the One pervades every heart and is always beside us as helper, so no day or place is outside His company.",
+      "evidence": ["sg.48.0RUK", "sg.48.X58H"],
+      "misunderstanding": "The One is closer on special days or after a good omen.",
+      "change": "Remember the One who is already present in the ordinary moment, at the pool door or in a front room.",
+      "lesson": "siree.88"
+    },
+    {
+      "id": "X4T.3",
+      "insight": "The occasion when praise is sung is worth millions of holy baths; praise through all eight watches is the true capital; the joys of remembering cannot be counted, only tasted.",
+      "evidence": ["sg.48.HMV5", "sg.48.P61R", "sg.48.HUMR", "sg.49.H56W"],
+      "misunderstanding": "An occasion counts by its date, crowd or recorded result; a small or flawed one is only a rehearsal.",
+      "change": "Treat the moment of praise in hand as the real occasion, without ranking small above great or great above small.",
+      "lesson": "siree.88"
+    },
+    {
+      "id": "X4T.4",
+      "insight": "The Creator sets the strayed on the path without weighing virtues and faults: grace does not wait for one’s account to balance.",
+      "evidence": ["sg.49.6H3G", "sg.49.57H6", "sg.49.GT85"],
+      "misunderstanding": "I must first earn my way back with payments, probation or ten good deeds; or, conversely, grace means what I did to others no longer matters.",
+      "change": "Return now as I am, and put right what I owe because it is right, not as the price of return.",
+      "lesson": "siree.88"
+    },
+    {
+      "id": "X4T.5",
+      "insight": "The homeless find a place through the Guru’s gift of the Lord’s feet; in the saints’ company the forgiving Beloved dwells in the mind; life, body and wealth are His.",
+      "evidence": ["sg.48.VRTQ", "sg.49.6ZDF", "sg.49.2QP8", "sg.49.NULY"],
+      "misunderstanding": "My place in the sangat depends on my record or my standing.",
+      "change": "Take the place given rather than the one earned, and sit down in company.",
+      "lesson": "siree.88"
+    }
+  ],
+  "lines": [
+    {"from": "sg.48.STRX", "to": "sg.48.STRX", "role": "heading", "lesson": "siree.88", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.48.5Q9F", "to": "sg.48.X58H", "role": "focus", "lesson": "siree.88", "why": "The opening excerpt: the true shastra and omen is what leads to the Name, the placeless given a place, praise as true capital, grace ending coming and going, and the rahao of one love for the helper in every heart. Child, teen and young decisions turn on the opening line and the rahao."},
+    {"from": "sg.48.P61R", "to": "sg.49.3Z17", "role": "support", "lesson": "siree.88", "why": "Uncountable joy known by tasting supports the teen’s front-room shabad; the forgiving Beloved in the saints’ company supports the adult’s return to sit in the sangat. King of kings is left in the read only, not taught as status."},
+    {"from": "sg.49.H56W", "to": "sg.49.H56W", "role": "focus", "lesson": "siree.88", "why": "The occasion of praise worth millions of holy baths: excerpted for the teen’s choice between a Thursday Sukhmani Sahib and the Gurpurab hall, and the adult recall about Sangrand."},
+    {"from": "sg.49.USTG", "to": "sg.49.2QP8", "role": "support", "lesson": "siree.88", "why": "No gift equals a praising tongue; life, body and wealth are His: read in the young stage beside the opening, where an Ardas offers the start to the Giver."},
+    {"from": "sg.49.57H6", "to": "sg.49.GT85", "role": "support", "lesson": "siree.88", "why": "Union that does not part and bonds cut: read in the adult stage leading into the return."},
+    {"from": "sg.49.6H3G", "to": "sg.49.6H3G", "role": "focus", "lesson": "siree.88", "why": "The strayed set on the path without weighing virtues and faults: the adult’s car-park return and the Balbir item, the child’s brother at bedtime and the young recall at the class door."},
+    {"from": "sg.49.NULY", "to": "sg.49.NULY", "role": "support", "lesson": "siree.88", "why": "Nanak’s refuge in the support of every heart closes the shabad and echoes the rahao; read in the young and adult stages."}
+  ],
+  "gaps": []
+}

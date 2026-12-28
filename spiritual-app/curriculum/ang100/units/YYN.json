@@ -1,0 +1,63 @@
+{
+ "group": "group.YYN",
+ "read": "Siree Raag, Mahalla 5, shabad 82 (Ang 46), by Guru Arjan Dev Ji; it follows shabad 81 (meeting the Guru ends sorrow; no service of the perfect Guru goes to waste) and precedes shabad 83 (make the One your friend). Stanza 1: if the perfect True Guru is met, the treasure of the Word is found; by Your grace, God, we remember the nectar Name; the pain of birth and death is cut away and attention settles with ease (sahaj). The rahao turns to the speaker’s own mind: seek God’s refuge; without Hari there is no other; remember the one Name. Stanza 2: the worth of the bottomless ocean of virtues cannot be told; fortunate one, join the sangat and buy the true Word; serve the ocean of peace, King above kings. Stanza 3 becomes first-person confession: the support of the lotus feet is my only place; Supreme Lord, You are my support (dhar) and I live by Your strength (terai taan rahaau); God, You are the honour of those without honour (nimaaniaa maan); let me merge with You. Stanza 4: remember and adore Gobind through all eight watches; He has kept soul (or beings), breath, body and wealth and by grace kept life; Nanak, God, the forgiving Supreme Lord, has lifted every fault. The shabad ends in grace and forgiveness, not in achievement.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=46",
+  "https://www.gurugranthdarpan.net/0046.html"
+ ],
+ "insights": [
+  {
+   "id": "YYN.1",
+   "insight": "The speaker claims no strength or standing of his own: the One is his support, he lives by the One’s strength, and the One is the honour of those without honour. When my own strength gives out or my standing is taken away, I need neither fake it nor write myself off; I can rest my weight on the One and take the next plain step as I am.",
+   "evidence": ["sg.46.2SXJ", "sg.46.MA41", "sg.46.VMKT"],
+   "misunderstanding": "My footing is my own strength and standing; when they go I either have to fake them or I’m nothing.",
+   "change": "Admit the strength or standing has gone, stop propping myself up with a front, stop writing myself off, and act from the One’s footing.",
+   "lesson": "siree.82"
+  },
+  {
+   "id": "YYN.2",
+   "insight": "The rahao is addressed to the speaker’s own mind: seek refuge, there is no other, remember the one Name. ‘No other’ names where the final footing lies; it is not a rule against needing or accepting people’s help.",
+   "evidence": ["sg.46.VQ3E", "sg.46.9KFW"],
+   "misunderstanding": "Relying on Waheguru means refusing help from people, or proving I can manage alone.",
+   "change": "Let people help (a sister, a parent, a spouse, a night sitter) without making them or my pride my footing.",
+   "lesson": "siree.82"
+  },
+  {
+   "id": "YYN.3",
+   "insight": "The closing confesses being kept (soul, breath, body, wealth, life) and forgiven: the forgiving Lord lifts every fault. One reading takes the life kept as spiritual life; it is grace confessed, not a guarantee of safety.",
+   "evidence": ["sg.46.F7ZY", "sg.46.27G6"],
+   "misunderstanding": "Protection means nothing bad will happen, and a fault I commit when exhausted is mine to bury or to be punished for alone.",
+   "change": "Set a fault down before the forgiving One and say sorry to the person hurt, without burying it or turning it into a verdict on myself.",
+   "lesson": "siree.82"
+  },
+  {
+   "id": "YYN.4",
+   "insight": "The worth of the ocean of virtues cannot be told; the fortunate join the sangat, buy the true Word and serve the King above kings.",
+   "evidence": ["sg.46.MC3J", "sg.46.NEYL", "sg.46.6V11"],
+   "misunderstanding": "Sangat and the Word are for people who already have standing.",
+   "change": "Come to the sangat and the Word as I am.",
+   "lesson": null
+  },
+  {
+   "id": "YYN.5",
+   "insight": "Meeting the perfect Guru brings the treasure of the Word; by grace remembrance of the Name settles with ease and the pain of birth and death is cut away.",
+   "evidence": ["sg.46.VD8D", "sg.46.EXA3", "sg.46.XZQ9"],
+   "misunderstanding": "Remembrance must be forced by my own effort.",
+   "change": "Ask for the grace to remember rather than grinding it out.",
+   "lesson": null
+  }
+ ],
+ "lines": [
+  {"from": "sg.46.Q570", "to": "sg.46.Q570", "role": "heading", "lesson": "siree.82", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.46.VD8D", "to": "sg.46.XZQ9", "role": "support", "lesson": "siree.82", "why": "Opening stanza (treasure of the Word through the Guru, remembrance settling by grace) is summarised in the young read to place the pause; its own insight stays in optional study."},
+  {"from": "sg.46.VQ3E", "to": "sg.46.9KFW", "role": "focus", "lesson": "siree.82", "why": "Rahao: the speaker tells his own mind to seek refuge; there is no other; remember the one Name. Every read quotes it."},
+  {"from": "sg.46.MC3J", "to": "sg.46.6V11", "role": "support", "lesson": "siree.82", "why": "Stanza 2’s sangat and true Word appear in the young read as context; the ocean of virtues and King of kings are not developed."},
+  {"from": "sg.46.2SXJ", "to": "sg.46.VMKT", "role": "focus", "lesson": "siree.82", "why": "First-person centre of the lesson: lotus feet the only place, “I live by Your strength”, honour of the honourless; tested in all four stages."},
+  {"from": "sg.46.LQPV", "to": "sg.46.LQPV", "role": "context", "lesson": "siree.82", "why": "Remembering Gobind through all eight watches is read in place as the opening of stanza 4; no read quotes it and it is not taught separately."},
+  {"from": "sg.46.F7ZY", "to": "sg.46.27G6", "role": "focus", "lesson": "siree.82", "why": "Kept and forgiven: taught in the adult stage, where a carer sets down a fault before the forgiving One, with the caution that protection is not a promise of safety."}
+ ],
+ "gaps": [
+  "YYN.4: stanza 2 (the untellable worth of the ocean of virtues, buying the true Word in sangat, serving the King above kings) is mentioned only in the young read; a later lesson could teach coming to sangat without standing, but siree.68 (group.0CJ) already covers approaching without standing, so it was not duplicated here.",
+  "YYN.5: the opening stanza on grace and sahaj remembrance is summarised in the young read only; its teaching that remembrance is given by grace rather than forced overlaps siree.44 (group.1E8) and is left to optional study."
+ ]
+}
