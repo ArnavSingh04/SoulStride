@@ -1,13 +1,14 @@
-# Building and releasing the Ang 100 edition (Teaching 2.10.0)
+# Building and releasing the Ang 100 edition (Teaching 2.10.0, 2.11.0, …)
 
-The Ang 100 edition succeeds Teaching 2.9.0. It was planned under the working label 3.0.0; it ships as **2.10.0 on the existing teaching pointer**. Teaching 2.9.0 stays byte-reproducible (`npm run pack:build` → manifest `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`) and keeps its own checks (`throughSohila`, `--through-sohila`).
+The Ang 100 edition succeeds Teaching 2.9.0. It was planned under the working label 3.0.0; it ships on the **existing teaching pointer as a chain of interim 2.x editions** while lessons keep landing: 2.10.0 (published, manifest `813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf`, 191 lessons through `sg.68.PWTE`), then 2.11.0 (being built), 2.12.0 … Teaching 2.9.0 stays byte-reproducible (`npm run pack:build` → manifest `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`) and keeps its own checks (`throughSohila`, `--through-sohila`).
 
 ## Version decision and its evidence
 
 [tests/preview120.test.ts](../../tests/preview120.test.ts) runs Preview 120's own code, vendored byte-for-byte from `57bd63d` in [tests/preview120](../../tests/preview120) (validators, acceptance path, Learn path, chapters, player, progress, merge, deep links, path geometry). On a ~300-lesson synthetic release and on the current staged build it shows:
 
-- 120 accepts 2.10.0 after its 2.9.0 seed, on a cold start from cache, and rolls back to 2.9.0.
-- 120 lays out the whole path (main journey and all six compositions), labels every composition from the new chapters, searches them, resolves every lesson and all 185 historical identities as deep links, plays every Siree and Maajh lesson in all 12 profiles with a wrong answer, completion and delayed review, and resumes a parked 2.9.0 study in its successor without awarding credit.
+- 120 accepted 2.10.0 after its 2.9.0 seed. It accepts the next edition (2.11.0) over a 2.10.0 cache and over the bare 2.9.0 seed, on a cold start from cache, and rolls back to 2.10.0 (never straight past it to 2.9.0).
+- Every 2.9.0 and 2.10.0 identity, destination, first excerpt of an authored story and completion survives in 2.11.0.
+- On a release-shaped 2.11.0 (the real lessons completed with test-only placeholders) 120 lays out the whole path (main journey and all six compositions), labels every composition from the new chapters, searches them, resolves every lesson and every historical identity as deep links, plays every Siree and Maajh lesson in all 12 profiles with a wrong answer, completion and delayed review, and resumes a study parked in 2.9.0 or 2.10.0 in its destination without awarding credit.
 - A `3.0.0` label would be refused by 120 (`/^2\.\d{1,5}\.\d{1,5}$/`), with no other incompatibility.
 
 So installed phones receive the edition without a new binary, and the server needs no new route. A negotiated 3.x channel (`X-Teaching-Major`, `soul.edition_channel`, migration 005) was built and tested in commit `5599f4e` and reverted in `b809e60`; recover it from there only if a future format is truly breaking, and then bump the major.
@@ -19,10 +20,10 @@ The client in this branch validates with exactly 120's files (`shared/v2.ts`, `s
 | Command | Output | Use |
 |---|---|---|
 | `npm run pack:build` | `dist/v2`, `dist/course-v2.json`, … | 2.9.0 only, unchanged |
-| `npm run pack:build:next` | `dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json, archive-2.7.json, editorial.json, build.json}` | staged 2.10.0 with whatever lessons exist |
+| `npm run pack:build:next` | `dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json, archive-2.7.json, editorial.json, build.json}` | staged `next.version` (2.11.0) with whatever lessons exist |
 | `npm run pack:build:release` | same, `mode: "release"` | fails unless the whole scope is done |
 
-Both successor builds rebuild 2.9.0 first and validate 2.10.0 against it in both directions. `build.json` records the summary, the release scope and every gap.
+Both successor builds rebuild 2.9.0 first and check the new edition against **every published edition a phone can hold** ([editions.ts](../life/editions.ts)): the 2.9.0 seed (rebuilt, must match the ledger) and each published interim edition stored byte for byte in [curriculum/editions](../editions)`/<version>/manifest.json` (hash pinned by the ledger). The new edition must name the newest published one as `previous`, be accepted over each of them, roll back to its `previous`, keep every inventory row, identity and destination, and keep the first excerpt of every story authored in any of them. A staged build may never ship fewer inventory rows than a published edition (`floor`): if a lesson for an already shipped group disappears or fails, the build stops and names it. `build.json` records the summary, `acceptedOver`, `rollbackTo`, the release scope and every gap.
 
 **Staged** works with zero, some or all lessons. A rewrite group whose prior lessons are not all claimed keeps its archived 2.7 lesson(s). New groups ship up to the last contiguous authored one, so every shipped inventory row has a lesson; later lessons wait (`pending-new`). Lessons that fail checks are excluded and listed (`excluded`); decision-map problems are listed (`decision`).
 
@@ -73,10 +74,17 @@ Synthetic release with 296 lessons padded to the largest 2.9.0 variant: manifest
 
 Learn groups by `strand` and names it from the chapter's first segment; Home and Lesson show `chapter`; search uses titles and `chapterTitles`; themes come from `topic`; deep links resolve lesson IDs and origins; progress, reviews, XP, parked steps, bookmarks and reading positions are keyed by lesson or occurrence IDs, never by order or batch; a changed edition re-aligns a saved step by question ID. Ang blocks are unchanged, so cached pages stay valid.
 
-## Rollout (lead only; remote writes)
+## Cutting each interim edition (lead only; remote writes)
 
-1. `npm run pack:build:release` and every check above at one commit; record the digest from `dist/next/build.json`.
-2. Stage from the successor build: `SS_COURSE_BUILD=next SS_COURSE=verified node --import tsx course-admin.ts stage <sha>` in `platform/`, then `verify <sha>`.
-3. Activate on the teaching pointer: `activate <sha> 2.10.0 2.9.0` (with `SS_COURSE_BUILD=next`). Roll back with `activate <2.9.0 sha> 2.9.0 2.10.0`.
-4. A release check of an APK that seeds 2.9.0 against the hosted successor: `SS_HOSTED_EDITION=<2.10.0 sha>` for `scripts/delivery-gate.cjs` (it validates the hosted manifest against the APK's seed as the device does).
-5. Journal: `node scripts/ledger.cjs --v2 --dist dist/next <commit> <build> sg.101.V15C` only after remote verification.
+Every edition is immutable once published; a phone may hold the 2.9.0 seed and any published interim edition. For edition N with predecessor P (today N = 2.11.0, P = 2.10.0):
+
+1. **Version.** `curriculum/life/next.ts` already says `{version:N, previous:P}`. P must be the newest entry in the ledger's `courseTeaching.published`.
+2. **Build and check** at one clean commit: `npm run pack:build:next` (or `:release` for the final edition), `npm run verify`, then `node scripts/appendix-check.cjs --dist dist/next`, `node scripts/review-choices-v2.cjs --dist dist/next`, `node scripts/teaching-review.cjs --dist dist/next`, `node scripts/decisions.cjs --dist dist/next`, `node scripts/ledger.cjs --v2 --dist dist/next --candidate`. Record `digest` and `reviewDigest` from `dist/next/build.json`.
+3. **Stage and verify** in `platform/`: `SS_COURSE_BUILD=next SS_COURSE=verified node --import tsx course-admin.ts stage <digest>`, then `verify <digest>`.
+4. **Activate expecting the current edition**: `activate <digest> N P` (with `SS_COURSE_BUILD=next`). The server keeps P as the fallback. Refetch the descriptor, manifest and objects; for an APK that seeds 2.9.0 run `scripts/delivery-gate.cjs` with `SS_HOSTED_EDITION=<digest>` (it accepts the hosted edition over the seed and over the stored P, and checks the rollback to P, as the device does).
+5. **Rollback** if needed: `activate <P digest> P N`. Only the immediate predecessor is a valid rollback; never skip back to 2.9.0 from a later edition.
+6. **Ledger** after remote verification only: `node scripts/ledger.cjs --v2 --dist dist/next <content commit> <build> <next unclaimed occurrence>` (the candidate prints the expected next occurrence).
+7. **Store the published bytes** so every later build checks against them: copy `dist/next/v2/manifest.json` byte for byte to `curriculum/editions/N/manifest.json` (the folder's `.gitattributes` stops line-ending conversion), confirm its SHA-256 equals the ledger's, and commit it with the ledger entry. Builds fail until it is stored.
+8. **Advance** `next` to `{version:N+1 (e.g. 2.12.0), previous:N}` and update the version assertions in `tests/preview120.test.ts`, `tests/appendix.test.ts` and `tests/ang100-next.test.ts`.
+
+The final edition (whole Ang 100 scope) is cut the same way with `npm run pack:build:release` and `--through-ang100` on the review scripts; the ledger's next occurrence is then `sg.101.V15C`.
