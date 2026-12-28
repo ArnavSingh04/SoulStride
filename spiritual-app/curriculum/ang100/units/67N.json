@@ -1,0 +1,61 @@
+{
+ "group": "group.67N",
+ "read": "Guru Amar Das Ji, Siree Raag, shabad 25 of his in the raag (58 overall), between the shabad that calls ego all reckoning with no peace in it (group.JVY) and the virtuous bride who tired of making friends (group.DQW). Stanza 1: those whose support is the true Name have bliss and lasting peace; through the Guru’s Word they found the True One who removes sorrow; for ever they sing the True One’s virtues, in love with the true Name; by His own grace He gave them the treasure of devotion. Rahao: Mind, sing the virtues and live in lasting bliss; through the true Bani the Lord is found and one stays merged in Him. Stanza 2: in true devotion the mind turns deep red, dyed in natural ease; enchanted by the Guru’s Word beyond telling; the tongue dyed in the true Word drinks nectar, singing His virtues with relish; the Guru-facing receive this colour, those on whom He, in His will, bestows grace. Stanza 3: this world is anxious doubt (sansaa), and life’s night passes in sleep; some, by His own will, He draws out and joins to Himself; He Himself comes to dwell in the mind, ending attachment to maya; He gives greatness and understanding to the Guru-facing. Stanza 4: the One is the Giver of all and brings those who stray to understanding; some He Himself has led astray, attached to another love; through the Guru’s teaching the Lord is found and light merges in light; dyed in the Name day and night, Nanak, one merges in the Name. The shabad moves from the joy of the Name-supported, through the Rahao’s invitation to the singer’s own mind, to the anxious sleeping world, and keeps the drawing out, the colour and the understanding in the One’s grace and will throughout.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=36",
+  "https://www.gurugranthdarpan.net/0036.html"
+ ],
+ "insights": [
+  {
+   "id": "67N.1",
+   "insight": "The Rahao addresses the singer’s own mind with one invitation: sing the virtues, where lasting joy is; through the true Word the Lord is found and one stays merged in Him.",
+   "evidence": ["sg.36.U5ZX", "sg.36.6FHF", "sg.36.AJ9T"],
+   "misunderstanding": "Praise is something I must get others to do, or something I can drop when it seems not to take.",
+   "change": "Take up one’s own singing, unforced and with joy, instead of pressing it on others or putting it away.",
+   "lesson": "siree.58"
+  },
+  {
+   "id": "67N.2",
+   "insight": "True devotion dyes the mind deep red in natural ease, beyond telling; the Guru-facing receive this colour by grace, and the treasure of devotion is itself given.",
+   "evidence": ["sg.36.U9TA", "sg.36.KFZ2", "sg.36.VWHW", "sg.36.QCZ1"],
+   "misunderstanding": "Enough pressure, rules, bargains or effort can dye a heart, someone else’s or my own.",
+   "change": "Stop forcing the pace; keep the small practice that has begun and give it room to grow.",
+   "lesson": "siree.58"
+  },
+  {
+   "id": "67N.3",
+   "insight": "This world is anxious doubt and life’s night passes as in sleep; some the One, by His own will, draws out, comes to dwell in their minds and gives understanding.",
+   "evidence": ["sg.36.DL7Y", "sg.36.M3X7", "sg.36.SP2J", "sg.36.GV37"],
+   "misunderstanding": "Worrying hard enough about someone’s faith is how I keep them safe.",
+   "change": "Notice the anxious night for what it is and return to one’s own part; leave the drawing out to the One.",
+   "lesson": "siree.58"
+  },
+  {
+   "id": "67N.4",
+   "insight": "The One is the Giver of all and brings those who stray to understanding; that some are led astray into another love is said of the One’s will, not handed to the reader as a list of the lost.",
+   "evidence": ["sg.36.9AXN", "sg.36.DF2L", "sg.36.7Z92"],
+   "misunderstanding": "Some people, perhaps me, are simply lost causes.",
+   "change": "Keep the door open for others and for oneself; ask the One for them rather than pass verdicts.",
+   "lesson": "siree.58"
+  },
+  {
+   "id": "67N.5",
+   "insight": "Those whose support is the true Name have joy and lasting peace; through the Guru’s Word they found the One who removes sorrow, and dyed in the Name day and night they merge in the Name.",
+   "evidence": ["sg.36.4K05", "sg.36.1X2K", "sg.36.04Z7"],
+   "misunderstanding": "Joy in the Name is a mood that depends on others coming round or on things going well.",
+   "change": "Lean on the Name and sing when the house is tense or a friend has left, without waiting for that to change.",
+   "lesson": "siree.58"
+  }
+ ],
+ "lines": [
+  {"from": "sg.36.VQ91", "to": "sg.36.VQ91", "role": "heading", "lesson": "siree.58", "why": "Sireeraag Mahalla 3 heading naming Guru Amar Das Ji."},
+  {"from": "sg.36.4K05", "to": "sg.36.U9TA", "role": "support", "lesson": "siree.58", "why": "Joy and lasting peace for those whose support is the Name, and devotion’s treasure given by grace: retold in every read as the frame for the Rahao."},
+  {"from": "sg.36.U5ZX", "to": "sg.36.6FHF", "role": "focus", "lesson": "siree.58", "why": "The Rahao turns to the singer’s own mind: sing the virtues, lasting joy; the opening excerpt and the part each protagonist keeps (Sohila, tabla, the bike line, the harmonium)."},
+  {"from": "sg.36.KFZ2", "to": "sg.36.QCZ1", "role": "support", "lesson": "siree.58", "why": "The colour comes in natural ease, beyond telling, by grace: the evidence against forcing it in Jasmeen, the nitnem chart and the driving-lesson bargain."},
+  {"from": "sg.36.DL7Y", "to": "sg.36.M3X7", "role": "focus", "lesson": "siree.58", "why": "The anxious world sleeping through its night, and some drawn out by the One’s will: the father’s 2 a.m., the mother’s “Waheguru has called you back”."},
+  {"from": "sg.36.SP2J", "to": "sg.36.GV37", "role": "support", "lesson": "siree.58", "why": "The One Himself dwells in the mind and gives understanding: read in the young and adult stages to keep the drawing out with the One."},
+  {"from": "sg.36.9AXN", "to": "sg.36.DF2L", "role": "focus", "lesson": "siree.58", "why": "The Giver of all brings the strayed to understanding; some are led astray: excerpted so the lesson can refuse verdicts (“his loss”, “some kids just drift”, “too late for me”)."},
+  {"from": "sg.36.7Z92", "to": "sg.36.04Z7", "role": "support", "lesson": "siree.58", "why": "Through the Guru’s teaching light merges in light; dyed day and night in the Name: the close quoted in each read."}
+ ],
+ "gaps": []
+}

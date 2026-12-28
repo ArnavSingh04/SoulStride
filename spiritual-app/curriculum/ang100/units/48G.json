@@ -1,0 +1,64 @@
+{
+ "group": "group.48G",
+ "read": "Siree Raag, Mahalla 3, shabad 31 of Guru Amardas Ji and 64 of the raag (Ang 39). It follows shabad 63, whose last stanza says: everything is the One alone, we speak as the One makes us speak. Stanza 1: the world suffers the dirt of haumai, stuck on through love of the other (doojai bhaae); ego's dirt does not wash off even with baths at a hundred tiraths; doing rituals of many kinds, the dirt sticks twice over; reading does not remove it; go and ask the wise. The rahao, addressed to his own mind: come to the Guru's shelter and you become pure; the self-willed tire of saying \"Hari, Hari\" and cannot wash the dirt. Stanza 2: with a dirty mind there is no devotion and the Name is not found; the self-willed die in dirt and leave having lost honour; by the Guru's grace the Lord dwells in the mind and ego's dirt dissolves; as a lamp lit in darkness, the Guru's wisdom ends ignorance. Stanza 3: \"we did it, we will do it\", we say, fools and boors (a first-person-plural confession); the Doer is forgotten and love goes to the other; no pain is as great as Maya's, and the whole world wanders and tires; through the Guru's teaching peace is found, the True Name held in the heart. Stanza 4: the one He unites meets Him, and I am a sacrifice to that one; the mind dyed in devotion finds its own home in the true Bani; mind and tongue dyed, sing the True One's praises; Nanak, may the Name never be forgotten, absorbed in the True One. Shabad 65 (Guru Ramdas Ji) follows with longing and \"we fools\" taking refuge with the Guru.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=39",
+  "https://www.gurugranthdarpan.net/0039.html"
+ ],
+ "insights": [
+  {
+   "id": "48G.1",
+   "insight": "\"We did it, we will do it\": the claim to be the doer is the voice of ego's dirt, and it forgets the Doer.",
+   "evidence": ["sg.39.WZ56", "sg.39.9U69"],
+   "misunderstanding": "Enough of my own doing (more scrubbing, more paath, more effort or a bigger promise) will clean up my pride or make things come right.",
+   "change": "Notice \"I did it, I'll do it\" running beside good work, and remember what I did not and could not do, while still owning my part.",
+   "lesson": "siree.64"
+  },
+  {
+   "id": "48G.2",
+   "insight": "Rahao: the mind is made clean by coming to the Guru's shelter; self-willed repetition of \"Hari, Hari\" wears a person out without washing the dirt.",
+   "evidence": ["sg.39.85DQ", "sg.39.Q2WN"],
+   "misunderstanding": "Saying the right holy words, or more of them, cleans the mind by itself, so a wandering mind means stopping the practice or forcing through it.",
+   "change": "Bring the mind to where the tongue already is, turning to the Guru instead of scrubbing harder.",
+   "lesson": "siree.64"
+  },
+  {
+   "id": "48G.3",
+   "insight": "Washing at a hundred tiraths, rituals of many kinds and reading do not remove ego; done in self-will they can leave it thicker.",
+   "evidence": ["sg.39.FGXW", "sg.39.DVDQ", "sg.39.GGQ7", "sg.39.HWMG"],
+   "misunderstanding": "More religious or good activity, a penalty or a vow will scrub the pride away.",
+   "change": "Keep the practice and the good work, and stop using them as my own cleaning project.",
+   "lesson": "siree.64"
+  },
+  {
+   "id": "48G.4",
+   "insight": "By the Guru's grace the Lord dwells in the mind and ego's dirt dissolves; the Guru's wisdom ends ignorance as a lamp lit in the dark.",
+   "evidence": ["sg.39.64WP", "sg.39.9854", "sg.39.TXZT", "sg.39.M9SB"],
+   "misunderstanding": "Seeing myself clearly comes from my own effort and brilliance.",
+   "change": "Let the Guru's teaching show what is there instead of polishing the self-image.",
+   "lesson": "siree.64"
+  },
+  {
+   "id": "48G.5",
+   "insight": "No pain is as great as Maya's and the world wanders until worn out; peace comes through the Guru's teaching with the True Name in the heart; the one He unites meets Him, with mind and tongue dyed together and the Name not forgotten.",
+   "evidence": ["sg.39.5CQH", "sg.39.8UU9", "sg.39.GUKW", "sg.39.YCCB", "sg.39.2KN5", "sg.39.N0J4"],
+   "misunderstanding": "Carrying every outcome myself is what love and responsibility require.",
+   "change": "Put down the claim to make it all happen and keep working, caring and praising, with words that match the mind.",
+   "lesson": "siree.64"
+  }
+ ],
+ "lines": [
+  {"from": "sg.39.L32K", "to": "sg.39.L32K", "role": "heading", "lesson": "siree.64", "why": "Siree Raag Mahalla 3 heading naming Guru Amardas Ji; every read names him."},
+  {"from": "sg.39.FGXW", "to": "sg.39.FGXW", "role": "support", "lesson": "siree.64", "why": "Names the dirt as haumai stuck on through love of the other; every read opens with it."},
+  {"from": "sg.39.DVDQ", "to": "sg.39.GGQ7", "role": "focus", "lesson": "siree.64", "why": "A hundred tirath baths do not wash ego and many rituals make it stick twice over: the child's rinsed apron, the teen's penalty Japji and vow, and the teen recall's backstage deal."},
+  {"from": "sg.39.HWMG", "to": "sg.39.HWMG", "role": "support", "lesson": "siree.64", "why": "Reading does not remove it; go and ask the wise: the young physio's research till 1 a.m. and the turn to her senior; read as one of two readings in the caution."},
+  {"from": "sg.39.85DQ", "to": "sg.39.Q2WN", "role": "focus", "lesson": "siree.64", "why": "Rahao and opening excerpt: purity comes in the Guru's shelter, while self-willed \"Hari, Hari\" tires without washing; the adult's speech-filled Sukhmani Sahib and every scrubbing rival."},
+  {"from": "sg.39.64WP", "to": "sg.39.9854", "role": "context", "lesson": "siree.64", "why": "No devotion with a dirty mind; the self-willed die in dirt and lose honour. Read in place without fear and not taught as a threat; answered in the adult 'close the gutka' rival."},
+  {"from": "sg.39.TXZT", "to": "sg.39.M9SB", "role": "support", "lesson": "siree.64", "why": "Grace and the lamp of the Guru's wisdom: the child and adult reads, and the teen replaying the race to see what he did not make happen."},
+  {"from": "sg.39.WZ56", "to": "sg.39.9U69", "role": "focus", "lesson": "siree.64", "why": "\"We did it, we will do it\", forgetting the Doer: the apron boast, the sprinter's chat message, the physio's Christmas promise and the father's \"I'll sort it\"; tested again in every recall."},
+  {"from": "sg.39.5CQH", "to": "sg.39.8UU9", "role": "support", "lesson": "siree.64", "why": "Maya's pain and the worn-out wandering against peace through the Guru's teaching: the physio's lost lunch breaks and the wife sure nothing will happen while she is there."},
+  {"from": "sg.39.GUKW", "to": "sg.39.YCCB", "role": "context", "lesson": "siree.64", "why": "Union as His gift and the mind's own home in the true Bani: read as grace, not fatalism, and not made a verdict on who is united."},
+  {"from": "sg.39.2KN5", "to": "sg.39.N0J4", "role": "support", "lesson": "siree.64", "why": "Mind and tongue dyed together and the Name not forgotten: the teen's \"I said kirpa but meant me\" and the adult's \"Where is my mind as my tongue reads?\"."}
+ ],
+ "gaps": []
+}

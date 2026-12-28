@@ -1,0 +1,65 @@
+{
+ "group": "group.A04",
+ "read": "Shabad 60 of Siree Raag (Mahalla 3, 27), by Guru Amar Das Ji on Ang 37, between shabad 59 (walk in the True Guru’s will; the bride who wore herself out making friends) and shabad 61 (the careless bride called to recognise her Husband). Stanza 1: the Creator makes the creation and, having made it, looks after it (dekhai, glossed by Darpan as taking care); the One alone pervades all, unseen; the compassionate Lord gives understanding, and through the Guru’s teaching dwells in the mind of those attuned to the True One. The rahao: my mind, accept the Guru’s will (rajaae); mind and body all become cool (seetal) and the Name comes to dwell in the mind. Stanza 2: the One who made and established the creation is the same One who takes care of it (soee saar karee); the One is recognised through the Guru’s Word when the One looks with grace; those adorned by the Word are beautiful in the true court, and the Creator unites the Gurmukhs dyed in the True Word. Stanza 3: through the Guru’s teaching praise the boundless True One; the One dwells in every heart by Hukam and by Hukam considers (Darpan: the care of beings; others: by Hukam we reflect); praising through the Word, ego goes from within; the bride empty of the Name suffers, full of faults. Stanza 4, a first-person aspiration: may I praise the True One, stay with truth and be satisfied in the True Name; may I reflect on virtues, gather them and wash my faults away; the One unites and then there is no separation; Nanak praises his Guru, through whom that Lord is found. The shabad ends in praise and union, not in a rule.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=37",
+  "https://www.gurugranthdarpan.net/0037.html"
+ ],
+ "insights": [
+  {
+   "id": "A04.1",
+   "insight": "The rahao stands between two lines about care. Accepting the Guru’s will is setting down the load of being the only keeper of what I love, because the One who made and established it is the same One who takes care of it; mind and body cool and the Name comes to dwell.",
+   "evidence": ["sg.37.B4H1", "sg.37.FWTA", "sg.37.5G5U"],
+   "misunderstanding": "Either it all rests on me, as if its Maker only watched from far away, or it is all in Waheguru’s hands and my part does not matter.",
+   "change": "Do my part with love, notice the heat of gripping (checking, taking over, late-night watching) and let the rest be held by the One who made them.",
+   "lesson": "siree.60"
+  },
+  {
+   "id": "A04.2",
+   "insight": "The Creator does not make and step back: having made the world, the One looks after it, pervades it unseen and in compassion gives understanding.",
+   "evidence": ["sg.37.V5VL", "sg.37.1XXG", "sg.37.YUYY"],
+   "misunderstanding": "The Creator makes the world, then just watches from a distance (the 2.7.0 lesson’s misconception, kept).",
+   "change": "Where I cannot see the care (inside a cast, on a bus across town, in a friend’s grief), do not conclude it is absent.",
+   "lesson": "siree.60"
+  },
+  {
+   "id": "A04.3",
+   "insight": "The One dwells in every heart by Hukam and, in Darpan’s reading, considers the care of every being; praising through the Word removes ego from within, including the quiet ego of “it all rests on me”.",
+   "evidence": ["sg.37.H7LP", "sg.37.TYVT"],
+   "misunderstanding": "The person I look after has nobody but me, and Hukam is a fate that leaves me nothing to do.",
+   "change": "Remember that the one I care for has other keepers and an inner life of their own; drop the self-importance hidden in over-care.",
+   "lesson": "siree.60"
+  },
+  {
+   "id": "A04.4",
+   "insight": "Stanza 4 turns to the singer’s own work, as aspiration: reflect on virtues, gather them, wash faults away. What stays mine to tend is in me.",
+   "evidence": ["sg.37.CJF4", "sg.37.2ZLS"],
+   "misunderstanding": "Letting go of control leaves me with nothing to do.",
+   "change": "Turn the energy of control into gathering one virtue, such as patience, beside the people I was trying to manage.",
+   "lesson": "siree.60"
+  },
+  {
+   "id": "A04.5",
+   "insight": "The One is recognised through the Word by grace; those adorned by the Word are beautiful in the true court; the Creator unites, and then there is no separation; Nanak praises the Guru through whom the Lord is found.",
+   "evidence": ["sg.37.0YU6", "sg.37.F7PG", "sg.37.A3G8", "sg.37.F2J9", "sg.37.XLVE"],
+   "misunderstanding": "Union and beauty in the true court are rewards earned by accepting the will.",
+   "change": "Receive recognition and union as grace and praise, not as a prize for good conduct.",
+   "lesson": null
+  }
+ ],
+ "lines": [
+  {"from": "sg.37.HK9S", "to": "sg.37.HK9S", "role": "heading", "lesson": "siree.60", "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."},
+  {"from": "sg.37.V5VL", "to": "sg.37.YUYY", "role": "focus", "lesson": "siree.60", "why": "Second excerpt: the Creator makes and looks after (dekhai), pervades unseen and gives understanding; the ground for “its Maker does not watch from far away”."},
+  {"from": "sg.37.U2ST", "to": "sg.37.U2ST", "role": "context", "lesson": "siree.60", "why": "Through the Guru’s teaching the One dwells in the mind of those attuned to truth; closes stanza 1 and is read in place."},
+  {"from": "sg.37.B4H1", "to": "sg.37.0YU6", "role": "focus", "lesson": "siree.60", "why": "First excerpt: the rahao (accept the Guru’s will; mind and body cool; the Name dwells) with the couplet that answers it, soee saar karee, recognised through the Word by grace."},
+  {"from": "sg.37.F7PG", "to": "sg.37.MK86", "role": "context", "lesson": "siree.60", "why": "Beauty through the Word in the true court, the Creator uniting Gurmukhs and praise of the boundless True One; read in place, not turned into a reward."},
+  {"from": "sg.37.H7LP", "to": "sg.37.H7LP", "role": "focus", "lesson": "siree.60", "why": "Third excerpt: the One dwells in every heart by Hukam and (one reading) considers the care of every being; carries the teen and young adult stories, where the person cared for has other keepers."},
+  {"from": "sg.37.TYVT", "to": "sg.37.TYVT", "role": "support", "lesson": "siree.60", "why": "Praise through the Word removes ego; taught in the adult read as the ego of “it all rests on me”."},
+  {"from": "sg.37.N6DF", "to": "sg.37.N6DF", "role": "context", "lesson": "siree.60", "why": "The bride empty of the Name suffers, full of faults; imagery read in place and applied to no character."},
+  {"from": "sg.37.CJF4", "to": "sg.37.2ZLS", "role": "support", "lesson": "siree.60", "why": "First-person aspiration to praise, be satisfied in the Name, gather virtues and wash out faults; taught in the adult read, take and feedback as the part that stays mine (patience)."},
+  {"from": "sg.37.F2J9", "to": "sg.37.XLVE", "role": "context", "lesson": "siree.60", "why": "Union without separation and Nanak’s praise of the Guru; the closing devotional arc, read in place."}
+ ],
+ "gaps": [
+  {"ids": ["sg.37.0YU6", "sg.37.F7PG", "sg.37.A3G8", "sg.37.F2J9", "sg.37.XLVE"], "why": "Recognition by grace, beauty in the true court and union without separation are read in place but not developed: made practical in a short decision story they would turn into a reward for letting go. They belong to the shabad’s praise and are better met in its own devotional reading."}
+ ]
+}

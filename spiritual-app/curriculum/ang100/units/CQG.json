@@ -1,0 +1,128 @@
+{
+  "group": "group.CQG",
+  "read": "Siree Raag, Mahalla 3, shabad 17 (50 in the Raag), by Guru Amar Das Ji, on Angs 32–33. It follows shabad 49, where the One comes home in kindness, does what is to be done and gathers those long separated through the True Guru, and comes before shabad 51, where bodily austerity and spiritual rites leave ego in place until the Word lets it die while living. Stanza 1: Gobind is a treasure of virtues whose end cannot be found; the One is not obtained by talking and speaking (kathanee badanee) but when ego goes from within; meeting the True Guru, one is always steeped in reverent awe (bhai) and the One comes to dwell in the mind. Rahao: brother, rare is the one who understands through the Guru (gurmukh boojhai koe); doing karam without understanding, one loses the jewel of human life. Darpan reads karam here as prescribed religious rites; others hear deeds in general. Stanza 2 turns on taste: those who have tasted have found the flavour; without tasting, people wander in doubt; the true Name is amrit and nothing can be said of it; drinking it, one is accepted and merges in the perfect Word. Stanza 3: when the One gives, we receive, and nothing else can be done; the gift is in the Giver’s hands and is received at the Guru’s door; ‘jehaa keeton tehaa hoaa jehe karam kamaae’ is read as ‘as the One shaped us, so we became, and such deeds we do’ (Darpan) or ‘whatever the One does comes to pass; all act by the One’s will’ (Sant Singh Khalsa). Stanza 4: restraint, truth and self-discipline are the Name; without the Name no one is pure; by great fortune the Name dwells in the mind and union comes through the Word; Nanak, the one who lives in love with natural ease (sahaj) receives the Lord’s virtues. The movement runs from the limit of talk, through the pause on understanding, to taste as the only way the flavour is known, to the taste as gift, and ends in the Name as discipline and love lived with ease.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=32",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=33",
+    "https://www.gurugranthdarpan.net/0032.html",
+    "https://www.gurugranthdarpan.net/0033.html"
+  ],
+  "insights": [
+    {
+      "id": "CQG.1",
+      "insight": "Those who taste know the flavour; without tasting, doubt remains. The Name is amrit that cannot be described, only drunk, so neither a description I hear nor one I give can carry the taste.",
+      "evidence": ["sg.33.WLTT", "sg.33.WW11", "sg.33.FZS7"],
+      "misunderstanding": "A good enough description, argument or explanation gives the taste, to me or to someone else; if I cannot explain it, it must be nothing.",
+      "change": "Stop deciding or defending from outside. Taste it myself, and when sharing it, make room for the other person instead of describing or promising.",
+      "lesson": "siree.50"
+    },
+    {
+      "id": "CQG.2",
+      "insight": "The pause: rare is the one who understands through the Guru; karam done without understanding wastes the jewel of life. It is a mirror for one’s own practice, not a verdict on anyone else’s.",
+      "evidence": ["sg.33.1AAK", "sg.33.DG93"],
+      "misunderstanding": "The line licenses me to call other people’s rituals empty, or it says practice and ritual are worthless.",
+      "change": "Ask what my own routines and methods have become, and turn the line on myself rather than on a neighbour or another tradition.",
+      "lesson": "siree.50"
+    },
+    {
+      "id": "CQG.3",
+      "insight": "The boundless One is not reached by talking and speaking but when ego goes from within; meeting the Guru brings reverent awe and the One’s own dwelling in the mind.",
+      "evidence": ["sg.32.RQY7", "sg.32.VQB5", "sg.33.4GQR"],
+      "misunderstanding": "Winning the argument, or explaining well, is the same as closeness.",
+      "change": "Leave the argument unfinished and go to the practice itself; let explanation wait until it is asked for.",
+      "lesson": "siree.50"
+    },
+    {
+      "id": "CQG.4",
+      "insight": "When the One gives, we receive; nothing else can be done. The gift is in the Giver’s hands and is received at the Guru’s door, so the taste cannot be engineered by conditions, earned by hours or produced in another person.",
+      "evidence": ["sg.33.N91H", "sg.33.EXLQ"],
+      "misunderstanding": "The right conditions, enough hours or the right words will produce the taste, and if it does not come I or the other person have failed.",
+      "change": "Keep coming to the door without measuring what comes, and leave the chair out for others without promising them anything.",
+      "lesson": "siree.50"
+    },
+    {
+      "id": "CQG.5",
+      "insight": "Restraint, truth and self-discipline are the Name; without the Name no one is pure; by great fortune the Name dwells in the mind, and love moves with natural ease.",
+      "evidence": ["sg.33.FULQ", "sg.33.ER8J", "sg.33.4VSS"],
+      "misunderstanding": "Discipline is a technique separate from devotion, or the Name makes discipline unnecessary.",
+      "change": "Let discipline be held within the Name and love rather than used as a method.",
+      "lesson": null
+    },
+    {
+      "id": "CQG.6",
+      "insight": "‘Jehaa keeton tehaa hoaa jehe karam kamaae’: as the One shaped us, so we became and so we act (one reading); whatever the One does comes to pass (another).",
+      "evidence": ["sg.33.ADK4"],
+      "misunderstanding": "The line is fatalism, or blames people for their circumstances or for not yet having tasted.",
+      "change": "Hold one’s condition humbly within the One’s doing, without using the line to excuse oneself or to judge others.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.32.5V64",
+      "to": "sg.32.5V64",
+      "role": "heading",
+      "lesson": "siree.50",
+      "why": "Siree Raag Mahalla 3 heading naming Guru Amar Das Ji."
+    },
+    {
+      "from": "sg.32.RQY7",
+      "to": "sg.32.RQY7",
+      "role": "support",
+      "lesson": "siree.50",
+      "why": "The treasure of virtues without end opens every read and frames why talk cannot reach the One."
+    },
+    {
+      "from": "sg.32.VQB5",
+      "to": "sg.32.VQB5",
+      "role": "focus",
+      "lesson": "siree.50",
+      "why": "Not obtained by talking and speaking but when ego goes: excerpted for the teen’s argument with her brother, the adult’s first words to her husband and her urge to explain every line."
+    },
+    {
+      "from": "sg.33.4GQR",
+      "to": "sg.33.4GQR",
+      "role": "support",
+      "lesson": "siree.50",
+      "why": "Meeting the Guru brings reverent awe and the One’s own dwelling in the mind; read in the teen and adult reads, glossed as awe rather than fear."
+    },
+    {
+      "from": "sg.33.1AAK",
+      "to": "sg.33.FZS7",
+      "role": "focus",
+      "lesson": "siree.50",
+      "why": "The pause on understanding through the Guru and karam without it, then tasting versus doubt, the Name as indescribable amrit and acceptance in drinking it: the anchor for every stage (the cushion, the ten minutes, the March morning, the chair) and for the lychee, camp, wedding and simran-group recalls."
+    },
+    {
+      "from": "sg.33.N91H",
+      "to": "sg.33.EXLQ",
+      "role": "focus",
+      "lesson": "siree.50",
+      "why": "When the One gives we receive and nothing else can be done; the gift is in the Giver’s hands at the Guru’s door. Excerpted for the child’s ‘felt nothing’, the young man’s note of conditions and job choice, the adult’s empty chair and the guarantee in the adult recall."
+    },
+    {
+      "from": "sg.33.ADK4",
+      "to": "sg.33.ADK4",
+      "role": "context",
+      "lesson": "siree.50",
+      "why": "Readings differ consequentially (shaped by the One and acting accordingly, or all happens by the One’s doing); kept out of the decisions so it is never taught as fatalism or blame, and named in the caution."
+    },
+    {
+      "from": "sg.33.FULQ",
+      "to": "sg.33.4VSS",
+      "role": "context",
+      "lesson": "siree.50",
+      "why": "Restraint, truth and discipline as the Name, fortune, union through the Word and love with natural ease close the shabad; the young read names them and the adult read ends on sahaj love, but no decision rests on them."
+    }
+  ],
+  "gaps": [
+    {
+      "ids": ["sg.33.FULQ", "sg.33.ER8J", "sg.33.4VSS"],
+      "why": "CQG.5 is read in the young adult read and its close in the adult read, but a decision on ‘jat sat sanjam naam hai’ would pull the lesson towards discipline techniques, which shabad 51 (group.4NY) treats directly. Left for optional study and for 4NY."
+    },
+    {
+      "ids": ["sg.33.ADK4"],
+      "why": "CQG.6 carries consequential differences of reading and an easy slide into fatalism or blame; the lesson keeps it out of every decision and records the readings in the caution and in this map."
+    }
+  ]
+}
