@@ -1,0 +1,77 @@
+{
+  "group": "group.DDS",
+  "read": "Siree Raag, Mahalla 5, Angs 70–71: the first of Guru Arjan Dev Ji’s ashtapadis in the raag (numbered 9|1|26: nine stanzas, first of this series, twenty-sixth in the running count). It follows Guru Amar Das Ji’s ashtapadi ending with the devotees at peace in the True Name and precedes “I do not know what pleases You” (group.E7F). The whole is a mirror. Stanzas 1–4 picture people with nothing to lean on. Stanza 1: someone in dire trouble whom no one shelters, enemies in pursuit, even relatives running off, every support and hope gone; if the Supreme One comes to mind, not even a hot wind touches (Darpan glosses it as complete protection; the lessons name an inner-shelter reading as one reading). The rahao: the Master is the strength of those without strength (saahib nitaaniaa kaa taan); the One neither comes nor goes, is ever steady, and is known as the True One through the Guru’s Word. Stanza 2: weak, hungry and unclothed, without a coin or a comforter, nobody helping, nothing succeeding; remembrance is like an unshakable rule (Darpan: an inner sovereignty, not a material one). Stanza 3: crushed by worry and illness, tangled in household joy and sorrow, roaming without a moment’s rest; remembrance cools body and mind. Stanza 4: ruled by lust, anger, attachment and greed, guilty of the four grave wrongs, called a demon fit for destruction, who never gave an ear to scripture, song or poem; in a moment of remembrance such a one crosses. Stanzas 5–8 picture people with every support who forget: the learned in Shastras, Simritis and Vedas who practise austerity, yoga, pilgrimage and doubled rites but are not coloured by love (hell); kingdom, estates, office, gardens, unchallenged command and endless shows (a serpent’s birth); wealth, good conduct, honour, clean ways, love of parents, children, brothers and friends, armed retinues and everyone saying “ji, ji” (dragged to the underworld); and, the sharpest, a body with no illness or flaw, no worry or grief, death never coming to mind, pleasures night and day, everything made one’s own with no misgiving in the heart (falling into the hands of death’s attendants). Stanza 9 closes: when the Supreme One is gracious the company of the holy comes, and as it grows love for Hari grows; the One is Master of both ends and there is no other place; Nanak, through the True Guru’s favour the true Name is received. In both halves what decides is the same refrain: whether the Supreme One comes to mind. The unit is taught as two lessons: siree.DDS takes stanza 1 and the rahao (with stanzas 2–4 as support) on the strength of the strengthless; siree.DDS.secure takes stanza 8 (with stanzas 5–7 and 9 as support) on security that forgets.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=70",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=71",
+    "https://www.gurugranthdarpan.net/0070.html"
+  ],
+  "insights": [
+    {
+      "id": "DDS.1",
+      "insight": "When every support gives way, even kin, remembrance of the Supreme One is shelter from the hot wind, because the Master is the strength of those without strength and, unlike the supports that ran, neither comes nor goes. Strength does not have to be mustered, won back or proved first.",
+      "evidence": ["sg.70.DJAH", "sg.70.TEV5", "sg.70.MPLP", "sg.70.UNGB", "sg.70.4A7D", "sg.70.10CW"],
+      "misunderstanding": "That remembrance guarantees rescue or replaces practical, legal or medical help; or that one must first become strong, win people back or harden into needing no one.",
+      "change": "A person abandoned or overwhelmed brings the One to mind as they are and, from that steadiness, takes the next practical step without chasing, hardening or bargaining.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.2",
+      "insight": "Poverty, helplessness, worry, illness and household turmoil are each met by remembrance: steadiness like an unshakable rule, coolness in body and mind.",
+      "evidence": ["sg.70.8EMA", "sg.70.FNG0", "sg.70.T6DX", "sg.70.T6M9", "sg.70.8FNF", "sg.70.XJ0F", "sg.70.DWCF", "sg.70.4JXN"],
+      "misunderstanding": "That poverty or illness is a spiritual failing, or that remembrance cures them or makes money appear.",
+      "change": "A person in hardship can find inner steadiness without being told the hardship is deserved, and without waiting for it to lift.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.3",
+      "insight": "Even one called the worst, who never gave an ear to sacred words, crosses in a moment of remembrance.",
+      "evidence": ["sg.70.GG2X", "sg.70.SNNR", "sg.70.THAV", "sg.70.JXBB"],
+      "misunderstanding": "That wrongdoing does not matter, or that some people are too far gone, or must pay off lost years before they are welcome.",
+      "change": "A person who feels too far away can begin with one moment of remembrance, today.",
+      "lesson": "siree.DDS"
+    },
+    {
+      "id": "DDS.4",
+      "insight": "A healthy, carefree life, death never coming to mind, enjoyment filling night and day and everything made one’s own without a flicker of misgiving, forgets the One; the verse pictures it falling into death’s grip. Ease, not trouble, is where remembrance slips.",
+      "evidence": ["sg.71.2GWG", "sg.71.LJZY", "sg.71.QGUK", "sg.71.S91D"],
+      "misunderstanding": "That health, comfort or happiness are suspect, that hardship would be good for someone, or that the imagery is a literal threat to be feared.",
+      "change": "A person whose life is going well notices when security has become forgetting and “it’s all mine”, and remembers the Giver in the middle of the good, without fear or bargaining.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.5",
+      "insight": "Scriptural learning, austerity, pilgrimage and doubled rites without love for the One do not save; the verse uses the image of hell.",
+      "evidence": ["sg.70.3E6K", "sg.70.GSV3", "sg.70.PLL8", "sg.70.K7MU"],
+      "misunderstanding": "That learning and practice are worthless, or that this is a threat of damnation.",
+      "change": "A person secure in their observance asks whether love of the One is in it.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.6",
+      "insight": "Power, estates, pleasures, wealth, honour, family and retinues, the One forgotten, are pictured as leading to a serpent’s birth and the underworld.",
+      "evidence": ["sg.70.6BM8", "sg.70.98UN", "sg.70.ZYM6", "sg.70.6M5X", "sg.70.S3DE", "sg.70.0988", "sg.70.98CR", "sg.71.NXFL"],
+      "misunderstanding": "That wealth, power or family are condemned, or that rebirth imagery is a threat.",
+      "change": "A person with many advantages holds them in remembrance as given, rather than as proof of standing.",
+      "lesson": "siree.DDS.secure"
+    },
+    {
+      "id": "DDS.7",
+      "insight": "By grace the company of the holy comes and love grows as it grows; the One is Master of both ends and there is no other place; the Guru’s favour gives the true Name.",
+      "evidence": ["sg.71.FTJ1", "sg.71.W1NC", "sg.71.RY2Z", "sg.71.WC7E"],
+      "misunderstanding": "That grace is earned by having fewer or more advantages, or that holy company is only for people in trouble.",
+      "change": "A person in either condition seeks the company in which love for the One grows, for their own sake and not only to support others.",
+      "lesson": "siree.DDS.secure"
+    }
+  ],
+  "lines": [
+    {"from": "sg.70.RANJ", "to": "sg.70.RANJ", "role": "heading", "lesson": "siree.DDS", "why": "Siree Raag, Mahalla 5 heading opening Guru Arjan Dev Ji’s first ashtapadi in the raag."},
+    {"from": "sg.70.DJAH", "to": "sg.70.10CW", "role": "focus", "lesson": "siree.DDS", "why": "Stanza 1 and the rahao: no shelter, enemies, kin running off, every support gone; remembrance as shelter from the hot wind; the Master as the strength of the strengthless who neither comes nor goes. The excerpt carries the lesson’s contrast between supports that run and the One who stays."},
+    {"from": "sg.70.8EMA", "to": "sg.70.JXBB", "role": "support", "lesson": "siree.DDS", "why": "Stanzas 2–4 (the penniless, the anxious and ill, the one called a demon) are summarised in the teen, young and adult reads; stanza 4’s crossing in a moment of remembrance is tested in the adult recall with an old man who feels too far gone."},
+    {"from": "sg.70.3E6K", "to": "sg.70.K7MU", "role": "support", "lesson": "siree.DDS.secure", "why": "Stanza 5 (learning and doubled rites without love) is named in the young and adult reads as the first portrait of security that forgets; hell is read as an image of where forgetting leads."},
+    {"from": "sg.70.6BM8", "to": "sg.71.NXFL", "role": "support", "lesson": "siree.DDS.secure", "why": "Stanzas 6–7 (command, estates, wealth, honour, family, everyone saying “ji, ji”) are summarised in the teen, young and adult reads and stand behind the adult’s comfortable years; serpent birth and the underworld are read as images, not threats."},
+    {"from": "sg.71.2GWG", "to": "sg.71.S91D", "role": "focus", "lesson": "siree.DDS.secure", "why": "Stanza 8: health, no worry, death never in mind, pleasures night and day, everything made one’s own with no misgiving; the sharpest mirror of stanza 1 and the excerpt every stage applies."},
+    {"from": "sg.71.FTJ1", "to": "sg.71.WC7E", "role": "support", "lesson": "siree.DDS.secure", "why": "Stanza 9: grace brings the company of the holy in which love grows (the teen’s kirtan invitation), the One is Master of both ends, the Guru’s favour gives the true Name; named in the teen, young and adult reads."}
+  ],
+  "gaps": []
+}

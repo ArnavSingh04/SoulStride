@@ -1,0 +1,38 @@
+{
+ "group": "group.FCZ",
+ "read": "The fourth dakhna of Guru Arjan Dev Ji's Siree Raag chhants (Ang 81), a Lahndi couplet introducing the chhant in group.0T2. Speaking to the Lord, it says: those whom You have made Your own, You meet; You Yourself are charmed, Nanak, and You Yourself hear the praise (Darpan reads it as the Lord hearing His devotees' praise and being enthralled). The initiative, the delight and the hearing all belong to the Lord. Because the dakhna poses what the chhant then pictures (the bride who wins Gobind with the charm of love and is held close), both units are taught in one lesson, siree.FCZ, which excerpts lines from each. The pair before (group.7BZ and group.F3Q) has the forest of temptation losing its taste beside the nectar; the last pair (group.CV9 and group.H29) turns to the priceless Naam.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "FCZ.1",
+   "insight": "The Lord meets those He has made His own, and He Himself is charmed and hears the praise. The initiative and the delight are His, so belonging is received before it is deserved, and the love that answers it is a response rather than a strategy. One reading is that even the love that wins Him is His own gift.",
+   "evidence": [
+    "sg.81.CR1V",
+    "sg.81.0HYQ"
+   ],
+   "misunderstanding": "Fatalism (some are chosen and others need not try) or a verdict on who is chosen; or the opposite, that closeness must first be earned by the right recipe, a display, a clean record or being useful.",
+   "change": "A person stops trying to qualify for closeness, lets it be given and answers it with love as they are.",
+   "lesson": "siree.FCZ"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.8NF0",
+   "to": "sg.81.8NF0",
+   "role": "heading",
+   "lesson": "siree.FCZ",
+   "why": "'Dakhana' sub-heading; every read names the dakhna form and, for teen, young and adult, its western Punjabi speech and its place among the paired chhants."
+  },
+  {
+   "from": "sg.81.CR1V",
+   "to": "sg.81.0HYQ",
+   "role": "focus",
+   "lesson": "siree.FCZ",
+   "why": "The lesson's first excerpt and the frame for every story: the Lord meets His own and is charmed and hears the praise, which the lucky cushion (no recipe needed), the stool already slid over, the hug offered before the apology and the kirtan brought to a sick man's front room each test."
+  }
+ ],
+ "gaps": []
+}

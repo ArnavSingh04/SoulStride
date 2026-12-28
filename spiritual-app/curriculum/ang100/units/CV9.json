@@ -1,0 +1,38 @@
+{
+ "group": "group.CV9",
+ "read": "The fifth and last dakhna of Guru Arjan Dev Ji's Siree Raag chhants (Ang 81), a Lahndi couplet introducing the closing chhant in group.H29: the Master's Naam is priceless and no one knows its worth; those with good fortune written on their foreheads, Nanak, enjoy Hari's love. Naam cannot be priced, bought or measured by what it returns; it is enjoyed as a gift. One reading takes the fortune on the forehead as grace, not as a list of who is excluded. Because the chhant that follows names the ways of taking part in that priceless praise, both units are taught in one lesson, siree.CV9, which excerpts lines from each. The pair before (group.FCZ and group.0T2) has love winning the Beloved; after the closing numbering comes Guru Ram Das Ji's Vanjara (group.VWL).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "CV9.1",
+   "insight": "The Master's Naam is priceless and no one can set its worth; its love is enjoyed by grace, not bought. So no share in its praise can be priced or ranked either.",
+   "evidence": [
+    "sg.81.YA52",
+    "sg.81.4ZTZ"
+   ],
+   "misunderstanding": "That spiritual life should be measured by what it returns (a feeling, a skill, contacts, visibility); or that 'bhaag' means some people are shut out or need not seek.",
+   "change": "A person stops pricing their time with Gurbani and their own part in it, and gives it time that is not on the meter.",
+   "lesson": "siree.CV9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.DH28",
+   "to": "sg.81.DH28",
+   "role": "heading",
+   "lesson": "siree.CV9",
+   "why": "'Dakhana' sub-heading; the reads name the dakhna form, its western Punjabi speech and its place as the last pair of the chhant set."
+  },
+  {
+   "from": "sg.81.YA52",
+   "to": "sg.81.4ZTZ",
+   "role": "focus",
+   "lesson": "siree.CV9",
+   "why": "The lesson's first excerpt: the priceless Naam whose worth no one knows. The trainee accountant's two-to-four slot and his answer to Piotr, the child's 'nobody knows what my part is worth' and the teen's 'nobody can price your way in' all rest on it; the adult read gives fortune-as-grace as one reading."
+  }
+ ],
+ "gaps": []
+}

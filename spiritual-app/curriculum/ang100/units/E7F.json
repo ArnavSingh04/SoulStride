@@ -1,0 +1,52 @@
+{
+  "group": "group.E7F",
+  "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, Ghar 5 (Ang 71), in unusually short lines. It opens with its rahao: I do not know what pleases You; mind, search out the way. Then a roll-call of serious people. Meditators fix their meditation and the learned practise their knowledge, yet who has known the Lord? (Read as a question, or as “only a rare one has known”.) Devotees keep their disciplines, yogis declare themselves liberated, ascetics are absorbed in austerity; the silent keep silence, renunciants and celibates their vows, the detached their detachment. Devotion has nine forms, the pandit proclaims the Veda, and the householder keeps the householder’s duty. Some repeat one word, take many guises or go unclothed, wear robes, perform or keep vigil, bathe at pilgrimage places; some fast and avoid others’ touch, some hide from sight, some are wise in their own minds. Stanza 7 gathers them: no one calls themselves lacking, all say they have found; the devotee is the one whom the One unites. Stanza 8 answers for the speaker: having given up every argument and device, I have sought shelter; Nanak has fallen at the Guru’s feet. It follows Guru Arjan Dev Ji’s shabad on the Master as the strength of the strengthless (group.DDS), whose fifth stanza already names scholars, yogis and pilgrims whose practice is empty without love of the Supreme Lord, and precedes Guru Nanak Dev Ji’s Ghar 3 shabad on the One within the yogi and the enjoyer (group.8SY).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=71",
+    "https://www.gurugranthdarpan.net/0071.html"
+  ],
+  "insights": [
+    {
+      "id": "E7F.1",
+      "insight": "The rahao begins from honest not-knowing, “I do not know what pleases You”, and sends the mind on searching for the way rather than settling the question.",
+      "evidence": ["sg.71.54CA", "sg.71.AYGC"],
+      "misunderstanding": "That not knowing means scepticism, giving up, or that practice is pointless.",
+      "change": "A person can say “not yet” honestly, without pretending to have arrived or calling themselves hopeless, and keep their practice as the place they search.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.2",
+      "insight": "No one calls themselves lacking and all claim to have found; the devotee is the one whom the One unites, so no way certifies its holder or ranks anyone else.",
+      "evidence": ["sg.71.CRXZ", "sg.71.0Z3T", "sg.71.7H2H"],
+      "misunderstanding": "Either that all paths are equally valid, or that one’s own path has arrived and others’ have not.",
+      "change": "A person can decline both the crown and the verdict: not promise that a practice or a place “works”, and not judge who is close.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.3",
+      "insight": "The list is sincere and wide, including devotion in nine forms and the householder’s duty, the ways closest to the listener’s own; none of them, by itself, brings knowing of the Lord.",
+      "evidence": ["sg.71.B6TT", "sg.71.NMM8", "sg.71.9MRE", "sg.71.BLM2", "sg.71.MESE", "sg.71.9F8H", "sg.71.5JHP"],
+      "misunderstanding": "That the shabad mocks other people’s paths, condemns household life, or can be used as a weapon against someone’s fast or pilgrimage.",
+      "change": "A person can read the list as a mirror for their own way and respect others’ disciplines without resting on their own.",
+      "lesson": "siree.E7F"
+    },
+    {
+      "id": "E7F.4",
+      "insight": "Leaving every argument and device, the speaker seeks shelter and falls at the Guru’s feet: the response to not-knowing is refuge, not a cleverer method.",
+      "evidence": ["sg.71.KYVR", "sg.71.6A92", "sg.71.96X0"],
+      "misunderstanding": "That practice and discipline must be abandoned, or that doing more of them will secure the result.",
+      "change": "A person can keep their practice while dropping the claim, the scoreboard and the guarantee, and lean on the Guru.",
+      "lesson": "siree.E7F"
+    }
+  ],
+  "lines": [
+    {"from": "sg.71.28BC", "to": "sg.71.28BC", "role": "heading", "lesson": "siree.E7F", "why": "Siree Raag, Mahalla 5, Ghar 5 heading."},
+    {"from": "sg.71.54CA", "to": "sg.71.AYGC", "role": "focus", "lesson": "siree.E7F", "why": "The rahao opens the shabad: I do not know what pleases You; mind, search out the way. It frames every stage’s honest “not yet”."},
+    {"from": "sg.71.B6TT", "to": "sg.71.9MRE", "role": "support", "lesson": "siree.E7F", "why": "Meditators and the learned, yet who has known the Lord (or only a rare one): the question under the whole list, paraphrased in the teen, young and adult reads, with “one reading” in the young and adult reads; the child read carries it only as the list of people trying their own ways."},
+    {"from": "sg.71.7RSN", "to": "sg.71.J49Z", "role": "support", "lesson": "siree.E7F", "why": "Devotees’ disciplines, yogis who declare themselves free, ascetics, the silent, renunciants, celibates and the detached: named in the reads as sincere ways, never mocked."},
+    {"from": "sg.71.BLM2", "to": "sg.71.9F8H", "role": "focus", "lesson": "siree.E7F", "why": "Devotion in nine forms, the pandit and the householder’s duty: the list includes the ways closest to the learner’s own, which the teen’s reel item and the adult’s family story turn on."},
+    {"from": "sg.71.KR08", "to": "sg.71.8MH5", "role": "support", "lesson": "siree.E7F", "why": "Chanting, guises, robes, vigil, pilgrimage bathing, fasting, avoiding touch, hiding away and being wise in one’s own mind: read in place; fasting and pilgrimage carry the teen’s Navratri story without any verdict on them."},
+    {"from": "sg.71.CRXZ", "to": "sg.71.96X0", "role": "focus", "lesson": "siree.E7F", "why": "None calls themselves lacking, all claim to have found; the devotee is whom the One unites; every argument and device left for shelter at the Guru’s feet. The centre of every decision."}
+  ],
+  "gaps": []
+}
