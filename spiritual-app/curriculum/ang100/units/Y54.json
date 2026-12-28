@@ -1,0 +1,50 @@
+{
+ "group": "group.Y54",
+ "read": "Guru Arjan Dev Ji, Siree Raag Mahalla 5, shabad 72 (the second of his in this run), following siree.71 on gathering maya for family. Stanza 1: the mind’s pleasures are many and colourful, the sights that delight it lead it astray, and even kings under royal canopies are sunk in sahasaa, anxious doubt. Rahao: brother, I found peace in holy company; the Creator-Purakh wrote this lekh, and pain and doubt are erased (one reading: the Creator’s writ is the gift of finding holy company; another: there one accepts what the Creator has written). Stanza 2: wandering through place after place, the wealthy, great landowners fall, still crying “mine, mine”. Stanza 3: one gives orders without hesitation and acts puffed up, bringing everyone under his control, yet without the Name is mixed with dust. Stanza 4: countless servants, siddhs and seekers standing at the door (readings differ on whose door), a weighty, vast lordship: Nanak says all of it has become a dream. The shabad ends there, with power seen as passing and peace located in holy company.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=42",
+  "https://www.gurugranthdarpan.net/0042.html"
+ ],
+ "insights": [
+  {
+   "id": "Y54.1",
+   "insight": "Pleasure, spectacle and crowned power do not remove sahasaa; those under royal canopies still live in anxious doubt.",
+   "evidence": ["sg.42.5TM0", "sg.42.D6K5"],
+   "misunderstanding": "When everyone obeys me, I will have peace of mind.",
+   "change": "Notice that tightening control over people and plans feeds the unease instead of ending it.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.2",
+   "insight": "Rahao: peace is found in holy company, as something the Creator wrote, not seized; pain and doubt are erased.",
+   "evidence": ["sg.42.K6PP", "sg.42.UYVK"],
+   "misunderstanding": "Peace comes by securing more control, or sangat is a technique that must produce calm on demand.",
+   "change": "Go to company that remembers the Name, where I am nobody’s master, and receive what comes there as a gift.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.3",
+   "insight": "Great landowners fall still crying “mine, mine”; command over everyone ends in dust without the Name.",
+   "evidence": ["sg.42.0QT0", "sg.42.RR2S", "sg.42.U206", "sg.42.ULPD"],
+   "misunderstanding": "What I own and command will settle me once it is secure.",
+   "change": "Loosen the grip of “mine” over people, work and land while still caring for them.",
+   "lesson": "siree.72"
+  },
+  {
+   "id": "Y54.4",
+   "insight": "Even vast, weighty lordship with countless servants at the door is a dream.",
+   "evidence": ["sg.42.4XSU", "sg.42.0NRJ"],
+   "misunderstanding": "The dream image means work, wages and land are worthless and should be abandoned.",
+   "change": "Hold authority as passing; value the work, and let go of needing to be everyone’s master.",
+   "lesson": "siree.72"
+  }
+ ],
+ "lines": [
+  {"from": "sg.42.A75Y", "to": "sg.42.A75Y", "role": "heading", "lesson": "siree.72", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.42.5TM0", "to": "sg.42.UYVK", "role": "focus", "lesson": "siree.72", "why": "Pleasures and dazzling sights; crowned kings in sahasaa; the rahao locating peace in holy company as the Creator’s writ. This is the excerpt every stage turns on."},
+  {"from": "sg.42.0QT0", "to": "sg.42.RR2S", "role": "support", "lesson": "siree.72", "why": "Landowners falling, still crying “mine, mine”; carried in the teen, young and adult reads and in the adult recall over a strip of family land."},
+  {"from": "sg.42.U206", "to": "sg.42.ULPD", "role": "focus", "lesson": "siree.72", "why": "Giving orders freely and bringing everyone under control, yet dust without the Name: the control the four stories test (cast, friend group, classroom, yard)."},
+  {"from": "sg.42.4XSU", "to": "sg.42.0NRJ", "role": "support", "lesson": "siree.72", "why": "Vast lordship as a dream; taught in the adult read and the adult dream item, guarded against nihilism."}
+ ],
+ "gaps": []
+}

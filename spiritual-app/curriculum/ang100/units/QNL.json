@@ -1,0 +1,122 @@
+{
+ "group": "group.QNL",
+ "read": "Siree Raag, Mahalla 5, shabad 78 (Ang 44–45), by Guru Arjan Dev Ji, between shabad 77 (remember in ease; the plea is only for the true Name) and shabad 79 (the One as the soul's only knower and keeper). Stanza 1 opens with an honour of another kind: whoever meditates on the Name is at peace and bright-faced; the Name is obtained from the perfect Guru, and in one reading that person becomes known in every world (SriGranth), in another the Lord is manifest in all worlds (Sahib Singh); the One True Lord dwells in the home of the holy congregation. The rahao: my mind, meditate on Har Har Naam; the Name is the helper, always with you, and frees you hereafter. Stanza 2 asks what use the world's honours are: maya's colour is all insipid and in the end passes away; the one in whose heart Hari dwells is fully honoured (poora paradhaan). Stanza 3: become the dust of the holy, giving up self; leave all schemes and cleverness and attach to the Guru's feet; the jewel comes to the one with fortune on the forehead. Stanza 4: brothers, it is received only by the one to whom God Himself gives it; the one whose fever of ego is destroyed serves the True Guru (Sahib Singh and SriGranth; some read service as cooling the fever); Nanak has met the Guru and all anguish is gone. The shabad moves from the Name's peace and radiance, through the contrast of a helper who stays and honours that cannot help, to humility, grace and service.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=45",
+  "https://www.gurugranthdarpan.net/0044.html",
+  "https://www.gurugranthdarpan.net/0045.html"
+ ],
+ "insights": [
+  {
+   "id": "QNL.1",
+   "insight": "The world's honours cannot help (kavanai aaveh kaam); maya's colour is flat even while it lasts and passes in the end. Honour is relocated, not scorned: the one with Hari in the heart is fully honoured.",
+   "evidence": [
+    "sg.45.75ZQ",
+    "sg.45.RDGQ",
+    "sg.45.8RZT"
+   ],
+   "misunderstanding": "When praise or honour fades, I have to keep it going somehow, or else treat what was done as nothing.",
+   "change": "Let the colour go without a cover story and without calling the work nothing; say plainly what was done.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.2",
+   "insight": "Rahao: the Name is sahaaee, the helper always with us, set against honours that cannot help; it keeps company on an ordinary day when praise goes quiet, not only hereafter.",
+   "evidence": [
+    "sg.45.670P",
+    "sg.45.S70J"
+   ],
+   "misunderstanding": "The Name is for the hereafter or for big troubles, or a way to win the praise back.",
+   "change": "Turn to the Name as present company when acclaim fades, at 1 a.m. or in a quiet playground.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.3",
+   "insight": "Become the dust of the holy, set self aside, and leave all schemes and cleverness, including a cleverer, more modest-sounding pitch for standing.",
+   "evidence": [
+    "sg.45.3Y79",
+    "sg.45.WKJR"
+   ],
+   "misunderstanding": "Humility means saying I am nobody, or making the same pitch sound modest.",
+   "change": "Delete the pitch, offer help plainly, and serve without hiding what one can do.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.4",
+   "insight": "Whoever remembers the Name is at peace and bright-faced, and the One True Lord dwells in the home of the sangat; a shaken standing is no reason to leave it.",
+   "evidence": [
+    "sg.44.G1GZ",
+    "sg.44.QM49",
+    "sg.44.A9QH"
+   ],
+   "misunderstanding": "When my standing is shaken I should stay away from the sangat until it settles.",
+   "change": "Keep one's usual place among the sangat and bring oneself as one is.",
+   "lesson": "siree.78"
+  },
+  {
+   "id": "QNL.5",
+   "insight": "The jewel is received as God gives it, not won by cleverness; the Guru's service belongs with ego's fever breaking.",
+   "evidence": [
+    "sg.45.8KBG",
+    "sg.45.0WSW",
+    "sg.45.92WM"
+   ],
+   "misunderstanding": "Service is a way to be noticed again, or not worth doing when nobody notices.",
+   "change": "Give what one has where it is needed, with no banner and no speech about oneself.",
+   "lesson": "siree.78"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.44.UFA3",
+   "to": "sg.44.UFA3",
+   "role": "heading",
+   "lesson": "siree.78",
+   "why": "Sreeraag Mahalla 5 heading; the reads name Guru Arjan Dev Ji and Siree Raag."
+  },
+  {
+   "from": "sg.44.G1GZ",
+   "to": "sg.44.A9QH",
+   "role": "support",
+   "lesson": "siree.78",
+   "why": "Stanza 1: the bright face of one who remembers (honour relocated, in the young and adult reads, with both readings of 'known in every world' in the adult read) and the One dwelling in the home of the sangat (teen Sikh Society, adult Sukhmani Sahib circle)."
+  },
+  {
+   "from": "sg.45.670P",
+   "to": "sg.45.8RZT",
+   "role": "focus",
+   "lesson": "siree.78",
+   "why": "The rahao's helper who stays against stanza 2's honours that cannot help and the colour that fades; the one with Hari in the heart fully honoured. Every stage turns on this contrast."
+  },
+  {
+   "from": "sg.45.3Y79",
+   "to": "sg.45.WKJR",
+   "role": "focus",
+   "lesson": "siree.78",
+   "why": "Dust of the holy and leaving schemes and cleverness: the teen's CV and its trimmed version, the young cook's banner, the adult's 'research year' line, the child's dictionary plan."
+  },
+  {
+   "from": "sg.45.8KBG",
+   "to": "sg.45.0WSW",
+   "role": "support",
+   "lesson": "siree.78",
+   "why": "The jewel received by fortune and as God gives; the adult read: a gift that cleverness cannot win. Not taught as fatalism."
+  },
+  {
+   "from": "sg.45.92WM",
+   "to": "sg.45.92WM",
+   "role": "focus",
+   "lesson": "siree.78",
+   "why": "Service by the one whose ego-fever has gone: the teen's short welcome and return to the dal, the young cook's Gurpurab langar without a banner."
+  },
+  {
+   "from": "sg.45.F1F7",
+   "to": "sg.45.F1F7",
+   "role": "context",
+   "lesson": "siree.78",
+   "why": "Nanak met the Guru and all anguish ended; read in place as the shabad's close, not taught as a promise that hardship ends or success returns."
+  }
+ ],
+ "gaps": []
+}

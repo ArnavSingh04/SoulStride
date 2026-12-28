@@ -1,0 +1,51 @@
+{
+ "group": "group.AMT",
+ "read": "Siree Raag, Mahalla 5, shabad 74 (Guru Arjan Dev Ji, Ang 43), following shabad 73 (the body pampered at daybreak while the One never comes to mind, life’s night running out) and preceding shabad 75 (let all else slip but the One). Stanza 1: a guest for a moment or two (one reading: with real work to set right; Darpan: acting as if in charge of the affairs) is engrossed in maya and desire, the fool does not understand, and rises to leave in regret, in death’s grip. Rahao: blind one, you are sitting at the edge of the riverbank (Darpan: like a tree on a bank the river is cutting away); if it is written from before, you will live the Guru’s word. Stanza 2: green, half-ripe or ripe (the course aid reads it as ripe and ready), the reapers come with sickles prepared, and when the owner-farmer commands, the field is cut and measured. Stanza 3: life as a night of four watches, read by Darpan as its stages: the first went in worldly affairs, the second in deep sleep, the third in empty pursuits (idle chatter, sensual indulgence or wasted effort by reading), and in the fourth the dawn came, the close of life’s night; not once did the One who gave body and soul come to mind. Stanza 4 turns: the Guru offers himself, his very life, to the holy company, through which understanding came into the mind and he met the all-wise Purakh; Nanak has seen the Inner Knower always alongside. It ends 4.4.74.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=43",
+  "https://www.gurugranthdarpan.net/0043.html"
+ ],
+ "insights": [
+  {
+   "id": "AMT.1",
+   "insight": "Through all the ordinary watches of a life (affairs, sleep, empty pursuits) the One who gave body and life never once comes to mind. The fault named is the absence of remembrance in them, not the work, rest or celebration themselves, and dawn arrives by itself while understanding does not.",
+   "evidence": ["sg.43.J3VU", "sg.43.LG4K", "sg.43.4C4A"],
+   "misunderstanding": "Remembering the Giver will come by itself in time, the way morning does; or a full, happy day is itself the failure.",
+   "change": "Notice what never came to mind in a full day without condemning the day, and remember the Giver inside its watches rather than waiting for a quieter time.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.2",
+   "insight": "The rahao wakes the listener to where they are sitting and joins grace and call: if it is written, you will live the Guru’s word. One reading hears living the word as the way what is written shows itself.",
+   "evidence": ["sg.43.R1KC", "sg.43.VJTP"],
+   "misunderstanding": "“Poorab likhiaa” means waiting to see whether it is written for me, so practice can wait; or that everything depends on my own willpower.",
+   "change": "Take the next step in the Guru’s word without claiming to know one’s destiny.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.3",
+   "insight": "In holy company understanding came into the mind, and the Inner Knower was seen always alongside: the gap was in remembering, not in the One’s presence.",
+   "evidence": ["sg.43.JH2X", "sg.43.QZRL", "sg.43.YPCN"],
+   "misunderstanding": "The One was absent all the years before a discovery, so those years were empty; or understanding will arrive alone without company.",
+   "change": "Seek and offer company in which the Giver comes to mind, and hold a late discovery without a verdict on the years before it.",
+   "lesson": "siree.74"
+  },
+  {
+   "id": "AMT.4",
+   "insight": "The brief guest and the ripe field at the farmer’s command hold the urgency of a short stay under Hukam, as contemplative images that wake rather than terrify.",
+   "evidence": ["sg.43.A5W9", "sg.43.0JY1", "sg.43.19LS", "sg.43.7H2G", "sg.43.R7S3", "sg.43.BVMN"],
+   "misunderstanding": "The reaper and death’s grip are threats to frighten people into praying.",
+   "change": "Hold the shortness of one’s stay seriously without dread, and refuse to use the images to scare others.",
+   "lesson": "siree.74"
+  }
+ ],
+ "lines": [
+  {"from": "sg.43.AYS7", "to": "sg.43.AYS7", "role": "heading", "lesson": "siree.74", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.43.A5W9", "to": "sg.43.19LS", "role": "support", "lesson": "siree.74", "why": "The brief guest caught in maya who leaves in regret; summarised in every read and behind the reaper-clip recall (young) and the warn rival (adult); line 1’s two readings are named in the adult read."},
+  {"from": "sg.43.R1KC", "to": "sg.43.VJTP", "role": "focus", "lesson": "siree.74", "why": "Rahao: the blind one on the eroding bank and “if it is written, you will live the Guru’s word”; the young item tests grace-and-call against fatalism and willpower."},
+  {"from": "sg.43.7H2G", "to": "sg.43.BVMN", "role": "support", "lesson": "siree.74", "why": "The crop, reapers and the farmer’s command, read in every stage as Hukam over a brief stay; the young recall rejects using it as a fear tactic."},
+  {"from": "sg.43.J3VU", "to": "sg.43.4C4A", "role": "focus", "lesson": "siree.74", "why": "The four watches and “never once came to mind the One who gave body and life”: the lesson’s opening excerpt and the shape of every scene (a Saturday, a birthday, eight months of Fridays, eight free months)."},
+  {"from": "sg.43.JH2X", "to": "sg.43.YPCN", "role": "focus", "lesson": "siree.74", "why": "Holy company brings understanding and the Inner Knower is seen always alongside: grounds the company decisions (Upkar, Mum, Vikramjit’s van, the pheri walkers) and the no-verdict items (Ronak, the adult’s “late starter”)."}
+ ],
+ "gaps": []
+}

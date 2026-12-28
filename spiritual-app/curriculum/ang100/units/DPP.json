@@ -1,0 +1,61 @@
+{
+  "group": "group.DPP",
+  "read": "Siree Raag, Mahalla 4, shabad 2 (66 in the Raag), by Guru Ramdas Ji. It follows his first Siree Raag shabad (siree.65: cleverness cannot dye a stiff mind; all hope rests in the One) and precedes siree.67 (Guru-facing friends singing the virtues; the boat beside us). Stanza 1: receiving the Name, the mind is satisfied (tripat); without the Name, living deserves rebuke (dhrig jeevaas). If some Guru-facing friend (koee gurmukh sajan) would meet me and point out the Lord, the treasure of virtues, I would cut myself into four pieces for the one who lights up the Name in me (devotional hyperbole for total self-giving). Rahao: my Beloved, I live by remembering the Name; without the Name life (Darpan: inner, spiritual life) does not come about; my True Guru, make the Name firm in me (Darpan reads an appeal; some English translations read thanks that the Guru has implanted it). Stanza 2: the Name is a priceless jewel with the perfect True Guru; for one engaged in serving, the Guru brings it out and gives its light; blessed and most fortunate are those who come and meet the Guru. Stanza 3, stern: those who have not met the True Guru Purakh are unfortunate and in the grip of (spiritual) death; they are made to wander again and again in hideous filth; do not go near, or even touch, those in whom cruel anger dwells (the line names anger with a caste-derived image of its time, krodh chanddaal). Stanza 4: the True Guru Purakh is a pool of amrit where the fortunate come and bathe; the grime of many births comes off and the pure Name is made firm; servant Nanak attained the highest state, attuned in love to the True Guru. The movement runs from hunger and fullness, through longing for a friend who points to the Name and the Rahao’s confession that the Name is what one lives by, to the gift of the jewel, the stern contrast of anger, and the closing image of bathing in the Guru.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=40",
+    "https://www.gurugranthdarpan.net/0040.html"
+  ],
+  "insights": [
+    {
+      "id": "DPP.1",
+      "insight": "Rahao with the opening line: the Name is what the speaker lives on, the one thing that satisfies the mind, and he asks the Guru to make it firm in him. It is not an extra added to days that run on something else.",
+      "evidence": ["sg.40.XHCZ", "sg.40.PQB6", "sg.40.5EW4"],
+      "misunderstanding": "I can keep living on whatever fills my days and fit the Name in on the side, on my own.",
+      "change": "Notice what one’s days are running on, and give the Name the place of what one lives by, not a later or optional slot.",
+      "lesson": "siree.66"
+    },
+    {
+      "id": "DPP.2",
+      "insight": "The longing for any Guru-facing friend who points past themself to the Lord and lights the Name, and wholehearted honour for such a friend. The friend is valued for what they show, not as the source.",
+      "evidence": ["sg.40.AX3S", "sg.40.7N6Q"],
+      "misunderstanding": "Spiritual life is a solitary project; or the friend who showed me was the thing itself, so when they leave the Name leaves too.",
+      "change": "Seek, stay near and credit those who point to the Name; keep looking when one moves on; become that friend for someone else.",
+      "lesson": "siree.66"
+    },
+    {
+      "id": "DPP.3",
+      "insight": "The Name is a priceless jewel with the Guru, brought out and lit for one engaged in serving; those who come to the Guru are blessed. It is received by coming close, not bought.",
+      "evidence": ["sg.40.Q1KP", "sg.40.K0KJ", "sg.40.V6SJ"],
+      "misunderstanding": "A jewel and a pool are prizes to collect after enough service (kept from the 2.7.0 lesson).",
+      "change": "Come close and join in before feeling qualified; serve as a way of receiving, not of earning a seat.",
+      "lesson": "siree.66"
+    },
+    {
+      "id": "DPP.4",
+      "insight": "The stern stanza closes: do not go near those in whom cruel anger dwells. Read as a warning about whose company one sits in and what one lets rule there.",
+      "evidence": ["sg.40.0EZ7", "sg.40.D14L", "sg.40.UPZD"],
+      "misunderstanding": "Staying in company where anger rules is harmless if I don’t join in, or if I keep saying Waheguru while I sit there; or, at the other extreme, the line ranks people by birth.",
+      "change": "Step out of company where anger rules, without answering anger with anger or writing the person off, and towards those who point to the Name.",
+      "lesson": "siree.66"
+    },
+    {
+      "id": "DPP.5",
+      "insight": "The True Guru is a pool of amrit; those who come and bathe lose the grime of many births, the Name is made firm, and Nanak reaches the highest state through loving attunement.",
+      "evidence": ["sg.40.EPTY", "sg.40.J6C6", "sg.40.2EPK"],
+      "misunderstanding": "Purity comes from bathing in water, or the pool is a reward for enough service.",
+      "change": "Keep returning to the Guru’s Word to be washed and steadied.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.40.03CZ", "to": "sg.40.03CZ", "role": "heading", "lesson": "siree.66", "why": "Siree Raag Mahalla 4 heading; every read names Guru Ramdas Ji and the teen and adult reads place this as his second Siree Raag shabad."},
+    {"from": "sg.40.XHCZ", "to": "sg.40.5EW4", "role": "focus", "lesson": "siree.66", "why": "Hunger and fullness, the longing for a Guru-facing friend who points to the Lord and lights the Name, self-giving for that friend, and the Rahao: I live by the Name, make it firm in me. Every decision turns on these lines: the bench friend, Harnaaz and the gurdwara search, Sukhjit’s Sunday reading, Jaspreet’s saved place."},
+    {"from": "sg.40.Q1KP", "to": "sg.40.V6SJ", "role": "support", "lesson": "siree.66", "why": "The priceless jewel the Guru brings out for those who come and serve; read in every stage and enacted in the child class item (sit close and join in rather than earning a seat first)."},
+    {"from": "sg.40.0EZ7", "to": "sg.40.D14L", "role": "context", "lesson": "siree.66", "why": "The stern lines on those who have not met the Guru are summarised in the young and adult reads (the child and teen reads keep only the warning about cruel anger) but never applied to a person; bhaagaheen and the filth image are not used as verdicts or to shame."},
+    {"from": "sg.40.UPZD", "to": "sg.40.UPZD", "role": "support", "lesson": "siree.66", "why": "Do not go near those in whom cruel anger dwells: paraphrased without the caste-derived image and applied to stepping out of company where anger rules (break-time game, deposit evenings, nightly calls, desk rants, committee room). Rivals that keep away are never marked down for keeping away."},
+    {"from": "sg.40.EPTY", "to": "sg.40.2EPK", "role": "context", "lesson": "siree.66", "why": "The Guru as a pool of amrit, grime of many births washed, the Name made firm, Nanak attuned in love: closes every read but is not applied in a decision."}
+  ],
+  "gaps": [
+    {"ids": ["sg.40.EPTY", "sg.40.J6C6", "sg.40.2EPK"], "why": "The pool of amrit is read in every stage but not taught through a decision: applying it in a story risks literal bathing or a reward-for-service reading, and the adjacent siree.67 (the Guru as the boat) carries the closing image of being carried by the Guru."}
+  ]
+}

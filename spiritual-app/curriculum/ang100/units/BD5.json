@@ -1,0 +1,64 @@
+{
+  "group": "group.BD5",
+  "read": "Guru Ram Das Ji’s sixth and last shabad in this run of Siree Raag (the closing count 4, 33, 31, 6, 70 totals the shabads of Guru Nanak Dev Ji, Guru Amar Das Ji and Guru Ram Das Ji so far). It follows the shabad of the Name’s taste and the anger that will not bow (siree.69) and comes just before Guru Arjan Dev Ji asks why one is dyed in the sight of son, wife and finery (siree.71). Stanza 1 is about time and sweetness: the day rises and then sets, and the whole night passes; life shrinks and a person does not grasp it, as a mouse gnaws the rope a little every day; maya is spread out like sweet jaggery, and the self-willed person sticks to it like a fly and is ruined. The rahao: brother, that Lord is my friend and companion; moh for son and wife is poison, and at the end none of them becomes one’s helper. Stanza 2: through the Guru’s teaching those with loving attention on Hari are saved and remain alipat, unattached, in His sanctuary; they always kept their departure in view, took Hari as provisions for the journey and were honoured; the Gurmukhs are accepted in the court and Hari Himself embraces them. Stanza 3: for the Gurmukhs the path is plain and no one blocks them at the door; they praise the Name, keep the Name in mind and stay attuned to it; the unstruck music sounds at that door and they are honoured at the True Door. Stanza 4: everyone applauds those who praised the Name as Gurmukh; give me their company, Lord, is this beggar’s prayer; Nanak, great is the fortune of the Gurmukhs within whom the Name shines.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=41",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=42",
+    "https://www.gurugranthdarpan.net/0041.html",
+    "https://www.gurugranthdarpan.net/0042.html"
+  ],
+  "insights": [
+    {
+      "id": "BD5.1",
+      "insight": "Day and night pass while life shrinks unnoticed, as a mouse gnaws the rope a little every day; maya is sweet like jaggery, and the self-willed stick to it like a fly. The trap is something loved, not something feared.",
+      "evidence": ["sg.41.217R", "sg.41.JJ93", "sg.41.XV1Z"],
+      "misunderstanding": "Something this sweet can’t be what is holding me; or, if it is, sweetness itself is bad and the images are meant to frighten.",
+      "change": "Notice the sweet thing that has quietly taken the days, and stop while it is still sweet without making it the enemy.",
+      "lesson": "siree.70"
+    },
+    {
+      "id": "BD5.2",
+      "insight": "Rahao: the Lord is the friend and companion. Moh for son and wife, read in this lesson as clinging attachment, is poison because none of them can be the helper at the end; the remedy is to stop asking loved ones to carry us all the way, not to love them less.",
+      "evidence": ["sg.41.LDLZ", "sg.41.JJLH"],
+      "misunderstanding": "The warning about attachment means caring for family is wrong, so the answer is to love less or withdraw.",
+      "change": "Love family, a partner and friends fully while letting the One, not them, be the ground one stands on.",
+      "lesson": "siree.70"
+    },
+    {
+      "id": "BD5.3",
+      "insight": "Through the Guru’s teaching, those attuned to the Lord stay alipat, unsmeared, in His sanctuary: in the middle of life without sticking to it. They keep the departure in view and take the Lord as provisions for the road, and are embraced.",
+      "evidence": ["sg.41.ZU0X", "sg.42.R4PL", "sg.42.BGA8"],
+      "misunderstanding": "Not being attached means coldness, or stepping back from people and good things.",
+      "change": "Take up again what was dropped while sticking (one’s own practice, one’s own Sundays) and stay close to people without clinging.",
+      "lesson": "siree.70"
+    },
+    {
+      "id": "BD5.4",
+      "insight": "For the Gurmukhs the path is plain and the door unobstructed; they praise the Name, keep it in mind and stay attuned; the unstruck music sounds at the True Door.",
+      "evidence": ["sg.42.T760", "sg.42.K3KQ", "sg.42.UNGF"],
+      "misunderstanding": "The door is shut to ordinary people, or the unstruck music is a reward to be earned.",
+      "change": "Read the stanza contemplatively as the fruit of the Name, without turning it into a promise.",
+      "lesson": null
+    },
+    {
+      "id": "BD5.5",
+      "insight": "The shabad that warns against clinging ends by begging for company: give me the company of those who praise the Name. Relationships are not the problem; the company one seeks shapes one.",
+      "evidence": ["sg.42.VKJB", "sg.42.8S7U", "sg.42.7V5U"],
+      "misunderstanding": "Detachment means company has no spiritual value.",
+      "change": "Seek out, and welcome others into, the company of those who praise.",
+      "lesson": "siree.70"
+    }
+  ],
+  "lines": [
+    {"from": "sg.41.8FQJ", "to": "sg.41.8FQJ", "role": "heading", "lesson": "siree.70", "why": "Siree Raag Mahalla 4 heading naming Guru Ram Das Ji; every read names him and places the shabad as his sixth and last in this run."},
+    {"from": "sg.41.217R", "to": "sg.41.JJLH", "role": "focus", "lesson": "siree.70", "why": "The opening excerpt: days passing, the mouse at the rope, the fly in maya’s jaggery, and the rahao naming the Lord as friend and moh for son and wife as poison. Every stage’s story turns on a sweet hold while time passes; the young and adult stages map kalat and put directly."},
+    {"from": "sg.41.ZU0X", "to": "sg.42.R4PL", "role": "focus", "lesson": "siree.70", "why": "Alipat in His sanctuary, the departure kept in view and the Lord as provisions: the answer the keys enact (stop without rejecting, pick up one’s own practice, stay close without clinging)."},
+    {"from": "sg.42.BGA8", "to": "sg.42.BGA8", "role": "context", "lesson": "siree.70", "why": "Acceptance in the court and Hari’s embrace complete stanza 2; read in place but not taught, so that the lesson promises no reward."},
+    {"from": "sg.42.T760", "to": "sg.42.UNGF", "role": "context", "lesson": "siree.70", "why": "Stanza 3’s open path, the Name held in mind and the unstruck music at the True Door; the adult read names the open way, but no decision rests on it (see gaps)."},
+    {"from": "sg.42.VKJB", "to": "sg.42.8S7U", "role": "focus", "lesson": "siree.70", "why": "The beggar’s prayer for the company of those who praise the Name; the teen key invites friends to hear the children’s kirtan and the adult key returns to the Sukhmani Sahib women, showing that the shabad does not set company against devotion."},
+    {"from": "sg.42.7V5U", "to": "sg.42.7V5U", "role": "context", "lesson": "siree.70", "why": "Nanak’s closing on the fortune of those lit within by the Name, with the numbering that closes Guru Ram Das Ji’s six shabads; the numbering is why every read calls this his sixth or last shabad here, while the reads end on the prayer for company and do not teach the closing line."}
+  ],
+  "gaps": [
+    {"ids": ["sg.42.T760", "sg.42.K3KQ", "sg.42.UNGF"], "why": "Stanza 3 (the open path, the Name in mind, the unstruck music at the True Door) is contemplative and describes the Gurmukh’s state; turning it into a scored choice would make it a reward for behaviour. It is read in place and named in the adult read only."}
+  ]
+}

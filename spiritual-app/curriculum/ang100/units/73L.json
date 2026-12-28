@@ -1,0 +1,61 @@
+{
+ "group": "group.73L",
+ "read": "Guru Ram Das Ji, Siree Raag, shabad 69 (his fifth in this run), between the seeker asking the way at the roadside (group.0CJ) and the fly caught in jaggery (group.BD5). It opens with a question: the nectar of the Name is the finest taste; by what method is it found and tasted? Go and ask the happy brides how the Lord came to meet them. They are carefree and do not speak, and the seeker rubs and washes their feet. The rahao: brother, meet the Friend and cherish the Lord’s virtues; the Friend is the True Guru, the Primal Being, who drives out pain by killing ego. Stanza 2: compassion comes into the Guru-facing happy brides; the True Guru’s word is a jewel, and whoever accepts it tastes the Lord’s essence; most fortunate are those who taste it through love of the Guru. Stanza 3: this essence is in forest and grass, everywhere, yet the unfortunate do not taste it; without the True Guru it is not grasped and the self-willed go on crying; they do not bow before the True Guru, for anger, an affliction, is inside them. Stanza 4: the Lord is Himself the essence and the taste; in mercy He gives it, through the Guru the nectar trickles down, the whole body and mind turn green, and the Lord dwells in the mind. The shabad moves from a question about method, through the humble seeker beside the angry one who will not bow, to mercy and renewal. One lesson, combining both deferred 2.7.0 stories as the audit directs.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=41",
+  "https://www.gurugranthdarpan.net/0041.html"
+ ],
+ "insights": [
+  {
+   "id": "73L.1",
+   "insight": "Asked “by what method?”, the happy brides give no method: they are carefree and silent, and the seeker answers that silence by washing their feet. One reading hears a contentment with nothing to prove, met by humility rather than offence.",
+   "evidence": ["sg.41.UKR2", "sg.41.VLDT", "sg.41.ADUN"],
+   "misunderstanding": "Their silence is a rejection, so I am right to take offence and look elsewhere for a technique.",
+   "change": "Stop demanding a method; stay near and serve, and let the question wait.",
+   "lesson": "siree.69"
+  },
+  {
+   "id": "73L.2",
+   "insight": "The rahao names the Friend as the True Guru, who drives out pain by killing ego; what has to go is pride, not the question.",
+   "evidence": ["sg.41.7Y5M", "sg.41.UKM4"],
+   "misunderstanding": "Pain goes when I get what I asked for, or when my standing is protected.",
+   "change": "Let pride bend (being seen doing humble seva, being younger or older, being the expert) instead of protecting it.",
+   "lesson": "siree.69"
+  },
+  {
+   "id": "73L.3",
+   "insight": "When compassion comes into the happy brides, what they share points past themselves: the True Guru’s word is a jewel, and whoever accepts it tastes, through love of the Guru.",
+   "evidence": ["sg.41.WHN2", "sg.41.FF3A", "sg.41.PP33"],
+   "misunderstanding": "The taste is a personal secret, a temperament or an intellectual achievement to be extracted or analysed.",
+   "change": "Take one word of the Guru to heart and live it before weighing it; when asked, point past myself to the Guru’s word.",
+   "lesson": "siree.69"
+  },
+  {
+   "id": "73L.4",
+   "insight": "The essence is in forest and grass, everywhere; what keeps it untasted is inside: without the Guru it is not grasped, and anger that will not bow keeps people from the True Guru. “Unfortunate” is not a verdict on anyone’s worth; the lines name the obstacle.",
+   "evidence": ["sg.41.0GBD", "sg.41.KC8Z", "sg.41.AV38"],
+   "misunderstanding": "Because it is everywhere, everyone already tastes it, or it waits until someone else gives me what I am owed.",
+   "change": "Notice when anger or offence is deciding when I may come to the Guru, and come anyway, as I am.",
+   "lesson": "siree.69"
+  },
+  {
+   "id": "73L.5",
+   "insight": "The Lord is Himself the taste and gives it in mercy; through the Guru nectar trickles and the whole body and mind turn green. The warning about anger is not the last word.",
+   "evidence": ["sg.41.URJD", "sg.41.XW37", "sg.41.4KZM"],
+   "misunderstanding": "If the anger comes back I have failed, and the quiet I tasted was a test I lost.",
+   "change": "Treat a moment of sweetness as a gift and keep bowing, expecting renewal rather than shame.",
+   "lesson": "siree.69"
+  }
+ ],
+ "lines": [
+  {"from": "sg.41.K1T4", "to": "sg.41.K1T4", "role": "heading", "lesson": "siree.69", "why": "Siree Raag Mahalla 4 heading naming Guru Ram Das Ji."},
+  {"from": "sg.41.UKR2", "to": "sg.41.UKM4", "role": "focus", "lesson": "siree.69", "why": "The question of method, the carefree silent happy brides and the seeker washing their feet, and the rahao naming the True Guru as the Friend who removes pain by killing ego: the child, teen and young scenes and the teen recall."},
+  {"from": "sg.41.WHN2", "to": "sg.41.WHN2", "role": "support", "lesson": "siree.69", "why": "Compassion arising in the Guru-facing happy brides, read as the turn from silence to sharing (Bibi’s late words in the young story)."},
+  {"from": "sg.41.FF3A", "to": "sg.41.FF3A", "role": "focus", "lesson": "siree.69", "why": "The True Guru’s word as a jewel that is tasted by accepting it: the young decision to live a line before weighing it, after Bibi’s “It isn’t mine” points past herself to the Guru."},
+  {"from": "sg.41.PP33", "to": "sg.41.PP33", "role": "support", "lesson": "siree.69", "why": "Tasting through love of the Guru; read in support so that accepting the word is not reduced to a technique."},
+  {"from": "sg.41.0GBD", "to": "sg.41.AV38", "role": "focus", "lesson": "siree.69", "why": "The essence everywhere yet untasted, without the Guru not grasped, and anger that will not bow: the adult scene, the child’s torn rose and karah parshad recall, the young recall on being ‘wired’ for it, and the adult recall on a grievance that sets the terms for coming before the Guru."},
+  {"from": "sg.41.URJD", "to": "sg.41.XW37", "role": "support", "lesson": "siree.69", "why": "The Lord as the taste, given in mercy through the Guru: the adult’s second decision treats the quiet morning as given."},
+  {"from": "sg.41.4KZM", "to": "sg.41.4KZM", "role": "focus", "lesson": "siree.69", "why": "Body and mind turn green with the Lord in the mind: every read ends here so the lesson does not end on the warning."}
+ ],
+ "gaps": []
+}
