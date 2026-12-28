@@ -1,0 +1,39 @@
+{
+  "group": "group.5DN",
+  "read": "Guru Ram Das Ji, Pauri 6 of the Siree Raag Vaar, Ang 84 (closing number 6). It follows Guru Amar Das Ji's two saloks (2A1 and 02W): let pen, inkpot and paper burn, and the writer too, who wrote love of the other; reading and speaking for love of Maya are false, and without Naam no one is steady, only worn out by reading and reading. Pauri 5 (VW2) had said that the One within and without knows all that is done, that the wrongdoer fears while the righteous flourish, and that the One's justice is true. Pauri 6 answers with praise on a single refrain sung five times, 'har kee vaddiaaee vaddee hai', great is Hari's greatness: (1) great too is Hari's kirtan, the singing of Hari's praise (Darpan reads praise of Hari as the highest deed); (2) Hari's justice is the justice of dharma; (3) 'fal hai jeea kaa', read either as each being receiving the fruit of its deeds or as praise being the fruit of a life; (4) Hari does not listen to what the chugal, the tale-bearer, says; (5) Hari gives gifts unasked ('apuchhiaa'; Darpan glosses it as without consulting anyone, and the adult read names both readings). There is no rahao; the movement is a litany of qualities that ends on unasked giving. Guru Amar Das Ji's salok WJ0 ('hau hau' — lives spent saying I, I) follows. One reading hears the vaar genre itself, a ballad sung of heroes and rulers, in these qualities: they are what courts of power so often lack, where the informer at the ruler's ear and the petitioner who asks best usually win.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+    "https://www.gurugranthdarpan.net/0084.html"
+  ],
+  "insights": [
+    {
+      "id": "5DN.1",
+      "insight": "Hari's greatness is praised through particular qualities: the singing of Hari's praise, justice that is dharma, fruit to each being, deafness to the tale-bearer and gifts given unasked. Praise here is specific and attentive, not a generic exclamation, and it answers the preceding saloks' hollow writing and reading with true speech.",
+      "evidence": ["sg.84.M5J1", "sg.84.SE06", "sg.84.2S3U", "sg.84.029F", "sg.84.3PQE"],
+      "misunderstanding": "Reading the qualities as a transactional promise ('He will give me what I want'), or 'justice' as a threat that the One will punish whoever wronged me.",
+      "change": "Praise becomes specific and attentive, and noticing what the One is like begins to shape what a person values.",
+      "lesson": "siree.5DN"
+    },
+    {
+      "id": "5DN.2",
+      "insight": "The One whose greatness is sung does not lend an ear to the chugal. Read as application, a person who praises that greatness can stop letting a whispered story decide how someone is treated, whether by believing it, passing it on, or fighting it, and can bear a story about themselves without making the crowd their judge.",
+      "evidence": ["sg.84.029F", "sg.84.SE06"],
+      "misunderstanding": "Once a story about someone reaches my ears, it has to decide what I do: believe it, pass it on or fight it. Or the opposite error, that one must never hear any concern or warning about another person.",
+      "change": "When a story arrives, notice it is a story, let it stop with me and look at the person with my own eyes, while keeping a way in for facts and real concerns.",
+      "lesson": "siree.5DN"
+    },
+    {
+      "id": "5DN.3",
+      "insight": "The pauri ends on a greatness that gives without being asked. A whispered story usually closes the hand; the praised greatness hears no tale and gives before any request, so a person can give what is plainly needed without waiting for a request, an explanation or proof of deserving.",
+      "evidence": ["sg.84.3PQE"],
+      "misunderstanding": "Turning 'apuchhiaa daan' into a promise that the learner will be given things unasked, or into a rule that help should wait until someone asks properly.",
+      "change": "Give what is plainly needed before being asked, without demanding an explanation.",
+      "lesson": "siree.5DN"
+    }
+  ],
+  "lines": [
+    {"from": "sg.84.WGBW", "to": "sg.84.WGBW", "role": "heading", "lesson": "siree.5DN", "why": "'Paurree' heading for Guru Ram Das Ji's Pauri 6 of the Vaar."},
+    {"from": "sg.84.M5J1", "to": "sg.84.3PQE", "role": "focus", "lesson": "siree.5DN", "why": "The five refrain lines form one litany of praise; deafness to the chugal (029F) and unasked giving (3PQE) carry the stories, but they cannot be read apart from the refrain, kirtan, dharma's justice (tested in the teen item where waiting for Waheguru's justice to punish is a rival) and the debated 'fal hai jeea kaa' (named as two readings in the teen and adult reads; the young reads give only the first)."}
+  ],
+  "gaps": []
+}

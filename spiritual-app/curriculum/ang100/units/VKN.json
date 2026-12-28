@@ -1,0 +1,50 @@
+{
+ "group": "group.VKN",
+ "read": "Pauri 2 of the Siree Raag ki Vaar (Mahalla 4, with saloks), by Guru Ram Das Ji, Ang 83. It comes after Guru Nanak Dev Ji's saloks 8FC (the gifts are the Master's and cannot be forced: some who keep awake do not receive, others are woken from sleep and given) and 3SY (faith, contentment and patience are the provisions of the sincere; empty talk finds no place). Addressed to the Creator: You Yourself made all and Yourself set it to work; beholding Your own greatness You blossom with delight; Hari, nothing lies outside You, You are the True Master; You Yourself are at work in every place. It ends by calling the saints to meditate on that Hari who sets free (Darpan: from vices; other renderings: who saves or delivers). There is no rahao; the closing call is the pauri's turn from praise to practice. Pauri 1 (UP0) named one Creator and one Court that removes fear; the following saloks (VEE) call pride of caste and name empty.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "VKN.1",
+   "insight": "The One made everyone, set each to work and delights in beholding that greatness; nothing lies outside the One. So no task, place or person sits outside what counts: a job's worth is not set by who notices it or where it ranks, and there is no lower place to put anyone.",
+   "evidence": [
+    "sg.83.QYNT",
+    "sg.83.2ZFF",
+    "sg.83.JQ1A"
+   ],
+   "misunderstanding": "That 'You set each to work' makes someone's job their fate or justifies caste occupations, poverty or unfair roles; or, the opposite way, that a hidden or humble job and the person doing it count for less.",
+   "change": "A person does the hidden task without hiding it, stops ranking their own work and other people's, and still feels free to train, ask for different work or want more.",
+   "lesson": "siree.VKN"
+  },
+  {
+   "id": "VKN.2",
+   "insight": "Because the One is present in every place, the saints' call to meditate on the One who sets free belongs inside ordinary work, not only in the places and hours that seem to count.",
+   "evidence": [
+    "sg.83.NVYA",
+    "sg.83.ZB8A"
+   ],
+   "misunderstanding": "That remembrance is for the gurdwara or the right hour, and that the working day is a waiting room outside it; or that meditation is an escape from work.",
+   "change": "Work and remembrance go together: a person remembers the One in the middle of the shift instead of saving it for later.",
+   "lesson": "siree.VKN"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.83.ZQ89",
+   "to": "sg.83.ZQ89",
+   "role": "heading",
+   "lesson": "siree.VKN",
+   "why": "'Paurree' heading; the pauris of this vaar are Guru Ram Das Ji's (Mahalla 4 heading at sg.83.5ZVU)."
+  },
+  {
+   "from": "sg.83.QYNT",
+   "to": "sg.83.ZB8A",
+   "role": "focus",
+   "lesson": "siree.VKN",
+   "why": "The whole stanza is excerpted: the four lines of praise (made all and set each to work, delights in His own greatness, nothing outside, present everywhere) ground VKN.1, and the closing call to meditate on the Hari who sets free carries VKN.2, which the young and adult stages turn into remembrance within work."
+  }
+ ],
+ "gaps": []
+}

@@ -1,0 +1,24 @@
+{
+ "group": "group.8FC",
+ "read": "The first of two saloks by Guru Nanak Dev Ji (heading Salok Mahalla 1) placed before the second pauri of Guru Ram Das Ji's Vaar in Siree Raag. Two lines: gifts belong to the Master, so what claim can anyone press on Him, and who can prevail against Him? Some who stay awake do not receive; others are asleep, and He wakes them and gives. It follows the first pauri of Guru Ram Das Ji (the One Creator and one court; whoever Hari is merciful to meditates and crosses the terrible fear), which itself follows two saloks of Guru Amar Das Ji. The second salok (group.3SY) names faith, contentment and patience as the provisions of the sincere, and the pauri (group.VKN) praises the One who made all, set each to work and delights in it. The same couplet, with small spelling differences, stands as salok 113 among the Saloks of Sheikh Farid on Ang 1384, straight after salok 112 that says those who stay awake receive the Lord's gift.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1384"
+ ],
+ "insights": [
+  {
+   "id": "8FC.1",
+   "insight": "Gifts belong to the Giver and cannot be demanded, bargained for or forced. Vigilance, effort and a well-kept practice are good but give no hold over the Master, and grace can wake and bless someone who seemed asleep; the waking is itself part of the gift.",
+   "evidence": ["sg.83.0NUW", "sg.83.WVHY"],
+   "misunderstanding": "That staying awake and trying makes the gift owed and lets one press a claim; or the reverse errors, that effort and asking are pointless, or that the salok explains why a particular person did or did not receive.",
+   "change": "A person keeps practising without a bill, asks openly without turning the asking into a debt, is glad rather than resentful when grace reaches someone else, and receives or witnesses a gift without claiming credit for it.",
+   "lesson": "siree.8FC"
+  }
+ ],
+ "lines": [
+  {"from": "sg.83.AMK7", "to": "sg.83.AMK7", "role": "heading", "lesson": "siree.8FC", "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji); every read names him and places the salok in Guru Ram Das Ji's Vaar."},
+  {"from": "sg.83.0NUW", "to": "sg.83.WVHY", "role": "focus", "lesson": "siree.8FC", "why": "The whole two-line salok: the gifts are the Master's and nothing can be pressed on Him; some awake do not receive while some asleep are woken and given. Taught through a missed sighting, a friend's unexpected moment at camp, a sehaj paath begun as a deal, and a brother's peace credited to the paath his sister read at their mother's bedside."}
+ ],
+ "gaps": []
+}

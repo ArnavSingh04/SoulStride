@@ -1,0 +1,32 @@
+{
+ "group": "group.UP0",
+ "read": "Pauri 1 of the Siree Raag Vaar (Mahalla 4), by Guru Ram Das Ji, on Ang 83. It follows the vaar’s heading and two saloks of Guru Amar Das Ji (F07: Siree Raag is the best of raags only if it holds love of Truth; WRL: love cannot arise without seeing, and only the One who took the sight can give it). Under the heading ‘Paurree’ the pauri names the One that love turns to. Hari alone is the Creator; there is one deebaan (SriGranth and most translators: one Court; Gurugranth Darpan: one support, aasra). The command (amar, Darpan: hukam) is the One Hari’s alone; keep that One in mind. Without Him there is no other: put away fear, doubt and dread (ddar bhram bhau). Praise that Hari who keeps you outside and at home (Darpan: everywhere). It ends on grace: whoever Hari is kind to remembers Hari and crosses the hard fear (Darpan: difficult worldly fear; SriGranth: the terrifying world-ocean). There is no rahao; the numbering ॥੧॥ closes it. A vaar was a ballad usually sung of warriors and kings; this one opens by naming the only throne. The next pauri (VKN) sees the One setting all creation to its work and delighting in it.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "UP0.1",
+   "insight": "There is one Creator and one Court (or support) whose command alone stands. Every lesser power a person fears, a threat, a boss’s signature, a rating, a made-up story, starts to act like a court whose command is obeyed; keeping the One in mind takes those fears off the throne.",
+   "evidence": ["sg.83.L2JX", "sg.83.6K33", "sg.83.2SZ3"],
+   "misunderstanding": "Either I obey whoever I fear, or I prove I fear nobody by not caring about anyone; or the pauri dismisses law, parents, teachers and employers.",
+   "change": "Notice when someone’s threat or verdict has become the command I follow, set the dread down and do the honest next thing, while still respecting fair authority.",
+   "lesson": "siree.UP0"
+  },
+  {
+   "id": "UP0.2",
+   "insight": "The One keeps a person outside and at home, so care does not stop at the front door; praise of that One, given by grace, is how the hard fear is crossed.",
+   "evidence": ["sg.83.QNAV", "sg.83.ANPL"],
+   "misunderstanding": "Remembrance is a technique that guarantees safety, a job or a result; or the One looks after home while the night, the road or the workplace belong to some other power.",
+   "change": "Meet fear with remembrance and steady action rather than more vigilance, bargains or bravado, without expecting the outcome to be promised.",
+   "lesson": "siree.UP0"
+  }
+ ],
+ "lines": [
+  {"from": "sg.83.BGWB", "to": "sg.83.BGWB", "role": "heading", "lesson": "siree.UP0", "why": "‘Paurree’ heading; the vaar’s pauris are by Guru Ram Das Ji, after Guru Amar Das Ji’s saloks."},
+  {"from": "sg.83.L2JX", "to": "sg.83.QNAV", "role": "focus", "lesson": "siree.UP0", "why": "One Creator, one Court, one command; no other, so cast off fear and doubt; praise the One who keeps you outside and at home (UP0.1, UP0.2). Every stage turns on these lines."},
+  {"from": "sg.83.ANPL", "to": "sg.83.ANPL", "role": "support", "lesson": "siree.UP0", "why": "Grace closes the pauri: whoever Hari is kind to remembers and crosses the hard fear. Read in every stage to keep remembrance from becoming a technique (UP0.2)."}
+ ],
+ "gaps": []
+}

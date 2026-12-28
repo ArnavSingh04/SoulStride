@@ -1,0 +1,31 @@
+{
+  "group": "group.2A1",
+  "read": "First salok of the sixth stanza of the Siree Raag Vaar, headed Salok Mahalla 3 (Guru Amar Das Ji). It follows pauri 5 (Guru Ram Das Ji) and its saloks DN7–UTJ, which ask why one should call for pen and inkpot when love can be written in the heart. Here the pen image turns fierce: burn the pen along with the inkpot, let the paper burn too; let the writer burn who has written the love of duality (doojaa bhaau, love of what is other than the One). Nanak, one lives out (kamaavanaa) what was written before; nothing else can be done. Readings of the last line differ: Gurugranth Darpan hears the impressions that one's own past doing has written on the mind, which keep pulling a person and which self-effort alone cannot erase; others hear what is written by Hukam. Guru Amar Das Ji's second salok (02W) follows at once and carries the diagnosis from writing to reading and speaking, so both saloks are taught together in siree.2A1. Guru Ram Das Ji's pauri 6 (5DN) then praises Hari's greatness.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+    "https://www.gurugranthdarpan.net/0084.html"
+  ],
+  "insights": [
+    {
+      "id": "2A1.1",
+      "insight": "The curse-wish falls on writing that records the love of duality and on the writer who writes it, not on pens, paper, books or records as such. Destroying the tools while the writer goes on writing changes nothing.",
+      "evidence": ["sg.84.AYEK", "sg.84.B9P1"],
+      "misunderstanding": "A literal call to burn books or harm writers, a rejection of all writing, or the idea that deleting or binning the page is the remedy.",
+      "change": "A person asks what their own lists, notes, posts and files keep loving, and stops feeding them rather than only throwing away the paper.",
+      "lesson": "siree.2A1"
+    },
+    {
+      "id": "2A1.2",
+      "insight": "What has been written is lived out: the record of duality does not stay on the page but goes on shaping the next word and act.",
+      "evidence": ["sg.84.WYDP"],
+      "misunderstanding": "Fatalism (this is my fate, nothing can change), or the opposite belief that willpower and a better-written plan can simply overwrite it.",
+      "change": "A person notices an old list or file choosing their words for them, and turns from writing more of it to the Name the second salok points to.",
+      "lesson": "siree.2A1"
+    }
+  ],
+  "lines": [
+    {"from": "sg.84.85PN", "to": "sg.84.85PN", "role": "heading", "lesson": "siree.2A1", "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji); each read names the Guru and places the salok in the Vaar."},
+    {"from": "sg.84.AYEK", "to": "sg.84.WYDP", "role": "focus", "lesson": "siree.2A1", "why": "The whole salok is the first excerpt: pen, inkpot, paper and the writer of duality (the teen and adult rivals that delete or bin the paper are answered from B9P1), and the line on living out what was written (the sticker list that speaks first, the notebook line against a friend, the file that would write the phone call; the adult fatalism rival takes WYDP as a verdict on the case, and its feedback answers it from the Name in PGV2 without choosing between the readings of WYDP)."}
+  ],
+  "gaps": []
+}

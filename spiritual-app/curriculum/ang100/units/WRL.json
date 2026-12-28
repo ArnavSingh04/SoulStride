@@ -1,0 +1,31 @@
+{
+  "group": "group.WRL",
+  "read": "Second salok before pauri 1 of the Siree Raag Vaar (Ang 83), headed Mahalla 3 (Guru Amar Das Ji). As long as there is no love for the Master (saahib preet), every other longing (hor birahaa) is only dhaat: Maya in Prof. Sahib Singh's reading, or fleeting, restless running in others. This mind, enticed by Maya, can neither see nor hear. Without seeing the Husband Lord (seh), love does not well up; what can the blind do? Nanak: the True One who took away the eyes is the One who gives them. The salok follows the first salok of Guru Amar Das Ji (group.F07: Siree Raag is best if it holds love for the True One) and explains why that love cannot be produced at will; pauri 1 of Guru Ram Das Ji (group.UP0) then turns to the one Creator and the one court. It ends on grace, not on a technique.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+    "https://www.gurugranthdarpan.net/0083.html"
+  ],
+  "insights": [
+    {
+      "id": "WRL.1",
+      "insight": "Without love for the Master, every other intense longing is only Maya's running about, however much it feels like love; the mind it entices stops seeing and hearing what is in front of it.",
+      "evidence": ["sg.83.8F5S", "sg.83.AYFY"],
+      "misunderstanding": "That all human love and desire (a home, a game, sport, ambition) is worthless and must be dropped, or that the salok is about romantic heartbreak.",
+      "change": "A person notices honestly what their strongest longing is attached to, and what it is stopping them from seeing or hearing, without condemning the thing itself.",
+      "lesson": "siree.WRL"
+    },
+    {
+      "id": "WRL.2",
+      "insight": "Love cannot be manufactured: it wells up from seeing the Beloved, and the sight that Maya took away is given back by the True One. So the response is neither faking, forcing by quota nor walking away, but turning up as one is and asking for sight.",
+      "evidence": ["sg.83.SB42", "sg.83.K76J"],
+      "misunderstanding": "Either that devotion can be produced by effort, performance or doubled practice, or fatalism: since sight is given, nothing is to be done and one should wait until one feels drawn.",
+      "change": "A person stops performing or quota-setting devotion, keeps their practice, and asks the One for sight.",
+      "lesson": "siree.WRL"
+    }
+  ],
+  "lines": [
+    {"from": "sg.83.JJ9K", "to": "sg.83.JJ9K", "role": "heading", "lesson": "siree.WRL", "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji); every read names him and places the salok before Guru Ram Das Ji's first pauri."},
+    {"from": "sg.83.8F5S", "to": "sg.83.K76J", "role": "focus", "lesson": "siree.WRL", "why": "The whole four-line salok is one movement (other longing is Maya, the enticed mind cannot see or hear, love needs sight, the True One gives the eyes back); cutting it would lose either the diagnosis or the grace that answers it."}
+  ],
+  "gaps": []
+}

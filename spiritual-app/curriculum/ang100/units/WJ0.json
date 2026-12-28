@@ -1,0 +1,41 @@
+{
+  "group": "group.WJ0",
+  "read": "First salok of the seventh stanza of the Siree Raag Vaar, headed Salok Mahalla 3 (Guru Amar Das Ji, signing as Nanak). It follows Guru Ram Das Ji's sixth pauri (5DN), which praises the greatness of Hari who gives without being asked and does not listen to the slanderer. Three lines: crying 'I, I' (hau hau), everyone (sabh) has died, and wealth (sanpau) goes along with no one. Readings differ on 'muee': death itself, or, with Gurugranth Darpan, spiritual ruin while still alive. In love of the other (doojai bhaae) they found pain, and death (jamkaal) has its eye on all of them; Darpan hears this as a life lived in fear of death. Nanak: those who face the Guru (Gurmukh) are lifted out (ubare), keeping the True Name in their hearts (saachaa naam samaal). No rahao; numbered 1. Guru Nanak Dev Ji's salok TW2 follows (fine talk, poor conduct; the strong who live as if without strength), then Guru Ram Das Ji's pauri 7 (7Y9: You are the water, the fish and the net). WJ0 is taught on its own: TW2 is by a different Guru and 7Y9 has its own lesson.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+    "https://www.gurugranthdarpan.net/0084.html",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+    "https://www.gurugranthdarpan.net/0085.html"
+  ],
+  "insights": [
+    {
+      "id": "WJ0.1",
+      "insight": "The salok names the refrain 'I, I', not the having of a self, as what wears a life out, and what that refrain gathers goes along with no one. The refrain has many voices: pushing to the front, defending one's record, keeping score of having been right, keeping one's name on what one is leaving, and also the upside-down 'I'm useless' that keeps the same voice at the centre.",
+      "evidence": ["sg.84.810K"],
+      "misunderstanding": "That saying 'I', having ambitions or owning things is sinful, so the cure is self-blame or giving everything up; or reading 'muee' only as a threat of physical death.",
+      "change": "A person hears the refrain in whichever voice it takes (my game, my answer, my warning, my name on the gate) and stops feeding it without turning on themselves, keeping a plain, true 'I'.",
+      "lesson": "siree.WJ0"
+    },
+    {
+      "id": "WJ0.2",
+      "insight": "Love of what is other than the One brings pain, and the whole of it lives under death's gaze; in one reading the clutching 'I' is itself haunted by fear of ending.",
+      "evidence": ["sg.84.YJ6H"],
+      "misunderstanding": "Fear-mongering about jamkaal, or reading the line as a punishment that awaits particular people.",
+      "change": "A person can see the fear inside the clutching (the young founder's money already gone, the man leaving the house he built) without being frightened by the text.",
+      "lesson": "siree.WJ0"
+    },
+    {
+      "id": "WJ0.3",
+      "insight": "Those who face the Guru are lifted out by keeping the True Name in their hearts: release comes through remembrance, not by winning the case for 'me' and not by crushing it.",
+      "evidence": ["sg.85.KHNW"],
+      "misunderstanding": "That Gurmukhs are a closed group of the chosen; that the Name wins back money, proves one right or exempts one from death; or that a practice performed while the mind keeps score is the same as holding the Name.",
+      "change": "Sohila with Dad, Rehras with parents, evening kirtan with the laptop left at home and Waheguru on the step by the gate become places where the refrain rests, after which the next act is plain and about the person in front.",
+      "lesson": "siree.WJ0"
+    }
+  ],
+  "lines": [
+    {"from": "sg.84.9HK8", "to": "sg.84.9HK8", "role": "heading", "lesson": "siree.WJ0", "why": "Salok heading naming Mahalla 3; every read names Guru Amar Das Ji, says he signs as Nanak and places the salok before the seventh pauri of the Vaar (the adult read also names the pauri before it)."},
+    {"from": "sg.84.810K", "to": "sg.85.KHNW", "role": "focus", "lesson": "siree.WJ0", "why": "The whole three-line salok is the excerpt because its turn needs all of it: the refrain and what goes along with no one (the game, the quiz speech, the red slides, the marble plate), duality's pain under death's gaze (taught as one reading in teen, young and adult; softened for the child) and the Gurmukh lifted out by holding the True Name (the Sohila, Rehras, evening kirtan and Waheguru-on-the-step items, where devotional rivals show practice used to keep score)."}
+  ],
+  "gaps": []
+}

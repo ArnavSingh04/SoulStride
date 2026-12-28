@@ -1,0 +1,31 @@
+{
+ "group": "group.3SY",
+ "read": "The second salok by Guru Nanak Dev Ji (heading Mahalla 1) before the second pauri of Guru Ram Das Ji's Vaar in Siree Raag, in Persian-Arabic devotional vocabulary. Sidak (steady faith) and saboori (contentment; one reading, thankfulness) are the wealth of the saadik, the sincere; sabar (patience) is the tosaa, the provisions for the journey, of the malaaeik, angel-like people (one reading: Gurmukhs). They attain the deedaar, the full sight, of the Perfect One; the khaaeik find no place (one reading: those who only talk; another translation: backbiters). It follows straight on from group.8FC, that gifts are the Master's and cannot be forced from Him, and precedes pauri group.VKN, where the One sets each being to its work.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=83",
+  "https://www.gurugranthdarpan.net/0083.html"
+ ],
+ "insights": [
+  {
+   "id": "3SY.1",
+   "insight": "Faith, contentment and patience are the provisions that carry the sincere along a long road towards the sight of the Perfect One; patience is food for the journey, not a mood to announce.",
+   "evidence": ["sg.83.VQJA", "sg.83.X4K0"],
+   "misunderstanding": "That patience means passivity or tolerating harm, that contentment means giving up ambition, or that the vision is a reward earned by good conduct.",
+   "change": "A person packs plain provisions for a hard stretch: stays at the table, keeps a patchy call going, waters the seed and leaves it alone, lets someone else run the shop for a while.",
+   "lesson": "siree.3SY"
+  },
+  {
+   "id": "3SY.2",
+   "insight": "Those who only talk find no place: big promises, brave or pious phrases, complaints and commentary on others can stand in for the provisions while carrying nothing. One translation reads khaaeik as backbiters, which the young recall also touches.",
+   "evidence": ["sg.83.X4K0"],
+   "misunderstanding": "That speaking, teaching or sharing faith is wrong, or that honest words about struggle are a failure of faith.",
+   "change": "A person notices the gap between what they say about trust and patience and what they are carrying, and lets their words follow their provisions instead of replacing them.",
+   "lesson": "siree.3SY"
+  }
+ ],
+ "lines": [
+  {"from": "sg.83.E18J", "to": "sg.83.E18J", "role": "heading", "lesson": "siree.3SY", "why": "Heading naming Mahalla 1 (Guru Nanak Dev Ji); each read names him, the Vaar and the Persian-Arabic vocabulary."},
+  {"from": "sg.83.VQJA", "to": "sg.83.X4K0", "role": "focus", "lesson": "siree.3SY", "why": "The whole salok: faith and contentment as the wealth of the sincere, patience as provisions for the road, the sight of the Perfect One, and no place for mere talkers. Taught through a sunflower seed, a family's nineteen-month visa wait, a student leading a talk on sabar amid job rejections, and a man's recovery after back surgery."}
+ ],
+ "gaps": []
+}

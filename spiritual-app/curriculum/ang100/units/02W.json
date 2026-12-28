@@ -1,0 +1,23 @@
+{
+  "group": "group.02W",
+  "read": "Second salok of the sixth stanza of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji), directly after 2A1. Other reading is false (koorr), other speaking is false; it is love of Maya. Nanak, without the Name no one is steady (thir); reading and reading, one comes to grief (khuaar). 'Hor' is read as reading and speaking apart from the Name, done in love of Maya; it is not a ban on study. Same author and one movement with 2A1 (writing in duality, then reading and speaking in duality), so siree.2A1 excerpts both saloks and claims both origins. Guru Ram Das Ji's pauri 6 (5DN) follows, setting praise of Hari's greatness against this hollow reading and talk.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=84",
+    "https://www.gurugranthdarpan.net/0084.html"
+  ],
+  "insights": [
+    {
+      "id": "02W.1",
+      "insight": "Reading and speaking driven by love of Maya are hollow, and more of the same never steadies a person: without the Name no one is steady, and reading and reading only wears one down.",
+      "evidence": ["sg.84.Y1NT", "sg.84.PGV2"],
+      "misunderstanding": "That education, study, exams, planning or reading scripture are discouraged; or that one more read, or a paath used as a warm-up for the same reading, will finally settle the mind.",
+      "change": "A person keeps honest study and work, stops the extra reading and talk that feed fear or wanting, and gives that time to the Name.",
+      "lesson": "siree.2A1"
+    }
+  ],
+  "lines": [
+    {"from": "sg.84.XK9S", "to": "sg.84.XK9S", "role": "heading", "lesson": "siree.2A1", "why": "Heading naming Mahalla 3 (Guru Amar Das Ji), the same author as 2A1, which allows one lesson to excerpt both saloks."},
+    {"from": "sg.84.Y1NT", "to": "sg.84.PGV2", "role": "focus", "lesson": "siree.2A1", "why": "The whole salok is the second excerpt: the child counting his list again, the aspirant reading cut-off threads at 11 p.m., the woman composing letters at 2 a.m. and the recalls (book-fair prices, salary threads, a business plan read nine times) all test that reading and reading without the Name does not steady; the young read says plainly that study itself is not the target."}
+  ],
+  "gaps": []
+}
