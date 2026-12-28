@@ -169,9 +169,16 @@
         "lessons": 20
       },
       "R4": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_1f1f62b9-b55",
+        "commit": "eff8e9e",
         "angs": "32-39",
+        "lessons": 16
+      },
+      "R5": {
+        "status": "running",
+        "runId": "wf_7a9eaa01-51d",
+        "angs": "39-45",
         "lessons": 16
       }
     },
@@ -189,13 +196,12 @@
       "chaining": "441d316"
     },
     "remaining": {
-      "jobs": 122,
-      "rewriteJobs": 43,
-      "newJobs": 79,
-      "lessons": 138
+      "jobs": 106,
+      "rewriteJobs": 27,
+      "newJobs": 79
     },
     "lessonCount": {
-      "newOrRewritten": 111,
+      "newOrRewritten": 127,
       "revised": 21
     },
     "stagedEdition": {
@@ -228,7 +234,7 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "Batch N3 committed e5d4669; R4 launched",
+  "lastSuccessfulCommand": "Batch R4 committed eff8e9e; R5 launched",
   "next": "Commit N3 when done; continue R4/N4; build 124 when memory allows; cut 2.11.0 per RELEASE.md after next batches.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
