@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "baseline": {
     "commit": "57bd63def7cfd54f1cfdfc6184079133846c0ef4",
     "branch": "codex/soulstride-next-20261214",
@@ -117,8 +117,8 @@
       "siree.14"
     ],
     "integrated": [],
-    "firstUnresolved": "sg.14.6QG7",
-    "lastCompleteAng": 13,
+    "firstUnresolved": "sg.81.CNCG",
+    "lastCompleteAng": 80,
     "calibration": {
       "japji.33": "pass (second blind solve 36/36)",
       "siree.44": "pass (36/36)",
@@ -183,11 +183,11 @@
         "lessons": 16
       },
       "R6": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_541aaf83-8db",
+        "commit": "41354e4",
         "angs": "46-50",
-        "lessons": 11,
-        "note": "last rewrite batch; retires the remaining archived 2.7 lessons"
+        "lessons": 11
       }
     },
     "drafts": {
@@ -196,39 +196,37 @@
       "commit": "a0041c2"
     },
     "edition": {
-      "next": "2.11.0",
-      "previous": "2.10.0",
+      "next": "2.12.0",
+      "previous": "2.11.0",
       "published": [
-        "2.10.0 813e8acb…"
+        "2.10.0 813e8acb…",
+        "2.11.0 7f2b5554…"
       ],
-      "chaining": "441d316"
+      "chaining": "441d316, generalised d94b678"
     },
     "remaining": {
-      "jobs": 90,
-      "rewriteJobs": 11,
+      "jobs": 79,
+      "rewriteJobs": 0,
       "newJobs": 79
     },
     "lessonCount": {
-      "newOrRewritten": 143,
+      "newOrRewritten": 154,
       "revised": 21
     },
     "stagedEdition": {
-      "version": "2.10.0",
-      "digest": "813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf",
-      "lessons": 191,
-      "archived": 47,
-      "through": "sg.68.PWTE",
+      "version": "2.11.0",
+      "digest": "7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d",
+      "lessons": 211,
+      "archived": 0,
+      "occurrences": 3252,
+      "through": "sg.81.6CAU",
+      "next": "sg.81.CNCG",
       "activated": true,
-      "contentCommit": "7ad4eeb",
-      "ledger": "4febbcc",
-      "next": {
-        "version": "2.11.0",
-        "digest": "58f5b8b8…",
-        "lessons": 215,
-        "archived": 47,
-        "through": "sg.81.6CAU",
-        "activated": false
-      }
+      "objects": 553,
+      "previous": "2.10.0",
+      "contentCommit": "41354e4",
+      "ledger": "d94b678",
+      "rollback": "SS_COURSE_BUILD=next SS_COURSE=verified tsx course-admin.ts activate 813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf 2.10.0 2.11.0"
     }
   },
   "workstreams": {
@@ -242,8 +240,8 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "Batch R5 committed 9170c88; R6 launched",
-  "next": "Commit N3 when done; continue R4/N4; build 124 when memory allows; cut 2.11.0 per RELEASE.md after next batches.",
+  "lastSuccessfulCommand": "Teaching 2.11.0 staged, activated, verified, gateway-checked; ledger d94b678",
+  "next": "New-range batches N4+ (Angs 81-101) in source order; cut 2.12.0 after them; build 124 when RAM allows.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -271,7 +269,7 @@
       "alias": 38,
       "previous": 37,
       "guideIndex": "3143ee3d… (rollback 64d2c715…)",
-      "teaching": "2.10.0",
+      "teaching": "2.11.0 (fallback 2.10.0)",
       "migrations": [
         "005-access",
         "006-guide-readings"
