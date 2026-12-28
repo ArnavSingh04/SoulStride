@@ -1,0 +1,47 @@
+{
+ "group": "group.5VL",
+ "read": "The heading 'Siree Raag ke Chhant, Mahalla 5' and the Mool invocation open a new set of Guru Arjan Dev Ji's chhants, and the sub-heading 'Dakhana' introduces a couplet in the Lahndi (Multani) speech of western Punjab. The dakhna asks: my Beloved is right within my heart (hath majhaahoo); how can He be seen? It answers: Nanak, the support of life is found in the sanctuary of the saints. It holds nearness and not-yet-seeing together and resolves the ache by pointing to the saints' sanctuary, not by denying either. The chhant that follows (group.WY5) answers the dakhna by describing the saints of that sanctuary, so both units are taught in one lesson, siree.5VL, which excerpts lines from each: the dakhna poses the question the chhant lives through. Just before, in group.983, Guru Arjan Dev Ji counsels the mind as a dear friend to make its home with the saints.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "5VL.1",
+   "insight": "The Beloved is within the heart and is not yet seen. The dakhna keeps both, so feeling far does not cancel the nearness, and believing in the nearness does not oblige a person to feel it.",
+   "evidence": [
+    "sg.80.RMKV"
+   ],
+   "misunderstanding": "That if Waheguru is within, feeling far means one has failed, or that a believer should be able to find Him alone by method or effort.",
+   "change": "A person can admit feeling far from the One they believe is near, without shame and without giving up the belief.",
+   "lesson": "siree.5VL"
+  },
+  {
+   "id": "5VL.2",
+   "insight": "The answer to not-seeing is the sanctuary of the saints, where the support of life is found. One reading: what is within is found in a shelter entered with others, as one taking refuge, not as one who has arrived, judges the company by its sound or waits at its edge.",
+   "evidence": [
+    "sg.80.XS8D"
+   ],
+   "misunderstanding": "That the inner Beloved is reached by private technique or retreat, that one must be sorted before joining, or that any gathering automatically delivers a feeling.",
+   "change": "A person takes the ache into the company where the Lord's praises are sung, unsure and unsorted, instead of fixing it alone first or waiting outside.",
+   "lesson": "siree.5VL"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.80.N9BH",
+   "to": "sg.80.XA3G",
+   "role": "heading",
+   "lesson": "siree.5VL",
+   "why": "Collection heading for Guru Arjan Dev Ji's Siree Raag chhants, the Mool invocation and the 'Dakhana' sub-heading; the reads name the chhant set and the dakhna form."
+  },
+  {
+   "from": "sg.80.RMKV",
+   "to": "sg.80.XS8D",
+   "role": "focus",
+   "lesson": "siree.5VL",
+   "why": "The dakhna's question and answer (Beloved within yet unseen; found in the saints' sanctuary) is the lesson's first excerpt: the stethoscope, the drafted break, the perfect recordings and the car outside each meet 'within' and 'how can I see?' together."
+  }
+ ],
+ "gaps": []
+}

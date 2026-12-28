@@ -1,0 +1,54 @@
+{
+  "group": "group.LZR",
+  "read": "Guru Nanak Dev Ji's second Pahare (watches of the night) in Siree Raag, Angs 75–76, after his first Pahare (GY8) and before those of Guru Ram Das Ji (Z64) and Guru Arjan Dev Ji (NPD). There is no rahao. The listener is addressed as 'trader friend' (vanajaariaa mitraa) passing through the night of life, and each stanza closes with Nanak's counsel for that watch; four of the five closings open 'kahu naanak praanee …', while the second reads 'naanak bhaae bhagat nisataaraa …'. First watch: the unaware child, milk and play, the parents' deep love, all wrapped in Maya's attachment; one comes by circumstance and acts out what was earned; without Raam Naam there is no release, love of the other drowns; remember Hari and be freed (7). Second watch: youth intoxicates like wine, desire day and night, Naam not in mind, other tastes seem sweet; no wisdom, meditation, virtue or restraint, no pilgrimage, fasting, purity, rite or worship; through loving devotion is release, duality entangles (13). Third watch: white swans alight on the head, youth wanes as age wins and the days pass; at the end the blind one regrets when death seizes; all kept as 'mine' becomes another's in an instant; understanding and cleverness gone, one regrets the faults; remember God with loving attention (19). Fourth watch: the body old and frail, the eyes do not see, the ears do not catch the words, taste and strength fail; without virtue within, how can there be peace? The manmukh comes and goes; the ripe stalk snaps; what pride in what comes and goes? As Gurmukh, recognise the Shabad (25). A fifth stanza: the breaths run out, mighty old age on the shoulder; not a grain of virtue absorbed, faults bind and drag one away; whoever leaves with virtue and restraint takes no blows and is free of birth and death; death's net cannot touch the one who crosses through loving devotion; they leave with honour, merge in ease, all pain removed; the Gurmukh is released and receives honour from the True One (31).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=75",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=76",
+    "https://www.gurugranthdarpan.net/0075.html",
+    "https://www.gurugranthdarpan.net/0076.html"
+  ],
+  "insights": [
+    {
+      "id": "LZR.2",
+      "insight": "In the fourth watch the eyes, ears, taste and strength fail. Without virtue (gun) within there is no peace, and pride in what comes and goes is like pride in a ripe stalk about to snap; the counsel is to recognise the Shabad as Gurmukh. Worth propped on any passing capacity has nothing to stand on.",
+      "evidence": ["sg.76.NY67", "sg.76.3YCB", "sg.76.R0YS", "sg.76.ZXM2", "sg.76.JH81", "sg.76.J6ZS"],
+      "misunderstanding": "That a person whose body or skill is fading is worth less, that ageing is shameful or a punishment, or that the loss must be propped up, hidden or met by giving up.",
+      "change": "A person notices where pride or worth is resting on a passing capacity (their own or someone else's) and gives attention to qualities that can grow now, such as gladness for others, truthfulness, patience and humility, and to the Shabad.",
+      "lesson": "siree.LZR"
+    },
+    {
+      "id": "LZR.4",
+      "insight": "The last stanza sets two departures side by side: one with not a grain of virtue, led away bound by faults, and one with virtue, restraint and loving devotion, untouched by death's net, leaving with honour and merged in ease. The Gurmukh receives honour (pat) from the True One. This honour is received rather than performed, and it answers the fourth watch's 'what pride?'.",
+      "evidence": ["sg.76.E1WL", "sg.76.G64P", "sg.76.FSVJ", "sg.76.VWJX", "sg.76.397K"],
+      "misunderstanding": "Reading the stanza as a threat about death, or treating honour as the reward for staying capable and impressive to the end.",
+      "change": "Mortality becomes a reason to gather virtue rather than a cause for dread, and a person stops looking for honour in performance.",
+      "lesson": "siree.LZR"
+    },
+    {
+      "id": "LZR.1",
+      "insight": "Each watch has its own pull (the parents' fond attachment, youth's intoxication, greying and the grip of 'mine', failing senses) and each closes with counsel for that watch. Remembrance and virtue are not saved for a later, calmer watch, and no watch is too late.",
+      "evidence": ["sg.75.9VS1", "sg.75.Y76B", "sg.76.Q0DM", "sg.76.J6ZS"],
+      "misunderstanding": "That the inner life belongs to old age, or that it is too late once a watch has passed; or that urgency about passing time means racing to achieve while strength lasts.",
+      "change": "A person stops postponing what they are growing inside to an imagined later season, and stops spending the sense of passing time only on achievements, and begins in the watch they are in.",
+      "lesson": "siree.LZR"
+    },
+    {
+      "id": "LZR.3",
+      "insight": "In the second watch youth is drunk on itself: desire day and night, no wisdom, meditation, virtue or restraint, and none of the observances either. Release comes through loving devotion (bhaae bhagat), while duality keeps entangling. Gurugranth Darpan reads sg.75.LEVT as listing what the intoxicated youth lacks; others read it as saying observance cannot replace devotion. The lesson uses only the shared point that loving devotion frees.",
+      "evidence": ["sg.75.52MB", "sg.75.BURL", "sg.75.LEVT", "sg.75.Y76B"],
+      "misunderstanding": "That the line condemns observance, or that adding seva or practice to a schedule as one more target is the same as loving devotion given now.",
+      "change": "A person checks whether goodness and practice are being given with love now or scheduled as achievements for later. Taught lightly, in the young stage's 'more seva' rival.",
+      "lesson": "siree.LZR"
+    }
+  ],
+  "lines": [
+    {"from": "sg.75.BK4K", "to": "sg.75.BK4K", "role": "heading", "lesson": "siree.LZR", "why": "Siree Raag, Mahalla 1 heading; every read names Guru Nanak Dev Ji from it."},
+    {"from": "sg.75.XJ5D", "to": "sg.75.9VS1", "role": "context", "lesson": "siree.LZR", "why": "First watch: the child in its parents' love and the counsel to remember Hari even then. The child read carries line 7 to show that no watch is too early (LZR.1); the parents' love is not judged."},
+    {"from": "sg.75.BH81", "to": "sg.75.Y76B", "role": "support", "lesson": "siree.LZR", "why": "Second watch: youth intoxicated, desire day and night, and release through loving devotion (LZR.3). The teen and young reads use it, and the young 'more seva' rival rests on line 13 without claiming the passage bans observance."},
+    {"from": "sg.75.6G1E", "to": "sg.76.Q0DM", "role": "support", "lesson": "siree.LZR", "why": "Third watch: white swans on the head, youth shrinking day by day, 'mine' becoming another's in an instant. It grounds the young stage's grey hairs and the urgency rival, and every teen, young and adult read."},
+    {"from": "sg.76.NY67", "to": "sg.76.J6ZS", "role": "focus", "lesson": "siree.LZR", "why": "Fourth watch, the opening excerpt: failing eyes, ears, taste and strength, 'without virtue within, how peace?', the ripe stalk and 'what pride?', ending in Gurmukh recognition of the Shabad. This is the core of LZR.2 and of every stage's decisions."},
+    {"from": "sg.76.9J50", "to": "sg.76.E1WL", "role": "support", "lesson": "siree.LZR", "why": "Last stanza's first half: breaths run out, no grain of virtue, faults bind and drag. The adult read gives it beside the assurance that follows, so the stanza is not read as a threat (LZR.4)."},
+    {"from": "sg.76.G64P", "to": "sg.76.397K", "role": "focus", "lesson": "siree.LZR", "why": "Second excerpt: virtue and restraint take no blows, death's net cannot touch loving devotion, leaving with honour in ease, and the Gurmukh's honour from the True One. It answers 'what pride?' with honour received (LZR.4) and closes every read without fear."}
+  ],
+  "gaps": []
+}

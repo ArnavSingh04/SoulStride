@@ -1,0 +1,59 @@
+{
+ "group": "group.NPD",
+ "read": "Siree Raag, Mahalla 5: Guru Arjan Dev Ji’s Pahare (the watches of the night), numbered ||5||1||4||, the fourth Pahare in Siree Raag after Guru Nanak Dev Ji’s two (group.GY8, group.LZR) and Guru Ram Das Ji’s (group.Z64). There is no rahao; each of the five stanzas addresses the soul as “trader friend” (vanajaariaa mitraa) and ends “kahu Nanak …”; the first four end “kahu Nanak praanee …”, repeating their opening line. First watch: the One places the being in the womb; in ten months it is made human and given a span (muhalat) to act in, as written from the start; the One places it among mother, father, brother, son and wife and has deeds bad and good done (karam sukaram karaae aape); nothing is in this creature’s power. Second watch: youth swells in waves; the ego-drunk mind cannot tell bad from good; the road ahead is hard; the perfect Guru was never served and fierce death stands overhead; when the judge of deeds (Dharam Raae) takes hold, what answer will be given? Third watch: blind ignorance gathers poison; wrapped in attachment to son and wife, with waves of greed within, the person does not bring the One to mind, keeps no company with the holy (saadhsangat) and so suffers through many births; the Creator is forgotten and attention does not rest on the One for even an instant. Fourth watch: that day draws near; as Gurmukh, cherish Naam, your friend (belee) in the Court and helper at the end; this attachment to Maya will not go with you, it is a false love; the whole night has passed in darkness, and serving the True Guru there is light. Closing stanza: Govind’s written summons arrives and one rises and goes with what one has earned (kamaanaa saath); they grant no delay and take a firm hold; the self-willed are ever troubled, while those who served the perfect Guru are ever at ease in the Court; the body is the field of deeds in this world (Sahib Singh: jug antar, in human life, not a particular age), and whatever is sown is eaten; devotees shine at the Door, the self-willed keep wandering. The movement runs from a life granted and placed, through youth’s and greed’s waves that forget the Giver, to the turn toward Naam and the light of service, and comes to rest on the field and its harvest before the final line on devotees and the self-willed. Guru Ram Das Ji’s chhant of the bride who asks her father for Hari as her dowry (group.8AB) follows.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=77",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=78",
+  "https://www.gurugranthdarpan.net/0077.html",
+  "https://www.gurugranthdarpan.net/0078.html"
+ ],
+ "insights": [
+  {
+   "id": "NPD.1",
+   "insight": "The body is a field of deeds in this world: whatever is sown there is what is eaten, and at the summons one rises and leaves with what one has earned, not with the attachment to Maya. What a person does again and again is what grows in them and goes with them.",
+   "evidence": ["sg.78.A2WF", "sg.78.T0VE", "sg.78.JDAA"],
+   "misunderstanding": "A mechanical ledger of reward and punishment that explains anyone’s illness or misfortune, or a threat of hell; or that a repeated small habit is too small to matter.",
+   "change": "A person looks at something they keep doing as a sowing, and begins a different one today in a small, concrete way.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.2",
+   "insight": "The One places us among family and has deeds bad and good done; nothing is in this creature’s power. Held with the closing line, this rules out both fatalism and pride: even good deeds are not mine to boast of, and I still sow every day.",
+   "evidence": ["sg.77.S6P9", "sg.77.F2QM", "sg.77.L3M4", "sg.77.1GEU", "sg.78.JDAA"],
+   "misunderstanding": "“Nothing is in my power, so nothing I do matters”, or “It all depends on me, so my good deeds are my achievement and my bad ones mine alone to fix.”",
+   "change": "Humility about control and credit alongside real care for what one does, so change is sought with the Guru’s help rather than forced alone.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.3",
+   "insight": "In the waves of youth and of greed the mind cannot tell bad from good and the Creator is not remembered for even an instant; the Guru asks what answer will be given. One reading hears the question as self-examination, not only as a warning.",
+   "evidence": ["sg.77.PDBU", "sg.77.YAJK", "sg.77.2RLY", "sg.77.5PNH", "sg.77.3F92", "sg.77.74F1", "sg.77.GNPZ"],
+   "misunderstanding": "Treating the judge of deeds and the messengers as a scare figure, or treating love of family as the fault rather than the attachment under which greed rises.",
+   "change": "Inside a wave of hurt or wanting, a person notices what is growing and answers honestly for it.",
+   "lesson": "siree.NPD"
+  },
+  {
+   "id": "NPD.4",
+   "insight": "Though the whole night has passed in darkness, serving the True Guru there is light; Naam held through the Guru is the friend in the Court, and the company of the holy is what the third watch lacked.",
+   "evidence": ["sg.77.L23N", "sg.77.43KT", "sg.77.PGKF", "sg.78.9A0R", "sg.78.QB0U"],
+   "misunderstanding": "That it is ever simply too late, or that shame should keep a person away from the sangat until they have put themselves right.",
+   "change": "Regret turns toward service and the sangat rather than despair, withdrawal or solitary self-repair.",
+   "lesson": "siree.NPD"
+  }
+ ],
+ "lines": [
+  {"from": "sg.77.72DD", "to": "sg.77.72DD", "role": "heading", "lesson": "siree.NPD", "why": "Raag heading: Siree Raag, Mahalla 5 (Guru Arjan Dev Ji)."},
+  {"from": "sg.77.E8BZ", "to": "sg.77.L3M4", "role": "support", "lesson": "siree.NPD", "why": "First watch: the span (muhalat) given to act in and placement among mother, father, brother, son and wife. Read in the young adult lesson, where a daughter placed beside her mother has spoken for her since she was nine (NPD.2)."},
+  {"from": "sg.77.1GEU", "to": "sg.77.1GEU", "role": "focus", "lesson": "siree.NPD", "why": "The One has deeds bad and good done; nothing is in this creature’s power. Excerpted so the field image is held with Hukam: no self-made pride, no fatalism, and change sought with the Guru’s help (NPD.2)."},
+  {"from": "sg.77.A1V8", "to": "sg.77.A1V8", "role": "context", "lesson": "siree.NPD", "why": "First-watch refrain repeating the opening line."},
+  {"from": "sg.77.PDBU", "to": "sg.77.KNR5", "role": "support", "lesson": "siree.NPD", "why": "Second watch: youth’s waves, the ego-drunk mind that cannot tell bad from good, and “what answer will you give?”. Taught in the teen read as a mirror inside a wave of hurt, and in the young adult read where help shades into control (NPD.3)."},
+  {"from": "sg.77.GGZL", "to": "sg.77.G57C", "role": "support", "lesson": "siree.NPD", "why": "Third watch: poison gathered in ignorance, attachment to son and wife, greed’s waves, no company with the holy, the Creator forgotten. Taught in the adult read with the caution that caring for family is not the fault (NPD.3, NPD.4)."},
+  {"from": "sg.77.JTT5", "to": "sg.78.A2WF", "role": "support", "lesson": "siree.NPD", "why": "Fourth watch: that day near; Naam cherished through the Guru as friend in the Court and helper at the end; attachment to Maya does not go along. Named in the adult read (NPD.1, NPD.4)."},
+  {"from": "sg.78.9A0R", "to": "sg.78.9A0R", "role": "focus", "lesson": "siree.NPD", "why": "The whole night has passed in darkness; serving the True Guru there is light. Excerpted as the turn that keeps every stage from despair and points regret toward service and the sangat (NPD.4)."},
+  {"from": "sg.78.259C", "to": "sg.78.259C", "role": "context", "lesson": "siree.NPD", "why": "Fourth-watch refrain repeating its opening line."},
+  {"from": "sg.78.T0VE", "to": "sg.78.QB0U", "role": "support", "lesson": "siree.NPD", "why": "Closing stanza: the summons, leaving with what one has earned, no delay, the self-willed troubled and those who served the perfect Guru at ease. Read in the adult lesson as “we rise and leave with what we have earned”, kept as spiritual imagery without fear (NPD.1, NPD.4)."},
+  {"from": "sg.78.JDAA", "to": "sg.78.JDAA", "role": "focus", "lesson": "siree.NPD", "why": "The body is the field of deeds in this world; whatever is sown is eaten. Opens the reader as the lesson’s anchor, applied to habits that grow in a person and the world around them (NPD.1)."},
+  {"from": "sg.78.JH3G", "to": "sg.78.JH3G", "role": "context", "lesson": "siree.NPD", "why": "Closing line: devotees shine at the Door, the self-willed keep wandering; ends the unit, ||5||1||4||."}
+ ],
+ "gaps": []
+}

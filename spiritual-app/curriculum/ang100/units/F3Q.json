@@ -1,0 +1,35 @@
+{
+ "group": "group.F3Q",
+ "read": "Third chhant stanza of Guru Arjan Dev Ji (numbered 3), answering the dakhna in group.7BZ. The beautiful Master's abode is the devotees' rest; they live in hope of it. Mind and body absorbed in remembering God's Name, they drink Hari's nectar; drinking it they become forever steady and know the forest of vice to be tasteless (bikhai ban; Sahib Singh reads ban as water, the water of sense pleasures, while many translations hear a forest). My Lord, the Sustainer, became merciful, and in holy company they enjoy and are content with the treasure; with all peace and abundant bliss they stitch Hari's jewel within the mind. Not for a moment is the support of life forgotten; Nanak lives by remembering again and again. Taught with its dakhna as one lesson (siree.7BZ).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "F3Q.1",
+   "insight": "Drinking the nectar of the Name, mind and body absorbed, devotees become steady and find the pull of vice tasteless: desire changes by a deeper taste received, not by force alone.",
+   "evidence": ["sg.80.UN06", "sg.81.56BQ"],
+   "misunderstanding": "That the only route is willpower, rules, vows and penalties, or that every pleasure is poison and spiritual life means grim going-without.",
+   "change": "A person stops relying only on fences and goes where the Name's sweetness is shared; a friend who has given up everything at once is pointed towards something to receive.",
+   "lesson": "siree.7BZ"
+  },
+  {
+   "id": "F3Q.2",
+   "insight": "The treasure is enjoyed in holy company because the Lord is merciful, and kept by stitching Hari's jewel into the mind and not forgetting it for a moment. When the pull returns, the answer is to return, not to despair, punish oneself or wait for calmer times.",
+   "evidence": ["sg.81.BAU2", "sg.81.QG0J", "sg.81.9ZV0"],
+   "misunderstanding": "That one good season lasts without being kept, that a relapse proves it was never real, or that sangat is a cure to stop once it has worked.",
+   "change": "A person keeps a fixed time in company even when tired or feeling nothing, and treats a slip as a reason to go back.",
+   "lesson": "siree.7BZ"
+  }
+ ],
+ "lines": [
+  {"from": "sg.80.RC7Q", "to": "sg.80.RC7Q", "role": "heading", "lesson": "siree.7BZ", "why": "'Chhant' sub-heading."},
+  {"from": "sg.80.Y78G", "to": "sg.80.Y78G", "role": "support", "lesson": "siree.7BZ", "why": "The beautiful Master's home as the devotees' rest, lived towards in hope: read in the teen, young and adult reads as the setting of the nectar."},
+  {"from": "sg.80.UN06", "to": "sg.81.QG0J", "role": "focus", "lesson": "siree.7BZ", "why": "Absorbed in the Name, drinking nectar, steady, the forest of vice tasteless, the treasure enjoyed in holy company by grace, the jewel stitched in. The second excerpt (F3Q.1, F3Q.2)."},
+  {"from": "sg.81.9ZV0", "to": "sg.81.9ZV0", "role": "support", "lesson": "siree.7BZ", "why": "Not forgetting the support of life for a moment; Nanak lives by remembering. Carried by the adult stage's returning after six missed Tuesdays and by the take lines (F3Q.2)."}
+ ],
+ "gaps": []
+}

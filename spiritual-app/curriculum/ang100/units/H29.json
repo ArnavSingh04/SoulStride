@@ -1,0 +1,67 @@
+{
+ "group": "group.H29",
+ "read": "The fifth and closing chhant stanza of Guru Arjan Dev Ji's Siree Raag chhants (Ang 81, numbered 5, 1, 3), answering the dakhna in group.CV9. Those who speak (the Name, the praise) are made pure, all who hear are blessed, and those who write it carry their whole lineage across. Those who have the company of the holy and the love of Hari's Naam reflect on the Supreme (braham beechaariaa); reflecting, their life is made beautiful, for God has shown full grace. Taking them by the hand, Hari gives them His praise, and they no longer run from birth to birth or die. Meeting the kind, compassionate True Guru they flourish (Darpan reads 'hare' as 'made green'; others as 'taken away'), and lust, anger and greed are overcome. The Master cannot be described; Nanak is a sacrifice to Him. Taught with its dakhna as one lesson, siree.CV9, because it names the many ways into the priceless praise without ranking them.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=81",
+  "https://www.gurugranthdarpan.net/0081.html"
+ ],
+ "insights": [
+  {
+   "id": "H29.1",
+   "insight": "Speaking, hearing and writing the praise are each blessed, side by side; no single way of taking part is the only real one, and none is ranked above another.",
+   "evidence": [
+    "sg.81.SZFD"
+   ],
+   "misunderstanding": "That only skilled singers, fluent readers or people doing full recitation truly take part; or the reverse ranking, that understanding or listening is better than reciting; or that 'kul taariaa' is a transaction or a reason to boast of lineage.",
+   "change": "A person takes part through the door open to them (copying the words, listening, a notebook, reading the meaning aloud) without apologising for it or looking down on another's.",
+   "lesson": "siree.CV9"
+  },
+  {
+   "id": "H29.2",
+   "insight": "In the company of the holy and with love of the Naam, people reflect on the Supreme, and grace makes their lives beautiful; Hari takes them by the hand and gives them His praise, so the praise itself is a gift.",
+   "evidence": [
+    "sg.81.V3E4",
+    "sg.81.W7JB",
+    "sg.81.5LDK"
+   ],
+   "misunderstanding": "That reflection is a private intellectual exercise or a way to get value out of the time, rather than something that grows in holy company and love.",
+   "change": "A person lets speaking or hearing the words turn into reflection, without turning it into a performance or a return on time.",
+   "lesson": "siree.CV9"
+  },
+  {
+   "id": "H29.3",
+   "insight": "Meeting the kind, merciful True Guru, people flourish and lust, anger and greed are overcome; the Master stays beyond description, and Nanak simply offers himself.",
+   "evidence": [
+    "sg.81.5DDL",
+    "sg.81.6CAU"
+   ],
+   "misunderstanding": "That Gurbani or kirtan is an instant cure for anger, or a weapon to use on others; or that one's words must be good enough for the Master before they are offered.",
+   "change": "A person brings anger into the Guru's company instead of firing Gurbani at someone or staying away until calm, and offers words that will never be adequate anyway.",
+   "lesson": "siree.CV9"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.81.VM2B",
+   "to": "sg.81.VM2B",
+   "role": "heading",
+   "lesson": "siree.CV9",
+   "why": "'Chhant' sub-heading marking the closing stanza that answers the dakhna."
+  },
+  {
+   "from": "sg.81.SZFD",
+   "to": "sg.81.W7JB",
+   "role": "focus",
+   "lesson": "siree.CV9",
+   "why": "Speaking, hearing and writing all blessed, and holy company with love of the Naam leading to reflection: excerpted after the dakhna and rendered in every read. The child's whiteboard and listening, the teen's notebook, the young man's night of listening and the adult's reading of the meaning each enter by a different door; the adult's practice line turning into reflection enacts W7JB."
+  },
+  {
+   "from": "sg.81.5LDK",
+   "to": "sg.81.6CAU",
+   "role": "support",
+   "lesson": "siree.CV9",
+   "why": "Praise given by Hari, lust, anger and greed overcome on meeting the Guru, and the Master beyond words (H29.2, H29.3): the teen brings her anger to the notebook instead of posting Gurbani at someone, and the adult learns that no reader is adequate to the indescribable Master."
+  }
+ ],
+ "gaps": []
+}

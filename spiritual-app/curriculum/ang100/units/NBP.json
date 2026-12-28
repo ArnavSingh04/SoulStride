@@ -1,0 +1,23 @@
+{
+ "group": "group.NBP",
+ "read": "Second dakhna of Guru Arjan Dev Ji's Siree Raag chhants (sg.80.7EGD sub-heading), a couplet in Lahndi: the Beautiful One is in every place; no second is seen at all; Nanak, the doors were thrown open on meeting the True Guru. It answers the first dakhna (group.5VL: the Beloved is within, how can He be seen?) with sight given through the Guru: not only within, but in every place. The chhant in group.YHD turns that sight into reflection on the Word and unbroken remembrance, and keeps it honest by naming the soul's pain and the terrifying world-ocean. Taught with YHD as one lesson, siree.NBP.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "NBP.1",
+   "insight": "Meeting the True Guru opens the doors, and the Beautiful One is seen in every place with nothing appearing apart from Him. The seeing is opened, not forced (the Darpan reads the doors as those of one's own understanding), and it reaches the places one had written off as empty.",
+   "evidence": ["sg.80.6VL5", "sg.80.QSJ3"],
+   "misunderstanding": "Either some places are simply empty of the One, or seeing Him everywhere means pretending every place is pleasant and every danger unreal.",
+   "change": "A person looks again at a flat, a council tip, a packed tram or a cluttered home they had written off, without polishing what is hard.",
+   "lesson": "siree.NBP"
+  }
+ ],
+ "lines": [
+  {"from": "sg.80.7EGD", "to": "sg.80.7EGD", "role": "heading", "lesson": "siree.NBP", "why": "'Dakhanaa' sub-heading introducing the second couplet of the set."},
+  {"from": "sg.80.6VL5", "to": "sg.80.QSJ3", "role": "focus", "lesson": "siree.NBP", "why": "The whole couplet: beauty in every place, no second seen, the doors opened on meeting the True Guru. It opens the paired lesson and every stage's read."}
+ ],
+ "gaps": []
+}

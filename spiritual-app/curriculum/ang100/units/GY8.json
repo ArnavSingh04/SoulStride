@@ -1,0 +1,62 @@
+{
+  "group": "group.GY8",
+  "read": "Guru Nanak Dev Ji, Siree Raag Mahalla 1, Pahare (the watches of the night), Ghar 1, opening with the Mool Mantar invocation. There is no rahao. Four numbered stanzas, one for each watch of life’s night; each addresses the soul as vanajaariaa mitraa, trader friend, someone who has come into the world for a while to trade, and each closes with “kahu Nanak” repeating its opening line. First watch: by Hukam the soul is placed in the womb; turned upside down within, it practises austerity and prays to its Master with attention fixed; it came into the world without clothing and will leave bare; as the pen has written on the brow, so it goes with the soul. Second watch: attention is forgotten. The child is passed from hand to hand and danced about, like Kaan (Krishna) in Yashoda’s house, and the mother says “my son”. Guru Ji speaks to the mind: heedless, foolish mind of mine, be aware; at the end nothing is yours. You do not know the One who fashioned you (or the creation); hold that knowing within. Third watch: the mind is on wealth and youth; it does not remember the Name of Hari by which the bound are freed; forgetting the Name, the mortal grows restless with Maya; dyed in wealth and drunk with youth, it wastes a priceless life; it made no trade with dharam and did not make good deeds (karam) its friend. Fourth watch: the reaper has come to the field; when Jam seizes and leads the mortal away, no one learns the secret (one reading hears a call to remember Hari); the weeping all around is false, of no avail, and in a moment the one called “mine” belongs to others; one receives exactly the thing one loved. Nanak: in the fourth watch the reaper has cut the field. The movement runs from attention in the womb, through its loss amid being held and claimed, to absorption in wealth and youth, to the harvest, and the fourth watch turns the second watch’s “my son” into “someone else’s”. The shabad follows group.70K (Guru Arjan Dev Ji) and is followed by group.LZR, a second Pahare by Guru Nanak Dev Ji.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=74",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=75",
+    "https://www.gurugranthdarpan.net/0074.html",
+    "https://www.gurugranthdarpan.net/0075.html"
+  ],
+  "insights": [
+    {
+      "id": "GY8.1",
+      "insight": "In the season of being held, played with and called “mine”, attention to the One slips. The love is real and the mother’s “my son” is tender, but no one’s “mine” says who a person is or whose they are, and none of it is ours to keep; the One who made us is the One to know, held within.",
+      "evidence": ["sg.75.3TWM", "sg.75.HQ9T", "sg.75.90W7", "sg.75.W9FL", "sg.75.GKVM"],
+      "misunderstanding": "When someone loving says “mine”, that settles who a person is and whose they are; or, overcorrecting, love that claims must be pushed away.",
+      "change": "Enjoy being loved, and love others, without letting “mine” name anyone’s maker or owner; notice when the swirl has carried attention away and keep the Maker in mind.",
+      "lesson": "siree.GY8"
+    },
+    {
+      "id": "GY8.2",
+      "insight": "Life begins by Hukam with prayer and attention even in the womb; the soul arrives bare and leaves bare, and what is written on the brow travels with it.",
+      "evidence": ["sg.74.J4FS", "sg.74.EM54", "sg.74.BEZW", "sg.74.MP5A", "sg.74.F1TB"],
+      "misunderstanding": "That the womb imagery is literal biology to argue over, or that the writing on the brow makes choices meaningless.",
+      "change": "See the attention one later forgets as the soul’s first posture, given by Hukam.",
+      "lesson": null
+    },
+    {
+      "id": "GY8.3",
+      "insight": "Dyed in wealth and drunk with youth, the priceless life slips by: the soul came to trade, yet made no trade with dharam and no friend of good deeds. Dharam belongs inside the trade itself, not added afterwards, and good deeds are company to keep in the busy season.",
+      "evidence": ["sg.75.12JS", "sg.75.J7CH", "sg.75.PLUF", "sg.75.QZ13", "sg.75.E5VZ"],
+      "misunderstanding": "That earning, ambition or youth are condemned; or that giving to charity afterwards makes an unfair trade right; or that goodness can wait for a quieter season.",
+      "change": "Put fair dealing inside the deal, and take up one good deed as a friend now, in the middle of the busy years.",
+      "lesson": "siree.GY8.harvest"
+    },
+    {
+      "id": "GY8.4",
+      "insight": "The reaper comes to the field and no one learns the hour; the weeping around cannot hold anyone back, and the one called “mine” becomes someone else’s. What one gave one’s love to is what one receives.",
+      "evidence": ["sg.75.HV63", "sg.75.7UH7", "sg.75.EPAJ", "sg.75.4MUW", "sg.75.P0VW", "sg.75.DB3Y"],
+      "misunderstanding": "That this is a threat of punishment or a reward calculation, or that mourners’ grief is fake.",
+      "change": "Look at where love is actually going, by the evidence of days and money, and change one thing now rather than answering mortality with fear.",
+      "lesson": "siree.GY8.harvest"
+    }
+  ],
+  "lines": [
+    {"from": "sg.74.LQME", "to": "sg.74.VQQF", "role": "heading", "lesson": "siree.GY8", "why": "Mool Mantar invocation and the heading: Siree Raag, Mahalla 1, Pahare, Ghar 1."},
+    {"from": "sg.74.J4FS", "to": "sg.74.F1TB", "role": "context", "lesson": "siree.GY8", "why": "First watch: by Hukam into the womb, prayer with attention while upside down, arriving and leaving bare, the writing on the brow. Every GY8 read uses the womb’s prayer as the attention the second watch forgets; the rest is left untaught (gap)."},
+    {"from": "sg.74.UGCH", "to": "sg.74.UGCH", "role": "repeat", "lesson": "siree.GY8", "why": "Kahu Nanak line repeating the first watch’s opening; marks the end of the watch."},
+    {"from": "sg.75.3TWM", "to": "sg.75.GKVM", "role": "focus", "lesson": "siree.GY8", "why": "Second watch, the excerpt: attention forgotten; passed hand to hand like Kaan in Yashoda’s house; the mother’s “my son”; nothing is yours at the end; know the One who made you and hold that knowing within. Village, mother, company poster and coach stories turn on these lines."},
+    {"from": "sg.75.HGMZ", "to": "sg.75.HGMZ", "role": "repeat", "lesson": "siree.GY8", "why": "Kahu Nanak line repeating the second watch’s opening (attention forgotten)."},
+    {"from": "sg.75.12JS", "to": "sg.75.PLUF", "role": "support", "lesson": "siree.GY8.harvest", "why": "Third watch opening: mind on wealth and youth, the freeing Name not remembered, restless with Maya. Every harvest read gives these lines as the setting for the excerpt."},
+    {"from": "sg.75.QZ13", "to": "sg.75.E5VZ", "role": "focus", "lesson": "siree.GY8.harvest", "why": "Dyed in wealth, drunk with youth, the priceless life wasted; no trade with dharam, no friendship with good deeds. The slime stall, deposit, cancel flow and car-boot items test trading with dharam; Felix, Jess, Hina and Mr Sagoo test befriending good deeds now."},
+    {"from": "sg.75.CTJ8", "to": "sg.75.CTJ8", "role": "repeat", "lesson": "siree.GY8.harvest", "why": "Kahu Nanak line repeating the third watch’s opening."},
+    {"from": "sg.75.HV63", "to": "sg.75.4MUW", "role": "support", "lesson": "siree.GY8.harvest", "why": "Fourth watch: the reaper in the field, seized without anyone learning the hour, weeping that cannot hold anyone back, belonging to others in a moment. Taught as the stakes of the harvest, gently; the adult story’s sudden death and the teen and young “nobody knows the hour” feedback rest on it."},
+    {"from": "sg.75.P0VW", "to": "sg.75.DB3Y", "role": "focus", "lesson": "siree.GY8.harvest", "why": "You receive the very thing you loved; Nanak, in the fourth watch the reaper has cut the field. The second excerpt: every take line and the adult “what do they say you love?” practice turn on it."}
+  ],
+  "gaps": [
+    {
+      "ids": ["sg.74.J4FS", "sg.74.EM54", "sg.74.BEZW", "sg.74.MP5A", "sg.74.F1TB"],
+      "why": "Insight GY8.2 (the first watch: entering by Hukam, prayer in the womb, arriving and leaving bare, the writing on the brow) is not taught as its own decision. The reads use the womb’s prayer only as the attention the second watch forgets. A first-watch lesson would have to handle womb imagery without literal biology and the brow’s writing without fatalism, and group.LZR’s first watch (childhood heedlessness and parents’ love) sits on the next Ang. A Hukam-focused lesson or a Guide note can take it up."
+    }
+  ]
+}

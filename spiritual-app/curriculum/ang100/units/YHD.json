@@ -1,0 +1,41 @@
+{
+ "group": "group.YHD",
+ "read": "Second chhant stanza of Guru Arjan Dev Ji (numbered 2), answering the dakhna in group.NBP. Your words are incomparable and infinite, the support of the saints; the Bani is reflected on. Remembering with every breath and morsel, with complete faith, how could You be forgotten from the mind? Not for an instant can You be set aside, O virtuous One, our very life. The Master grants the mind's longing and attends to the pain of the soul; Master of the masterless, companion of all; remembering, life is not lost in the gamble. Nanak's prayer to God: by grace carry us across the terrifying world-ocean. The stanza keeps the dakhna's sight honest: the One seen everywhere knows every soul's pain and is asked to carry us across a sea that is really hard. Taught with its dakhna as one lesson (siree.NBP).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=80",
+  "https://www.gurugranthdarpan.net/0080.html"
+ ],
+ "insights": [
+  {
+   "id": "YHD.1",
+   "insight": "The Guru's Word, incomparable and endless, is the support of the saints and is to be reflected on. Meeting the Guru through a line turned over slowly is one way the dakhna's doors open.",
+   "evidence": ["sg.80.JMTS"],
+   "misunderstanding": "That a line like 'beautiful in every place' only describes saints, or is a feeling to be forced on oneself.",
+   "change": "A young commuter carries one line of Gurbani into her day and lets it question her 'Today's worst' list.",
+   "lesson": "siree.NBP"
+  },
+  {
+   "id": "YHD.2",
+   "insight": "Remembering with every breath and morsel, the chhant asks how the One who is our very life could be forgotten even for an instant: the sight is kept by remembrance, not held once.",
+   "evidence": ["sg.80.BF6P", "sg.80.13G6"],
+   "misunderstanding": "That remembrance is a quota of repetitions, or a way to shut out every hard thought.",
+   "change": "Remembrance goes into ordinary moments (the take and today lines) without being used as a filter or a wall.",
+   "lesson": "siree.NBP"
+  },
+  {
+   "id": "YHD.3",
+   "insight": "The Master who is seen everywhere also attends to the pain of every soul, is Master of the masterless and companion of all, and is asked for grace to cross a terrifying sea. The sight does not deny hurt or danger.",
+   "evidence": ["sg.80.KZXZ", "sg.80.0H3R", "sg.80.0J10"],
+   "misunderstanding": "That 'man baanchhat fal' promises wishes granted, or that seeing the One in a place means calling it safe or lovely.",
+   "change": "A person names what is hard or dangerous plainly (a missed home, a grieving widow, a fire risk) while still seeing the One there.",
+   "lesson": "siree.NBP"
+  }
+ ],
+ "lines": [
+  {"from": "sg.80.RJZW", "to": "sg.80.RJZW", "role": "heading", "lesson": "siree.NBP", "why": "'Chhant' sub-heading."},
+  {"from": "sg.80.JMTS", "to": "sg.80.JMTS", "role": "support", "lesson": "siree.NBP", "why": "The Word as the saints' support, to be reflected on: carried by the young adult's line of Gurbani and her decision about what it asks of her (YHD.1)."},
+  {"from": "sg.80.BF6P", "to": "sg.80.KZXZ", "role": "focus", "lesson": "siree.NBP", "why": "With every breath and morsel, how could You be forgotten; the Master who grants longing and attends to every soul's pain. The second excerpt, which keeps the dakhna's sight honest (YHD.2, YHD.3)."},
+  {"from": "sg.80.0H3R", "to": "sg.80.0J10", "role": "support", "lesson": "siree.NBP", "why": "Master of the masterless, companion of all, the gamble and the prayer to cross the terrifying world-ocean: in every read as the reason the lesson never calls a hard place safe or easy (YHD.3)."}
+ ],
+ "gaps": []
+}
