@@ -1,0 +1,60 @@
+{
+  "group": "group.GFF",
+  "read": "Siree Raag, Mahalla 5, shabad 3 of this run (73 overall), by Guru Arjan Dev Ji. It follows shabad 72 (even kings under royal canopies live in anxiety; peace is found in holy company) and precedes shabad 74 (the four watches of the night pass in work, sleep and chatter without remembering the Giver). Stanza 1: rising early, the body is pampered (papoleeai) by the foolish and ignorant, without understanding; that Lord does not come to mind, and the body will be left in the wilderness (bebaan, glossed by some as the cremation ground); attach your consciousness to the True Guru and enjoy love for ever and ever. Rahao: mortal, you came to earn a profit (laahaa); to what useless pursuits (kufakarre) are you attached, while the whole night of life is running out? Stanza 2: animals and birds frolic and do not see death; people are with them, caught in Maya’s net; those who cherish the True Name are seen to be free. Stanza 3: the house that must be left and lost is lodged in the mind, while the place where you must go and live gives no concern; those caught in the snare who fall at the Guru’s feet get out. Stanza 4: no one else can save, I see no other; searching in all four directions I have come and fallen into the sanctuary; Nanak, the True King has pulled out the one who was drowning. The movement runs from diligent care misplaced on what will be left, through the question of what a life is earning, to grace: rescue is received in the sanctuary, not achieved by a better plan.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=43",
+    "https://www.gurugranthdarpan.net/0043.html"
+  ],
+  "insights": [
+    {
+      "id": "GFF.1",
+      "insight": "Rising early, people give their first and most careful attention to the body while the Lord does not come to mind; the body will be left behind. The alternative is not neglect but attaching the mind to the True Guru, which the line calls lasting joy (rang).",
+      "evidence": ["sg.43.LGVW", "sg.43.3QZ5", "sg.43.FHT8"],
+      "misunderstanding": "Caring for the body, grooming, exercise or dressing well is itself the fault, so the cure is to stop.",
+      "change": "Keep caring for the body, and notice where the mind is while doing it; give the first attention to the Guru.",
+      "lesson": "siree.73"
+    },
+    {
+      "id": "GFF.2",
+      "insight": "Rahao: you came to earn a profit; what useless pursuits hold you while life’s night runs out? The profit is read by commentators as the Name and attunement to the Guru.",
+      "evidence": ["sg.43.X06F", "sg.43.7VSH"],
+      "misunderstanding": "The passing night means sleeping less or adding more hours of practice (the 2.7.0 misreading).",
+      "change": "Ask what the hours are earning and turn the mind, rather than adding another hour to an unchanged routine.",
+      "lesson": "siree.73"
+    },
+    {
+      "id": "GFF.3",
+      "insight": "Animals and birds play without seeing death; people are with them, caught in Maya’s net; the free are those who cherish the True Name.",
+      "evidence": ["sg.43.XWVN", "sg.43.L9TB", "sg.43.BQJD"],
+      "misunderstanding": "Play and enjoyment are bad in themselves.",
+      "change": "Enjoy and play while keeping the True Name close.",
+      "lesson": "siree.73"
+    },
+    {
+      "id": "GFF.4",
+      "insight": "The house that must be left is lodged in the mind, while where we must go and live gets no thought; those caught who fall at the Guru’s feet get free. One reading takes the house to be the body and all that is built around it.",
+      "evidence": ["sg.43.MBYM", "sg.43.ZR2W", "sg.43.FS69"],
+      "misunderstanding": "Homes, buildings and possessions are worthless or must be given up.",
+      "change": "Look after the house and things without letting them occupy the first place in the mind.",
+      "lesson": "siree.73"
+    },
+    {
+      "id": "GFF.5",
+      "insight": "No one else can protect; having searched in all four directions, Nanak comes into the sanctuary, and the True King pulls him out as he drowns. Rescue is grace received, not a regime achieved.",
+      "evidence": ["sg.43.9B41", "sg.43.GX9M", "sg.43.U9T1"],
+      "misunderstanding": "The way out is a stricter self-improvement plan, including tracking one’s practice as another lever of control; or refuge is only for the desperate.",
+      "change": "Stop trying to be one’s own protector and come into the shelter, before or while sinking.",
+      "lesson": "siree.73"
+    }
+  ],
+  "lines": [
+    {"from": "sg.43.HZ0D", "to": "sg.43.HZ0D", "role": "heading", "lesson": "siree.73", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.43.LGVW", "to": "sg.43.7VSH", "role": "focus", "lesson": "siree.73", "why": "First excerpt: the early-morning pampering of the body with the Lord forgotten, the turn to the True Guru as lasting joy, and the rahao on the profit and the night running out. Every stage’s read and the young adult’s longevity morning rest on it."},
+    {"from": "sg.43.XWVN", "to": "sg.43.BQJD", "role": "support", "lesson": "siree.73", "why": "Animals and birds at play, people in Maya’s net, freedom in the True Name: read in the teen and young adult stages to keep enjoyment from being condemned."},
+    {"from": "sg.43.MBYM", "to": "sg.43.ZR2W", "role": "focus", "lesson": "siree.73", "why": "Second excerpt: the house that must be left lodged in the mind and no thought for where we go. It carries the child’s trainers at the door, the adult’s packing and house jobs, the sandcastle, the laavan and the committee recall."},
+    {"from": "sg.43.FS69", "to": "sg.43.FS69", "role": "support", "lesson": "siree.73", "why": "Release for those who fall at the Guru’s feet, read in the adult stage as the close of stanza 3."},
+    {"from": "sg.43.9B41", "to": "sg.43.9B41", "role": "support", "lesson": "siree.73", "why": "No other protector: read in the young adult stage, where the body plan has become a way of protecting oneself, and in the adult stage’s close."},
+    {"from": "sg.43.GX9M", "to": "sg.43.U9T1", "role": "focus", "lesson": "siree.73", "why": "Third excerpt: searching all four directions, coming into the sanctuary, and the True King pulling out the drowning. It keeps the lesson from becoming self-improvement and is tested in the young adult’s second decision (shelter rather than tracking) and the adult’s refusal of a verdict on herself."}
+  ],
+  "gaps": []
+}

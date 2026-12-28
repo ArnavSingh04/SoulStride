@@ -1,0 +1,156 @@
+{
+  "group": "group.HYC",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5, Ang 44 (closing numbers 4/6/76). It follows group.X5N (shabad 75: the Guru burns away the whole busy round of affairs and gives the Name, every other hope is set aside for the one hope, and the mind that trusts the One becomes steady) and precedes group.KEC (shabad 77: meditate on the One, King above kings, set cleverness aside and remember in ease). Stanza 1 reverses the usual order: all things are obtained if the One comes into one’s hands; the treasure of a human life is fruitful if it speaks the true Word; through the Guru the Mansion is reached, by those with it written on the forehead. Rahao: my mind, fix your attention on the One; without the One everything is dhandh, an entangling round of affairs, and all attachment to maya is false. Stanza 2 sets a vast number beside a single instant: lakhs of joys and kingdoms come with the True Guru’s glance of grace (one reading: the glance is worth more than all of them; another: with it they are as if received); if the Guru gives the Lord’s Name for a nimakh, the blink of an eye, my mind and body are cooled; those with it written from before grasp the True Guru’s feet. Stanza 3: fruitful is the moment, fruitful the hour, in which there is love for the True One; pain and anguish do not cling to the one whose support is the Lord’s Name; the one whom the Guru grasped by the arm and pulled out has crossed over. Stanza 4: beautiful and pure is the place where the holy gather; shelter is found only by the one who has found the perfect Guru; Nanak has built his house where there is no death, birth or old age. The movement runs from the One who holds everything, through the Rahao’s call to fix attention on the One amid the many, to the worth of a single loving instant, and ends in the holy gathering and a home beyond time.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=44",
+    "https://www.gurugranthdarpan.net/0044.html"
+  ],
+  "insights": [
+    {
+      "id": "HYC.1",
+      "insight": "The Rahao turns the mind to the One in the middle of the many. Without the One, even all of it is dhandh, a round of affairs that keeps the mind busy and hot; the turn is not to collect more, to drop everything, or to use the One to secure the rest.",
+      "evidence": [
+        "sg.44.Y3D5",
+        "sg.44.39XJ"
+      ],
+      "misunderstanding": "Once I have all of it (the points, the followers, the whole list, a day that goes right) I will be at peace, and then there will be time for the One.",
+      "change": "Notice when settling has been postponed until everything is in hand, and turn attention to the One where I am, without leaving the people and work in front of me.",
+      "lesson": "siree.76"
+    },
+    {
+      "id": "HYC.2",
+      "insight": "A single instant of the Name, given by the Guru, cools mind and body, and the moment that holds love for the True One is called fruitful. A short moment is not a fraction of something bigger; its worth is the love in it, not its length.",
+      "evidence": [
+        "sg.44.YDNT",
+        "sg.44.PL95",
+        "sg.44.A0XR"
+      ],
+      "misunderstanding": "A single moment with Waheguru can’t count for much beside a full nitnem, a whole diwan or a finished list.",
+      "change": "Give the moment that is actually here, with love, and let it count as it is, without belittling longer practice or turning the moment into a payment for results.",
+      "lesson": "siree.76"
+    },
+    {
+      "id": "HYC.3",
+      "insight": "Getting the One, everything is had; a human life is fruitful when it speaks the true Word. The opening reverses the mind’s order of getting everything first and the One later.",
+      "evidence": [
+        "sg.44.SNWG",
+        "sg.44.JFAW"
+      ],
+      "misunderstanding": "The line promises that turning to the One will bring the points, the followers or the result I want.",
+      "change": "Keep working for real goals while refusing to make the One a means to them; look for fruitfulness in the true Word.",
+      "lesson": "siree.76"
+    },
+    {
+      "id": "HYC.4",
+      "insight": "With the Name as support, pain and anguish do not cling; the Guru grasps the arm and pulls a person across.",
+      "evidence": [
+        "sg.44.Y5C6",
+        "sg.44.7WE7"
+      ],
+      "misunderstanding": "The Name guarantees a life without suffering, so continued hardship means the practice has failed.",
+      "change": "Lean on the Name in hardship without treating it as a guarantee or a bargain.",
+      "lesson": null
+    },
+    {
+      "id": "HYC.5",
+      "insight": "The place where the holy gather is beautiful and pure; shelter comes through the perfect Guru; Nanak makes his home beyond death, birth and old age.",
+      "evidence": [
+        "sg.44.C7SN",
+        "sg.44.A6SF",
+        "sg.44.HVVG"
+      ],
+      "misunderstanding": "Holiness belongs to buildings, or the home beyond death is a literal place to be reached later.",
+      "change": "Seek the company that makes a place holy, and read the closing home as contemplative imagery.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {
+      "from": "sg.44.T98F",
+      "to": "sg.44.T98F",
+      "role": "heading",
+      "lesson": "siree.76",
+      "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."
+    },
+    {
+      "from": "sg.44.SNWG",
+      "to": "sg.44.SNWG",
+      "role": "focus",
+      "lesson": "siree.76",
+      "why": "Gaining the One gains everything: the reversal every story turns on, kept from becoming a promise of results."
+    },
+    {
+      "from": "sg.44.JFAW",
+      "to": "sg.44.JFAW",
+      "role": "support",
+      "lesson": "siree.76",
+      "why": "A life is fruitful when it speaks the true Word; named in the teen and young reads beside the opening line."
+    },
+    {
+      "from": "sg.44.XL02",
+      "to": "sg.44.XL02",
+      "role": "context",
+      "lesson": "siree.76",
+      "why": "The Mansion through the Guru, for those with it written on the forehead; read in place and glossed as grace, kept out of the stories."
+    },
+    {
+      "from": "sg.44.Y3D5",
+      "to": "sg.44.39XJ",
+      "role": "focus",
+      "lesson": "siree.76",
+      "why": "Rahao: fix attention on the One; without the One everything is dhandh. The first excerpt and the centre of every stage."
+    },
+    {
+      "from": "sg.44.YDNT",
+      "to": "sg.44.PL95",
+      "role": "focus",
+      "lesson": "siree.76",
+      "why": "Lakhs of joys and kingdoms set beside a single nimakh of the Name that cools mind and body; the hinge of the lesson, with the lakh line read two ways."
+    },
+    {
+      "from": "sg.44.HBL6",
+      "to": "sg.44.HBL6",
+      "role": "context",
+      "lesson": "siree.76",
+      "why": "Those with it written from before grasp the True Guru’s feet; read in place, glossed as grace and earlier deeds rather than fate, and left out of the stories."
+    },
+    {
+      "from": "sg.44.A0XR",
+      "to": "sg.44.A0XR",
+      "role": "focus",
+      "lesson": "siree.76",
+      "why": "Fruitful is the moment that holds love for the True One: the measure every scored item applies instead of length or completion."
+    },
+    {
+      "from": "sg.44.Y5C6",
+      "to": "sg.44.7WE7",
+      "role": "context",
+      "lesson": "siree.76",
+      "why": "The Name as support in pain and the Guru pulling a person across; read in the young stage, with the caution that it is not a guarantee or a payment for results."
+    },
+    {
+      "from": "sg.44.C7SN",
+      "to": "sg.44.HVVG",
+      "role": "context",
+      "lesson": "siree.76",
+      "why": "The holy gathering, shelter through the perfect Guru and Nanak’s home beyond death, birth and old age close the shabad; named in the reads as its ending, not made a separate teaching."
+    }
+  ],
+  "gaps": [
+    {
+      "ids": [
+        "sg.44.Y5C6",
+        "sg.44.7WE7"
+      ],
+      "why": "HYC.4 (the Name as support in pain; the Guru grasps the arm) is read in place in the young stage, and its misreading as a guarantee is corrected in the young deal item, but it is not given its own story: a lesson on suffering would pull away from the Rahao and the single instant, and risks promising relief. A later lesson on Name as support in hardship could take it up."
+    },
+    {
+      "ids": [
+        "sg.44.C7SN",
+        "sg.44.A6SF",
+        "sg.44.HVVG"
+      ],
+      "why": "HYC.5 (the holy gathering makes a place pure; Nanak’s home beyond birth, age and death) is named in the reads as the shabad’s close but not taught as a separate insight. Sangat as what makes a place holy is carried by neighbouring units (X5N, KEC), and the home beyond time stays contemplative imagery."
+    }
+  ]
+}

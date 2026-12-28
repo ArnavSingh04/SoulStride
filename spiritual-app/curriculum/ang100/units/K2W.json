@@ -1,0 +1,58 @@
+{
+  "group": "group.K2W",
+  "read": "Guru Arjan Dev Ji, Siree Raag, Mahalla 5 (the tenth shabad of this run, 80 in the Siree Raag count). Stanza 1: those who have fixed their minds on the True Guru are complete and honoured; wisdom wells up in those to whom the One is kind; those with it written on their foreheads have received the Lord’s Name. The rahao: my mind, meditate on the one Name; the peace of all peace wells up, and one goes to the Court robed in honour. Stanza 2: the fear of birth and death has gone and loving devotion to Gopal is there (bhau gaeaa, bhaau bhagat); in holy company one is made pure and the One Himself cherishes; the grime of birth and death is cut away and seeing the Guru one is enraptured. Stanza 3: the Supreme Lord pervades every place; the One is the Giver of all, there is no other; in that refuge one is set free, and whatever He wills comes to pass. Stanza 4 returns to the opening honour: those in whose minds the Supreme Lord dwells are complete and honoured, their pure glory is manifest in the world, and Nanak is a sacrifice to those who have meditated on his God. It follows the shabad of the one Protector (group.2KY) and precedes the shabad on meeting the True Guru (group.UUS).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=45",
+    "https://www.gurugranthdarpan.net/0045.html"
+  ],
+  "insights": [
+    {
+      "id": "K2W.1",
+      "insight": "The fear (bhau) of birth and death goes and loving devotion (bhaau bhagat) stands in its place. In one reading, fear is neither argued away nor guarded against; love displaces it, and devotion pressed into guarding (a perfect count, a bargain, staying away, preparing for the end) is still run by fear.",
+      "evidence": ["sg.45.85KE"],
+      "misunderstanding": "When I am afraid, the answer is to guard harder: a stricter count, staying away, or getting everything ready.",
+      "change": "Notice when fear is running even one’s devotion, and do the loving thing now instead of the guarding thing.",
+      "lesson": "siree.80"
+    },
+    {
+      "id": "K2W.2",
+      "insight": "Rahao: meditating on the one Name, the peace of all peace wells up and one goes to the Court robed in honour.",
+      "evidence": ["sg.45.U443", "sg.45.MST8"],
+      "misunderstanding": "Peace has to wait until what I fear is safely settled.",
+      "change": "Return to the one Name, slowly and with love, while the outcome is still open.",
+      "lesson": "siree.80"
+    },
+    {
+      "id": "K2W.3",
+      "insight": "In holy company one is made pure and the One Himself cherishes; seeing the Guru brings rapture. The cherishing is the One’s, not a reward for our count.",
+      "evidence": ["sg.45.HPDC", "sg.45.S4KQ"],
+      "misunderstanding": "I must carry fear alone, and keeping others safe depends on my vigilance.",
+      "change": "Go among people remembering the One and let oneself be held there, instead of withdrawing.",
+      "lesson": "siree.80"
+    },
+    {
+      "id": "K2W.4",
+      "insight": "The One pervades every place and is the one Giver of all; in that refuge there is freedom, and what He wills comes to pass. This places our days and their end with the Giver; it is not fatalism.",
+      "evidence": ["sg.45.Z3AL", "sg.45.HWYQ", "sg.45.M03R"],
+      "misunderstanding": "“Keetaa lorre su hoe” means nothing I do matters, so devotion is pointless.",
+      "change": "Take refuge rather than control, and still do the loving thing in front of you.",
+      "lesson": "siree.80"
+    },
+    {
+      "id": "K2W.5",
+      "insight": "Wisdom and the Name come by the One’s kindness; those with the One within are complete and honoured, and Nanak honours those who meditate.",
+      "evidence": ["sg.45.X5M6", "sg.45.EZ3R", "sg.45.7UYZ", "sg.45.5D0K", "sg.45.LP25", "sg.45.475N"],
+      "misunderstanding": "Destiny decides who may practise, so a frightened or ‘unworthy’ person should not try.",
+      "change": "Meditate without asking whether one is chosen; the lesson reads these lines in context only.",
+      "lesson": "siree.80"
+    }
+  ],
+  "lines": [
+    {"from": "sg.45.4EZ1", "to": "sg.45.4EZ1", "role": "heading", "lesson": "siree.80", "why": "Siree Raag Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.45.X5M6", "to": "sg.45.7UYZ", "role": "support", "lesson": "siree.80", "why": "Opening frame in the teen, young and adult reads: minds fixed on the True Guru, wisdom by kindness, the Name received; the destiny line is read in context, not as a gate."},
+    {"from": "sg.45.U443", "to": "sg.45.S4KQ", "role": "focus", "lesson": "siree.80", "why": "Rahao and stanza 2: the one Name and the peace of all peace; the fear of birth and death replaced by loving devotion (bhau/bhaau, wordplay kept in optional help); holy company where the One Himself cherishes. Every stage turns on this: a perfect count, a forty-day bargain, staying away from a paath, or preparing for death versus love and sangat."},
+    {"from": "sg.45.Z3AL", "to": "sg.45.M03R", "role": "support", "lesson": "siree.80", "why": "The One filling every place, the one Giver of all, refuge and the Will, used in the teen, young and adult reads; the adult read marks as one reading that this is not a shrug of fate."},
+    {"from": "sg.45.5D0K", "to": "sg.45.475N", "role": "context", "lesson": "siree.80", "why": "Closing return to the honour of those with the One within and Nanak’s sacrifice; read in place, not taught separately."}
+  ],
+  "gaps": []
+}
