@@ -5,40 +5,36 @@ import {compileNext,next,type Mode} from '../curriculum/life/next';
 import {editorial} from '../curriculum/life/editorial';
 import {throughAng100} from '../curriculum/life/scope';
 import {project,sha,writeProjection} from '../curriculum/life/project';
-import {validateManifest,type CourseManifest} from '../shared/v2';
+import {chain,successorIssues} from '../curriculum/life/editions';
+import type {CourseManifest} from '../shared/v2';
 
-// Teaching 2.10.0, the Ang 100 successor to 2.9.0. Never writes dist/v2.
+// The next interim edition of the Ang 100 course (next.version, e.g. 2.11.0).
+// Never writes dist/v2.
 //   npm run pack:build:next       staged: whatever lessons exist today
 //   npm run pack:build:release    release: requires the whole Ang 100 scope
 // Output: dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json,
-// archive-2.7.json, editorial.json, build.json}. The 2.9.0 build in dist/v2
-// must exist and match the ledger, because 2.10.0 is validated against it.
+// archive-2.7.json, editorial.json, build.json}. It is validated against every
+// published edition a phone can hold: the 2.9.0 seed rebuilt in dist/v2 (must
+// match the ledger) and each stored manifest in curriculum/editions.
 const args=process.argv.slice(2);
 const mode:Mode=args.includes('--release')?'release':'staged';
 const out=args.includes('--out')?args[args.indexOf('--out')+1]:'dist/next';
 if(!out||/^dist[\\/]?v2$|^dist[\\/]?$/.test(out))throw Error('Choose a separate output directory');
-const ledger=JSON.parse(readFileSync('curriculum/ledger.json','utf8'));
-const published=ledger.courseTeaching.published.find((x:{version:string})=>x.version===next.previous);
-const priorPath='dist/v2/manifest.json';
-if(!existsSync(priorPath))throw Error('Build '+next.previous+' first: npm run pack:build');
-const priorBytes=readFileSync(priorPath,'utf8');
-if(sha(priorBytes)!==published?.sha256)throw Error('dist/v2 is not the published '+next.previous);
-const prior:CourseManifest=JSON.parse(priorBytes);
+const seedPath='dist/v2/manifest.json';
+if(!existsSync(seedPath))throw Error('Build 2.9.0 first: npm run pack:build');
+const seedBytes29=readFileSync(seedPath,'utf8');
+const editions=chain({manifest:JSON.parse(seedBytes29) as CourseManifest,digest:sha(seedBytes29)});
+if(editions.at(-1)!.version!==next.previous)throw Error('next.previous must be the newest published edition, '+editions.at(-1)!.version);
+const floor=Math.max(...editions.map(e=>e.manifest.teaching?.inventory.length??0));
 
-const build=compileNext({mode});
+const build=compileNext({mode,floor});
 const scope=mode==='release'?throughAng100(build):undefined;
 const {objectives,teaching,topics,archive,fresh}=build;
 const p=project({version:next.version,previous:next.previous,objectives,teaching,topics,title:build.title});
-// Authored 2.9.0 excerpts stay where a learner left them. Name the story
-// before the generic continuity check rejects the edition.
-const moved=prior.catalog.filter(e=>!e.focus!.archived).flatMap(e=>{
-  const peer=p.manifest.catalog.find(r=>r.id===e.id)??p.manifest.catalog.find(r=>r.focus!.origins.includes(e.id));
-  return !peer?[e.id+' has no destination']:peer.focus!.archived||JSON.stringify(peer.focus!.spans[0])!==JSON.stringify(e.focus!.spans[0])?
-    [e.id+' changed its first excerpt (now '+peer.id+')']:[];
-});
-if(moved.length)throw Error('Published excerpts must stay\n'+moved.join('\n'));
-validateManifest(p.manifest,prior);
-validateManifest(prior,p.manifest);
+// Accept over every edition a phone can hold, roll back to the previous one,
+// keep every identity and every published story's first excerpt.
+const issues=successorIssues(p.manifest,editions);
+if(issues.length)throw Error('Not a valid successor of the published editions\n'+issues.slice(0,30).join('\n'));
 rmSync(join(out,'v2'),{recursive:true,force:true});
 mkdirSync(out,{recursive:true});
 writeProjection(join(out,'v2'),p);
@@ -57,7 +53,8 @@ const summary={version:next.version,previous:next.previous,mode,digest:p.digest,
   occurrences:teaching.inventory.reduce((n,r)=>n+r.lineIds.length,0),newGroups:build.shippedNew,
   lastOccurrence:teaching.inventory.at(-1)!.lineIds.at(-1),decidedUnits:build.decided.size,
   segments:Object.keys(p.manifest.chunks).length,raw:p.raw,wire:p.wire,manifestBytes:Buffer.byteLength(p.body),seedBytes,
-  largestSegment:Math.max(...Object.values(p.manifest.chunks).map(d=>d.bytes)),gaps:build.gaps.length};
+  largestSegment:Math.max(...Object.values(p.manifest.chunks).map(d=>d.bytes)),gaps:build.gaps.length,
+  acceptedOver:editions.map(e=>e.version+' '+e.sha256.slice(0,12)),rollbackTo:next.previous};
 writeFileSync(join(out,'build.json'),JSON.stringify({...summary,scope,gaps:build.gaps,notes:build.notes},null,2)+'\n');
 console.log(summary);
 const kinds=new Map<string,number>();

@@ -84,8 +84,16 @@ function acceptOverSeed(m,info){
   const {validateManifest}=require('../shared/v2.ts');
   const seed=JSON.parse(fs.readFileSync(path.join(root,'dist','v2','seed.json'),'utf8'));
   if(seed.digest!==info.edition||seed.manifest.version!==info.course)throw Error('Local seed differs from the APK');
+  // As the device: accept over the seed, and over the published edition it
+  // follows (a phone may have cached it), which is also its rollback target.
   validateManifest(m,seed.manifest);
-  validateManifest(seed.manifest,m);
+  if(m.previous!==seed.manifest.version){
+    const stored=path.join(root,'curriculum','editions',m.previous,'manifest.json');
+    if(!fs.existsSync(stored))throw Error('Hosted edition follows an unstored '+m.previous);
+    const prior=JSON.parse(fs.readFileSync(stored,'utf8'));
+    validateManifest(m,prior);
+    validateManifest(prior,m);
+  }else validateManifest(seed.manifest,m);
 }
 async function channel(origin,info){
   const hosted=hostedEdition(info);

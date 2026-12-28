@@ -38,7 +38,8 @@ function registerTeaching(book,data,index){
   const objectives=pack.objectives.map(o=>{
     const {spans,context,origins,archived}=o.focus;
     for(const id of origins)if(!remaining.delete(id))throw Error('Progress claimed twice '+id);
-    const priorStory=prior?.objectives.find(p=>p.id===o.id);
+    // A published edition re-checked after a later one is pinned by its digest.
+    const priorStory=locked&&prior.version!==pack.version?undefined:prior?.objectives.find(p=>p.id===o.id);
     if(priorStory&&!priorStory.archived&&(archived||JSON.stringify(spans[0])!==JSON.stringify(priorStory.spans[0])))
       throw Error('Primary excerpt changed '+o.id);
     if(o.variants.length!==12||o.variants.some(v=>!v.recall||!v.exercises.length))throw Error('Incomplete profile '+o.id);

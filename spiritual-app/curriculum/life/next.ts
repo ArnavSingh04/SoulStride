@@ -12,9 +12,11 @@ import {variants,type Unit} from './author';
 import type {Story} from './compile';
 import {loadDecisions,loadLessons} from './registry';
 
-// Teaching 2.10.0, the Ang 100 successor to 2.9.0 (working label 3.0.0).
-// Build-only. It ships on the existing teaching pointer: Preview 120 accepts,
-// renders and continues it (tests/preview120.test.ts), so no new channel.
+// The Ang 100 edition (working label 3.0.0), built as a chain of interim 2.x
+// editions on the existing teaching pointer: 2.10.0 (published), then 2.11.0,
+// 2.12.0 … Preview 120 accepts, renders and continues each one over its 2.9.0
+// seed and over any earlier interim edition it cached (tests/preview120.test.ts).
+// Cutting the next edition: curriculum/ang100/RELEASE.md. Build-only.
 //
 // The inventory is append-only: the 185 rows of the 2.7.0 archive, then one
 // row per new source group from the Ang 100 plan, in source order. Rows
@@ -27,7 +29,7 @@ import {loadDecisions,loadLessons} from './registry';
 // release: through the closing shabad (order 4,040), nothing archived, every
 //          review unit decided. See throughAng100 in scope.ts.
 export type Mode='staged'|'release';
-export const next={version:'2.10.0',previous:'2.9.0',through:101,last:4040} as const;
+export const next={version:'2.11.0',previous:'2.10.0',through:101,last:4040} as const;
 export type Gap={kind:'pending-rewrite'|'partial-rewrite'|'pending-new'|'excluded'|'decision'|'map-without-lesson'|
   'untaught-insight';id:string;group?:string;why:string};
 export type NextBuild={mode:Mode;objectives:Story[];teaching:Teaching;topics:Map<string,Topic>;archive:Objective[];
@@ -38,8 +40,10 @@ export type NextBuild={mode:Mode;objectives:Story[];teaching:Teaching;topics:Map
 function fail(list:string[],why:string):never{
   throw Error(why+'\n'+list.slice(0,24).join('\n')+(list.length>24?'\n… '+(list.length-24)+' more':''));
 }
+// floor: inventory rows already shipped by a published edition. A staged build
+// that would withdraw any of them fails instead of shrinking the course.
 export function compileNext(options:{mode?:Mode;lessons?:Unit[];files?:Map<string,string>;
-  decisions?:Map<string,Decision>;plan?:Plan}={}):NextBuild{
+  decisions?:Map<string,Decision>;plan?:Plan;floor?:number}={}):NextBuild{
   const mode=options.mode??'staged',release=mode==='release';
   const plan=options.plan??loadPlan();
   const corpus=courseCorpus(next.through);
@@ -124,6 +128,11 @@ export function compileNext(options:{mode?:Mode;lessons?:Unit[];files?:Map<strin
       gaps.push({kind:'pending-new',id:u.id,why:'waits for an earlier new group ('+(fresh[shipped]?.passageId??'none')+')'});
     active=keep;owner=claimers(active);
   }
+  const floor=options.floor;
+  if(floor!==undefined&&archived.length+shipped<floor)
+    fail([...gaps.filter(g=>g.kind!=='pending-new'||rowIndex.get(g.id)!<floor).map(g=>g.id+' '+g.why),
+      ...fresh.slice(shipped,floor-archived.length).map(r=>r.passageId+' ('+r.id+') was published and has no valid lesson')],
+      'A published edition already ships rows up to '+rows[floor-1].id);
   if(release&&(shipped!==fresh.length||gaps.length))
     fail([...gaps.map(g=>g.id+' '+g.why),...fresh.slice(shipped).map(r=>r.passageId+' has no lesson')],'Unfinished release');
   for(const r of fresh.slice(shipped))
