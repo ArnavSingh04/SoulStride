@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import {strict as a} from 'node:assert';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readFileSync,readdirSync} from 'node:fs';
 import {join} from 'node:path';
 import * as v120 from './preview120/shared/v2';
 import {acceptManifest as accept120} from './preview120/mobile/delivery';
@@ -41,9 +41,15 @@ const corpus=courseCorpus();
 const old=compile();
 const released=project({version:'2.9.0',previous:'2.8.0',...old,measure:false,
   title:id=>corpus.passages.find(p=>p.id===id)!.title});
-// The published interim edition every phone that came online since holds.
-const interimBytes=readFileSync(join(__dirname,'../curriculum/editions/2.10.0/manifest.json'),'utf8');
-const interim={manifest:JSON.parse(interimBytes) as CourseManifest,digest:sha(interimBytes)};
+// Every published interim edition, oldest first. A phone holds the newest one
+// it fetched, or only the 2.9.0 seed. `interim` is the one next.previous names.
+const rank=(v:string)=>v.split('.').map(Number).reduce((n,x)=>n*100000+x,0);
+const stored=readdirSync(join(__dirname,'../curriculum/editions')).filter(v=>/^2\.\d+\.\d+$/.test(v))
+  .sort((x,y)=>rank(x)-rank(y)).map(version=>{
+    const bytes=readFileSync(join(__dirname,'../curriculum/editions',version,'manifest.json'),'utf8');
+    return {version,manifest:JSON.parse(bytes) as CourseManifest,digest:sha(bytes)};
+  });
+const interim=stored.at(-1)!;
 const successor=(build:ReturnType<typeof compileNext>)=>project({version:next.version,previous:next.previous,
   objectives:build.objectives,teaching:build.teaching,topics:build.topics,title:build.title,measure:false});
 const staged=successor(compileNext({floor:interim.manifest.teaching!.inventory.length}));
@@ -51,7 +57,7 @@ const completion=fixtureCompletion(loadLessons().lessons,loadDecisions());
 const fullBuild=compileNext({mode:'release',lessons:completion.lessons,decisions:completion.decisions});
 const full=successor(fullBuild);
 const editions:[string,Projection][]=[['staged',staged],['release-shaped',full]];
-const held:[string,CourseManifest][]=[['2.9.0 seed',released.manifest],['2.10.0 cache',interim.manifest]];
+const held:[string,CourseManifest][]=[['2.9.0 seed',released.manifest],...stored.map(e=>[e.version+' cache',e.manifest] as [string,CourseManifest])];
 const relabel=(m:CourseManifest,version:string)=>({...structuredClone(m),version});
 const seedOf=(p:Projection):Seed=>p.seed;
 const empty120=model120.empty;
@@ -66,8 +72,9 @@ test('the vendored Preview 120 acceptance path is byte-identical to 57bd63d and 
   for(const path of ['shared/v2.ts','shared/teaching.ts','mobile/delivery.ts'])
     a.equal(lf(join(__dirname,'..',path)),lf(join(__dirname,'preview120',path)),path);
   a.equal(released.digest,'5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a');
-  a.equal(interim.digest,'813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf');
-  a.deepEqual([next.version,next.previous],['2.11.0','2.10.0']);
+  a.equal(stored[0].digest,'813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf');
+  a.equal(interim.version,next.previous);
+  a.deepEqual([next.version,next.previous],['2.12.0','2.11.0']);
 });
 
 test('a 3.x label would be refused by Preview 120, so the course stays on the 2.x line',()=>{
@@ -81,9 +88,13 @@ test('a 3.x label would be refused by Preview 120, so the course stays on the 2.
 
 test('Preview 120 accepts 2.11.0 over a 2.10.0 cache and over the 2.9.0 seed, and rolls back to 2.10.0',()=>{
   const seed=seedOf(released);
-  // The published 2.10.0 itself, as phones received it.
-  a.equal(v120.validateManifest(interim.manifest,released.manifest),interim.manifest);
-  a.equal(accept120(interim.manifest,interim.digest,seed,released.manifest),interim.manifest);
+  // Each published edition, as phones received it over the one before and over the seed.
+  for(const [i,e] of stored.entries()){
+    const before=i?stored[i-1].manifest:released.manifest;
+    a.equal(v120.validateManifest(e.manifest,before),e.manifest,e.version);
+    a.equal(accept120(e.manifest,e.digest,seed,before),e.manifest,e.version);
+    a.equal(v120.validateManifest(e.manifest,released.manifest),e.manifest,e.version+' over seed');
+  }
   for(const [name,p] of editions){
     a.equal(p.manifest.version,next.version);
     for(const [from,m] of held){
@@ -94,7 +105,9 @@ test('Preview 120 accepts 2.11.0 over a 2.10.0 cache and over the 2.9.0 seed, an
     // Rollback goes to the edition 2.11.0 names as previous, never past it.
     a.equal(v120.validateManifest(interim.manifest,p.manifest),interim.manifest,name+' rollback');
     a.equal(accept120(interim.manifest,interim.digest,seed,p.manifest),interim.manifest,name+' rollback');
-    a.throws(()=>v120.validateManifest(released.manifest,p.manifest),/Incompatible content/,name+' skips 2.10.0');
+    a.throws(()=>v120.validateManifest(released.manifest,p.manifest),/Incompatible content/,name+' skips to 2.9.0');
+    for(const e of stored.slice(0,-1))
+      a.throws(()=>v120.validateManifest(e.manifest,p.manifest),/Incompatible content/,name+' skips to '+e.version);
     a.throws(()=>accept120(p.manifest,'f'.repeat(64),{...seed,manifest:p.manifest,digest:p.digest}),/Reused edition/);
     for(let at=1;at<=1430;at+=12)a.equal(p.manifest.chunks['ang.'+at].sha256,released.manifest.chunks['ang.'+at].sha256);
   }
@@ -220,7 +233,7 @@ test('Preview 120 renders, plays and continues the whole release-shaped 2.11.0',
   a.equal(played,fresh.length*12);
   a.ok(fresh.length>=230,String(fresh.length));
   // A study parked mid-question in 2.9.0 or 2.10.0 resumes in its destination without credit.
-  for(const [from,prior] of [['2.9.0',released.manifest],['2.10.0',interim.manifest]] as [string,CourseManifest][])
+  for(const [from,prior] of [['2.9.0',released.manifest],...stored.map(e=>[e.version,e.manifest])] as [string,CourseManifest][])
   for(const id of [...prior.teaching!.inventory.map(r=>r.id),...prior.catalog.map((e:Entry)=>e.id)]){
     const entry=probe120.linkEntry(id,catalog)!;
     const step={id,index:1,review:false,missed:[],seed:7,revision:from};

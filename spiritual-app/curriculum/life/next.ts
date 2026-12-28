@@ -13,7 +13,7 @@ import type {Story} from './compile';
 import {loadDecisions,loadLessons} from './registry';
 
 // The Ang 100 edition (working label 3.0.0), built as a chain of interim 2.x
-// editions on the existing teaching pointer: 2.10.0 (published), then 2.11.0,
+// editions on the existing teaching pointer: 2.10.0 and 2.11.0 (published), then
 // 2.12.0 … Preview 120 accepts, renders and continues each one over its 2.9.0
 // seed and over any earlier interim edition it cached (tests/preview120.test.ts).
 // Cutting the next edition: curriculum/ang100/RELEASE.md. Build-only.
@@ -29,7 +29,7 @@ import {loadDecisions,loadLessons} from './registry';
 // release: through the closing shabad (order 4,040), nothing archived, every
 //          review unit decided. See throughAng100 in scope.ts.
 export type Mode='staged'|'release';
-export const next={version:'2.11.0',previous:'2.10.0',through:101,last:4040} as const;
+export const next={version:'2.12.0',previous:'2.11.0',through:101,last:4040} as const;
 export type Gap={kind:'pending-rewrite'|'partial-rewrite'|'pending-new'|'excluded'|'decision'|'map-without-lesson'|
   'untaught-insight';id:string;group?:string;why:string};
 export type NextBuild={mode:Mode;objectives:Story[];teaching:Teaching;topics:Map<string,Topic>;archive:Objective[];
