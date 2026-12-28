@@ -190,12 +190,18 @@
         "lessons": 11
       },
       "N4": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_7f8d9af9-53c",
+        "commit": "bbf97a3",
         "angs": "81-85",
-        "lessons": 19,
-        "jobs": 16,
-        "note": "Vanjara + start of Siree Raag Vaar"
+        "lessons": 19
+      },
+      "N5": {
+        "status": "running",
+        "runId": "wf_a176ae3d-838",
+        "angs": "85-88",
+        "lessons": 22,
+        "jobs": 16
       }
     },
     "drafts": {
@@ -213,14 +219,14 @@
       "chaining": "441d316, generalised d94b678"
     },
     "remaining": {
-      "jobs": 76,
-      "lessons": 90,
+      "jobs": 60,
+      "lessons": 71,
       "rewriteJobs": 0,
-      "newJobs": 76,
+      "newJobs": 60,
       "compute": "py scripts/workflows/jobs.py <lessons worktree> --pending"
     },
     "lessonCount": {
-      "newOrRewritten": 154,
+      "newOrRewritten": 173,
       "revised": 21
     },
     "stagedEdition": {
@@ -250,7 +256,7 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "N4 launched",
+  "lastSuccessfulCommand": "N4 committed bbf97a3; N5 launched",
   "next": "New-range batches N4+ (Angs 81-101) in source order; cut 2.12.0 after them; build 124 when RAM allows.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
