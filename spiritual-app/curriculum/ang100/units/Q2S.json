@@ -1,0 +1,67 @@
+{
+ "group": "group.Q2S",
+ "read": "Pauri 17 of the Siree Raag Vaar, by Guru Ram Das Ji, after Guru Amar Das Ji's paired saloks A0K (the self-willed bride who leaves her own Husband and burns with unending craving, discarded without the Name) and 5FA (the bride dyed in the Word, united through Naam by the Uniter). Addressed to Hari: all praise You, who pulled out those who were trapped; all bow to You, who kept them from wrongdoing. Hari, You are the honour of the dishonoured (nimaaniaa toon maan), mightier than the mightiest. Hari strikes down the egotistical so they bow (maar nivaae) and sets the foolish self-willed on the straight path (saadhiaa). Hari gives greatness to devotees, to the poor or meek, and to those without support. Pauri 16 had praised Hari's justice (driving out the false, honouring the truthful) and Hari who shelters the poor and masterless; pauri 17 centres rescue and honour given where the world withholds it. Readings of S9TV differ: the line notes and SriGranth take devotees, the poor and the masterless as three groups; Prof. Sahib Singh (Darpan) reads gareeb anaathiaa as describing the devotees themselves, humble and with no other support. The lessons rest the wider claim (honour for the overlooked) chiefly on ALUA (nimaaniaa toon maan). There is no rahao; the pauri closes with the numeral 17.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "Q2S.1",
+   "insight": "Hari is the honour of the dishonoured and gives greatness to devotees, the poor and the masterless, so a person's honour does not depend on the world's ranking: they need neither to hide nor to claw their way up, and a person with standing can honour the overlooked.",
+   "evidence": [
+    "sg.90.ALUA",
+    "sg.90.S9TV"
+   ],
+   "misunderstanding": "My worth is whatever rank people give me, so I have to fight my way up or accept the bottom; or, the overlooked should accept mistreatment because God will vindicate them later.",
+   "change": "A person who is looked down on stops both hiding and hitting back, and a person with standing uses it to seat the overlooked.",
+   "lesson": "siree.Q2S"
+  },
+  {
+   "id": "Q2S.2",
+   "insight": "The same One humbles the arrogant and sets the foolish self-willed straight; in one reading the humbling is correction rather than revenge, so another's fall is not the wronged person's prize or show.",
+   "evidence": [
+    "sg.90.ALUA",
+    "sg.90.LTLF"
+   ],
+   "misunderstanding": "Enjoying the fall of someone who hurt me as Waheguru settling my score.",
+   "change": "When a proud person is brought low, I neither cheer nor stage my forgiveness; it is between them and the One.",
+   "lesson": "siree.Q2S"
+  },
+  {
+   "id": "Q2S.3",
+   "insight": "Praise and bowing in the pauri arise from having been pulled out of a trap and kept from wrongdoing, not only from success.",
+   "evidence": [
+    "sg.90.35DH",
+    "sg.90.PPBK"
+   ],
+   "misunderstanding": "Praise is owed for success, and the rescue (and the people through whom it came) can be left out of the story.",
+   "change": "Gratitude is traced to the rescue and to those through whom it came, and passed on to someone now in the trap.",
+   "lesson": "siree.Q2S"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.90.4SR0",
+   "to": "sg.90.4SR0",
+   "role": "heading",
+   "lesson": "siree.Q2S",
+   "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji and answers Guru Amar Das Ji's saloks A0K and 5FA."
+  },
+  {
+   "from": "sg.90.35DH",
+   "to": "sg.90.PPBK",
+   "role": "focus",
+   "lesson": "siree.Q2S",
+   "why": "Second excerpt: praise and bowing for pulling out the trapped and keeping them from wrongdoing (Q2S.3), taught in the adult story of a trader pulled back from arson and in every read."
+  },
+  {
+   "from": "sg.90.ALUA",
+   "to": "sg.90.S9TV",
+   "role": "focus",
+   "lesson": "siree.Q2S",
+   "why": "Anchor excerpt: honour of the dishonoured, mightier than the mighty, the arrogant humbled and the self-willed set straight, greatness to devotees, the poor and the masterless (Q2S.1, Q2S.2)."
+  }
+ ],
+ "gaps": []
+}

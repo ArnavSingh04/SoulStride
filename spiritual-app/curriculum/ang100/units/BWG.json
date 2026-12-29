@@ -1,0 +1,32 @@
+{
+ "group": "group.BWG",
+ "read": "First of two saloks of Guru Amar Das Ji (heading ‘Salok Mahalla 3’) before pauri 21, the last pauri of the Siree Raag Vaar, Ang 91. Pauri 20 (8LR, Guru Ram Das Ji) has just said to bring whatever work one hopes to do to Hari. The salok opens with ownership: jeeo pindd, life and body, all belong to the One who gives everyone support (adhaar). Nanak: as Gurmukh, serve the Giver (daataar), always and for ever. The second half turns to admiration: hau balihaaree, I am a sacrifice to those who have meditated on Hari the Formless (nirankaar). Their faces are ever bright (sad ujale, an idiom for honour, the face that need not be lowered) and the whole world bows to them (namasakaar). There is no rahao; ॥੧॥ closes it. The movement is from ‘all is His’ to the Guru giving himself to those who remember Him: the Guru describes the world’s bowing but himself stands among those who bow. The second salok (S5Q, also Guru Amar Das Ji) describes the mind turned around by meeting the Guru, and pauri 21 (F22, Guru Ram Das Ji) closes the Vaar with the minstrel who asks only for Naam and is robed in honour.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "BWG.1",
+   "insight": "Because life and body belong to the One who supports everyone, the fitting response is to serve the Giver always, as Gurmukh; one’s hands, time, body and wealth are the Giver’s before they are one’s own.",
+   "evidence": ["sg.91.ECSG", "sg.91.XXF8"],
+   "misunderstanding": "That what I achieved or gave is mine to display; or, the other way, that because nothing is mine I should withdraw from service, giving and the sangat.",
+   "change": "A person keeps serving with what was given (a broom, fast legs, a Sunday at the pots, ordinary work) and gives the thanks back to the Giver.",
+   "lesson": "siree.BWG"
+  },
+  {
+   "id": "BWG.2",
+   "insight": "The Guru gives himself in admiration to those who remember the Formless; their faces are bright and the world bows to them. Honour is directed to remembrance, not to fame, totals or display, and the Guru’s own place is among those who bow, so being bowed to is never offered as the aim.",
+   "evidence": ["sg.91.AXWK", "sg.91.2SVQ"],
+   "misunderstanding": "That the devout should seek the world’s bowing, or that greatness is being admired; or, over-correcting, that all honour is suspect and must be refused or scorned.",
+   "change": "A person notices whom they admire and what they copy, lets honour point towards remembrance, and when honour comes receives it without chasing it, making a show of refusing it, or keeping it for themselves.",
+   "lesson": "siree.BWG"
+  }
+ ],
+ "lines": [
+  {"from": "sg.91.3V4W", "to": "sg.91.3V4W", "role": "heading", "lesson": "siree.BWG", "why": "‘Salok Mahalla 3’ heading naming Guru Amar Das Ji; the surrounding pauris are by Guru Ram Das Ji and are taught separately."},
+  {"from": "sg.91.ECSG", "to": "sg.91.XXF8", "role": "focus", "lesson": "siree.BWG", "why": "Life and body belong to the Support of all; serve the Giver always (BWG.1). Excerpted second because it grounds the admiration: the child’s legs and broom, the young adult’s first minutes and work, the adult’s donated hall and Sunday at the pots."},
+  {"from": "sg.91.AXWK", "to": "sg.91.2SVQ", "role": "focus", "lesson": "siree.BWG", "why": "The Guru is a sacrifice to those who meditate on the Formless; their faces shine and the world bows (BWG.2). Opens the reader: every stage turns on whom one admires and whether being bowed to has become the aim (a footballer’s taunt, a filmed Japji Sahib, a wallpaper quote, a gold plaque)."}
+ ],
+ "gaps": []
+}

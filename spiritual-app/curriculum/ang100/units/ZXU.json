@@ -1,0 +1,33 @@
+{
+ "group": "group.ZXU",
+ "read": "Pauri 19 of the Siree Raag Vaar, by Guru Ram Das Ji, under the heading 'Paurree' (Angs 90–91). It follows Guru Amar Das Ji's saloks YKA (remain united with the Beloved, keep Him within, praise Him through love of the Guru; whom He looks on with grace He unites) and 9TN (Hari is found through serving the Guru when He gives His glance; meditating on Naam humans become godlike; He kills haumai and merges them in sahaj by His own kirpa). The pauri gives every part of devotion to Hari: He has His own devotion done and so shows His greatness; He Himself makes faith (parateet); He Himself has the toil of service done (sev ghaaleean). He gives His devotees bliss and seats them steady in their own home (Darpan: the heart, so they are not shaken). The wrongdoers He does not let remain steady; He picks them out and drives them to a terrible hell. To His devotees He gives love, takes their side and carries them across. No rahao; ॥੧੯॥ closes it, and Guru Nanak Dev Ji's salok AN0 follows.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "ZXU.1",
+   "insight": "Devotion, faith (parateet) and even the toil of service are Hari's own doing in the devotee, and the greatness that shows through devotion is His; so devotion is neither an achievement that ranks me above others nor a trait some have and I lack or must manufacture.",
+   "evidence": ["sg.90.H6V4", "sg.90.7Z57"],
+   "misunderstanding": "Faith and seva are my own achievement: strong, they earn me a place above others; weak, they prove I'm not good enough. Or the mirror error: if Hari makes devotion, my effort is pointless and those without faith are simply unwanted.",
+   "change": "A person keeps doing the real work of seva and keeps turning up without waiting for the feeling, gives credit away without running themselves down, and asks for faith instead of forcing or faking it.",
+   "lesson": "siree.ZXU"
+  },
+  {
+   "id": "ZXU.2",
+   "insight": "The devotee is given bliss, a steady inner home, love and Hari's own side; the wrongdoer is not allowed to stay steady and is picked out for a terrible hell. The picking out is Hari's, not ours to do to others.",
+   "evidence": ["sg.91.YHB1", "sg.91.JVMB", "sg.91.Y2C6"],
+   "misunderstanding": "Using the hell line as a threat against oneself or as a tool to sort other people into devotees and sinners; or, the reverse, discarding the line as old-fashioned.",
+   "change": "A person stops sorting others by their devotion, reads the line in its place as Hari's work, and turns the question of steadiness first to their own restless, score-keeping mind.",
+   "lesson": "siree.ZXU"
+  }
+ ],
+ "lines": [
+  {"from": "sg.90.SAGD", "to": "sg.90.SAGD", "role": "heading", "lesson": "siree.ZXU", "why": "'Paurree' heading; the pauri is Guru Ram Das Ji's, after Guru Amar Das Ji's saloks YKA and 9TN."},
+  {"from": "sg.90.H6V4", "to": "sg.90.7Z57", "role": "focus", "lesson": "siree.ZXU", "why": "Hari has His devotion done and shows His greatness; He Himself makes faith and has the toil of service done (ZXU.1). Taught in every stage: praise for seva, flat nights at an akhand paath, a volunteer's tally, a father who 'was never the religious one'."},
+  {"from": "sg.91.YHB1", "to": "sg.91.Y2C6", "role": "support", "lesson": "siree.ZXU", "why": "Bliss and a steady home for devotees, no steadiness and a terrible hell for wrongdoers, love and rescue for devotees (ZXU.2). Given whole in the teen, young and adult reads; the young item tests the hell line against its use on Vaisakhi volunteers; the child read keeps the steady home and love and leaves out the hell image."}
+ ],
+ "gaps": []
+}

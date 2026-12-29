@@ -1,0 +1,32 @@
+{
+  "group": "group.YKA",
+  "read": "Guru Amar Das Ji, Siree Raag Vaar, the first of two saloks before pauri 19, Ang 90 (salok numbered 1). Spoken in the first person in the bride’s voice and read by the common commentaries as a longing or wish (Gurugranth Darpan prefaces its meaning with “the mind yearns that”): may I stay joined (mil rahaa) with my own Beloved, keeping Him within, held to the heart (antar rakhaa ur dhaar); may I praise that Lord forever and ever (sadaa sadaa), through love for the Guru, or the love the Guru brings forth (gur kai het piaar). The closing line carries the name Nanak and turns from the wish to a truth: the one on whom He casts His glance of grace (nadar) He unites with Himself, and she alone is the happy bride (suhaagan). The movement runs from wish, to inward keeping, to unceasing praise, to grace as what unites. It follows Guru Ram Das Ji’s pauri 18 (group.655), which ends “praise Him, devotees, with palms joined; Hari carries His devotees across”, and precedes the second salok (group.9TN, humans made divine through serving the Guru and Naam) and Guru Ram Das Ji’s pauri 19 (group.ZXU, Hari Himself inspires devotion and faith). The saloks before pauri 18 (group.A0K, group.5FA) had set the bride who leaves the Beloved waiting at home beside the bride dyed in the Shabad; this salok voices the wish to stay.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+    "https://www.gurugranthdarpan.net/0090.html"
+  ],
+  "insights": [
+    {
+      "id": "YKA.1",
+      "insight": "Closeness to the Beloved is a staying, not a visit: it is kept within, held to the heart, and kept alive by praise forever and ever, carried by the Guru’s love. Because the Beloved is held within, closeness does not have to wait for its usual setting (a room, a routine, a voice, a sound).",
+      "evidence": ["sg.90.K6SM", "sg.90.BWTQ"],
+      "misunderstanding": "Closeness to Waheguru lives in the setting where I usually find it, so when that setting is taken away it has to wait or is lost.",
+      "change": "When a routine, place or sense that carried remembrance is taken away, a person keeps praise going in the shape this season allows and returns to sangat and the fuller practice when they can, without treating the gap as a separation or a debt.",
+      "lesson": "siree.YKA"
+    },
+    {
+      "id": "YKA.2",
+      "insight": "The salok is a longing (may I remain), and its last line names His glance of grace as what unites; the happy bride is the one He unites. So staying close is not something to be seized back by force, measured by a record or claimed as arrival.",
+      "evidence": ["sg.90.K6SM", "sg.90.ZQAA"],
+      "misunderstanding": "Staying close depends on my getting the old practice or experience back in full, whatever it costs, or on making up for every missed day.",
+      "change": "A person stops chasing the old setting at any cost or treating missed practice as a debt, and keeps longing and praising, trusting the glance of grace.",
+      "lesson": "siree.YKA"
+    }
+  ],
+  "lines": [
+    {"from": "sg.90.W90X", "to": "sg.90.W90X", "role": "heading", "lesson": "siree.YKA", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji; every read names him and places the salok in the Siree Raag Vaar."},
+    {"from": "sg.90.K6SM", "to": "sg.90.BWTQ", "role": "focus", "lesson": "siree.YKA", "why": "The wish to stay joined with my own Beloved, kept within and held to the heart, and to praise Him forever through the Guru’s love (YKA.1). The excerpt; every stage’s decisions turn on keeping the Beloved within when the usual setting is gone."},
+    {"from": "sg.90.ZQAA", "to": "sg.90.ZQAA", "role": "support", "lesson": "siree.YKA", "why": "His glance of grace unites, and she is the happy bride (YKA.2). Taught in every read and in the feedback that refuses debt, record-keeping and chasing the old setting; kept out of the excerpt so the bride imagery is introduced, not quoted bare."}
+  ],
+  "gaps": []
+}

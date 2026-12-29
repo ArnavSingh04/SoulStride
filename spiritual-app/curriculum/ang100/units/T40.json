@@ -1,0 +1,42 @@
+{
+  "group": "group.T40",
+  "read": "First of two saloks by Guru Amar Das Ji (Mahalla 3) before Guru Ram Das Ji's pauri 16 (DXW) of the Siree Raag Vaar; the second salok is 3M9. No rahao. Using the soul-bride image (every soul is the bride, the Lord the Husband), the salok describes a bride who puts on fine dress (ves) but is graceless in conduct (kuroop, kulakhanee) with a counterfeit, false mind. She does not walk in her Husband's will (bhaanaa); foolishly she gives orders instead (hukam kare gaavaar). Whoever walks in the Guru's will is rid of every pain. What the Creator wrote from the start cannot be erased (Prof. Sahib Singh, Gurugranth Darpan, links this to the impressions of past deeds). The contrast is the bride who hands mind and body to her Husband and holds love for the Shabad. Without Naam no one has found Him: reflect in the heart and see. Nanak: lovely and graced (suaalio, sulakhanee) is she whom the Creator has taken to Himself (raavee). The next salok (3M9) moves from adornment to early-morning rites with love elsewhere, and the pauri names the all-pervading Lord who does justice.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+    "https://www.gurugranthdarpan.net/0089.html"
+  ],
+  "insights": [
+    {
+      "id": "T40.1",
+      "insight": "Outward adornment, whether the right look, pious words or a faithful-looking practice, cannot cover a mind that is busy giving orders; the telling sign is whether one walks in the Beloved's will or tries to command Him.",
+      "evidence": ["sg.89.5Q11", "sg.89.LWD9", "sg.89.6QWM"],
+      "misunderstanding": "Reading kuroop as physical ugliness, the bride image as instructions for wives, or the salok as a judgment on dress; or treating every hopeful prayer as a fault.",
+      "change": "A person notices when their ardaas, plans or captions have become orders while their words sound surrendered.",
+      "lesson": "siree.T40"
+    },
+    {
+      "id": "T40.2",
+      "insight": "What the Creator has written cannot be erased, so commanding it does not undo it; walking in the Guru's will turns from dictating to giving oneself to what is now in front of one, while still acting fully.",
+      "evidence": ["sg.89.6QWM", "sg.89.FU8E"],
+      "misunderstanding": "Fatalism, passivity, using the line to explain anyone's misfortune, or reading 'rid of every pain' as a promise of success.",
+      "change": "A person stops spending effort on ordering what has already happened and offers it to what comes next.",
+      "lesson": "siree.T40"
+    },
+    {
+      "id": "T40.3",
+      "insight": "Beauty in the salok is surrender of mind and body to the Beloved and love of the Shabad; without Naam no one has found Him, and grace is the Creator's taking her to Himself.",
+      "evidence": ["sg.89.K5YK", "sg.89.7USD", "sg.89.PHRF"],
+      "misunderstanding": "That surrender means giving up responsibility, or that the right appearance earns the Beloved.",
+      "change": "A person offers rather than demands, and turns to the Shabad instead of to a list of instructions.",
+      "lesson": "siree.T40"
+    }
+  ],
+  "lines": [
+    {"from": "sg.89.RL2M", "to": "sg.89.RL2M", "role": "heading", "lesson": "siree.T40", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.89.5Q11", "to": "sg.89.6QWM", "role": "focus", "lesson": "siree.T40", "why": "Fine dress over a false mind, giving orders instead of walking in the Husband's will, and the contrast of walking in the Guru's will (T40.1, T40.2). Opens every read; each story pairs a devout-looking surface with inner orders."},
+    {"from": "sg.89.FU8E", "to": "sg.89.FU8E", "role": "support", "lesson": "siree.T40", "why": "The Creator's writ cannot be erased: why ordering is futile (T40.2). Taught in the reads as the text says it; in the stories it only shows that ordering cannot undo what has already happened (rain, a signed contract, a scan, a closed sale). No event is presented as the Creator’s writ or as an explanation of misfortune."},
+    {"from": "sg.89.K5YK", "to": "sg.89.K5YK", "role": "focus", "lesson": "siree.T40", "why": "Mind and body handed to the Husband, love for the Shabad: the positive turn each key enacts by giving oneself to what is given (T40.3)."},
+    {"from": "sg.89.7USD", "to": "sg.89.PHRF", "role": "support", "lesson": "siree.T40", "why": "Without Naam no one has found Him; the graced bride whom the Creator takes to Himself. Named in the teen, young and adult reads (T40.3)."}
+  ],
+  "gaps": []
+}

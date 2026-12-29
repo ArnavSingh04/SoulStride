@@ -1,0 +1,31 @@
+{
+  "group": "group.5FA",
+  "read": "Second of the two saloks that open stanza 17 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji), directly after A0K and its deliberate mirror. The happy bride (sohaaganee) is dyed in the Shabad (sabad ratee), in love with the True Guru. She always delights in her own Husband (pir aapanaa) with true, loving devotion. She is supremely graceful, beautiful and radiant. Nanak: through Naam the Uniter (melanahaar) has united the happy bride. There is no rahao. Read alone, this salok would largely restate the praise of the pauri that follows; its force comes from answering A0K phrase by phrase (her own Husband at home, love given elsewhere, ugliness without Naam), so siree.A0K excerpts both saloks and claims both origins. Pauri 17 of Guru Ram Das Ji (Q2S) follows: all praise Hari, who pulled out the trapped, honour of the dishonoured, who humbles the arrogant and gives greatness to devotees, the poor and the unprotected.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+    "https://www.gurugranthdarpan.net/0090.html"
+  ],
+  "insights": [
+    {
+      "id": "5FA.1",
+      "insight": "The united bride is dyed in the Shabad and loves the True Guru; she delights always in her own Husband with true love. Her beauty and radiance are that love, not a look, a status or a finished routine.",
+      "evidence": ["sg.90.D1VK", "sg.90.2N4S", "sg.90.7795"],
+      "misunderstanding": "That beauty here means appearance, display or social standing, or that it is reached by completing a self-improvement plan.",
+      "change": "A person stops chasing a look or a finish line and lets attention rest with the Shabad and the One it sings to.",
+      "lesson": "siree.A0K"
+    },
+    {
+      "id": "5FA.2",
+      "insight": "Union is the Uniter's work through Naam, not the bride's achievement. Return does not have to be earned, bought or postponed until one is sorted.",
+      "evidence": ["sg.90.FH8X"],
+      "misunderstanding": "That union is earned by being good, performing for Waheguru, promising perfection or paying in seva; or that one must wait until ready before turning home.",
+      "change": "A person turns home as they are, without first making a deal, a promise or a better version of themselves.",
+      "lesson": "siree.A0K"
+    }
+  ],
+  "lines": [
+    {"from": "sg.90.F8VX", "to": "sg.90.F8VX", "role": "heading", "lesson": "siree.A0K", "why": "Heading naming Mahalla 3 (Guru Amar Das Ji), the same author as A0K."},
+    {"from": "sg.90.D1VK", "to": "sg.90.FH8X", "role": "focus", "lesson": "siree.A0K", "why": "The whole salok is the second excerpt and the turn of every story: the girl who snuggles in without tricks or promises, the teen whose sister loved the photo for his happiness and who plays for the shabad rather than the camera, the nurse who joins her mother's Rehras without fixing Melbourne first, and the man who goes to Sukhmani Sahib as he is rather than sponsoring a year of langar or waiting to be ready."}
+  ],
+  "gaps": []
+}

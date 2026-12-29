@@ -1,0 +1,33 @@
+{
+ "group": "group.65S",
+ "read": "Pauri 15 of the Siree Raag Vaar, by Guru Ram Das Ji. It follows a salok of Guru Angad Dev Ji (group.Z7B: the head that will not bow to the Master is better cast off; the body with no longing for the Beloved is better burned) and a salok of Guru Arjan Dev Ji (group.E33: the soul that forgot its source dies and is born again and again, and, fooled by what seemed like musk, falls into a filthy pit). Three lines begin 'so aisaa har naam': my mind, meditate on such a Naam of Hari, whose command runs over all; chant such a Naam, which frees at the very last moment; chant such a Naam, which takes away all the mind's thirst and hunger. The fortunate Gurmukhs who chanted the Naam find that slanderers and the wicked all end up at their feet (Darpan reads the Lord as the one who brings this about). Nanak, worship the Naam, greatest of all; everything has been brought to bow before the Naam. There is no rahao. The final 'nivaae' answers Z7B's unbowed head, and the Naam that ends hunger answers E33's misdirected search for fragrance. Pauri 16 (group.DXW) turns to Hari's justice.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "65S.1",
+   "insight": "Guru Ram Das Ji tells his own mind what kind of Naam it turns to: over every power, there at the final moment, and able to end all the mind's thirst and hunger. That hunger keeps asking lesser things (one more collectible, one more win, the next round number) to fill it, and each feeding leaves it hungrier. The turn is to remembrance, not to giving up what one holds.",
+   "evidence": ["sg.89.29HD", "sg.89.MX9Z", "sg.89.X5NP"],
+   "misunderstanding": "That the next thing will finally satisfy the wanting, or, the opposite error, that Naam is a technique for getting the thing (praying for the golden pup, thanking Waheguru for a market rise).",
+   "change": "A person notices what the hunger is asking for, declines one more feeding, and turns that moment to remembrance of the Naam.",
+   "lesson": "siree.65S"
+  },
+  {
+   "id": "65S.2",
+   "insight": "Before the Naam even slanderers end up at the feet of those who remember, and everything is brought to bow before the Naam. So the one who remembers need not make an accuser, a parent or a rival bow to them; a plain truth can be told once and left.",
+   "evidence": ["sg.89.GK6W", "sg.89.01T2"],
+   "misunderstanding": "A revenge fantasy in which the devotee watches enemies humbled, or a promise of public vindication on a given day.",
+   "change": "A person states the truth plainly, stops demanding an apology or a win, and leaves the bowing to the Naam.",
+   "lesson": "siree.65S"
+  }
+ ],
+ "lines": [
+  {"from": "sg.89.E1WW", "to": "sg.89.E1WW", "role": "heading", "lesson": "siree.65S", "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji, after saloks by Guru Angad Dev Ji and Guru Arjan Dev Ji."},
+  {"from": "sg.89.29HD", "to": "sg.89.X5NP", "role": "focus", "lesson": "siree.65S", "why": "The three 'so aisaa har naam' lines: command over all, release at the last moment, an end to all the mind's thirst and hunger. Every stage tests a hunger that one more feeding does not fill (65S.1); the adult stage carries the last-moment line into a hospital visit without making it a threat."},
+  {"from": "sg.89.GK6W", "to": "sg.89.GK6W", "role": "support", "lesson": "siree.65S", "why": "Slanderers and the wicked at the Gurmukhs' feet: taught in the young stage, where a falsely accused hairdresser's accuser comes back for the toner and the temptation is to make her bow first. Read as the Naam's sovereignty, not a promise of vindication (65S.2)."},
+  {"from": "sg.89.01T2", "to": "sg.89.01T2", "role": "focus", "lesson": "siree.65S", "why": "The Naam is greatest of all and everything is brought to bow before it: the teen and young stages turn on not needing a father or an accuser to bow to me (65S.2), answering Z7B's unbowed head."}
+ ],
+ "gaps": []
+}

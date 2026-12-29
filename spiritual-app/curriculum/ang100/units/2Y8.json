@@ -1,0 +1,32 @@
+{
+ "group": "group.2Y8",
+ "read": "First of two saloks of Guru Amar Das Ji (heading ‘Salok Mahalla 3’) before pauri 18 of the Siree Raag Vaar, Ang 90. Pauri 17 (Q2S, Guru Ram Das Ji) has just praised Hari as the honour of the dishonoured, who humbles the proud and gives greatness to devotees and the poor; this salok says what that greatness is. Whoever walks in the True Guru’s bhaana (will) receives the greatest vaddiaaee (glory, honour): Hari’s sublime Naam dwells in the mind, and no one can erase it. The one on whom the Lord shows His own kindness receives it through karam (grace, bounty). Nanak: the kaaran (cause) is in the Creator’s control; some rare Gurmukh understands this. Gurugranth Darpan reads the honour as honour in the Lord’s court and kaaran as the means of walking in the will, which is not wholly in human hands; SriGranth renders a general great glory and ‘the cause of causes’. There is no rahao; ॥੧॥ closes it. The second salok (NVB, also Guru Amar Das Ji) turns to maya as the Master’s handmaiden, and pauri 18 (655, Guru Ram Das Ji) asks why the devotee should feel bitter anxiety when Hari knows everything.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "2Y8.1",
+   "insight": "The glory of walking in the True Guru’s will is Naam dwelling in the mind, an honour no one can erase, unlike cups, followers, web pages, passes and posts that others give and can take back.",
+   "evidence": ["sg.90.LJQ9", "sg.90.S5VR"],
+   "misunderstanding": "That following the Guru brings worldly fame, wins or followers; or, the other way, that recognition from people is worthless and its loss should not hurt.",
+   "change": "A person lets an honour others control be welcome when it comes and sad when it goes, without resting their worth on it, and keeps walking the Guru’s way when that costs them recognition.",
+   "lesson": "siree.2Y8"
+  },
+  {
+   "id": "2Y8.2",
+   "insight": "That honour is received by grace, and the cause is in the Creator’s hands; the Gurmukh understands this rather than claiming credit, and does not read loss or suffering as grace withdrawn.",
+   "evidence": ["sg.90.F4SR", "sg.90.KBUA"],
+   "misunderstanding": "That doing right makes me better than others and the inner gift is my achievement; or fatalism that reads an injury or a lost post as a verdict that grace has been taken away.",
+   "change": "Gratitude replaces both boasting and despair: a person can say they nearly did not do the right thing, thank others when honoured, and decline to read the cause of a loss.",
+   "lesson": "siree.2Y8"
+  }
+ ],
+ "lines": [
+  {"from": "sg.90.57DM", "to": "sg.90.57DM", "role": "heading", "lesson": "siree.2Y8", "why": "‘Salok Mahalla 3’ heading naming Guru Amar Das Ji; the following pauri is by Guru Ram Das Ji and is taught separately."},
+  {"from": "sg.90.LJQ9", "to": "sg.90.S5VR", "role": "focus", "lesson": "siree.2Y8", "why": "Walking in the True Guru’s will brings the greatest glory: Naam dwelling in the mind, which no one can erase. Every stage loses an outward honour (cup, followers, web page, staff pass) and tests where worth rests (2Y8.1)."},
+  {"from": "sg.90.F4SR", "to": "sg.90.KBUA", "role": "support", "lesson": "siree.2Y8", "why": "Received by grace; the cause is in the Creator’s control, understood by the Gurmukh. Taught in the second item of each stage: praise without boasting (child, teen, adult) and refusing to read an injury as grace withdrawn (young) (2Y8.2)."}
+ ],
+ "gaps": []
+}

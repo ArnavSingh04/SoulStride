@@ -1,0 +1,40 @@
+{
+  "group": "group.AN0",
+  "read": "Guru Nanak Dev Ji (Mahalla 1), first salok before pauri 20 of Guru Ram Das Ji’s Vaar in Siree Raag, Ang 91 (numbered 1). The salok takes the caste names that ritual purity used for people it excluded and turns them on four faults within a person: a corrupt intellect (kubudh) is the drummer-woman, cruelty (kudaiaa) the butcher’s wife, slander of others (par nindaa) the sweeper-woman in the heart, and anger (krodh) the outcaste who has robbed the person. What is gained by drawing the kaar, the purity line round the cooking square, when all four are sitting beside you? Make truth and self-restraint, and good deeds, the lines you draw, and meditation on the Name your bath. Nanak: exalted hereafter are those who give no counsel (pand) towards wrongdoing; SriGranth renders it as those who do not walk in the ways of sin, while Darpan and the line notes take it as not passing sinful counsel to others. The movement runs from outward purity lines to inner faults, then to the lines worth drawing and the bath of the Name, and ends on not leading others (or oneself) into wrong. The salok is not a verdict on any community, and it does not condemn hygiene or personal discipline: it relocates impurity from birth and ritual to the heart. It is followed by the second salok (group.5LK: grace turns a crow into a swan) and the pauri (group.8LR, Guru Ram Das Ji: bring every work to Hari; taste nectar among saints).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+    "https://www.gurugranthdarpan.net/0091.html"
+  ],
+  "insights": [
+    {
+      "id": "AN0.1",
+      "insight": "The ‘outcastes’ that make a person impure are inner faults (a corrupt mind, cruelty, slander and anger), and no line drawn to keep others out can keep these out, because they already sit beside us.",
+      "evidence": ["sg.91.SKD4", "sg.91.UK14"],
+      "misunderstanding": "Repeating the caste terms as if they described real communities, or hearing the salok as endorsing caste language, rather than as Guru Nanak Dev Ji turning those labels on the faults within.",
+      "change": "A person who keeps outward rules of purity or separation turns the watch inward and notices which of the four is sitting beside the rule.",
+      "lesson": "siree.AN0"
+    },
+    {
+      "id": "AN0.2",
+      "insight": "The lines worth drawing are truth, self-restraint and good deeds, drawn around oneself, and the true bath is meditation on the Name.",
+      "evidence": ["sg.91.1LNK"],
+      "misunderstanding": "That care, hygiene, food observance or discipline are wrong in themselves. The salok redirects purity; it does not reject care or abolish purity.",
+      "change": "A person keeps whatever care is genuinely theirs and replaces a line that excludes others with restraint on their own tongue and temper.",
+      "lesson": "siree.AN0"
+    },
+    {
+      "id": "AN0.3",
+      "insight": "Those stand high who do not give counsel towards wrongdoing (or, in another reading, do not walk that way themselves), so a person is answerable for how their words steer others.",
+      "evidence": ["sg.91.DMAH"],
+      "misunderstanding": "A threat of punishment in the hereafter, or a single settled meaning for pand.",
+      "change": "A person notices when their story, joke or rule is leading others on, and refuses to take them further.",
+      "lesson": "siree.AN0"
+    }
+  ],
+  "lines": [
+    {"from": "sg.91.5GN5", "to": "sg.91.5GN5", "role": "heading", "lesson": "siree.AN0", "why": "Salok heading naming Mahalla 1 (Guru Nanak Dev Ji); every read names him and places the salok in Guru Ram Das Ji’s Vaar."},
+    {"from": "sg.91.SKD4", "to": "sg.91.1LNK", "role": "focus", "lesson": "siree.AN0", "why": "The four faults given the labels of exclusion, the question of what the kaar achieves while they sit beside you, and truth, restraint, good deeds and the Name as the real lines and bath (AN0.1, AN0.2). Each story keeps a legitimate line (tidiness, diet, infection control, a family kitchen) and finds a fault sitting beside it."},
+    {"from": "sg.91.DMAH", "to": "sg.91.DMAH", "role": "support", "lesson": "siree.AN0", "why": "Read in the teen, young and adult reads with both readings of pand; taught through decisions about not leading others on (teen voice note, young co-admin, adult uniform vote) (AN0.3)."}
+  ],
+  "gaps": []
+}

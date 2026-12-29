@@ -1,0 +1,31 @@
+{
+  "group": "group.9TN",
+  "read": "Guru Amar Das Ji, Siree Raag Vaar, the second of two saloks before pauri 19, Ang 90 (salok numbered 2). Through service of the Guru (gur sevaa) Hari is found, by those on whom He casts His glance (nadar). Meditating on Hari’s Naam, human beings became devate (maanas te devate bhe): Gurugranth Darpan glosses it as becoming divine in disposition (devate-subhaa), not literal deities. Subduing their haumai, He united them; through the Guru’s Shabad they crossed over. Nanak: He merged them in sahaj, poise or intuitive ease, as Hari showed His own grace (kripaa). The salok moves from the means (service of the Guru, remembrance of Naam, both under grace), to the change (human to divine-natured), to what that change consists of (haumai subdued, union, crossing by the Shabad), and ends in sahaj by grace. It follows the first salok (group.YKA, may I stay joined with my Beloved, kept within) and precedes Guru Ram Das Ji’s pauri 19 (group.ZXU), where Hari Himself has devotion performed, instils faith and has service done. Two saloks later Guru Nanak Dev Ji’s salok (group.5LK) pictures grace turning a crow into a swan; 9TN grounds the change in service, Naam and the subduing of haumai.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+    "https://www.gurugranthdarpan.net/0090.html"
+  ],
+  "insights": [
+    {
+      "id": "9TN.1",
+      "insight": "Human nature really changes: through service of the Guru and remembrance of Naam, by grace, ordinary people become divine in disposition (generous, gentle, bright). A hard trait is therefore not a fixed identity.",
+      "evidence": ["sg.90.AJJ8", "sg.90.MER4"],
+      "misunderstanding": "Who I am is fixed (“I’m just a pusher”, “just savage”, “too old to change”), or devate means becoming better than other people.",
+      "change": "A person stops calling a hard trait “just who I am” and puts themselves where service and remembrance can work on it, without ranking themselves above anyone when it eases.",
+      "lesson": "siree.9TN"
+    },
+    {
+      "id": "9TN.2",
+      "insight": "The change consists in haumai being subdued, the Guru’s Word carrying one across, and it settles as sahaj, ease, by grace. It is not a makeover forced by grit, nor a result to claim or display.",
+      "evidence": ["sg.90.RDME", "sg.90.B86E"],
+      "misunderstanding": "Change has to be forced by willpower, rules and self-punishment, and when it comes it is my achievement or my reward.",
+      "change": "A person sets down grit-and-penalty schemes and competitive seva, keeps serving and remembering through the slips, and receives any ease that comes as grace rather than as a trophy.",
+      "lesson": "siree.9TN"
+    }
+  ],
+  "lines": [
+    {"from": "sg.90.1QYE", "to": "sg.90.1QYE", "role": "heading", "lesson": "siree.9TN", "why": "Heading naming Mahalla 3, Guru Amar Das Ji; every read names him and places the salok in the Siree Raag Vaar."},
+    {"from": "sg.90.AJJ8", "to": "sg.90.B86E", "role": "focus", "lesson": "siree.9TN", "why": "The whole salok body is excerpted on purpose: the lesson turns on the pairing of the change (maanas te devate, 9TN.1) with how it comes and settles (haumai subdued, the Shabad, sahaj by grace, 9TN.2). Cutting after the second line would leave a promise of transformation without its humility and ease."}
+  ],
+  "gaps": []
+}
