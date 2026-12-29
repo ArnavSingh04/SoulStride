@@ -1,0 +1,42 @@
+{
+ "group": "group.2NL",
+ "read": "Pauri 9 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), sung after Guru Amar Das Ji's two saloks (L3A: the pandit who reads and expounds for Maya and forgets the One who gave body, soul and food; 9ML: serving the True Guru, recognising one's own self, practising truth, holding body and soul as the One's, praising and praying, 'keep me as You will'). The pauri addresses the One directly. All are Yours and You are everyone's; You are the raas, the capital, of all. All ask from You, offering ardaas every day. Whoever You give to receives everything; to some You are far, to some near (one reading, as in Gurugranth Darpan: near to all yet seeming far to some). Without You there is no place from which to ask; let anyone examine it in their own mind and see (nirjaas). It ends: all praise You; at Your door the Gurmukhs are illumined or made manifest. Pauri 8 before it says the Creator has already arranged everyone's sustenance; pauri 10 after it says no one has found Hari by stubborn force of mind.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "2NL.1",
+   "insight": "Every being, however self-sufficient it looks, is asking from the same One every day; nobody stands outside that line, so pride in not needing and contempt or shame about asking forget the same fact.",
+   "evidence": ["sg.86.AAUZ", "sg.86.LM1S"],
+   "misunderstanding": "Asking is for other people; those who manage don't need to ask anyone.",
+   "change": "A person stops sorting people into askers and non-askers, asks plainly when they need to and meets others' asking without contempt.",
+   "lesson": "siree.2NL"
+  },
+  {
+   "id": "2NL.2",
+   "insight": "The One is everyone's raas, the capital each life runs on, so what the giver gives and the earner earns was given first; there is no other place to ask from, and the pauri invites each person to check this in their own mind rather than simply assent.",
+   "evidence": ["sg.86.AAUZ", "sg.86.CWW1"],
+   "misunderstanding": "That 'no other place to ask' forbids asking people, institutions or help services, or makes those who ask people lesser than those who ask only in prayer.",
+   "change": "Help that comes through people, forms and services is received without shame, and what one gives is held as drawn from the same capital.",
+   "lesson": "siree.2NL"
+  },
+  {
+   "id": "2NL.3",
+   "insight": "Whoever is given receives everything; to some the One seems far, to some near, and the pauri's answer is praise, with Gurmukhs illumined at the Door.",
+   "evidence": ["sg.86.H24L", "sg.86.NLN8"],
+   "misunderstanding": "That feeling far means one is shut out and has no right to ask, or that what someone receives measures their worth.",
+   "change": "Feeling far becomes an honest place to ask from rather than a reason to stay away.",
+   "lesson": "siree.2NL"
+  }
+ ],
+ "lines": [
+  {"from": "sg.86.LZ5K", "to": "sg.86.LZ5K", "role": "heading", "lesson": "siree.2NL", "why": "'Paurree' heading for Guru Ram Das Ji's pauri 9."},
+  {"from": "sg.86.AAUZ", "to": "sg.86.LM1S", "role": "focus", "lesson": "siree.2NL", "why": "All are Yours, You are everyone's capital; all ask from You in daily ardaas. The fruit monitor, the boy who pays his own way, the student refusing extra time and the Kabul shopkeeper all stand in this line (2NL.1, 2NL.2)."},
+  {"from": "sg.86.H24L", "to": "sg.86.H24L", "role": "support", "lesson": "siree.2NL", "why": "Whoever is given receives everything (teen, young and adult reads); far to some, near to others (every read), given 'one reading' in the young read and met in the young stage's unscored reflection on feeling too far to ask (2NL.3)."},
+  {"from": "sg.86.CWW1", "to": "sg.86.CWW1", "role": "focus", "lesson": "siree.2NL", "why": "No other place to ask from; examine it in your own mind. The teen item where a friend uses this line to justify contempt for a fundraiser tests the misreading directly (2NL.2)."},
+  {"from": "sg.86.NLN8", "to": "sg.86.NLN8", "role": "support", "lesson": "siree.2NL", "why": "All praise You; Gurmukhs illumined at the Door. Closes every read and shapes the take and today lines of thanks (2NL.3)."}
+ ],
+ "gaps": []
+}

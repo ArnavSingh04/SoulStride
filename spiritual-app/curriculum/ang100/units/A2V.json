@@ -1,0 +1,42 @@
+{
+  "group": "group.A2V",
+  "read": "Second salok before pauri 11 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji), Angs 86–87; it follows salok 8D8 (the true hero kills the arrogance within) and precedes pauri 11 (3WY, Guru Ram Das Ji: whoever meets Hari’s court is honoured in every court). The perfect Guru has firmly implanted (dirraaeaa) Hari’s Naam and so cleared bharam from within. Singing Raam Naam, the praise (keerat) of Hari, made a light (chaanan) and the path (mag) was shown. Killing haumai, the attention (liv) fixed on the One and Naam was enshrined within. Through the Guru’s teaching, the jam cannot even eye (johi) one absorbed in the True Name (Darpan: death cannot intimidate). The Creator pervades everything and joins to Naam whoever pleases the Creator. Servant Nanak lives by taking Naam; without Naam he dies in an instant. No rahao; numbered ॥੨॥.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+    "https://www.gurugranthdarpan.net/0086.html",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+    "https://www.gurugranthdarpan.net/0087.html"
+  ],
+  "insights": [
+    {
+      "id": "A2V.1",
+      "insight": "Bharam (doubt, suspicion, superstition; in one reading delusion and the mind’s wandering) is cleared from within where the Guru establishes Naam, and singing the praise is the light in which the path, often a plain next step, can be seen. More signs, searches, charms and opinions feed the fog instead.",
+      "evidence": ["sg.86.LAYM", "sg.86.M7SX"],
+      "misunderstanding": "Praise is an oracle that produces answers, signs or guaranteed results; or a person in doubt is faithless.",
+      "change": "When the mind runs in many directions for certainty, a person stops feeding it, turns to praise, and then looks again at the plain next step, often asking the one person not yet asked.",
+      "lesson": "siree.A2V"
+    },
+    {
+      "id": "A2V.2",
+      "insight": "Doubt has haumai at its centre (‘what about me?’); when haumai is subdued the scattered attention gathers on the One and Naam settles within, and the dread that held the mind loses its grip.",
+      "evidence": ["sg.86.HJLG", "sg.87.2CXU"],
+      "misunderstanding": "‘Jam johi na saakai’ promises physical safety or that no loss will come.",
+      "change": "A spiral of suspicion or second-guessing is recognised as a story about oneself, and attention returns to the task and people in front of one.",
+      "lesson": "siree.A2V"
+    },
+    {
+      "id": "A2V.3",
+      "insight": "The Creator joins to Naam whoever pleases the Creator, and for the servant Naam is life itself; being drawn to Naam is a gift, not a test passed or a badge earned.",
+      "evidence": ["sg.87.MGLB", "sg.87.9628"],
+      "misunderstanding": "Those not drawn to Naam are rejected; or one must win the right practice debate to be accepted.",
+      "change": "Practice is received with gratitude rather than measured anxiously, and real questions are taken to the sangat rather than settled by whoever argues best.",
+      "lesson": "siree.A2V"
+    }
+  ],
+  "lines": [
+    {"from": "sg.86.DYK7", "to": "sg.86.DYK7", "role": "heading", "lesson": "siree.A2V", "why": "Mahalla 3 heading (Guru Amar Das Ji); every read names him and places the salok after 8D8 and before pauri 11."},
+    {"from": "sg.86.LAYM", "to": "sg.86.HJLG", "role": "focus", "lesson": "siree.A2V", "why": "Naam implanted and bharam cleared; praise as light showing the path; haumai killed and attention on the One (A2V.1, A2V.2). Each stage’s first decision sets praise against more searching, a new charm, a sign-seeking prayer or a stricter rule."},
+    {"from": "sg.87.2CXU", "to": "sg.87.9628", "role": "support", "lesson": "siree.A2V", "why": "Beyond death’s gaze in the True Name (read as dread losing its grip, one reading); the Creator joins to Naam whom the Creator pleases; Nanak lives by Naam (A2V.2, A2V.3). Read in teen, young and adult; the young take-away and the young second decision carry the gift line."}
+  ],
+  "gaps": []
+}

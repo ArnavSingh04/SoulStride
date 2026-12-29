@@ -1,0 +1,42 @@
+{
+  "group": "group.8ZJ",
+  "read": "First of three saloks by Guru Amar Das Ji (Mahalla 3) before pauri 14 of the Siree Raag Vaar; read with the next two saloks JH5 (who is truly a devotee) and 8N8 (one called a devotee with deceit inside) and Guru Ram Das Ji's pauri L10 (those who meditate on the True Guru). It follows pauri 13 (DGM), where Guru Ram Das Ji tells his own mind again and again to repeat Hari's Naam. No rahao. Those who have not served the True Guru and have not reflected on the Shabad (sabad na keeto veechaar): understanding has not come within them, and they are as if dead (miratak) in the world. They are put into the round of the 8.4 million forms, dying and being born and wasted. Then the salok turns: only that one serves the True Guru whom the Lord Himself causes to serve. Within the True Guru is the treasure of Naam, received by grace (karam). Those dyed in Truth through the Guru's Shabad have a true and constant attention (liv). Nanak: whom the Lord unites is not separated again and merges in sahaj. The movement is from the lifelessness of the Word unreflected to steady attunement, with service and Naam both placed as gift. Commentators (Gurugranth Darpan, SriGranth's English) read miratak as spiritually dead while outwardly alive.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+    "https://www.gurugranthdarpan.net/0088.html"
+  ],
+  "insights": [
+    {
+      "id": "8ZJ.1",
+      "insight": "Understanding comes within through reflection (vichaar) on the Guru's Shabad. The Word can surround a person, sung, played, quoted or taught, without being reflected on, and then it has not yet come inside.",
+      "evidence": ["sg.88.DESQ", "sg.88.L2A5"],
+      "misunderstanding": "That having Gurbani around, on the lips or in the ears is the same as reflecting on it; or the opposite over-correction that recitation, kirtan and santhia are worthless without full understanding.",
+      "change": "A person keeps singing, playing, reciting and teaching, and lets one line stop them long enough to ask what it says to their own day.",
+      "lesson": "siree.8ZJ"
+    },
+    {
+      "id": "8ZJ.2",
+      "insight": "Miratak is a spiritual picture of an inner life not yet awake, and the salok places service and the Naam as the Lord's gift (karam). It is a question to put to oneself, never a rank or verdict over another person.",
+      "evidence": ["sg.88.L2A5", "sg.88.7MDW", "sg.88.SBBR", "sg.88.J1B7"],
+      "misunderstanding": "Using 'dead' as a label for a sceptical brother or for strangers whose prayer looks mechanical, or as a diagnosis of low mood; reading the 8.4 million forms as a threat; reading grace as excluding some people.",
+      "change": "A person turns a line that reminds them of someone else into a mirror, and receives whatever reflection comes as a gift rather than an achievement.",
+      "lesson": "siree.8ZJ"
+    },
+    {
+      "id": "8ZJ.3",
+      "insight": "Those dyed in Truth through the Guru's Shabad keep a true, constant attention (liv); being dyed is ongoing, not a course completed, and whom the Lord unites is not separated.",
+      "evidence": ["sg.88.FU9Q", "sg.88.4S7K"],
+      "misunderstanding": "That understanding a shabad once, or finishing a series on its meaning, means it is done.",
+      "change": "A person returns to the same line again, carries it into a shift or a week, and invites others to keep turning it over.",
+      "lesson": "siree.8ZJ"
+    }
+  ],
+  "lines": [
+    {"from": "sg.88.D1D8", "to": "sg.88.D1D8", "role": "heading", "lesson": "siree.8ZJ", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.88.DESQ", "to": "sg.88.L2A5", "role": "focus", "lesson": "siree.8ZJ", "why": "Not serving the Guru and not reflecting on the Shabad: no understanding within, as if dead in the world (8ZJ.1, 8ZJ.2). First excerpt."},
+    {"from": "sg.88.7MDW", "to": "sg.88.7MDW", "role": "context", "lesson": "siree.8ZJ", "why": "The round of the 8.4 million forms; paraphrased in place in the teen, young and adult reads without fear or prediction."},
+    {"from": "sg.88.SBBR", "to": "sg.88.J1B7", "role": "support", "lesson": "siree.8ZJ", "why": "Service is the Lord's doing and Naam's treasure in the Guru comes by grace; taught in every read and used in the teen feedback to stop the salok becoming a rank (8ZJ.2)."},
+    {"from": "sg.88.FU9Q", "to": "sg.88.4S7K", "role": "focus", "lesson": "siree.8ZJ", "why": "Dyed in Truth through the Guru's Shabad, constant attention; united, not separated, merged in sahaj (8ZJ.3). Second excerpt."}
+  ],
+  "gaps": []
+}

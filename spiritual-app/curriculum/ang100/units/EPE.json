@@ -1,0 +1,40 @@
+{
+ "group": "group.EPE",
+ "read": "First salok before pauri 8 of the Siree Raag Vaar, headed Salok Mahalla 3 (Guru Amar Das Ji, signing as Nanak). It follows Guru Ram Das Ji's seventh pauri (the One is the water, the fish and the net; nothing is outside) and is followed by the second salok D95 (the safflower) and Guru Ram Das Ji's eighth pauri FBA. One who does not recognise the Hukam weeps a great deal; with anxiety (dhokhaa, glossed by Gurugranth Darpan as worry) within, sleep does not come. If the soul-bride walks in her Master's Will (rajaaee), she is honoured at the door and at home (dar ghar; one reading: before the Lord and in this world) and is called into the Mansion. Nanak: by grace (karamee) this understanding is received; through the Guru's grace she merges in the True One. The salok moves from the symptom (tears, sleepless worry) to the image of the bride who walks in the Will and is welcomed, and ends by placing the understanding itself in grace.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "EPE.1",
+   "insight": "Not recognising the Hukam shows up as much weeping and an inner worry that will not let a person sleep: the mind keeps re-arguing what is already so.",
+   "evidence": ["sg.85.Y2CK", "sg.85.7TPY"],
+   "misunderstanding": "That tears or sleeplessness prove weak faith, or that the remedy is to keep fighting the event night after night.",
+   "change": "A person recognises the night-time replay as a quarrel with what has already happened and stops the re-trial without condemning themselves.",
+   "lesson": "siree.EPE"
+  },
+  {
+   "id": "EPE.2",
+   "insight": "The soul-bride who walks in her Master's Will is honoured at the door and at home and called into the Mansion: walking in the Will is a way of moving, not sitting still.",
+   "evidence": ["sg.85.AL9M", "sg.85.3YAZ"],
+   "misunderstanding": "That walking in the Will means passive resignation: stop applying, stop acting, wait for what is written.",
+   "change": "A person takes the next responsible step inside what has happened (wearing the glasses, setting a backup, applying in daylight, telling staff the truth).",
+   "lesson": "siree.EPE"
+  },
+  {
+   "id": "EPE.3",
+   "insight": "The understanding to walk in the Will is received by grace, and through the Guru's grace one merges in the True One; it cannot be manufactured by willpower, self-blame or a deadline for feeling fine.",
+   "evidence": ["sg.85.24VX", "sg.85.PHM1"],
+   "misunderstanding": "That one should be at peace by now, and can force acceptance by pushing feelings down or waiting in seclusion until calm arrives.",
+   "change": "A person stops demanding that they feel at peace before acting, and asks for the understanding while continuing their part.",
+   "lesson": "siree.EPE"
+  }
+ ],
+ "lines": [
+  {"from": "sg.85.BS7E", "to": "sg.85.BS7E", "role": "heading", "lesson": "siree.EPE", "why": "Salok Mahalla 3 heading naming Guru Amar Das Ji."},
+  {"from": "sg.85.Y2CK", "to": "sg.85.24VX", "role": "focus", "lesson": "siree.EPE", "why": "The symptom (weeping, sleepless worry), the image of the bride walking in the Will and welcomed, and grace as the source of this understanding (EPE.1-3); excerpted together so the lesson never presents acceptance as self-made."},
+  {"from": "sg.85.PHM1", "to": "sg.85.PHM1", "role": "support", "lesson": "siree.EPE", "why": "Through the Guru's grace she merges in the True One; taught in every read as the close of the salok and in the caution against forcing peace (EPE.3)."}
+ ],
+ "gaps": []
+}

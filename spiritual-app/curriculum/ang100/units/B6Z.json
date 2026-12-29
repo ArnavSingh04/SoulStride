@@ -1,0 +1,40 @@
+{
+  "group": "group.B6Z",
+  "read": "Guru Amar Das Ji, salok (Mahalla 3) opening the tenth stanza of the Siree Raag Vaar, Ang 86, numbered 1. It follows Guru Ram Das Ji’s ninth pauri (group.2NL: all are Yours and all ask from You; the Gurmukhs are lit at the door) and is paired with a second salok by Guru Amar Das Ji (group.9KH) before Guru Ram Das Ji’s tenth pauri (group.MGY). No rahao. Line 1: the pandit reads and reads and calls out loudly (uchaa kookadaa), while his love is in attachment to Maya. Line 2: he does not recognise Brahm within (antar braham na cheenee); in mind he is foolish and untaught (moorakh gaavaar). Line 3: in love of the second (doojai bhaae) he instructs the world (jagat parabodhadaa) and does not grasp the reflection (beechaar) himself. Line 4: he wastes his birth in vain and dies and is born again and again. The movement is a single portrait from outward volume to inner blindness to its cost. The second salok answers it: those who served the True Guru received the Name, peace dwells in the mind and the clamour (kook pukaar) ends; the pauri adds that no one found Hari by stubbornness of mind and Hari’s service is fruitful through the Guru.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+    "https://www.gurugranthdarpan.net/0086.html"
+  ],
+  "insights": [
+    {
+      "id": "B6Z.1",
+      "insight": "Learning can go out loudly as instruction to the whole world while nothing is recognised within: the pandit reads, calls out and teaches, yet does not recognise the One within and does not himself grasp the reflection he hands on.",
+      "evidence": ["sg.86.N16K", "sg.86.QNDH", "sg.86.9JS6"],
+      "misunderstanding": "That reading scripture, explaining Gurbani or teaching others is the fault, or that “pandit” names a caste or community to look down on.",
+      "change": "A person who explains, corrects or teaches turns the same words on themselves first, keeps sharing, and speaks from what has actually reached them.",
+      "lesson": "siree.B6Z"
+    },
+    {
+      "id": "B6Z.2",
+      "insight": "The motive matters: the instruction is given in love of the second (doojai bhaae) and with love in Maya’s attachment, so the reading serves something other than the One, which can be as ordinary as winning, applause or being the one who knows.",
+      "evidence": ["sg.86.N16K", "sg.86.9JS6"],
+      "misunderstanding": "That any enjoyment of teaching or any skill in explaining is corrupt, or that the remedy is to fall silent.",
+      "change": "A person notices whom their explaining is really for, whether the laugh, the win or the image, and lets that loosen.",
+      "lesson": "siree.B6Z"
+    },
+    {
+      "id": "B6Z.3",
+      "insight": "The cost is a life spent in vain, dying and being born again and again: the chance of inner recognition is missed.",
+      "evidence": ["sg.86.D8RN"],
+      "misunderstanding": "A threat that people who preach without practising will be punished with rebirth.",
+      "change": "The urgency is to let the reading reach the reader now, not to fear.",
+      "lesson": "siree.B6Z"
+    }
+  ],
+  "lines": [
+    {"from": "sg.86.7Z58", "to": "sg.86.7Z58", "role": "heading", "lesson": "siree.B6Z", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji; every read names the Guru and places the salok at the start of the tenth stanza of the Vaar."},
+    {"from": "sg.86.N16K", "to": "sg.86.9JS6", "role": "focus", "lesson": "siree.B6Z", "why": "The excerpt: reading and calling out loudly with love in Maya, not recognising Brahm within, and instructing the world in love of the second without grasping the reflection (B6Z.1, B6Z.2). Each stage sets a loud explainer (a Sunday-class story, a camp talk, a dinner debate, the Sunday Hukamnama) against a question that shows the words have not reached them."},
+    {"from": "sg.86.D8RN", "to": "sg.86.D8RN", "role": "support", "lesson": "siree.B6Z", "why": "The closing line on a birth wasted in coming and going. Teen, young and adult reads give it as the life slipping by, the stakes of missed recognition, without threat (B6Z.3)."}
+  ],
+  "gaps": []
+}

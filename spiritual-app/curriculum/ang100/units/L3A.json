@@ -1,0 +1,33 @@
+{
+  "group": "group.L3A",
+  "read": "First salok before pauri 9 of Siree Raag ki Vaar, headed Salok Mahalla 3 (Guru Amar Das Ji), Ang 85. It comes straight after Guru Ram Das Ji’s pauri 8 (FBA: the Creator arranges everyone’s sustenance; some eat by deceit; those who eat remembering Hari bear fruit). Pandits read and read and expound the Vedas for the taste of Maya and attachment; in love of duality they forget Hari’s Naam, and the foolish mind is penalised. They never remember the One who gave them soul and body and who provides their sustenance; the noose of Jam is not cut from their necks and they come and go again and again. The self-willed understand nothing; blind, they act out what earlier deeds wrote. By perfect fortune the True Guru, Giver of peace, is met and Naam comes to dwell in the mind; then they enjoy peace, wear peace, and pass their lives in peace. Nanak: do not forget from the mind that Name by which honour is received at the True Door. The salok moves from reading for gain and forgetting the Giver, through the trap of repetition, to the Guru’s turn in which peace becomes daily clothing. It is followed by the second salok 9ML (Guru Amar Das Ji: serving the Guru, self-recognition, truth practised) and pauri 9, 2NL (Guru Ram Das Ji: all ask from the One door). Nearby B6Z (Ang 86) returns to the pandit who reads aloud and instructs the world; L3A is distinct in naming the motive (maaeaa moh suaae) and the forgotten Giver of body, life and food.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+    "https://www.gurugranthdarpan.net/0085.html"
+  ],
+  "insights": [
+    {"id": "L3A.1", "insight": "Sacred texts can be read and expounded expertly for Maya: income, standing, attachment. While the reading serves the getting, the One who gave life, body and the very food being earned is never remembered. After pauri 8 the irony is pointed: the reader earns bread from the text and forgets the Provider of bread.",
+     "evidence": ["sg.85.BDZB", "sg.85.K7YF", "sg.85.XJQU"],
+     "misunderstanding": "That study, teaching or earning a living from religious work is condemned, or that the salok attacks a caste or community; or, the other way, that knowing and handling sacred words well is itself remembrance.",
+     "change": "A person who knows and handles sacred words, at any level, asks what the handling is for and lets the words reach them and turn them to the Giver before passing them on, without quitting the work.",
+     "lesson": "siree.L3A"},
+    {"id": "L3A.2", "insight": "Without remembrance a person stays caught in repeating patterns: the noose not cut, coming and going, blindly acting out what earlier deeds wrote.",
+     "evidence": ["sg.85.SJCK", "sg.85.KUW4"],
+     "misunderstanding": "Fear of death and punishment, or a fixed fate with no way out.",
+     "change": "Repetition is noticed as the cost of forgetting and a call to remembrance, not as a sentence. Taught lightly in the reads (the stuck round, old patterns; ‘going round and round’ for the child) and never used to frighten.",
+     "lesson": "siree.L3A"},
+    {"id": "L3A.3", "insight": "By grace the True Guru is met and Naam dwells in the mind; peace then becomes what one enjoys, wears and lives in, a daily cloth rather than a payment collected. That Name is not to be forgotten.",
+     "evidence": ["sg.85.RHFG", "sg.85.8ERA", "sg.85.FQU4"],
+     "misunderstanding": "That peace means comfort, income or reward, or that the ‘fortune’ here is earned by effort.",
+     "change": "A person looks for a peace that is worn every day in the middle of work, rather than one consumed occasionally as a result of it.",
+     "lesson": "siree.L3A"}
+  ],
+  "lines": [
+    {"from": "sg.85.NUPL", "to": "sg.85.NUPL", "role": "heading", "lesson": "siree.L3A", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.85.BDZB", "to": "sg.85.XJQU", "role": "focus", "lesson": "siree.L3A", "why": "First excerpt: reading and expounding for Maya, forgetting Naam and the Giver of soul, body and food (L3A.1). Every stage turns on sacred words handled where there is something to gain."},
+    {"from": "sg.85.SJCK", "to": "sg.85.KUW4", "role": "context", "lesson": "siree.L3A", "why": "The noose, coming and going and blind repetition (L3A.2) are read in place in every read without fear-led emphasis, and kept out of the scored options."},
+    {"from": "sg.85.RHFG", "to": "sg.85.8ERA", "role": "focus", "lesson": "siree.L3A", "why": "Second excerpt: the Guru met by grace, Naam dwelling in the mind, peace enjoyed, worn and lived (L3A.3). It shapes the keys, which keep the work and let the words reach the person."},
+    {"from": "sg.85.FQU4", "to": "sg.85.FQU4", "role": "support", "lesson": "siree.L3A", "why": "Nanak’s closing ‘do not forget that Name’ grounds the take and today lines of remembrance."}
+  ],
+  "gaps": []
+}

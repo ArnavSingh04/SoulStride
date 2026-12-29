@@ -1,0 +1,41 @@
+{
+ "group": "group.3WY",
+ "read": "Pauri 11 of the Siree Raag Vaar, by Guru Ram Das Ji, under the heading ‘Paurree’ on Ang 87. It follows Guru Amar Das Ji’s saloks 8D8 (the true hero kills the ego within; without the Name all is pain) and A2V (the perfect Guru implanted the Name, praise lit the path, attention gathered on the One). The pauri: whoever is joined to Hari’s Court (deebaan) is joined, accepted, in every court. Wherever that person goes they are surakharoo (Darpan: khirre mathhe vaalaa, an open, untroubled brow; others: honoured, vindicated), and on seeing their face (Darpan: their darshan) even wrongdoers are carried across. Within them is the treasure of Naam, and naamo paravariaa (Darpan: Naam surrounds them like the ring of light round the moon; SriGranth and others: through Naam they are raised up). Revere the Name, trust the Name; through the Name all wrongs are taken away. Those who meditate on Naam with one mind and one focus (ik man ik chit) remain asathir in the world (steady; Darpan also: lastingly established in honour). There is no rahao; ॥੧੧॥ closes it. The next salok (9RC) turns to worshipping the divine within, in the Guru’s ease.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+  "https://www.gurugranthdarpan.net/0087.html"
+ ],
+ "insights": [
+  {
+   "id": "3WY.1",
+   "insight": "Joined to the One Court, a person is joined in every court and goes everywhere bright-faced: they are not on trial in each room, so they need neither win its verdict nor hide from it. The steadiness in the world comes from one-minded remembrance, not from approval.",
+   "evidence": ["sg.87.69FT", "sg.87.37PU", "sg.87.BJEK"],
+   "misunderstanding": "Each room I walk into decides what I’m worth, so I must win it over (with another room’s credentials, a show, or devotion turned into a case) or keep out of it. Or, the reverse: being right with God guarantees that every room will approve.",
+   "change": "Walk into the judging room as one person, take any fair point, and let remembrance rather than the faces hold the centre.",
+   "lesson": "siree.3WY"
+  },
+  {
+   "id": "3WY.2",
+   "insight": "The pauri says that on seeing such a person even wrongdoers are carried across. Applied in its ordinary sense: an unashamed, steady presence quietly makes a room easier for someone else who is ashamed or new.",
+   "evidence": ["sg.87.37PU", "sg.87.FNT3"],
+   "misunderstanding": "Treating a living person as a holy object or a guarantee of someone’s salvation, or thinking the way to help a struggling person is to perform competence or lecture them.",
+   "change": "Stop hiding beside the person who is struggling; let them see a face that isn’t pleading.",
+   "lesson": "siree.3WY"
+  },
+  {
+   "id": "3WY.3",
+   "insight": "Revere the Name and trust the Name: the Name, not the verdict of the room, is what is honoured and relied on, and through it wrongs are taken away.",
+   "evidence": ["sg.87.FNT3", "sg.87.RYLN"],
+   "misunderstanding": "Using devotion as evidence for the room (an ardaas so people see, “Waheguru knows” as a reason to dodge), or using “wrongs are taken away” to skip the repair a wrong calls for.",
+   "change": "Keep remembrance as the centre rather than a credential, and let consequences and repair stand.",
+   "lesson": "siree.3WY"
+  }
+ ],
+ "lines": [
+  {"from": "sg.87.SPE2", "to": "sg.87.SPE2", "role": "heading", "lesson": "siree.3WY", "why": "‘Paurree’ heading; Guru Ram Das Ji’s pauri after Guru Amar Das Ji’s saloks 8D8 and A2V, named in every read."},
+  {"from": "sg.87.69FT", "to": "sg.87.37PU", "role": "focus", "lesson": "siree.3WY", "why": "One Court and every court; bright-faced (surakharoo) wherever they go; others carried across by seeing them (3WY.1, 3WY.2). Each stage turns on a room that seems to pass a verdict and on someone else helped when the learner stops hiding."},
+  {"from": "sg.87.FNT3", "to": "sg.87.RYLN", "role": "support", "lesson": "siree.3WY", "why": "Naam the inner treasure that surrounds or raises them (both readings in teen and adult reads); revere and trust the Name, wrongs taken away (3WY.3). Taught in the reads; rivals test devotion turned into a case for the room."},
+  {"from": "sg.87.BJEK", "to": "sg.87.BJEK", "role": "focus", "lesson": "siree.3WY", "why": "One mind, one focus, steady in the world (3WY.1): the source of steadiness is remembrance, not approval; every today step pairs one remembrance with walking into a judging room."}
+ ],
+ "gaps": []
+}

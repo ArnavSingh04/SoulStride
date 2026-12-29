@@ -1,0 +1,51 @@
+{
+  "group": "group.E04",
+  "read": "Second salok before pauri 12 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); the pauris are Guru Ram Das Ji's. It follows 9RC (the stain is within; a moment of Naam in the mind outweighs the sixty-eight pilgrimages) and precedes pauri 8SJ (one teaching of the True Guru dispels darkness like sunrise). It opens in exasperation: how can the self-willed be made to understand? Even when joined with others they do not blend, driven by what they have already done. Attention to the One (liv) and running after Maya (dhaat) are two roads, and all act within the Hukam. Then it turns: the Gurmukh has conquered their own mind, applying the touchstone of the Shabad. The quarrel is with the mind, the council (sath) is with the mind, and in the mind the mind merges. Through love of the True Shabad the mind obtains what it longs for; through the Guru's way of living one tastes the nectar of Naam forever. Without (contending with) the mind, wrangling with others wastes a life. The self-willed lose through stubbornness, practising falsehood; by the Guru's grace the mind is won and attuned to Hari. Nanak: the Gurmukh practises truth; the self-willed come and go.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+    "https://www.gurugranthdarpan.net/0087.html"
+  ],
+  "insights": [
+    {
+      "id": "E04.1",
+      "insight": "The quarrel that needs fighting and the settlement that brings peace both happen within the mind; wrangling with others while leaving the mind untouched wastes a life.",
+      "evidence": ["sg.87.74KQ", "sg.87.E2TN"],
+      "misunderstanding": "That once the other person changes, gives way or admits I am right, my mind will be at peace; or, the opposite error, that one should never disagree, ask for fairness or seek justice.",
+      "change": "In a running conflict a person asks what their own mind is fighting about, settles that first, and keeps honest requests (help, fairness, a hard truth) for when they are not a disguised quarrel.",
+      "lesson": "siree.E04"
+    },
+    {
+      "id": "E04.2",
+      "insight": "The Gurmukh conquers the mind by testing it on the touchstone of the Shabad, as gold is tested; this is honest examination, not suppression, and through love of the Shabad the mind's deepest longing is met.",
+      "evidence": ["sg.87.JU37", "sg.87.48UX", "sg.87.L3MY", "sg.87.6KFB"],
+      "misunderstanding": "That conquering the mind means pushing feelings down and seething in silence, or that 'the mind gets what it wishes' promises outcomes.",
+      "change": "A person tests their own case before presenting it, and notices that swallowing the hurt is not the same as settling it.",
+      "lesson": "siree.E04"
+    },
+    {
+      "id": "E04.3",
+      "insight": "A stubborn mind loses by practising falsehood; the Gurmukh practises truth. Cases built to win tend to leave out the part that is hardest to say.",
+      "evidence": ["sg.87.LK4S", "sg.87.CSME"],
+      "misunderstanding": "That a principled-sounding argument is automatically the whole truth.",
+      "change": "A person names the reason they have been hiding (shame about money, a moment of freezing) instead of a more presentable one.",
+      "lesson": "siree.E04"
+    },
+    {
+      "id": "E04.4",
+      "insight": "The opening frustration (the self-willed cannot be argued into understanding; attention and distraction are two roads, both within Hukam) is the starting point the salok turns inward, not a label for other people.",
+      "evidence": ["sg.87.4BNQ", "sg.87.LC8M", "sg.87.XWFX"],
+      "misunderstanding": "Contempt for 'manmukh' others, giving up on people, or reading Hukam as fatalism.",
+      "change": "A person stops trying to argue others into change and tends their own path, without writing anyone off.",
+      "lesson": "siree.E04"
+    }
+  ],
+  "lines": [
+    {"from": "sg.87.KU8K", "to": "sg.87.KU8K", "role": "heading", "lesson": "siree.E04", "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."},
+    {"from": "sg.87.4BNQ", "to": "sg.87.XWFX", "role": "context", "lesson": "siree.E04", "why": "The frustration of trying to make the self-willed understand, and the two roads under Hukam (E04.4); every read paraphrases it as the starting point the salok turns inward, and the teen read marks it on one reading as not a label for others."},
+    {"from": "sg.87.JU37", "to": "sg.87.74KQ", "role": "focus", "lesson": "siree.E04", "why": "The turn: the Gurmukh tests the mind on the Shabad's touchstone; quarrel, council and merging are all within the mind (E04.1, E04.2). Each stage's first decision asks what the protagonist's own mind is fighting about."},
+    {"from": "sg.87.48UX", "to": "sg.87.L3MY", "role": "support", "lesson": "siree.E04", "why": "Love of the True Shabad meets the mind's longing; Naam through the Guru's way (E04.2). The young read gives 'one reading' so it is not taken as a promise of outcomes."},
+    {"from": "sg.87.E2TN", "to": "sg.87.LK4S", "role": "focus", "lesson": "siree.E04", "why": "Wrangling with others without the mind wastes a life; stubbornness practises falsehood (E04.1, E04.3). Carried by the voice notes, the tape-line list, the eight-year email folder, and the groom's half-true principle."},
+    {"from": "sg.87.6KFB", "to": "sg.87.CSME", "role": "support", "lesson": "siree.E04", "why": "By the Guru's grace the mind is won; the Gurmukh practises truth (E04.2, E04.3). Taught through the keys that say the true thing (teen door, young truth) and the adult read's ending."}
+  ],
+  "gaps": []
+}

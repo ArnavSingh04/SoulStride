@@ -1,0 +1,40 @@
+{
+ "group": "group.DGM",
+ "read": "Pauri 13 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), under the heading ‘Paurree’ on Ang 88. It follows Guru Amar Das Ji’s saloks JWV (serving one’s own True Guru makes a life count; the One does as He pleases) and NRX (the mind wrapped in vice; chanting, austerity and discipline are accepting the True Guru’s Will, received by grace; service is attention). Four lines open with the same counsel to the speaker’s own mind, ‘har har naam japahu man mere’ (O my mind, repeat Hari’s Naam), and each names a fruit: peace always, day and night; every sin and wrong taken off in the remembering; poverty (daalad), pain and hunger all lifted; and love taking hold through the Guru (Darpan: by staying turned toward the True Guru, love for Naam takes root; SriGranth: as Gurmukh, declare your love). The last line: on whose face (mukh) the True One wrote good fortune from the very start (dhur), Hari has that mouth repeat the Naam. There is no rahao; ॥੧੩॥ closes it. Guru Amar Das Ji’s saloks 8ZJ, JH5 and 8N8 follow, then Pauri 14 (L10), where those who meditate on the True Guru wake free of distress, satisfied and unafraid.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "DGM.1",
+   "insight": "The Guru gives his own mind the same counsel four times: remembrance is a returning, by day and by night, not one act done once, saved up or completed.",
+   "evidence": ["sg.88.601L", "sg.88.P4AP", "sg.88.GJWH", "sg.88.Y7EU"],
+   "misunderstanding": "Once should be enough; having to come back, or a wandering mind, means it isn’t working. Or the reverse: the words work like a spell that settles things for good.",
+   "change": "Return today and again tomorrow, as I am, without stockpiling, making up for lost days or waiting until the mind is quiet.",
+   "lesson": "siree.DGM"
+  },
+  {
+   "id": "DGM.2",
+   "insight": "Each return names a fruit received in the remembering: peace day and night, wrongs taken off, want, pain and hunger lifted, love through the Guru. The fruits are not a prior condition (one need not be clean first) and not a payment for effort. One reading hears daalad and bhukh above all as inner poverty and craving; the pauri names no sum.",
+   "evidence": ["sg.88.601L", "sg.88.P4AP", "sg.88.GJWH", "sg.88.Y7EU"],
+   "misunderstanding": "That remembrance is a business deal guaranteeing material relief; or, overcorrecting, that it is only words or only for calming nerves; or that one must be clean before sitting with the Name.",
+   "change": "Notice the inner hunger that says ‘not enough’ and bring it back to the Name, while making practical decisions and repairs in their own right.",
+   "lesson": "siree.DGM"
+  },
+  {
+   "id": "DGM.3",
+   "insight": "The last line turns the counsel into gift: where the True One wrote good fortune, Hari puts the Name on the lips. The returning is not my achievement, and the line gives thanks rather than sorting people into the written and the unwritten.",
+   "evidence": ["sg.88.RUDT"],
+   "misunderstanding": "That my discipline earned it, or that people who don’t practise simply weren’t written for and are shut out.",
+   "change": "Take no credit for the returning, pass no verdict on others, keep my own mind at it and leave the door open.",
+   "lesson": "siree.DGM"
+  }
+ ],
+ "lines": [
+  {"from": "sg.88.980Z", "to": "sg.88.980Z", "role": "heading", "lesson": "siree.DGM", "why": "‘Paurree’ heading; the pauri is Guru Ram Das Ji’s, after Guru Amar Das Ji’s saloks."},
+  {"from": "sg.88.601L", "to": "sg.88.Y7EU", "role": "focus", "lesson": "siree.DGM", "why": "The fourfold counsel to the Guru’s own mind with its four fruits: the returning (DGM.1) and fruits received in remembering, including the one reading of daalad and bhukh as inner want (DGM.2). Taught through a bedtime Waheguru, a teen with £20 on his conscience at Rehras, an apprentice’s wandering mind and a shopkeeper’s ‘not enough’."},
+  {"from": "sg.88.RUDT", "to": "sg.88.RUDT", "role": "focus", "lesson": "siree.DGM", "why": "Excerpted with the four lines because it turns the counsel into gift (DGM.3); the young stage tests it against using ‘written for’ as a verdict on a colleague and against taking credit for discipline."}
+ ],
+ "gaps": []
+}
