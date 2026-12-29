@@ -1,0 +1,32 @@
+{
+ "group": "group.MGY",
+ "read": "Pauri 10 of the Siree Raag Vaar, headed Paurree, by Guru Ram Das Ji. It follows Guru Amar Das Ji's two saloks: B6Z, the pandit who reads and reads and loudly instructs the world in love of duality while never recognising the One within, and 9KH, those who serve the True Guru find the Name and a lasting peace in which the crying and clamour end as the ego is consumed through the Shabad. The pauri answers in five lines. Service of Hari is fruitful, and through the Guru it is accepted (gurmukh paavai thaae; Darpan: the service bears fruit, and the Gurmukh's is fully accepted). The one with whom Hari is pleased meets the Guru and meditates on Hari's Naam. Through the Guru's Shabad Hari is found, and Hari carries across. By manhath, the stubborn insistence of one's own mind, no one has found Hari; go and ask the Vedas (an appeal: even the old scriptures people cite agree). Nanak: only that one serves Hari whom Hari attaches to service. It closes with the number 10; Guru Amar Das Ji's salok 8D8 on the true hero who slays the ego within follows, and pauri 11 (3WY) on acceptance in Hari's court comes after salok A2V.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+  "https://www.gurugranthdarpan.net/0086.html"
+ ],
+ "insights": [
+  {
+   "id": "MGY.1",
+   "insight": "No one has found Hari by manhath, the mind forcing its own way, whatever vow, count, penance or pressure it uses; Hari is found through the Guru's Shabad, and the Gurmukh's service bears fruit.",
+   "evidence": ["sg.86.30MM", "sg.86.GLUX", "sg.86.1RBA"],
+   "misunderstanding": "That discipline, Nitnem, early rising or commitment are themselves the problem and should be dropped, or that pushing harder on one's own terms will finally make it happen.",
+   "change": "A person who is gritting their teeth, keeping score, punishing themselves or pressing someone else keeps the practice and the service but loosens the grip and returns to the Shabad to listen.",
+   "lesson": "siree.MGY"
+  },
+  {
+   "id": "MGY.2",
+   "insight": "Even meeting the Guru and serving are Hari's gift: whom Hari is pleased with meets the Guru, and only the one Hari attaches serves. Service is received with gratitude, not earned, seized or used as credit.",
+   "evidence": ["sg.86.5Y5G", "sg.86.PU0V"],
+   "misunderstanding": "Passivity ('if Hari wants them, Hari will attach them, so I can stop'), or the belief that one must first make oneself worthy before serving.",
+   "change": "A person takes up the service in front of them as a gift, keeps their own practice going, and keeps the door open for others without coercion.",
+   "lesson": "siree.MGY"
+  }
+ ],
+ "lines": [
+  {"from": "sg.86.3HC3", "to": "sg.86.3HC3", "role": "heading", "lesson": "siree.MGY", "why": "Paurree heading; the pauri is Guru Ram Das Ji's (writer RAMD), after Guru Amar Das Ji's saloks B6Z and 9KH."},
+  {"from": "sg.86.30MM", "to": "sg.86.5Y5G", "role": "support", "lesson": "siree.MGY", "why": "Service of Hari is fruitful and the Gurmukh's is accepted; by Hari's pleasure one meets the Guru and meditates on the Naam. Named in every read as the ground for MGY.2 (service as gift) and as the answer to 9KH's servants of the Guru."},
+  {"from": "sg.86.GLUX", "to": "sg.86.PU0V", "role": "focus", "lesson": "siree.MGY", "why": "Found through the Shabad, never by manhath; only the one Hari attaches serves. The stories test forcing (a feeling, a forty-day vow, a penalty hour, children's Rehras) against receiving through Shabad and service, and the passivity rival against the last line (MGY.1, MGY.2)."}
+ ],
+ "gaps": []
+}

@@ -1,0 +1,41 @@
+{
+ "group": "group.D95",
+ "read": "Second salok before pauri 8 of the Siree Raag Vaar, headed Mahalla 3 (Guru Amar Das Ji); it follows the first salok EPE (sleepless worry from not recognising the Hukam) and precedes Guru Ram Das Ji's eighth pauri FBA (the Creator arranges sustenance; deceit leaves the hands outstretched). Addressed to the self-willed one without Naam: do not be misled by seeing the safflower's (kasumbhaa) colour; its colour lasts a few days and its worth is trifling (chhochhaa). Attached to duality, the foolish, blind and ignorant waste away; like worms in filth they are consumed in it again and again. Nanak: those dyed in Naam are truly colourful (rangule, glossed by Gurugranth Darpan as beautiful), through the Guru's natural ease (sahaj subhaae); the colour of devotion does not fade, and they remain absorbed in sahaj. The salok moves from warning (the dazzling, short-lived dye), through a harsh image of what clinging to duality does, to the lasting colour of Naam received through the Guru.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "D95.1",
+   "insight": "The safflower's dazzling dye fades in days and is worth little: bright attractions look as if they will last, and the warning is against being fooled by seeing them, not against their brightness.",
+   "evidence": ["sg.85.8DQM", "sg.85.VG50"],
+   "misunderstanding": "That beauty, colour, celebration or enjoyment are themselves bad, or, the other way, that what shines brightest must be what matters and lasts.",
+   "change": "A person enjoys a bright thing and asks how long its colour will last before giving it time, money or mood.",
+   "lesson": "siree.D95"
+  },
+  {
+   "id": "D95.2",
+   "insight": "Those dyed in Naam are the truly colourful; the colour comes through the Guru in sahaj, natural ease, and does not wash out. Devotion is not grey, and it is not forced into a blaze.",
+   "evidence": ["sg.85.0SCD", "sg.85.76N7"],
+   "misunderstanding": "That devotion is dull compared with the world, or that its colour can be fixed quickly by a sudden vow or by spending devotion on making the bright day perfect.",
+   "change": "A person notices what has been quietly dyeing them for years and gives it unhurried room to soak in.",
+   "lesson": "siree.D95"
+  },
+  {
+   "id": "D95.3",
+   "insight": "Attachment to duality is pictured as worms consumed in filth again and again: a strong image of being eaten up by what one clings to.",
+   "evidence": ["sg.85.BLAT", "sg.85.YJ91"],
+   "misunderstanding": "Using the image, or 'moorakh andh gavaar', as a verdict on people one disagrees with.",
+   "change": "The image is heard as a description of a condition anyone can fall into, turned on one's own clinging and never on another person.",
+   "lesson": "siree.D95"
+  }
+ ],
+ "lines": [
+  {"from": "sg.85.UPDZ", "to": "sg.85.UPDZ", "role": "heading", "lesson": "siree.D95", "why": "Mahalla 3 heading naming Guru Amar Das Ji."},
+  {"from": "sg.85.8DQM", "to": "sg.85.VG50", "role": "focus", "lesson": "siree.D95", "why": "Do not be fooled by the safflower's colour: a few days, trifling worth (D95.1); the first excerpt."},
+  {"from": "sg.85.BLAT", "to": "sg.85.YJ91", "role": "context", "lesson": "siree.D95", "why": "The worms-in-filth image of duality (D95.3); read in place in the teen, young and adult reads as a condition, not a label, and kept out of the excerpt and the child read so it is never used to shame anyone."},
+  {"from": "sg.85.0SCD", "to": "sg.85.76N7", "role": "focus", "lesson": "siree.D95", "why": "Those dyed in Naam are truly colourful through the Guru's sahaj; devotion's colour does not fade (D95.2); completes the contrast and carries the sahaj distinction tested in every stage."}
+ ],
+ "gaps": []
+}

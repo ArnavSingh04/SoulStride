@@ -1,0 +1,33 @@
+{
+  "group": "group.9ML",
+  "read": "Second salok before pauri 9 of Siree Raag ki Vaar, headed Mahalla 3 (Guru Amar Das Ji), Angs 85–86. It follows L3A (pandits reading for Maya and forgetting the Giver) and speaks from within the Guru’s way: whoever serves the True Guru finds peace and the True Name, treasure of virtues; through Gurmat that person recognises their own self, and the light of Raam Naam shines. Practise truth and only truth; greatness rests with the Great One. Soul and body are all His; praise Him and offer prayer. Praising through the True Shabad, one dwells in peace upon peace. Jap, tap and sanjam are within the mind; without Naam, life is cursed. Through Gurmat the Name is received; the self-willed are ruined by attachment. Keep me as it pleases You; Nanak is Your servant. The movement runs from service and self-recognition, through truth lived and greatness returned to the Great One, to discipline located within and the servant’s surrender. Guru Ram Das Ji’s pauri 9 (2NL) follows: all are Yours, all ask of You.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+    "https://www.gurugranthdarpan.net/0085.html",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+    "https://www.gurugranthdarpan.net/0086.html"
+  ],
+  "insights": [
+    {"id": "9ML.1", "insight": "Serving the True Guru and following Gurmat leads to recognising one’s own self (aap pachhaaniaa), and with it Naam shines. Where L3A shows sacred knowledge turned outward for gain, here the Guru’s teaching is turned on oneself first.",
+     "evidence": ["sg.85.1A72", "sg.86.KL2A"],
+     "misunderstanding": "That self-recognition is secular self-discovery without the Guru, or self-punishment and shame.",
+     "change": "A person lets the Guru’s teaching show them their own part, including what they would rather not see, before they look at anyone else’s.",
+     "lesson": "siree.9ML"},
+    {"id": "9ML.2", "insight": "Truth is to be lived and earned (sacho sach kamaavanaa), not only professed or applied to others; greatness rests with the Great One, so there is no personal standing to guard by keeping one’s own lapses out of view.",
+     "evidence": ["sg.86.DSL6"],
+     "misunderstanding": "That practising truth earns personal greatness, or that owning a fault is guaranteed a good outcome.",
+     "change": "A person closes the gap between the standard they hold others to and the one they keep, even when no one would ever know.",
+     "lesson": "siree.9ML"},
+    {"id": "9ML.3", "insight": "Soul and body are His; jap, tap and sanjam belong within the mind; the Name comes through Gurmat; life becomes praise, prayer and the servant’s ‘keep me as You will’.",
+     "evidence": ["sg.86.B0R1", "sg.86.UZY5", "sg.86.43ST", "sg.86.TFXT", "sg.86.XLCV"],
+     "misunderstanding": "That outward discipline is worthless, or that ‘dhrig jeevaas’ is a verdict on people; or that discipline entitles one to police others.",
+     "change": "Disciplines are kept as work on one’s own mind rather than as a score held over others (the young adult keeps her Nitnem and drops the sighs).",
+     "lesson": "siree.9ML"}
+  ],
+  "lines": [
+    {"from": "sg.85.A6HV", "to": "sg.85.A6HV", "role": "heading", "lesson": "siree.9ML", "why": "Heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.85.1A72", "to": "sg.86.DSL6", "role": "focus", "lesson": "siree.9ML", "why": "Serving the Guru, self-recognition through Gurmat and truth practised with greatness left to the Great One (9ML.1, 9ML.2): the core of every stage’s decisions."},
+    {"from": "sg.86.B0R1", "to": "sg.86.XLCV", "role": "support", "lesson": "siree.9ML", "why": "Soul and body His, praise and prayer, disciplines within the mind, the Name through Gurmat and the servant’s prayer (9ML.3). Rendered in every read; ‘within the mind’ carries the young adult story, and ‘dhrig jeevaas’ is explained as a description of a life, never a verdict."}
+  ],
+  "gaps": []
+}

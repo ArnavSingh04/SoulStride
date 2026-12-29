@@ -1,0 +1,40 @@
+{
+  "group": "group.9KH",
+  "read": "Guru Amar Das Ji, the second salok (Mahalla 3) before the tenth pauri of the Siree Raag Vaar, Ang 86, numbered 2. It answers the first salok (group.B6Z), where the pandit reads and calls out loudly and instructs the world without recognising the One within; Guru Ram Das Ji’s pauri (group.MGY) follows. No rahao. Line 1: those who served the True Guru received the Name; understand this by reflecting (boojhahu kar beechaar). Line 2: lasting peace and calm dwell in the mind, and the crying out and clamour (kook pukaar) come to an end; Darpan glosses kook pukaar as kalpana, the mind’s restless imagining, others as wailing and complaint. Line 3: the self eats up its own self (aapai no aap khaae), and the mind becomes pure through reflection on the Guru’s Shabad. Line 4: Nanak, those dyed in the Shabad are liberated, with love and affection for Hari. The movement runs from service to the Name, from the Name to an inner quiet, and names how: the self that keeps the clamour going is consumed as the Shabad is reflected on. Against B6Z the pairing is pointed: the pandit’s loud calling out (kookadaa) is answered by a mind where kook pukaar has ended. Pauri MGY adds that Hari’s service is fruitful, that no one found Hari by stubbornness of mind, and that only the one Hari attaches does that service.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+    "https://www.gurugranthdarpan.net/0086.html"
+  ],
+  "insights": [
+    {
+      "id": "9KH.1",
+      "insight": "Those who serve the True Guru receive the Name, and lasting peace settles in the mind as the crying out and clamour end. The clamour inside, the replayed complaint and the speech to someone absent, does not end by being heard at last or by things going one’s way.",
+      "evidence": ["sg.86.41TP", "sg.86.2Z4X"],
+      "misunderstanding": "That peace means suppressing real grievances, never speaking up, or treating every complaint about injustice as ego.",
+      "change": "A person notices how much of their day is kook pukaar, stops feeding it, and still says once, plainly, what is fair to say.",
+      "lesson": "siree.9KH"
+    },
+    {
+      "id": "9KH.2",
+      "insight": "The mechanism is named: through reflection on the Guru’s Shabad the self eats up its own self and the mind becomes clean. The clamour shrinks as the “me” at its centre does, not by force or self-hatred.",
+      "evidence": ["sg.86.SZL9", "sg.86.41TP"],
+      "misunderstanding": "That ego is removed by self-contempt, or that real loss and ambition are themselves ego to be given up.",
+      "change": "A person lets a line of the Guru’s Word take up the room a grievance was filling, and notices the self that needs to win or to be somebody loosen.",
+      "lesson": "siree.9KH"
+    },
+    {
+      "id": "9KH.3",
+      "insight": "Those dyed in the Shabad are liberated, held in love and affection for Hari: freedom is described as being coloured by the Word in love.",
+      "evidence": ["sg.86.G746"],
+      "misunderstanding": "That liberation is a reward earned by enough quiet or self-control.",
+      "change": "A person sees quiet as the fruit of love for the Word, not an achievement.",
+      "lesson": "siree.9KH"
+    }
+  ],
+  "lines": [
+    {"from": "sg.86.2L8X", "to": "sg.86.2L8X", "role": "heading", "lesson": "siree.9KH", "why": "Heading naming Mahalla 3, Guru Amar Das Ji; the reads place this as the second salok answering B6Z."},
+    {"from": "sg.86.41TP", "to": "sg.86.SZL9", "role": "focus", "lesson": "siree.9KH", "why": "The excerpt: serving the True Guru and receiving the Name, lasting peace and the end of kook pukaar, and the self eating its own self as the mind is made pure through the Shabad (9KH.1, 9KH.2). Every stage’s decisions turn on an inner clamour about being wronged and on the Word taking the room the “me” filled."},
+    {"from": "sg.86.G746", "to": "sg.86.G746", "role": "support", "lesson": "siree.9KH", "why": "Nanak’s closing line: those dyed in the Shabad are free, in love with Hari. The young adult and adult reads cite it so that the quiet is framed as the fruit of love, not technique (9KH.3)."}
+  ],
+  "gaps": []
+}

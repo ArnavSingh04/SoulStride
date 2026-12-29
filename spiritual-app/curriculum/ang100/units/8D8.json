@@ -1,0 +1,41 @@
+{
+  "group": "group.8D8",
+  "read": "First salok before pauri 11 of the Siree Raag Vaar, headed Salok Mahalla 3 (Guru Amar Das Ji), Ang 86; it is read with the second salok A2V and pauri 11 (3WY, Guru Ram Das Ji). Pauri 10 just before says no one has found Hari by stubborn force of mind (manahath). A vaar was a ballad usually sung of warriors, and this salok names its hero: Nanak, that one is the brave warrior (sooraa vareeaam) who has killed the vicious arrogance (dusatt ahankaran) from within. As Gurmukh, praising Naam, that person has made life worthwhile, is free for ever and carries the whole family across. Those who love Naam look beautiful at the True Door. Manmukhs die in ahankaar and spoil even their dying (Darpan: they die in misery and ruin their end). Hukam pervades all; what can the poor creatures (vichaariaa) do? Turning from the self (aapahu; Darpan: leaving self-examination) and attached to duality, they forget the Master. Nanak, without Naam all is pain and peace is forgotten. No rahao; numbered ॥੧॥.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=86",
+    "https://www.gurugranthdarpan.net/0086.html"
+  ],
+  "insights": [
+    {
+      "id": "8D8.1",
+      "insight": "In a ballad form made for battles, Guru Amar Das Ji moves the battlefield inside: the true hero is the one who has killed the arrogance within, and that victory comes as Gurmukh through praise of Naam, not by force of will.",
+      "evidence": ["sg.86.CZRT", "sg.86.L11N"],
+      "misunderstanding": "Backing down, admitting a loss or apologising first is weakness; or, the salok condemns self-defence, protecting others and the saint-soldier ideal.",
+      "change": "In a moment that feels like a contest a person asks which opponent is really in front of them, takes the hit to pride, hears what may be true in a rival’s jab and owns their part first.",
+      "lesson": "siree.8D8"
+    },
+    {
+      "id": "8D8.2",
+      "insight": "Because Hukam pervades all, those who die in ego are called vichaare, poor creatures who have forgotten the Master; the fitting response to someone caught in pride is compassion rather than contempt or a second defeat, and beating one’s own pride does not make one their judge.",
+      "evidence": ["sg.86.ANMM", "sg.86.67E1", "sg.86.W52Q"],
+      "misunderstanding": "Arrogant people deserve to be taken down; or, ‘what can they do?’ excuses their harm; or, a real person can be labelled a manmukh.",
+      "change": "Contempt for a boaster, a rude stranger or a loud neighbour softens into fellow-feeling, without approving what they did and without enjoying their fall.",
+      "lesson": "siree.8D8"
+    },
+    {
+      "id": "8D8.3",
+      "insight": "Those who love Naam shine at the True Door and the Gurmukh carries the family across, while without Naam all is pain and peace is forgotten; the fruit of the inner victory is described in the language of praise, not of trophies.",
+      "evidence": ["sg.86.AANS", "sg.86.51SA", "sg.86.7WYV"],
+      "misunderstanding": "‘Sabh kul nisataariaa’ is a promise about relatives’ fate; or every pain proves a lack of Naam.",
+      "change": "A person looks for peace to Naam and an unclenched pride rather than to winning the last word.",
+      "lesson": "siree.8D8"
+    }
+  ],
+  "lines": [
+    {"from": "sg.86.BNZC", "to": "sg.86.BNZC", "role": "heading", "lesson": "siree.8D8", "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji); every read names him and places the salok before pauri 11."},
+    {"from": "sg.86.CZRT", "to": "sg.86.L11N", "role": "focus", "lesson": "siree.8D8", "why": "The hero who kills the arrogance within, and the Gurmukh who praises Naam and makes life worthwhile (8D8.1). Every stage’s first decision turns on these two lines: thumb war, reply post, kebab queue, apology at dinner."},
+    {"from": "sg.86.AANS", "to": "sg.86.51SA", "role": "support", "lesson": "siree.8D8", "why": "Free for ever, the family carried across, radiant at the True Door (8D8.3). Read in the young and adult reads as the text’s praise of the Gurmukh, not as a promise about relatives."},
+    {"from": "sg.86.ANMM", "to": "sg.86.7WYV", "role": "support", "lesson": "siree.8D8", "why": "Manmukhs die in ego; Hukam pervades, ‘what can the poor ones do?’; forgetting the Master; without Naam all is pain (8D8.2, 8D8.3). Taught in the child, teen and young second decisions (the boaster, the beaten rival, the drunk stranger) and the adult recall (the exposed neighbour); ‘aapahu’ is flagged as one reading."}
+  ],
+  "gaps": []
+}

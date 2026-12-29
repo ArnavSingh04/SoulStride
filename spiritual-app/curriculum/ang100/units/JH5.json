@@ -1,0 +1,40 @@
+{
+  "group": "group.JH5",
+  "read": "Second of three saloks by Guru Amar Das Ji (Mahalla 3) before pauri 14 of the Siree Raag Vaar, between 8ZJ (reflecting on the Shabad) and 8N8 (one who is called a devotee with deceit inside); Guru Ram Das Ji's pauri L10 follows. No rahao. The salok takes up the word bhagautee, which Prof. Sahib Singh (Gurugranth Darpan) glosses as a devotee of Krishna (an avatar of Vishnu) who shows devotion outwardly through dance, and redefines it: that one is a bhagautee who knows the Lord (Bhagvant); who by the Guru's grace recognises their own self; who restrains the running mind and brings it into the one home; who dies while living (jeevat marai) and speaks Hari's Naam. Such a bhagautee is exalted; Nanak, that one merges in the True One. Jeevat marai is read by Darpan as staying detached from maya while living a worldly life, and by SriGranth's English as dying to ego while alive; the lesson keeps both (ego, craving) and never reads it as withdrawal.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+    "https://www.gurugranthdarpan.net/0088.html"
+  ],
+  "insights": [
+    {
+      "id": "JH5.1",
+      "insight": "A devotee is defined not by a name, look or praise but by knowing the Lord and, by the Guru's grace, recognising oneself. Being called devout settles nothing either way.",
+      "evidence": ["sg.88.J8JS", "sg.88.CUPJ"],
+      "misunderstanding": "That being praised or known as devout makes one a devotee; the opposite reflex of branding oneself a fraud; or that the salok condemns outward devotion or Vaishnav devotees.",
+      "change": "A person lets praise and titles pass without leaning on them or arguing with them, and turns to what only they can tend.",
+      "lesson": "siree.JH5"
+    },
+    {
+      "id": "JH5.2",
+      "insight": "The devotee's practice is to keep restraining the running mind and bringing it home to the One. A wandering mind is the ground of the practice, not proof of failure.",
+      "evidence": ["sg.88.3HLH"],
+      "misunderstanding": "That a mind which keeps running off means one is bad at devotion and should stop, or that the cure is to display more effort.",
+      "change": "A person notices where the mind ran, in simran, Rehras, on stage or in worry, and brings it back again without drama.",
+      "lesson": "siree.JH5"
+    },
+    {
+      "id": "JH5.3",
+      "insight": "Jeevat marai: the grasping self (ego, craving for recognition or possessions) dies while life goes on fully, with Hari's Naam on the lips. Such a devotee is exalted and merges in Truth.",
+      "evidence": ["sg.88.1FMA", "sg.88.PCFC", "sg.88.HPPJ"],
+      "misunderstanding": "Reading 'dying while living' as self-harm, ascetic withdrawal, false modesty, or giving up plans, family, work or service.",
+      "change": "A person keeps the flat plan, the langar work and the friendships, and lets the pride or craving inside them loosen.",
+      "lesson": "siree.JH5"
+    }
+  ],
+  "lines": [
+    {"from": "sg.88.UF8R", "to": "sg.88.UF8R", "role": "heading", "lesson": "siree.JH5", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.88.J8JS", "to": "sg.88.1FMA", "role": "focus", "lesson": "siree.JH5", "why": "The redefinition of the devotee (knowing the Lord, self-recognition by grace), the running mind brought home, and dying while living with Naam (JH5.1 to JH5.3). Excerpted together because the redefinition is what sets this salok apart from pauri 13's call to remembrance (DGM)."},
+    {"from": "sg.88.PCFC", "to": "sg.88.HPPJ", "role": "support", "lesson": "siree.JH5", "why": "Such a devotee is exalted and merges in the True One; closes every read (JH5.3)."}
+  ],
+  "gaps": []
+}

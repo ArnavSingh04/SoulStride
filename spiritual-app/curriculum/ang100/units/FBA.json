@@ -1,0 +1,41 @@
+{
+ "group": "group.FBA",
+ "read": "Pauri 8 of the Vaar in Siree Raag, by Guru Ram Das Ji (Mahalla 4), Ang 85, numbered ||8||, no rahao. It follows Guru Amar Das Ji's two saloks (group.EPE: one who does not understand the Hukam weeps much and, with anxiety (dhokha) inside, cannot sleep, while the bride who walks in the Master's Will is honoured; group.D95: do not be fooled by the safflower's bright colour, which lasts a few days). The pauri addresses the Creator: You made the whole world and Yourself arranged its sustenance (rijak). Some eat by trickery and deceit (val chhal), and falsehood and lies pour from their mouths. They do what pleases You; You have set them to that work. To some You have given understanding of Truth, and with it inexhaustible treasures. Those who eat remembering Hari, their eating is fruitful; the heedless (acheta) go about with outstretched hands, never satisfied. The next pauri (group.2NL) turns to everyone asking at the one door.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "FBA.1",
+   "insight": "Sustenance is arranged by the Creator before anyone earns it. Trickery and lies for a living grow from the anxious forgetting of this (the saloks' sleepless anxiety), and they do not end the hunger: the heedless still go with hands held out.",
+   "evidence": ["sg.85.FRHW", "sg.85.51D2", "sg.85.ANB2"],
+   "misunderstanding": "If I don't grab what I need myself, even with a small trick, there won't be enough; or, conversely, that need and poverty are signs of having forgotten God.",
+   "change": "Under pressure to bend the truth for money or advantage, a person notices the anxious 'not enough', tells and takes only what is true, and asks openly for more where that is fair.",
+   "lesson": "siree.FBA"
+  },
+  {
+   "id": "FBA.2",
+   "insight": "Even the deceivers act within the Hukam ('You have set them to that work'), and understanding of Truth is something given, not achieved. This is no excuse for deceit, but it removes the ground for contempt and score-keeping towards those who deceive.",
+   "evidence": ["sg.85.TNRE", "sg.85.ECQ5"],
+   "misunderstanding": "That deceit is justified because God 'set them to it', or that the honest may look down on cheats and wait for Waheguru to punish them.",
+   "change": "Refusing the trick for oneself without a sermon, without muting or exposing the other for one's own standing, and without threatening divine punishment on Waheguru's behalf.",
+   "lesson": "siree.FBA"
+  },
+  {
+   "id": "FBA.3",
+   "insight": "Eating and earning while remembering Hari is what makes them fruitful, whether there is much or little; the inexhaustible treasure is read (with Darpan and others) as understanding of Truth and contentment, not as money promised to the devout. The heedless keep their hand out even when honest and even when paid.",
+   "evidence": ["sg.85.ECQ5", "sg.85.ANB2"],
+   "misunderstanding": "A promise of wealth for the honest or devout, or devotion used as a deal or a tool for getting more.",
+   "change": "Receiving what comes (a parent's envelope, a paid month, a family meal) with thanks and the Giver in mind, instead of reaching straight for the next amount.",
+   "lesson": "siree.FBA"
+  }
+ ],
+ "lines": [
+  {"from": "sg.85.2Q7Y", "to": "sg.85.2Q7Y", "role": "heading", "lesson": "siree.FBA", "why": "'Paurree' heading; the pauri is Guru Ram Das Ji's, after Guru Amar Das Ji's saloks."},
+  {"from": "sg.85.FRHW", "to": "sg.85.51D2", "role": "focus", "lesson": "siree.FBA", "why": "The Creator has arranged sustenance; some eat by trickery and lies (FBA.1). Opening excerpt."},
+  {"from": "sg.85.TNRE", "to": "sg.85.TNRE", "role": "support", "lesson": "siree.FBA", "why": "They act within the Hukam; taught in the teen, young-adult and adult reads as 'one reading: nobody is outside the Hukam, which does not make the trick right' (the child read omits the line) and tested by the contempt and threat rivals (FBA.2). Not excerpted because a lone excerpt invites a fatalistic reading."},
+  {"from": "sg.85.ECQ5", "to": "sg.85.ANB2", "role": "focus", "lesson": "siree.FBA", "why": "Understanding of Truth as the unfailing treasure, and eating in remembrance versus outstretched hands (FBA.2, FBA.3). Second excerpt."}
+ ],
+ "gaps": []
+}

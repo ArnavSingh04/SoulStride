@@ -1,0 +1,34 @@
+{
+  "group": "group.JWV",
+  "read": "First of two saloks by Guru Amar Das Ji (Mahalla 3) before pauri 13 of the Siree Raag Vaar; read with the second salok NRX and Guru Ram Das Ji's pauri DGM. Whoever serves their own True Guru brings their head to account (sir lekhai laae): the human life is made fruitful. Clearing self-conceit (aap) from within, they remain lovingly attuned to the True One. Those who have not served the True Guru let their birth go to waste. Nanak: the One does whatever pleases the One; nothing can be said. No rahao. The salok moves from the measure of a life (service and the self cleared, not achievement) to its real loss, and then closes by placing every verdict with the One. Readings of the close differ: no one has any say over the One's doing (SriGranth's English), or no one can be called good or bad (Prof. Sahib Singh, Gurugranth Darpan).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=87",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+    "https://www.gurugranthdarpan.net/0088.html"
+  ],
+  "insights": [
+    {
+      "id": "JWV.1",
+      "insight": "A life counts (lekhai) by serving the True Guru with self-conceit cleared from within and attention on the True One, not by output, praise, status or being seen.",
+      "evidence": ["sg.88.L87Q", "sg.88.KD72"],
+      "misunderstanding": "That a life counts by what it achieves or shows, or that only visible, logged or praised service counts.",
+      "change": "A person asks whether they are serving with the self set aside, and stops letting a chart, a star, a title or an audience decide what counts.",
+      "lesson": "siree.JWV"
+    },
+    {
+      "id": "JWV.2",
+      "insight": "The salok takes the loss of a life seriously (line 3) but ends by keeping the verdict with the One: nothing can be said. The question is one I put to my own life, never a label for someone else's.",
+      "evidence": ["sg.88.UW56", "sg.88.ELG4"],
+      "misunderstanding": "That line 3 licenses calling another person's life wasted, or the opposite comfort that no life can be wasted and the question does not matter.",
+      "change": "A person declines to pronounce on a friend's, son's, stranger's or mentor's life, without dropping their own service or denying that the question is real.",
+      "lesson": "siree.JWV"
+    }
+  ],
+  "lines": [
+    {"from": "sg.87.0L91", "to": "sg.87.0L91", "role": "heading", "lesson": "siree.JWV", "why": "Salok heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.88.L87Q", "to": "sg.88.KD72", "role": "focus", "lesson": "siree.JWV", "why": "Serving the True Guru makes life count; self-conceit cleared, attuned to the True One (JWV.1). First excerpt."},
+    {"from": "sg.88.UW56", "to": "sg.88.UW56", "role": "support", "lesson": "siree.JWV", "why": "The line about a wasted birth is taught in every read and drives each story's temptation to pass a verdict; kept out of the excerpt so it is never shown alone as a label (JWV.2)."},
+    {"from": "sg.88.ELG4", "to": "sg.88.ELG4", "role": "focus", "lesson": "siree.JWV", "why": "Nanak: the One does as pleases the One; nothing can be said. Second excerpt, the turn that keeps the verdict with the One (JWV.2)."}
+  ],
+  "gaps": []
+}

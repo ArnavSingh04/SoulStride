@@ -1,0 +1,41 @@
+{
+  "group": "group.NRX",
+  "read": "Second of two saloks by Guru Amar Das Ji (Mahalla 3) before pauri 13 of the Siree Raag Vaar; read with JWV (serving the True Guru makes a life count) and Guru Ram Das Ji's pauri DGM (repeat Hari's Naam, my mind). A mind hemmed in by vices does vicious deeds; the ignorant worship in love of duality and meet punishment in the Court. Worship the Divine within (aatam deo), the Light of the soul; without the True Guru understanding is not obtained. Chanting, austerity and self-discipline are the True Guru's Will (bhaana); it comes into one's hands by grace (karamee palai paae). Nanak: service is carried out through surat, attention fixed there; whatever pleases Hari is accepted (thaae paae). No rahao. The salok moves from a corrupted mind and misdirected worship, inward to the Divine within, to the relocation of every discipline into the Will accepted, and ends on attentive service and Hari's acceptance. Readings of line 4 differ slightly: the Will accepted is itself jap, tap and sanjam, or these are found through accepting it (SriGranth's English: 'found by surrendering to the True Guru's Will').",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+    "https://www.gurugranthdarpan.net/0088.html"
+  ],
+  "insights": [
+    {
+      "id": "NRX.1",
+      "insight": "Chanting, austerity and self-discipline are relocated into accepting the True Guru's Will: not a regime I design or a hardship I set myself, and even that acceptance comes by grace.",
+      "evidence": ["sg.88.TQG7"],
+      "misunderstanding": "That real discipline is the hardest practice I choose, or that accepting the Will means passivity, swallowing hurt or obeying whoever is in charge.",
+      "change": "A person sets down a self-chosen test (never stopping, kitchen on crutches, a stage of their own, caring for a parent alone) and accepts what has come, saying honestly what hurts.",
+      "lesson": "siree.NRX"
+    },
+    {
+      "id": "NRX.2",
+      "insight": "Service is carried out through surat, attention held on the Will; what is accepted is what pleases Hari, not what looks impressive or what I would have chosen.",
+      "evidence": ["sg.88.8WNX"],
+      "misunderstanding": "That service counts however distracted I am, or is measured by volume, visibility or how devotional it looks.",
+      "change": "A person gives the shoe tokens, a sister's reading, a doorway, a child's finger on the reed and a father's slow breakfast their whole attention.",
+      "lesson": "siree.NRX"
+    },
+    {
+      "id": "NRX.3",
+      "insight": "A mind hemmed in by vice acts it out, and worship split by duality misses the One; the turn is inward to the Divine within, understood through the True Guru.",
+      "evidence": ["sg.88.XTRC", "sg.88.EYRL", "sg.88.N8U4"],
+      "misunderstanding": "Fear of punishment in the Court as the motive for practice.",
+      "change": "Worship is turned within through the Guru; the Court image is taught as the salok's picture of misdirected worship, never as a threat.",
+      "lesson": "siree.NRX"
+    }
+  ],
+  "lines": [
+    {"from": "sg.88.24RN", "to": "sg.88.24RN", "role": "heading", "lesson": "siree.NRX", "why": "Heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.88.XTRC", "to": "sg.88.EYRL", "role": "context", "lesson": "siree.NRX", "why": "The vice-hemmed mind and worship in duality set the scene for the turn; every read names them, the Court image as the salok's picture rather than a threat (NRX.3)."},
+    {"from": "sg.88.N8U4", "to": "sg.88.N8U4", "role": "support", "lesson": "siree.NRX", "why": "Worship the Divine within; without the True Guru no understanding. Taught in each read as the hinge from outward worship to the Will (NRX.3)."},
+    {"from": "sg.88.TQG7", "to": "sg.88.8WNX", "role": "focus", "lesson": "siree.NRX", "why": "Jap, tap and sanjam as the True Guru's Will received by grace; service through surat, accepted as it pleases Hari (NRX.1, NRX.2). The excerpt."}
+  ],
+  "gaps": []
+}

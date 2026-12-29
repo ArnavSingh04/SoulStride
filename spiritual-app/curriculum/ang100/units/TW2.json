@@ -1,0 +1,60 @@
+{
+ "group": "group.TW2",
+ "read": "Second salok before pauri 7 of the Siree Raag Vaar on Ang 85, headed Mahalla 1 (Guru Nanak Dev Ji). It follows Guru Amar Das Ji's salok on lives worn out by 'I, I' (WJ0) and precedes Guru Ram Das Ji's pauri of the water, fish and net (7Y9). Spoken in the feminine first-person plural of the soul-brides, Guru Nanak counts himself in: we are good in talk and bad in conduct; impure and black in mind, white outside. We imitate (reesaa: also read as envy, or a longing to equal) those who stand at the Door serving. They are dyed in love for their Husband and enjoy that delight. Though they have strength they live as if without strength, without pride. Nanak: life becomes fruitful if we join their company. No rahao; the salok ends on the company of such people.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=85",
+  "https://www.gurugranthdarpan.net/0085.html"
+ ],
+ "insights": [
+  {
+   "id": "TW2.1",
+   "insight": "Guru Nanak Dev Ji includes himself in 'we': fine talk, poor conduct, a whitewashed outside over a stained inside. Honest self-recognition, not accusation and not despair, is where the salok starts.",
+   "evidence": [
+    "sg.85.TDE9",
+    "sg.85.N60E"
+   ],
+   "misunderstanding": "Using the lines to accuse others of hypocrisy, or concluding that one is a fraud who should step back from good company or service.",
+   "change": "A person names their own gap between talk and conduct plainly and acts on it, without blaming others or giving up.",
+   "lesson": "siree.TW2"
+  },
+  {
+   "id": "TW2.2",
+   "insight": "Copying the outside of those who serve at the Door is not the same as their life, which is dyed in love for the Husband; its mark is strength held as if it were no strength, without pride.",
+   "evidence": [
+    "sg.85.S6S6",
+    "sg.85.5KC0",
+    "sg.85.Y4WU"
+   ],
+   "misunderstanding": "That humility means having no ability, never using it, or hiding it; or that copying the look and words of good people makes one like them.",
+   "change": "A person who holds more strength, skill, rank or property than someone else puts it beside them rather than over them.",
+   "lesson": "siree.TW2"
+  },
+  {
+   "id": "TW2.3",
+   "insight": "Life becomes fruitful in the company of such people: the salok's way towards their quality is to be near them, not to imitate them from a distance.",
+   "evidence": [
+    "sg.85.MVQH"
+   ],
+   "misunderstanding": "That one must first become spotless before joining good company, or that company alone works without any change.",
+   "change": "A person seeks out and stays near people whose strength is gentle, as a learner.",
+   "lesson": "siree.TW2"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.85.YSB8",
+   "to": "sg.85.YSB8",
+   "role": "heading",
+   "lesson": "siree.TW2",
+   "why": "Mahalla 1 heading naming Guru Nanak Dev Ji as author of this salok within the Vaar."
+  },
+  {
+   "from": "sg.85.TDE9",
+   "to": "sg.85.MVQH",
+   "role": "focus",
+   "lesson": "siree.TW2",
+   "why": "The whole six-line salok is the excerpt: the 'we' confession (TW2.1) is tested directly in the child, young and adult stories and cannot be separated from the contrast with those at the Door, their strength held humbly (TW2.2) and the company that makes life fruitful (TW2.3)."
+  }
+ ],
+ "gaps": []
+}
