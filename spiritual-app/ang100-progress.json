@@ -117,8 +117,8 @@
       "siree.14"
     ],
     "integrated": [],
-    "firstUnresolved": "sg.81.CNCG",
-    "lastCompleteAng": 80,
+    "firstUnresolved": null,
+    "lastCompleteAng": 101,
     "calibration": {
       "japji.33": "pass (second blind solve 36/36)",
       "siree.44": "pass (36/36)",
@@ -220,12 +220,11 @@
         "note": "cut off once by spend limit; partials moved aside, resumed"
       },
       "N8": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_d49531c3-a1a",
+        "commit": "5ddc8dd",
         "angs": "97-101",
-        "lessons": 12,
-        "jobs": 12,
-        "note": "final batch, ends maajh.8Q6 (group.8Q6)"
+        "lessons": 12
       }
     },
     "drafts": {
@@ -234,45 +233,44 @@
       "commit": "a0041c2"
     },
     "edition": {
-      "next": "2.12.0",
-      "previous": "2.11.0",
+      "next": "2.13.0",
+      "previous": "2.12.0",
       "published": [
         "2.10.0 813e8acb…",
-        "2.11.0 7f2b5554…"
-      ],
-      "chaining": "441d316, generalised d94b678"
+        "2.11.0 7f2b5554…",
+        "2.12.0 5de78766… (complete)"
+      ]
     },
     "remaining": {
-      "jobs": 12,
-      "lessons": 12,
-      "rewriteJobs": 0,
-      "newJobs": 12,
-      "compute": "py scripts/workflows/jobs.py <lessons worktree> --pending",
-      "afterN7": "12 Maajh jobs, Angs 97-101, ending group.8Q6"
+      "jobs": 0,
+      "lessons": 0
     },
     "lessonCount": {
-      "newOrRewritten": 232,
-      "revised": 21
+      "newOrRewritten": 244,
+      "revised": 21,
+      "totalLessons": 301
     },
     "stagedEdition": {
-      "version": "2.11.0",
-      "digest": "7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d",
-      "lessons": 211,
+      "version": "2.12.0",
+      "digest": "5de78766a83ffc8cd607aec8074526a80b97f59bac1f15a87db6fb33865745c4",
+      "lessons": 301,
+      "variants": 3612,
+      "questions": 11148,
       "archived": 0,
-      "occurrences": 3252,
-      "through": "sg.81.6CAU",
-      "next": "sg.81.CNCG",
+      "occurrences": 4040,
+      "through": "sg.101.HQW4",
+      "next": "sg.101.V15C",
       "activated": true,
-      "objects": 553,
-      "previous": "2.10.0",
-      "contentCommit": "41354e4",
-      "ledger": "d94b678",
-      "rollback": "SS_COURSE_BUILD=next SS_COURSE=verified tsx course-admin.ts activate 813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf 2.10.0 2.11.0"
+      "objects": 733,
+      "previous": "2.11.0",
+      "contentCommit": "296d7f6",
+      "ledger": "9b4b4e6",
+      "rollback": "SS_COURSE_BUILD=next SS_COURSE=verified tsx course-admin.ts activate 7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d 2.11.0 2.12.0"
     }
   },
   "workstreams": {
     "course": "merged df95406",
-    "lessons": "batches N2/R2 running",
+    "lessons": "complete: all 237 units, 2.12.0 active on staging",
     "live": "merged 4e12664",
     "access": "merged 1366f4a; 005 applied on staging",
     "guide": "merged f6d9d5a (v3 inert until index switch; 006 not applied)",
@@ -281,8 +279,8 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "N7 committed 107a7d5; N8 (final) launched",
-  "next": "After N8: commit; cut Teaching 2.12.0 (full Ang 100 coverage) per RELEASE.md; build 124 when RAM allows; final report.",
+  "lastSuccessfulCommand": "Teaching 2.12.0 activated and verified on staging; ledger 9b4b4e6",
+  "next": "Build APK 124 when RAM >= ~8 GB; installer gate with SS_HOSTED_EDITION=5de78766…; upgrade test on SSUpgrade120; private installer; final report.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -310,7 +308,7 @@
       "alias": 38,
       "previous": 37,
       "guideIndex": "3143ee3d… (rollback 64d2c715…)",
-      "teaching": "2.11.0 (fallback 2.10.0)",
+      "teaching": "2.12.0 (fallback 2.11.0)",
       "migrations": [
         "005-access",
         "006-guide-readings"
