@@ -1,0 +1,50 @@
+{
+  "group": "group.8Q6",
+  "read": "Guru Arjan Dev Ji, Raag Maajh, a four-stanza chaupada with no rahao, numbered 4|15|22. It begins at the foot of Ang 100 (heading and stanza 1, sg.100.9UR4 to sg.100.GVNQ) and is completed on Ang 101 (stanzas 2–4, sg.101.65FW to sg.101.HQW4). It follows W9Z, where the saints set the Guru on Hari’s path and made Hari familiar (“Hari is mine and I am Hari’s servant”), and precedes AF5, on the countless joys of the one who clings to the Guru’s feet. Stanza 1: amrit Naam is ever pure; Hari gives peace and dispels pain; having tasted and looked over all other flavours, the Guru tells the mind that Hari’s ras is sweeter than all. Stanza 2: whoever drinks it is satisfied; whoever obtains the ras of Naam becomes amar (Gurugranth Darpan: free of spiritual death; the line notes say the same); the treasure of Naam is obtained by the one in whose mind the Guru’s Shabad dwells. Stanza 3: whoever obtains Hari’s ras is fully satisfied; whoever tastes Hari’s flavour does not waver; the one with destiny written on the forehead obtains Hari’s Naam. Stanza 4: Hari came into the hands of the One, and very many benefit; clinging to that One, many are freed; the treasure of Naam is obtained as Gurmukh (Darpan: by taking the Guru’s shelter); says Nanak, rare are those who have seen it. Gurugranth Darpan and the SriGranth translation both identify the One as the Guru. The movement runs from personal testimony of comparison, through satisfaction and steadiness, to the Guru as the one through whom the treasure reaches many.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=101",
+    "https://www.gurugranthdarpan.net/0100.html",
+    "https://www.gurugranthdarpan.net/0101.html"
+  ],
+  "insights": [
+    {
+      "id": "8Q6.1",
+      "insight": "Having tasted every other flavour, the Guru finds Hari’s ras the sweetest; it satisfies and steadies, so that the one who tastes it does not waver. Satisfaction ends the hunt for “one more”; it is not a better next taste, and it does not come from despising other enjoyments.",
+      "evidence": ["sg.100.9YNQ", "sg.100.8GNC", "sg.100.GVNQ", "sg.101.65FW", "sg.101.NS7V", "sg.101.A04Q"],
+      "misunderstanding": "That the next new thing, or one more of it, will finally be enough; or, overcorrecting, that the shabad condemns all other enjoyments, or that one taste makes a person permanently unshakeable.",
+      "change": "A person who keeps sampling notices the “one more” pull, returns to what has actually satisfied (Hari’s praise in Gurbani and sangat) and keeps enjoying ordinary things without asking them to fill what they cannot.",
+      "lesson": "maajh.8Q6"
+    },
+    {
+      "id": "8Q6.2",
+      "insight": "Hari came into the hands of the One, the Guru, and through that One very many benefit and are freed; the treasure is obtained where the Guru’s Shabad dwells in the mind. What has satisfied me is therefore neither mine to guard nor mine to be the source of.",
+      "evidence": ["sg.101.38SC", "sg.101.2LWN", "sg.101.NFUE", "sg.101.HQW4"],
+      "misunderstanding": "Keeping the sweetness private, or making oneself (or any living person) the “one” others must come through; or reading “many are freed” as automatic or as a promised outcome of paath.",
+      "change": "When someone asks, a person brings them to where it came from (the Guru’s bani, the sangat) rather than to their own recipe, status or advice, and admits they are still learning.",
+      "lesson": "maajh.8Q6"
+    },
+    {
+      "id": "8Q6.3",
+      "insight": "Naam makes one amar, beyond spiritual death, and is received by grace (the forehead line) and through the Guru’s Shabad; those who see it are rare.",
+      "evidence": ["sg.101.F0MZ", "sg.101.5JQD", "sg.101.HQW4"],
+      "misunderstanding": "Literal physical immortality, or fatalism and exclusion about who is fortunate.",
+      "change": "Mortality loses some of its terror; humility about one’s own seeing.",
+      "lesson": null
+    }
+  ],
+  "lines": [
+    {"from": "sg.100.9UR4", "to": "sg.100.9UR4", "role": "heading", "lesson": "maajh.8Q6", "why": "Maajh Mahalla 5 heading on Ang 100 naming Guru Arjan Dev Ji; named in every read."},
+    {"from": "sg.100.9YNQ", "to": "sg.100.GVNQ", "role": "focus", "lesson": "maajh.8Q6", "why": "Stanza 1: pure amrit Naam, Hari the giver of peace, and the testimony of comparison (all other flavours tasted, Hari’s the sweetest); opens the reader and carries 8Q6.1 in every stage."},
+    {"from": "sg.101.65FW", "to": "sg.101.38SC", "role": "support", "lesson": "maajh.8Q6", "why": "Stanza 2: whoever drinks is satisfied; amar glossed in young and adult reads as freedom from spiritual death; the Guru’s Shabad dwelling in the mind (8Q6.2) is paraphrased in teen, young and adult reads."},
+    {"from": "sg.101.NS7V", "to": "sg.101.A04Q", "role": "focus", "lesson": "maajh.8Q6", "why": "Satisfied and unwavering once Hari is tasted: the “enough” and “doesn’t wobble” that every stage’s decisions turn on (8Q6.1)."},
+    {"from": "sg.101.5JQD", "to": "sg.101.5JQD", "role": "support", "lesson": "maajh.8Q6", "why": "The forehead line is read in the adult stage as grace, not a verdict on who is shut out; not taught as a separate insight (see gap 8Q6.3)."},
+    {"from": "sg.101.2LWN", "to": "sg.101.HQW4", "role": "focus", "lesson": "maajh.8Q6", "why": "Stanza 4: Hari came into the One’s hands and many benefit and are freed; the treasure through the Guru, seen by few (8Q6.2). Grounds the sharing decisions (Mira, PSHE, Diya, Tejinder) and the rivals that hoard it or make oneself the source; closes the shabad at sg.101.HQW4."}
+  ],
+  "gaps": [
+    {
+      "insight": "8Q6.3",
+      "reason": "“Amar hovai” and “masatak bhaag” are glossed in the young and adult reads (one reading: freedom from spiritual death; grace, not exclusion) but are not the subject of any decision. A separate lesson on spiritual immortality or destiny would need scholarly framing to avoid literal or fatalistic readings."
+    }
+  ]
+}

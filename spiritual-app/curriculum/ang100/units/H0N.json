@@ -1,0 +1,43 @@
+{
+ "group": "group.H0N",
+ "read": "Guru Arjan Dev Ji, Maajh, a four-stanza chaupada with no rahao (numbered 4, 8, 15), moving from need to release. Stanza 1: pain comes when the One is forgotten; hunger takes hold and a person runs about in many directions; remembering the Naam there is lasting ease, for the one to whom the Lord, kind to the humble, gives it. Stanza 2: my True Guru is all-powerful; holding Him in the heart, all pain lifted; anxiety (named a sickness) and the ache of haumai went, and He Himself cherishes me. Stanza 3, addressed to the Lord: like a child I ask for everything; giving and giving, nothing runs short (prabh rangaa: one reading, the Lord's gifts or goods, which never run short; another takes it as a name for the Lord, beautiful and full of delight); falling at the feet again and again I plead with the merciful Gopal. Stanza 4: I am a sacrifice to the perfect True Guru who cut all my bonds; giving Naam in the heart He made it pure; Nanak is steeped in the delight of love. It follows NA5 (everything moves in the Will) and precedes PM9 (remembering the Beloved in pain and in joy).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+  "https://www.gurugranthdarpan.net/0099.html"
+ ],
+ "insights": [
+  {
+   "id": "H0N.1",
+   "insight": "Forgetting the One shows itself as pain and a hunger that sends a person running in many directions after fixes; remembrance brings ease, and is itself received as a gift.",
+   "evidence": ["sg.98.4N5T", "sg.98.9Y7U", "sg.98.M6YH"],
+   "misunderstanding": "That every hardship is caused by a person's forgetting, or that remembrance removes all difficulty on demand.",
+   "change": "A person reads their own frantic chasing (dodges, apps, agents, extra methods) as a sign of a deeper hunger and stops to name it.",
+   "lesson": "maajh.H0N"
+  },
+  {
+   "id": "H0N.2",
+   "insight": "Like a child, one may bring every need openly and again and again to a Giver whose giving does not run short, without shame and without bargaining for a set answer.",
+   "evidence": ["sg.99.8WR8", "sg.99.41C2", "sg.99.B855"],
+   "misunderstanding": "That asking is greedy, ungrateful or too small to bother the Lord with; or, the reverse, that asking enough or perfectly guarantees the outcome asked for.",
+   "change": "A person brings a hidden need into the open, in prayer and where fitting to people who can help, and keeps asking after a partial answer.",
+   "lesson": "maajh.H0N"
+  },
+  {
+   "id": "H0N.3",
+   "insight": "Holding the all-powerful Guru in the heart lifts anxiety and the ache of haumai, cuts bonds and makes the heart pure with Naam; in the lesson's application, the self-sufficient 'I'm fine' can be part of that ache.",
+   "evidence": ["sg.98.13YS", "sg.99.QSUN", "sg.99.M4RD", "sg.99.HZQM", "sg.99.TYNV", "sg.99.MYVH"],
+   "misunderstanding": "Reading 'chintaa rog gaee' as a medical promise, or treating anxiety as a spiritual failure.",
+   "change": "Anxiety and pride are brought to the Guru rather than carried alone behind a cover story.",
+   "lesson": "maajh.H0N"
+  }
+ ],
+ "lines": [
+  {"from": "sg.98.NY0K", "to": "sg.98.NY0K", "role": "heading", "lesson": "maajh.H0N", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.98.4N5T", "to": "sg.98.M6YH", "role": "focus", "lesson": "maajh.H0N", "why": "Stanza 1, second excerpt: forgetting brings pain and a running hunger; Naam's ease is a gift (H0N.1). It supplies the dodges, chasing and agents in every stage."},
+  {"from": "sg.98.13YS", "to": "sg.99.M4RD", "role": "support", "lesson": "maajh.H0N", "why": "Stanza 2: holding the all-powerful Guru in the heart lifts anxiety and the ache of haumai (H0N.3); read in every stage as testimony, not a cure."},
+  {"from": "sg.99.8WR8", "to": "sg.99.B855", "role": "focus", "lesson": "maajh.H0N", "why": "Stanza 3, opening excerpt: 'like a child I ask for everything', the giving never runs short, pleading again and again (H0N.2). The centre of every decision."},
+  {"from": "sg.99.HZQM", "to": "sg.99.MYVH", "role": "support", "lesson": "maajh.H0N", "why": "Stanza 4: sacrifice to the Guru who cut every bond; Naam purifies the heart (H0N.3). Closes each read as gratitude, not as a reward for asking."}
+ ],
+ "gaps": []
+}

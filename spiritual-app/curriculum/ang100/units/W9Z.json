@@ -1,0 +1,41 @@
+{
+ "group": "group.W9Z",
+ "read": "Guru Arjan Dev Ji, Maajh Mahalla 5, Ang 100: a four-stanza chaupada with no rahao, numbered 4/14/21. It follows the shabad that ends with lasting peace in the company of the saints who know the Lord, and precedes 8Q6, where Naam is tasted as sweeter than every other flavour. Stanza 1: You are the ocean and we are Your fish; Your Naam is the raindrop and we are the thirsty chaatrik; our hope and thirst are for You and the mind is absorbed in You. Stanza 2: as a baby is satisfied drinking milk, as the poor are happy seeing wealth, as the thirsty are cooled by water, so this mind is drenched in Hari (Darpan reads the mind as longing to be so drenched). Stanza 3: as a lamp lights the dark, as a wife's hope is fulfilled as she holds her husband in mind, as there is bliss in meeting the beloved, so the mind is dyed in Hari's love. Stanza 4 says how it came about: the saints set me on Hari's path; the kind holy one (Darpan: the merciful Guru) made me accustomed (gijhaaeaa) to Hari's company; Hari is mine and we are Hari's servants; Nanak, the Guru gave the true Shabad. The movement is from images of natural need met to the admission that this closeness was brought about through others and given, and ends in mutual belonging.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+  "https://www.gurugranthdarpan.net/0100.html"
+ ],
+ "insights": [
+  {
+   "id": "W9Z.1",
+   "insight": "The bond with Hari is pictured as natural and necessary: fish and ocean, chaatrik and raindrop, baby and milk, thirst and water, lamp and darkness, longing met in reunion. The pull towards Naam is a real thirst that is satisfied, not a stray habit or a mood.",
+   "evidence": ["sg.100.1NFA", "sg.100.JTDA", "sg.100.KW69", "sg.100.WDCY", "sg.100.2TL8", "sg.100.90MB", "sg.100.NDTJ", "sg.100.ZLN7", "sg.100.WZ1K"],
+   "misunderstanding": "Reading the images as a test of how intensely one must already feel, so that anyone who does not feel like a fish in water concludes it is not for them; or reading the wife and husband as a model of marriage roles.",
+   "change": "A person treats the pull they notice towards Gurbani (missing it on holiday, humming it unprompted) as thirst worth answering rather than dismissing it as body clock, routine or mood.",
+   "lesson": "maajh.W9Z"
+  },
+  {
+   "id": "W9Z.2",
+   "insight": "The speaker credits the saints with setting them on the path and the kind holy one with making Hari's company familiar (gijhaaeaa): closeness grows by being brought along again and again, not by temperament or solitary willpower.",
+   "evidence": ["sg.100.V0SG", "sg.100.5Z7D"],
+   "misunderstanding": "That intimacy with the Lord is only for the naturally devout, must arrive all at once, or must be forced alone by discipline; or that one must be fluent before joining the company.",
+   "change": "A person keeps returning to company where Gurbani is lived, accepts being shown the place, offers that same company to others, and says honestly who got them used to it.",
+   "lesson": "maajh.W9Z"
+  },
+  {
+   "id": "W9Z.3",
+   "insight": "The end point is mutual belonging, 'Hari is mine and we are Hari's servants', and the gift is the Guru's true Shabad. What one was brought into through others becomes one's own; it does not belong to the person who brought you, nor does it leave with them.",
+   "evidence": ["sg.100.F6MZ", "sg.100.5Z7D"],
+   "misunderstanding": "That what one picked up from a parent, friend or neighbour remains theirs, so it lapses when they are absent or move away.",
+   "change": "When the person who brought them is absent, a person keeps the practice as their own and stays connected rather than letting it go or tying it to that person.",
+   "lesson": "maajh.W9Z"
+  }
+ ],
+ "lines": [
+  {"from": "sg.100.QJAB", "to": "sg.100.QJAB", "role": "heading", "lesson": "maajh.W9Z", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji; every read names the Guru and the raag."},
+  {"from": "sg.100.1NFA", "to": "sg.100.KW69", "role": "focus", "lesson": "maajh.W9Z", "why": "Stanza 1 opens the excerpt: ocean and fish, raindrop and chaatrik, hope and thirst for You (W9Z.1); every read renders it and the holiday, lamppost and Tuesday decisions answer the thirst it names."},
+  {"from": "sg.100.WDCY", "to": "sg.100.WZ1K", "role": "support", "lesson": "maajh.W9Z", "why": "Stanzas 2-3: baby and milk, the poor and wealth, the thirsty and water, lamp in the dark, a wife's hope fulfilled, joy of reunion (W9Z.1); rendered in every read as further images of need met, with the adult read stating the wife image is not a lesson on marriage roles."},
+  {"from": "sg.100.V0SG", "to": "sg.100.F6MZ", "role": "focus", "lesson": "maajh.W9Z", "why": "Stanza 4: the saints set me on the path, the kind holy one made Hari's company familiar, Hari is mine and I am Hari's, the Guru gave the Shabad (W9Z.2, W9Z.3); the centre of every stage's decisions about being brought along, crediting the helper, and keeping what was given."}
+ ],
+ "gaps": []
+}

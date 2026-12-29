@@ -1,0 +1,41 @@
+{
+ "group": "group.6YU",
+ "read": "Guru Arjan Dev Ji, Raag Maajh, Ang 100 (Mahalla 5, 4/12/19): a prayer in four numbered verses with no rahao, set between the shabad that asks for the dust of the saints and ends with it touching his face (AP1) and the shabad of the saints in whom the Lord delights (FJC). Verse 1 asks: Great Giver, let me not forget You; by grace keep me dyed in love in the company of devotees, that I meditate on You day and night; give me this gift. Verse 2 turns to wonder: into blind clay You placed awareness (surat); You gave everything, and good places to dwell; joy, play, wonders and spectacles unfold as it pleases You. Verse 3 names ordinary comforts as gifts of the One whose giving we live on: thirty-six kinds of delicious food, a comfortable bed, a cool breeze, delight and play in ease. Darpan reads this verse as the ground of the request: the One whose gifts we take should never be forgotten. Verse 4 returns to asking, now for an inward gift: give me that wisdom (budh) by which I never forget You, that understanding (mat) by which I meditate on You; with every breath I would sing Your virtues; Nanak's support is the Guru's feet. The movement is ask, count the gifts with delight, then ask again, not for more gifts but for the mind that remembers the Giver.",
+ "references": [
+  "https://www.gurugranthdarpan.net/0100.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100"
+ ],
+ "insights": [
+  {
+   "id": "6YU.1",
+   "insight": "Having counted the gifts with evident delight (food, a soft bed, a cool breeze, easy play), the prayer asks neither for more of them nor for release from them, but for the budh and mat never to forget the Giver.",
+   "evidence": ["sg.100.BESU", "sg.100.6GS2", "sg.100.EQJD", "sg.100.068W", "sg.100.LSLW", "sg.100.Z3UA"],
+   "misunderstanding": "That prayer is only for what is still lacking, so once a need is met the Giver can be forgotten; or, in reverse, that comfort is shameful and must be given up.",
+   "change": "A person notices gifts that came without asking, enjoys them without guilt, and adds to prayer a request for the mind that remembers.",
+   "lesson": "maajh.6YU"
+  },
+  {
+   "id": "6YU.2",
+   "insight": "Awareness itself is a gift placed in 'blind clay'; seeing, feeling and knowing are among the wonders that unfold as it pleases the One.",
+   "evidence": ["sg.100.CLD0", "sg.100.HDYR", "sg.100.LTZM"],
+   "misunderstanding": "Despising the body as mere clay, or treating restored sight or movement as ordinary once it is back.",
+   "change": "Ordinary perception (seeing leaves through new glasses, running on a healed leg, feeling a breeze) becomes an occasion for wonder and thanks.",
+   "lesson": "maajh.6YU"
+  },
+  {
+   "id": "6YU.3",
+   "insight": "Remembrance day and night is itself a daan to ask for, received by grace in the company of devotees and with the Guru's support, not only produced by willpower or postponed until life is calmer.",
+   "evidence": ["sg.100.Q4S3", "sg.100.FX8X", "sg.100.5RPB", "sg.100.Z3UA"],
+   "misunderstanding": "That remembering is a task I complete alone (more alarms, a penance of solitary reading) or something to return to once things settle down.",
+   "change": "A person asks for remembrance and seeks company that nourishes it, while keeping helpful disciplines.",
+   "lesson": "maajh.6YU"
+  }
+ ],
+ "lines": [
+  {"from": "sg.100.L1TS", "to": "sg.100.L1TS", "role": "heading", "lesson": "maajh.6YU", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.100.Q4S3", "to": "sg.100.5RPB", "role": "focus", "lesson": "maajh.6YU", "why": "Second excerpt: 'let me not forget You, great Giver', asked by grace in devotees' company as a gift (daan); carries the young adult's reminder and sangat decisions (6YU.3)."},
+  {"from": "sg.100.CLD0", "to": "sg.100.LTZM", "role": "support", "lesson": "maajh.6YU", "why": "Awareness in blind clay, everything given, joy and wonders as You will; taught in the reads and in the glasses and relay recalls about restored sight and movement (6YU.2)."},
+  {"from": "sg.100.BESU", "to": "sg.100.Z3UA", "role": "focus", "lesson": "maajh.6YU", "why": "First excerpt: the catalogue of comforts as gifts, then the request for the budh and mat never to forget and to sing with every breath, Nanak resting on the Guru's feet (6YU.1)."}
+ ],
+ "gaps": []
+}
