@@ -279,8 +279,8 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "Release branch claude/ang100-release-125 rebuilds 2.12.0 byte for byte; preview 125 building",
-  "next": "Build APK 124 when RAM >= ~8 GB; installer gate with SS_HOSTED_EDITION=5de78766…; upgrade test on SSUpgrade120; private installer; final report.",
+  "lastSuccessfulCommand": "Preview 125 gated, upgrade-tested and privately published",
+  "next": "Owner: install 125; CloudFormation drift; Transcribe SCP; licensed clips; old worktrees.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
@@ -304,9 +304,13 @@
       "nextBuild": ">=126",
       "build124": "built 26 Dec 21:22 from a0c40e4 (QA fixes), passed build-script gates; not installer-gate compatible with hosted 2.12.0",
       "build125": {
-        "status": "building",
+        "status": "published privately",
         "source": "9d07d62 on claude/ang100-release-125",
-        "reason": "APK source must rebuild the hosted 2.12.0 for the installer gate"
+        "sha256": "4ef0b6c64fd51c9bc3a029f03fa89f16e6c7729567049efa59a20b2c1fc41697",
+        "bytes": 64458412,
+        "gate": "passed (hosted 2.12.0, API 38)",
+        "upgrade": "121(120-seeded)->125 on SSUpgrade120 passed",
+        "handoff": "%LOCALAPPDATA%/SoulStride/Install-SoulStride-125.html, expires 2027-01-06"
       }
     },
     "staging": {
