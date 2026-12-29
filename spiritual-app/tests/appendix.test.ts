@@ -69,7 +69,9 @@ test('successor, release: orders 1–4,040, no deferred lesson and a shippable d
   const missing=new Map(c.decisions);
   missing.delete('group.0T7');
   a.throws(()=>check.successor(data,{release:true,maps:missing,distribution:false}),/group.0T7 no map/);
-  a.throws(()=>check.successor(successor(compileNext()),{release:true,maps,distribution:false}),/orders 1–4,040/);
+  // An edition that stops short of order 4,040 (here, without the closing shabad) is not a release.
+  const short=loadLessons().lessons.filter(u=>!u.origins.includes('maajh.8Q6'));
+  a.throws(()=>check.successor(successor(compileNext({lessons:short})),{release:true,maps,distribution:false}),/orders 1–4,040/);
   // An edition that drops a 2.10.0 story's first excerpt breaks the chain.
   const stored=check.storedEditions(),story=stored[0].manifest.catalog.find(e=>!e.focus.archived&&e.strand==='siree')!;
   const moved=structuredClone(stored);
