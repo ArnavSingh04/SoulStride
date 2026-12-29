@@ -1,0 +1,42 @@
+{
+ "group": "group.2X3",
+ "read": "Guru Ram Das Ji's third chaupada in Raag Maajh (Ang 95), headed Maajh Mahalla 4: four stanzas, no rahao, following HXD (tears for the True Guru's sight) and TDH (asking the way in the sangat). Stanza 1: read Hari's virtues and reflect on them, hear the story of Hari's Naam daily; meeting in the true congregation (satsangat) and singing His virtues, the hard, fearsome world-ocean is crossed. Stanza 2: come, friend (sakhee), let us gather to meet Hari; whoever gives me word (saneha) of my Beloved is my friend, companion and dear brother, who tells me of Hari. Stanza 3, the centre: Hari, the perfect Guru, knows my pain (bedan); I cannot stay without speaking Naam; perfect Guru, give me the medicine (aukhadh) and the mantra; through Hari's Naam I am delivered. Stanza 4: we are humble rain-birds (chaatrik) in the True Guru's sanctuary, and the drop of Hari's Naam has been placed in our mouths; Hari is the ocean and we are the fish of that water; servant Nanak, without the water we die. The movement runs from the means (reading, reflecting, hearing, singing together) and the friend who brings word, to the hidden pain of separation and the plea for its remedy, and ends in images of total, natural dependence. 5ZU follows with hunger for the Lord and the grime that gathers without sangat.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "2X3.1",
+   "insight": "The pain of separation from the Beloved is known by the perfect Guru even when no one around sees it; its remedy is Naam, asked for from the Guru as medicine and mantra, and the speaker cannot stay without speaking it.",
+   "evidence": ["sg.95.N9ZP", "sg.95.FUMX", "sg.95.VQPR"],
+   "misunderstanding": "Hiding the ache, waiting it out or filling it with more things, wins or busyness; or the opposite error, treating Naam as a replacement for a doctor, rest or practical help, or reading a person's ache as spiritual failure.",
+   "change": "A person names an inner restlessness honestly and brings it to the Guru's Word in a small daily way, keeping ordinary care in place.",
+   "lesson": "maajh.2X3"
+  },
+  {
+   "id": "2X3.2",
+   "insight": "The rain-bird in the Guru's shelter, whose mouth has been given the drop, and the fish that lives in Hari's ocean picture dependence on Naam as the soul's natural element, needed daily rather than once in a while.",
+   "evidence": ["sg.95.YZTW", "sg.95.0JGX", "sg.95.9JD2"],
+   "misunderstanding": "Reading 'jal bin mareeai' as a literal threat, or keeping Naam for emergencies and special occasions only.",
+   "change": "Thirst is recognised as pointing to its true source, and the remedy is carried everywhere, every day.",
+   "lesson": "maajh.2X3"
+  },
+  {
+   "id": "2X3.3",
+   "insight": "The remedy is kept by reading and reflecting on the Lord's virtues, listening daily and singing together in sangat; whoever brings word of the Beloved is a true friend and brother, and the call 'come, friend' gathers others in.",
+   "evidence": ["sg.95.GCBH", "sg.95.RMHY", "sg.95.WCDR", "sg.95.J4VK", "sg.95.NVFS", "sg.95.W7NZ"],
+   "misunderstanding": "That study or practice is a private task done alone, or that a friend who points towards the Guru is nagging.",
+   "change": "A person values and answers the friends who bring them nearer, and invites others to sing and listen with them.",
+   "lesson": "maajh.2X3"
+  }
+ ],
+ "lines": [
+  {"from": "sg.95.F8UD", "to": "sg.95.F8UD", "role": "heading", "lesson": "maajh.2X3", "why": "Maajh Mahalla 4 heading (Guru Ram Das Ji)."},
+  {"from": "sg.95.GCBH", "to": "sg.95.WCDR", "role": "support", "lesson": "maajh.2X3", "why": "Stanza 1: reading, reflecting, daily hearing and singing in satsangat are how the remedy is kept (2X3.3); taught in every read and in the child, young and adult daily-practice items."},
+  {"from": "sg.95.J4VK", "to": "sg.95.W7NZ", "role": "support", "lesson": "maajh.2X3", "why": "Stanza 2: 'come, friend' and the one who brings word of the Beloved as true friend and brother (2X3.3); grounds the child's singing together, the teen's reply to Gurmehar and the young adult's reply to Kiranjot."},
+  {"from": "sg.95.N9ZP", "to": "sg.95.VQPR", "role": "focus", "lesson": "maajh.2X3", "why": "Stanza 3: the pain only the perfect Guru knows, unable to stay without Naam, and the plea for the medicine and mantra (2X3.1); the lesson's anchor excerpt."},
+  {"from": "sg.95.YZTW", "to": "sg.95.9JD2", "role": "focus", "lesson": "maajh.2X3", "why": "Stanza 4: the rain-bird given the drop and the fish in Hari's ocean (2X3.2); second excerpt, the image of what the remedy is and why it is needed daily."}
+ ],
+ "gaps": []
+}

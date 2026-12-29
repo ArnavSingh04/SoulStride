@@ -1,0 +1,44 @@
+{
+  "group": "group.MRB",
+  "read": "Guru Arjan Dev Ji's first chaupada in Raag Maajh (Mahalla 5, Ghar 1), placed straight after the seven chaupade of Guru Ram Das Ji. Four stanzas, each followed by its own pause line of self-offering ('hau gholee ... ghol ghumaaee'), so the rahaau is marked four times (positions 5, 9, 13, 17). Stanza 1: my mind longs for the Guru's darshan; it cries like the chaatrik (papiha) for the raindrop; the thirst is not quenched and peace does not come without the sight of the dear Saint; pause: I am a sacrifice to the darshan of the dear Saint-Guru. Stanza 2: Your face is lovely and the sound of Your Bani brings sahaj; it has been so long since I saw the Bow-bearer (Saarangapaanee); blessed is the land where You dwell, my friend and companion Murari; pause: sacrifice to the Guru, friend and companion. Stanza 3: when I could not meet You for a moment it was the Kalijug for me; when now shall I meet You, beloved Lord? The night does not pass and sleep does not come without seeing the Guru's court; pause: sacrifice to that true court of the Guru. Stanza 4: by good fortune the Guru has united me with the Saint; I have found the Imperishable Lord in my own home; I will serve and not be separated for even a pal or a chasaa; servant Nanak is Yours; the final pause offers that servant's whole self. The numbering 1/8 marks the first shabad of Mahalla 5 and the eighth chaupada of Maajh so far. A later tradition links the shabad with letters the young Guru Arjan wrote to Guru Ram Das Ji; it is not in the text, and Sahib Singh (Gurugranth Darpan) rejects it, noting that the last stanza has the Guru uniting the speaker with the Sant and calling the shabad a birha (separation) shabad like Guru Ram Das Ji's 'gur melhu' pleas. The next shabad (HRV) praises the season and the work in which the Lord is remembered.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+    "https://www.gurugranthdarpan.net/0096.html",
+    "https://www.gurugranthdarpan.net/0097.html"
+  ],
+  "insights": [
+    {
+      "id": "MRB.1",
+      "insight": "Longing for the Guru's darshan is single like the chaatrik's thirst for the one drop: nothing else ends it, and each time it is answered with self-offering ('hau gholee'), not complaint, concealment or a substitute.",
+      "evidence": ["sg.96.70NE", "sg.96.KSQ5", "sg.96.YDMN", "sg.96.77D6"],
+      "misunderstanding": "That the longing is a weakness to hide, a grievance to fight over, or a gap to fill with whatever is to hand until the proper meeting comes.",
+      "change": "A person says plainly what they are longing for, without making it a fight, a secret or a bill, and stops letting something else stand in for it.",
+      "lesson": "maajh.MRB"
+    },
+    {
+      "id": "MRB.2",
+      "insight": "Love measures separation in ages and sleepless nights, and what it longs for is 'that true court of the Guru', which no human quarrel, building or rota owns.",
+      "evidence": ["sg.96.BHSH", "sg.96.DGQH", "sg.96.HP28", "sg.96.8S4N", "sg.96.MHLD", "sg.97.VSBC", "sg.97.X1T1"],
+      "misunderstanding": "Literalising the sleepless night as a practice to imitate; reading 'dhan su des' as making some lands holier than others; letting a dispute, a place or a proper reader decide whether one can come near.",
+      "change": "A person recognises the depth of the longing by its absence and keeps the Guru's darbar apart from the people and arrangements around it.",
+      "lesson": "maajh.MRB"
+    },
+    {
+      "id": "MRB.3",
+      "insight": "The meeting comes as good fortune: the Guru unites, the Imperishable is found in one's own home, and the response is service without being apart for even an instant, so the time between big occasions is not time apart.",
+      "evidence": ["sg.97.TE3Q", "sg.97.DB44", "sg.97.CWGV", "sg.97.67WL"],
+      "misunderstanding": "That 'found in my own home' makes the Guru, sangat or gurdwara unnecessary; that the meeting can be had on demand; that service is what keeps one from the Guru, or is a debt the Guru's house owes back.",
+      "change": "Longing turns into serving where one is and sitting with the Guru's Word with whoever is there, without waiting for the right day, place or reader.",
+      "lesson": "maajh.MRB"
+    }
+  ],
+  "lines": [
+    {"from": "sg.96.KM4R", "to": "sg.96.KM4R", "role": "heading", "lesson": "maajh.MRB", "why": "Maajh Mahalla 5, chaupade, Ghar 1: names Guru Arjan Dev Ji and begins his Maajh chaupade."},
+    {"from": "sg.96.70NE", "to": "sg.96.77D6", "role": "focus", "lesson": "maajh.MRB", "why": "Stanza 1 and its pause: the chaatrik's thirst for the Guru's darshan answered by self-offering (MRB.1); every read opens here."},
+    {"from": "sg.96.BHSH", "to": "sg.96.WK9S", "role": "support", "lesson": "maajh.MRB", "why": "Stanza 2: the lovely face, the sahaj sound of the Bani and 'so long since I saw You', quoted in the teen, young and adult reads (MRB.2); 'dhan su des' is left to optional study because readings differ."},
+    {"from": "sg.96.8S4N", "to": "sg.97.X1T1", "role": "focus", "lesson": "maajh.MRB", "why": "Stanza 3 and its pause: a moment apart as the Kalijug, the night that will not pass, and the offering to 'that true court of the Guru' that the teen story keeps apart from the committee quarrel (MRB.2)."},
+    {"from": "sg.97.TE3Q", "to": "sg.97.67WL", "role": "focus", "lesson": "maajh.MRB", "why": "Stanza 4 and the final pause: by good fortune the Guru unites, the Imperishable is found at home, service without a moment's separation; the resolution behind every key (MRB.3)."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,44 @@
+{
+ "group": "group.Q0W",
+ "read": "Bhagat Trilochan Ji’s shabad in Siree Raag (numbered 5/2 in the Bhagats’ hymns), between Bhagat Kabir Ji’s shabad of the mother who calls her growing son “mine” while his span shrinks (SQT) and Kabir Ji’s wonder at the unstruck music (Q9L). Stanza 1: Maya’s attachment weighs so heavy in the mind that the fear of age and death is forgotten; seeing family, one blossoms like a lotus, and with hidden deceit eyes other people’s homes (Darpan: others’ homes and wealth; other readings are wider). Rahao: death’s messengers have come running and I cannot stand before them; a rare friend comes and says, ‘Meet me, my Beethula (the Lord beyond Maya), take me in Your arms; meet me, my Ram, set me free.’ One reading hears the rare friend voicing this cry; another hears the poet taking it up as his own. Stanza 2: among countless pleasures and powers the Lord is forgotten and one acts immortal in the world-ocean; plundered by Maya, one does not remember and wastes life in sloth. Stanza 3: one must walk a hard, dark road where neither sun nor moon enters; Maya’s attachment is let go only when the world is left (Sahib Singh draws out: why not now?). Stanza 4: today it has become clear in my mind; I see the Dharam Raae; there the mighty crush with their hands and I cannot stand before them. Stanza 5: when someone instructs me, I see Narayan pervading forest and grass (one rendering: if anyone is to teach me, let it be this); ‘Dear One, You Yourself know everything,’ says Trilochan. The shabad moves from forgetting, through a vivid, helpless awakening, to longing for the Beloved’s embrace and a widened sight of the One everywhere, ending in trust.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "Q0W.1",
+   "insight": "Maya’s attachment makes a person forget age and death and live as if immortal, blooming over one’s own while eyeing what belongs to others, and letting life slip away in sloth. Even a vivid brush with mortality is quickly filed away.",
+   "evidence": ["sg.92.Y21P", "sg.92.J3ZS", "sg.92.5QV4", "sg.92.YX9V", "sg.92.USN9"],
+   "misunderstanding": "That delight in one’s family is itself wrong, or that getting back to normal quickly is simply resilience.",
+   "change": "A person notices the drift back to living as though there were endless time, and the comparisons that ride with it.",
+   "lesson": "siree.Q0W"
+  },
+  {
+   "id": "Q0W.2",
+   "insight": "When mortality becomes vivid, the Rahao neither puts on bravado, numbs the moment nor bargains. It admits ‘I cannot stand before them’ and turns fear into a cry for the Beloved’s embrace, a cry a rare friend gives voice to.",
+   "evidence": ["sg.92.2787", "sg.92.NUMY", "sg.92.R82S", "sg.92.ESHJ", "sg.92.FZ01", "sg.92.SU5F", "sg.92.J8R2"],
+   "misunderstanding": "Using the messengers of death to frighten, treating fear as a whip for good behaviour, or reading the prayer as a deal for safety.",
+   "change": "Fear is admitted honestly and turned into longing for the Beloved and into receiving the friend who points that way.",
+   "lesson": "siree.Q0W"
+  },
+  {
+   "id": "Q0W.3",
+   "insight": "Guidance opens sight: Narayan is seen pervading forest and grass, and the One who knows everything is trusted. The awakening does not end at the judge of deeds but widens into seeing and trusting the One everywhere.",
+   "evidence": ["sg.92.PLN9", "sg.92.9FS9"],
+   "misunderstanding": "That awareness of death and judgement is the end point, or that seeing the Lord everywhere promises that nothing bad will happen.",
+   "change": "After the fright a person looks again at the world, small living things included, as full of the One, and leaves what cannot be known with the One who knows.",
+   "lesson": "siree.Q0W"
+  }
+ ],
+ "lines": [
+  {"from": "sg.92.ZHXX", "to": "sg.92.ZHXX", "role": "heading", "lesson": "siree.Q0W", "why": "Heading naming Bhagat Trilochan Ji in Siree Raag; every read names him and places the shabad."},
+  {"from": "sg.92.Y21P", "to": "sg.92.J3ZS", "role": "support", "lesson": "siree.Q0W", "why": "Stanza 1 is the forgetting the Rahao answers: the boast that no wave can knock her over, ‘one day’ with Jonas, the flat across the road, the neighbours’ roof measured on bin night (Q0W.1)."},
+  {"from": "sg.92.2787", "to": "sg.92.FZ01", "role": "focus", "lesson": "siree.Q0W", "why": "The Rahao: ‘I cannot stand before them’ and the rare friend’s cry ‘take me in Your arms’ are taught against bravado, numbing, fear-as-whip and bargaining in every stage (Q0W.2)."},
+  {"from": "sg.92.5QV4", "to": "sg.92.YX9V", "role": "support", "lesson": "siree.Q0W", "why": "Stanza 2’s acting immortal in the world-ocean and life lost in sloth grounds the young week item, the teen’s 4 a.m. queue and the brother who calls himself unkillable (Q0W.1)."},
+  {"from": "sg.92.GQ3M", "to": "sg.92.USN9", "role": "context", "lesson": "siree.Q0W", "why": "Stanza 3’s dark road is read in the young and adult reads as contemplative imagery; ‘attachment drops when the world is left’ backs the adult choice to loosen the race while still here."},
+  {"from": "sg.92.SU5F", "to": "sg.92.J8R2", "role": "support", "lesson": "siree.Q0W", "why": "Stanza 4’s ‘today it has become clear in my mind’ is the awakening that gives the Rahao its urgency; its refrain ‘I cannot stand before them’ is taught with the Rahao, without fear."},
+  {"from": "sg.92.PLN9", "to": "sg.92.9FS9", "role": "focus", "lesson": "siree.Q0W", "why": "Second excerpt: with someone’s instruction Narayan is seen in forest and grass, and ‘You know everything’; taught in the crab at the rock pool, the evening walk and the young today line (Q0W.3)."}
+ ],
+ "gaps": []
+}

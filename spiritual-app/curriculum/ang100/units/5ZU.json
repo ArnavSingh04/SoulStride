@@ -1,0 +1,42 @@
+{
+ "group": "group.5ZU",
+ "read": "Guru Ram Das Ji in Raag Maajh (Mahalla 4), a chaupada of four stanzas with no rahao, between the shabad of hidden pain and the fish without water (2X3) and the shabad asking the saints for the Beloved's story (LEQ). Stanza 1: he calls Hari's humble saints his brothers and asks them to meet him and show him his Lord, for a hunger has been put in him; he asks the Giver, Life of the world, to fulfil his longing, and meeting Hari's sight the mind is soaked. Stanza 2: joining the true congregation he speaks Hari's Bani; Hari's story pleases his mind; Hari's nectar pleases, and meeting the True Guru it is drunk. Stanza 3: those of great fortune find Hari's company; those without fortune wander in doubt and take blows; without fortune the true congregation is not found, and without the congregation the mind fills with grime. Stanza 4: he asks the beloved Life of the world to come and meet him and in mercy set Hari's Naam in the mind; through the Guru's teaching Naam has become sweet, and servant Nanak's mind is soaked in Naam. The shabad moves from confessed hunger, through being fed in company, to the cost of its absence, and ends in prayer and sweetness.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "5ZU.1",
+   "insight": "The speaker comes to Hari's saints as a hungry brother, not as one who has arrived: 'show me my Lord, a hunger has been put in me'.",
+   "evidence": ["sg.95.84V8", "sg.95.2XPA", "sg.95.L8LK"],
+   "misunderstanding": "That one must be sorted, clean or worthy before going to holy company, or that hunger for the Lord is something to hide.",
+   "change": "A person names the hunger and goes to holy company as one who needs feeding, as they are.",
+   "lesson": "maajh.5ZU"
+  },
+  {
+   "id": "5ZU.2",
+   "insight": "Finding holy company is great fortune, a gift; without it the mind fills with grime. One reading pairs this with the mind soaked in Naam: the mind is not neutral but takes on what it sits in.",
+   "evidence": ["sg.95.362E", "sg.95.1507", "sg.95.BL8H"],
+   "misunderstanding": "That the mind stays the same whatever it spends its days in; or that 'without fortune' is a verdict on people not in sangat, or a badge for those who are.",
+   "change": "A person notices what the mind has absorbed, receives sangat as grace without ranking anyone, and does not read a lapse as a verdict on themselves.",
+   "lesson": "maajh.5ZU"
+  },
+  {
+   "id": "5ZU.3",
+   "insight": "In the true congregation the Bani is spoken, Hari's story pleases and the nectar is drunk through the Guru; the closing prayer asks the Lord to come and meet and set Naam in the mind, and through Gurmat Naam becomes sweet.",
+   "evidence": ["sg.95.CZGZ", "sg.95.SNG2", "sg.95.DYE2", "sg.95.65UW", "sg.95.N1CH", "sg.95.YEMJ"],
+   "misunderstanding": "That sangat is merely social or a reward, or that someone who cannot reach it is simply shut out.",
+   "change": "Company is chosen and offered for what it lets the mind taste; when it is out of reach one keeps asking to be met, or brings it to those who cannot come.",
+   "lesson": "maajh.5ZU"
+  }
+ ],
+ "lines": [
+  {"from": "sg.95.ZKLN", "to": "sg.95.ZKLN", "role": "heading", "lesson": "maajh.5ZU", "why": "Raag Maajh, Mahalla 4 heading (Guru Ram Das Ji)."},
+  {"from": "sg.95.84V8", "to": "sg.95.L8LK", "role": "focus", "lesson": "maajh.5ZU", "why": "Stanza 1: saints addressed as brothers, 'show me my Lord, I am hungry'; the hungry approach every stage's choice turns on (5ZU.1)."},
+  {"from": "sg.95.CZGZ", "to": "sg.95.DYE2", "role": "support", "lesson": "maajh.5ZU", "why": "Stanza 2: in sangat the Bani is spoken, the katha pleases, the nectar is drunk; taught in every read as what the company feeds (5ZU.3)."},
+  {"from": "sg.95.362E", "to": "sg.95.BL8H", "role": "focus", "lesson": "maajh.5ZU", "why": "Stanza 3: fortune finds sangat; without it doubt, blows and grime. Read as grace, never as a verdict; grounds the noticing and 'go as you are' decisions (5ZU.2)."},
+  {"from": "sg.95.65UW", "to": "sg.95.YEMJ", "role": "support", "lesson": "maajh.5ZU", "why": "Stanza 4: 'come and meet me', Naam set in the mind and made sweet by Gurmat, the mind soaked; supplies the soaked/grime pairing (one reading) and the housebound recall (5ZU.3)."}
+ ],
+ "gaps": []
+}

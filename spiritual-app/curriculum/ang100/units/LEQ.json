@@ -1,0 +1,59 @@
+{
+ "group": "group.LEQ",
+ "read": "Guru Ram Das Ji in Raag Maajh (Mahalla 4), Ang 95: the fifth of his Maajh chaupadas, four stanzas numbered 1-4 with no rahao, closing ||4||5||. It follows 5ZU, which begins in hunger (meet me, saints, show me my Lord, I am starving) and says that without holy company the mind fills with grime, and it precedes 9RA, which goes to those who know the Lord and asks about Him. LEQ begins already fed. Stanza 1: through the Guru's wisdom (gur giaan) I have found Hari and Hari's taste (ras); my mind is dyed in Hari's love and drinks that taste; with my mouth I speak Hari's Naam, and my mind brims over (ttul ttul) with it. Stanza 2: come, saints, let me embrace you (gal melaaeeai); tell me the story (kathaa) of my Beloved; saints of Hari, meet me: I would give my mind (man devaa) to the one who speaks Gurbani with their mouth. Stanza 3: by great fortune Hari has united me with the saint (glossed by Prof. Sahib Singh as the Guru); the perfect Guru has put Hari's taste in my mouth; the unfortunate have not found the True Guru, and the self-willed (manmukh) keep falling into womb-births. Stanza 4: the Merciful Lord Himself showed mercy and removed all the grime of haumai and poison (bikhiaa); Nanak: in the shops and towns of the body (hatt pattan vich kaaneaa), the Gurmukhs buy Hari's merchandise (saudaa). The movement is from tasting to asking for more: fullness does not end the search but sends it to those who tell the Beloved's story, and the price named is the mind itself. The closing trade image places the exchange inside the body, after mercy has cleared ego's grime.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+  "https://www.gurugranthdarpan.net/0095.html"
+ ],
+ "insights": [
+  {
+   "id": "LEQ.1",
+   "insight": "'I would give my mind to the one who speaks Gurbani': the offering is the mind itself (attention, absorption), not presence, time, money or a polite hearing. Taught as the price of the Beloved's story.",
+   "evidence": ["sg.95.Z85P", "sg.95.ASU9", "sg.95.0UFP"],
+   "misunderstanding": "That being near the Guru's word (signing for it while messaging, swapping cards under the mat, running the event around it, counting the beats instead of following the words) is the same as giving it one's mind; or that man devaa means handing one's judgement to any speaker.",
+   "change": "A person notices where their mind actually is while Gurbani is voiced near them, and gives it now rather than dividing or postponing it.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.2",
+   "insight": "One reading: the qualification named is Gurbani on someone's lips (jo gurbaanee mukh chaudaa), not the speaker's fame, skill, polish or standing, so the mind is not withheld until a better voice is found.",
+   "evidence": ["sg.95.0UFP"],
+   "misunderstanding": "Waiting for a famous ragi or a better teacher before listening; ranking the reader instead of hearing the word; or, the other way, granting the unpolished speaker a holy status the text does not give.",
+   "change": "A person listens fully to a langar sevadar, a nine-year-old learner, a widow at a small gurdwara, a children's class or a muddled teenager voicing the Guru's word, without first grading or correcting them.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.3",
+   "insight": "The speaker has already tasted (Hari's ras through the Guru's wisdom, the mind brimming over) and still asks to be embraced and told the Beloved's story: fullness sends a person to seek more, and asking to be told is part of the giving.",
+   "evidence": ["sg.95.23Q7", "sg.95.TXBU", "sg.95.MVYJ", "sg.95.Z85P", "sg.95.ASU9"],
+   "misunderstanding": "That once moved or 'fed' there is no need to ask or hear more; or that the taste is a mood to chase or reproduce.",
+   "change": "A person asks the one voicing Gurbani to tell more (a sevadar, a father, a friend, a widow who knows four shabads, a daughter) instead of looking it up, taking over, teaching them or moving on.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.4",
+   "insight": "Mercy clears the grime of haumai, and the trade happens in the shops and towns of the body: one reading takes this as the exchange happening wherever one is, not only in a grander place or a better setting.",
+   "evidence": ["sg.95.9GNX", "sg.95.KMMH", "sg.95.FNRC"],
+   "misunderstanding": "That the real exchange happens only at a famous diwan or with skilled singers; or that the body or commerce is despised.",
+   "change": "A person recognises the kitchen table, the car or the side of a hall as a place where the Guru's word can be received.",
+   "lesson": "maajh.LEQ"
+  },
+  {
+   "id": "LEQ.5",
+   "insight": "Meeting the Guru, through whom the taste came, is great fortune; those who miss the True Guru keep wandering in births. Read in place as a warning about the self-willed mind and as gratitude for the Guru, not as a verdict on anyone.",
+   "evidence": ["sg.95.4KFR", "sg.95.NWR4", "sg.95.5PLQ"],
+   "misunderstanding": "Using 'unfortunate' or 'manmukh' as a label for people who are not in the hall, or reading the line as a threat.",
+   "change": "Gratitude for the Guru through whom the taste came, without judging others.",
+   "lesson": "maajh.LEQ"
+  }
+ ],
+ "lines": [
+  {"from": "sg.95.1ZSF", "to": "sg.95.1ZSF", "role": "heading", "lesson": "maajh.LEQ", "why": "Maajh Mahalla 4 heading naming Guru Ram Das Ji."},
+  {"from": "sg.95.23Q7", "to": "sg.95.MVYJ", "role": "support", "lesson": "maajh.LEQ", "why": "Stanza 1: the taste found through the Guru's wisdom and the brimming mind, taught in every read as the fullness from which the speaker still asks to be told more (LEQ.3)."},
+  {"from": "sg.95.Z85P", "to": "sg.95.0UFP", "role": "focus", "lesson": "maajh.LEQ", "why": "Stanza 2, the first excerpt: come, saints, embrace me, tell me my Beloved's story, I would give my mind to the one who speaks Gurbani (LEQ.1, LEQ.2, LEQ.3). Enacted by the card swap, the practice sheet, the slipping taal and the clipboard."},
+  {"from": "sg.95.4KFR", "to": "sg.95.5PLQ", "role": "context", "lesson": "maajh.LEQ", "why": "Stanza 3 is read in place (great fortune in meeting the Guru; the self-willed keep wandering) and named in the young and adult reads, with the manmukh line explicitly not a label for anyone (LEQ.5)."},
+  {"from": "sg.95.9GNX", "to": "sg.95.FNRC", "role": "focus", "lesson": "maajh.LEQ", "why": "Stanza 4, the second excerpt: mercy clears haumai's grime and the Gurmukhs trade for Hari in the body's own market (LEQ.4). Tested in the teen's kitchen-table line versus 'a proper ragi elsewhere' and in the adult's children's slot."}
+ ],
+ "gaps": [],
+ "lessons": ["maajh.LEQ"]
+}

@@ -1,0 +1,80 @@
+{
+ "group": "group.HRV",
+ "read": "Guru Arjan Dev Ji, Raag Maajh, Mahalla 5, Ang 97 (numbered 4, 2, 9): four short stanzas addressed straight to the Lord, with no rahao. Stanza 1: beautiful is the season in which I remember You; pleasing is the work done in Your service; blessed is the heart in which You dwell, Giver of all. Stanza 2: You are the Master and Father we all share (saajhaa saahib baap hamaaraa); Your nine treasures are an inexhaustible store; whoever You give to is satisfied and fulfilled, and that one is Your devotee. Stanza 3: everyone sits in hope of You; You dwell in every heart; all are called sharers (saajheevaal), and You are not seen outside anyone. Stanza 4: You Yourself free the Gurmukh and Yourself let the self-willed wander through births; servant Nanak is a sacrifice to You, and Your whole play is manifest. It follows the shabad of longing for the Guru's darshan (MRB) and precedes the homecoming shabad of the unstruck sound (MSF).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.gurugranthdarpan.net/0097.html"
+ ],
+ "insights": [
+  {
+   "id": "HRV.1",
+   "insight": "The Lord is the Master and Father everyone shares, whose store never runs out; all are sharers in Him and no one is outside. Giving to one does not take from another, and the same Lord dwells in the rival's heart.",
+   "evidence": [
+    "sg.97.22QE",
+    "sg.97.ZAVD",
+    "sg.97.WVC1",
+    "sg.97.RXC7",
+    "sg.97.LUJ7"
+   ],
+   "misunderstanding": "That love, blessing and belonging are a fixed inheritance, so another's share is my loss; or, in the other direction, that the inexhaustible store promises equal worldly outcomes or erases real limits and injustice.",
+   "change": "A person who competes for love or blessing as if it were scarce, or keeps a newcomer outside, begins to treat others as fellow sharers, asks plainly for what they need, and stops keeping score.",
+   "lesson": "maajh.HRV"
+  },
+  {
+   "id": "HRV.2",
+   "insight": "Remembrance makes any season beautiful, work done for the Lord is pleasing, and the heart where He dwells is blessed; the Lord is named Giver of all before He is named shared Father.",
+   "evidence": [
+    "sg.97.C4Z2",
+    "sg.97.RQS4",
+    "sg.97.QELQ"
+   ],
+   "misunderstanding": "That only religious tasks count as work done for Him, or that the praise is a formula that guarantees good times.",
+   "change": "Ordinary time and service are re-seen through remembrance of the Giver; the lesson carries this only in the young and adult reads, not in a scored item, take or today line.",
+   "lesson": "maajh.HRV"
+  },
+  {
+   "id": "HRV.3",
+   "insight": "Satisfaction is a gift: whoever the Lord gives to is fulfilled, and that one is His devotee. The freeing of the Gurmukh and the wandering of the self-willed are both placed within His own play, and Nanak answers with surrender, not with a sorting of people.",
+   "evidence": [
+    "sg.97.9GRD",
+    "sg.97.985H",
+    "sg.97.2CRS",
+    "sg.97.X53F"
+   ],
+   "misunderstanding": "That some people are rejected by God, or that the learner may decide who is Gurmukh and who is manmukh, insider and outsider.",
+   "change": "Satisfaction is sought in what is given rather than in comparison, and judging who belongs is left with the Lord; the stories never label a character Gurmukh or manmukh.",
+   "lesson": "maajh.HRV"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.97.URDY",
+   "to": "sg.97.URDY",
+   "role": "heading",
+   "lesson": "maajh.HRV",
+   "why": "Raag Maajh Mahalla 5 heading; the reads name Guru Arjan Dev Ji and the raag from it."
+  },
+  {
+   "from": "sg.97.C4Z2",
+   "to": "sg.97.QELQ",
+   "role": "support",
+   "lesson": "maajh.HRV",
+   "why": "Stanza 1 (season, work and heart made beautiful by remembrance of the Giver of all) is paraphrased in the young and adult reads as the praise that frames the shared Father (HRV.2)."
+  },
+  {
+   "from": "sg.97.22QE",
+   "to": "sg.97.LUJ7",
+   "role": "focus",
+   "lesson": "maajh.HRV",
+   "why": "Stanzas 2 and 3 carry the teaching: the shared Master and Father, the store that never runs out, satisfaction as His gift, all sitting in His hope, the Lord in every heart, all as sharers and no one outside (HRV.1, HRV.3). Every scored item turns on treating another as a rival or outsider for something that is not running out."
+  },
+  {
+   "from": "sg.97.985H",
+   "to": "sg.97.X53F",
+   "role": "context",
+   "lesson": "maajh.HRV",
+   "why": "Stanza 4 (Gurmukh freed, self-willed wandering, Nanak's sacrifice, the manifest play) is read in place in the teen, young and adult reads and the child read's last line, kept as the Lord's own play so no one in the stories is labelled (HRV.3)."
+  }
+ ],
+ "gaps": []
+}

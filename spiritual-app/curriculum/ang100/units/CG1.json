@@ -1,0 +1,94 @@
+{
+ "group": "group.CG1",
+ "read": "Guru Ram Das Ji in Raag Maajh, the seventh and last of his Maajh chaupade (the closing count-line reads 'sat chaupade mahale chauthe ke', seven chaupade of the fourth Mahalla). The shabad has no rahao; its four numbered stanzas each end with the speaker giving himself to the True Guru. Stanza 1, in the bride's voice: come, sisters, dear ones, meet me; I am a sacrifice to whoever shows me my Beloved; in the true congregation I found Hari, my Friend. Stanza 2: wherever I look, there is the Master; You pervade every heart, Inner-knower; the perfect Guru has shown me Hari with me. Stanza 3, the plainest statement: one air, one clay, one Light in all; the one Light is at work in each distinct being and is not mixed by anyone's mixing. Readings differ on that half-line: SriGranth's translation has the Light mingling with all yet never diluted or obscured, while Gurugranth Darpan reads it that, to the mind caught in maya, the distinct beings do not appear as one, whatever anyone does; either way, by the Guru's grace the One comes into view. Stanza 4: servant Nanak speaks the nectar Bani, dear to the minds of the Gursikhs; the perfect True Guru gives the teaching and is generous to all. It follows 9RA (the blessed servants of Hari, learning from them) and precedes Guru Arjan Dev Ji's Maajh chaupade of longing for darshan (MRB).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+  "https://www.gurugranthdarpan.net/0096.html"
+ ],
+ "insights": [
+  {
+   "id": "CG1.1",
+   "insight": "One air, one clay, one Light in all: the same Light is at work in every distinct being, so origin, accent, smell, age or community ranks no one above or below, and the differences themselves stay real.",
+   "evidence": [
+    "sg.96.PMX0",
+    "sg.96.YMJQ"
+   ],
+   "misunderstanding": "That oneness erases real differences (so they need not be honoured or met), or the opposite, that differences justify ranking people.",
+   "change": "A person catches themselves sorting someone by background or appearance and looks again, without pretending the difference away and without turning the ladder upside down on the one who sorts.",
+   "lesson": "maajh.CG1"
+  },
+  {
+   "id": "CG1.2",
+   "insight": "Seeing this oneness is a gift, not an achievement: the Master is in every heart, the perfect Guru shows Hari beside us, and by the Guru's grace the One comes into view. The speaker answers with gratitude, not with a verdict on those who do not yet see.",
+   "evidence": [
+    "sg.96.5DWW",
+    "sg.96.XZWS",
+    "sg.96.T8DR",
+    "sg.96.S2CN"
+   ],
+   "misunderstanding": "That unity is a view I can argue someone into, or a badge that makes me better than people who still rank.",
+   "change": "A person stops trying to win the seeing from others by argument or quoted Gurbani, acts where it is theirs to act, and receives their own seeing with thanks.",
+   "lesson": "maajh.CG1"
+  },
+  {
+   "id": "CG1.3",
+   "insight": "The Beloved is found in company: the speaker calls her companions, honours whoever points the way, finds the Friend in the true congregation, and calls the Guru's teaching dear to Gursikhs and generous to all.",
+   "evidence": [
+    "sg.96.SWVZ",
+    "sg.96.3R8N",
+    "sg.96.443F",
+    "sg.96.5CUT",
+    "sg.96.Q1VQ",
+    "sg.96.MGC6"
+   ],
+   "misunderstanding": "That the teaching belongs to an elite, or that seeing is a private feat.",
+   "change": "A person treats their seeing as received from others and the Guru, and stays open to anyone the Guru's generosity reaches.",
+   "lesson": "maajh.CG1"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.96.T8V0",
+   "to": "sg.96.T8V0",
+   "role": "heading",
+   "lesson": "maajh.CG1",
+   "why": "Raag Maajh, Mahalla 4 heading: names Guru Ram Das Ji in every read."
+  },
+  {
+   "from": "sg.96.SWVZ",
+   "to": "sg.96.443F",
+   "role": "context",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 1: the call to companions and gratitude to whoever shows the Beloved, found in sangat (CG1.3); paraphrased in each read to place the seeing in company, not as a private feat."
+  },
+  {
+   "from": "sg.96.5DWW",
+   "to": "sg.96.T8DR",
+   "role": "focus",
+   "lesson": "maajh.CG1",
+   "why": "Second excerpt. Stanza 2: the Master wherever I look and in every heart, and the Guru shows Hari beside me (CG1.2). The young item turns on the prejudiced uncle's heart too; the adult keeps the frightened father within it."
+  },
+  {
+   "from": "sg.96.PMX0",
+   "to": "sg.96.S2CN",
+   "role": "focus",
+   "lesson": "maajh.CG1",
+   "why": "First excerpt. Stanza 3: one air, one clay, one Light in distinct beings, with the contested half-line flagged as 'one reading' in every read except the child's; by the Guru's grace the One is seen (CG1.1, CG1.2). Every stage sets ranking against erasing difference."
+  },
+  {
+   "from": "sg.96.5CUT",
+   "to": "sg.96.MGC6",
+   "role": "context",
+   "lesson": "maajh.CG1",
+   "why": "Stanza 4: nectar Bani dear to Gursikhs; the Guru teaches and is generous to all (CG1.3). Named in the adult read."
+  },
+  {
+   "from": "sg.96.E76M",
+   "to": "sg.96.E76M",
+   "role": "heading",
+   "lesson": "maajh.CG1",
+   "why": "Count-line closing Guru Ram Das Ji's seven Maajh chaupade; used only to place the shabad as the last of the seven."
+  }
+ ],
+ "gaps": []
+}
