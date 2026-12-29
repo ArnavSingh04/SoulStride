@@ -1,0 +1,80 @@
+{
+ "group": "group.NA5",
+ "read": "Guru Arjan Dev Ji in Raag Maajh, the seventh of his Maajh chaupade (count-line 4/7/14 on sg.98.41LF). No rahao; four short stanzas on the Will (bhaanaa, rajaa). Stanza 1: 'kahiaa karanaa ditaa lainaa': what You say is done and what You give is taken. Readings differ: SriGranth's translation makes it the speaker's own stance (I accept Your commands and what You give), while Gurugranth Darpan reads it as how every being acts and receives under Your command. The poor and the forsaken take their honour and support in You; You are everything, my Beloved, and I am a sacrifice to Your creative power. Stanza 2: by Your Will there is the wilderness (ujharr, the wayward track) and by Your Will the path; by Your Will Gurmukhs sing Hari's virtues; by Your Will one wanders in doubt through many births; everything is in His command. Stanza 3: no one is a fool and no one is wise in themselves; Your Will is at work in everything; You are unreachable, beyond the senses, endless and unfathomable, and Your worth cannot be told. Stanza 4: Beloved, give me the dust of the saints; Hari, I have come and fallen at Your door; seeing You, the mind is satisfied; Nanak, the meeting comes 'subhaaee' (the line note and one reading: through love; Gurugranth Darpan and SriGranth: naturally, by Your own pleasure). It follows 8T6 (the unreachable One known through the Guru) and precedes H0N (asking like a child).",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "NA5.1",
+   "insight": "The wilderness and the path, the singing and the wandering, all lie within the one Will, whose worth no one can tell; so no one is a fool or wise in themselves, and where a person stands right now is no verdict on them, or on me.",
+   "evidence": [
+    "sg.98.9M27",
+    "sg.98.3DX7",
+    "sg.98.G8S7",
+    "sg.98.D2YH",
+    "sg.98.FHVK",
+    "sg.98.9V10"
+   ],
+   "misunderstanding": "Whether someone is lost or on track right now shows whether they are a fool or clever, and that is who they are; or the opposite misuse, fatalism: whatever happens is the Will, so nothing is mine to do.",
+   "change": "A person drops both contempt for another's wrong turn and credit for their own right turn, and stops turning a setback into 'I'm thick'.",
+   "lesson": "maajh.NA5"
+  },
+  {
+   "id": "NA5.2",
+   "insight": "In one reading, the opening line makes acceptance active: I do what You ask and take what You give, and the forsaken find their honour in You rather than in their own standing.",
+   "evidence": [
+    "sg.98.T586",
+    "sg.98.6VB9",
+    "sg.98.4LGN"
+   ],
+   "misunderstanding": "That accepting the Will means stepping back, going quiet or giving up, or that it means silence before mistreatment.",
+   "change": "A person receives what has been given (a place, a setback) without making it a badge or a sentence, and still does the next thing asked of them.",
+   "lesson": "maajh.NA5"
+  },
+  {
+   "id": "NA5.3",
+   "insight": "The response to the Will is humility at the Door: asking for the saints' dust, satisfied by sight of the Beloved, meeting through love (or, in another reading, naturally, by His pleasure).",
+   "evidence": [
+    "sg.98.CHK7",
+    "sg.98.1E2T",
+    "sg.98.41LF"
+   ],
+   "misunderstanding": "Literalising the dust, or turning humility into self-abasement and self-contempt.",
+   "change": "A person comes to the Door, and to other people, with nothing to prove.",
+   "lesson": "maajh.NA5"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.VJ4U",
+   "to": "sg.98.VJ4U",
+   "role": "heading",
+   "lesson": "maajh.NA5",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.T586",
+   "to": "sg.98.4LGN",
+   "role": "support",
+   "lesson": "maajh.NA5",
+   "why": "Stanza 1 (NA5.2): 'kahiaa karanaa ditaa lainaa' is taught in every read as one reading among two, and carries the scored misreading that calls stepping back 'the Will' (teen.meant, adult.hands); the honour of the forsaken stands behind the teen and young stories."
+  },
+  {
+   "from": "sg.98.9M27",
+   "to": "sg.98.9V10",
+   "role": "focus",
+   "lesson": "maajh.NA5",
+   "why": "Stanzas 2–3 (NA5.1): wilderness and path, singing and wandering within the Will, 'naa ko moorakh naa ko siaanaa', the Will at work in all, worth beyond telling. The excerpt and the centre of every stage: a girl's map, a teenager's mock, a graduate's place, a father's word."
+  },
+  {
+   "from": "sg.98.CHK7",
+   "to": "sg.98.41LF",
+   "role": "support",
+   "lesson": "maajh.NA5",
+   "why": "Stanza 4 (NA5.3): the saints' dust as humility, arrival at the Door, satisfaction in darshan and the meeting 'subhaaee', flagged in teen, young and adult reads as love or naturally; it shapes the take lines' nothing-to-prove stance."
+  }
+ ],
+ "gaps": []
+}

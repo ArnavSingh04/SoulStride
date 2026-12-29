@@ -1,0 +1,41 @@
+{
+  "group": "group.F03",
+  "read": "Guru Arjan Dev Ji, Raag Maajh (heading 'Maajh Mahalla 5'), his tenth Maajh chaupada (numbered 4/10/17), in four stanzas with no rahao. It comes a few shabads after his first Maajh chaupada of longing for the Guru's darshan (MRB, Angs 96-97); here the meeting has happened and the voice is thanksgiving. Stanza 1: blessed is the time (vela) in which I met the True Guru; the darshan was fruitful, and seeing with my eyes I was carried across; blessed the muhurat, the chasa, pal and ghari (every measure of time down to the smallest), and blessed those sanjog, the circumstances that brought the meeting about. Stanza 2: making effort (udam), the mind became nirmal; walking on Hari's path, all bhram (doubt, the mind's wandering) was lost; the True Guru made the treasure of Naam heard and all ailments were erased. Sahib Singh supplies the speaker as the one making the effort and reads it as the simran practice the Guru taught, and reads the ailments as inner ones. Stanza 3: within and without is Your Bani; You Yourself spoke it and You Yourself explained it; the Guru said all is the One alone, and there never will be another. Stanza 4: I drank Hari's amrit essence from the Guru; Hari became my clothing and Naam my food; in Naam are colour, wonder and play, and Nanak has made the Name his enjoyment. The movement runs from the given meeting, through effort and walking in which the mind clears, to the Word heard everywhere and Naam as daily sustenance and delight. It follows PM9 (remembrance in pain and pleasure as wisdom received from the Guru) and precedes AP1 (asking the saints for their dust).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+    "https://www.gurugranthdarpan.net/0099.html"
+  ],
+  "insights": [
+    {
+      "id": "F03.1",
+      "insight": "The time of meeting the True Guru is blessed down to its smallest instants, and so are the circumstances (sanjog) that brought it about; that darshan bore fruit. The meeting is received as given, not explained away or merely remembered.",
+      "evidence": ["sg.99.SGMP", "sg.99.NCYV", "sg.99.Q7MX"],
+      "misunderstanding": "That a turning point which came by chance, in a hard week or through a broken-down car does not count; or that it is enough to keep it as a fond memory, or as proof that nothing further is needed.",
+      "change": "A person thanks and honours the moment and the way it came, and lets it open a path instead of letting it fade or explaining it away.",
+      "lesson": "maajh.F03"
+    },
+    {
+      "id": "F03.2",
+      "insight": "Through effort the mind becomes pure, and bhram is lost while walking Hari's path; the Guru gives the treasure of Naam and the ailments of the mind go. Clarity comes in the walking, not as a condition for setting out.",
+      "evidence": ["sg.99.2T0D", "sg.99.FPFS", "sg.99.N2YX"],
+      "misunderstanding": "That one must be sure, understand everything or settle one's identity before taking the next step; that questions must be suppressed; or that effort earns the Guru or that 'all ailments erased' is a medical promise.",
+      "change": "A person takes the next small step on the Guru's path with their questions still open and brings the questions along, rather than waiting for certainty or banning doubt.",
+      "lesson": "maajh.F03"
+    },
+    {
+      "id": "F03.3",
+      "insight": "The Word is within and without, spoken and explained by the Lord Himself; the Guru teaches that all is the One, with no other; Hari's amrit is drunk from the Guru, and Naam becomes clothing, food and delight.",
+      "evidence": ["sg.99.89XL", "sg.99.DG94", "sg.99.Y28V", "sg.99.21TP", "sg.99.2CQ5", "sg.99.A28Z"],
+      "misunderstanding": "That the Word belongs only inside a particular building or group, or that Naam is an occasional comfort rather than daily sustenance.",
+      "change": "A person hears the One's Word in ordinary places and lets Naam become part of every day.",
+      "lesson": "maajh.F03"
+    }
+  ],
+  "lines": [
+    {"from": "sg.99.XB91", "to": "sg.99.XB91", "role": "heading", "lesson": "maajh.F03", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.99.SGMP", "to": "sg.99.N2YX", "role": "focus", "lesson": "maajh.F03", "why": "Stanzas 1-2 carry the lesson: the blessed time and circumstances of meeting (F03.1), then effort and walking Hari's path in which bhram is lost and Naam's treasure is given (F03.2). Every stage's decisions turn on these six lines."},
+    {"from": "sg.99.89XL", "to": "sg.99.Y28V", "role": "support", "lesson": "maajh.F03", "why": "Stanza 3, the Word within and without and the Guru's teaching that all is the One, is taught in the teen, young and adult reads; the teen's turning point is an explanation of Ik Oankar, and the adult's is a Hindu man finding the Bani for himself."},
+    {"from": "sg.99.21TP", "to": "sg.99.A28Z", "role": "context", "lesson": "maajh.F03", "why": "Stanza 4 (amrit from the Guru, Hari as clothing, Naam as food and delight) closes every read as the shabad's end point, but siree.6CH teaches Naam as daily food and clothing in substance, so F03 keeps it as context."}
+  ],
+  "gaps": []
+}

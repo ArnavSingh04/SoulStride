@@ -1,0 +1,43 @@
+{
+ "group": "group.9MM",
+ "read": "Guru Arjan Dev Ji, Raag Maajh, Mahalla 5: the fourth Maajh shabad (4/11), between the homecoming of MSF and the long search of ZK5. There is no rahao; four numbered stanzas shaped as a wedding song in which the bride is the soul and the Husband the Lord. Stanza 1: in the home where the Husband has made the union, the friends sing mangal, songs of joy; delight and play grace the home of the bride whom the Husband has adorned. Stanza 2: she is virtuous and greatly fortunate, putravantee (blessed with a son), gentle-natured and happily wed; beautiful, capable and wise: the one dear to her Husband. Stanza 3: she is of good conduct and foremost; all her adornments are made of giaan, understanding (Darpan: through close knowing of the Beloved); she is of good family and has brothers: the one adorned in her Beloved's love. Stanza 4: her glory cannot be told, whom the Beloved has drawn into his embrace; her marriage is lasting, her Spouse beyond reach and beyond the senses; Nanak, love is her support. The list deliberately uses the marks by which society honoured a bride and ties every one of them to being dear to and adorned by the Beloved. One reading (Sahib Singh, Gurugranth Darpan) takes the son of putravantee as atam-giaan, spiritual understanding.",
+ "references": [
+  "https://www.gurugranthdarpan.net/0097.html",
+  "https://www.gurugranthdarpan.net/0098.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98"
+ ],
+ "insights": [
+  {
+   "id": "9MM.1",
+   "insight": "Every mark of honour a community counts in a bride (fortune, a son, a good family, brothers, beauty, skill, wisdom, conduct) is here given to the one dear to and adorned by the Beloved. Love is the source of worth, not its reward.",
+   "evidence": ["sg.97.EX6U", "sg.97.3MVU", "sg.97.R6U9", "sg.97.X0C1", "sg.97.AW2X"],
+   "misunderstanding": "Reading the list as an ideal of womanhood or a verdict on people without children, brothers, family standing or good looks; or the reverse, that the shabad scorns these gifts.",
+   "change": "A person stops measuring themselves and others by the boxes their community counts, whether by filling them, out-scoring them or sneering at them, and puts love first.",
+   "lesson": "maajh.9MM"
+  },
+  {
+   "id": "9MM.2",
+   "insight": "The home where the Beloved has made the bride his own fills with songs of joy; the union is lasting and held up by love, and its glory cannot be told.",
+   "evidence": ["sg.97.6EGD", "sg.97.QG95", "sg.97.V48X", "sg.97.F1CT", "sg.97.DQ8Q", "sg.98.M5EW"],
+   "misunderstanding": "That joy and celebration belong to the home that ticks the boxes, or that union is a one-day display.",
+   "change": "Joy is seen as the fruit of belonging and love in a home, not of display or the street's verdict.",
+   "lesson": "maajh.9MM"
+  },
+  {
+   "id": "9MM.3",
+   "insight": "Her every adornment is understanding: what truly adorns is inner understanding of the Beloved, not decoration, though adornment itself is not condemned.",
+   "evidence": ["sg.97.GTZA"],
+   "misunderstanding": "That outward adornment is condemned, or that a shade, a setting or a polished profile is what makes someone beautiful.",
+   "change": "A person stops letting a shade, filter or inflated detail decide their worth, without rejecting adornment altogether.",
+   "lesson": "maajh.9MM"
+  }
+ ],
+ "lines": [
+  {"from": "sg.97.WL3K", "to": "sg.97.WL3K", "role": "heading", "lesson": "maajh.9MM", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+  {"from": "sg.97.6EGD", "to": "sg.97.V48X", "role": "support", "lesson": "maajh.9MM", "why": "Stanza 1: songs of joy in the home where the Beloved has made the bride his own (9MM.2); named in the adult read and behind the child's 'home full of love' and the adult's back-garden Lohri."},
+  {"from": "sg.97.EX6U", "to": "sg.97.AW2X", "role": "focus", "lesson": "maajh.9MM", "why": "Stanzas 2–3: the social honours of a bride, each tied to being dear to and adorned by the Beloved (9MM.1), with understanding as her every ornament (9MM.3). Every stage turns on one of these marks: brothers and family (child), beauty (teen), standing and family on a marriage app (young), a son (adult)."},
+  {"from": "sg.97.F1CT", "to": "sg.98.M5EW", "role": "focus", "lesson": "maajh.9MM", "why": "Stanza 4: indescribable glory, lasting union with the Spouse beyond reach and the senses, love as support (9MM.2): the ground under every honour, excerpted so the list ends in love rather than in the boxes."}
+ ],
+ "gaps": []
+}

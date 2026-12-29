@@ -1,0 +1,42 @@
+{
+  "group": "group.ZK5",
+  "read": "Guru Arjan Dev Ji, Maajh Mahalla 5, the fifth of his Maajh shabads (numbered 5/12), a search told in four stanzas with no rahao, voiced as a seeker (Darpan reads stanzas 1 to 3 as describing seekers in general; stanza 4 is first person). The lesson never presents the search as Guru Arjan Dev Ji’s own biography. It follows the shabad of the bride adorned by the Beloved (9MM) and precedes the shabad praising the unreachable One known through the Guru (8T6). Stanza 1: searching and searching, longing for darshan, I combed forest after forest of every kind; my Hari is nirgun and sargun (Darpan: beyond the three qualities of maya and pervading the world they produce); is there anyone who will come and bring me to meet Him? Stanza 2: studying the six schools of philosophy and speaking wisdom aloud, worship, forehead marks, pilgrimage baths, yogic cleansing (nivali karam) and the eighty-four postures; in these, peace does not come. Stanza 3: years of jap and tap, travelling and wandering the earth, yet not a moment's peace in the heart; the yogi gets up and runs off again and again (Darpan: keeps rushing back to the same practices). Stanza 4: by grace He brought me to meet the saadh, the holy one (Darpan: the Guru); mind and body cooled and I found patience (dheeraj); the undying Lord came to dwell within the heart, and Nanak sings songs of joy (mangal). The movement is from a sincere, self-driven search through every respected method of the age to being met by grace, and its sign is coolness and patience rather than a new high.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+    "https://www.gurugranthdarpan.net/0098.html"
+  ],
+  "insights": [
+    {
+      "id": "ZK5.1",
+      "insight": "Learning, ritual, pilgrimage, yogic technique, years of austerity and endless travel do not bring a moment's peace as the product of one's own effort; the seeker keeps getting up to run to the next method. The shabad names these respected practices without mocking them.",
+      "evidence": ["sg.98.PWJJ", "sg.98.DQGS", "sg.98.UUKT", "sg.98.L5MW", "sg.98.LLEV", "sg.98.JY74"],
+      "misunderstanding": "That the right method, pursued hard enough, will produce peace, and that if it has not, the next method is needed; or, overcorrecting, that all study, discipline, yoga, katha or other traditions are worthless.",
+      "change": "A person notices when a new source, technique, speaker or place is another way of getting up to run, and stops adding to the list.",
+      "lesson": "maajh.ZK5"
+    },
+    {
+      "id": "ZK5.2",
+      "insight": "By grace the seeker is brought to the holy one (in one reading, the Guru); then mind and body are cooled and patience is found, and the undying Lord is found dwelling within. Peace is received, not manufactured, and patience is how it is kept.",
+      "evidence": ["sg.98.K2MT", "sg.98.8JG4", "sg.98.S6UR"],
+      "misunderstanding": "That grace is a better technique to be repeated, measured or chased; or that finding the right person (a speaker, a raagi, a teacher) ends the struggle by itself.",
+      "change": "A person stays where they were met, does not turn a moment of grace into the next method or content, and stays on flat days without demanding the feeling back.",
+      "lesson": "maajh.ZK5"
+    },
+    {
+      "id": "ZK5.3",
+      "insight": "The Lord is beyond the qualities and present in them, so the search is not foolish; but the honest question of the first stanza is 'is there anyone who will bring me to meet Him?', a request for help rather than another solo project.",
+      "evidence": ["sg.98.YZT4", "sg.98.J1WD", "sg.98.RGGD"],
+      "misunderstanding": "That because Waheguru is everywhere, I can find Him alone by searching harder in more places; or that the longing itself is childish.",
+      "change": "A person admits being stuck and asks for help and company instead of quietly running to the next place.",
+      "lesson": "maajh.ZK5"
+    }
+  ],
+  "lines": [
+    {"from": "sg.98.VC8H", "to": "sg.98.VC8H", "role": "heading", "lesson": "maajh.ZK5", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.98.YZT4", "to": "sg.98.RGGD", "role": "support", "lesson": "maajh.ZK5", "why": "Stanza 1: the search through forest after forest, the nirgun–sargun Lord and the question 'is there anyone who will bring me?' (ZK5.3); taught in every read and in the child's notebook decision, where the key is asking for help and the garden option honours sargun."},
+    {"from": "sg.98.PWJJ", "to": "sg.98.UUKT", "role": "support", "lesson": "maajh.ZK5", "why": "Stanza 2: the six schools and spoken wisdom, worship, tilak, pilgrimage baths, nivali karam and the eighty-four postures, 'in these peace does not come' (ZK5.1); the evidence behind the teen explainer's commentaries and the young woman's list of techniques, read without mocking any practice."},
+    {"from": "sg.98.L5MW", "to": "sg.98.JY74", "role": "focus", "lesson": "maajh.ZK5", "why": "Stanza 3, the opening excerpt: years of jap and tap and travel, not a moment's peace, and the yogi getting up to run again and again (ZK5.1); the image every stage's decisions turn on (the next place, source, technique, speaker or coach)."},
+    {"from": "sg.98.K2MT", "to": "sg.98.S6UR", "role": "focus", "lesson": "maajh.ZK5", "why": "Stanza 4: by grace brought to the holy one, mind and body cooled, patience found, the undying Lord within, Nanak's song of joy (ZK5.2); the turn the stories reach, tested where the learner must not turn what was given into a method and must stay on a flat Sunday."}
+  ],
+  "gaps": []
+}

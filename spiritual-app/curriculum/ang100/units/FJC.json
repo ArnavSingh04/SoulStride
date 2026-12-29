@@ -1,0 +1,43 @@
+{
+  "group": "group.FJC",
+  "read": "Guru Arjan Dev Ji, Maajh Mahalla 5 (Ang 100), the thirteenth of his Maajh chaupadas (4/13/20), between the prayer never to forget the great Giver and the shabad of the ocean and its fish. Four numbered stanzas, no rahao. Stanza 1: singing Your praise is Your Hukam, O Master of the Will (one reading: even praise happens by Your Will; Sahib Singh reads it as: to praise You is to live by Your command); that is wisdom and meditation which pleases You; that alone is jap which pleases God; in accepting His Will is complete wisdom. Stanza 2: only the one who pleases You, Master, sings Your nectar Naam; You belong to the saints and the saints are Yours; their minds are content in You. Stanza 3: You cherish the saints; the saints play with You, Gopaal (Gurugranth Darpan: they take spiritual delight in Your company); Your saints are very dear to You and You are their breath of life. Stanza 4: my mind is a sacrifice to those saints who know You and are pleasing to You; in their company I have found lasting peace; Nanak is filled and satisfied with Hari's sweetness. 'Pleases' (bhaavai, bhaane) recurs in every stanza, so the measure of practice rests with the One it is offered to, and the shabad ends in contentment rather than achievement.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+    "https://www.gurugranthdarpan.net/0100.html"
+  ],
+  "insights": [
+    {
+      "id": "FJC.1",
+      "insight": "Wisdom, meditation and jap are measured by one test, whether they please the Lord, and accepting His Will is complete wisdom; the measure of practice is not the practiser's own count, polish, rank or record.",
+      "evidence": ["sg.100.HV5B", "sg.100.Z5MX", "sg.100.Q5GQ"],
+      "misunderstanding": "That practice counts only when it scores well (perfect, long, ranked, unbroken), or the opposite, that anything goes as long as it feels nice; or that pleasing God is something a person can tally or know about another.",
+      "change": "A person keeps care and steadiness in recitation and simran but stops letting a score, leaderboard, proper way or old record judge it, and accepts what today allows.",
+      "lesson": "maajh.FJC"
+    },
+    {
+      "id": "FJC.2",
+      "insight": "The Lord and those who love Him belong to each other; their minds rest content in Him, He cherishes them, and they play in His company: devotion as mutual belonging and delight, not grim duty.",
+      "evidence": ["sg.100.ZZF9", "sg.100.77B5", "sg.100.H37W", "sg.100.WFNY", "sg.100.EEEB", "sg.100.F8FK"],
+      "misunderstanding": "That joy or ease in devotion means it is not serious, that 'play' licenses irreverence, or that the saints are a closed elite earned by performance.",
+      "change": "Gladness in practice is allowed to stay, in oneself and in others, without being marked down as slack or disrespectful.",
+      "lesson": "maajh.FJC"
+    },
+    {
+      "id": "FJC.3",
+      "insight": "Lasting peace is found in the company of those who know the Lord, and the end of the shabad is contentment (tripat aghaanaa), not achievement.",
+      "evidence": ["sg.100.Y7WV", "sg.100.9SS7", "sg.100.DJJ8"],
+      "misunderstanding": "Veneration of particular people, or treating the most demanding or highest-ranked group as the truest company.",
+      "change": "A person chooses and returns to company where remembrance leaves them at peace, and invites others back into it without demanding a record first.",
+      "lesson": "maajh.FJC"
+    }
+  ],
+  "lines": [
+    {"from": "sg.100.HFPU", "to": "sg.100.HFPU", "role": "heading", "lesson": "maajh.FJC", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.100.HV5B", "to": "sg.100.HV5B", "role": "support", "lesson": "maajh.FJC", "why": "Praise as Hukam; taught in the teen, young and adult reads with both readings (praise by His Will; praise as living by His command)."},
+    {"from": "sg.100.Z5MX", "to": "sg.100.Q5GQ", "role": "focus", "lesson": "maajh.FJC", "why": "First excerpt: wisdom, meditation and jap are what please God, and accepting the Will is full wisdom (FJC.1). Answers the scoring of practice in every stage and the adult's acceptance of what illness allows."},
+    {"from": "sg.100.ZZF9", "to": "sg.100.77B5", "role": "support", "lesson": "maajh.FJC", "why": "Only the one who pleases the Master sings the Naam; taught in the young read as part of the 'pleases' thread, not as a verdict on who qualifies."},
+    {"from": "sg.100.H37W", "to": "sg.100.F8FK", "role": "focus", "lesson": "maajh.FJC", "why": "Second excerpt: mutual belonging, minds content in Him, cherished, at play with Gopaal, He their breath (FJC.2). Carries the bath-time drumming, the adult's gladness in the chair and the youth-room recall."},
+    {"from": "sg.100.Y7WV", "to": "sg.100.DJJ8", "role": "support", "lesson": "maajh.FJC", "why": "Lasting peace in the company of those who know Him, and Nanak's contentment (FJC.3): the young adult's Wednesday kirtan and the teen's recall of a father returning to the sangat."}
+  ],
+  "gaps": []
+}
