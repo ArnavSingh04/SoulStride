@@ -1,0 +1,46 @@
+{
+ "group": "group.SQT",
+ "read": "Bhagat Kabir Ji’s shabad opens the Bhagats’ hymns in Siree Raag, straight after the Siree Raag Vaar; the heading names the tune it is to be sung to. A mother thinks her son is growing big and does not know that day by day his span of life is shrinking; saying “mine, mine” she lavishes love on him, and the king of death looks on and laughs. First rahao: such is the delusion You have put the world in; charmed by Maya, how can it understand? Kabir: give up the taste of poison, for in that company dying is certain; remember the all-pervading Lord, whose Word is life without end; this is how the world-ocean is crossed. Then the turn: when it pleases Him, love takes hold; doubt and delusion leave from within; poise wells up and the intellect wakes to wisdom; by the Guru’s grace attention is fixed within. Second rahao (rahaau doojaa): in this company there is no dying; recognising the Hukam, one meets the Master. The two rahaos are a question and its answer, and the same words “it sangat” name two opposite companies. Bhagat Trilochan Ji’s shabad on forgotten mortality follows.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0091.html",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "SQT.1",
+   "insight": "What I count as growing grows on the very days my span is shrinking. The mother counts her son’s growth and does not see the days going; “mine, mine” blinds as it loves. The image does not fault the love, only the counting and the grip that hide time.",
+   "evidence": ["sg.91.K6T6", "sg.91.8V1T"],
+   "misunderstanding": "That Kabir Ji mocks a mother’s love and asks us to love less, or that the laughing king of death is a threat.",
+   "change": "A person notices the days hidden inside what they count as theirs (a prize pumpkin, a rank, a savings pot, a child’s progress) and keeps loving and caring without the blindfold.",
+   "lesson": "siree.SQT"
+  },
+  {
+   "id": "SQT.2",
+   "insight": "The first rahao asks how a mind charmed by Maya can understand at all. Kabir Ji does not pretend that knowing breaks the spell: the teen who jokes that his rank will vanish still queues for another match.",
+   "evidence": ["sg.92.DNXB", "sg.92.XQYX"],
+   "misunderstanding": "That once I see the catch I can simply argue or scold myself free.",
+   "change": "A person stops relying on one more promise to themselves and looks for what actually changes the mind.",
+   "lesson": "siree.SQT"
+  },
+  {
+   "id": "SQT.3",
+   "insight": "Two companies with the same words: with the taste of poison, dying is certain; joined to the Lord, recognising the Hukam, there is no dying. Remembrance, love that takes hold by His will and the Guru’s grace are the answer to the first rahao, not willpower and not abandoning what one loves.",
+   "evidence": ["sg.92.GQL1", "sg.92.FK0Q", "sg.92.E1KA", "sg.92.QU89", "sg.92.9U8X", "sg.92.3U4G", "sg.92.PVZ9", "sg.92.FDHL"],
+   "misunderstanding": "Reading “no dying” as a promise of long life, “when it pleases Him” as a reason to do nothing, or the answer as a better plan, a bucket list or a prayer for the thing I call mine.",
+   "change": "A person puts their attention, even briefly, in the company of remembrance (kirtan, sitting with the Name, joining a farewell ardas with full attention) and lets what they love be held in the Master’s order rather than their plan.",
+   "lesson": "siree.SQT"
+  }
+ ],
+ "lines": [
+  {"from": "sg.91.MJQV", "to": "sg.91.MJQV", "role": "heading", "lesson": "siree.SQT", "why": "Mool invocation opening the Bhagats’ hymns after the Siree Raag Vaar."},
+  {"from": "sg.91.N18K", "to": "sg.91.N18K", "role": "heading", "lesson": "siree.SQT", "why": "Heading naming Bhagat Kabir Ji, credited in every read, and the tune it is sung to; the tune note stays in optional study (Darpan discusses who added it)."},
+  {"from": "sg.91.K6T6", "to": "sg.91.8V1T", "role": "focus", "lesson": "siree.SQT", "why": "The mother counting growth while the span shrinks and the laughing king of death (SQT.1). Each stage’s counter enacts it: the pumpkin measured every afternoon, the rank, the savings ring, the ranking spreadsheet and the photo on the fridge."},
+  {"from": "sg.92.DNXB", "to": "sg.92.XQYX", "role": "focus", "lesson": "siree.SQT", "why": "First rahao: charmed by Maya, how can the world understand? (SQT.2). Taught directly in the teen’s ‘knowing hasn’t stopped me once’ and in the adult feedback that no argument alone loosens ‘mine’."},
+  {"from": "sg.92.GQL1", "to": "sg.92.FK0Q", "role": "support", "lesson": "siree.SQT", "why": "Leave the taste of poison, in that company dying is certain; remember the Lord whose Word is endless life (SQT.3). Every read carries it; the young and adult ‘no better plan’ feedback rests on it without calling gardening, saving, gaming or sport poison."},
+  {"from": "sg.92.E1KA", "to": "sg.92.3U4G", "role": "support", "lesson": "siree.SQT", "why": "When it pleases Him love takes hold, doubt leaves, wisdom wakes, attention settles by the Guru’s grace: the turn that answers the first rahao. Stories choose where attention goes without claiming the choice produces love."},
+  {"from": "sg.92.PVZ9", "to": "sg.92.FDHL", "role": "focus", "lesson": "siree.SQT", "why": "Second rahao: in this company there is no dying; recognising the Hukam one meets the Master (SQT.3). Enacted in the child joining the farewell ardas beside her friend, the teen going to kirtan, the young pharmacist sitting with the Name, and the father letting his daughter grow in the Master’s order."}
+ ],
+ "gaps": []
+}

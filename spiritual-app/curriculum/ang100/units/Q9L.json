@@ -1,0 +1,42 @@
+{
+ "group": "group.Q9L",
+ "read": "Bhagat Kabir Ji’s second shabad in Siree Raag (the third Bhagat shabad, after Bhagat Trilochan Ji’s) is addressed to a pandit; Darpan reads him as a scholar who praised yogic breath control. ‘Listen, pandit, to one wonder; now nothing can be said’: the One who has enticed gods, humans, ganas and celestial singers has bound the three worlds as with a girdle (one reading: Maya’s girdle; another: the Lord holding the worlds together). Rahao: the Sovereign Ram’s unstruck lute is playing, and by His glance attention is attached to that sound. Kabir Ji then takes up the distiller’s and the yogi’s language: the sky (one reading: the tenth gate) is the furnace, with two tubes (one reading: one drains off vice, the other draws in virtue) and a golden vessel (the pure heart) into which a most pure stream drips, the sweetest of tastes. A matchless thing has happened: breath itself is made the cup (Darpan: remembrance with every breath). In the three worlds there is one Yogi; tell me, who is king? (one reading: none beside the one Lord; another: the soul so united is above any king). Such knowledge of the Supreme has dawned; Kabir is dyed in His love. The rest of the world wanders in doubt; this mind is intoxicated with Ram’s elixir. The imagery of the still and the cup is borrowed to point beyond intoxicants and technique, not to endorse them.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=92",
+  "https://www.gurugranthdarpan.net/0092.html"
+ ],
+ "insights": [
+  {
+   "id": "Q9L.1",
+   "insight": "The wonder Kabir Ji tells the scholar cannot be put into words, and that does not make it less: it is pointed to, not proved or out-argued. The pause locates it in the Sovereign’s unstruck music, which attention is drawn into by His glance rather than reached by method.",
+   "evidence": ["sg.92.FCNK", "sg.92.69M4", "sg.92.ZK69", "sg.92.H97M"],
+   "misunderstanding": "That what cannot be described is less real, or that inner experience is a technique anyone can trigger on demand; or, the other way, that study and science are worthless.",
+   "change": "A person stops inventing words for, or dropping, what they cannot describe, takes fair criticism of their words without doubting what happened, and lets others not have words either.",
+   "lesson": "siree.Q9L"
+  },
+  {
+   "id": "Q9L.2",
+   "insight": "Kabir Ji borrows the still, the tubes, the golden vessel and the cup to say that the sweetest taste is love of Ram, with breath made the cup in remembrance. The delight is received, not produced: no buzz, protocol or rush can be tuned up into it, and its quietness is not weakness.",
+   "evidence": ["sg.92.92LQ", "sg.92.X4KU", "sg.92.QL2Y", "sg.92.ETBX"],
+   "misunderstanding": "Reading the imagery literally as endorsing intoxicants or as a breathing method; or treating spiritual practice as a way to engineer a peak and ranking quiet sweetness below a strong rush.",
+   "change": "A person notices the difference between a rush they make and a sweetness they are drawn into, stops scoring or forcing their practice, and keeps the part that is theirs: showing up, listening, remembering with ordinary breath, using their skill without chasing the buzz.",
+   "lesson": "siree.Q9L"
+  },
+  {
+   "id": "Q9L.3",
+   "insight": "Seeing one Yogi in all three worlds, Kabir Ji asks who else could be king; dyed in love, his mind is absorbed while the world wanders in doubt. The closing line describes absorption, not a rank over others.",
+   "evidence": ["sg.92.JQUW", "sg.92.HCB0", "sg.92.ETBX"],
+   "misunderstanding": "Spiritual superiority over ‘the rest of the world’, or dismissing people who do not share the experience.",
+   "change": "A person who has tasted something quiet speaks of it honestly, without mocking another’s search or setting themselves above people who do not ‘get it’.",
+   "lesson": "siree.Q9L"
+  }
+ ],
+ "lines": [
+  {"from": "sg.92.E2ZC", "to": "sg.92.E2ZC", "role": "heading", "lesson": "siree.Q9L", "why": "Heading naming Bhagat Kabir Ji in Siree Raag; every read credits him and places the shabad among the Bhagats’ hymns."},
+  {"from": "sg.92.FCNK", "to": "sg.92.H97M", "role": "focus", "lesson": "siree.Q9L", "why": "The wonder beyond words told to the pandit, the enticed worlds and the rahao (unstruck music, attention drawn by His glance): the child’s unforced stillness, the teen’s wordless morning (Q9L.1)."},
+  {"from": "sg.92.92LQ", "to": "sg.92.X4KU", "role": "support", "lesson": "siree.Q9L", "why": "The still, two tubes, golden vessel and pure stream: read as borrowed imagery for the sweetest taste, set against the young analyst’s buzz and the caterer’s rush (Q9L.2)."},
+  {"from": "sg.92.QL2Y", "to": "sg.92.JQUW", "role": "support", "lesson": "siree.Q9L", "why": "Breath made the cup (remembrance with every breath, not a method) and the one Yogi, who is king; carried in the young and adult reads (Q9L.2, Q9L.3)."},
+  {"from": "sg.92.HCB0", "to": "sg.92.ETBX", "role": "focus", "lesson": "siree.Q9L", "why": "Kabir Ji dyed in love, his mind intoxicated with Ram’s elixir while the world wanders in doubt: the true delight, guarded against superiority in the teen ‘get’ rival (Q9L.2, Q9L.3)."}
+ ],
+ "gaps": []
+}

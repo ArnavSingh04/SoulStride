@@ -1,0 +1,51 @@
+{
+ "group": "group.TDH",
+ "read": "The second shabad of Raag Maajh (Ang 94), a chaupada by Guru Ram Das Ji under the heading Maajh Mahalla 4, placed straight after the opening chaupada (HXD) whose open longing for the True Guru ends in a prayer to be united with Him. Four stanzas, no rahao. Stanza 1: Madhusudan, You are my mind, body and breath (praan); I know none other than Hari; if only by great fortune some saintly friend (sajan sant) would meet me and show me my dear Lord. Stanza 2: I have searched my own mind and body (man tan khojee) and, in Gurugranth Darpan's reading of bhaal bhaalaaee, had others search too; O my mother, how shall my dear Beloved be met? Joining the true congregation (satsangat) I ask for the trail (khoj dasaaee), for within the sangat the Lord God dwells. Stanza 3: my dear beloved True Guru is my protector; we are helpless children (baarik deen), cherish us (Gurugranth Darpan supplies \"O Lord\" as the one addressed); the perfect Guru is my mother and father; meeting the Guru as a lotus meets water, I open (vigasai). Stanza 4: without seeing the Guru sleep does not come (Gurugranth Darpan glosses need as inner peace); the pain of separation from the Guru is in my mind and body; Lord, be kind and unite me with the Guru; meeting the Guru, servant Nanak delights (rahasai). The movement runs from intimacy (the Lord as one's very breath) through searching inward and asking in the sangat, to the posture of a child before the Guru, and ends in longing and prayer. Following units (2X3, 5ZU, LEQ, 9RA) develop the hidden ache, spiritual hunger, giving the mind to the one who speaks the Word, and serving those who know the Lord.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=94",
+  "https://www.gurugranthdarpan.net/0094.html"
+ ],
+ "insights": [
+  {
+   "id": "TDH.1",
+   "insight": "The seeker searches in two directions at once: within his own mind and body, and in the true congregation, where he asks for the trail because the Lord dwells there. Neither replaces the other.",
+   "evidence": ["sg.94.WF3N", "sg.94.859J", "sg.94.7DHD"],
+   "misunderstanding": "That the way must be worked out alone and asking shows unreadiness; or the reverse, that the sangat replaces one's own searching; or that any crowd is automatically holy.",
+   "change": "A person who has been searching alone brings the real question to people gathered in the Name, and keeps their own inner practice too.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.2",
+   "insight": "We are helpless children praying to be cherished, and the perfect True Guru is protector, mother and father; the soul opens as a lotus opens on meeting water, not by its own effort. Arriving as a beginner who needs looking after is the posture, not a shame.",
+   "evidence": ["sg.94.XK5N", "sg.94.RB7D", "sg.94.HSYX"],
+   "misunderstanding": "That one must arrive competent and self-sufficient; or that dependence on the Guru means giving up adult responsibility.",
+   "change": "A person drops the performance of having it sorted and lets themselves be helped in; a parent lets the sangat and the Guru, not only themselves, answer a child's seeking.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.3",
+   "insight": "Intimacy does not end the search: the one who calls the Lord his mind, body and breath and knows no other still asks how to meet Him, and longs for a saintly friend to show the way.",
+   "evidence": ["sg.94.7MCK", "sg.94.29VX", "sg.94.HX5C"],
+   "misunderstanding": "That if the Lord is within me or everywhere, I should not need to seek or ask; or that one must already be certain before seeking.",
+   "change": "A person with long practice admits they are still asking, and treats 'Waheguru is everywhere' as no reason to stay alone.",
+   "lesson": "maajh.TDH"
+  },
+  {
+   "id": "TDH.4",
+   "insight": "Without the Guru's sight sleep does not come and separation aches in mind and body; the prayer is for the Lord to unite, and meeting the Guru brings delight.",
+   "evidence": ["sg.94.4ANM", "sg.94.LA2S", "sg.94.0PEF"],
+   "misunderstanding": "Reading the line as insomnia advice, a diagnosis or grief for a person.",
+   "change": "Longing is honoured as part of love and carried into prayer; it is read in place in every read rather than made the decision.",
+   "lesson": "maajh.TDH"
+  }
+ ],
+ "lines": [
+  {"from": "sg.94.7FQL", "to": "sg.94.7FQL", "role": "heading", "lesson": "maajh.TDH", "why": "Maajh Mahalla 4 heading naming Guru Ram Das Ji."},
+  {"from": "sg.94.7MCK", "to": "sg.94.HX5C", "role": "support", "lesson": "maajh.TDH", "why": "Stanza 1: the Lord as mind, body and breath, 'I know none but Hari', and the wish for a saintly friend to show the Beloved (TDH.3); enacted by the child told Waheguru is inside him and the mother with twenty years of paath who is still asking."},
+  {"from": "sg.94.WF3N", "to": "sg.94.7DHD", "role": "focus", "lesson": "maajh.TDH", "why": "Stanza 2, the first excerpt: searching mind and body, the question put to a mother, and asking for the trail in the true sangat where the Lord dwells (TDH.1); carried by the child's question slip, the teen's both-and plan and the mother asked by her daughter."},
+  {"from": "sg.94.XK5N", "to": "sg.94.HSYX", "role": "focus", "lesson": "maajh.TDH", "why": "Stanza 3, the second excerpt: the Guru as protector, mother and father; helpless children; the lotus opening on meeting water (TDH.2); carried by the young man arriving at a gurdwara as a beginner and the mother letting the sangat answer her child."},
+  {"from": "sg.94.4ANM", "to": "sg.94.0PEF", "role": "context", "lesson": "maajh.TDH", "why": "Stanza 4: no sleep without seeing the Guru, the ache of separation, the prayer to be united, Nanak's delight (TDH.4); read in place in every read and never turned into sleep advice."}
+ ],
+ "gaps": [],
+ "lessons": ["maajh.TDH"]
+}

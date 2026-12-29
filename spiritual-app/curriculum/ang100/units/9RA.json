@@ -1,0 +1,45 @@
+{
+  "group": "group.9RA",
+  "read": "Guru Ram Das Ji in Raag Maajh, the sixth of his seven Maajh chaupade: four numbered stanzas, no rahao. Stanza 1: I meditate on Govind’s virtues and Hari’s Naam; joining the sangat I settle Naam in the mind; the Lord is beyond reach and beyond the senses, and meeting the True Guru, Hari’s taste is enjoyed. Stanza 2: blessed, blessed are Hari’s people who have come to know the Lord God; I go and ask those people about Hari; I massage and wash their feet; meeting Hari’s people, Hari’s taste is drunk. Stanza 3: the True Guru, the Giver, has fixed Naam within; by great fortune the Guru’s darshan is found; the true nectar is received from the perfect Guru. Stanza 4: Lord, bring me into the true congregation, to the True Being; joining it, Hari’s Naam is meditated on; Nanak hears Hari’s story and speaks it, and through the Guru’s teaching is absorbed in Naam. The movement runs from sangat and the Guru, to the people who know Hari and the posture of going, asking and serving, back to the Guru as the Giver, and out into hearing and speaking. SriGranth renders stanza 2 as statements; Gurugranth Darpan glosses ਪੁਛਾ and ਮਲੋਵਾ (and ਬੋਲੀ in stanzas 3–4) as first-person wishes. It follows LEQ (giving the mind to the saint who speaks Gurbani) and precedes CG1 (one air, one clay, one Light).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=95",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=96",
+    "https://www.gurugranthdarpan.net/0095.html",
+    "https://www.gurugranthdarpan.net/0096.html"
+  ],
+  "insights": [
+    {
+      "id": "9RA.1",
+      "insight": "People are called blessed for one thing, having come to know Hari, and the response is a posture: go to them, ask them about Hari, and take the lowest, hands-on place of service beside them. The taste is drunk in the meeting, not extracted from a distance.",
+      "evidence": ["sg.96.XFXN", "sg.96.SNA2", "sg.96.MXLN"],
+      "misunderstanding": "That admiring, praising or collecting tips from someone close to Naam is enough, or, the other way, that foot-washing is a literal ritual or deference owed to anyone who claims holiness.",
+      "change": "A person stops watching, praising or quizzing from a distance and goes as a learner: working beside the person, asking about Waheguru rather than technique or status.",
+      "lesson": "maajh.9RA"
+    },
+    {
+      "id": "9RA.2",
+      "insight": "The Lord beyond reach is tasted through the True Guru, the Giver who fixes Naam within; darshan is great fortune. Honouring Hari’s people therefore points past them to the Guru, not to personality.",
+      "evidence": ["sg.95.D9DE", "sg.96.2Z0V", "sg.96.GWWP", "sg.96.WD0J"],
+      "misunderstanding": "That the person admired is the source, a saint to be titled and broadcast, or that the Lord is reached by one’s own cleverness.",
+      "change": "A person listens when someone points beyond themselves to the Guru, and passes that pointing on rather than building a pedestal.",
+      "lesson": "maajh.9RA"
+    },
+    {
+      "id": "9RA.3",
+      "insight": "In the true congregation Naam is meditated on; Nanak hears Hari’s story and speaks it, so what is received in company is passed on.",
+      "evidence": ["sg.95.Z1RT", "sg.95.62Y5", "sg.96.BHQA", "sg.96.Y5T5", "sg.96.VB6J"],
+      "misunderstanding": "That one must be an expert before speaking of Hari, or that what is heard is a private possession.",
+      "change": "A person passes on plainly what they heard and where it came from, and brings others into the company.",
+      "lesson": "maajh.9RA"
+    }
+  ],
+  "lines": [
+    {"from": "sg.95.8719", "to": "sg.95.8719", "role": "heading", "lesson": "maajh.9RA", "why": "Maajh Mahalla 4 heading naming Guru Ram Das Ji."},
+    {"from": "sg.95.Z1RT", "to": "sg.95.D9DE", "role": "context", "lesson": "maajh.9RA", "why": "Stanza 1 sets the frame of sangat and the True Guru through whom the unreachable Lord is tasted; summarised in every read (9RA.2, 9RA.3)."},
+    {"from": "sg.96.XFXN", "to": "sg.96.MXLN", "role": "focus", "lesson": "maajh.9RA", "why": "Stanza 2 is the first excerpt: blessed are those who know Hari; go, ask about Hari, serve with your hands; the taste comes in meeting. Each stage tests one side of it: going rather than watching (child), what to ask (teen), where the person points (young), coming as a learner rather than a manager or fan (adult) (9RA.1)."},
+    {"from": "sg.96.2Z0V", "to": "sg.96.2Z0V", "role": "focus", "lesson": "maajh.9RA", "why": "Second excerpt: the True Guru, the Giver, fixed Naam within. It keeps the honour pointing past the admired person, enacted by Tejpal ji, Avtar ji and Manjeet each naming the Guru as the giver (9RA.2)."},
+    {"from": "sg.96.GWWP", "to": "sg.96.WD0J", "role": "support", "lesson": "maajh.9RA", "why": "Darshan by great fortune and nectar from the perfect Guru complete stanza 3; read in the young and adult stages as the turn to the Guru (9RA.2)."},
+    {"from": "sg.96.BHQA", "to": "sg.96.VB6J", "role": "support", "lesson": "maajh.9RA", "why": "Stanza 4: true company, hearing Hari’s story and speaking it; behind the young podcast item (bring people into the room) and the adult citation item (pass on where it comes from) (9RA.3)."}
+  ],
+  "gaps": []
+}

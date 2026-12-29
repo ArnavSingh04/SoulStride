@@ -1,0 +1,41 @@
+{
+ "group": "group.F22",
+ "read": "Pauri 21, the closing pauri of Guru Ram Das Ji's Siree Raag Vaar on Ang 91, after Guru Amar Das Ji's saloks BWG (life and body are the Giver's; the Guru gives himself to those who remember the Formless) and S5Q (meeting the Guru the mind is turned around and treasures follow behind). Pauri 20 has just said to speak whatever work one wants done to Hari. The Guru now speaks as a dhaadhee, the kind of bard who sang vaars at a patron's door and was rewarded with gifts: I am the minstrel of Hari, my Lord and Master, come to Hari's door. Hari heard the cry within (inside the court, or in another reading inside the singer) and brought the minstrel before Him (mukh laaeaa: given audience). Calling him, Hari asked: for what purpose have you come? The answer: Merciful Lord, give me always (nit) the gift of meditating on Hari's Name. The Giver had Nanak repeat Hari's Name (japaaeaa, causative) and robed him in honour (painaaeaa). The numbering 21 and 1 closes the Vaar, with the scribal mark sudh (checked). Kabir Ji's Siree Raag shabads follow.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "F22.1",
+   "insight": "Asked by the Master himself what he has come for, the minstrel, who might be expected to name a reward, asks for one thing, given daily: remembrance of the Name. Beneath other asks, which pauri 20 welcomes, the deepest request is the ongoing gift of remembering, not a payout.",
+   "evidence": ["sg.91.D9U6", "sg.91.NGMW", "sg.91.R5N7"],
+   "misunderstanding": "That one comes to Waheguru to get something, and remembering is only the route to it; or, overcorrecting, that asking for practical needs is wrong.",
+   "change": "A person brings their needs without shame, notices what they have found at the door beyond those needs, and asks first, each day, to keep remembering, also after the need is met.",
+   "lesson": "siree.F22"
+  },
+  {
+   "id": "F22.2",
+   "insight": "The cry is heard within and the singer is called near before he names anything; no test of proper words or record of service comes first.",
+   "evidence": ["sg.91.0WAQ", "sg.91.NGMW"],
+   "misunderstanding": "That without a request, the right words or a performance there is no point coming, or one will not be heard.",
+   "change": "A person stays at the door with nothing to ask, and helps others call in their own words without waiting for a perfect form.",
+   "lesson": "siree.F22"
+  },
+  {
+   "id": "F22.3",
+   "insight": "Even the remembering is the Giver's doing (japaaeaa), and the robe of honour comes as gift, not as a fee for the song.",
+   "evidence": ["sg.91.6ZFY"],
+   "misunderstanding": "That honour is wages earned by praise or service, so it must be claimed, or else refused to prove one's purity.",
+   "change": "A person who earns a living by sacred work keeps a daily remembrance that nobody pays for, and receives honour with thanks without making it the point.",
+   "lesson": "siree.F22"
+  }
+ ],
+ "lines": [
+  {"from": "sg.91.3V7Q", "to": "sg.91.3V7Q", "role": "heading", "lesson": "siree.F22", "why": "'Paurree' heading; the pauri is by Guru Ram Das Ji, after Guru Amar Das Ji's saloks BWG and S5Q."},
+  {"from": "sg.91.D9U6", "to": "sg.91.0WAQ", "role": "support", "lesson": "siree.F22", "why": "The minstrel at the Master's door, heard within and called near; every read sets up the dhaadhee who might ask a reward; the child recall teaches being called near before asking anything, and the young items teach coming with nothing to ask and being heard without proper words (F22.1, F22.2)."},
+  {"from": "sg.91.NGMW", "to": "sg.91.R5N7", "role": "focus", "lesson": "siree.F22", "why": "'For what purpose have you come?' and 'give me always the gift of meditating on the Name': the question every stage meets and the daily request it answers with (F22.1)."},
+  {"from": "sg.91.6ZFY", "to": "sg.91.6ZFY", "role": "focus", "lesson": "siree.F22", "why": "The Giver has Nanak repeat the Name and robes him; taught in the adult siropa item and recall as honour received as gift, and closing the Vaar with numbering and the mark sudh (F22.3)."}
+ ],
+ "gaps": []
+}

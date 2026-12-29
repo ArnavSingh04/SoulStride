@@ -1,0 +1,58 @@
+{
+ "group": "group.HXD",
+ "read": "The first shabad of Raag Maajh (Ang 94), placed straight after the Bhagat bani that closes Siree Raag: the heading Raag Maajh Chaupade Ghar 1 Mahalla 4 and the full Mool Mantar open the Raag, then Guru Ram Das Ji's chaupada of four stanzas with no rahao. Stanza 1: Hari's Naam pleases my mind; by great fortune I have meditated on it; through the perfect Guru its fulfilment (sidh) came, and rare is the one who walks by the Guru's teaching. Stanza 2: I have tied Hari's Naam in my hem as provision (kharach) for the journey; this companion of my life always goes with me; the perfect Guru has made Naam firm in me, a wealth that does not move. Stanza 3: Hari is my friend, my beloved Sovereign; if only someone would bring Him and revive my life; I cannot stay without seeing my Beloved, and my tears keep flowing. Stanza 4: the True Guru is my friend since childhood (baal sakhaaee); O my mother, I cannot stay without that sight; dear Lord, be gracious and unite me with the Guru; servant Nanak has Hari's wealth in his hem. The movement is from settled possession of Naam to an open cry of longing, without the longing cancelling the possession: the closing words repeat the 'wealth in the hem' of stanza 2. The shabad sets the key of Guru Ram Das Ji's Maajh chaupadas; TDH, which follows, turns the same longing into searching and asking in the sangat.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=94",
+  "https://www.gurugranthdarpan.net/0094.html"
+ ],
+ "insights": [
+  {
+   "id": "HXD.1",
+   "insight": "Longing for the Guru's sight is voiced openly, with tears and 'I cannot stay without seeing', and spoken to a close confidante ('my mother'). It is love, not weakness, failure or something to hide.",
+   "evidence": ["sg.94.3K7J", "sg.94.W441"],
+   "misunderstanding": "Treating the ache as weakness to be joked away or hidden; or equating it with romantic heartbreak, homesickness or grief for a person; or making tears a test of sincerity.",
+   "change": "A person stops hiding or laughing off the pull towards the Guru and says it to someone close.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.2",
+   "insight": "The True Guru is called a friend since childhood (baal sakhaaee): longing can be for a presence long known, so a pull that returns after years away is an old friendship, not mere nostalgia or guilt.",
+   "evidence": ["sg.94.XRU1"],
+   "misunderstanding": "Reading the line as literal biography, or reading a returning pull as only nostalgia for childhood or as guilt for having been away.",
+   "change": "Familiar faith is felt again as friendship that still matters now.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.3",
+   "insight": "Naam tied in the hem is provision for the journey and a companion of life that always goes along; the perfect Guru makes it firm, a wealth that does not move. It goes wherever one goes.",
+   "evidence": ["sg.94.3SQS", "sg.94.LC3V", "sg.94.UTM1"],
+   "misunderstanding": "That Naam belongs only to one place (home, the gurdwara) or is a possession one controls by effort.",
+   "change": "A person keeps remembering the Name in unfamiliar places and keeps daily practice rather than dropping it.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.4",
+   "insight": "Having and longing sit together: the speaker already carries Naam as unmoving wealth and still cannot stay without the Guru's sight; the closing words return to the wealth in the hem. One reading: longing does not mean the Naam is lost, and the Naam does not end the longing.",
+   "evidence": ["sg.94.UTM1", "sg.94.3K7J", "sg.94.RPA9"],
+   "misunderstanding": "That if I truly had Naam, or if Waheguru is everywhere, I should not ache for the Guru; or that the ache proves my practice has failed and must be fixed by more effort or dropped.",
+   "change": "A person keeps their practice and lets the longing be, instead of reading it as a verdict on themselves.",
+   "lesson": "maajh.HXD"
+  },
+  {
+   "id": "HXD.5",
+   "insight": "'If only someone would bring Him' and 'Lord, be gracious, unite me with the Guru': the longing asks to be brought near, by grace and by others, rather than striving alone or waiting for better conditions.",
+   "evidence": ["sg.94.11XT", "sg.94.RPA9"],
+   "misunderstanding": "That union is achieved by one's own effort alone, or that longing must wait until life allows it.",
+   "change": "A person asks the Lord and asks people who can help to bring them nearer, and helps bring others near.",
+   "lesson": "maajh.HXD"
+  }
+ ],
+ "lines": [
+  {"from": "sg.94.2EAB", "to": "sg.94.Y5CM", "role": "heading", "lesson": "maajh.HXD", "why": "Raag Maajh Chaupade Ghar 1 Mahalla 4 heading naming Guru Ram Das Ji, and the full Mool Mantar opening the Raag."},
+  {"from": "sg.94.S692", "to": "sg.94.3AWZ", "role": "context", "lesson": "maajh.HXD", "why": "Stanza 1 sets the devotional ground (Naam pleases the mind, fulfilment through the perfect Guru); 'rare is the one who walks by the Guru's teaching' is read in place, not taught as a verdict on others."},
+  {"from": "sg.94.3SQS", "to": "sg.94.UTM1", "role": "focus", "lesson": "maajh.HXD", "why": "Stanza 2, the second excerpt: Naam tied in the hem as provision, a companion that always goes along, made firm by the Guru (HXD.3); the 'wealth in the hem' that the last line repeats (HXD.4). Enacted by the child's bedtime Waheguru at a sleepover and the young woman keeping her morning paath."},
+  {"from": "sg.94.HD2V", "to": "sg.94.RPA9", "role": "focus", "lesson": "maajh.HXD", "why": "Stanzas 3 and 4, the first excerpt: Hari the friend, 'if only someone would bring Him', tears, the True Guru a friend since childhood, 'mother, I cannot stay without that sight', and the prayer to be united with the Guru (HXD.1, HXD.2, HXD.4, HXD.5)."}
+ ],
+ "gaps": [],
+ "lessons": ["maajh.HXD"]
+}

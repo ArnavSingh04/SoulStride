@@ -1,0 +1,49 @@
+{
+ "group": "group.0T9",
+ "read": "Bhagat Ravidas Ji's one shabad in Siree Raag, the last of the Bhagats' shabads in the raag, following Bhagat Beni Ji's (23C). Under a bare Siree Raag heading it opens with intimate boldness: You and I, I and You, what difference is there between us? Like gold and the bracelet made of it, like water and its waves: one substance in different forms. Rahao: Infinite One, if we did no wrong, how would You have the name Patit Paavan, purifier of the fallen? Verse 2: You are the leader and the inner-knower; the servant is known through the Lord and the Lord through the servant (Darpan hears an appeal to the Lord's own name: a master is judged by his servants). Verse 3: grant me understanding so that this body worships You while it lasts; Ravidas asks that someone help him understand the One who pervades all equally (sam dal). Darpan's summary: the felt separation comes from wrongdoing and forgetting, and the shabad asks for the understanding that removes it. The voice is a devotee's argument with the Lord, naming wrongdoing plainly and bringing it to the Purifier, never an excuse for it.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=93",
+  "https://www.gurugranthdarpan.net/0093.html"
+ ],
+ "insights": [
+  {
+   "id": "0T9.1",
+   "insight": "There is no real gap between the Lord and the devotee: gold and bracelet, water and wave are one substance in different forms. The distance a person feels after wrongdoing is not the truth of where they stand.",
+   "evidence": ["sg.93.Y2F1", "sg.93.6M96"],
+   "misunderstanding": "An ego-claim 'I am God', or erasing the loving relationship of servant and Master that verse 2 keeps.",
+   "change": "A person who feels too far away after a wrong stops waiting outside for a clean record and comes near as they are; the 'wait until I've earned it' option is a rival at every stage (kirtan until sure, go back when paid, someone with a clean record should read, more time).",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.2",
+   "insight": "Ravidas's daring Rahao: if we never did wrong, how would the Lord be known as Purifier of the fallen? Wrongs are named plainly and brought to the Purifier rather than hidden, shrunk or used as a reason to stay away.",
+   "evidence": ["sg.93.D886", "sg.93.EQKY"],
+   "misunderstanding": "That wrongdoing is excused, harmless or encouraged because grace will follow.",
+   "change": "Shame stops being a reason to hide; a person tells the whole truth and repairs what is theirs to repair. Minimising options ('only game money', 'helps nobody to drag it up') and self-punishing ones ('worst friend', 'hypocrite, step down') are rivals; every key faces the harm.",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.3",
+   "insight": "Lord and servant make each other known; the servant's life reveals the Master, and Ravidas appeals to the Lord's own name as purifier.",
+   "evidence": ["sg.93.RCD3", "sg.93.J4V6"],
+   "misunderstanding": "That a devotee's standing comes from birth, position or a spotless record.",
+   "change": "Named in the teen, young and adult reads as context for the bold appeal; not separately scored.",
+   "lesson": "siree.0T9"
+  },
+  {
+   "id": "0T9.4",
+   "insight": "Ravidas asks for understanding so that his embodied life becomes worship, and for someone to help him see the One equally present in all, including those who have fallen.",
+   "evidence": ["sg.93.91V2", "sg.93.C9U0"],
+   "misunderstanding": "That this understanding is achieved by oneself rather than asked for, or that some people (those who did wrong) are outside the One's presence.",
+   "change": "A person extends the same nearness to others who did wrong: the child's recall (Ebo at the carpet), the teen's recall (Dilan and the camp chat) and the adult story (Mahika at the food van, and noticing 'part of me still has her outside').",
+   "lesson": "siree.0T9"
+  }
+ ],
+ "lines": [
+  {"from": "sg.93.XBAW", "to": "sg.93.XBAW", "role": "heading", "lesson": "siree.0T9", "why": "Bare Siree Raag heading; the reads name Bhagat Ravidas Ji (named in the last line) and place the shabad after Bhagat Beni Ji's as the last Bhagat shabad of the raag."},
+  {"from": "sg.93.Y2F1", "to": "sg.93.EQKY", "role": "focus", "lesson": "siree.0T9", "why": "First excerpt: 'You and I, what difference? Gold and bracelet, water and wave' and the Rahao, without our wrongs how would You be Purifier of the fallen. The centre of the lesson: wrongs named and brought near, not a wall (0T9.1, 0T9.2); 'one reading' marks the interpretive step."},
+  {"from": "sg.93.RCD3", "to": "sg.93.J4V6", "role": "support", "lesson": "siree.0T9", "why": "Leader and inner-knower; the servant known through the Lord and the Lord through the servant (0T9.3). Paraphrased in the teen, young and adult reads; keeps the servant–Master relationship so the opening is not read as a claim to divinity."},
+  {"from": "sg.93.91V2", "to": "sg.93.C9U0", "role": "focus", "lesson": "siree.0T9", "why": "Second excerpt: the request for understanding so the body worships, and Ravidas asking to understand the One equally present in all (0T9.4). Grounds the recalls and adult story that extend nearness to others who did wrong; taught as a request, never as an achievement."}
+ ],
+ "gaps": []
+}

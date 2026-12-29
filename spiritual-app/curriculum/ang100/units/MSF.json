@@ -1,0 +1,51 @@
+{
+  "group": "group.MSF",
+  "read": "Guru Arjan Dev Ji, Maajh Mahalla 5, the third of his Maajh shabads (numbered 3/10), a contemplative first-person testimony in four stanzas with no rahao. It follows the shabad of longing for the Guru's darshan (MRB) and the shabad of the Father we all share (HRV), and speaks from arrival. Stanza 1: the unstruck melody sounds in sahaj, easy poise; through the Shabad there is constant bliss and play; in the cave of sahaj there is deep absorption and a high seat is set up. Stanza 2: after wandering round (or turning back again and again), I have come back into my own home; what I longed for I have found; O saints, I am satisfied and full; the Guru has shown me the anbhau Purakh (rendered 'the Fearless One' or 'the One known by direct experience', Darpan: inner illumination). Stanza 3: the One Himself is king and people, beyond desire and the enjoyer, seated on the throne as true judge, and all crying out has ended (or: every plea is answered). Stanza 4: as I saw, so I have said; the one who grasps the secret tastes its sweetness; light has merged in light and peace is found; Nanak, the One has spread out everywhere. The next shabad (9MM) turns to the bride adorned by the Beloved.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=97",
+    "https://www.gurugranthdarpan.net/0097.html"
+  ],
+  "insights": [
+    {
+      "id": "MSF.1",
+      "insight": "After wandering round, the speaker comes back into his own home and finds there exactly what he longed for; he is satisfied and full because the Guru has shown him the all-pervading One. The search had been moving outward through other houses; arrival is a return, not a better destination.",
+      "evidence": ["sg.97.XCVL", "sg.97.H5RY", "sg.97.2V9F"],
+      "misunderstanding": "That what I am looking for must be somewhere else: in the other house, the next goal, a better place or a later time; or, overcorrecting, that the shabad condemns travel, ambition, owning a home or a village.",
+      "change": "A person notices the search moving to the next door and stays, as they are, in the place and hour already given, letting the Guru's Word show what was sought there.",
+      "lesson": "maajh.MSF"
+    },
+    {
+      "id": "MSF.2",
+      "insight": "The yogi's cave is moved inside: the cave of sahaj, easy poise, where the Shabad gives constant delight and a music sounds that no one strikes. Arrival is rest received, not a feeling forced, held on to or protected by withdrawal.",
+      "evidence": ["sg.97.8VDM", "sg.97.P5TT", "sg.97.Q1YY"],
+      "misunderstanding": "Reading the cave literally as retreat from people and phones, treating Gurbani as a calming track to switch on, or gripping a moment of ease to make it last.",
+      "change": "A person lets a moment of ease come and go without grasping it, making it a rule, or using the Shabad as a remedy.",
+      "lesson": "maajh.MSF"
+    },
+    {
+      "id": "MSF.3",
+      "insight": "The One is king and people, detached and enjoyer, the true judge before whom all crying out ends; light merges in light and Nanak sees the One spread everywhere. Because the One is in every person and place, the home the Guru shows is not locked in any one place.",
+      "evidence": ["sg.97.B3DQ", "sg.97.YTMU", "sg.97.6ZGV", "sg.97.YPNW"],
+      "misunderstanding": "That closeness to the One belongs to a special place (a parent's voice, a village courtyard, an island) and is absent elsewhere.",
+      "change": "A person recognises the same One in an ordinary front room, a bed in the other house or a bus stop.",
+      "lesson": "maajh.MSF"
+    },
+    {
+      "id": "MSF.4",
+      "insight": "'As I saw, so I have said; the one who grasps the secret tastes its sweetness': the Guru speaks as a witness, and the taste comes to the one who grasps the secret rather than to the one who copies the account.",
+      "evidence": ["sg.97.TN5C", "sg.97.B17P"],
+      "misunderstanding": "That the testimony can be acquired by argument or by reproducing someone else's experience.",
+      "change": "A person receives the Guru's witness as an invitation to taste, not a claim to imitate.",
+      "lesson": "maajh.MSF"
+    }
+  ],
+  "lines": [
+    {"from": "sg.97.DXX8", "to": "sg.97.DXX8", "role": "heading", "lesson": "maajh.MSF", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.97.8VDM", "to": "sg.97.Q1YY", "role": "focus", "lesson": "maajh.MSF", "why": "Stanza 1, second excerpt: unstruck music, the Shabad's constant delight and the cave of sahaj (MSF.2); carries the teen jetty and ferry items and the adult bus-stop item on ease without grasping or walling off."},
+    {"from": "sg.97.XCVL", "to": "sg.97.2V9F", "role": "focus", "lesson": "maajh.MSF", "why": "Stanza 2, first excerpt and anchor: home again in one's own house, found what was longed for, satisfied as the Guru showed the One (MSF.1); every stage's search for the next house, place or goal turns on it."},
+    {"from": "sg.97.B3DQ", "to": "sg.97.6ZGV", "role": "support", "lesson": "maajh.MSF", "why": "Stanza 3: the One as king and people, detached and enjoyer, the true judge before whom all crying out ends (MSF.3); read in the young and adult stories and behind the adult key that the One is in the front room too."},
+    {"from": "sg.97.TN5C", "to": "sg.97.B17P", "role": "support", "lesson": "maajh.MSF", "why": "Stanza 4 opening: 'as I saw, so I have said', and taste for the one who grasps the secret (MSF.4); read in the teen and young stories to keep the lesson as testimony and taste rather than technique."},
+    {"from": "sg.97.YPNW", "to": "sg.97.YPNW", "role": "focus", "lesson": "maajh.MSF", "why": "Closing line, third excerpt: light merged in light and Nanak sees the One spread everywhere (MSF.3); grounds the child's 'Waheguru at Papa's too' and the adult's front room and bus stop."}
+  ],
+  "gaps": []
+}
