@@ -1,0 +1,44 @@
+{
+  "group": "group.AP1",
+  "read": "Guru Arjan Dev Ji, Raag Maajh, Mahalla 5, a four-stanza shabad with no rahao that crosses from Ang 99 to Ang 100 at its last stanza (closing numbers 4/11/18). Stanza 1: I ask one thing of all the saints; I make my plea with pride set aside; countless times I offer myself; give me the dust of the saints. Stanza 2: You are the Giver and the Maker of destiny, all-powerful and ever the giver of peace; everyone receives from You; bring this opportunity of ours (aausar, which Darpan reads as this human birth) to fulfilment. Stanza 3: by the sight of You the dwellings (body and self) are made pure; they alone have conquered the hard fortress of the self (aatam garr bikham); Giver and Maker, no warrior is as great as You. Stanza 4: the saints’ dust has touched my face; evil-mindedness and wretched wrong understanding are gone; seated in the true home, singing praise, Nanak says falsehood is destroyed. The movement runs from a humble request made with pride set aside, through the Giver from whom everything is received, to the fortress of the self taken by grace rather than one’s own bravery, and ends in settled praise. It follows group.F03 (shabad 10/17: blessed the moment the True Guru was met; Naam as food and clothing) and precedes group.6YU (do not let me forget the great Giver).",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=99",
+    "https://www.gurugranthdarpan.net/0099.html",
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=100",
+    "https://www.gurugranthdarpan.net/0100.html"
+  ],
+  "insights": [
+    {
+      "id": "AP1.1",
+      "insight": "The self is a hard fortress (aatam garr bikham), and pride guards it. Guru Arjan Dev Ji does not storm it: he asks, with pride set aside, for the humblest gift, the dust of the saints, and says no warrior is as great as the Lord. One application: the step that opens the fortress is a small humbling one, asking, admitting or learning from someone, rather than a harder solo campaign.",
+      "evidence": ["sg.99.BPLV", "sg.99.XX69", "sg.99.JE9S", "sg.99.JHUB", "sg.99.DMU6", "sg.99.TEMS"],
+      "misunderstanding": "Having to ask means I have lost; real strength is sorting myself out alone. Or the reverse: humility means putting myself down or bowing to anyone who claims holiness.",
+      "change": "Notice when “I’ll handle it myself” is guarding pride rather than serving the task, and take the small humbling step of asking, admitting or learning, without turning it into a show of self-abasement.",
+      "lesson": "maajh.AP1"
+    },
+    {
+      "id": "AP1.2",
+      "insight": "Everything is received from the Giver, who is all-powerful and the giver of peace; the prayer is that this opportunity, this human life, be brought to fulfilment.",
+      "evidence": ["sg.99.SW4E", "sg.99.CREW", "sg.99.MD63"],
+      "misunderstanding": "That “fulfilment” means worldly success, or that a good record is something to defend.",
+      "change": "See life as an opportunity to complete, not a reputation to defend; remember that good things often arrive through other people.",
+      "lesson": "maajh.AP1"
+    },
+    {
+      "id": "AP1.3",
+      "insight": "When the saints’ dust touches the face, evil-mindedness and wrong understanding go, and one sits in the true home singing praise while falsehood is destroyed. Humility is the doorway to clarity and truth, not to grovelling.",
+      "evidence": ["sg.100.N5US", "sg.100.Y96L", "sg.100.WMK8"],
+      "misunderstanding": "That one humble moment erases every fault instantly, or that humility is a display of shame.",
+      "change": "After setting pride aside, let the truth stand without re-defending it, and let others take their own time.",
+      "lesson": "maajh.AP1"
+    }
+  ],
+  "lines": [
+    {"from": "sg.99.9584", "to": "sg.99.9584", "role": "heading", "lesson": "maajh.AP1", "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."},
+    {"from": "sg.99.BPLV", "to": "sg.99.JE9S", "role": "focus", "lesson": "maajh.AP1", "why": "Stanza 1: one request to all the saints, made with pride set aside, for the dust of the saints; the humble asking that every stage decision turns on (AP1.1)."},
+    {"from": "sg.99.SW4E", "to": "sg.99.MD63", "role": "context", "lesson": "maajh.AP1", "why": "Stanza 2: the Giver from whom all receive, and the prayer that this opportunity of life be fulfilled; read in every stage and carried into the adult take-away (AP1.2)."},
+    {"from": "sg.99.JHUB", "to": "sg.99.TEMS", "role": "focus", "lesson": "maajh.AP1", "why": "Stanza 3: the hard fortress of the self, conquered only by those made pure by the Lord’s sight, and no warrior like the Lord; the unit’s distinctive image, set against the solo campaigns in every story (AP1.1)."},
+    {"from": "sg.100.N5US", "to": "sg.100.WMK8", "role": "support", "lesson": "maajh.AP1", "why": "Stanza 4 (Ang 100): the dust on the face, wrong thinking destroyed, praise in the true home; supports the feedback that answers the self-abasing rivals, since humility ends in clarity, not grovelling (AP1.3)."}
+  ],
+  "gaps": []
+}

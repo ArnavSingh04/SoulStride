@@ -1,0 +1,106 @@
+{
+ "group": "group.8T6",
+ "read": "Guru Arjan Dev Ji, Raag Maajh, Ang 98: a chaupada of four stanzas with no rahao, numbered 6 (13 overall), each stanza turning on 'guramukh' (through the Guru). It follows ZK5, where scriptures, worship, pilgrimage, yoga postures, austerity and wandering bring not a moment's peace until grace brings the company of the holy, and precedes NA5 (all within the One Will). Stanza 1: the Supreme, boundless, radiant Lord, beyond reach, senses, sight and understanding (agam agochar alakh abhev); merciful to those in need, Sustainer, Gobind; remember Hari as Gurmukh and find release. Stanza 2: through the Guru Madhusudan carries across; through the Guru Krishna Murari is the companion; the merciful Damodar is found through the Guru, in no other way (horat kitai na bhaatee), which Gurugranth Darpan reads against the ritual and technique of the previous shabad. Stanza 3: Keshav needs no food and bears no enmity; millions worship His feet; the one in whose heart Hari dwells through the Guru is the one-pointed devotee (bhagat ikaatee). Stanza 4: His sight is never fruitless; boundless, all-powerful, ever-giving; through the Guru the Name is remembered and one crosses over; Nanak, few know this state. Names familiar from Vaishnava devotion are praise of the one formless Lord, held within the Gurmukh frame.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=98",
+  "https://www.gurugranthdarpan.net/0098.html"
+ ],
+ "insights": [
+  {
+   "id": "8T6.1",
+   "insight": "The One stays beyond reach, senses, sight and understanding, and yet through the Guru that same One carries across, keeps company and is found. The distance is not closed by one's own picture, proof or bargain, and it is not a reason to keep God far away.",
+   "evidence": [
+    "sg.98.JBY1",
+    "sg.98.0C2W",
+    "sg.98.5FTU",
+    "sg.98.A3D2",
+    "sg.98.P5F2",
+    "sg.98.5EBS",
+    "sg.98.QK24"
+   ],
+   "misunderstanding": "That the Lord is too vast to be close to me, or close only on terms I can hold (a picture, an argument, a deal); or that being carried across is a promise of a particular worldly outcome.",
+   "change": "A person stops waiting to understand or secure God before turning to Him, brings the real question or fear to the Guru's Word, and drops the bargain.",
+   "lesson": "maajh.8T6"
+  },
+  {
+   "id": "8T6.2",
+   "insight": "Names many Hindus hold dear (Krishna, Murari, Madhusudan, Damodar, Keshav, Gobind) are praise of the one formless Lord; 'in no other way' names the necessity of the Guru's way, and the same shabad says the Lord bears no one enmity and that the devotee is the one in whose heart He dwells through the Guru.",
+   "evidence": [
+    "sg.98.A3D2",
+    "sg.98.P5F2",
+    "sg.98.5EBS",
+    "sg.98.H67A",
+    "sg.98.1DBH",
+    "sg.98.EMZ0"
+   ],
+   "misunderstanding": "Reading the names as worship of an avatar, as proof that every path is the same, or using 'in no other way' as a verdict against people of other faiths.",
+   "change": "A person meets other traditions' names and claims with respect, neither ranking nor flattening, while keeping the Gurmukh path as their own.",
+   "lesson": "maajh.8T6"
+  },
+  {
+   "id": "8T6.3",
+   "insight": "The Lord needs nothing, is ever-giving and His sight is never fruitless; few know this state.",
+   "evidence": [
+    "sg.98.H67A",
+    "sg.98.7X1W",
+    "sg.98.T1ME",
+    "sg.98.QK24"
+   ],
+   "misunderstanding": "That devotion or seva can pay the Lord for an outcome, or that 'few know' makes the knower an elite.",
+   "change": "Seva offered as thanks rather than payment, and humility about one's own spiritual state.",
+   "lesson": "maajh.8T6"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.98.KL7G",
+   "to": "sg.98.KL7G",
+   "role": "heading",
+   "lesson": "maajh.8T6",
+   "why": "Maajh Mahalla 5 heading naming Guru Arjan Dev Ji."
+  },
+  {
+   "from": "sg.98.JBY1",
+   "to": "sg.98.0C2W",
+   "role": "focus",
+   "lesson": "maajh.8T6",
+   "why": "Second excerpt: the Supreme beyond reach, senses, sight and understanding; the distance every stage starts from (empty page, galaxies, shouting into the sky) (8T6.1)."
+  },
+  {
+   "from": "sg.98.5FTU",
+   "to": "sg.98.5FTU",
+   "role": "support",
+   "lesson": "maajh.8T6",
+   "why": "Kind to those in need, Gobind; remember Hari as Gurmukh and find release: grounds the teen cliff rival feedback (kind to the small) and is taught in the teen, young and adult reads (8T6.1)."
+  },
+  {
+   "from": "sg.98.A3D2",
+   "to": "sg.98.5EBS",
+   "role": "focus",
+   "lesson": "maajh.8T6",
+   "why": "Opening excerpt: through the Guru Madhusudan carries across, Krishna Murari is companion, Damodar is found, in no other way; carries the child Krishna question, the young reel and the adult refusal of a guaranteed outcome (8T6.1, 8T6.2)."
+  },
+  {
+   "from": "sg.98.H67A",
+   "to": "sg.98.H67A",
+   "role": "focus",
+   "lesson": "maajh.8T6",
+   "why": "Third excerpt: Keshav needs nothing and bears no enmity; grounds the young reply and stitch items and the adult langar recall (8T6.2, 8T6.3)."
+  },
+  {
+   "from": "sg.98.1DBH",
+   "to": "sg.98.EMZ0",
+   "role": "support",
+   "lesson": "maajh.8T6",
+   "why": "Millions worship His feet; the one-pointed devotee is the one in whose heart Hari dwells through the Guru; named in the young read (8T6.2)."
+  },
+  {
+   "from": "sg.98.7X1W",
+   "to": "sg.98.QK24",
+   "role": "support",
+   "lesson": "maajh.8T6",
+   "why": "Never-fruitless sight and ever-giving power (teen and adult reads, adult langar recall); crossing over through the Name (child, teen and adult reads); few know this state, the spiritual state the Name brings, read as humility in the teen, young and adult reads and the young take (8T6.1, 8T6.3)."
+  }
+ ],
+ "gaps": []
+}
