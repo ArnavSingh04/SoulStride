@@ -74,7 +74,7 @@ test('the vendored Preview 120 acceptance path is byte-identical to 57bd63d and 
   a.equal(released.digest,'5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a');
   a.equal(stored[0].digest,'813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf');
   a.equal(interim.version,next.previous);
-  a.deepEqual([next.version,next.previous],['2.12.0','2.11.0']);
+  a.deepEqual([next.version,next.previous],['2.13.0','2.12.0']);
 });
 
 test('a 3.x label would be refused by Preview 120, so the course stays on the 2.x line',()=>{

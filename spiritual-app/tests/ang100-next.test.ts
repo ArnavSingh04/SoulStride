@@ -191,13 +191,14 @@ test('the staged successor chains onto every published edition and cannot withdr
   const corpus=courseCorpus();
   const p29=project({version:'2.9.0',previous:'2.8.0',...released,measure:false,title:id=>corpus.passages.find(x=>x.id===id)!.title});
   const editions=chain({manifest:p29.manifest,digest:p29.digest});
-  a.deepEqual(editions.map(e=>e.version),['2.9.0','2.10.0','2.11.0']);
+  a.deepEqual(editions.map(e=>e.version),['2.9.0','2.10.0','2.11.0','2.12.0']);
   a.deepEqual(storedEditions().map(e=>[e.version,e.sha256]),
     [['2.10.0','813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf'],
-     ['2.11.0','7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d']]);
+     ['2.11.0','7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d'],
+     ['2.12.0','5de78766a83ffc8cd607aec8074526a80b97f59bac1f15a87db6fb33865745c4']]);
   const interim=editions.at(-1)!.manifest,floor=interim.teaching!.inventory.length;
   const b=compileNext({floor}),p=projectNext(b);
-  a.deepEqual([p.manifest.version,p.manifest.previous],['2.12.0','2.11.0']);
+  a.deepEqual([p.manifest.version,p.manifest.previous],['2.13.0','2.12.0']);
   a.deepEqual(successorIssues(p.manifest,editions),[]);
   a.ok(p.manifest.teaching!.inventory.length>=floor);
   // A story published in an earlier edition keeps its first excerpt.
@@ -205,9 +206,9 @@ test('the staged successor chains onto every published edition and cannot withdr
   const moved=structuredClone(p.manifest),e=moved.catalog.find(x=>x.id===story.id)!;
   e.focus!.spans[0]=e.focus!.spans[0].slice(0,-1);
   e.lineIds=e.focus!.spans.flat();
-  a.match(successorIssues(moved,editions).join('\n'),new RegExp('2\\.1[01]\\.0 '+story.id.replaceAll('.','\\.')+' changed its first excerpt'));
+  a.match(successorIssues(moved,editions).join('\n'),new RegExp('2\\.1[012]\\.0 '+story.id.replaceAll('.','\\.')+' changed its first excerpt'));
   // Each edition follows the newest published one and rolls back to it only.
-  a.match(successorIssues({...p.manifest,previous:'2.9.0'},editions).join('\n'),/must follow 2\.11\.0/);
+  a.match(successorIssues({...p.manifest,previous:'2.9.0'},editions).join('\n'),/must follow 2\.12\.0/);
   // A staged build may not drop a new group the newest edition already shipped.
   const last=interim.teaching!.inventory.at(-1)!;
   const all=loadLessons().lessons,lessons=all.filter(u=>!u.origins.includes(last.id));

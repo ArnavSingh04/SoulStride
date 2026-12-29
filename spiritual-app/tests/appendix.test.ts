@@ -48,7 +48,7 @@ test('baseline: the published 2.9.0 edition passes the brief’s original assert
 const maps=loadDecisions();
 test('successor, staged: the current lessons extend every published edition and name what remains',()=>{
   const r=check.successor(successor(compileNext()),{maps});
-  a.deepEqual([r.version,r.previous,r.chain],['2.12.0','2.11.0',['2.10.0','2.11.0']]);
+  a.deepEqual([r.version,r.previous,r.chain],['2.13.0','2.12.0',['2.10.0','2.11.0','2.12.0']]);
   a.equal(r.release,false);
   a.equal(r.undecided,0);
   a.ok((r.mapped as number)>=2737,'2.10.0 already reads through sg.68.PWTE');
@@ -58,7 +58,7 @@ test('successor, release: orders 1–4,040, no deferred lesson and a shippable d
   // The real lessons, completed with test-only placeholders for unauthored units.
   const c=fixtureCompletion(loadLessons().lessons,maps),build=compileNext({mode:'release',lessons:c.lessons,decisions:c.decisions});
   const data=successor(build);
-  a.deepEqual(check.successor(data,{release:true,maps:c.decisions}),{version:'2.12.0',previous:'2.11.0',chain:['2.10.0','2.11.0'],
+  a.deepEqual(check.successor(data,{release:true,maps:c.decisions}),{version:'2.13.0',previous:'2.12.0',chain:['2.10.0','2.11.0','2.12.0'],
     lessons:build.objectives.length,inventory:331,mapped:4040,last:'sg.101.HQW4',next:'sg.101.V15C',remainingGroups:0,deferred:0,
     decidedUnits:237,undecided:0,release:true});
   // A map that names a lesson which does not read those lines is not a decision.
@@ -69,9 +69,12 @@ test('successor, release: orders 1–4,040, no deferred lesson and a shippable d
   const missing=new Map(c.decisions);
   missing.delete('group.0T7');
   a.throws(()=>check.successor(data,{release:true,maps:missing,distribution:false}),/group.0T7 no map/);
-  // An edition that stops short of order 4,040 (here, without the closing shabad) is not a release.
-  const short=loadLessons().lessons.filter(u=>!u.origins.includes('maajh.8Q6'));
-  a.throws(()=>check.successor(successor(compileNext({lessons:short})),{release:true,maps,distribution:false}),/orders 1–4,040/);
+  // An edition that stops short of order 4,040 (here, without the closing shabad) is not a release,
+  // and once 2.12.0 has shipped that shabad, it also withdraws a published row.
+  const short=successor(compileNext({lessons:loadLessons().lessons.filter(u=>!u.origins.includes('maajh.8Q6'))}));
+  const before=check.storedEditions().filter(e=>e.version!=='2.12.0');
+  a.throws(()=>check.successor(short,{release:true,maps,distribution:false,editions:before}),/orders 1–4,040/);
+  a.throws(()=>check.successor(short,{release:true,maps,distribution:false}),/2\.12\.0 inventory kept/);
   // An edition that drops a 2.10.0 story's first excerpt breaks the chain.
   const stored=check.storedEditions(),story=stored[0].manifest.catalog.find(e=>!e.focus.archived&&e.strand==='siree')!;
   const moved=structuredClone(stored);

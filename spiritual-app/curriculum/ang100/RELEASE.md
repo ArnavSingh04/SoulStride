@@ -1,6 +1,6 @@
-# Building and releasing the Ang 100 edition (Teaching 2.10.0, 2.11.0, 2.12.0, …)
+# Building and releasing the Ang 100 edition (Teaching 2.10.0, 2.11.0, 2.12.0)
 
-The Ang 100 edition succeeds Teaching 2.9.0. It was planned under the working label 3.0.0; it ships on the **existing teaching pointer as a chain of interim 2.x editions** while lessons keep landing: 2.10.0 (published, manifest `813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf`, 191 lessons through `sg.68.PWTE`), 2.11.0 (published, manifest `7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d`, 211 lessons, none archived, through `sg.81.6CAU`), then 2.12.0 (being built) … Teaching 2.9.0 stays byte-reproducible (`npm run pack:build` → manifest `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`) and keeps its own checks (`throughSohila`, `--through-sohila`).
+The Ang 100 edition succeeds Teaching 2.9.0. It was planned under the working label 3.0.0; it ships on the **existing teaching pointer as a chain of interim 2.x editions** while lessons keep landing: 2.10.0 (published, manifest `813e8acb4ba04780064131dd538873ed71a4f90ea85899870d020cdbcf2729bf`, 191 lessons through `sg.68.PWTE`), 2.11.0 (published, manifest `7f2b5554f4a756c4ca2c5128f98ca1601a722713c0a628de2e1ab16ac5c40f6d`, 211 lessons, none archived, through `sg.81.6CAU`) and 2.12.0, the complete edition (published, manifest `5de78766a83ffc8cd607aec8074526a80b97f59bac1f15a87db6fb33865745c4`, 301 lessons, none archived, orders 1–4,040 through `sg.101.HQW4`, next `sg.101.V15C`). `next` now names 2.13.0 for any later correction edition. Teaching 2.9.0 stays byte-reproducible (`npm run pack:build` → manifest `5dc80b17cc83ff87d635680a781db385e1eea6c6ee3da44adfeaf9f276a0209a`) and keeps its own checks (`throughSohila`, `--through-sohila`).
 
 ## Version decision and its evidence
 
@@ -20,7 +20,7 @@ The client in this branch validates with exactly 120's files (`shared/v2.ts`, `s
 | Command | Output | Use |
 |---|---|---|
 | `npm run pack:build` | `dist/v2`, `dist/course-v2.json`, … | 2.9.0 only, unchanged |
-| `npm run pack:build:next` | `dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json, archive-2.7.json, editorial.json, build.json}` | staged `next.version` (2.12.0) with whatever lessons exist |
+| `npm run pack:build:next` | `dist/next/{v2/manifest.json, v2/objects, v2/seed.json, course-v2.json, archive-2.7.json, editorial.json, build.json}` | staged `next.version` (2.13.0) with whatever lessons exist |
 | `npm run pack:build:release` | same, `mode: "release"` | fails unless the whole scope is done |
 
 Both successor builds rebuild 2.9.0 first and check the new edition against **every published edition a phone can hold** ([editions.ts](../life/editions.ts)): the 2.9.0 seed (rebuilt, must match the ledger) and each published interim edition stored byte for byte in [curriculum/editions](../editions)`/<version>/manifest.json` (hash pinned by the ledger). The new edition must name the newest published one as `previous`, be accepted over each of them, roll back to its `previous`, keep every inventory row, identity and destination, and keep the first excerpt of every story authored in any of them. A staged build may never ship fewer inventory rows than a published edition (`floor`): if a lesson for an already shipped group disappears or fails, the build stops and names it. `build.json` records the summary, `acceptedOver`, `rollbackTo`, the release scope and every gap.
@@ -76,12 +76,12 @@ Learn groups by `strand` and names it from the chapter's first segment; Home and
 
 ## Cutting each interim edition (lead only; remote writes)
 
-Every edition is immutable once published; a phone may hold the 2.9.0 seed and any published interim edition. For edition N with predecessor P (today N = 2.12.0, P = 2.11.0):
+Every edition is immutable once published; a phone may hold the 2.9.0 seed and any published interim edition. For edition N with predecessor P (today N = 2.13.0, P = 2.12.0):
 
 1. **Version.** `curriculum/life/next.ts` already says `{version:N, previous:P}`. P must be the newest entry in the ledger's `courseTeaching.published`.
 2. **Build and check** at one clean commit: `npm run pack:build:next` (or `:release` for the final edition), `npm run verify`, then `node scripts/appendix-check.cjs --dist dist/next`, `node scripts/review-choices-v2.cjs --dist dist/next`, `node scripts/teaching-review.cjs --dist dist/next`, `node scripts/decisions.cjs --dist dist/next`, `node scripts/ledger.cjs --v2 --dist dist/next --candidate`. Record `digest` and `reviewDigest` from `dist/next/build.json`.
-3. **Stage and verify** in `platform/`: `SS_COURSE_BUILD=next SS_COURSE=verified node --import tsx course-admin.ts stage <digest>`, then `verify <digest>`.
-4. **Activate expecting the current edition**: `activate <digest> N P` (with `SS_COURSE_BUILD=next`). The server keeps P as the fallback. Refetch the descriptor, manifest and objects; for an APK that seeds 2.9.0 run `scripts/delivery-gate.cjs` with `SS_HOSTED_EDITION=<digest>` (it accepts the hosted edition over the seed and over the stored P, and checks the rollback to P, as the device does).
+3. **Stage and verify** in `platform/`: `SS_COURSE_BUILD=next SS_COURSE=verified node --import tsx course-admin.ts stage <digest>`, and confirm it prints `Staged N <digest>` (staging re-reads every object it uploads and leaves the active pointer alone). `verify` checks the *active* edition, so it fails by design until step 4.
+4. **Activate expecting the current edition**: `activate <digest> N P` (with `SS_COURSE_BUILD=next`). The server keeps P as the fallback. Then run `verify <digest>` and, through API Gateway, `test/candidate.ts gateway <digest>`. Refetch the descriptor, manifest and objects; for an APK that seeds 2.9.0 run `scripts/delivery-gate.cjs` with `SS_HOSTED_EDITION=<digest>` (it accepts the hosted edition over the seed and over the stored P, and checks the rollback to P, as the device does).
 5. **Rollback** if needed: `activate <P digest> P N`. Only the immediate predecessor is a valid rollback; never skip back to 2.9.0 from a later edition.
 6. **Ledger** after remote verification only: `node scripts/ledger.cjs --v2 --dist dist/next <content commit> <build> <next unclaimed occurrence>` (the candidate prints the expected next occurrence).
 7. **Store the published bytes** so every later build checks against them: copy `dist/next/v2/manifest.json` byte for byte to `curriculum/editions/N/manifest.json` (the folder's `.gitattributes` stops line-ending conversion), confirm its SHA-256 equals the ledger's, and commit it with the ledger entry. Builds fail until it is stored.
