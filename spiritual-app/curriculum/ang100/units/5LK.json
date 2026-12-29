@@ -1,0 +1,31 @@
+{
+  "group": "group.5LK",
+  "read": "Guru Nanak Dev Ji (Mahalla 1), second salok before pauri 20 of Guru Ram Das Ji’s Vaar in Siree Raag, Ang 91 (numbered 2). Two lines: what is a swan, what is a heron, when He casts His glance of grace (nadar)? If it pleases Him (jo tis bhaavai), Nanak, He makes a swan out of a crow. In the imagery of the time the swan stands for the pure, discerning soul, the heron for the one who stands like a meditator while hunting fish (outward piety), and the crow for the one who feeds on filth. Readings differ slightly on the first line: SriGranth renders it as ‘which is the swan and which the crane? It is only by His glance of grace’, Darpan as ‘for one on whom He looks with grace, what is it to turn a heron into a swan?’; both make grace, not the category, decisive. Placed straight after group.AN0, where Guru Nanak Dev Ji names four faults that can sit inside a person, it adds that those faults are not the last word. Grace here is free, not capricious, and the salok neither excuses conduct nor sorts any group of people. The pauri that follows (group.8LR, Guru Ram Das Ji) turns to bringing every work to Hari and tasting nectar among saints.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+    "https://www.gurugranthdarpan.net/0091.html"
+  ],
+  "insights": [
+    {
+      "id": "5LK.1",
+      "insight": "Under the glance of grace the categories of swan, heron and crow stop deciding who a person is, so no one is sealed into a label, whether it is one I give others or one I keep for myself.",
+      "evidence": ["sg.91.E0JW", "sg.91.JZJD"],
+      "misunderstanding": "That grace makes conduct, consequences or caution irrelevant, or that the Divine favours arbitrarily; or that the images describe skin colour, caste or class.",
+      "change": "A person stops treating the file they keep on someone, or on themselves, as sealed, while staying honest about what happened and sensible about trust.",
+      "lesson": "siree.5LK"
+    },
+    {
+      "id": "5LK.2",
+      "insight": "The transformation is the Giver’s to make (jo tis bhaavai), not ours to declare, so swapping ‘crow’ for ‘swan’ is just another verdict.",
+      "evidence": ["sg.91.JZJD"],
+      "misunderstanding": "That leaving the door open means announcing someone changed, praising them as a saint, or proving one’s own change by display.",
+      "change": "A person leaves room without pronouncing anyone transformed, and does not perform their own change to win a new label.",
+      "lesson": "siree.5LK"
+    }
+  ],
+  "lines": [
+    {"from": "sg.91.PQD6", "to": "sg.91.PQD6", "role": "heading", "lesson": "siree.5LK", "why": "Heading naming Mahalla 1 (Guru Nanak Dev Ji); every read names him and places the salok after AN0 in Guru Ram Das Ji’s Vaar."},
+    {"from": "sg.91.E0JW", "to": "sg.91.JZJD", "role": "focus", "lesson": "siree.5LK", "why": "The whole couplet: swan or heron makes no difference under grace, and the crow made a swan as it pleases Him (5LK.1, 5LK.2). Stories test both writing people off and pronouncing them changed, including oneself (teen) and the cautious critic (the young adult’s allotment secretary)."}
+  ],
+  "gaps": []
+}

@@ -1,0 +1,40 @@
+{
+  "group": "group.DXW",
+  "read": "Pauri 16 of the Siree Raag Vaar, by Guru Ram Das Ji. It answers Guru Amar Das Ji's two saloks before it (T40: the finely dressed bride whose mind is false, koorriaar, and who gives orders instead of walking in her Husband's will; 3M9: rising early for many rites while love is for another). Hari fills water, land and sky; there is no other. Hari Himself sits and does justice, and drives out all the false (Darpan glosses koorriaar as the false-hearted and the driving out as being cut off from the Lord's presence). He gives greatness to the truthful (sachiaar, the word of Japji's opening question); He has done righteous justice. All of you, praise Hari, who has protected the poor and the masterless. He acclaims the righteous and gives punishment to the wrongdoer. There is no rahao; the pauri ends on that acclaim, and the next saloks (A0K) return to the bride image.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+    "https://www.gurugranthdarpan.net/0089.html"
+  ],
+  "insights": [
+    {
+      "id": "DXW.1",
+      "insight": "The One who fills every place is also the Judge. The false-hearted are driven out and the truthful given greatness, so a lie that is visibly paying has not won, and greatness is not measured by whoever is ahead now.",
+      "evidence": ["sg.89.441C", "sg.89.LXK3", "sg.89.PTC2"],
+      "misunderstanding": "When lies are winning and nobody stops them, truth has lost, so I either go along or make the liar pay; or, conversely, that every misfortune is punishment and the learner can identify who is being punished.",
+      "change": "A person keeps to the truth when a lie would pay, without waiting for or arranging the liar's fall, and leaves the judging with the Lord.",
+      "lesson": "siree.DXW"
+    },
+    {
+      "id": "DXW.2",
+      "insight": "Hari's justice is praised especially as protection of the poor and the masterless (gareeb anaath).",
+      "evidence": ["sg.89.QF5Q"],
+      "misunderstanding": "That the vulnerable should simply wait for divine justice, or that protecting them means taking their choices over.",
+      "change": "A person notices who bears the cost of a lie and stands beside them, truthfully and leaving the choice with them.",
+      "lesson": "siree.DXW"
+    },
+    {
+      "id": "DXW.3",
+      "insight": "The righteous are acclaimed and the wrongdoer punished: accountability belongs to the Divine order, in the Lord's court.",
+      "evidence": ["sg.89.B7BF"],
+      "misunderstanding": "A threat of divine punishment aimed at the learner, a promise that wrongdoers will visibly suffer soon, or a licence to appoint oneself the punisher.",
+      "change": "Accountability is held as the Lord's order, not as fear or as a score the learner must settle; the lesson affirms the line and teaches it as Hari's act.",
+      "lesson": "siree.DXW"
+    }
+  ],
+  "lines": [
+    {"from": "sg.89.7GCX", "to": "sg.89.7GCX", "role": "heading", "lesson": "siree.DXW", "why": "'Paurree' heading; the pauri is Guru Ram Das Ji's answer to Guru Amar Das Ji's saloks T40 and 3M9, named in every read."},
+    {"from": "sg.89.441C", "to": "sg.89.QF5Q", "role": "focus", "lesson": "siree.DXW", "why": "The all-pervading Hari sits in judgment, drives out the false, gives greatness to the truthful and is praised as protector of the poor and masterless (DXW.1, DXW.2); each stage pairs a lie that is winning with someone unprotected who pays for it."},
+    {"from": "sg.89.B7BF", "to": "sg.89.B7BF", "role": "support", "lesson": "siree.DXW", "why": "Acclaim for the righteous and punishment for the wrongdoer is read in teen, young and adult as Hari's act; the 'their day is coming' and 'God will make them pay' rivals test reading it as a timetable or a score to settle (DXW.3)."}
+  ],
+  "gaps": []
+}

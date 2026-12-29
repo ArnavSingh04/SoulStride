@@ -1,0 +1,41 @@
+{
+ "group": "group.NVB",
+ "read": "Second salok of Guru Amar Das Ji (heading ‘Mahalla 3’) before pauri 18 of the Siree Raag Vaar, Ang 90, after the salok on the honour no one can erase (2Y8). Nanak: those who have worshipped Hari’s Naam night and day with unbroken attention (anadin liv taar) have maya, the Master’s bandee (handmaiden, bondswoman), doing work before them. The Perfect One has made them perfect (Gurugranth Darpan: the perfect Guru has made them complete, so they are no longer swayed; others read the Perfect Lord); they are adorned by the Hukam of the One who adorns. Whoever understands by the Guru’s grace finds the door of release (mokh duaar). The manmukhs do not know the Hukam, and the harsh (jandaar) messenger of death strikes them. Gurmukhs who worship cross the terrifying world-ocean; all faults are erased through virtues (Darpan: the Guru plants virtues that displace faults), and the Guru Himself is the Forgiver. There is no rahao; ॥੨॥ closes it. Pauri 18 (655, Guru Ram Das Ji) follows: the devotees trust Hari, who knows everything and never strikes unjustly, so why bitter anxiety?",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=90",
+  "https://www.gurugranthdarpan.net/0090.html"
+ ],
+ "insights": [
+  {
+   "id": "NVB.1",
+   "insight": "Maya is the Master’s servant: for those whose attention stays on Naam, money, devices, cars and savings do the work rather than give the orders.",
+   "evidence": ["sg.90.WNLF", "sg.90.FYJ2"],
+   "misunderstanding": "That remembrance makes a person rich or that money will come to the devout; or that the cure for being ruled by things is either more of them or throwing them away.",
+   "change": "A person notices when something meant to serve has started giving orders, turns attention back, and puts the thing back to work for what it was for (bedtime Sohila, an honest shop, a mother’s paath, a husband’s rehab).",
+   "lesson": "siree.NVB"
+  },
+  {
+   "id": "NVB.2",
+   "insight": "Understanding the Hukam by the Guru’s grace opens the door of release; not knowing it leaves the self-willed under the harsh messenger of death, which one reading takes as fear and bondage ruling a life.",
+   "evidence": ["sg.90.F2FP", "sg.90.9LNA", "sg.90.YWPL"],
+   "misunderstanding": "A literal threat of death as punishment aimed at the learner.",
+   "change": "The fear that drives hoarding or over-working is recognised as a ruler, not a duty, and the Hukam is approached as something to understand.",
+   "lesson": "siree.NVB"
+  },
+  {
+   "id": "NVB.3",
+   "insight": "Gurmukhs cross; faults are erased through virtues, and the Guru Himself is the Forgiver.",
+   "evidence": ["sg.90.N788", "sg.90.EMJ3"],
+   "misunderstanding": "That faults disqualify a person, must be hidden, or can be settled privately with the Guru while the person hurt hears nothing.",
+   "change": "A person brings the slip into the open with the one affected, without hiding it or punishing themself, trusting the Guru’s forgiveness.",
+   "lesson": "siree.NVB"
+  }
+ ],
+ "lines": [
+  {"from": "sg.90.2R9H", "to": "sg.90.2R9H", "role": "heading", "lesson": "siree.NVB", "why": "‘Mahalla 3’ heading naming Guru Amar Das Ji, the second salok before pauri 18."},
+  {"from": "sg.90.WNLF", "to": "sg.90.FYJ2", "role": "focus", "lesson": "siree.NVB", "why": "Unbroken attention to Naam, and maya as the Master’s handmaiden working for such people; every stage’s first item asks who is serving whom (NVB.1)."},
+  {"from": "sg.90.F2FP", "to": "sg.90.YWPL", "role": "support", "lesson": "siree.NVB", "why": "The Perfect One perfects them by Hukam; understanding opens the door of release; the self-willed who miss the Hukam meet the harsh messenger of death. Taught in the reads, with the jam image named as one reading of fear and bondage, and in the fear that drives the adult’s hoarding (NVB.2)."},
+  {"from": "sg.90.N788", "to": "sg.90.EMJ3", "role": "focus", "lesson": "siree.NVB", "why": "Gurmukhs cross; faults erased through virtues; the Guru Himself forgives. Excerpted as a second focus and taught in the child, teen and adult items where a slip is owned rather than hidden (NVB.3)."}
+ ],
+ "gaps": []
+}

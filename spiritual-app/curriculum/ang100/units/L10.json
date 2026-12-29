@@ -1,0 +1,34 @@
+{
+ "group": "group.L10",
+ "read": "Pauri 14 of the Siree Raag Vaar, by Guru Ram Das Ji (Mahalla 4), under the heading ‘Paurree’ on Angs 88–89. It follows three saloks of Guru Amar Das Ji: 8ZJ (without serving the True Guru and reflecting on the Shabad a person is as if dead in the world), JH5 (the true bhagautee knows the Lord, brings the running mind home and dies while living) and 8N8 (one called a devotee with deceit inside, whose slander stains within). Three lines open with the same words, ‘satigur jinee dhiaaeaa’ (those who have meditated on the True Guru), and each names a fruit: ‘karr na savaahee’ (Darpan: they are not left in distress morning after morning, reading savaahee as dawn; SriGranth: they are not burnt to ashes); ‘tripat aghaahee’, satisfied and full, wanting nothing more; and no fear of Jam, death’s messenger. Then the source: those to whom Hari is kind fall at the True Guru’s feet. The last line: here and hereafter (aithai othai) their faces are radiant, and they go to Hari’s court robed in honour (paidhe). There is no rahao; ॥੧੪॥ closes it. Pauri 13 (DGM) repeated the counsel to repeat Hari’s Naam and its fruits; Pauri 14 describes the people in whom the Guru has been held in attention.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html",
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "L10.1",
+   "insight": "Three textures of a life whose attention rests on the True Guru: the day does not begin in burning distress, there is fullness instead of ‘not yet enough’, and death’s fear does not rule. None is tied in the pauri to circumstances being sorted first, so attention can turn now, with the worry, hunger or fear still present.",
+   "evidence": ["sg.88.A43Y", "sg.88.6WYB", "sg.88.QYDR"],
+   "misunderstanding": "Either peace waits until the outcome is settled (the first week over, enough sold, the risky birthday past), or the pauri is a promise that devotees never feel anxiety, want or fear, so anyone who does has failed.",
+   "change": "A person notices what their mornings, their ‘not enough’ and their fears are resting on, and turns attention to the Guru without waiting for the situation to settle, while still working, planning and caring.",
+   "lesson": "siree.L10"
+  },
+  {
+   "id": "L10.2",
+   "insight": "This comes by Hari’s kindness, which brings a person to bow at the True Guru’s feet; its fruit is a radiant face here and hereafter and honour as a robe given in the Court, not a title held up before people. Fearlessness and fullness are gift, never rank.",
+   "evidence": ["sg.89.QDCG", "sg.89.Y655"],
+   "misunderstanding": "That a bright face means a good reputation or outward success, or that the fearless state is an achievement by which to score oneself or others.",
+   "change": "Humility at the Guru’s feet is seen as the doorway; a person stops propping up borrowed honour and stops grading their own fear as failure.",
+   "lesson": "siree.L10"
+  }
+ ],
+ "lines": [
+  {"from": "sg.88.WRUH", "to": "sg.88.WRUH", "role": "heading", "lesson": "siree.L10", "why": "‘Paurree’ heading; Pauri 14 by Guru Ram Das Ji after Guru Amar Das Ji’s saloks."},
+  {"from": "sg.88.A43Y", "to": "sg.88.QYDR", "role": "focus", "lesson": "siree.L10", "why": "The threefold ‘satigur jinee dhiaaeaa’: no daily distress (two readings kept), satisfied and full, no fear of Jam (L10.1). Child centres the morning, teen the fullness, adult the fear of death."},
+  {"from": "sg.89.QDCG", "to": "sg.89.Y655", "role": "focus", "lesson": "siree.L10", "why": "Hari’s kindness bringing one to the Guru’s feet; radiant faces here and hereafter, robed in honour in the Court (L10.2). Young centres borrowed honour; adult reads fearlessness as gift, not score."}
+ ],
+ "gaps": []
+}

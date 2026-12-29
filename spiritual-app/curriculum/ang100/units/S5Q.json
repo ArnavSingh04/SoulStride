@@ -1,0 +1,32 @@
+{
+ "group": "group.S5Q",
+ "read": "Second of two saloks of Guru Amar Das Ji (heading ‘Mahalla 3’) before pauri 21, the last pauri of the Siree Raag Vaar, Ang 91. The first salok (BWG) has said that life and body are the Giver’s and that the Guru gives himself to those who remember the Formless. This salok describes the turn. Meeting the True Guru, the mind is turned around (ulattee bhee: reversed, turned back from Maya towards the Lord). The nine treasures (nav nidh, in older lore the treasures of Kuber) are there to spend and enjoy (kharachiau khaau), and the eighteen siddhis (spiritual powers) follow along behind (pichhai lageea firan), while one dwells in one’s own home, in one’s own place (nij ghar vasai nij thaae). The unstruck melodies (anahad dhunee) sound continually, and in the state beyond restlessness (unaman) attention is lovingly fixed (liv) on Hari. Nanak: devotion to Hari dwells in the minds of those on whose foreheads it was written from the Source (masatak likhiaa dhur). There is no rahao; ॥੨॥ closes it. Gurugranth Darpan reads the line as the attention turning away from Maya, so that it is as if all the world’s wealth were there to eat and spend, and glosses the siddhis as spiritual powers that follow a person who pays them no heed and stays steady within; SriGranth renders the same images. Pauri 21 (F22, Guru Ram Das Ji) then closes the Vaar with the minstrel who could ask for anything and asks only for Naam, the turn this salok describes.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+  "https://www.gurugranthdarpan.net/0091.html"
+ ],
+ "insights": [
+  {
+   "id": "S5Q.1",
+   "insight": "Meeting the Guru reverses the mind’s direction: the treasures and powers people chase are no longer chased; they trail along behind while the person settles in their own home within. The old direction is chasing an edge (power over things or people, a formula for results, a special experience); the new one is dwelling at home.",
+   "evidence": ["sg.91.DHQW", "sg.91.0KFD"],
+   "misunderstanding": "A promise of wealth or supernatural powers to the devout; or using Naam, paath and practice as a lever or formula to obtain them.",
+   "change": "A person stops chasing powers, tricks, formulas and peaks, keeps remembrance for its own sake, does the ordinary work in front of them, and lets any power or gift that comes follow behind rather than lead.",
+   "lesson": "siree.S5Q"
+  },
+  {
+   "id": "S5Q.2",
+   "insight": "At home within, the unstruck melody sounds and the mind, beyond its restlessness, rests in love on Hari; devotion abiding in the mind is a gift written from the Source, not a feat or a peak to be pursued.",
+   "evidence": ["sg.91.1NSC", "sg.91.XYFZ"],
+   "misunderstanding": "That intense inner experiences are the goal to be chased; or, the opposite, that inner experience is fake; or that ‘written on the forehead’ excludes anyone from seeking.",
+   "change": "Stillness is valued over spectacle: a person stops measuring practice by the rush it gives and notices the quieter shift of no longer waiting.",
+   "lesson": "siree.S5Q"
+  }
+ ],
+ "lines": [
+  {"from": "sg.91.XJ6Q", "to": "sg.91.XJ6Q", "role": "heading", "lesson": "siree.S5Q", "why": "‘Mahalla 3’ heading naming Guru Amar Das Ji; the following pauri is by Guru Ram Das Ji and is taught separately."},
+  {"from": "sg.91.DHQW", "to": "sg.91.0KFD", "role": "focus", "lesson": "siree.S5Q", "why": "The mind turned around by meeting the Guru; the nine treasures to spend, the eighteen powers trailing behind, dwelling in one’s own home within (S5Q.1). Every stage turns on a chase for a power or formula: a pencil meant to roll during simran, dark-psychology tactics, a retreat peak, a shabad read eleven times a morning because a forward said it never fails."},
+  {"from": "sg.91.1NSC", "to": "sg.91.XYFZ", "role": "support", "lesson": "siree.S5Q", "why": "Unstruck melody, the mind beyond restlessness attuned to Hari, devotion as a gift written from the Source (S5Q.2). Taught in every read; carried chiefly by the young adult story (the retreat rush versus the twelfth ordinary morning) and by the teen read, which names the turn itself as a gift, not a feat."}
+ ],
+ "gaps": []
+}

@@ -1,0 +1,42 @@
+{
+  "group": "group.8LR",
+  "read": "Pauri 20 of the Siree Raag Vaar, by Guru Ram Das Ji, placed after Guru Nanak Dev Ji's saloks AN0 (true purity is truth, restraint and good deeds, with Naam as the bath) and 5LK (under grace a crow is made a swan). The pauri has no rahao; its movement runs from work to vision. Whatever work one wishes done is to be spoken to Hari; He sets the task right, and the True Guru gives true testimony to this (Darpan reads 'satigur saakheeai' as 'through the Guru's teaching', with 'sach' as the eternal Lord who arranges it). In the company of saints the treasure is found and the nectar of Naam is tasted. The merciful Breaker of fear keeps the servant's honour: the line notes and Darpan read it as a plea ('keep Your servant's honour'), other translations as a statement. Nanak closes: by singing Hari's praises the Unseen Lord is recognised (Darpan: understood, or one comes into fellowship with Him). Pauri 21 (F22) then ends the Vaar with the minstrel at the Master's door asking for the gift of Naam.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=91",
+    "https://www.gurugranthdarpan.net/0091.html"
+  ],
+  "insights": [
+    {
+      "id": "8LR.1",
+      "insight": "Work begins by being spoken to Hari, whatever its size; the Guru testifies that Hari sets the task right. Bringing it is the beginning of action, not a replacement for effort, and the promise is that the work is set right, not that it turns out as pictured or on one's own timetable.",
+      "evidence": ["sg.91.95W2", "sg.91.85AW"],
+      "misunderstanding": "Either a task is mine to carry alone (and too ordinary to bring to Waheguru), or asking is a deal that should secure the result I want, so an imperfect outcome means asking failed.",
+      "change": "A person names the task to Waheguru in plain words before beginning, does their own part, and reads a bumpy or unfinished result without making it a verdict on themselves or on Waheguru.",
+      "lesson": "siree.8LR"
+    },
+    {
+      "id": "8LR.2",
+      "insight": "The merciful Breaker of fear keeps the servant's honour. Read as plea or promise, the line places the worker as a servant whose honour rests with the Merciful, which loosens the fear of losing face that drives hiding, over-control and outdoing rivals.",
+      "evidence": ["sg.91.BLLM"],
+      "misunderstanding": "My honour rides on how this turns out, so I must hide flaws, defend my name or make the outcome prove me right.",
+      "change": "A person tells the truth about a half-success, even to a mocking neighbour, and stops guarding face as if it were theirs to secure.",
+      "lesson": "siree.8LR"
+    },
+    {
+      "id": "8LR.3",
+      "insight": "The treasure is tasted in the company of saints, and singing Hari's praises the Unseen is recognised, so work is carried in company and opens toward the One rather than closing on the task alone.",
+      "evidence": ["sg.91.1XJN", "sg.91.MMAT"],
+      "misunderstanding": "Company and sangat are a distraction from getting the work done, or a crowd to hide from when things are uncertain.",
+      "change": "A person lets others into the work and goes to the sangat as they are, without hiding or bargaining.",
+      "lesson": "siree.8LR"
+    }
+  ],
+  "lines": [
+    {"from": "sg.91.GBMW", "to": "sg.91.GBMW", "role": "heading", "lesson": "siree.8LR", "why": "'Paurree' heading; the pauri is Guru Ram Das Ji's, after Guru Nanak Dev Ji's saloks AN0 and 5LK."},
+    {"from": "sg.91.95W2", "to": "sg.91.85AW", "role": "focus", "lesson": "siree.8LR", "why": "Speak whatever work you wish done to Hari; He sets it right, on the True Guru's testimony (8LR.1). Opening excerpt; every stage turns on how the work is begun."},
+    {"from": "sg.91.1XJN", "to": "sg.91.1XJN", "role": "support", "lesson": "siree.8LR", "why": "Treasure and nectar in the saints' company (8LR.3); carried by the young sangat decision and the company in which each stage's work is shared."},
+    {"from": "sg.91.BLLM", "to": "sg.91.BLLM", "role": "focus", "lesson": "siree.8LR", "why": "The merciful Breaker of fear keeps the servant's honour, read as plea or statement (8LR.2); second excerpt, behind the teen freeze, the young bus ride and the adult tea-stall decisions."},
+    {"from": "sg.91.MMAT", "to": "sg.91.MMAT", "role": "support", "lesson": "siree.8LR", "why": "Nanak: singing Hari's praises, the Unseen is recognised (8LR.3); closes every read so the work opens toward the One rather than ending on the task."}
+  ],
+  "gaps": []
+}

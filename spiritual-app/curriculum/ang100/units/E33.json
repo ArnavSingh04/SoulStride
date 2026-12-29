@@ -1,0 +1,31 @@
+{
+ "group": "group.E33",
+ "read": "Salok of Guru Arjan Dev Ji (heading Mahalla 5), the second salok before pauri 15 in the Vaar of Siree Raag, whose pauris are by Guru Ram Das Ji. Two lines: Nanak, the one (feminine: the soul-bride) who has strayed from the Root (mundh, the Origin, the Creator) dies and is born again and again; taken in by the delusion of musk (kasatooree kai bholarrai), she has fallen into a filthy pit (ddunm). The movement is causal: forgetting the Root comes first, the misreading of the pit as precious follows, and the round of coming and going continues. The salok sits between Guru Angad Dev Ji's salok (group.Z7B: the head that will not bow, the body without longing) and Guru Ram Das Ji's pauri 15 (group.65S: the Naam that rules over all and ends the mind's thirst and hunger). E33 names the false musk; the pauri names the true satisfaction.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+  "https://www.gurugranthdarpan.net/0089.html"
+ ],
+ "insights": [
+  {
+   "id": "E33.1",
+   "insight": "Forgetting the Root comes first and changes what smells sweet: strayed from the One, a person can take a pit for musk and keep returning to it. Turning back to the Root, not willpower aimed at the object, is what changes the scent.",
+   "evidence": ["sg.89.6X13", "sg.89.TBUL"],
+   "misunderstanding": "That whatever draws me strongly must be good for me; or the opposite error, that every pleasure is filth, so the cure is to throw away study, business, enjoyment or beauty wholesale.",
+   "change": "A person notices what is drawing them and what it has actually given, asks what they drifted from before it began to smell so sweet, and returns to ordinary remembrance (seva, Gurbani read to listen, the sangat) without discarding what was good in the thing itself.",
+   "lesson": "siree.E33"
+  },
+  {
+   "id": "E33.2",
+   "insight": "The salok describes a delusion (bholarrai), not a verdict on the one deceived. Being misled is no reason to stay away from the Root or to despise oneself; self-disgust keeps the eyes on the pit.",
+   "evidence": ["sg.89.TBUL"],
+   "misunderstanding": "That having been fooled proves one is rotten, greedy or unfit to return to Gurbani or the sangat, or that the line on birth and death is a threat of punishment.",
+   "change": "A person names the mistake honestly in their own words and comes back as they are, rather than defending the thing or punishing themselves.",
+   "lesson": "siree.E33"
+  }
+ ],
+ "lines": [
+  {"from": "sg.89.XE7U", "to": "sg.89.XE7U", "role": "heading", "lesson": "siree.E33", "why": "Heading Mahalla 5, naming Guru Arjan Dev Ji as the author of this salok within the Siree Raag Vaar."},
+  {"from": "sg.89.6X13", "to": "sg.89.TBUL", "role": "focus", "lesson": "siree.E33", "why": "The whole couplet: strayed from the Root, repeated birth and death, musk mistaken in a filthy pit. Every stage teaches the order (forgetting, then misreading) and that the soul is misled, not condemned."}
+ ],
+ "gaps": []
+}

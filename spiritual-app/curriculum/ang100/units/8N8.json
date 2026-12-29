@@ -1,0 +1,77 @@
+{
+ "group": "group.8N8",
+ "read": "Third of three saloks by Guru Amar Das Ji (Mahalla 3) before Guru Ram Das Ji's pauri 14 of the Siree Raag Vaar, Ang 88; it follows 8ZJ (those who neither serve the True Guru nor reflect on the Shabad) and JH5 (the true bhagautee, who knows the Lord, recognises self by the Guru's grace and brings the running mind home), and is its mirror image. With deceit inside, one has oneself called a devotee; by pretence the Supreme is never attained. Slandering others, one smears filth on one's own inner self; washing off the outer dirt, the mind's defilement (jootth) does not go. One stirs up argument with the true sangat and is miserable night and day, absorbed in duality. Not remembering Hari's Naam, one performs many rituals. What was written before cannot be erased (one reading: the impressions past deeds leave on the mind, which ritual does not wipe away). Nanak: without serving the True Guru, release (mokh) is not found. Pauri 14 (L10) then praises those who meditate on the True Guru: not burnt to ash, satisfied, free of the fear of death.",
+ "references": [
+  "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=88",
+  "https://www.gurugranthdarpan.net/0088.html"
+ ],
+ "insights": [
+  {
+   "id": "8N8.1",
+   "insight": "Slandering others (par nindaa) smears filth on the slanderer's own inner self; the stain lands on the one who does it, whether or not the person spoken about ever hears.",
+   "evidence": [
+    "sg.88.VF07"
+   ],
+   "misunderstanding": "That one may never name wrongdoing, report harm, give honest feedback or disagree openly.",
+   "change": "A person notices the pleasure of running someone down and what it leaves in them, and stops it at the source; real concerns go openly to the person or the proper place.",
+   "lesson": "siree.8N8"
+  },
+  {
+   "id": "8N8.2",
+   "insight": "Pretence under a devout name never reaches the Supreme, and outward washing and many rituals without remembering Naam do not clean the mind; the one so divided quarrels with the true sangat and is miserable day and night. These practices cannot be used to offset what slander puts there.",
+   "evidence": [
+    "sg.88.VB1F",
+    "sg.88.R6WJ",
+    "sg.88.F76U",
+    "sg.88.DLS4",
+    "sg.88.DDEH",
+    "sg.88.V6H3"
+   ],
+   "misunderstanding": "That washing, paath, seva or giving are worthless, or that anyone who disagrees with a congregation is a pretender.",
+   "change": "A person stops asking extra practice, seva or generosity to scrub off a stain they keep adding, and keeps practice for remembrance.",
+   "lesson": "siree.8N8"
+  },
+  {
+   "id": "8N8.3",
+   "insight": "What was written before is not erased by ritual; release comes through serving the True Guru, in one reading letting the Guru's teaching change what one actually does.",
+   "evidence": [
+    "sg.88.CK82",
+    "sg.88.J5F8"
+   ],
+   "misunderstanding": "Fatalism: that one's past fixes one's fate and nothing can change.",
+   "change": "A person turns from compensating rituals to the Guru's way: stopping the slander and putting right what can be put right.",
+   "lesson": "siree.8N8"
+  }
+ ],
+ "lines": [
+  {
+   "from": "sg.88.NDM1",
+   "to": "sg.88.NDM1",
+   "role": "heading",
+   "lesson": "siree.8N8",
+   "why": "Salok heading naming Mahalla 3 (Guru Amar Das Ji)."
+  },
+  {
+   "from": "sg.88.VB1F",
+   "to": "sg.88.F76U",
+   "role": "focus",
+   "lesson": "siree.8N8",
+   "why": "Deceit inside under a devotee's name, pretence that never reaches the Supreme, slander that stains the slanderer, outer washing that cannot clean the mind (8N8.1, 8N8.2); the core of every stage's story."
+  },
+  {
+   "from": "sg.88.DLS4",
+   "to": "sg.88.DDEH",
+   "role": "support",
+   "lesson": "siree.8N8",
+   "why": "Quarrelling with the true sangat and day-and-night misery in duality (8N8.2); echoed in the teen pushing back on the youth leader and the adult arguing every proposal and waking at 3 a.m., without equating a youth group or committee with the sangat."
+  },
+  {
+   "from": "sg.88.V6H3",
+   "to": "sg.88.J5F8",
+   "role": "focus",
+   "lesson": "siree.8N8",
+   "why": "Many rituals without remembering Naam, the earlier writing not erased that way, and release through serving the True Guru (8N8.2, 8N8.3); the second excerpt carries the turn away from compensating practice."
+  }
+ ],
+ "gaps": []
+}

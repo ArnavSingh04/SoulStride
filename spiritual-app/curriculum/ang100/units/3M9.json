@@ -1,0 +1,32 @@
+{
+  "group": "group.3M9",
+  "read": "Second of two saloks by Guru Amar Das Ji (Mahalla 3) before Guru Ram Das Ji's pauri 16 (DXW) of the Siree Raag Vaar; the first is T40. No rahao. Attachment to Maya is pitch darkness (gubaar): neither the near shore nor the far shore (uravaar, paar) can be seen. The self-willed, unaware (manmukh agiaanee), suffer great pain and drown, having forgotten Hari's Naam. They rise early (bhalake utth) and perform many rites (bahu karam), but their love is for duality (doojai bhaae piaar), for the second rather than the One. Those who serve their own True Guru cross the terrifying world-ocean (bhaujal). Nanak: the Gurmukhs enshrine the True Naam in their hearts and merge in the True One. Darpan glosses bahu karam as many deeds and rites done each morning and doojai bhaae as love for Maya rather than the Lord. The pair of saloks exposes falseness dressed in devotion (fine clothes, early rites); the pauri then names the Lord who fills water, land and sky and does justice.",
+  "references": [
+    "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=89",
+    "https://www.gurugranthdarpan.net/0089.html"
+  ],
+  "insights": [
+    {
+      "id": "3M9.1",
+      "insight": "Attachment to Maya is a darkness in which neither shore is visible; a person can be busy, disciplined, even devout, and still not know where they are going.",
+      "evidence": ["sg.89.9D4M", "sg.89.A6UH"],
+      "misunderstanding": "That drowning is a threat or a verdict on people who struggle, or that a full and successful routine proves one is on course.",
+      "change": "A person admits the blank or the sleepless 'what is this for' instead of covering it with more activity.",
+      "lesson": "siree.3M9"
+    },
+    {
+      "id": "3M9.2",
+      "insight": "Rising early and performing many rites does not lead out of the dark while the heart's love is set on the second (a reward, an image, someone's attention, a leaderboard); what crosses is serving one's own True Guru, read as living by the Guru's teaching, and holding the True Naam in the heart.",
+      "evidence": ["sg.89.GPP9", "sg.89.R9QC", "sg.89.1W8K"],
+      "misunderstanding": "That early rising, Nitnem, seva or discipline are worthless and should be dropped; or that the cure is still more practice; or that a human mentor is the Guru.",
+      "change": "A person keeps the practice, notices where the heart is set within it, and lets the Guru's Word set the direction, sometimes by moving something else out of the way.",
+      "lesson": "siree.3M9"
+    }
+  ],
+  "lines": [
+    {"from": "sg.89.W3BX", "to": "sg.89.W3BX", "role": "heading", "lesson": "siree.3M9", "why": "Heading naming Mahalla 3, Guru Amar Das Ji."},
+    {"from": "sg.89.9D4M", "to": "sg.89.R9QC", "role": "focus", "lesson": "siree.3M9", "why": "The shoreless darkness of attachment, drowning in forgetfulness of Naam, early-morning rites with love for duality, and the way across by serving the True Guru (3M9.1, 3M9.2). The crossing line is excerpted with the diagnosis so the lesson never stops at the darkness."},
+    {"from": "sg.89.1W8K", "to": "sg.89.1W8K", "role": "support", "lesson": "siree.3M9", "why": "Gurmukhs enshrine the True Naam and merge in Truth: closes each read and grounds every key in the heart's love rather than in more activity (3M9.2)."}
+  ],
+  "gaps": []
+}
