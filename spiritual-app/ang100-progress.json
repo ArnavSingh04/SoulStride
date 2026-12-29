@@ -212,12 +212,20 @@
         "lessons": 21
       },
       "N7": {
-        "status": "running",
+        "status": "done",
         "runId": "wf_4f1381a0-153",
+        "commit": "107a7d5",
         "angs": "91-97",
         "lessons": 16,
-        "jobs": 16,
-        "note": "last Siree (Bhagat bani) + first 10 Maajh"
+        "note": "cut off once by spend limit; partials moved aside, resumed"
+      },
+      "N8": {
+        "status": "running",
+        "runId": "wf_d49531c3-a1a",
+        "angs": "97-101",
+        "lessons": 12,
+        "jobs": 12,
+        "note": "final batch, ends maajh.8Q6 (group.8Q6)"
       }
     },
     "drafts": {
@@ -235,15 +243,15 @@
       "chaining": "441d316, generalised d94b678"
     },
     "remaining": {
-      "jobs": 28,
-      "lessons": 28,
+      "jobs": 12,
+      "lessons": 12,
       "rewriteJobs": 0,
-      "newJobs": 28,
+      "newJobs": 12,
       "compute": "py scripts/workflows/jobs.py <lessons worktree> --pending",
       "afterN7": "12 Maajh jobs, Angs 97-101, ending group.8Q6"
     },
     "lessonCount": {
-      "newOrRewritten": 216,
+      "newOrRewritten": 232,
       "revised": 21
     },
     "stagedEdition": {
@@ -273,8 +281,8 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "N6 committed 74dc24e; N7 launched",
-  "next": "New-range batches N4+ (Angs 81-101) in source order; cut 2.12.0 after them; build 124 when RAM allows.",
+  "lastSuccessfulCommand": "N7 committed 107a7d5; N8 (final) launched",
+  "next": "After N8: commit; cut Teaching 2.12.0 (full Ang 100 coverage) per RELEASE.md; build 124 when RAM allows; final report.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
     "migrations": [
