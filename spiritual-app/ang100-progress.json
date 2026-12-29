@@ -279,7 +279,7 @@
     "release": "API v38 live on staging; APK 121 signed; QA running",
     "play": "checklist bb32062"
   },
-  "lastSuccessfulCommand": "Teaching 2.12.0 activated and verified on staging; ledger 9b4b4e6",
+  "lastSuccessfulCommand": "Release branch claude/ang100-release-125 rebuilds 2.12.0 byte for byte; preview 125 building",
   "next": "Build APK 124 when RAM >= ~8 GB; installer gate with SS_HOSTED_EDITION=5de78766…; upgrade test on SSUpgrade120; private installer; final report.",
   "staging": {
     "export": "snapshots/soulstride-staging-pre2412.dpapi plain sha256 3e764917…1f59",
@@ -301,8 +301,13 @@
       "commit": "6ba66bf",
       "installed": false,
       "qa": "done: evidence/ang100/android/README.md (205d1ba)",
-      "nextBuild": ">=124 (LAB 122, 123 used)",
-      "build124": "held: killed for low memory; rebuild from 0ae5763+ when RAM allows"
+      "nextBuild": ">=126",
+      "build124": "built 26 Dec 21:22 from a0c40e4 (QA fixes), passed build-script gates; not installer-gate compatible with hosted 2.12.0",
+      "build125": {
+        "status": "building",
+        "source": "9d07d62 on claude/ang100-release-125",
+        "reason": "APK source must rebuild the hosted 2.12.0 for the installer gate"
+      }
     },
     "staging": {
       "alias": 38,
