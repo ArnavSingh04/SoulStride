@@ -1,5 +1,9 @@
+import {draw,journeys,openUnit,type Cursor} from './journeys';
+import type {ReadingUnit} from './passages';
+import {PassageReader} from './reader/PassageReader';
+import {lineById} from '../sources/reader';
 import React,{useCallback,useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
-import {AccessibilityInfo,AppState,Appearance,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
+import {AccessibilityInfo,Alert,AppState,Appearance,BackHandler,Keyboard,KeyboardAvoidingView,Pressable,StyleSheet,View,useColorScheme,useWindowDimensions} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useLocalSearchParams} from 'expo-router';
 import {StatusBar} from 'expo-status-bar';
@@ -96,7 +100,7 @@ function Tabs({tab,jump}:{tab:Tab;jump:(tab:Tab)=>void}){
   </View>;
   return bar;
 }
-type Route={kind:'line';target:Target;temporary?:boolean}|{kind:'lesson';entry:Entry}|{kind:'settings'|'live'};
+type Route={kind:'passage';unit:ReadingUnit;random:boolean;serial:number}|{kind:'line';target:Target;temporary?:boolean}|{kind:'lesson';entry:Entry}|{kind:'settings'|'live'};
 function Screen({visible,children}:{visible:boolean;children:ReactNode}){
   const {p}=useUI();
   return <View style={[StyleSheet.absoluteFill,{backgroundColor:p.paper,opacity:visible?1:0}]}
@@ -184,20 +188,46 @@ function Shell({device,tab:ref}:{device:Device;tab:React.RefObject<Tab>}){
     if(await save(startStory(s,plan)))push({kind:'lesson',entry});
     entering.current=false;
   };
+  const serial=useRef(0);
+  const routeReading=(unit:ReadingUnit,random=false,replace=false)=>{
+    const route:Route={kind:'passage',unit,random,serial:++serial.current};
+    Keyboard.dismiss();
+    navigate(old=>replace&&old.at(-1)?.kind==='passage'?[...old.slice(0,-1),route]:[...old,route]);
+  };
+  const passage=async(unit:ReadingUnit,line?:string,random=false,replace=false,fresh=false)=>{
+    if(entering.current||journeys(s).show==='stories')return;
+    entering.current=true;
+    const old=journeys(s)[random?'random':'cursor'];
+    const anchor:Cursor|undefined=line&&old?.line!==line||fresh?
+      {id:unit.id,line:line??unit.first,order:line&&lineById(line)?.order||unit.start,offset:0}:undefined;
+    if(await save(openUnit(s,unit,random,anchor)))routeReading(unit,random,replace);
+    entering.current=false;
+  };
+  const surprise=(scope?:string,replace=false,reread=false)=>{
+    const pick=draw(journeys(s),scope,reread);
+    if(pick.unit){void passage(pick.unit,undefined,true,replace,true);return}
+    const cancel={text:t('Back','वापस','ਪਿੱਛੇ'),style:'cancel' as const};
+    if(pick.reason==='empty')Alert.alert(t('No readings in this selection','इस चयन में कोई अंश नहीं है','ਇਸ ਚੋਣ ਵਿਚ ਕੋਈ ਅੰਸ਼ ਨਹੀਂ'),'', [cancel]);
+    else Alert.alert(t('You’ve read every passage here','आप यहाँ के सभी अंश पढ़ चुके हैं','ਤੁਸੀਂ ਇੱਥੋਂ ਦੇ ਸਾਰੇ ਅੰਸ਼ ਪੜ੍ਹ ਲਏ ਹਨ'),'',[
+      cancel,{text:t('Reread one','एक फिर पढ़ें','ਇਕ ਫਿਰ ਪੜ੍ਹੋ'),onPress:()=>surprise(scope,replace,true)}]);
+  };
   const settings=()=>push({kind:'settings'});
   const live=()=>push({kind:'live'});
   const openAa=()=>sheet(true);
   const body=(key:Tab,visible:boolean)=>{
     switch(key){
-      case 'home':return <Home s={s} readToday={readToday} revision={course.version} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
+      case 'home':return <Home passage={passage} s={s} readToday={readToday} revision={course.version} entries={course.catalog} now={now} settings={settings} jump={jump} open={open} study={study} live={live}/>;
       case 'reader':return <Library s={s} open={open} openAa={openAa} onLive={live}/>;
       case 'routine':return <Routine s={s} save={save} open={open} denied={denied}/>;
-      case 'learn':return <Learn linked={linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>inspect(locate(e.lineIds[0]))}/>;
+      case 'learn':return <Learn passage={passage} surprise={surprise} linked={journeys(s).show==='passages'?undefined:linked} testPath={testPath} course={course} s={s} active={visible} save={save} entries={course.catalog} study={study} today={localDay(now)} read={e=>inspect(locate(e.lineIds[0]))}/>;
       case 'guide':return <Guide key={scope+'-'+s.locale} device={device} open={inspect} openAa={openAa} settings={settings} toRead={()=>jump('reader')} visible={visible} keyboard={keyboard}/>;
     }
   };
   const overlay=(page:Route,active:boolean)=>{
     switch(page.kind){
+      case 'passage':return <PassageReader key={page.serial} s={s} save={save} unit={page.unit} random={page.random}
+        inspect={inspect} openAa={openAa} close={pop} replace={u=>routeReading(u,false,true)}
+        another={()=>surprise(journeys(s).scope,true)}/>;
       case 'settings':return <Settings device={device} back={pop} openAa={openAa} routine={()=>jump('routine')} live={live}/>;
       case 'line':return <Reading temporary={page.temporary} s={s} save={save} open={open} at={page.target} correct={pop} openAa={openAa}/>;
       case 'lesson':return <Lesson s={s} entry={page.entry} course={course} save={save} close={pop} complete={()=>jump('learn')}

@@ -31,6 +31,7 @@ function Cell({item,children,onLayout,onFocusCapture,style}:CellProps){
 }
 type CanvasProps={
   s:State;at:Target;highlight?:string;
+  passage?:{rows:ReadRow[];labels:Map<string,string>;footer:React.ReactNode};
   details:(r:ReadRow)=>void;move:(at:Target)=>void;settled:()=>void;
   done:boolean;complete?:()=>void;
 };
@@ -47,22 +48,23 @@ function Edge({busy,failed,retry}:{busy:boolean;failed:boolean;retry:()=>void}){
 const maintain={minIndexForVisible:0};
 const keyExtractor=(r:ReadRow)=>r.key;
 
-export function Canvas({s,at,highlight,details,move,settled,done,complete}:CanvasProps){
+export function Canvas({s,at,highlight,details,move,settled,done,complete,passage}:CanvasProps){
   const {t,p}=useUI();
   // The keyboard can temporarily shrink the app window during a jump.
   const height=Dimensions.get('screen').height;
   const start=useRef(at).current;
   const startKey=rowKey(start);
-  const [rows,setRows]=useState(()=>initialRows(start));
+  const [rows,setRows]=useState(()=>passage?.rows??initialRows(start));
   const [batch]=useState(()=>initialBatch(rows.findIndex(r=>r.key===startKey),height));
-  const [edges]=useState(()=>openingEdges(rows,start,height));
+  const [edges]=useState(()=>passage?{before:undefined,after:undefined}:openingEdges(rows,start,height));
   const warming=useRef(new Set<Dir>());
   // Reading gives Canvas a fresh key for each layer, size and language
   // change. Scrolling and saves leave the content of existing rows intact.
   const rendering=useRef(s).current;
   const bookmarks=s.bookmarks;
-  const verse=useCallback(({item}:{item:ReadRow})=><Verse row={item} s={rendering} show={details}
-    saved={bookmarks.includes(item.at.id)} highlight={highlight===item.key}/>,[rendering,bookmarks,details,highlight]);
+  const labels=passage?.labels;
+  const verse=useCallback(({item}:{item:ReadRow})=><Verse row={item} label={labels?.get(item.at.id)} s={rendering} show={details}
+    saved={bookmarks.includes(item.at.id)} highlight={highlight===item.key}/>,[rendering,bookmarks,details,highlight,labels]);
   const [ready,show]=useState(false);
   const [busy,setBusy]=useState<Dir>();
   const [failure,fail]=useState<Dir>();
@@ -78,7 +80,7 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   resident.current=rows;
   const pendingFrame=useRef<number|undefined>(undefined);
   const last=rows[rows.length-1];
-  const final=last&&boundary(last,1);
+  const final=!!passage||last&&boundary(last,1);
   const endsAtCache=!!last&&last.key===edges.after;
   const endingKey=final||endsAtCache?last.key:undefined;
   const measured=useCallback<Measure>((key,frame)=>{
@@ -129,7 +131,7 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   },[align]);
 
   const grow=useCallback(async(dir:Dir,force=false)=>{
-    if(resident.current!==rows||loading.current||!aligned.current||!rows.length||(!force&&failure===dir))return;
+    if(passage||resident.current!==rows||loading.current||!aligned.current||!rows.length||(!force&&failure===dir))return;
     const edge=dir===1?rows[rows.length-1]:rows[0];
     if(boundary(edge,dir))return;
     const added=extend(rows,dir);
@@ -152,7 +154,7 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
       loading.current=false;
       if(active.current)setBusy(undefined);
     }
-  },[rows,failure]);
+  },[rows,failure,passage]);
 
   useEffect(()=>{
     if(!ready||busy||loading.current)return;
@@ -189,7 +191,7 @@ export function Canvas({s,at,highlight,details,move,settled,done,complete}:Canva
   };
   const header=useMemo(()=><Edge busy={busy===-1} failed={failure===-1} retry={()=>void grow(-1,true)}/>,[busy,failure,grow]);
   const tail=footerSpace(viewport,endingHeight,endingKey===startKey?start.offset:0);
-  const footer=final?<View style={{paddingHorizontal:16,paddingTop:14,gap:12,paddingBottom:28,minHeight:tail}}>
+  const footer=passage?<View style={{minHeight:tail,paddingBottom:28}}>{passage.footer}</View>:final?<View style={{paddingHorizontal:16,paddingTop:14,gap:12,paddingBottom:28,minHeight:tail}}>
     <View style={{height:1,backgroundColor:p.edge}}/>
     <T size={15} color={p.soft} center>{t('End of this reading','पाठ समाप्त','ਪਾਠ ਸਮਾਪਤ')}</T>
     {complete&&<Button id="complete-paath" icon={done?'arrow-undo':'checkmark'} secondary={done} action={complete}

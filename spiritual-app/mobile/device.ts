@@ -1,3 +1,4 @@
+import {rebaseJourney} from './journeys';
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {AppState} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -89,6 +90,7 @@ export function useDevice(){
         const k=key as keyof State;
         return next[k]!==base[k];
       }).map(k=>[k,next[k as keyof State]]));
+      if(patch.journey&&base.journey&&current.journey&&next.journey)patch.journey=rebaseJourney(base.journey,current.journey,next.journey);
       if('pendingReviews' in patch)patch.pendingReviews=[...(current.pendingReviews??[]),...(next.pendingReviews??[]).filter(e=>!(base.pendingReviews??[]).includes(e)&&!current.pendingReviews?.some(x=>x.objectiveId===e.objectiveId&&x.round===e.round))];
       if('done' in patch)patch.done={...current.done,...Object.fromEntries(Object.entries(next.done).filter(([id,d])=>base.done[id]!==d))};
       if('pending' in patch)patch.pending=[...current.pending,...next.pending.filter(e=>!base.pending.includes(e)&&!current.pending.some(x=>x.eventId===e.eventId))];

@@ -1,3 +1,4 @@
+import {initialJourney,restoreJourney,type JourneyState} from './journeys';
 import {locales,stages,type Locale,type Objective,type Profile,type ProgressEvent,type Stage} from '../shared/v1';
 import {wallClock} from './calendar';
 import {prayerIds} from '../sources/prayers';
@@ -16,13 +17,14 @@ export type State={
   preferencesVersion?:2; original:boolean; meaning:boolean; translation:boolean; companion:number;
   consent?:number; revocationPending?:boolean; privateAudio?:boolean; cloudAudio?:boolean; managed?:boolean; contrast?:boolean; reduceMotion?:boolean;
   palette?:PaletteName;
+  journey?:JourneyState;
   linear?:boolean; strand?:string; pendingReviews?:Repeat[]; parked?:Record<string,Step>;
   step?:Step; done:Record<string,Completion>; pending:ProgressEvent[];
   bookmarks:string[]; positions:Record<string,string>; lastLine?:string; lastSequence?:string;lastOccurrence?:string;
   routine:Occurrence[]; log:Record<string,string>; legacyXp?:number;
 };
 export const empty:State={
-  schema:1,ready:false,theme:'system',size:19,gap:1.56,roman:true,script:false,language:'en',
+  journey:initialJourney(),schema:1,ready:false,theme:'system',size:19,gap:1.56,roman:true,script:false,language:'en',
   preferencesVersion:2,original:false,meaning:true,translation:false,companion:16,
   done:{},pending:[],bookmarks:[],positions:{},routine:[],log:{}
 };
@@ -38,7 +40,7 @@ export function parseState(raw:string):State{
       done[id]=schedule(item,{objectiveId:id,round:1,at:item.reviewed,score:100});
     }
   }
-  return {...restored,done};
+  return {...restored,done,journey:restoreJourney(x.journey)};
 }
 // Appearance and palette are independent. Earlier builds stored only the
 // appearance, sometimes with older spellings. Unknown values fall back to
@@ -151,7 +153,7 @@ export async function readLocal(kv:KV,scope='guest'){
         weekdays:[1,2,3,4,5,6,7],remind:!!slot.reminder?.enabled});
     }
   }
-  return {...empty,theme,log,routine,legacyXp:Number(progress.xp)||0,roman:prefs.showTransliteration??true,
+  return {...empty,journey:initialJourney('list'),theme,log,routine,legacyXp:Number(progress.xp)||0,roman:prefs.showTransliteration??true,
     size:prefs.contentFontSize==='large'?29:prefs.contentFontSize==='small'?20:23,
     language:prefs.translationLanguage==='hindi'?'hi' as const:'en' as const,dailyMinutes:Number(account.dailyMinutes)||undefined};
 }

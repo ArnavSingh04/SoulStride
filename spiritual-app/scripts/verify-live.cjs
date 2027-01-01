@@ -377,7 +377,10 @@ async function dbSection(){
       // Same SELECT-only reconstruction the operator uses (platform/guide-v2/publication.ts verifyIndex).
       try{
         const {register}=require(require.resolve('tsx/cjs/api',{paths:[APP]}));register();
-        const {verifyIndex}=require(path.join(APP,'platform','guide-v2','publication.ts'));
+        const [activeManifest]=await ro('SELECT manifest FROM soul.guide_builds WHERE revision=$1',[g.revision]);
+        const schema=activeManifest?.manifest?.schema;
+        if(schema!==2&&schema!==3)throw Error('Unrecognised Guide schema');
+        const {verifyIndex}=require(path.join(APP,'platform',schema===3?'guide-v3':'guide-v2','publication.ts'));
         out.guideVerifyIndex=await verifyIndex({query:async(sql,args)=>({rows:await ro(sql,args)})},g.revision);
       }catch(e){mismatch('db','Guide verifyIndex for the active revision failed: '+e.message)}
     }

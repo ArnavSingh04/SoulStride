@@ -1,3 +1,6 @@
+import {ViewPicker} from './Learn';
+import {changeJourney,journeys,isRead,type Mode} from './journeys';
+import {readings} from './passages';
 import React,{useState} from 'react';
 import {Linking,ScrollView,View} from 'react-native';
 import {locales,stages} from '../shared/v1';
@@ -5,7 +8,7 @@ import {corpus} from '../sources';
 import type {Device} from './device';
 import {changeProfile} from './model';
 import {Button,Meter,T,languages,useUI} from './ui';
-import {Bar,Group,languageName} from './Controls';
+import {Bar,Group,languageName,Options} from './Controls';
 import {AppearanceSettings} from './Appearance';
 import {Divider,Item,Sheet} from './reader/controls';
 import {CloudChoice,DeleteData,Invitation,Notice} from './guide/Account';
@@ -13,7 +16,7 @@ import {audio} from './live/native';
 import notices from './font-notices.json';
 import speechNotices from './speech-notices.json';
 
-type Panel='language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit'|'delete';
+type Panel=Mode|'language'|'life'|'signin'|'cloud'|'logout'|'credits'|'fonts'|'transfer'|'permit'|'delete';
 type Props={device:Device;back:()=>void;openAa:()=>void;routine:()=>void;live:()=>void};
 export function Settings({device,back,openAa,routine,live}:Props){
   const {s,save,session,guide,course,syncStatus,synchronize,canClaim,channelState,refresh}=device;
@@ -52,7 +55,11 @@ export function Settings({device,back,openAa,routine,live}:Props){
   }[channelState];
   const anon=t('Guest','अतिथि','ਮਹਿਮਾਨ');
   const managed=t('Parent managed','अभिभावक की देखरेख में','ਮਾਪਿਆਂ ਦੀ ਦੇਖਭਾਲ ਹੇਠ');
-  const complete=t('lessons complete','पाठ पूरे','ਸਬਕ ਪੂਰੇ');
+  const complete=t('stories complete','कहानियाँ पूरी','ਕਹਾਣੀਆਂ ਪੂਰੀਆਂ');
+  const j=journeys(s);
+  const units=readings();
+  const layouts={list:t('List','सूची','ਸੂਚੀ'),path:t('Path','रास्ता','ਰਾਹ'),tree:t('Tree','पेड़','ਰੁੱਖ')};
+  const modes={stories:t('Stories','कहानियाँ','ਕਹਾਣੀਆਂ'),passages:t('Passages','अंश','ਅੰਸ਼')};
   // A usable or silently renewable invited session.
   const online=!!session&&guide.kind==='member';
   return <View style={{flex:1}}>
@@ -60,8 +67,9 @@ export function Settings({device,back,openAa,routine,live}:Props){
     <ScrollView contentContainerStyle={{paddingBottom:32}}>
       <View style={{marginHorizontal:16,padding:16,borderRadius:16,backgroundColor:p.mint,gap:6}}>
         <T size={17} heavy>{session?.managed||s.stage==='child'?managed:session?t('Family profile','परिवार प्रोफ़ाइल','ਪਰਿਵਾਰ ਪ੍ਰੋਫ਼ਾਈਲ'):anon}</T>
-        <T color={p.soft}>{current} / {course.catalog.length} {complete} · {Object.keys(s.done).length*25} XP</T>
+        <T color={p.soft}>{current} / {course.catalog.length} {complete} · {Object.keys(s.done).length*25} {t('Story XP','कहानी XP','ਕਹਾਣੀ XP')}</T>
         <Meter done={current} total={course.catalog.length} label={complete} track={p.card}/>
+        <T color={p.soft}>{units.filter(u=>isRead(j,u)).length} / {units.length} {t('passages read on this device','इस डिवाइस पर पढ़े अंश','ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਪੜ੍ਹੇ ਅੰਸ਼')}</T>
         {!!s.legacyXp&&<T color={p.soft}>{t('Earlier activity','पिछली गतिविधि','ਪਿਛਲੀ ਸਰਗਰਮੀ')} · {s.legacyXp} XP</T>}
       </View>
       <Group label={t('Reading and lessons','पढ़ना और सीखना','ਪਾਠ ਤੇ ਸਿੱਖਿਆ')}>
@@ -69,6 +77,16 @@ export function Settings({device,back,openAa,routine,live}:Props){
         <Item id="language" label={language} detail={languageName(lang,lang)} icon="language-outline" onPress={()=>show('language')}/>
         {!session?.managed&&<Item id="life-stage" label={context} detail={labels[s.stage!][0]} icon="people-outline" onPress={()=>show('life')}/>}
         <Item id="reminders" label={t('Routine and reminders','दिनचर्या और अनुस्मारक','ਨੇਮ ਤੇ ਯਾਦਾਂ')} icon="time-outline" onPress={routine}/>
+      </Group>
+      <Divider/>
+      <Group label={t('Learning','सीखना','ਸਿੱਖਣਾ')}>
+        <View style={{paddingHorizontal:16,paddingBottom:8}}><T heavy>{t('Show in Learn','सीखें में दिखाएँ','ਸਿੱਖੋ ਵਿਚ ਵਿਖਾਓ')}</T></View>
+        <Options id="show-learning" selected={j.show} items={[[ 'stories',t('Stories only','केवल कहानियाँ','ਸਿਰਫ਼ ਕਹਾਣੀਆਂ')],
+          ['passages',t('Passages only','केवल अंश','ਸਿਰਫ਼ ਅੰਸ਼')],['both',t('Both','दोनों','ਦੋਵੇਂ')]] as const}
+          select={value=>void save(changeJourney(s,{show:value}))}/>
+        {(['stories','passages'] as const).map(mode=><Item key={mode} id={'layout-'+mode} label={modes[mode]}
+          icon={j[mode]==='list'?'list-outline':j[mode]==='path'?'trail-sign-outline':'leaf-outline'}
+          detail={layouts[j[mode]]} onPress={()=>show(mode)}/>)}
       </Group>
       <Divider/>
       <AppearanceSettings s={s} save={save}/>
@@ -96,6 +114,8 @@ export function Settings({device,back,openAa,routine,live}:Props){
       </Group>
       {warn&&<View style={{padding:16}}><Notice code="storage"/></View>}
     </ScrollView>
+    {(sheet==='stories'||sheet==='passages')&&<ViewPicker value={j[sheet]} close={close}
+      select={v=>{void save(changeJourney(s,{[sheet]:v}));close()}}/>}
     {sheet==='signin'&&<Invitation device={device} close={close}/>}
     {sheet==='cloud'&&<CloudChoice device={device} close={close}/>}
     {sheet==='delete'&&<DeleteData device={device} close={close}/>}
@@ -137,6 +157,9 @@ export function Settings({device,back,openAa,routine,live}:Props){
     {(sheet==='fonts'||sheet==='credits')&&<Sheet title={sheet==='fonts'?fonts:credits} close={close} expanded>
       <ScrollView contentContainerStyle={{padding:16,gap:12}}>
         {sheet==='fonts'?notices.map((v,i)=><T key={i} size={14}>{v}</T>):<>
+          <T>{t('SoulStride working translations and notes are provisional and available on selected lines. Tap a line to see its source. The English translation on Japji Sahib line 292 is by Max Arthur Macauliffe (1909).',
+            'SoulStride के प्रारंभिक अनुवाद और भाव चुनिंदा पंक्तियों में हैं। स्रोत के लिए पंक्ति छुएँ। जपुजी साहिब की पंक्ति 292 का अंग्रेज़ी अनुवाद मैक्स आर्थर मैकॉलिफ़ (1909) का है।',
+            'SoulStride ਦੇ ਮੁੱਢਲੇ ਅਨੁਵਾਦ ਤੇ ਭਾਵ ਚੋਣਵੀਆਂ ਪੰਕਤੀਆਂ ਲਈ ਹਨ। ਸਰੋਤ ਲਈ ਪੰਕਤੀ ਛੂਹੋ। ਜਪੁਜੀ ਸਾਹਿਬ ਦੀ ਪੰਕਤੀ 292 ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਮੈਕਸ ਆਰਥਰ ਮੈਕਾਲਿਫ਼ (1909) ਦਾ ਹੈ।')}</T>
           <T>{t('Scripture is reproduced from the named editions. Pronunciation is approximate. The original SoulStride reading aids offer one interpretation. They are provisional and await community review.',
             'मूल पाठ नीचे दिए संस्करणों से है। उच्चारण संकेत मात्र है। SoulStride के सरल भाव एक नज़रिया हैं। सामुदायिक समीक्षा बाकी है।',
             'ਮੂਲ ਪਾਠ ਹੇਠਲੀਆਂ ਛਾਪਾਂ ਤੋਂ ਹੈ। ਉਚਾਰਨ ਅਨੁਮਾਨ ਹੈ। SoulStride ਦੇ ਸੌਖੇ ਭਾਵ ਇੱਕ ਨਜ਼ਰੀਆ ਹਨ। ਸੰਗਤ ਦੀ ਪੜਤਾਲ ਬਾਕੀ ਹੈ।')}</T>

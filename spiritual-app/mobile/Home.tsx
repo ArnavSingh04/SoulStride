@@ -1,3 +1,5 @@
+import {journeys,resumeUnit} from './journeys';
+import type {ReadingUnit} from './passages';
 import React from 'react';
 import {Pressable,ScrollView,View,useWindowDimensions} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
@@ -6,7 +8,7 @@ import type {Entry} from '../shared/v2';
 import {starter} from '../shared/v2';
 import {localDay,type State} from './model';
 import {clock,nextSlot} from './routine';
-import {lastTarget,resume,occurrence,prayerTitle,titleFor,positionLabel} from './reading';
+import {angLabel,lastTarget,resume,occurrence,prayerTitle,titleFor,positionLabel} from './reading';
 import {dayCaption,fullDays} from './calendar';
 import {recommend,resumeNumber,titleForLesson,type Plan} from './learning';
 import type {Open} from './Library';
@@ -16,7 +18,7 @@ import {Divider,Tool} from './reader/controls';
 import {T,useUI,type Icon} from './ui';
 
 export type Tab='home'|'learn'|'reader'|'routine'|'guide';
-export type HomeProps={revision?:string;s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;readToday:(lineId:string)=>void;
+export type HomeProps={passage:(unit:ReadingUnit)=>void;revision?:string;s:State;entries:Entry[];now:Date;settings:()=>void;open:Open;readToday:(lineId:string)=>void;
   jump:(tab:Tab)=>void;study:(plan:Plan)=>void;live:()=>void};
 function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;detail:string;id:string;action:()=>void;hint?:string}){
   const {p}=useUI();
@@ -33,7 +35,7 @@ function Shortcut({icon,label,detail,id,action,hint}:{icon:Icon;label:string;det
     <Ionicons name="chevron-forward" size={17} color={p.soft}/>
   </Pressable>;
 }
-export function Home({s,entries,now,settings,open,readToday,jump,study,live,revision}:HomeProps){
+export function Home({passage,s,entries,now,settings,open,readToday,jump,study,live,revision}:HomeProps){
   const {p,t,lang,next,settings:config}=useUI();
   const {width,height,fontScale}=useWindowDimensions();
   const short=height/fontScale<528;
@@ -58,14 +60,17 @@ export function Home({s,entries,now,settings,open,readToday,jump,study,live,revi
   const plan=recommend(s,entries,s.strand,localDay(now));
   const e=plan.entry;
   const first=e.id===starter&&!s.done[starter]&&!plan.resume;
-  const title=titleForLesson(e,s);
-  const section=plan.review?t('Time to revisit','दोहराएँ','ਦੁਹਰਾਓ'):first?t('Your first story','आपकी पहली कहानी','ਤੁਹਾਡੀ ਪਹਿਲੀ ਕਹਾਣੀ'):
+  const j=journeys(s);
+  const unit=j.active==='passages'?resumeUnit(j):undefined;
+  const review=unit&&j.show==='both'?recommend({...s,step:undefined,strand:undefined},entries,undefined,localDay(now)):undefined;
+  const title=unit?unit.title[lang]:titleForLesson(e,s);
+  const section=unit?t('Passages','अंश','ਅੰਸ਼'):plan.review?t('Time to revisit','दोहराएँ','ਦੁਹਰਾਓ'):first?t('Your first story','आपकी पहली कहानी','ਤੁਹਾਡੀ ਪਹਿਲੀ ਕਹਾਣੀ'):
     plan.again?t('Read again','फिर पढ़ें','ਫੇਰ ਪੜ੍ਹੋ'):t('Continue learning','सीखना जारी रखें','ਅੱਗੇ ਸਿੱਖੋ');
-  const action=plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):first?t('Start lesson','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):next;
-  const number=resumeNumber(s,plan,revision);
-  const detail=number?t('Step ','चरण ','ਕਦਮ ')+number:e.chapter[lang];
+  const action=unit?t('Continue','आगे पढ़ें','ਅੱਗੇ ਪੜ੍ਹੋ'):plan.review?t('Review','दोहराएँ','ਦੁਹਰਾਓ'):plan.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):first?t('Start lesson','शुरू करें','ਸ਼ੁਰੂ ਕਰੋ'):next;
+  const number=!unit&&resumeNumber(s,plan,revision);
+  const detail=unit?[unit.chapter[lang],angLabel(unit.ang,lang)+(unit.ang===unit.endAng?'':'–'+unit.endAng)].join(' · '):number?t('Step ','चरण ','ਕਦਮ ')+number:e.chapter[lang];
   const lesson=<Pressable accessibilityRole="button" testID="continue" accessibilityLabel={[section,title,detail,action].join('. ')}
-    onPress={()=>study(plan)} style={({pressed})=>({padding:short?12:15,borderRadius:22,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
+    onPress={()=>unit?passage(unit):study(plan)} style={({pressed})=>({padding:short?12:15,borderRadius:22,backgroundColor:p.mint,opacity:pressed?0.82:1,overflow:'hidden'})}>
     {!compact&&<View style={{position:'absolute',right:8,top:0,bottom:0,justifyContent:'center'}}><Valley width={Math.min(152,width*.319)}/></View>}
     <View style={{gap:short?2:4,paddingRight:compact?0:Math.min(142,width*.317)}}>
       <T color={p.action} size={14} heavy>{section}</T>
@@ -96,6 +101,8 @@ export function Home({s,entries,now,settings,open,readToday,jump,study,live,revi
     </View>
     {due&&routine}
     {lesson}
+    {review?.review&&<Shortcut id="due-story" icon="refresh-outline" label={t('Story review','कहानी दोहराएँ','ਕਹਾਣੀ ਦੁਹਰਾਓ')}
+      detail={titleForLesson(review.entry,s)} action={()=>study(review)}/>} 
     {!due&&routine}
     {!due&&<Divider inset={4}/>}
     <Shortcut id="keep-reading" label={saved?t('Keep reading','आगे पढ़ें','ਅੱਗੇ ਪੜ੍ਹੋ'):t('Read from the beginning','शुरू से पढ़ें','ਸ਼ੁਰੂ ਤੋਂ ਪੜ੍ਹੋ')}
