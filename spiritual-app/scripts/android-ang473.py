@@ -1,6 +1,6 @@
 """Android evidence for sg.473.E46Q on the synthetic, upgraded guest.
 
-py -3.12 -B scripts/android-ang473.py --build 126 --out <scratch>
+py -3.12 -B scripts/android-ang473.py --build 127 --out <scratch>
 Needs the seeded Roman + English notes guest and an existing passage.
 Open temporary full Reader from the current passage to preserve library
 resume. Use --resume only if already in this temporary Reader on Ang 473.
@@ -138,8 +138,12 @@ class Reader(smoke.TestPhone):
         assert any('Ang 473' in label(x) for x in self.last), 'No visible location'
         key = 'ang473-'+lang+'-'+kind
         self.capture(key, False)
+        visible = {name(x):label(x) for x in self.last if name(x).startswith('reader-line-473-')}
+        absent = [k for k,v in visible.items() if 'Selected text unavailable' in v]
+        mixed = [k for k,v in visible.items() if ('Translation. ' if kind == 'meaning' else 'Meaning. ') in v]
         self.report['captures'][key] = {
             'screenSha256':hashlib.sha256((self.out/(key+'.png')).read_bytes()).hexdigest(),
+            'visibleRows':list(visible), 'mixedRows':mixed, 'missingRows':absent,
             'rowBounds':bounds(n), 'expectedTextSha256':hashlib.sha256(expected.encode('utf-8')).hexdigest()}
         self.save()
 
@@ -167,6 +171,8 @@ class Reader(smoke.TestPhone):
         assert self.report['before'] == self.report['after'], self.report['after']
         self.report['restored'] = True
         self.save()
+        if self.report['versionCode'] >= 127:
+            assert not any(cap['mixedRows'] or cap['missingRows'] for cap in self.report['captures'].values())
         print('Verified Ang 473, six isolated layers and restored Roman + English meaning.')
 
 

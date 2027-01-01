@@ -1,0 +1,29 @@
+{
+  "base": "fa98116c0eb710e3c8be73c8c0842d54b487a7df",
+  "next": [
+    {
+      "title": "Sri Raag DDU",
+      "first": "sg.32.895P",
+      "last": "sg.32.8TS8",
+      "lines": 14,
+      "witness": "86b23cfa955c0a91401a3e0e662007a9c25e3af585ec0443ba702fb279ef692c",
+      "note": "Keep existing heading sg.32.7XAT and all current meanings. Add translations."
+    },
+    {
+      "title": "Raamkali TNM stanza 7",
+      "first": "sg.930.F6EC",
+      "last": "sg.930.MBVK",
+      "lines": 8,
+      "witness": "9172f7823ecf5c9c4a513bc3c5fd212ce005c96a5d0ec8e84dbfac689e051fc8",
+      "note": "Translate and explain together with stanza 8 for context."
+    },
+    {
+      "title": "Salok 6X5 number 55",
+      "first": "sg.1419.613X",
+      "last": "sg.1420.1QD8",
+      "lines": 6,
+      "witness": "1e84659e462e9c97e4b8fe9eec27560ecb4e22cbec6a557c3a1576f333c9194e",
+      "note": "Follow the rainbird across Angs 1419 and 1420."
+    }
+  ]
+}

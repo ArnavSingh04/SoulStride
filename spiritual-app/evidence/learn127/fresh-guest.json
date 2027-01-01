@@ -1,0 +1,761 @@
+{
+  "build": 127,
+  "phases": {
+    "start": "passed",
+    "late": "passed",
+    "location": "passed",
+    "paaths": "passed",
+    "layers": "passed",
+    "rotation": "passed",
+    "large": "passed",
+    "smoke": "passed",
+    "perf": "passed",
+    "offline": "passed"
+  },
+  "screens": {
+    "guest-home": {
+      "clickable": 12,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "today-details",
+          [
+            523,
+            1030,
+            680,
+            1059
+          ]
+        ]
+      ]
+    },
+    "fresh-default-path": {
+      "clickable": 16,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "node-27",
+          [
+            0,
+            971,
+            720,
+            1059
+          ]
+        ]
+      ]
+    },
+    "passages-initial-tree": {
+      "clickable": 21,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "late-tree": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "previous-composition",
+          [
+            24,
+            1047,
+            696,
+            1059
+          ]
+        ]
+      ]
+    },
+    "late-selection": {
+      "clickable": 3,
+      "unlabelled": [
+        ""
+      ],
+      "small_or_partial": []
+    },
+    "late-display": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1430-44",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "scope-late": {
+      "clickable": 5,
+      "unlabelled": [
+        ""
+      ],
+      "small_or_partial": []
+    },
+    "surprise-late": {
+      "clickable": 10,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1430-1",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "resumed-surprise": {
+      "clickable": 10,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1430-1",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "ordinary-after-surprise": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1430-44",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "last-row-compact": {
+      "clickable": 17,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "section-s.sg.1429.J9XT",
+          [
+            0,
+            543,
+            720,
+            593
+          ]
+        ]
+      ]
+    },
+    "last-path-cold": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "last-tree-cold": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "last-list-cold": {
+      "clickable": 21,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "story-number-cold": {
+      "clickable": 28,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "full-catalogue": {
+      "clickable": 15,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "paath-japji-sahib": {
+      "clickable": 10,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "paath-jaap-sahib": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "paath-sukhmani-sahib": {
+      "clickable": 14,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-9",
+          [
+            0,
+            2154,
+            1080,
+            2274
+          ]
+        ],
+        [
+          "reader-line-10",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "paath-rehraas-sahib": {
+      "clickable": 10,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "paath-anand-sahib": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-7",
+          [
+            0,
+            2228,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "paath-ardas": {
+      "clickable": 12,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-8",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "paath-chaupai-sahib": {
+      "clickable": 13,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-9",
+          [
+            0,
+            2252,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "paath-shabad-hazare": {
+      "clickable": 12,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-8",
+          [
+            0,
+            2239,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "paath-kirtan-sohila": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-7",
+          [
+            0,
+            2165,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "paath-tav-prasad-savaiye": {
+      "clickable": 11,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "two-layers": {
+      "clickable": 10,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1430-43",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "translation-credits": {
+      "clickable": 3,
+      "unlabelled": [
+        ""
+      ],
+      "small_or_partial": []
+    },
+    "before-rotation": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "landscape-learn": {
+      "clickable": 17,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "landscape-path": {
+      "clickable": 16,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "after-rotation": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "large-type-stories-tree": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "large-type-stories-path": {
+      "clickable": 17,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "node-26",
+          [
+            0,
+            499,
+            720,
+            535
+          ]
+        ],
+        [
+          "node-29",
+          [
+            0,
+            951,
+            720,
+            1027
+          ]
+        ]
+      ]
+    },
+    "large-type-stories-list": {
+      "clickable": 14,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "node-25",
+          [
+            0,
+            403,
+            720,
+            452
+          ]
+        ]
+      ]
+    },
+    "large-type-passages-tree": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "previous-composition",
+          [
+            24,
+            971,
+            696,
+            1027
+          ]
+        ]
+      ]
+    },
+    "large-type-passages-path": {
+      "clickable": 17,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "large-type-passages-list": {
+      "clickable": 15,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "follow-live": {
+      "clickable": 4,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "guide": {
+      "clickable": 9,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "routine": {
+      "clickable": 7,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "reader": {
+      "clickable": 16,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "follow-live",
+          [
+            0,
+            1062,
+            720,
+            1059
+          ]
+        ],
+        [
+          "bookmarks",
+          [
+            0,
+            1170,
+            720,
+            1059
+          ]
+        ]
+      ]
+    },
+    "after-flings-path": {
+      "clickable": 20,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "node-82",
+          [
+            0,
+            731,
+            1080,
+            742
+          ]
+        ],
+        [
+          "node-88",
+          [
+            0,
+            2107,
+            1080,
+            2110
+          ]
+        ]
+      ]
+    },
+    "after-flings-tree": {
+      "clickable": 28,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "after-flings-list": {
+      "clickable": 22,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "node-211",
+          [
+            0,
+            605,
+            1080,
+            622
+          ]
+        ]
+      ]
+    },
+    "one-item-random": {
+      "clickable": 18,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "offline-retry": {
+      "clickable": 2,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "recovered-random": {
+      "clickable": 13,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1364-3",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "paused-random": {
+      "clickable": 15,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1363-37",
+          [
+            0,
+            281,
+            1080,
+            168
+          ]
+        ],
+        [
+          "reader-line-1363-38",
+          [
+            0,
+            281,
+            1080,
+            384
+          ]
+        ],
+        [
+          "reader-line-1364-7",
+          [
+            0,
+            2208,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "relaunch-with-random": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "resumed-after-restart": {
+      "clickable": 15,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1363-37",
+          [
+            0,
+            281,
+            1080,
+            168
+          ]
+        ],
+        [
+          "reader-line-1363-38",
+          [
+            0,
+            281,
+            1080,
+            384
+          ]
+        ],
+        [
+          "reader-line-1364-7",
+          [
+            0,
+            2208,
+            1080,
+            2274
+          ]
+        ]
+      ]
+    },
+    "random-before-double-tap": {
+      "clickable": 15,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1364-11",
+          [
+            0,
+            281,
+            1080,
+            191
+          ]
+        ]
+      ]
+    },
+    "random-completed": {
+      "clickable": 14,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1364-11",
+          [
+            0,
+            281,
+            1080,
+            191
+          ]
+        ]
+      ]
+    },
+    "ordinary-after-double-tap": {
+      "clickable": 18,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "scope-exhausted": {
+      "clickable": 2,
+      "unlabelled": [],
+      "small_or_partial": []
+    },
+    "explicit-reread": {
+      "clickable": 13,
+      "unlabelled": [],
+      "small_or_partial": [
+        [
+          "reader-line-1364-3",
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "ordinary-after-exhaustion": {
+      "clickable": 19,
+      "unlabelled": [],
+      "small_or_partial": []
+    }
+  },
+  "performance": {
+    "late_tap_to_observed_ms_including_adb": 4360,
+    "path": {
+      "stats": [
+        "Total frames rendered: 146",
+        "Janky frames: 118 (80.82%)",
+        "Janky frames (legacy): 146 (100.00%)",
+        "90th percentile: 129ms"
+      ],
+      "pss_kib": 211361
+    },
+    "tree": {
+      "stats": [
+        "Total frames rendered: 145",
+        "Janky frames: 121 (83.45%)",
+        "Janky frames (legacy): 145 (100.00%)",
+        "90th percentile: 150ms"
+      ],
+      "pss_kib": 238006
+    },
+    "list": {
+      "stats": [
+        "Total frames rendered: 208",
+        "Janky frames: 117 (56.25%)",
+        "Janky frames (legacy): 206 (99.04%)",
+        "90th percentile: 73ms"
+      ],
+      "pss_kib": 234064
+    }
+  },
+  "fresh_caption": "Continue. The first person he called. Japji Sahib · Pauri 28. Stories 0 / 301",
+  "paaths": {
+    "japji-sahib": {
+      "title": "Japji Sahib",
+      "label": "Japji Sahib. Opening",
+      "line": "reader-line-1"
+    },
+    "jaap-sahib": {
+      "title": "Jaap Sahib",
+      "label": "Jaap Sahib. Stanza 1",
+      "line": "reader-line-1"
+    },
+    "sukhmani-sahib": {
+      "title": "Sukhmani Sahib",
+      "label": "Sukhmani Sahib. Ashtpadi 1",
+      "line": "reader-line-1"
+    },
+    "rehraas-sahib": {
+      "title": "Rehras Sahib",
+      "label": "Rehras Sahib. Part 1",
+      "line": "reader-line-1"
+    },
+    "anand-sahib": {
+      "title": "Anand Sahib",
+      "label": "Anand Sahib. Pauri 1",
+      "line": "reader-line-1"
+    },
+    "ardas": {
+      "title": "Ardas",
+      "label": "Ardas. Part 1",
+      "line": "reader-line-1"
+    },
+    "chaupai-sahib": {
+      "title": "Chaupai Sahib",
+      "label": "Chaupai Sahib. Part 1",
+      "line": "reader-line-1"
+    },
+    "shabad-hazare": {
+      "title": "Shabad Hazare",
+      "label": "Shabad Hazare. Shabad 1",
+      "line": "reader-line-1"
+    },
+    "kirtan-sohila": {
+      "title": "Kirtan Sohila",
+      "label": "Kirtan Sohila. Shabad 1",
+      "line": "reader-line-1"
+    },
+    "tav-prasad-savaiye": {
+      "title": "Tav Prasad Savaiye",
+      "label": "Tav Prasad Savaiye. Stanza 1",
+      "line": "reader-line-1"
+    }
+  },
+  "rotation_width_px": 1991,
+  "launches": [
+    {
+      "native_ms": 8279,
+      "accessible_by_ms": 13266
+    },
+    {
+      "native_ms": 7508,
+      "accessible_by_ms": 12281
+    },
+    {
+      "native_ms": 5555,
+      "accessible_by_ms": 10422
+    },
+    {
+      "native_ms": 3242,
+      "accessible_by_ms": 7297
+    },
+    {
+      "native_ms": 3366,
+      "accessible_by_ms": 7140
+    },
+    {
+      "native_ms": 5332,
+      "accessible_by_ms": 10203
+    }
+  ],
+  "random_after_relaunch": "Chaubole. Ang 1363. 4 / 24"
+}

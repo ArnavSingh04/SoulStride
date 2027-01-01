@@ -1,9 +1,12 @@
 """Guest-only Learn tour on a disposable, headless Android emulator.
 
-Run with py -3.12 -B scripts/android-learn.py --build 126 --out <private scratch>
+Run with py -3.12 -B scripts/android-learn.py --build 127 --out <private scratch>
 after a clean install on SSClean108 in its own ephemeral data directory.
 Never installs, removes, clears, signs in, or prompts for microphone access.
 Use --step to resume a phase. Keep synthetic hierarchy details in scratch.
+Try --step start late location paaths layers rotation large smoke perf offline
+on an unconfigured 127 guest. The optional offline step briefly disconnects
+this one test emulator and restores connectivity inside a finally block.
 """
 from __future__ import annotations
 import argparse
@@ -30,10 +33,14 @@ class Probe(smoke.TestPhone):
         self.report = json.loads(self.file.read_text('utf-8')) if self.file.exists() else {
             'build': args.build, 'phases': {}, 'screens': {}, 'performance': {}}
         assert self.report['build'] == args.build
-        self.display = 'compact'
+        launches=self.out/'launches.json'
+        if launches.exists():
+            self.metrics=json.loads(launches.read_text('utf-8'))
+        self.display = 'standard' if self.w == 1080 else 'compact'
         self.last = []
 
     def save(self):
+        self.report['launches']=self.metrics
         self.file.write_text(json.dumps(self.report, indent=2, ensure_ascii=False) + '\n', 'utf-8')
 
     def fresh(self):
@@ -41,13 +48,13 @@ class Probe(smoke.TestPhone):
         return self.last
 
     def get(self, key, scroll=False):
-        for i in range(10 if scroll else 5):
+        for i in range(18 if scroll else 6):
             nodes = self.last if not i and self.last else self.fresh()
             n = self.match(nodes, key)
             if n is not None:
                 return n
             if scroll:
-                self.swipe(scale=.36)
+                self.swipe(scale=.61 if key=='map-6EZX' else .41 if key=='map-CZHO' else .36)
             else:
                 time.sleep(.3)
         raise AssertionError((key, [name(n) for n in self.last if name(n)][:30]))
@@ -84,11 +91,14 @@ class Probe(smoke.TestPhone):
 
     def size(self, display):
         res, dpi = DISPLAYS[display]
+        resize = self.display != display and 'start' in self.report['phases']
         self.display = display
         self.shell('wm', 'size', res)
         self.shell('wm', 'density', str(dpi))
         self.w, self.h = map(int, res.split('x'))
         time.sleep(1.2)
+        if resize:
+            self.launch('tab-home')
         self.last = []
 
     def night(self, dark=False, scale=1):
@@ -123,7 +133,7 @@ class Probe(smoke.TestPhone):
 
     def layout(self, kind):
         self.press('learn-view')
-        self.press('view-' + kind)
+        self.press('view-' + kind, scroll=True)
         self.get('learn-continue')
 
     def start(self):
@@ -199,6 +209,7 @@ class Probe(smoke.TestPhone):
         self.learn()
         self.mode('passages')
         self.layout('tree')
+        self.shot('passages-initial-tree')
         self.press('choose-composition')
         self.press('map-6EZX', scroll=True)
         self.shot('late-tree')
@@ -326,6 +337,184 @@ class Probe(smoke.TestPhone):
             self.shot('after-flings-' + kind)
             self.press('return-current')
 
+    def location(self):
+        self.home()
+        self.learn()
+        self.mode('passages')
+        self.layout('list')
+        self.shot('last-row-compact', 'node-5470')
+        self.layout('path')
+        assert '1430' in label(self.get('learn-continue'))
+        self.size('standard')
+        self.home()
+        self.learn()
+        self.shot('last-path-cold', 'node-5470')
+        assert all(name_ in {name(n) for n in self.last} for name_ in ('node-5468','node-5469'))
+        self.layout('tree')
+        self.shot('last-tree-cold', 'node-5470')
+        assert 'Reading 3' in label(self.get('learn-continue'))
+        self.layout('list')
+        self.shot('last-list-cold', 'node-5470')
+        self.mode('stories')
+        self.layout('tree')
+        self.shot('story-number-cold')
+        assert 'Story 27' in label(self.get('learn-continue'))
+
+    def layers(self):
+        self.home()
+        self.learn()
+        self.mode('passages')
+        self.press('learn-continue')
+        self.get('passage-back')
+        self.press('layers')
+        sw=self.get('translation',scroll=True)
+        if sw.get('checked')!='true':
+            self.press('translation')
+        self.press('apply-layers')
+        self.shot('two-layers', 'passage-back')
+        lines=[n for n in self.last if name(n).startswith('reader-line-1430-') and bounds(n)[3]-bounds(n)[1]>30]
+        assert lines, 'Open Raagmala on Ang 1430 before this check'
+        assert any('Translation.' in label(n) and 'Meaning.' in label(n) for n in lines)
+        assert not any(smoke.GURMUKHI.search(label(n)) for n in lines)
+        self.press(name(lines[0]))
+        self.shot('translation-credits','bookmark-line')
+        self.press('sheet-close')
+        self.press('passage-back')
+
+    def paaths(self):
+        self.size('standard')
+        self.night()
+        self.home()
+        self.press('tab-reader')
+        self.shot('full-catalogue', 'more-prayers')
+        prayers = list(smoke.PRAYERS) + ['anand-sahib','ardas','chaupai-sahib','shabad-hazare','kirtan-sohila','tav-prasad-savaiye']
+        for i,k in enumerate(prayers):
+            nodes = self.last if self.last else self.fresh()
+            if i>=4:
+                toggle = self.match(nodes, 'more-prayers')
+                if toggle is not None and 'More prayers' in label(toggle):
+                    self.press('more-prayers')
+            title = label(self.get(k, scroll=True)).split(' · ')[0]
+            self.press(k)
+            self.shot('paath-'+k,'reader-line-1')
+            heading = next((label(n) for n in self.last if title in label(n)),None)
+            first = label(self.get('reader-line-1'))
+            assert first and heading, (k,title,heading)
+            assert not any(smoke.GURMUKHI.search(label(n)) for n in self.last if name(n).startswith('reader-line-'))
+            self.report.setdefault('paaths',{})[k] = {'title':title,'label':heading,'line':'reader-line-1'}
+            self.save()
+            self.press('reader-back')
+        assert len(self.report['paaths'])==10
+
+    def rotation(self):
+        self.size('standard')
+        self.night()
+        self.home()
+        self.learn()
+        self.mode('passages')
+        self.layout('tree')
+        here = label(self.get('learn-continue'))
+        self.shot('before-rotation')
+        try:
+            self.shell('wm', 'user-rotation', 'lock', '1')
+            time.sleep(2)
+            self.shot('landscape-learn','learn-continue')
+            assert here.replace('Passages ','')==label(self.get('learn-continue')).replace('Passages ','')
+            row = self.get('learn-continue')
+            self.report['rotation_width_px']=bounds(row)[2]
+            assert self.report['rotation_width_px']>1080
+            self.layout('path')
+            self.shot('landscape-path','learn-continue')
+        finally:
+            self.shell('wm', 'user-rotation', 'lock','0')
+            time.sleep(1.3)
+            self.shell('wm', 'user-rotation','free')
+        self.shot('after-rotation','learn-continue')
+        assert 'Path' in label(self.get('learn-view'))
+
+    def offline(self):
+        # One passage, outside the bundled Angs, in a fresh guest-only run.
+        # This cannot affect the host or any other Android device.
+        assert self.serial == 'emulator-5582'
+        assert self.shell('cmd','connectivity','airplane-mode')=='disabled'
+        self.size('standard')
+        self.night()
+        self.home()
+        self.learn()
+        self.mode('passages')
+        self.layout('tree')
+        before = label(self.get('learn-continue'))
+        assert '1430' in before and '0 / 5471' in before
+        self.press('choose-composition')
+        self.press('map-CZHO',scroll=True)
+        self.shot('one-item-random', 'node-4870')
+        self.press('surprise-scope')
+        assert 'Chaubolas' in label(self.get('scope-1'))
+        self.press('scope-1')
+        assert 'Chaubolas' in label(self.get('surprise-scope'))
+        try:
+            self.shell('cmd','connectivity','airplane-mode','enable')
+            time.sleep(2.5)
+            assert self.shell('cmd','connectivity','airplane-mode')=='enabled'
+            self.press('surprise')
+            self.shot('offline-retry','retry-passage')
+            assert self.match(self.last,'passage-complete') is None
+        finally:
+            self.shell('cmd','connectivity','airplane-mode','disable')
+            time.sleep(4)
+            assert self.shell('cmd','connectivity','airplane-mode')=='disabled'
+        self.press('retry-passage')
+        self.shot('recovered-random','passage-back')
+        assert any('Chaubole' in label(n) and '1363' in label(n) for n in self.last)
+        assert any('Random reading' in label(n) for n in self.last)
+        self.swipe()
+        time.sleep(1.0)
+        self.shot('paused-random','passage-back')
+        address = next(label(n) for n in self.last if 'Chaubole' in label(n) and 'Ang' in label(n))
+        self.launch('tab-home')
+        self.last=[]
+        self.learn()
+        self.shot('relaunch-with-random','random-menu')
+        assert label(self.get('learn-continue')) == before
+        self.press('random-menu')
+        self.press('resume-random')
+        self.shot('resumed-after-restart','passage-back')
+        assert any(label(n)==address for n in self.last), address
+        n=self.get('passage-complete',scroll=True)
+        x,y,r,b=bounds(n)
+        if b-y<95:
+            self.swipe(scale=.23)
+            self.last=[]
+            x,y,r,b=bounds(self.get('passage-complete'))
+        self.shot('random-before-double-tap','passage-complete')
+        # Send both guest input events back-to-back to probe duplicate writes.
+        self.shell('input','tap',(x+r)//2,(y+b)//2,'&&','input','tap',(x+r)//2,(y+b)//2)
+        time.sleep(1.1)
+        self.shot('random-completed','passage-return')
+        assert self.match(self.last,'passage-complete') is None
+        self.press('passage-return')
+        self.shot('ordinary-after-double-tap','learn-continue')
+        after=label(self.get('learn-continue'))
+        assert before.replace('0 / 5471','1 / 5471') == after, after
+        assert self.match(self.last,'random-menu') is None
+        self.press('surprise')
+        self.shot('scope-exhausted')
+        assert any('read every passage' in label(n) for n in self.last)
+        repeat=next(n for n in self.last if 'reread one' in label(n).lower())
+        self.tapnode(repeat)
+        self.last=[]
+        self.shot('explicit-reread','passage-back')
+        assert any('Chaubole' in label(n) and '1363' in label(n) for n in self.last)
+        self.press('passage-back')
+        self.press('random-menu')
+        self.press('dismiss-random')
+        self.press('surprise-scope')
+        self.press('scope-0')
+        self.press('return-current')
+        self.shot('ordinary-after-exhaustion','node-5470')
+        assert label(self.get('learn-continue')) == after
+        self.report['random_after_relaunch'] = address
+
     def run(self, steps):
         for step in steps:
             print('Starting',step,flush=True)
@@ -350,15 +539,14 @@ class Probe(smoke.TestPhone):
 
 
 if __name__ == '__main__':
-    phases = ('start','compact','standard','search','late','prefs','large','smoke','perf')
+    phases = ('start','compact','standard','search','late','prefs','large','smoke','perf','rotation','paaths')
     parser = argparse.ArgumentParser()
     parser.add_argument('--build',type=int,required=True)
     parser.add_argument('--out',type=Path,required=True)
-    parser.add_argument('--step',choices=phases,nargs='+')
+    parser.add_argument('--step',choices=phases+('location','layers','offline'),nargs='+')
     args = parser.parse_args()
     phone = Probe(args)
     phone.run(args.step or phases)
     print(json.dumps(phone.report['phases'],indent=2))
     if any(v != 'passed' for v in phone.report['phases'].values()):
         raise SystemExit(1)
-

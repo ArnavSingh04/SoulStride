@@ -2,7 +2,7 @@
   "base": "a17261f",
   "source": "9d07d62",
   "build": 127,
-  "stage": "candidate",
+  "stage": "private-staging",
   "catalogue": 5471,
   "content": "sources/study/coverage.json",
   "counts": [
@@ -23,11 +23,74 @@
     "initial verify: 255 passing",
     "126 15c4bb0 staging gate OK, scripted upgrade and fresh device",
     "126 260 passed / 1 superseded fixture corrected in 127",
-    "127 deterministic compile and independent new + legacy language counts"
+    "127 deterministic compile and independent new + legacy language counts",
+    "127 verify 261 passed, no failures. Reader and independent language audits passed",
+    "127 staged file, installed APK, signing certificate, catalogue and all 360 pack digests verified",
+    "127 in-place upgrade from 125, restart, Suniai resume, random completion, six Ang 473 views",
+    "127 fresh install, uncached Ang 1430, all ten paaths, rotation and large type",
+    "33 additional batches verified in an isolated unpublished rehearsal",
+    "127 Android 13 uncached offline retry, cold random resume, two completion taps, scoped exhaustion, reread and ordinary return"
   ],
   "investigate": [
-    "Remaining coverage and human review",
-    "127 device regression and staging"
+    "Remaining coverage, human review and historical attribution",
+    "Physical-device performance and high-density Tree joins"
   ],
-  "resume": "node --require tsx/cjs scripts/study.cjs --next"
+  "resume": [
+    "node --require tsx/cjs scripts/continue-study.cjs --integrate",
+    "node --require tsx/cjs scripts/study.cjs --next"
+  ],
+  "releaseCommit": "fa98116c0eb710e3c8be73c8c0842d54b487a7df",
+  "sha256": "2da57a01db1e7e703f0fcdcfd70c1bf39a8f1e591844f6db128b6497ee323869",
+  "bytes": 66512168,
+  "certificateSha256": "d559166e86694c8224e5f557aee32206aa98211cb4226d08186cb0f542d9f3da",
+  "signedDeliveryVerified": true,
+  "orderedIds": "6ed2dbbcb87a04eef57426cc2324093b01fcc0a5ffefff6dd949036c09aaaf24",
+  "fields": [
+    "enTranslation",
+    "enMeaning",
+    "hiTranslation",
+    "hiMeaning",
+    "paTranslation",
+    "paMeaning"
+  ],
+  "gaps": [
+    54143,
+    49042,
+    54143,
+    49042,
+    54143,
+    49042
+  ],
+  "occurrences": 60555,
+  "teaching": {
+    "seed": "2.9.0",
+    "active": "2.12.0",
+    "previous": "2.11.0",
+    "sha256": "5de78766a83ffc8cd607aec8074526a80b97f59bac1f15a87db6fb33865745c4"
+  },
+  "evidence": "evidence/learn127/README.md",
+  "unshipped": {
+    "path": "sources/study/next",
+    "sets": 33,
+    "added": [
+      502,
+      207,
+      502,
+      207,
+      502,
+      207
+    ],
+    "rehearsal": {
+      "remaining": 5415,
+      "next": "group.DDU",
+      "totals": [
+        6914,
+        11720,
+        6914,
+        11720,
+        6914,
+        11720
+      ]
+    }
+  }
 }
