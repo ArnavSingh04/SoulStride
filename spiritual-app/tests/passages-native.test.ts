@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- replace native transport before loading modules */
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {readFileSync} from 'node:fs';

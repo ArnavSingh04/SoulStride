@@ -63,5 +63,165 @@
     "digest": "d1ba91922dee1e6333e980671814710c29b487a34b701261c56848f085725031",
     "reviewer": "Codex integration review against the pinned edition",
     "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "authored/raagmaala-a.json": {
+    "digest": "5f8843fa0bd1df8edaa9828102472c8e6606d90e08a9b0be9446bd6033f227d5",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent reviewed against all 23 pinned rows in three languages."
+  },
+  "authored/raagmaala-b.json": {
+    "digest": "a846ccb9dab7a39a477fb25e56a6ea7aae7407a60a88016682f9bd6561bb5f68",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent reviewed all 38 rows. Removed over-specific reference to instrument strings from FX89 in each language."
+  },
+  "authored/ramkali-tnm-opening.json": {
+    "digest": "ebddd8f005e6d35643cb88df697bf9ea51f39dc19e20db9b2856f0d0153e851e",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent reviewed 11 opening rows against TNM. Compared Onam with SriGranth Ang 930 and dictionary."
+  },
+  "authored/salok-6x5-opening.json": {
+    "digest": "f631ab5d64d04442af305d2ebc805ad131b83b248f868f0eda179e3a6ec28b66",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Two agent checks, including against Darpan Ang 1413. The spiritual food reading of 2Q9Q is interpretive."
+  },
+  "authored/japji-start.json": {
+    "digest": "2465733698e91b946c0efbb38cebe20a5bc8858a9f107e01b0a4f7f72153451e",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Working translations checked against opening and Darpan Angs 1 and 2. At .005 washing is one reading, at .036 and .050 grace is interpretive. Checked the recurring Giver refrain separately."
+  },
+  "authored/japji-12-15.json": {
+    "digest": "1be0b0e125f3d3eb37247f675f01d8e3c45f14286d624c6113056efd1b224b55",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent reviewed Mannai, .105 follows Darpan with the Guru as grammatical subject."
+  },
+  "authored/japji-16-19.json": {
+    "digest": "0c3051be8dce6ddf38a86b7f3e6ad7b508d642a658dc28991bb8e7c55de4f53a",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent compared 63 trilingual entries with source."
+  },
+  "authored/japji-20-24.json": {
+    "digest": "f452ba263400c3d7440006ac10cbed226f0cb6695eb3303f33aab80346cc3234",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked target languages. At .188 the Maya, Bani and Brahma reading follows Darpan Ang 4."
+  },
+  "authored/japji-25-26.json": {
+    "digest": "7154cc53973a1138c1be67547fa946f91e22049ed2cf9e16bbd1b55151fb064c",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked. Alternatives at .239 and .244 are retained as questions for specialist review."
+  },
+  "authored/japji-27-31.json": {
+    "digest": "8f2de95ee2a88407a58fbcd946d23cb64c2e635c0bdb641d2d0fca12a18760e7",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked. Macauliffe English at .292 is preserved."
+  },
+  "authored/japji-32-35.json": {
+    "digest": "b7818b44d7bbea59b2445d2bcd0621f1455fca24271a24fbf11e7e9e9f84af71",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked corrected file. Reworded .338, .341, .343, .344 to resolve duplicates."
+  },
+  "authored/japji-36-38.json": {
+    "digest": "04e3729ee63f915c649cf70042c874137c68c3aaeb5cadba30a43b39139b3a6f",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked final Pauris."
+  },
+  "authored/japji-closing.json": {
+    "digest": "41e2935040671149162156b365b4106ca68745b14e4e3715502a08a4d21410bf",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Compiler agent checked closing salok."
+  },
+  "authored/sodar-38v.json": {
+    "digest": "b759e145fce1f17759972df53502ca7a349299ffc77a4143363cb4afa867082f",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Independent check of So Dar, Darpan 9?10 and repeated lines in Japji."
+  },
+  "authored/sodar-4cw.json": {
+    "digest": "2bebf7bd73b7533db86a8c3ee42fd9bceb2ecde2c3093d84caca605ad8fd5ff6",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Independent check of So Dar, Darpan 9?10 and repeated lines in Japji."
+  },
+  "authored/sodar-9ug.json": {
+    "digest": "45e5894a2fdfbe447728dbe7f13116296f5742b6d0d215f43d75efd0ee4d4ee3",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Independent check of So Dar, Darpan 9?10 and repeated lines in Japji."
+  },
+  "authored/sodar-dyz.json": {
+    "digest": "f4e69193970f09614eb6546bb7e00d3559fa461e731ac12794e79910a37ea3cc",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Independent check of So Dar, Darpan 9?10 and repeated lines in Japji."
+  },
+  "authored/sodar-spx.json": {
+    "digest": "272c34c6b9ebec0930cb546c9704a24ae2167a14bc7a2febcb173df2d01d2748",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Independent check of So Dar, Darpan 9?10 and repeated lines in Japji."
+  },
+  "authored/maajh-q5a.json": {
+    "digest": "2780a101fcad1c0d8887d4abb3752928eefdaae91b3351178b7a689a16b0acc9",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked against the pinned lines on Angs 100?102 and Darpan. Revised pronoun in WFNS."
+  },
+  "authored/maajh-n5v.json": {
+    "digest": "360c7c51a94afb0c80447d20b3613ea941daf59d329b6ffc884bf358f2d12e65",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked against the pinned lines on Angs 100?102 and Darpan. Revised pronoun in WFNS."
+  },
+  "authored/maajh-8q6.json": {
+    "digest": "dbffd823430f96864c66285db06d4881e9d306586d52a3df40f641a550e9f25a",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked against the pinned lines on Angs 100?102 and Darpan. Revised pronoun in WFNS."
+  },
+  "authored/maajh-zbq.json": {
+    "digest": "5f7b0524a5b8bb34c70407d9fef9e1f3fd07fc5f6670644b48f1f20eafdf4217",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked against the pinned lines on Angs 100?102 and Darpan. Revised pronoun in WFNS."
+  },
+  "formulae/musical-1.json": {
+    "digest": "225a0bcb5efd7fb97320d2b9c2dfb0e1bebdaf130e08e3710b9561158badaffb",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-2.json": {
+    "digest": "57d3750b3d578a202f274ce12a3bcd817af1ec58db5c7365fd708cb26f88d615",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-3.json": {
+    "digest": "f136f8b2eea27f765d5bb76885e17ca376075a4649684d80204a75953a71a760",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-4.json": {
+    "digest": "c7b40860c94b81db417578d167bd64f64015a166e9aba55e088e15e86bc250eb",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-5.json": {
+    "digest": "3b187ea94da710f0f928ad0f7130ab913a1269af3b8c52b0a1675fddd57bf414",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-6.json": {
+    "digest": "6a6881db053122d374829785537798e20bbda29b1cfcdfc8a1465fd76a770e22",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-7.json": {
+    "digest": "700277d5819d11ee91515fcbb90463b43386f8538563c58fea4b0d26001de6e2",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-8.json": {
+    "digest": "271ea63ffbf09437a24ebf43e4f72bd14956bd1a107f730067ee8c7a4be4cd4c",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-9.json": {
+    "digest": "2e4f0669a4670613960a1941466d878fd8e814b6e69340167c0dc5e4f5806b89",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "formulae/musical-10.json": {
+    "digest": "cc8855a222fbf4b19ed9608ab029051c7ef96ecf5b149e98a007f2eead76a6f8",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
   }
 }

@@ -68,7 +68,8 @@ for(const d of ['authored','formulae'])for(const f of fs.readdirSync(dir+d).filt
         if(!t&&!m)continue;
         if(dst[lang]&&d==='formulae')continue; // an occurrence-specific reading has precedence
         assert.ok(!dst[lang],l.id+' duplicate '+lang);
-        assert.ok(!t||t!==(m??l.meanings?.[lang]?.text),l.id+' duplicate prose');
+        const prose=m??l.meanings?.[lang]?.text;
+        if(t&&prose)assert.notEqual(t.replace(/[\s\p{P}\p{S}]/gu,''),prose.replace(/[\s\p{P}\p{S}]/gu,''),l.id+' duplicate prose '+lang);
         dst[lang]=[t,m];
         (sources[l.id]??={})[lang]=file;
       }
