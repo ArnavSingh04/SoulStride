@@ -8,7 +8,7 @@ import {sectionTitle} from '../../sources/titles';
 import type {Open} from '../Library';
 import type {State} from '../model';
 import {wallClock} from '../calendar';
-import {availability,resolveLayers} from '../layers';
+import {availability,prefs} from '../layers';
 import {active,key,record,undo} from '../routine';
 import {angOf,bookmark,fullTarget,pageOf,positionLabel,remember,titleFor,type Target} from '../reading';
 import {Button,T,useUI} from '../ui';
@@ -80,7 +80,7 @@ function useAnchor(s:State,save:Props['save'],start:Target,temporary=false){
 // while. Keep the screen on for ten minutes after the last scroll, then let
 // Android's own timeout apply again.
 const awake=10*60000;
-function useWake(){
+export function useWake(){
   const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
   const on=useRef(false);
   const release=useCallback(()=>{
@@ -113,7 +113,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
   const section=line&&page&&line.sectionId!=='1DSA'?line.sectionId:undefined;
   const title=prayer?titleFor(visible,lang):here;
   const info=line&&availability(line,s);
-  const location=info?.fallback?t('Pronunciation only','केवल उच्चारण','ਸਿਰਫ਼ ਉਚਾਰਨ'):
+  const location=info?.fallback?t('Selected text unavailable','चुना पाठ उपलब्ध नहीं है','ਚੁਣਿਆ ਪਾਠ ਨਹੀਂ ਮਿਲਿਆ'):
     info?.noNote?t('No note here','यहाँ भाव नहीं है','ਇੱਥੇ ਭਾਵ ਨਹੀਂ'):
     prayer?here:section&&sourceSections[section]?sectionTitle(section,String(sourceSections[section][0]))[lang]:'';
   const tight=width/fontScale<278;
@@ -151,11 +151,7 @@ function Loaded({s,save,at,correct,openAa,select,highlight,temporary}:Props&{sel
     find(false);
     select(target);
   };
-  // Resolve the known mixed-layer sample to detect preference changes without
-  // coupling this screen to the settings storage format. Re-measure a small
-  // neighbourhood around the captured point when fonts, scripts or width change.
-  const sample=lineById('jp.292')!;
-  const layout=JSON.stringify([width,fontScale,lang,s.gap,s.size,s.language,resolveLayers(sample,s)]);
+  const layout=JSON.stringify([width,fontScale,lang,prefs(s)]);
   return <View style={{flex:1}}>
     <View style={{paddingHorizontal:3,paddingVertical:3,flexDirection:'row',alignItems:'center'}}>
       <Tool id="reader-back" icon="arrow-back" label={back} onPress={leave}/>

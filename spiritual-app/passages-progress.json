@@ -1,0 +1,26 @@
+{
+  "base": "a17261f",
+  "source": "9d07d62",
+  "build": 126,
+  "stage": "integration",
+  "catalogue": 5471,
+  "content": "sources/study/coverage.json",
+  "counts": [
+    4481,
+    10654,
+    4480,
+    10654,
+    4480,
+    10654
+  ],
+  "remaining": 5543,
+  "next": "japji.opening",
+  "checks": [
+    "baseline",
+    "Teaching 2.12.0 and 2.11.0 guest objects"
+  ],
+  "investigate": [
+    "Guide read-only verification: Incompatible revision"
+  ],
+  "resume": "node --require tsx/cjs scripts/study.cjs --next"
+}

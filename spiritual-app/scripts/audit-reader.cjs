@@ -26,6 +26,7 @@ function object(ang){
 
 function selections(lines){
   const {resolveLayers,preset}=local('./mobile/layers.ts');
+  const {studyLayers}=local('./sources/study/index.ts');
   const flags=['roman','script','meaning','translation','original'];
   const gum=/[\u0a00-\u0a7f]/u;
   let checked=0,substitutions=0;
@@ -37,20 +38,23 @@ function selections(lines){
       const state=Object.assign(preset(locale),{locale},values);
       for(const line of lines){
         const layers=resolveLayers(line,state);
+        const study=studyLayers(line,locale);
+        const translation=line.translations?.[locale]?.text??study?.translation?.text;
+        const meaning=line.meanings?.[locale]?.text??study?.meaning?.text;
         const expected=[
           state.original&&'original',state.roman&&'roman',state.script&&'devanagari',
-          state.translation&&line.translations?.[locale]?.text&&'translation',
-          state.meaning&&line.meanings?.[locale]?.text&&'meaning'
+          state.translation&&translation&&'translation',
+          state.meaning&&meaning&&'meaning'
         ].filter(Boolean);
         if(!expected.length){
-          expected.push('fallback',locale==='hi'?'devanagari':'roman');
+          expected.push('fallback');
           substitutions++;
         }
         if(layers.length!==expected.length||layers.some((l,i)=>!l.text?.trim()||
           l.kind!==expected[i]||(!state.original&&locale!=='pa'&&gum.test(l.text))||
           (l.kind==='original'&&l.text!==line.original)||
-          (l.kind==='translation'&&l.text!==line.translations[locale].text)||
-          (l.kind==='meaning'&&l.text!==line.meanings[locale].text))){
+          (l.kind==='translation'&&l.text!==translation)||
+          (l.kind==='meaning'&&l.text!==meaning))){
           throw Error('Layer mismatch at '+line.id+' '+locale+' '+mask);
         }
         checked++;

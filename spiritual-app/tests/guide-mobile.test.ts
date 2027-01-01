@@ -83,8 +83,8 @@ test('the selected layer, title, Ang and tap target come from the resolved local
   assert.equal(translated.preview?.attribution,original.translations!.en!.attribution);
   const fallback=guideCitation(source('sg.1289.7F9X','sggs'),
     {...empty,...preset('en'),roman:false,meaning:false,translation:true},'en');
-  assert.match(fallback.label,/pronunciation/);
-  assert.equal(fallback.preview?.kind,'roman');
+  assert.match(fallback.label,/unavailable/);
+  assert.equal(fallback.preview,undefined);
 });
 
 test('an uncited reflection is a usable exchange. The managed transport omits all history',async()=>{
@@ -184,5 +184,5 @@ test('expanded source cards list every chosen layer with readable labels and nev
   const pa=cardLayers(resolveLayers(line,{...empty,...preset('pa'),locale:'pa'}),'pa');
   assert.equal(pa[0].kind,'original');assert.equal(pa[0].text,line.original);
   const missing=cardLayers(resolveLayers(line,{...empty,...preset('en'),roman:false,meaning:false,translation:true}),'en');
-  assert.match(missing[0].label,/pronunciation/);
+  assert.match(missing[0].label,/unavailable/);
 });

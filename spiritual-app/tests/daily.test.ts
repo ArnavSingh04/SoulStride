@@ -88,7 +88,7 @@ test('every selection has an accessible reading and reflection in each language 
         const item=dailyReading(date(i),s)!;
         const lang=language==='pa'&&!s.original&&locale!=='pa'?locale:language;
         const layers=resolveLayers(first,{...s,language:lang});
-        const visible=layers.find(v=>v.kind!=='fallback')!;
+        const visible=layers[0];
         a.equal(item.id,entry.ids[0]);
         a.equal(item.lead.kind,visible.kind);
         a.equal(item.lead.size,visible.size);
@@ -96,15 +96,15 @@ test('every selection has an accessible reading and reflection in each language 
         a.equal(item.credit,authorName(first.author,locale)+' · '+angLabel(first.ang!,locale));
         a.equal(item.meaning,visible.kind==='meaning'?undefined:entry.meaning[lang]);
         a.equal(item.reflection,entry.reflection[lang]);
-        a.equal(item.fallback,layers.find(v=>v.kind==='fallback')?.text);
+        a.equal(item.fallback,undefined);
         const all=[item.lead,...item.extra];
         a.equal(all.filter(v=>v.kind==='original').length,s.original?1:0);
         for(const layer of all){
           const parts=entry.ids.map(id=>resolveLayers(prayerLines.get(id)!,{...s,language:lang}).find(l=>l.kind===layer.kind)!.text);
-          a.equal(layer.text,parts.join(layer.kind==='meaning'?' ':'\n'));
+          a.equal(layer.text,layer.kind==='fallback'?parts[0]:parts.join(layer.kind==='meaning'?' ':'\n'));
           if(layer.kind==='translation'){
-            a.equal(item.id,'jp.292');
-            a.match(layer.attribution!,/Macauliffe/);
+            if(item.id==='jp.292'&&lang==='en')a.match(layer.attribution!,/Macauliffe/);
+            else a.match(layer.attribution!,/SoulStride/);
           }
         }
         if(!s.original&&locale!=='pa')a.doesNotMatch(JSON.stringify(item),gum);

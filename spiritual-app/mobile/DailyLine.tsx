@@ -24,7 +24,7 @@ export function DailyLine({s,now,readToday}:Props){
     original:t('Original','मूल पाठ','ਮੂਲ ਪਾਠ'),
     roman:t('Roman pronunciation','रोमन उच्चारण','ਰੋਮਨ ਉਚਾਰਨ'),
     devanagari:t('Devanagari pronunciation','देवनागरी उच्चारण','ਦੇਵਨਾਗਰੀ ਉਚਾਰਨ'),
-    translation:t('Historical translation','ऐतिहासिक अनुवाद','ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ'),
+    translation:t('Translation','अनुवाद','ਅਨੁਵਾਦ'),
     meaning:note,fallback:''
   };
   const spoken=[fallback,type[lead.kind],lead.text,lead.attribution,meaning&&note,meaning,credit].filter(Boolean)

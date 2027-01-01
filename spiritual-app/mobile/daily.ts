@@ -51,11 +51,12 @@ export function dailyReading(now:Date,s:State){
     const parts=rows.map(row=>row.find(v=>v.kind===layer.kind)?.text);
     if(parts.every(Boolean))layers.push({...layer,text:parts.join(layer.kind==='meaning'?' ':'\n')});
   }
+  if(!layers.length&&rows[0][0]?.kind==='fallback')layers.push(rows[0][0]);
   const [lead,...others]=layers;
   if(!lead)return;
   return {
     id,lead,extra:others.filter(item=>item.kind!=='meaning'),
-    fallback:rows[0].find(item=>item.kind==='fallback')?.text,
+    fallback:lead.kind==='fallback'?undefined:rows[0].find(item=>item.kind==='fallback')?.text,
     // In notes-only mode the selected Reader note is already a complete
     // plain-language reading. A second paraphrase would repeat it.
     meaning:lead.kind==='meaning'?undefined:entry.meaning[language],

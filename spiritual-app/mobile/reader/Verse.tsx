@@ -31,7 +31,7 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
     original:t('Original','मूल पाठ','ਮੂਲ ਪਾਠ'),roman:t('Roman pronunciation','रोमन उच्चारण','ਰੋਮਨ ਉਚਾਰਨ'),
     devanagari:t('Devanagari pronunciation','देवनागरी उच्चारण','ਦੇਵਨਾਗਰੀ ਉਚਾਰਨ'),
     meaning:t('Reading aid','सरल भाव','ਸੌਖਾ ਭਾਵ'),
-    translation:t('Historical translation','ऐतिहासिक अनुवाद','ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ'),
+    translation:line.translations?.[s.language]?.edition!=='macauliffe-1909-1'?t('Working translation','प्रारंभिक अनुवाद','ਮੁੱਢਲਾ ਅਨੁਵਾਦ'):t('Historical translation','ऐतिहासिक अनुवाद','ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ'),
     fallback:t('Reading options','पढ़ने के विकल्प','ਪਾਠ ਦੀਆਂ ਸੈਟਿੰਗਾਂ')
   };
   return <Sheet title={part} close={close}>
@@ -44,7 +44,7 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
         {layer.attribution&&<T color={p.soft} size={13}>{layer.attribution}</T>}
       </View>)}
       {info.noNote&&<T size={14} color={p.soft}>{t('There’s no reading note for this line yet.','इस पंक्ति का सरल भाव अभी नहीं है।','ਇਸ ਪੰਕਤੀ ਦਾ ਸੌਖਾ ਭਾਵ ਹਾਲੇ ਨਹੀਂ ਹੈ।')}</T>}
-      {info.noTranslation&&<T size={14} color={p.soft}>{t('No historical translation is available for this line in your selected language.','चुनी भाषा में इस पंक्ति का ऐतिहासिक अनुवाद उपलब्ध नहीं है।','ਚੁਣੀ ਭਾਸ਼ਾ ਵਿਚ ਇਸ ਪੰਕਤੀ ਦਾ ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ ਨਹੀਂ ਮਿਲਿਆ।')}</T>}
+      {info.noTranslation&&<T size={14} color={p.soft}>{t('No translation is available for this line in your selected language.','चुनी भाषा में इस पंक्ति का अनुवाद उपलब्ध नहीं है।','ਚੁਣੀ ਭਾਸ਼ਾ ਵਿਚ ਇਸ ਪੰਕਤੀ ਦਾ ਅਨੁਵਾਦ ਨਹੀਂ ਮਿਲਿਆ।')}</T>}
       {credit?<T heavy>{credit}</T>:null}
       {edition&&<T color={p.soft} size={14}>{[edition.source,prayer?.key,sequence].filter(Boolean).join(' · ')}</T>}
       {at.seq==='rehraas-sahib'&&<T size={14} color={p.soft}>{t('Shabad OS Rehras Sahib (S.). Your family’s order may differ.',
@@ -57,15 +57,15 @@ export function LineDetails({row,s,toggle,close}:{toggle:()=>void;close:()=>void
   </Sheet>;
 }
 
-export const Verse=React.memo(function Verse({s,row,saved,highlight,show}:{saved:boolean;highlight:boolean;show:(row:ReadRow)=>void}&Props){
+export const Verse=React.memo(function Verse({s,row,saved,highlight,show,label}:{label?:string;saved:boolean;highlight:boolean;show:(row:ReadRow)=>void}&Props){
   const {lang,p,t}=useUI();
   const {at,line}=row;
   const layers=resolveLayers(line,s);
-  const location=marker(at,lang);
+  const location=[label,marker(at,lang)].filter(Boolean).join(' · ');
   const details=t('Source and bookmark','स्रोत और बुकमार्क','ਸਰੋਤ ਤੇ ਨਿਸ਼ਾਨ');
   const status=saved?t('Bookmarked','सहेजी गई','ਸੰਭਾਲੀ ਹੋਈ'):'';
   const focus=highlight?t('Selected line','चुनी पंक्ति','ਚੁਣੀ ਪੰਕਤੀ'):'';
-  const spoken=[location,focus,...layers.map(l=>l.text),status].filter(Boolean).join('. ');
+  const spoken=[location,focus,...layers.map(l=>l.kind==='translation'?t('Translation','अनुवाद','ਅਨੁਵਾਦ')+'. '+l.text:l.kind==='meaning'?t('Meaning','भाव','ਭਾਵ')+'. '+l.text:l.text),status].filter(Boolean).join('. ');
   const page=pageOf(at.seq);
   const testID='reader-line-'+(page?page+'-':'')+(at.index+1);
   return <Pressable testID={testID} accessible accessibilityRole="button" accessibilityLabel={spoken} accessibilityHint={details} onPress={()=>show(row)}
@@ -77,16 +77,13 @@ export const Verse=React.memo(function Verse({s,row,saved,highlight,show}:{saved
       <View style={{height:1,flex:1,backgroundColor:p.edge}}/>
     </View>}
     {layers.map((layer,index)=>{
-      // Keep a long run readable. The header carries the persistent notice,
-      // the full hint is spoken per occurrence and repeated at each marker.
-      if(layer.kind==='fallback'&&layers.length>1&&!location&&!highlight)return null;
-      const first=index===0||layers[index-1].kind==='fallback';
+      const first=index===0;
       const tone=layer.kind==='fallback'?p.soft:first?p.ink:layer.kind==='roman'||layer.kind==='devanagari'?p.action:p.soft;
       return <View key={layer.kind} style={{gap:4}}>
         <T color={tone} size={layer.size} linespace={layer.kind==='original'||first?s.gap:Math.max(1.45,s.gap-0.15)}>
           {layer.text}
         </T>
-        {layer.kind==='translation'&&layer.attribution&&<T color={p.soft} size={13}>{layer.attribution}</T>}
+        {layer.kind==='translation'&&layer.attribution?.includes('Macauliffe')&&<T color={p.soft} size={13}>{layer.attribution}</T>}
       </View>;
     })}
     {saved&&<View style={{position:'absolute',right:2,top:11}}><Ionicons name="bookmark" size={14} color={p.action}/></View>}

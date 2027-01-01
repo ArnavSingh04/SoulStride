@@ -75,7 +75,7 @@ export function Layers({s,line,credit=false}:{s:State;line:Line;credit?:boolean}
     {resolveLayers(line,s).map((l,i)=><View key={l.kind} style={{gap:3}}>
       <T size={l.size} linespace={l.kind==='fallback'?1.38:i===0?s.gap:Math.max(1.45,s.gap-.13)}
         color={l.kind==='fallback'?p.soft:i===0?p.ink:l.kind==='meaning'||l.kind==='translation'?p.soft:p.action}>{l.text}</T>
-      {!!l.attribution&&(credit||l.kind==='translation')&&<T size={13} color={p.soft}>{l.attribution}</T>}
+      {!!l.attribution&&(credit||l.attribution.includes('Macauliffe'))&&<T size={13} color={p.soft}>{l.attribution}</T>}
     </View>)}
   </View>;
 }
@@ -104,7 +104,7 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
     if(await save({...s,...draft})){close();after?.()}else{warn(true);wait(false)}
   };
   const tab=draft.roman&&draft.script?'both':draft.roman?'roman':draft.script?'deva':'off';
-  const translated=draft.translation&&draft.language==='en';
+  const translated=draft.translation;
   const spacing=draft.gap>1.8?'wide':draft.gap>1.5?'regular':'close';
   const footer=<View style={{paddingHorizontal:16,paddingBottom:12,paddingTop:6,gap:4,borderTopColor:p.edge,borderTopWidth:StyleSheet.hairlineWidth}}>
     {!valid&&<T live color={p.error}>{t('Choose at least one way to read.','पढ़ने का कम से कम एक विकल्प चुनें।','ਪੜ੍ਹਨ ਦੀ ਘੱਟੋ ਘੱਟ ਇੱਕ ਚੋਣ ਕਰੋ।')}</T>}
@@ -120,9 +120,9 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
         label={expanded?t('Hide sample','उदाहरण छिपाएँ','ਮਿਸਾਲ ਲੁਕਾਓ'):t('Show sample','उदाहरण देखें','ਮਿਸਾਲ ਵੇਖੋ')}
         onPress={()=>expand(!expanded)}/>}
       {(!compact||expanded)&&<View style={{margin:16,marginTop:3,padding:12,borderRadius:14,backgroundColor:p.mint}}>
-        <T color={p.action} size={14} heavy>{translated?t('Sample · Japji Sahib, Pauri 28','उदाहरण · जपुजी साहिब, पौड़ी 28','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 28'):
+        <T color={p.action} size={14} heavy>{translated?t('Sample · Japji Sahib, Pauri 8','उदाहरण · जपुजी साहिब, पौड़ी 8','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਪਉੜੀ 8'):
           t('Sample · Japji Sahib, opening','उदाहरण · जपुजी साहिब, आरंभ','ਮਿਸਾਲ · ਜਪੁਜੀ ਸਾਹਿਬ, ਆਰੰਭ')}</T>
-        {valid?<Layers s={{...s,...draft}} line={lineById(translated?'jp.292':'jp.003')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
+        {valid?<Layers s={{...s,...draft}} line={lineById(translated?'jp.061':'jp.003')!}/>:<T>{t('Select a layer below','नीचे से एक विकल्प चुनें','ਹੇਠੋਂ ਇੱਕ ਚੋਣ ਕਰੋ')}</T>}
       </View>}
       <Toggle label={t('Original Gurmukhi','मूल गुरमुखी','ਮੂਲ ਗੁਰਮੁਖੀ')} id="original" checked={draft.original} onChange={original=>change({original})}/>
       <View style={{paddingHorizontal:16,paddingBottom:6,paddingTop:4}}><T heavy>{t('Pronunciation','उच्चारण','ਉਚਾਰਨ')}</T></View>
@@ -130,8 +130,8 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
         items={[['off',t('Off','बंद','ਬੰਦ')],['roman',t('Roman','रोमन','ਰੋਮਨ')],['deva',t('Devanagari','देवनागरी','ਦੇਵਨਾਗਰੀ')],['both',t('Both','दोनों','ਦੋਵੇਂ')]]}/>
       <Toggle id="meaning" label={t('Plain-language notes','सरल भाव','ਸੌਖਾ ਭਾਵ')} detail={t('One possible reading, where available.','जहाँ उपलब्ध हैं, समझने का एक नज़रिया।','ਜਿੱਥੇ ਮਿਲੇ, ਸਮਝਣ ਦਾ ਇੱਕ ਨਜ਼ਰੀਆ।')}
         checked={draft.meaning} onChange={meaning=>change({meaning})}/>
-      <Toggle id="translation" label={t('Historical translation','ऐतिहासिक अनुवाद','ਇਤਿਹਾਸਕ ਅਨੁਵਾਦ')}
-        detail={t('One line in English, Pauri 28.','अंग्रेज़ी में एक पंक्ति, पौड़ी 28।','ਅੰਗਰੇਜ਼ੀ ਵਿਚ ਇੱਕ ਪੰਕਤੀ, ਪਉੜੀ 28।')}
+      <Toggle id="translation" label={t('Translation','अनुवाद','ਅਨੁਵਾਦ')}
+        detail={t('Provisional translations on selected lines.','चुनिंदा पंक्तियों के प्रारंभिक अनुवाद।','ਚੋਣਵੀਆਂ ਪੰਕਤੀਆਂ ਦੇ ਮੁੱਢਲੇ ਅਨੁਵਾਦ।')}
         checked={draft.translation} onChange={translation=>change({translation})}/>
       <Group label={t('Language for notes and translation','भाव और अनुवाद की भाषा','ਭਾਵ ਅਤੇ ਅਨੁਵਾਦ ਦੀ ਭਾਸ਼ਾ')}>
         <Options id="meaning-language" selected={draft.language} items={locales.map(l=>[l,languageName(l,lang)] as const)} select={language=>change({language})}/>
@@ -143,9 +143,9 @@ export function AaSheet({s,save,close,full}:{s:State;save:Save;close:()=>void;fu
         <Options id="spacing" selected={spacing} select={k=>change({gap:k==='wide'?2.05:k==='close'?1.39:1.56})}
           items={[['close',t('Close','कम','ਘੱਟ')],['regular',t('Regular','सामान्य','ਆਮ')],['wide',t('Wide','अधिक','ਵੱਧ')]]}/>
       </Group>
-      <View style={{padding:16}}><T size={14} color={p.soft}>{t('Where a meaning is missing, a pronunciation aid keeps your place. Tap a line for its source.',
-        'जहाँ भाव नहीं है वहाँ उच्चारण मिलेगा। स्रोत देखने के लिए पंक्ति पर टैप करें।',
-        'ਜਿੱਥੇ ਭਾਵ ਨਹੀਂ ਉੱਥੇ ਉਚਾਰਨ ਮਿਲੇਗਾ। ਸਰੋਤ ਲਈ ਪੰਕਤੀ ਨੂੰ ਛੂਹੋ।')}</T></View>
+      <View style={{padding:16}}><T size={14} color={p.soft}>{t('Only selected layers appear. Some lines have no translation or note yet. Tap a line for credits.',
+        'केवल चुने हुए विकल्प दिखेंगे। कुछ पंक्तियों का अनुवाद या भाव अभी उपलब्ध नहीं है। स्रोत के लिए पंक्ति छुएँ।',
+        'ਸਿਰਫ਼ ਚੁਣੀਆਂ ਪਰਤਾਂ ਦਿਸਣਗੀਆਂ। ਕੁਝ ਪੰਕਤੀਆਂ ਦਾ ਅਨੁਵਾਦ ਜਾਂ ਭਾਵ ਅਜੇ ਨਹੀਂ ਹੈ। ਸਰੋਤ ਲਈ ਪੰਕਤੀ ਛੂਹੋ।')}</T></View>
       {full&&<Item id="all-settings" icon="settings-outline" label={settings} onPress={()=>void apply(full)}/>}
     </ScrollView>
   </Sheet>;

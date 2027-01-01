@@ -1,0 +1,67 @@
+{
+  "authored/asa-rbl.json": {
+    "digest": "bcab66e298965ac36ce9c4c4ae2d8211d6946c72d07c550a0d5f29a8d59c661a",
+    "reviewer": "Codex integration review against RBL and SriGranth Ang 473",
+    "note": "Provisional. Interprets the blessed face in context. Darpan also gives a jewel image for rati."
+  },
+  "authored/japji-suniai.json": {
+    "digest": "d707e09ed2c7e874667f4cd13303bbe964b83fdd7fecdd4d4896942b8d03e694",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked jp.061–084, four refrains and the turn from knowledge to praise. Provisional interpretive expansion of the elliptical lines."
+  },
+  "formulae/invocations.json": {
+    "digest": "4421738c3f8241d45279f1a83f47952c3211f073a9ca8e8268a0d25964911e73",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked exact full and three shortened invocations. The reading of grace as enabling recognition is interpretive."
+  },
+  "formulae/forms.json": {
+    "digest": "84e30799e30ba6f857912ca33a8058eb8b9af6e09cedd6843f6d7e25c4318bfc",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Exact headings only. All 24 Ashtapadi matches are in Sukhmani Sahib on Angs 262?295."
+  },
+  "authored/maajh-af5.json": {
+    "digest": "c21f7b35dd4848451f35074814fbff110e24a74220e0f7079a690674792b4c8c",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked four numbered stanzas and AF5 context. Read PU8C with 9JPD."
+  },
+  "formulae/mahal-1.json": {
+    "digest": "1b6feaae45cc016afb6a7192a3ce7edab59f0bd92241f88efee1d3450c265eb7",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-2.json": {
+    "digest": "d9c95aebb963f3dcc3b59ca7ce5fee37d6658ec415225f8265051161daced539",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-3.json": {
+    "digest": "aa857463c5b9c931d6eb0c7a09887162a3f0163570826861290cbac42af8d422",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-4.json": {
+    "digest": "c9ae64aac74d78a4748431732834c63bead4b6198bbdb02c9b1b3e20ce800d8b",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-5.json": {
+    "digest": "454d73d75c7d60605ffad7121adceee73dc3b61f9d0309e23bd7ea9d208116c3",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-6.json": {
+    "digest": "5f4faab50ffb4a8cba281005738e2ef3c58bd189ff2db3ff1b39e04af552ab16",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-7.json": {
+    "digest": "f3bc4b5da6b9abb5b4c0c2b77231de683bd6f7d2d4a31d0dbd3aa5940fb40028",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  },
+  "formulae/mahal-8.json": {
+    "digest": "d1ba91922dee1e6333e980671814710c29b487a34b701261c56848f085725031",
+    "reviewer": "Codex integration review against the pinned edition",
+    "note": "Checked heading types and Raag names. Independently checked all three languages against the Mahalla numbers. Ghar labels retained as numbers."
+  }
+}

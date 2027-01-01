@@ -1,3 +1,4 @@
+import {studyLayers} from '../sources/study';
 import type {Line,Locale} from '../shared/v1';
 import type {State} from './model';
 
@@ -31,34 +32,27 @@ export function resolveLayers(line:Line,s:State):ReadingLayer[]{
   const speak=(en:string,hi:string,pa:string)=>({en,hi,pa})[locale];
   if(s.original)out.push({kind:'original',text:line.original,size});
   const aid=(kind:'roman'|'devanagari')=>{
-    const v=line[kind];
+    const v=kind==='roman'&&line.id==='jp.004'&&line.roman&&!line.roman.includes('1')?line.roman.replace(/\.$/,'')+' ॥1॥':line[kind];
     // In the Roman projection a pipe represents the canonical double danda.
     if(v&&!gum.test(v))out.push({kind,text:kind==='roman'?v.replace(/\|/g,'॥'):v,size:out.length?companion:size});
   };
   if(s.roman)aid('roman');
   if(s.script)aid('devanagari');
-  const translation=s.translation?line.translations?.[s.language]:undefined;
-  const meaning=s.meaning?line.meanings?.[s.language]:undefined;
+  const study=s.translation||s.meaning?studyLayers(line,s.language):undefined;
+  const translation=s.translation?line.translations?.[s.language]??study?.translation:undefined;
+  const meaning=s.meaning?line.meanings?.[s.language]??study?.meaning:undefined;
   const visible=(v:string)=>s.language==='pa'||!gum.test(v);
   if(translation&&visible(translation.text))out.push({kind:'translation',text:translation.text,size:out.length?companion:size,attribution:translation.attribution});
   if(meaning&&visible(meaning.text))out.push({kind:'meaning',text:meaning.text,size:out.length?companion:size,attribution:meaning.attribution});
-  if(!out.length){
-    out.push({kind:'fallback',size:14,text:speak('No selected text here. Showing pronunciation.','यहाँ चुना पाठ उपलब्ध नहीं है। उच्चारण दिखाया गया है।','ਚੁਣਿਆ ਪਾਠ ਇੱਥੇ ਨਹੀਂ ਮਿਲਿਆ। ਉਚਾਰਨ ਦਿੱਤਾ ਹੈ।')});
-    const preferred=locale==='hi'||s.language==='hi'?'devanagari':'roman';
-    aid(preferred);
-    if(out.length===1)aid(preferred==='roman'?'devanagari':'roman');
-    if(out.length===1)out[0].text=speak('This line needs another reading option.','इस पंक्ति के लिए दूसरा विकल्प चुनें।','ਇਸ ਪੰਕਤੀ ਲਈ ਹੋਰ ਚੋਣ ਕਰੋ।');
-  }
+  if(!out.length)out.push({kind:'fallback',size:14,text:speak('Selected text unavailable for this line.','इस पंक्ति के लिए चुना पाठ उपलब्ध नहीं है।','ਇਸ ਪੰਕਤੀ ਲਈ ਚੁਣਿਆ ਪਾਠ ਨਹੀਂ ਮਿਲਿਆ।')});
   return out;
 }
 // Keep per-line controls and accessibility in sync with the resolved text.
-// A pronunciation substituted for missing reading notes needs an explicit
-// explanation, even if the visible section has no translation at all.
 export function availability(line:Line,s:State){
   const layers=resolveLayers(line,s);
   const has=(kind:ReadingLayer['kind'])=>layers.some(l=>l.kind===kind);
   return {
-    fallback:has('fallback')&&layers.length>1,
+    fallback:has('fallback'),
     noNote:s.meaning&&!has('meaning'),
     noTranslation:s.translation&&!has('translation')
   };

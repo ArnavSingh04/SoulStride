@@ -52,7 +52,7 @@ test('all primary occurrences have readable alternate script and no hidden text 
   const line=lineById('jp.292')!;
   const explicit={...en,translation:true,meaning:false,roman:false};
   a.deepEqual(resolveLayers(line,explicit).map(l=>l.kind),['translation']);
-  a.deepEqual(resolveLayers(lineById('jp.001')!,explicit).map(l=>l.kind),['fallback','roman']);
+  a.deepEqual(resolveLayers({...line,id:'test',translations:undefined},explicit).map(l=>l.kind),['fallback']);
   a.equal(resolveLayers(line,{...explicit,script:true,original:true,roman:true}).length,4);
 });
 test('multiple sessions retain their steps and recall intervals grow without another completion',()=>{

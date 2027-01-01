@@ -14,7 +14,7 @@ test('contexts without an aid disclose the fallback without changing the selecte
     a.deepEqual(availability(bare,only),{fallback:true,noNote:true,noTranslation:true});
     const out=resolveLayers(bare,only);
     a.equal(out[0].kind,'fallback');
-    a.equal(out[1].kind,locale==='hi'?'devanagari':'roman');
+    a.equal(out.length,1);
     a.ok(!out.some(layer=>layer.kind==='original'));
     a.deepEqual(availability(orig,only),{fallback:false,noNote:false,noTranslation:locale!=='en'});
   }
