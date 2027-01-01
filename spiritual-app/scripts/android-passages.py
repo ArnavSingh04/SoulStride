@@ -17,6 +17,16 @@ class Upgrade(smoke.TestPhone):
         self.meta=self.out/'proof.json'
         self.proof=json.loads(self.meta.read_text('utf8')) if self.meta.exists() else {}
         self.build=build
+    cached = None
+    def shell(self,*args):
+        if args[0] in ('input','am'):self.cached=None
+        return super().shell(*args)
+    def screen(self):
+        if self.cached and time.monotonic()-self.cached[0] < 1.8:
+            return self.cached[1]
+        nodes=super().screen()
+        self.cached=(time.monotonic(),nodes)
+        return nodes
     def save(self):
         self.meta.write_text(json.dumps(self.proof,indent=2,ensure_ascii=False),'utf8')
     def shot(self,key,expect):
@@ -31,15 +41,30 @@ class Upgrade(smoke.TestPhone):
     def before(self):
         assert self.build=='125'
         self.proof['home']=self.main()
+        self.tap('settings')
+        self.shot('125-settings','reading-settings')
+        self.proof['xp']=next(re.search(r'(\d+)(?: Story)? XP',label(n))[1] for n in self.screen() if re.search(r'(\d+)(?: Story)? XP',label(n)))
+        self.tap('back')
         self.tap('keep-reading')
         mark=self.find('bookmark-current')
         if 'Remove' not in label(mark):
             self.tapnode(mark)
         assert 'Remove' in label(self.find('bookmark-current'))
         self.shot('125-bookmark','bookmark-current')
+        self.tap('layers')
+        self.tap('pronounce-roman',True)
+        for key,want in [('meaning',True),('translation',False)]:
+            node=self.find(key,True)
+            assert node.get('checkable')=='true'
+            if (node.get('checked')=='true')!=want:self.tapnode(node)
+            assert (self.find(key).get('checked')=='true')==want
+        self.tap('apply-layers',True)
+        self.shot('125-roman','bookmark-current')
+        self.cached=None
         self.tap('reader-back')
         self.tap('tab-learn')
         self.shot('125-list','learn-continue')
+        assert any('3 of 301' in label(n) for n in self.screen())
         self.proof['story']=label(self.find('learn-continue'))
         self.tap('tab-home')
         self.save()
@@ -48,7 +73,7 @@ class Upgrade(smoke.TestPhone):
         self.tap('tab-learn')
         self.shot('upgrade-list','learn-view')
         assert 'List' in label(self.find('learn-view'))
-        assert '301' in label(self.find('learn-continue'))
+        assert '3 / 301' in label(self.find('learn-continue'))
         self.tap('mode-passages')
         self.shot('passages-list','surprise')
         assert 'List' in label(self.find('learn-view'))
@@ -66,6 +91,8 @@ class Upgrade(smoke.TestPhone):
         for i in range(15):
             rows=[n for n in self.screen() if name(n).startswith('reader-line-')]
             assert not any(smoke.GURMUKHI.search(label(n)) for n in rows)
+            assert not any(re.search(r'[अ-ह]',label(n)) or 'Translation. ' in label(n) for n in rows)
+            assert any('Meaning. ' in label(n) for n in rows)
             if rows and name(rows[0]).startswith('reader-line-3-'):break
             self.swipe(scale=.45)
         assert rows and name(rows[0]).startswith('reader-line-3-')
@@ -95,6 +122,7 @@ class Upgrade(smoke.TestPhone):
         self.shot('random-read','passage-return')
         self.tap('passage-return')
         self.proof['read']=label(self.find('learn-continue'))
+        assert '1 / 5471' in self.proof['read'],self.proof['read']
         self.save()
     def restart(self):
         self.launch('continue')
@@ -109,7 +137,7 @@ class Upgrade(smoke.TestPhone):
         self.tap('passage-back')
         self.tap('mode-stories')
         self.shot('return-stories','learn-continue')
-        assert '301' in label(self.find('learn-continue'))
+        assert '3 / 301' in label(self.find('learn-continue'))
         self.tap('tab-home')
         assert self.main()==self.proof['home']
         self.tap('keep-reading')
@@ -117,6 +145,7 @@ class Upgrade(smoke.TestPhone):
         self.tap('reader-back')
         self.tap('settings')
         self.shot('settings-progress','reading-settings')
+        assert any(self.proof['xp']+' Story XP' in label(n) for n in self.screen())
         self.tap('back')
         self.save()
 

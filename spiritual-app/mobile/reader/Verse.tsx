@@ -79,7 +79,11 @@ export const Verse=React.memo(function Verse({s,row,saved,highlight,show,label}:
     {layers.map((layer,index)=>{
       const first=index===0;
       const tone=layer.kind==='fallback'?p.soft:first?p.ink:layer.kind==='roman'||layer.kind==='devanagari'?p.action:p.soft;
+      const label=s.translation&&s.meaning&&(layer.kind==='translation'||layer.kind==='meaning')
+        ?layer.kind==='translation'?t('Translation','अनुवाद','ਅਨੁਵਾਦ'):t('Meaning','भाव','ਭਾਵ')
+        :undefined;
       return <View key={layer.kind} style={{gap:4}}>
+        {label&&<T heavy size={13} color={p.action}>{label}</T>}
         <T color={tone} size={layer.size} linespace={layer.kind==='original'||first?s.gap:Math.max(1.45,s.gap-0.15)}>
           {layer.text}
         </T>

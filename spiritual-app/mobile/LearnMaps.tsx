@@ -131,7 +131,7 @@ function River({boxes,i,width,map,c}:{boxes:NodeBox[];i:number;width:number;map:
     <Path d={path} fill="none" stroke={passed?p.on:p.mint} strokeWidth={passed?2:7} strokeOpacity={passed?.4:1}/>
   </>;
   return <View style={{position:'absolute',top:0,left:0,overflow:'hidden'}} pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants">
-    <Svg height={box.length} width={width}>
+    <Svg height={box.length} width={width} viewBox={[0,0,width,box.length].join(" ")} preserveAspectRatio="none">
       {prev&&stream(riverPath(prev,box,box),map.completed.has(c.rows[i-1]))}
       {next&&stream(riverPath(box,next,box),map.completed.has(c.rows[i]))}
     </Svg>
@@ -151,7 +151,8 @@ export function PathMap({map,c,width,focus,open,remember,move}:MapProps){
     return result;
   },[c,map.nodes,width,scale,selected,measure]);
   const start=Math.max(0,c.rows.indexOf(focus)-(width/scale<285?0:1));
-  const initial=useRef(start);
+  // Let the list mount the entire short chapter when it may fit in the viewport.
+  const initial=useRef(c.rows.length<=4?0:start);
   const anchor=useAnchor<number>(remember);
   return <FlatList testID="journey" data={c.rows} keyExtractor={i=>map.nodes[i].id} initialScrollIndex={initial.current}
     getItemLayout={(_,i)=>boxes[i]} initialNumToRender={7} windowSize={5} maxToRenderPerBatch={7} {...anchor}
@@ -191,7 +192,7 @@ function Branch({tier,map,c,width,open}:Pick<MapProps,'map'|'c'|'width'|'open'>&
   const {size}=tier;
   return <View style={{height:tier.length}}>
     <View pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants" style={{position:'absolute',left:0,top:0}}>
-      <Svg width={width} height={tier.length}>
+      <Svg width={width} height={tier.length} viewBox={[0,0,width,tier.length].join(" ")} preserveAspectRatio="none">
         {art.map(({d,fill,opacity,transform},k)=><Path key={k} d={d} fill={fill} opacity={opacity} transform={transform}/>)}
       </Svg>
     </View>
@@ -217,7 +218,7 @@ export function TreeMap(props:MapProps){
   const {c,map,width,focus,remember,move}=props;
   const {scale}=useUI();
   const data=useMemo(()=>treeGeometry(c.rows,width,scale),[c,width,scale]);
-  const initial=useRef(Math.max(0,data.findIndex(row=>row.rows.includes(focus))-(width/scale<285?0:1)));
+  const initial=useRef(data.length<=4?0:Math.max(0,data.findIndex(row=>row.rows.includes(focus))-(width/scale<285?0:1)));
   const anchor=useAnchor<Tier>(tier=>remember(tier.rows[0]));
   return <FlatList testID="journey" data={data} keyExtractor={row=>map.nodes[row.rows[0]].id}
     initialScrollIndex={initial.current} getItemLayout={(_,i)=>data[i]} initialNumToRender={6} windowSize={4} maxToRenderPerBatch={5}

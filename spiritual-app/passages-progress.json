@@ -1,30 +1,33 @@
 {
   "base": "a17261f",
   "source": "9d07d62",
-  "build": 126,
+  "build": 127,
   "stage": "candidate",
   "catalogue": 5471,
   "content": "sources/study/coverage.json",
   "counts": [
-    5485,
-    11135,
-    5485,
-    11135,
-    5485,
-    11135
+    6412,
+    11513,
+    6412,
+    11513,
+    6412,
+    11513
   ],
-  "remaining": 5496,
-  "next": "group.823",
+  "remaining": 5434,
+  "next": "group.FKC",
   "checks": [
     "baseline",
     "Teaching 2.12.0 and 2.11.0 guest objects",
     "staging DB: Guide schema-specific verifier",
     "Reader audit 5722941 combinations, 10 paaths",
-    "initial verify: 255 passing"
+    "initial verify: 255 passing",
+    "126 15c4bb0 staging gate OK, scripted upgrade and fresh device",
+    "126 260 passed / 1 superseded fixture corrected in 127",
+    "127 deterministic compile and independent new + legacy language counts"
   ],
   "investigate": [
-    "Remaining trilingual coverage and human review",
-    "Android upgrade and fresh install"
+    "Remaining coverage and human review",
+    "127 device regression and staging"
   ],
   "resume": "node --require tsx/cjs scripts/study.cjs --next"
 }

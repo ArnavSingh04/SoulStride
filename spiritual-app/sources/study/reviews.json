@@ -223,5 +223,335 @@
     "digest": "cc8855a222fbf4b19ed9608ab029051c7ef96ecf5b149e98a007f2eead76a6f8",
     "reviewer": "Codex integration review against the pinned edition",
     "note": "Musical headings, full exact-text occurrences checked. Distinguishes tuk from printed line."
+  },
+  "authored/sopurakh-823.json": {
+    "digest": "80c8adcae8e3b7d11beea7258bcdfc1700dca3d9822c0587613083297863884d",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Darpan Ang 11, especially WA39 and Z23M."
+  },
+  "authored/sopurakh-jhx.json": {
+    "digest": "b15d20942be66bc2f995387baa810fb6c6171cf3416686906c9124abfbdd7f88",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "3BMK mire reading."
+  },
+  "authored/sopurakh-919.json": {
+    "digest": "0aa7ab6c3a55d2fbc0f2f4538f81a455bf653b9dd95504af5948c604be9e12d0",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "17FB uses first person like existing notes. Darpan Ang 12 has second person."
+  },
+  "authored/sopurakh-8gt.json": {
+    "digest": "266e585ac96a60e1a337d9352046acbb9734a0fc1c0f397c523a8955064a3c95",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised reading checked against the witness."
+  },
+  "authored/sohila-gpz.json": {
+    "digest": "e3c300be35effd9404a432f994f17d8e674cce518bc679a85cd1e1b61c006a5e",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Wedding song and Darpan Ang 12."
+  },
+  "authored/sohila-fva.json": {
+    "digest": "839d507440cff68aabe6eed77c9c554f835461fdf4e3a819eb0516572f101cdd",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Six schools and Darpan Ang 12."
+  },
+  "authored/sohila-aqf.json": {
+    "digest": "14f33932bf01e81676f5cc7a569443399c341f208661734f869d537b4a6cb8cc",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Aarti imagery cross-check against Ang 13."
+  },
+  "authored/sohila-g43.json": {
+    "digest": "45b98aafd8ed7bafd5102e394f99971ff37740f52ea3831ac2ed3b7c27d07ceb",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Sohila fourth shabad on Ang 13."
+  },
+  "authored/sohila-j0l.json": {
+    "digest": "ba4b6386557ec3acfd272a22012d52e883e3ca6cd16c6c55e0a50d92aeacbdc1",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Closing shabad of Sohila."
+  },
+  "authored/siree-4zr.json": {
+    "digest": "64ec7cbe1e9ee80aa30e192f10a8a499cefd04b686099a9389e1f3c124c898d5",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Opening Siree Raag, repeated refrain checked separately."
+  },
+  "authored/siree-9ve.json": {
+    "digest": "1cce386bf4ca846024f27f557262cfc867bac6d9a4d75b5191e56d6df981c7bb",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Darpan Angs 14 and 15 and retained the pause."
+  },
+  "authored/siree-9yx.json": {
+    "digest": "d187413ffcc420ac562e2012273da5200830121d0c07de3bb3aebed58ee735d9",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Independent reading in context on Ang 15."
+  },
+  "authored/siree-stk.json": {
+    "digest": "874dbe68528baf983fa642646e40c608e4c768e26457601719f3500cae6b03ae",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "96RT and X0YP retain historical terms within the speaker’s self-examination. Human review requested."
+  },
+  "authored/maajh-wel.json": {
+    "digest": "5f99add49b9c4fc590476bb836231723be2524dad98d70861af61b49b9738007",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Different readings of 8MVU and 7NQH, human subject per SriGranth."
+  },
+  "authored/maajh-d69.json": {
+    "digest": "297c321db3b04ed61dea02809c3bd985a42bc983d3c2ac00d99f6677710da57b",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Darpan Ang 102, care for all in XR6T."
+  },
+  "formulae/verse-headings.json": {
+    "digest": "69944654ed68619b5b2bcc9f5be1aad7eca75ee5fc7005dfb46706ffc59d9b2a",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Dakhne and numbered headings checked in context including 27–29."
+  },
+  "formulae/bhagat-headings-1.json": {
+    "digest": "e2c895397b0e3f3b49c90c671506e79420b669a370d66c7fe812563b1edb529b",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Identities, plural saloks and Ghar numerals."
+  },
+  "formulae/bhagat-headings-2.json": {
+    "digest": "a34beba57f9d93308232f7cb32aed90b350fe98edea80715cc6374afb0626fc1",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Identities, plural saloks and Ghar numerals."
+  },
+  "formulae/bhagat-headings-3.json": {
+    "digest": "8a20959e467416ca10c66d65a8626fbbc6c35c23c975a177e67cae01d79981ec",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Identities, plural saloks and Ghar numerals."
+  },
+  "authored/siree-kpt.json": {
+    "digest": "8e39d8d71754805fd64d8d5622228bd08c6f39e6577713384128966daae5b1da",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Terminology on Ang 15 checked against Darpan."
+  },
+  "authored/siree-un2.json": {
+    "digest": "934ab8fd5755e27c7730a19f9f8f9b812eab48e53c197496e41e954f69e7bbd2",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 16 robes and meditation reviewed, YS6G alternate reading."
+  },
+  "authored/siree-mde.json": {
+    "digest": "686006368937eb4efd2b59bba358dd30324cda891cfafaf90ac42e1ca636db04",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 16 through Ang 17 closing."
+  },
+  "authored/siree-412.json": {
+    "digest": "470463c8e05d446b1559f29691da47c6394c1ec82a45b5682730f9deb1827b72",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 17, BHMQ alternative interpretation flagged."
+  },
+  "authored/siree-21s.json": {
+    "digest": "edc08be030e0bb8f223c0c151da7457678f39089c912f60d4788f1c0c921a84d",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Context in Ang 17."
+  },
+  "authored/maajh-dke.json": {
+    "digest": "cd08635cdf5284d383a4f9d297e59fc53ca869d4522d2a198bb492ee4d0181c2",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Primary witness with Darpan Ang 103."
+  },
+  "authored/maajh-cau.json": {
+    "digest": "795e4bf65f88043b79dae3dd29aca1b56c77abfdd8fdcbb9027e3c9b44b893b6",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked against pinned primary in context."
+  },
+  "authored/maajh-qej.json": {
+    "digest": "6d01e6679ce99a989498f93ec677557a58455e2cbea2a1e747bfba1e568658d9",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Reviewed after correction of apparent source quotation in Hindi."
+  },
+  "authored/siree-a5j.json": {
+    "digest": "102b0b0f71a7c3029d7462d48e180d95e8719b817e98bff76cd3a0b3040e482d",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Angs 17–18 in full context."
+  },
+  "authored/siree-cwq.json": {
+    "digest": "14321987ff825285100b5f9fff358dfdbb553fa450f5de01b7704235e1ed1f3b",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised after independent review, Ang 18."
+  },
+  "authored/siree-kws.json": {
+    "digest": "fcfa83944cbcf4dc91f3e87e7c78a0b94fa2890ceef4c61010fa8398aa25eaab",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked with the surrounding shabad."
+  },
+  "authored/siree-nhe.json": {
+    "digest": "d578d85a1a74e22b72c525955a8b8eadd2fa8ec50277612afe4e1119d4245993",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised metaphor on independent review."
+  },
+  "authored/siree-n2f.json": {
+    "digest": "a5c1e78eac637d2058229757a2d5a8f9cd3134ef9e7bd5d7e4946a6926b20287",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Five senses reading following Darpan and existing note."
+  },
+  "authored/maajh-8s9.json": {
+    "digest": "f1a15df61ff1a8599cd3a5188c8a95300d590097c1925362c039c163693e4814",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Angs 103–104, home imagery and Shabad context."
+  },
+  "authored/siree-jtn.json": {
+    "digest": "2642dca19660d92a30b094e84005b115ad1bbc8d70a0c22a0b5101905bbf507e",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 19, delight and purpose interpretation flagged."
+  },
+  "authored/siree-1y3.json": {
+    "digest": "2bf77a4f5d2efef556abf1beab868b0e5122c8eb19c419244ca2d6c53c940681",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Retained surrounding voice in available note."
+  },
+  "authored/maajh-lpq.json": {
+    "digest": "4f0f55e23aa7aa519280dc0bae8ecd310ef6110fc784f9012bf653c968761188",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Independent review in context."
+  },
+  "authored/maajh-cdx.json": {
+    "digest": "d3a4ad0f840dce6d5d8f6896d8ebf5000c3b7c1fd42524df78a94e699ce3f361",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked against primary Ang 104."
+  },
+  "authored/maajh-lsp.json": {
+    "digest": "e72a8cf0d8581b3cc5dc1ede3d900192eba2bb5662970e786a23c0643d094427",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 104 through the first line on Ang 105."
+  },
+  "authored/siree-36h.json": {
+    "digest": "1946b2c219e8e3d33f65ffec76177cd74a8a789f83cde6133a6af8fc9c6a662d",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised after review of differing interpretations."
+  },
+  "authored/siree-6jp.json": {
+    "digest": "25b88c98c20c9a1f805a562b340e03859e92a4bf200686a42a9f111c9656793a",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked to end of shabad on Ang 21."
+  },
+  "authored/asa-7gk.json": {
+    "digest": "673c463bd5e7249357ab0c1f6b84c91a2e20bd6b6b66e36418a2fee957188b41",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked alongside Darpan Ang 473."
+  },
+  "authored/asa-pauris-18-19.json": {
+    "digest": "dca35a73e9f75c92d736f978033698e1818d2008c6d873838ae4ea3ca0fa76b0",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Pauris 18 and 19 including the surrounding saloks."
+  },
+  "authored/asa-hxp.json": {
+    "digest": "1b53360d8f2aa19906d26b60338b87805365854a53d0686e8225373b43f3e2ff",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 473 context, .175D shoes, UM3C beholding and YQJA provisions checked."
+  },
+  "authored/asa-6n0.json": {
+    "digest": "114d771a4e8a02588e896c5a7019c94a8213f29895d7d7644833fac96fe8cda6",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 473 groups reviewed independently in context, including Darpan."
+  },
+  "authored/siree-dhq.json": {
+    "digest": "c811ee52b209742f6c2c6ab9583d25669c9ebf8e591ddf1fe806305f5449c3e2",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised reading, Ang 21."
+  },
+  "authored/siree-4u1.json": {
+    "digest": "9f75fbb60d63d647d5c273bf9367198faefccc0cb4bb9fb6936abba6efb45d80",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Revised reading after second check."
+  },
+  "authored/siree-4h1.json": {
+    "digest": "ff09d560bf1602c68a8c949917d1f690d02b6f3a63569292546030509260e31a",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked in context across Angs 21 and 22."
+  },
+  "authored/siree-tbp.json": {
+    "digest": "7bb671bda188967dc64f333e272c1c0b7a7634d06531d4bf37385d710703f103",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Independent trilingual check."
+  },
+  "authored/siree-fvr.json": {
+    "digest": "b335c88d18ea8e91979269e375e3b3c83a75624888bd69a6095a6d227028a12f",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked shabad across Angs 22–23."
+  },
+  "authored/salok-6x5-04-06.json": {
+    "digest": "d21dfc8b4fc4ffb2aaee867088bca99857796bb36ce95e278f893a6710e4d79c",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Independent check on Ang 1413."
+  },
+  "authored/siree-2c9.json": {
+    "digest": "8a29e59672fd6bb1f5599bfee665a89d98d0a3fc77cf34a22e938d50e0a66d3f",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Independent check on Ang 23."
+  },
+  "authored/siree-9gv.json": {
+    "digest": "49595f33df9334d3ebaca64c54f4b21b37c47010aa8501b1164e1a42348457ef",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Numerals in 4PWD and 7MM8 considered with Darpan."
+  },
+  "authored/siree-vyy.json": {
+    "digest": "b7d51d3a9edb284dc46099239ce02f6d42159241b6b53ca1ddbf2ceb1698a2a8",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked in context on Ang 23."
+  },
+  "authored/salok-6x5-07-11.json": {
+    "digest": "06d78543d81b81cc0db9ae401d371687de1524629bb308f07f9cd6ec59d1e00b",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 1413 saloks 7 to 11 checked in context."
+  },
+  "authored/salok-6x5-12-14.json": {
+    "digest": "ab061b3fc3fe283a67653b27d41a5529c82167afe41f39334705d9a41aee74f4",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Punjabi revision in AS1K. QXMV and HZAD reviewed alongside Darpan."
+  },
+  "authored/ramkali-winter.json": {
+    "digest": "d3538e44f3f6aed1596165ee688aa982dc22ffdd6d48a379294feac578ded027",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Ang 929 winter imagery and neighbouring context."
+  },
+  "authored/ramkali-frost.json": {
+    "digest": "46b3ff55494eee812e1e4a3d49adbb56f7ab67e978b3275f084ee61b69790c55",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Dakhni Onkar, Ang 929 in context."
+  },
+  "authored/maajh-ap1.json": {
+    "digest": "4e69a9148541a4dd63051d4d7f016fbf8381b27b4cf2e899d03c594cd3bd2548",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Angs 99 and 100, the dust of the saints’ feet."
+  },
+  "authored/ramkali-0qp.json": {
+    "digest": "d4427b47456629f5bcf970a32aad0cdd122354645b1bc16fb2c72b9ee61eeb6c",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked end of Ang 929, TLA5 Sri Rang."
+  },
+  "authored/ramkali-ch7.json": {
+    "digest": "b6024ca8bd46c9e70732263c313180a66e6ab57a1a02df89ec9a763808991eac",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked in context on Ang 929."
+  },
+  "authored/salok-6x5-15-18.json": {
+    "digest": "20c6d7e4c5f7a5380b6daaae03a0b93e4505ed553b4fab8830b28c8259390ffa",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked saloks 15 to 18 as a group."
+  },
+  "authored/siree-mhk.json": {
+    "digest": "a00dfcbb3382f22068892626d56aa6721c7e065313f693b93eef061e309d14b2",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Darpan Ang 24 and the primary witness."
+  },
+  "authored/maajh-fjc.json": {
+    "digest": "2de2a1ac18e00413d21eb618413e6f4b9dbf1a054fece99b9804746b6bdd3dae",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Checked understanding of trust in H37W with Darpan 100."
+  },
+  "authored/maajh-6yu.json": {
+    "digest": "1f9815b44ea196fa8cac16ebf16ea8e1a53f8ac7ae431f784d22995e393fed04",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "HDYR reading checked with Darpan 100. Corrected Hindi and Punjabi idiom for EQJD as requested on review."
+  },
+  "authored/maajh-w9z.json": {
+    "digest": "64bbf9be5c56ca80da62b036760f7333fae41c451c6615f49dd646f0c98f340a",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Check of 5Z7D and surrounding imagery."
+  },
+  "authored/siree-qd9.json": {
+    "digest": "12b646ca4bb8cbf2cc54e9d2adbe750f6fe330511400016da6878c514d6a571b",
+    "reviewer": "Codex independent check against the pinned edition",
+    "note": "Darpan 24 interpretation of 5GE7 water clock."
   }
 }

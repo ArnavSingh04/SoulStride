@@ -79,21 +79,28 @@ function PathLab({course,s,...props}:Props){
 function useSeek<T>(start:number,count:number){
   const length=useRef(count);length.current=count;
   const list=useRef<FlatList<T>>(null);
-  const tries=useRef(0);
+  const tries=useRef(0),cancelled=useRef(false);
   const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
   const target=useRef(start);
   const seek=useCallback((index:number)=>{
-    if(index>=0&&index<length.current)list.current?.scrollToIndex({index,viewPosition:.22,animated:false});
+    if(!cancelled.current&&index>=0&&index<length.current)list.current?.scrollToIndex({index,viewPosition:.22,animated:false});
   },[]);
   useEffect(()=>{
+    cancelled.current=false;
     if(target.current>0)timer.current=setTimeout(()=>seek(target.current),36);
-    return ()=>clearTimeout(timer.current);
+    // One settling pass after real row heights replace FlatList estimates.
+    const settle=target.current>0?setTimeout(()=>seek(target.current),980):undefined;
+    return ()=>{clearTimeout(settle);clearTimeout(timer.current)};
   },[seek]);
-  return {ref:list,onScrollBeginDrag:()=>clearTimeout(timer.current),
+  return {ref:list,onScrollBeginDrag:()=>{cancelled.current=true;clearTimeout(timer.current)},
     onScrollToIndexFailed:({index,averageItemLength}:{index:number;averageItemLength:number})=>{
-      if(tries.current++>=6)return;
-      list.current?.scrollToOffset({offset:Math.max(0,(index-1)*(averageItemLength||66)),animated:false});
-      timer.current=setTimeout(()=>seek(index),90);
+      if(cancelled.current||tries.current++>=26)return;
+      clearTimeout(timer.current);
+      // Until the far end has been measured Android clamps distant jumps
+      // to the current render window. Keep advancing as more cells mount.
+      const tail=index===length.current-1;
+      list.current?.scrollToOffset({offset:tail?1_000_000:Math.max(0,(index-1)*(averageItemLength||66)),animated:false});
+      timer.current=setTimeout(()=>seek(index),110);
     }};
 }
 
@@ -114,6 +121,7 @@ function SearchSheet({s,map,passages,search,setSearch,choose,focus,move,close,ra
   const count=(rows:number[])=>rows.filter(i=>map.completed.has(i)).length+' / '+rows.length;
   const seek=useSeek<Found>(Math.min(found.length-1,search.index??0),query.trim()===deferred?found.length:0);
   const term=(query:string)=>{
+    seek.onScrollBeginDrag();
     setSearch({query,topic});
     seek.ref.current?.scrollToOffset({offset:0,animated:false});
   };
@@ -333,7 +341,18 @@ function ActiveJourney({course,s,save,entries,today,study,read,active,linked,tes
   const status=plan?.review?labels.due:plan?.resume?t('Resume','जारी रखें','ਅੱਗੇ ਚੱਲੋ'):
     plan?.again?t('Practise','अभ्यास करें','ਅਭਿਆਸ ਕਰੋ'):next;
   const step=plan&&resumeNumber(s,plan,course.version);
-  const location=now.location+(step?' · '+t('Step ','चरण ','ਕਦਮ ')+step:'');
+  // Fruit numbers count items in this composition, not scripture stanzas.
+  const ordinal=(from:number,to=from)=>{
+    const many=from!==to;
+    const unit=passages?t(many?'Readings':'Reading','अंश','ਅੰਸ਼'):t(many?'Stories':'Story',many?'कहानियाँ':'कहानी',many?'ਕਹਾਣੀਆਂ':'ਕਹਾਣੀ');
+    return unit+' '+from+(many?'–'+to:'');
+  };
+  const treeLabel=(i:number,label:string)=>{
+    if(layout!=='tree')return label;
+    const c=locate(chapters,i)!.composition;
+    return ordinal(c.rows.indexOf(i)+1)+' · '+label;
+  };
+  const location=treeLabel(current,now.location)+(step?' · '+t('Step ','चरण ','ਕਦਮ ')+step:'');
   const caption=passages?t('Passages','अंश','ਅੰਸ਼'):t('Stories','कहानियाँ','ਕਹਾਣੀਆਂ');
   const randomText=t('Surprise me','कोई अंश चुन दें','ਕੋਈ ਅੰਸ਼ ਚੁਣ ਦਿਓ');
   const all=t('Whole SGGS','पूरे ग्रंथ से','ਸਾਰੇ ਗ੍ਰੰਥ ਵਿੱਚੋਂ');
@@ -440,7 +459,7 @@ function ActiveJourney({course,s,save,entries,today,study,read,active,linked,tes
       <FlatList data={chapter.sections} keyExtractor={sec=>sec.key} renderItem={({item:sec})=>{
         const start=chapter.rows.indexOf(sec.rows[0])+1,end=start+sec.rows.length-1;
         return <Item id={'jump-'+sec.key} label={sec.title} selected={sec.key===section.key} onPress={()=>void moveTo(sec.rows[0])}
-          detail={[layout==='tree'?String(start)+(end>start?'–'+end:''):'',count(sec.rows)+' '+labels.done].filter(Boolean).join(' · ')}/>;
+          detail={[layout==='tree'?ordinal(start,end):'',count(sec.rows)+' '+labels.done].filter(Boolean).join(' · ')}/>;
       }}/>
     </Sheet>}
     {active&&menu==='scope'&&<Sheet title={t('Choose from','यहाँ से चुनें','ਇੱਥੋਂ ਚੁਣੋ')} close={close}>
@@ -454,7 +473,7 @@ function ActiveJourney({course,s,save,entries,today,study,read,active,linked,tes
         <Item id="dismiss-random" label={t('Dismiss','हटाएँ','ਹਟਾਓ')} icon="close" onPress={()=>{void revise({random:undefined});close()}}/>
       </ScrollView>
     </Sheet>}
-    {active&&selected&&<Sheet title={selected.location} close={()=>peek(undefined)}>
+    {active&&selected&&<Sheet title={treeLabel(previewIndex,selected.location)} close={()=>peek(undefined)}>
       <ScrollView contentContainerStyle={{paddingHorizontal:18,paddingBottom:20,gap:12}}>
         <T heading size={20}>{selected.title}</T>
         <T size={14} heavy color={p.action}>{labels.status(selected)}</T>
